@@ -1,0 +1,1119 @@
+{
+  "plateau": {
+    "id": "cm2-francais-accords",
+    "titre": "Les accords",
+    "niveau": "cm2",
+    "matiere": "francais",
+    "attendus": [
+      "CM2-FR-21",
+      "CM2-FR-22",
+      "CM2-FR-26"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-FR-ACC-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-21",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Choisis l'adjectif bien accordé.",
+      "enonce": "Des fleurs ___ poussent dans le jardin.",
+      "choix": [
+        "jaune",
+        "jaunes",
+        "jaunent"
+      ],
+      "reponse": "jaunes",
+      "chronoSecondes": 15,
+      "indice": "Combien y a-t-il de fleurs ?",
+      "explication": "« Fleurs » est au pluriel : l'adjectif prend un -s. « Jaunent » n'existe pas, c'est une terminaison de verbe.",
+      "verification": "Dans le groupe nominal, l'adjectif s'accorde en genre et en nombre avec le nom. fleurs (féminin pluriel) → jaunes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-21",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Choisis l'adjectif bien accordé.",
+      "enonce": "Ma voisine porte une robe ___.",
+      "choix": [
+        "vert",
+        "verte",
+        "vertes"
+      ],
+      "reponse": "verte",
+      "chronoSecondes": 15,
+      "indice": "Dit-on « un robe » ou « une robe » ?",
+      "explication": "« Robe » est féminin singulier : on ajoute un -e à « vert ».",
+      "verification": "Dans le groupe nominal, l'adjectif s'accorde en genre et en nombre avec le nom. robe (féminin singulier) → verte.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Choisis le verbe bien accordé.",
+      "enonce": "Les oiseaux ___ dans le ciel.",
+      "choix": [
+        "vole",
+        "volent",
+        "voles"
+      ],
+      "reponse": "volent",
+      "chronoSecondes": 15,
+      "indice": "Remplace « les oiseaux » par un pronom : il ou ils ?",
+      "explication": "Le sujet « les oiseaux » est au pluriel (ils) : le verbe se termine par -ent.",
+      "verification": "Le verbe s'accorde avec son sujet, quelle que soit sa place. les oiseaux = ils → volent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Choisis l'attribut bien accordé.",
+      "enonce": "Mes cousines sont ___.",
+      "choix": [
+        "content",
+        "contente",
+        "contentes"
+      ],
+      "reponse": "contentes",
+      "chronoSecondes": 15,
+      "indice": "Qui est content ? Regarde bien ce mot-là.",
+      "explication": "« Contentes » parle de « mes cousines » : féminin pluriel, donc -e et -s.",
+      "verification": "L'attribut du sujet (après être, sembler, devenir, rester…) s'accorde avec le sujet. mes cousines (féminin pluriel) → contentes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-26",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Choisis le participe passé bien accordé.",
+      "enonce": "Les filles sont ___ au cinéma.",
+      "choix": [
+        "allé",
+        "allées",
+        "allés"
+      ],
+      "reponse": "allées",
+      "chronoSecondes": 15,
+      "indice": "Le verbe est conjugué avec « être ». Qui est allé au cinéma ?",
+      "explication": "Avec « être », le participe passé s'accorde avec le sujet « les filles » : féminin pluriel.",
+      "verification": "Avec l'auxiliaire être, le participe passé s'accorde avec le sujet. les filles (féminin pluriel) → allées.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-21",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans « des chats noirs », l'adjectif est bien accordé.",
+      "reponse": true,
+      "chronoSecondes": 15,
+      "indice": "« Chats » est-il au singulier ou au pluriel ?",
+      "explication": "« Chats » est masculin pluriel, donc « noirs » prend un -s : c'est juste.",
+      "verification": "Dans le groupe nominal, l'adjectif s'accorde en genre et en nombre avec le nom. chats (masculin pluriel) → noirs.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« Les élèves écoute la maîtresse. » Le verbe est bien accordé.",
+      "reponse": false,
+      "chronoSecondes": 15,
+      "indice": "Qui écoute ? Un élève ou plusieurs ?",
+      "explication": "Le sujet « les élèves » est au pluriel : il faut écrire « écoutent ».",
+      "verification": "Le verbe s'accorde avec son sujet, quelle que soit sa place. les élèves = ils → écoutent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-26",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« Elles sont parties tôt. » Le participe passé est bien accordé.",
+      "reponse": true,
+      "chronoSecondes": 15,
+      "indice": "Avec « être », on regarde le sujet.",
+      "explication": "Le sujet « elles » est féminin pluriel : « parties » prend -e et -s. C'est juste.",
+      "verification": "Avec l'auxiliaire être, le participe passé s'accorde avec le sujet. elles (féminin pluriel) → parties.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-N-009",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Place les bons mots dans les trous.",
+      "texte": "La petite ___ ___ une pomme.",
+      "etiquettes": [
+        "fille",
+        "filles",
+        "mange",
+        "mangent"
+      ],
+      "reponses": [
+        "fille",
+        "mange"
+      ],
+      "indice": "« La petite » : une seule ou plusieurs ?",
+      "explication": "« La petite fille » est au singulier, donc le verbe aussi : « mange ».",
+      "verification": "Dans le groupe nominal, l'adjectif s'accorde en genre et en nombre avec le nom. la petite → fille. Le verbe s'accorde avec son sujet, quelle que soit sa place. la fille = elle → mange.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-N-010",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-FR-26",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Place les bons mots dans les trous.",
+      "texte": "Mes amies sont ___ hier soir. Elles sont très ___.",
+      "etiquettes": [
+        "arrivées",
+        "arrivés",
+        "fatiguées",
+        "fatigué"
+      ],
+      "reponses": [
+        "arrivées",
+        "fatiguées"
+      ],
+      "indice": "« Mes amies » : des filles ou des garçons ? Une ou plusieurs ?",
+      "explication": "Le sujet « mes amies » (puis « elles ») est féminin pluriel : on ajoute -es aux deux mots.",
+      "verification": "Avec l'auxiliaire être, le participe passé s'accorde avec le sujet. mes amies → arrivées. L'attribut du sujet (après être, sembler, devenir, rester…) s'accorde avec le sujet. elles → fatiguées.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-N-011",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-FR-21",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Place les bons adjectifs dans les trous.",
+      "texte": "Un chien ___ court. Des chiennes ___ courent.",
+      "etiquettes": [
+        "noir",
+        "noire",
+        "noirs",
+        "noires"
+      ],
+      "reponses": [
+        "noir",
+        "noires"
+      ],
+      "indice": "Regarde le déterminant devant chaque nom : un ou des ?",
+      "explication": "« Un chien » : masculin singulier, « noir ». « Des chiennes » : féminin pluriel, « noires ».",
+      "verification": "Dans le groupe nominal, l'adjectif s'accorde en genre et en nombre avec le nom. un chien → noir ; des chiennes → noires.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-N-012",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-FR-21",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Écris l'adjectif « petit » bien accordé.",
+      "enonce": "J'habite dans une rue aux maisons ___.",
+      "reponse": "petites",
+      "reponsesAcceptees": [
+        "petites"
+      ],
+      "clavier": "lettres",
+      "indice": "Le mot « maisons » est féminin et au pluriel.",
+      "explication": "« Maisons » est féminin pluriel : petit + e + s = petites.",
+      "verification": "Dans le groupe nominal, l'adjectif s'accorde en genre et en nombre avec le nom. maisons (féminin pluriel) → petites.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-N-013",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Écris le verbe « jouer » au présent.",
+      "enonce": "Les enfants ___ au ballon.",
+      "reponse": "jouent",
+      "reponsesAcceptees": [
+        "jouent"
+      ],
+      "clavier": "lettres",
+      "indice": "Remplace « les enfants » par il ou ils.",
+      "explication": "« Les enfants », c'est « ils » : au présent, le verbe se termine par -ent.",
+      "verification": "Le verbe s'accorde avec son sujet, quelle que soit sa place. les enfants = ils → jouent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-N-014",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Écris l'adjectif « prêt » bien accordé.",
+      "enonce": "Les filles sont ___ pour le spectacle.",
+      "reponse": "prêtes",
+      "reponsesAcceptees": [
+        "prêtes"
+      ],
+      "clavier": "lettres",
+      "indice": "Qui est prêt ? Regarde le sujet du verbe « être ».",
+      "explication": "« Prêtes » est l'attribut de « les filles » : féminin pluriel, donc -e et -s.",
+      "verification": "L'attribut du sujet (après être, sembler, devenir, rester…) s'accorde avec le sujet. les filles (féminin pluriel) → prêtes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-N-015",
+      "intensite": "normal",
+      "type": "corriger",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Touche le mot mal écrit et corrige-le.",
+      "texte": "Les petits chats mange dans la cuisine.",
+      "fautes": [
+        {
+          "faux": "mange",
+          "correct": "mangent",
+          "choix": [
+            "mangent",
+            "manges",
+            "mangeons"
+          ]
+        }
+      ],
+      "indice": "Cherche le verbe, puis demande-toi qui fait l'action.",
+      "explication": "Le sujet « les petits chats » est au pluriel : on écrit « mangent ».",
+      "verification": "Le verbe s'accorde avec son sujet, quelle que soit sa place. les petits chats = ils → mangent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-N-016",
+      "intensite": "normal",
+      "type": "corriger",
+      "attendu": "CM2-FR-21",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Deux adjectifs sont mal accordés. Touche-les et corrige-les.",
+      "texte": "Ma tante porte des chaussures noir et une jupe bleu.",
+      "fautes": [
+        {
+          "faux": "noir",
+          "correct": "noires",
+          "choix": [
+            "noires",
+            "noirs",
+            "noire"
+          ]
+        },
+        {
+          "faux": "bleu",
+          "correct": "bleue",
+          "choix": [
+            "bleue",
+            "bleus",
+            "bleues"
+          ]
+        }
+      ],
+      "indice": "Pour chaque adjectif, cherche le nom qu'il accompagne.",
+      "explication": "« Des chaussures » est féminin pluriel → « noires ». « Une jupe » est féminin singulier → « bleue ».",
+      "verification": "Dans le groupe nominal, l'adjectif s'accorde en genre et en nombre avec le nom. chaussures (féminin pluriel) → noires ; jupe (féminin singulier) → bleue.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Choisis le verbe bien accordé.",
+      "enonce": "Dans le pré ___ les chevaux.",
+      "choix": [
+        "galope",
+        "galopent",
+        "galopes"
+      ],
+      "reponse": "galopent",
+      "chronoSecondes": 7,
+      "indice": "Le sujet est caché après le verbe. Qui galope ?",
+      "explication": "Le sujet « les chevaux » est placé après le verbe ; il est au pluriel, donc « galopent ».",
+      "verification": "Le verbe s'accorde avec son sujet, quelle que soit sa place. sujet inversé : les chevaux = ils → galopent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Choisis le verbe bien accordé.",
+      "enonce": "Les enfants de ma voisine ___ au parc.",
+      "choix": [
+        "joue",
+        "jouent",
+        "joues"
+      ],
+      "reponse": "jouent",
+      "chronoSecondes": 7,
+      "indice": "Qui joue ? La voisine ou ses enfants ?",
+      "explication": "Ce sont « les enfants » qui jouent, pas la voisine : le verbe est au pluriel.",
+      "verification": "Le verbe s'accorde avec son sujet, quelle que soit sa place. le noyau du sujet est « enfants » (pluriel) → jouent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Choisis le verbe bien accordé.",
+      "enonce": "Le chat et le chien ___ ensemble.",
+      "choix": [
+        "dort",
+        "dorment",
+        "dors"
+      ],
+      "reponse": "dorment",
+      "chronoSecondes": 7,
+      "indice": "Combien d'animaux dorment ?",
+      "explication": "Deux sujets reliés par « et », c'est comme « ils » : le verbe est au pluriel.",
+      "verification": "Le verbe s'accorde avec son sujet, quelle que soit sa place. le chat et le chien = ils → dorment.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-26",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Choisis le participe passé bien accordé.",
+      "enonce": "Ces photos, je les ai ___.",
+      "choix": [
+        "pris",
+        "prises",
+        "prise"
+      ],
+      "reponse": "prises",
+      "chronoSecondes": 7,
+      "indice": "Que remplace « les » ? Ce mot est placé avant le verbe.",
+      "explication": "« Les » remplace « ces photos » (féminin pluriel) et il est placé avant « ai pris » : on accorde, « prises ».",
+      "verification": "Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet ; il s'accorde avec le COD seulement si le COD est placé avant le verbe. COD « les » = ces photos, placé avant → prises.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-26",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Choisis le participe passé bien accordé.",
+      "enonce": "Mes sœurs ont ___ des pommes.",
+      "choix": [
+        "mangé",
+        "mangées",
+        "mangés"
+      ],
+      "reponse": "mangé",
+      "chronoSecondes": 7,
+      "indice": "Le verbe est conjugué avec « avoir ». Le sujet compte-t-il ?",
+      "explication": "Avec « avoir », on n'accorde pas avec le sujet. « Des pommes » est placé après : pas d'accord.",
+      "verification": "Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet ; il s'accorde avec le COD seulement si le COD est placé avant le verbe. COD « des pommes » placé après → mangé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-B-006",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« Au loin brille les lumières du village. » Le verbe est bien accordé.",
+      "reponse": false,
+      "chronoSecondes": 7,
+      "indice": "Qu'est-ce qui brille ? Cherche après le verbe.",
+      "explication": "Le sujet « les lumières » est placé après le verbe et il est au pluriel : il faut « brillent ».",
+      "verification": "Le verbe s'accorde avec son sujet, quelle que soit sa place. sujet inversé : les lumières = elles → brillent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-B-007",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« Les gâteaux que prépare ma grand-mère sont délicieux. » Le verbe « prépare » est bien accordé.",
+      "reponse": true,
+      "indice": "Qui prépare les gâteaux ?",
+      "explication": "C'est « ma grand-mère » qui prépare : le sujet est au singulier, placé après le verbe. « Prépare » est juste.",
+      "verification": "Le verbe s'accorde avec son sujet, quelle que soit sa place. sujet inversé : ma grand-mère = elle → prépare.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-B-008",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-26",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« La tarte, Bacoti l'a faite. » Le participe passé est bien accordé.",
+      "reponse": true,
+      "chronoSecondes": 7,
+      "indice": "Que remplace « l' » ? Est-il placé avant le verbe ?",
+      "explication": "« L' » remplace « la tarte » (féminin singulier) et il est placé avant « a fait » : on écrit « faite ».",
+      "verification": "Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet ; il s'accorde avec le COD seulement si le COD est placé avant le verbe. COD « l' » = la tarte, placé avant → faite.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-B-009",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-FR-21",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Place les bons mots dans les trous.",
+      "texte": "Les ___ de la ferme ___ dans le pré.",
+      "etiquettes": [
+        "chevals",
+        "chevaux",
+        "mange",
+        "mangent"
+      ],
+      "reponses": [
+        "chevaux",
+        "mangent"
+      ],
+      "indice": "Un cheval, des… ? Puis cherche qui mange.",
+      "explication": "Les noms en -al font leur pluriel en -aux : des chevaux. Le sujet est pluriel, donc « mangent ».",
+      "verification": "Pluriel des noms en -al : -aux (cheval → chevaux). Le verbe s'accorde avec son sujet, quelle que soit sa place. les chevaux = ils → mangent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-B-010",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Place les bons adjectifs dans les trous.",
+      "texte": "Ma tante est ___ et mon oncle est ___.",
+      "etiquettes": [
+        "heureuse",
+        "heureux",
+        "heureuses"
+      ],
+      "reponses": [
+        "heureuse",
+        "heureux"
+      ],
+      "indice": "Ta tante est une femme, ton oncle est un homme.",
+      "explication": "Au féminin, « heureux » devient « heureuse ». Pour l'oncle, on garde « heureux ».",
+      "verification": "L'attribut du sujet (après être, sembler, devenir, rester…) s'accorde avec le sujet. ma tante → heureuse ; mon oncle → heureux (féminin des adjectifs en -eux : -euse).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-B-011",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Conjugue au présent : place les bons verbes dans les trous.",
+      "texte": "Dans la forêt ___ (hurler) des loups. Sur la branche ___ (chanter) un oiseau.",
+      "etiquettes": [
+        "hurlent",
+        "hurle",
+        "chante",
+        "chantent"
+      ],
+      "reponses": [
+        "hurlent",
+        "chante"
+      ],
+      "indice": "Les sujets sont placés après les verbes. Qui hurle ? Qui chante ?",
+      "explication": "« Des loups » est au pluriel : « hurlent ». « Un oiseau » est au singulier : « chante ».",
+      "verification": "Le verbe s'accorde avec son sujet, quelle que soit sa place. sujets inversés : des loups = ils → hurlent ; un oiseau = il → chante.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-B-012",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Écris le verbe « arriver » au présent.",
+      "enonce": "Bientôt ___ les vacances.",
+      "reponse": "arrivent",
+      "reponsesAcceptees": [
+        "arrivent"
+      ],
+      "clavier": "lettres",
+      "indice": "Qu'est-ce qui arrive ? Le sujet est après le verbe.",
+      "explication": "Le sujet « les vacances » est placé après le verbe et il est au pluriel : « arrivent ».",
+      "verification": "Le verbe s'accorde avec son sujet, quelle que soit sa place. sujet inversé : les vacances = elles → arrivent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-B-013",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-FR-21",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Écris le nom au pluriel.",
+      "enonce": "Un journal, des ___.",
+      "reponse": "journaux",
+      "reponsesAcceptees": [
+        "journaux"
+      ],
+      "clavier": "lettres",
+      "indice": "Pense à « un cheval, des chevaux ».",
+      "explication": "Les noms en -al font presque tous leur pluriel en -aux : un journal, des journaux.",
+      "verification": "Pluriel des noms en -al : -aux (journal n'est pas dans les exceptions bal, carnaval, chacal, festival, récital, régal) → journaux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-B-014",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Écris l'adjectif « actif » bien accordé.",
+      "enonce": "Mes grands-mères sont très ___.",
+      "reponse": "actives",
+      "reponsesAcceptees": [
+        "actives"
+      ],
+      "clavier": "lettres",
+      "indice": "Au féminin, les adjectifs en -f changent de lettre finale.",
+      "explication": "Au féminin, -f devient -ve : active. « Mes grands-mères » est au pluriel : actives.",
+      "verification": "L'attribut du sujet (après être, sembler, devenir, rester…) s'accorde avec le sujet. mes grands-mères (féminin pluriel) → actives (féminin des adjectifs en -f : -ve).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-B-015",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-FR-26",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Écris le participe passé du verbe « écrire » bien accordé.",
+      "enonce": "Cette lettre, je l'ai ___ hier.",
+      "reponse": "écrite",
+      "reponsesAcceptees": [
+        "écrite"
+      ],
+      "clavier": "lettres",
+      "indice": "« L' » remplace un mot féminin placé avant le verbe.",
+      "explication": "« L' » remplace « cette lettre » (féminin singulier), placé avant « ai écrit » : on écrit « écrite ».",
+      "verification": "Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet ; il s'accorde avec le COD seulement si le COD est placé avant le verbe. COD « l' » = cette lettre, placé avant → écrite.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-B-016",
+      "intensite": "bouillant",
+      "type": "corriger",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Touche le mot mal écrit et corrige-le.",
+      "texte": "Au bout du chemin apparaît les maisons du village.",
+      "fautes": [
+        {
+          "faux": "apparaît",
+          "correct": "apparaissent",
+          "choix": [
+            "apparaissent",
+            "apparais",
+            "apparaissant"
+          ]
+        }
+      ],
+      "indice": "Qu'est-ce qui apparaît au bout du chemin ?",
+      "explication": "Le sujet « les maisons du village » est placé après le verbe et il est au pluriel : « apparaissent ».",
+      "verification": "Le verbe s'accorde avec son sujet, quelle que soit sa place. sujet inversé : les maisons = elles → apparaissent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-B-017",
+      "intensite": "bouillant",
+      "type": "corriger",
+      "attendu": "CM2-FR-26",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Deux mots sont mal écrits. Touche-les et corrige-les.",
+      "texte": "Les feuilles de cet arbre tombe et le vent les emporte. Mes amies ont ramassées les plus belles.",
+      "fautes": [
+        {
+          "faux": "tombe",
+          "correct": "tombent",
+          "choix": [
+            "tombent",
+            "tombes",
+            "tombé"
+          ]
+        },
+        {
+          "faux": "ramassées",
+          "correct": "ramassé",
+          "choix": [
+            "ramassé",
+            "ramassés",
+            "ramassée"
+          ]
+        }
+      ],
+      "indice": "Pour un verbe, cherche son sujet. Avec « avoir », le sujet ne compte pas.",
+      "explication": "Ce sont « les feuilles » qui tombent : « tombent ». Avec « avoir », on n'accorde pas avec « mes amies » et le COD est après : « ramassé ».",
+      "verification": "Le verbe s'accorde avec son sujet, quelle que soit sa place. les feuilles = elles → tombent. Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet ; il s'accorde avec le COD seulement si le COD est placé avant le verbe. COD « les plus belles » placé après → ramassé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-B-018",
+      "intensite": "bouillant",
+      "type": "corriger",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Deux mots sont mal écrits. Touche-les et corrige-les.",
+      "texte": "Mon frère et ma sœur est partis en colonie. Ils sont revenu hier.",
+      "fautes": [
+        {
+          "faux": "est",
+          "correct": "sont",
+          "choix": [
+            "sont",
+            "es",
+            "ont"
+          ]
+        },
+        {
+          "faux": "revenu",
+          "correct": "revenus",
+          "choix": [
+            "revenus",
+            "revenues",
+            "revenue"
+          ]
+        }
+      ],
+      "indice": "Deux personnes sont parties : le verbe doit le montrer. Avec « être », regarde le sujet.",
+      "explication": "« Mon frère et ma sœur », c'est « ils » : « sont ». Avec « être », « revenu » s'accorde avec « ils » : « revenus ».",
+      "verification": "Le verbe s'accorde avec son sujet, quelle que soit sa place. mon frère et ma sœur = ils → sont. Avec l'auxiliaire être, le participe passé s'accorde avec le sujet. ils (masculin pluriel) → revenus.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-26",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Pourquoi écrit-on « passées » ?",
+      "enonce": "Où sont passées les clés ?",
+      "choix": [
+        "Avec « être », on accorde avec le sujet « les clés ».",
+        "Avec « avoir », on accorde avec le COD.",
+        "On accorde avec le mot le plus proche.",
+        "Aucune de ces raisons."
+      ],
+      "reponse": "Avec « être », on accorde avec le sujet « les clés ».",
+      "indice": "Quel auxiliaire vois-tu ? Et où est le sujet ?",
+      "explication": "Le verbe est conjugué avec « être » et son sujet « les clés » est placé après : féminin pluriel, « passées ».",
+      "verification": "Avec l'auxiliaire être, le participe passé s'accorde avec le sujet. sujet inversé : les clés (féminin pluriel) → passées.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Choisis le verbe bien accordé.",
+      "enonce": "Dans la cour ___ joyeusement les élèves de la classe de ma sœur.",
+      "choix": [
+        "crie",
+        "crient",
+        "cries",
+        "criait"
+      ],
+      "reponse": "crient",
+      "indice": "Qui crie ? La sœur, la classe ou les élèves ?",
+      "explication": "Le sujet est « les élèves de la classe de ma sœur », placé après le verbe ; son nom principal « élèves » est au pluriel.",
+      "verification": "Le verbe s'accorde avec son sujet, quelle que soit sa place. sujet inversé, noyau « élèves » (pluriel) → crient.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Choisis l'attribut bien accordé.",
+      "enonce": "Le lion et la lionne sont ___.",
+      "choix": [
+        "fatigué",
+        "fatiguées",
+        "fatigués",
+        "fatiguée"
+      ],
+      "reponse": "fatigués",
+      "chronoSecondes": 4,
+      "indice": "Un mot masculin et un mot féminin ensemble : quel genre gagne ?",
+      "explication": "Quand on accorde avec un nom masculin et un nom féminin, on met le masculin pluriel : « fatigués ».",
+      "verification": "L'attribut du sujet (après être, sembler, devenir, rester…) s'accorde avec le sujet. le lion et la lionne = ils (masculin pluriel quand les genres sont mêlés) → fatigués.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-F-004",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-26",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« Ma sœur et mes cousines sont arrivées en retard. » Le participe passé est bien accordé.",
+      "reponse": true,
+      "indice": "Avec « être », regarde le sujet : est-il tout au féminin ?",
+      "explication": "Le sujet ne contient que des noms féminins (sœur, cousines) et il est pluriel : « arrivées » est juste.",
+      "verification": "Avec l'auxiliaire être, le participe passé s'accorde avec le sujet. ma sœur et mes cousines = elles → arrivées.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-F-005",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-26",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« Ces chansons, mes amis les ont chanté toute la soirée. » Le participe passé est bien accordé.",
+      "reponse": false,
+      "indice": "Que remplace « les » ? Où est-il placé ?",
+      "explication": "« Les » remplace « ces chansons » et il est placé avant « ont chanté » : il faut écrire « chantées ».",
+      "verification": "Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet ; il s'accorde avec le COD seulement si le COD est placé avant le verbe. COD « les » = ces chansons (féminin pluriel), placé avant → chantées.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-F-006",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« Le bruit des vagues et le cri des mouettes réveillent Bacoti. » Le verbe est bien accordé.",
+      "reponse": true,
+      "indice": "Combien de choses réveillent Bacoti ?",
+      "explication": "Il y a deux sujets, « le bruit » et « le cri », reliés par « et » : le verbe est au pluriel. C'est juste.",
+      "verification": "Le verbe s'accorde avec son sujet, quelle que soit sa place. le bruit (…) et le cri (…) = ils → réveillent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-F-007",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-FR-21",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Mets les noms et l'adjectif au pluriel : place les bons mots.",
+      "texte": "Mes deux ___ (neveu) portent des ___ (bijou) ___ (original).",
+      "etiquettes": [
+        "neveux",
+        "neveus",
+        "bijoux",
+        "bijous",
+        "originaux",
+        "originals"
+      ],
+      "reponses": [
+        "neveux",
+        "bijoux",
+        "originaux"
+      ],
+      "indice": "Pense aux pluriels en -x et aux mots en -al.",
+      "explication": "Neveu → neveux (pluriel en -x). Bijou fait partie des sept mots en -ou qui prennent un -x. Original → originaux.",
+      "verification": "Noms en -eu : -eux (sauf bleus, pneus) → neveux ; -ou → -ous sauf bijoux, cailloux, choux, genoux, hiboux, joujoux, poux → bijoux ; adjectif en -al au masculin pluriel → -aux (bijoux est masculin) → originaux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-F-008",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Conjugue au présent : place les bons verbes dans les trous.",
+      "texte": "Dans les murs de ce vieux château ___ (se cacher) des fantômes, et chaque nuit ___ (résonner) leurs cris.",
+      "etiquettes": [
+        "se cachent",
+        "se cache",
+        "résonnent",
+        "résonne"
+      ],
+      "reponses": [
+        "se cachent",
+        "résonnent"
+      ],
+      "indice": "Les deux sujets sont placés après les verbes.",
+      "explication": "« Des fantômes » et « leurs cris » sont au pluriel et placés après les verbes : « se cachent », « résonnent ».",
+      "verification": "Le verbe s'accorde avec son sujet, quelle que soit sa place. sujets inversés : des fantômes = ils → se cachent ; leurs cris = ils → résonnent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-F-009",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Accorde les attributs : place les bons mots dans les trous.",
+      "texte": "Après la course, les joueuses semblent ___ (épuisé) mais leurs entraîneurs restent ___ (calme).",
+      "etiquettes": [
+        "épuisées",
+        "épuisés",
+        "calmes",
+        "calme"
+      ],
+      "reponses": [
+        "épuisées",
+        "calmes"
+      ],
+      "indice": "« Sembler » et « rester » marchent comme « être ». Qui est épuisé ? Qui est calme ?",
+      "explication": "« Les joueuses » : féminin pluriel, « épuisées ». « Leurs entraîneurs » : masculin pluriel, « calmes ».",
+      "verification": "L'attribut du sujet (après être, sembler, devenir, rester…) s'accorde avec le sujet. les joueuses → épuisées ; leurs entraîneurs → calmes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-F-010",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Écris le verbe « venir » au présent.",
+      "enonce": "De toutes les régions ___ des visiteurs.",
+      "reponse": "viennent",
+      "reponsesAcceptees": [
+        "viennent"
+      ],
+      "clavier": "lettres",
+      "indice": "Qui vient ? Le sujet est placé après le verbe.",
+      "explication": "Le sujet « des visiteurs » est au pluriel : « ils viennent ».",
+      "verification": "Le verbe s'accorde avec son sujet, quelle que soit sa place. sujet inversé : des visiteurs = ils → viennent (venir au présent : ils viennent).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-F-011",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-FR-21",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Écris l'adjectif « vieux » sous la bonne forme.",
+      "enonce": "Au fond du jardin pousse un ___ arbre.",
+      "reponse": "vieil",
+      "reponsesAcceptees": [
+        "vieil"
+      ],
+      "clavier": "lettres",
+      "indice": "« Arbre » commence par une voyelle. Pense à « un bel arbre ».",
+      "explication": "Devant un nom masculin qui commence par une voyelle, « vieux » devient « vieil » : un vieil arbre.",
+      "verification": "Vieux, beau, nouveau deviennent vieil, bel, nouvel devant un nom masculin singulier commençant par une voyelle ou un h muet → un vieil arbre.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-F-012",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-FR-26",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Écris le participe passé du verbe « mettre » bien accordé.",
+      "enonce": "Tes chaussures, où les as-tu ___ ?",
+      "reponse": "mises",
+      "reponsesAcceptees": [
+        "mises"
+      ],
+      "clavier": "lettres",
+      "indice": "Que remplace « les » ? Il est placé avant le verbe.",
+      "explication": "« Les » remplace « tes chaussures » (féminin pluriel), placé avant « as mis » : « mises ».",
+      "verification": "Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet ; il s'accorde avec le COD seulement si le COD est placé avant le verbe. COD « les » = tes chaussures, placé avant → mises.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-F-013",
+      "intensite": "feu",
+      "type": "corriger",
+      "attendu": "CM2-FR-22",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Trois mots sont mal écrits. Touche-les et corrige-les.",
+      "texte": "Sur la plage s'amuse les enfants de mes voisins. Leurs parents, eux, semble fatigué.",
+      "fautes": [
+        {
+          "faux": "amuse",
+          "correct": "amusent",
+          "choix": [
+            "amusent",
+            "amuses",
+            "amusé"
+          ]
+        },
+        {
+          "faux": "semble",
+          "correct": "semblent",
+          "choix": [
+            "semblent",
+            "sembles",
+            "semblé"
+          ]
+        },
+        {
+          "faux": "fatigué",
+          "correct": "fatigués",
+          "choix": [
+            "fatigués",
+            "fatiguées",
+            "fatiguée"
+          ]
+        }
+      ],
+      "indice": "Pour chaque verbe, cherche le vrai sujet : il peut être après le verbe ou loin de lui.",
+      "explication": "« Les enfants » (après le verbe) s'amusent. « Leurs parents » semblent fatigués : verbe au pluriel et attribut au masculin pluriel.",
+      "verification": "Le verbe s'accorde avec son sujet, quelle que soit sa place. sujet inversé : les enfants → s'amusent ; leurs parents → semblent. L'attribut du sujet (après être, sembler, devenir, rester…) s'accorde avec le sujet. leurs parents → fatigués.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-F-014",
+      "intensite": "feu",
+      "type": "corriger",
+      "attendu": "CM2-FR-26",
+      "source": "Programme de français du cycle 3, CM2 : arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025 (NOR MENE2504620A)",
+      "consigne": "Deux mots sont mal écrits. Touche-les et corrige-les.",
+      "texte": "Les cerises, ma grand-mère les a cueilli ce matin. Elles sont délicieuse.",
+      "fautes": [
+        {
+          "faux": "cueilli",
+          "correct": "cueillies",
+          "choix": [
+            "cueillies",
+            "cueillis",
+            "cueillie"
+          ]
+        },
+        {
+          "faux": "délicieuse",
+          "correct": "délicieuses",
+          "choix": [
+            "délicieuses",
+            "délicieux",
+            "délicieuxes"
+          ]
+        }
+      ],
+      "indice": "« Les » est placé avant « a cueilli ». Et combien de cerises sont délicieuses ?",
+      "explication": "« Les » remplace « les cerises », placé avant : « cueillies ». « Elles » est féminin pluriel : « délicieuses ».",
+      "verification": "Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet ; il s'accorde avec le COD seulement si le COD est placé avant le verbe. COD « les » = les cerises, placé avant → cueillies. L'attribut du sujet (après être, sembler, devenir, rester…) s'accorde avec le sujet. elles → délicieuses.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-26",
+      "source": "Repères annuels de progression pour le cycle 4, français, 4e (eduscol 2019, BO n° 22 du 29 mai 2019) : accord du participe passé avec avoir, COD placé avant",
+      "notionSuperieure": "4e",
+      "consigne": "Choisis le participe passé bien accordé.",
+      "enonce": "Les fleurs que j'ai ___ sont déjà fanées.",
+      "choix": [
+        "cueilli",
+        "cueillies",
+        "cueillis",
+        "cueillie"
+      ],
+      "reponse": "cueillies",
+      "indice": "Que remplace « que » ? Est-il placé avant le verbe ?",
+      "explication": "« Que » remplace « les fleurs » et il est placé avant « ai cueilli » : on accorde, « cueillies ».",
+      "verification": "Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet ; il s'accorde avec le COD seulement si le COD est placé avant le verbe. COD « que » = les fleurs (féminin pluriel), placé avant → cueillies.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-F-016",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-26",
+      "source": "Repères annuels de progression pour le cycle 4, français, 4e (eduscol 2019, BO n° 22 du 29 mai 2019) : accord du participe passé avec avoir, COD placé avant",
+      "notionSuperieure": "4e",
+      "consigne": "Choisis le participe passé bien accordé.",
+      "enonce": "Quelles histoires as-tu ___ ?",
+      "choix": [
+        "lu",
+        "lues",
+        "lus",
+        "lue"
+      ],
+      "reponse": "lues",
+      "chronoSecondes": 4,
+      "indice": "Qu'as-tu lu ? Ce mot est placé avant le verbe.",
+      "explication": "Le COD « quelles histoires » est placé avant « as lu » : on accorde au féminin pluriel, « lues ».",
+      "verification": "Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet ; il s'accorde avec le COD seulement si le COD est placé avant le verbe. COD « quelles histoires » (féminin pluriel), placé avant → lues.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-F-017",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-26",
+      "source": "Repères annuels de progression pour le cycle 4, français, 4e (eduscol 2019, BO n° 22 du 29 mai 2019) : accord du participe passé avec avoir, COD placé avant",
+      "notionSuperieure": "4e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« La lettre que j'ai écrit est partie ce matin. » Le participe passé « écrit » est bien accordé.",
+      "reponse": false,
+      "indice": "« Que » remplace un mot : lequel ? Où est-il placé ?",
+      "explication": "« Que » remplace « la lettre » (féminin singulier), placé avant « ai écrit » : il faut « écrite ».",
+      "verification": "Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet ; il s'accorde avec le COD seulement si le COD est placé avant le verbe. COD « que » = la lettre, placé avant → écrite (« est partie » : être, accord avec la lettre, juste).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-F-018",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-FR-26",
+      "source": "Repères annuels de progression pour le cycle 4, français, 4e (eduscol 2019, BO n° 22 du 29 mai 2019) : accord du participe passé avec avoir, COD placé avant",
+      "notionSuperieure": "4e",
+      "consigne": "Écris le participe passé du verbe « faire » bien accordé.",
+      "enonce": "Montre-moi les dessins que tu as ___.",
+      "reponse": "faits",
+      "reponsesAcceptees": [
+        "faits"
+      ],
+      "clavier": "lettres",
+      "indice": "« Que » remplace « les dessins ». Il est placé avant le verbe.",
+      "explication": "« Que » remplace « les dessins » (masculin pluriel), placé avant « as fait » : « faits ».",
+      "verification": "Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet ; il s'accorde avec le COD seulement si le COD est placé avant le verbe. COD « que » = les dessins, placé avant → faits.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-ACC-F-019",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-FR-26",
+      "source": "Repères annuels de progression pour le cycle 4, français, 4e (eduscol 2019, BO n° 22 du 29 mai 2019) : accord du participe passé avec avoir, COD placé avant",
+      "notionSuperieure": "4e",
+      "consigne": "Place les bons participes passés dans les trous.",
+      "texte": "Les gâteaux que tu as ___ (préparer) et la tarte que j'ai ___ (faire) ont disparu.",
+      "etiquettes": [
+        "préparés",
+        "préparé",
+        "faite",
+        "fait"
+      ],
+      "reponses": [
+        "préparés",
+        "faite"
+      ],
+      "indice": "Pour chaque « que », cherche le mot qu'il remplace.",
+      "explication": "« Que » remplace « les gâteaux » (masculin pluriel) puis « la tarte » (féminin singulier), placés avant le verbe : « préparés », « faite ».",
+      "verification": "Avec l'auxiliaire avoir, le participe passé ne s'accorde jamais avec le sujet ; il s'accorde avec le COD seulement si le COD est placé avant le verbe. que = les gâteaux → préparés ; que = la tarte → faite. « Ont disparu » : pas de COD → disparu.",
+      "statut": "relu"
+    }
+  ]
+}

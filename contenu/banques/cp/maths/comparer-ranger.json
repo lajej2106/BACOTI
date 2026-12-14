@@ -1,0 +1,1220 @@
+{
+  "plateau": {
+    "id": "cp-maths-comparer-ranger",
+    "titre": "Comparer et ranger",
+    "niveau": "cp",
+    "matiere": "maths",
+    "attendus": [
+      "CP-MA-06",
+      "CP-MA-07"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CP-MA-COMP-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Touche le nombre le plus grand.",
+      "consigneOrale": "Touche le nombre le plus grand.",
+      "enonce": "Quel est le plus grand ?",
+      "choix": [
+        "49",
+        "53",
+        "35"
+      ],
+      "reponse": "53",
+      "indice": "Regarde d'abord le chiffre des dizaines : c'est lui qui compte le plus.",
+      "explication": "53 a 5 dizaines. C'est plus que 4 dizaines (49) et 3 dizaines (35).",
+      "verification": "Dizaines : 5 > 4 > 3, donc 53 > 49 > 35.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Touche le nombre le plus petit.",
+      "consigneOrale": "Touche le nombre le plus petit.",
+      "enonce": "Quel est le plus petit ?",
+      "choix": [
+        "62",
+        "26",
+        "60"
+      ],
+      "reponse": "26",
+      "indice": "Compte les dizaines de chaque nombre.",
+      "explication": "26 a seulement 2 dizaines. 62 et 60 en ont 6.",
+      "verification": "Dizaines : 2 < 6, donc 26 < 60 < 62.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Choisis le bon signe.",
+      "consigneOrale": "Choisis le bon signe entre trente-huit et quatre-vingt-trois.",
+      "enonce": "38 … 83",
+      "choix": [
+        "<",
+        ">",
+        "="
+      ],
+      "reponse": "<",
+      "indice": "La pointe du signe montre toujours le plus petit nombre.",
+      "explication": "38 est plus petit que 83 : on écrit 38 < 83. La pointe montre 38.",
+      "verification": "3 dizaines < 8 dizaines, donc 38 < 83.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Entre quelles dizaines est 47 ?",
+      "consigneOrale": "Quarante-sept est entre quelles dizaines ?",
+      "enonce": "… < 47 < …",
+      "choix": [
+        "40 et 50",
+        "30 et 40",
+        "50 et 60"
+      ],
+      "reponse": "40 et 50",
+      "indice": "47, c'est 4 dizaines et 7 unités.",
+      "explication": "47 est après 40 et avant 50 : 40 < 47 < 50.",
+      "verification": "40 < 47 et 47 < 50 ; 40 et 50 sont deux dizaines qui se suivent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Compare les billes.",
+      "consigneOrale": "Regarde les billes rouges et les billes bleues. Que peux-tu dire ?",
+      "enonce": "🔴🔴🔴🔴🔴🔴🔴\n🔵🔵🔵🔵🔵🔵🔵",
+      "choix": [
+        "Autant de rouges que de bleues",
+        "Plus de rouges",
+        "Moins de rouges"
+      ],
+      "reponse": "Autant de rouges que de bleues",
+      "indice": "Compte les rouges, puis compte les bleues.",
+      "explication": "Il y a 7 rouges et 7 bleues : il y en a autant. On écrit 7 = 7.",
+      "verification": "7 billes rouges, 7 billes bleues : 7 = 7.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Soixante et onze est plus grand que dix-sept. Vrai ou faux ?",
+      "enonce": "71 est plus grand que 17.",
+      "reponse": true,
+      "indice": "Compare les dizaines : 7 dizaines et 1 dizaine.",
+      "explication": "Vrai : 71 a 7 dizaines, 17 n'en a qu'une. 71 > 17.",
+      "verification": "7 dizaines > 1 dizaine, donc 71 > 17.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Quatre-vingt-dix est plus petit que dix-neuf. Vrai ou faux ?",
+      "enonce": "90 est plus petit que 19.",
+      "reponse": false,
+      "indice": "Combien de dizaines dans 90 ? Et dans 19 ?",
+      "explication": "Faux : 90 a 9 dizaines, 19 n'en a qu'une. 90 est plus grand.",
+      "verification": "9 dizaines > 1 dizaine, donc 90 > 19 : l'affirmation est fausse.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Cinquante-deux est plus grand que vingt-cinq. C'est bien écrit ? Vrai ou faux ?",
+      "enonce": "52 > 25",
+      "reponse": true,
+      "indice": "La pointe du signe montre le plus petit nombre.",
+      "explication": "Vrai : 52 est plus grand que 25, et la pointe montre bien 25.",
+      "verification": "5 dizaines > 2 dizaines, donc 52 > 25.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-N-009",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Huit est plus grand que quatre-vingts. C'est bien écrit ? Vrai ou faux ?",
+      "enonce": "8 > 80",
+      "reponse": false,
+      "indice": "8, c'est 8 unités. 80, c'est 8 dizaines.",
+      "explication": "Faux : 8 est plus petit que 80. Il faut écrire 8 < 80.",
+      "verification": "8 < 80 (0 dizaine contre 8 dizaines), donc « 8 > 80 » est faux.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-N-010",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Range du plus petit au plus grand.",
+      "consigneOrale": "Range les nombres du plus petit au plus grand.",
+      "ordre": [
+        "12",
+        "25",
+        "31",
+        "47",
+        "60"
+      ],
+      "indice": "Cherche d'abord le nombre qui a le moins de dizaines.",
+      "explication": "On regarde les dizaines : 1, 2, 3, 4, 6. Donc 12 < 25 < 31 < 47 < 60.",
+      "verification": "12 < 25 < 31 < 47 < 60 (dizaines 1 < 2 < 3 < 4 < 6).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-N-011",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Range du plus grand au plus petit.",
+      "consigneOrale": "Range les nombres du plus grand au plus petit.",
+      "ordre": [
+        "95",
+        "72",
+        "58",
+        "27",
+        "9"
+      ],
+      "indice": "Commence par le nombre qui a le plus de dizaines.",
+      "explication": "95 a 9 dizaines, 72 en a 7, 58 en a 5, 27 en a 2 et 9 n'en a aucune.",
+      "verification": "95 > 72 > 58 > 27 > 9.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-N-012",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Range du plus petit au plus grand.",
+      "consigneOrale": "Range les nombres du plus petit au plus grand.",
+      "ordre": [
+        "8",
+        "19",
+        "26",
+        "40",
+        "71"
+      ],
+      "indice": "Un nombre à un seul chiffre est plus petit qu'un nombre à deux chiffres.",
+      "explication": "8 n'a pas de dizaine, puis viennent 1, 2, 4 et 7 dizaines : 8 < 19 < 26 < 40 < 71.",
+      "verification": "8 < 19 < 26 < 40 < 71.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-N-013",
+      "intensite": "normal",
+      "type": "placer",
+      "attendu": "CP-MA-07",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Place 7 sur la droite.",
+      "consigneOrale": "Place le nombre sept sur la droite.",
+      "enonce": "Place 7.",
+      "droite": {
+        "min": 0,
+        "max": 10,
+        "pas": 1
+      },
+      "reponse": 7,
+      "tolerance": 0,
+      "indice": "Pars de 0 et compte les bonds d'un trait à l'autre.",
+      "explication": "7 est à 7 bonds de 0, juste après 6 et juste avant 8.",
+      "verification": "0 + 7 bonds de 1 = 7 ; 6 < 7 < 8.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-N-014",
+      "intensite": "normal",
+      "type": "placer",
+      "attendu": "CP-MA-07",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Place 47 sur la droite.",
+      "consigneOrale": "Place le nombre quarante-sept sur la droite.",
+      "enonce": "Place 47.",
+      "droite": {
+        "min": 40,
+        "max": 50,
+        "pas": 1
+      },
+      "reponse": 47,
+      "tolerance": 0,
+      "indice": "Pars de 40 et avance d'un trait à chaque nombre.",
+      "explication": "47, c'est 40 et encore 7 bonds. Il est entre 46 et 48.",
+      "verification": "40 + 7 = 47 ; 46 < 47 < 48.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-N-015",
+      "intensite": "normal",
+      "type": "placer",
+      "attendu": "CP-MA-07",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Place 63 sur la droite.",
+      "consigneOrale": "Place le nombre soixante-trois sur la droite.",
+      "enonce": "Place 63.",
+      "droite": {
+        "min": 60,
+        "max": 70,
+        "pas": 1
+      },
+      "reponse": 63,
+      "tolerance": 0,
+      "indice": "Pars de 60 et compte les bonds.",
+      "explication": "63, c'est 60 et encore 3 bonds. Il est entre 62 et 64.",
+      "verification": "60 + 3 = 63 ; 62 < 63 < 64.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-N-016",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Glisse le bon signe.",
+      "consigneOrale": "Glisse le bon signe entre trente-six et soixante-trois.",
+      "texte": "36 ___ 63",
+      "etiquettes": [
+        "<",
+        ">",
+        "="
+      ],
+      "reponses": [
+        "<"
+      ],
+      "indice": "Quel est le plus petit des deux ? La pointe le montre.",
+      "explication": "36 a 3 dizaines, 63 en a 6 : 36 < 63.",
+      "verification": "3 dizaines < 6 dizaines, donc 36 < 63.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-N-017",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Glisse le bon signe.",
+      "consigneOrale": "Glisse le bon signe entre quatre-vingts et cinquante-huit.",
+      "texte": "80 ___ 58",
+      "etiquettes": [
+        "<",
+        ">",
+        "="
+      ],
+      "reponses": [
+        ">"
+      ],
+      "indice": "Quel est le plus petit des deux ? La pointe le montre.",
+      "explication": "80 a 8 dizaines, 58 en a 5 : 80 > 58. La pointe montre 58.",
+      "verification": "8 dizaines > 5 dizaines, donc 80 > 58.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-N-018",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Glisse le bon signe.",
+      "consigneOrale": "Glisse le bon signe entre cinquante et cinquante.",
+      "texte": "50 ___ 50",
+      "etiquettes": [
+        "<",
+        ">",
+        "="
+      ],
+      "reponses": [
+        "="
+      ],
+      "indice": "Regarde bien : les deux nombres sont-ils différents ?",
+      "explication": "C'est le même nombre des deux côtés : 50 = 50.",
+      "verification": "50 et 50 sont égaux : 50 = 50.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-N-019",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Mets la dizaine juste avant 47 et la dizaine juste après.",
+      "consigneOrale": "Mets la dizaine juste avant quarante-sept et la dizaine juste après.",
+      "texte": "___ < 47 < ___",
+      "etiquettes": [
+        "40",
+        "50",
+        "30",
+        "70"
+      ],
+      "reponses": [
+        "40",
+        "50"
+      ],
+      "indice": "47, c'est 4 dizaines et 7 unités.",
+      "explication": "Avant 47 il y a la dizaine 40, après lui la dizaine 50 : 40 < 47 < 50.",
+      "verification": "40 < 47 < 50 ; 40 et 50 se suivent (de dix en dix).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-N-020",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Quel nombre va au milieu ?",
+      "consigneOrale": "Quel nombre est entre quarante-cinq et quarante-sept ?",
+      "texte": "45 < ___ < 47",
+      "etiquettes": [
+        "46",
+        "44",
+        "48"
+      ],
+      "reponses": [
+        "46"
+      ],
+      "indice": "Compte : quarante-cinq, … , quarante-sept.",
+      "explication": "Juste après 45 vient 46, puis 47 : 45 < 46 < 47.",
+      "verification": "45 + 1 = 46 ; 46 + 1 = 47 ; 44 < 45 et 48 > 47 ne vont pas.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Touche le nombre le plus grand.",
+      "consigneOrale": "Touche le nombre le plus grand.",
+      "enonce": "Quel est le plus grand ?",
+      "choix": [
+        "68",
+        "86",
+        "67"
+      ],
+      "reponse": "86",
+      "indice": "68 et 86 ont les mêmes chiffres, mais pas à la même place : regarde les dizaines.",
+      "explication": "86 a 8 dizaines ; 68 et 67 n'en ont que 6.",
+      "verification": "Dizaines : 8 > 6, donc 86 > 68 > 67.",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Touche le nombre le plus petit.",
+      "consigneOrale": "Touche le nombre le plus petit.",
+      "enonce": "Quel est le plus petit ?",
+      "choix": [
+        "91",
+        "19",
+        "90"
+      ],
+      "reponse": "19",
+      "indice": "Ne regarde pas les unités en premier.",
+      "explication": "19 a 1 dizaine ; 91 et 90 en ont 9.",
+      "verification": "Dizaines : 1 < 9, donc 19 < 90 < 91.",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Choisis le bon signe.",
+      "consigneOrale": "Choisis le bon signe entre quarante-neuf et cinquante-trois.",
+      "enonce": "49 … 53",
+      "choix": [
+        "<",
+        ">",
+        "="
+      ],
+      "reponse": "<",
+      "indice": "Attention : 9 est plus grand que 3, mais ce sont les unités.",
+      "explication": "49 a 4 dizaines, 53 en a 5. Donc 49 < 53, même si 9 est plus grand que 3.",
+      "verification": "4 dizaines < 5 dizaines, donc 49 < 53.",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Quel nombre est entre 78 et 81 ?",
+      "consigneOrale": "Quel nombre est entre soixante-dix-huit et quatre-vingt-un ?",
+      "enonce": "78 < … < 81",
+      "choix": [
+        "79",
+        "87",
+        "77"
+      ],
+      "reponse": "79",
+      "indice": "Compte à partir de soixante-dix-huit.",
+      "explication": "Après 78 viennent 79 puis 80, puis 81. 79 est bien entre les deux.",
+      "verification": "78 < 79 < 81 ; 87 > 81 ; 77 < 78.",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Quelle écriture est juste ?",
+      "consigneOrale": "Quelle écriture est juste ?",
+      "enonce": "Une seule est juste.",
+      "choix": [
+        "53 > 49",
+        "53 < 49",
+        "49 > 53"
+      ],
+      "reponse": "53 > 49",
+      "indice": "La pointe du signe montre toujours le plus petit nombre.",
+      "explication": "53 est le plus grand : on écrit 53 > 49, la pointe montre 49.",
+      "verification": "53 > 49 (5 dizaines > 4) ; les deux autres écritures disent le contraire.",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-B-006",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Quarante-neuf est plus grand que cinquante-trois, parce que neuf est plus grand que trois. Vrai ou faux ?",
+      "enonce": "49 > 53, car 9 est plus grand que 3.",
+      "reponse": false,
+      "indice": "Quel chiffre faut-il regarder en premier ?",
+      "explication": "Faux : on regarde d'abord les dizaines. 4 dizaines, c'est moins que 5 dizaines : 49 < 53.",
+      "verification": "49 < 53, donc « 49 > 53 » est faux.",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-B-007",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Soixante-quinze est plus petit que cinquante-sept. C'est bien écrit ? Vrai ou faux ?",
+      "enonce": "75 < 57",
+      "reponse": false,
+      "indice": "La pointe montre le plus petit. Est-ce bien 75 ?",
+      "explication": "Faux : 75 est plus grand que 57. Il faut écrire 75 > 57.",
+      "verification": "7 dizaines > 5 dizaines, donc 75 > 57 : « 75 < 57 » est faux.",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-B-008",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Quatre-vingt-dix-neuf est plus petit que cent. C'est bien écrit ? Vrai ou faux ?",
+      "enonce": "99 < 100",
+      "reponse": true,
+      "indice": "Que vient-il juste après 99 ?",
+      "explication": "Vrai : après 99 vient 100. 99 est plus petit que 100.",
+      "verification": "99 + 1 = 100, donc 99 < 100.",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-B-009",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Soixante-quatre est plus grand que soixante et un. C'est bien écrit ? Vrai ou faux ?",
+      "enonce": "64 > 61",
+      "reponse": true,
+      "indice": "Mêmes dizaines : regarde les unités.",
+      "explication": "Vrai : 6 dizaines tous les deux, mais 4 unités, c'est plus que 1.",
+      "verification": "Dizaines égales (6), unités 4 > 1, donc 64 > 61.",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-B-010",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Range du plus petit au plus grand.",
+      "consigneOrale": "Range les nombres du plus petit au plus grand.",
+      "ordre": [
+        "17",
+        "21",
+        "27",
+        "71",
+        "72"
+      ],
+      "indice": "Dizaines d'abord ; si elles sont pareilles, regarde les unités.",
+      "explication": "17 (1 dizaine), puis 21 et 27 (2 dizaines), puis 71 et 72 (7 dizaines).",
+      "verification": "17 < 21 < 27 < 71 < 72.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-B-011",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Range du plus grand au plus petit.",
+      "consigneOrale": "Range les nombres du plus grand au plus petit.",
+      "ordre": [
+        "98",
+        "89",
+        "88",
+        "80",
+        "8"
+      ],
+      "indice": "Les nombres se ressemblent : compte les dizaines puis les unités.",
+      "explication": "98 a 9 dizaines. Puis 89, 88, 80 ont 8 dizaines. 8 n'a pas de dizaine.",
+      "verification": "98 > 89 > 88 > 80 > 8.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-B-012",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Range du plus petit au plus grand.",
+      "consigneOrale": "Range les nombres du plus petit au plus grand.",
+      "ordre": [
+        "34",
+        "35",
+        "36",
+        "43",
+        "53"
+      ],
+      "indice": "Trois nombres ont 3 dizaines : range-les avec leurs unités.",
+      "explication": "34, 35, 36 ont 3 dizaines ; puis 43 (4 dizaines) et 53 (5 dizaines).",
+      "verification": "34 < 35 < 36 < 43 < 53.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-B-013",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Range du plus grand au plus petit.",
+      "consigneOrale": "Range les nombres du plus grand au plus petit.",
+      "ordre": [
+        "61",
+        "60",
+        "59",
+        "16",
+        "15"
+      ],
+      "indice": "Cherche d'abord les nombres qui ont le plus de dizaines.",
+      "explication": "61 et 60 ont 6 dizaines, 59 en a 5, 16 et 15 en ont 1.",
+      "verification": "61 > 60 > 59 > 16 > 15.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-B-014",
+      "intensite": "bouillant",
+      "type": "placer",
+      "attendu": "CP-MA-07",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Place 67 sur la droite.",
+      "consigneOrale": "Place le nombre soixante-sept sur la droite.",
+      "enonce": "Place 67.",
+      "droite": {
+        "min": 50,
+        "max": 90,
+        "pas": 1
+      },
+      "reponse": 67,
+      "tolerance": 0,
+      "indice": "Trouve le repère 65, puis avance de petits traits.",
+      "explication": "67, c'est 65 et encore 2 petits bonds, ou 70 moins 3 bonds.",
+      "verification": "Droite de 50 à 90, repères écrits de 5 en 5 ; 65 + 2 = 67 ; 70 − 3 = 67.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-B-015",
+      "intensite": "bouillant",
+      "type": "placer",
+      "attendu": "CP-MA-07",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Place 38 sur la droite.",
+      "consigneOrale": "Place le nombre trente-huit sur la droite.",
+      "enonce": "Place 38.",
+      "droite": {
+        "min": 20,
+        "max": 60,
+        "pas": 1
+      },
+      "reponse": 38,
+      "tolerance": 0,
+      "indice": "Trouve le repère 35, puis compte les petits traits.",
+      "explication": "38, c'est 35 et encore 3 bonds, ou 40 moins 2 bonds.",
+      "verification": "35 + 3 = 38 ; 40 − 2 = 38.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-B-016",
+      "intensite": "bouillant",
+      "type": "placer",
+      "attendu": "CP-MA-07",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Place 94 sur la droite.",
+      "consigneOrale": "Place le nombre quatre-vingt-quatorze sur la droite.",
+      "enonce": "Place 94.",
+      "droite": {
+        "min": 60,
+        "max": 100,
+        "pas": 1
+      },
+      "reponse": 94,
+      "tolerance": 0,
+      "indice": "Quatre-vingt-quatorze, c'est quatre-vingt-dix et encore quatre.",
+      "explication": "94, c'est 90 et encore 4 petits bonds, juste avant 95.",
+      "verification": "Droite de 60 à 100, repères écrits de 5 en 5 ; 90 + 4 = 94 ; 95 − 1 = 94.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-B-017",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Glisse le bon signe.",
+      "consigneOrale": "Glisse le bon signe entre soixante-huit et quatre-vingt-six.",
+      "texte": "68 ___ 86",
+      "etiquettes": [
+        "<",
+        ">",
+        "="
+      ],
+      "reponses": [
+        "<"
+      ],
+      "indice": "Mêmes chiffres : lequel a le plus de dizaines ?",
+      "explication": "68 a 6 dizaines, 86 en a 8 : 68 < 86.",
+      "verification": "6 dizaines < 8 dizaines, donc 68 < 86.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-B-018",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Glisse les bons signes.",
+      "consigneOrale": "Glisse le bon signe entre cinquante-sept et soixante-quinze, puis entre soixante-quinze et cinquante-sept.",
+      "texte": "57 ___ 75\n75 ___ 57",
+      "etiquettes": [
+        "<",
+        ">",
+        "="
+      ],
+      "reponses": [
+        "<",
+        ">"
+      ],
+      "indice": "Le plus petit nombre est le même dans les deux lignes.",
+      "explication": "57 est plus petit que 75. Donc 57 < 75 et 75 > 57 : la pointe montre toujours 57.",
+      "verification": "5 dizaines < 7 dizaines : 57 < 75 et 75 > 57.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-B-019",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Mets le nombre juste avant et juste après 63.",
+      "consigneOrale": "Mets le nombre juste avant soixante-trois et le nombre juste après.",
+      "texte": "___ < 63 < ___",
+      "etiquettes": [
+        "62",
+        "64",
+        "53",
+        "73"
+      ],
+      "reponses": [
+        "62",
+        "64"
+      ],
+      "indice": "Juste avant ou juste après, c'est un seul bond de un.",
+      "explication": "63 − 1 = 62 et 63 + 1 = 64 : 62 < 63 < 64.",
+      "verification": "62 + 1 = 63 ; 63 + 1 = 64 ; 53 et 73 sont à dix de 63.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-B-020",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (comparer, encadrer, intercaler, ordonner ; demi-droite graduée de un en un)",
+      "consigne": "Quel nombre va au milieu ?",
+      "consigneOrale": "Quel nombre est entre quatre-vingt-neuf et quatre-vingt-onze ?",
+      "texte": "89 < ___ < 91",
+      "etiquettes": [
+        "90",
+        "98",
+        "80"
+      ],
+      "reponses": [
+        "90"
+      ],
+      "indice": "Compte : quatre-vingt-neuf, … , quatre-vingt-onze.",
+      "explication": "Après 89 vient 90, puis 91 : 89 < 90 < 91.",
+      "verification": "89 + 1 = 90 ; 90 + 1 = 91 ; 98 > 91 et 80 < 89 ne vont pas.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres jusqu'à mille ; demi-droite graduée de 10 en 10 et de 100 en 100 ; supérieur à, inférieur à, compris entre)",
+      "notionSuperieure": "CE1",
+      "consigne": "Touche le nombre le plus grand.",
+      "consigneOrale": "Touche le nombre le plus grand.",
+      "enonce": "Quel est le plus grand ?",
+      "choix": [
+        "409",
+        "490",
+        "94"
+      ],
+      "reponse": "490",
+      "indice": "Compte d'abord les chiffres, puis regarde les centaines et les dizaines.",
+      "explication": "409 et 490 ont 4 centaines. 490 a 9 dizaines, 409 n'en a aucune. 94 n'a pas de centaine.",
+      "verification": "490 > 409 (9 dizaines > 0) et 409 > 94 (3 chiffres contre 2).",
+      "chronoSecondes": 6,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres jusqu'à mille ; demi-droite graduée de 10 en 10 et de 100 en 100 ; supérieur à, inférieur à, compris entre)",
+      "notionSuperieure": "CE1",
+      "consigne": "Touche le nombre le plus petit.",
+      "consigneOrale": "Touche le nombre le plus petit.",
+      "enonce": "Quel est le plus petit ?",
+      "choix": [
+        "701",
+        "170",
+        "710"
+      ],
+      "reponse": "170",
+      "indice": "Regarde d'abord le chiffre des centaines.",
+      "explication": "170 a 1 centaine ; 701 et 710 en ont 7.",
+      "verification": "Centaines : 1 < 7, donc 170 < 701 < 710.",
+      "chronoSecondes": 6,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres jusqu'à mille ; demi-droite graduée de 10 en 10 et de 100 en 100 ; supérieur à, inférieur à, compris entre)",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis le bon signe.",
+      "consigneOrale": "Choisis le bon signe entre trois cent cinquante-six et trois cent soixante-cinq.",
+      "enonce": "356 … 365",
+      "choix": [
+        "<",
+        ">",
+        "="
+      ],
+      "reponse": "<",
+      "indice": "Mêmes centaines : regarde les dizaines.",
+      "explication": "3 centaines tous les deux ; 5 dizaines, c'est moins que 6 dizaines : 356 < 365.",
+      "verification": "Centaines égales (3), dizaines 5 < 6, donc 356 < 365.",
+      "chronoSecondes": 6,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres jusqu'à mille ; demi-droite graduée de 10 en 10 et de 100 en 100 ; supérieur à, inférieur à, compris entre)",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel nombre est compris entre 600 et 700 ?",
+      "consigneOrale": "Quel nombre est compris entre six cents et sept cents ?",
+      "enonce": "600 < … < 700",
+      "choix": [
+        "650",
+        "560",
+        "706"
+      ],
+      "reponse": "650",
+      "indice": "Il doit avoir 6 centaines.",
+      "explication": "650 a 6 centaines : il est après 600 et avant 700.",
+      "verification": "600 < 650 < 700 ; 560 < 600 ; 706 > 700.",
+      "chronoSecondes": 6,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres jusqu'à mille ; demi-droite graduée de 10 en 10 et de 100 en 100 ; supérieur à, inférieur à, compris entre)",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel nombre est supérieur à 500 ?",
+      "consigneOrale": "Quel nombre est supérieur à cinq cents ? Supérieur veut dire plus grand.",
+      "enonce": "… > 500",
+      "choix": [
+        "499",
+        "509",
+        "59"
+      ],
+      "reponse": "509",
+      "indice": "« Supérieur à » veut dire « plus grand que ».",
+      "explication": "509 a 5 centaines et encore 9 : il est plus grand que 500.",
+      "verification": "509 > 500 ; 499 < 500 ; 59 < 500.",
+      "chronoSecondes": 6,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-F-006",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres jusqu'à mille ; demi-droite graduée de 10 en 10 et de 100 en 100 ; supérieur à, inférieur à, compris entre)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Neuf cent quatre-vingt-dix-neuf est plus petit que mille. C'est bien écrit ? Vrai ou faux ?",
+      "enonce": "999 < 1 000",
+      "reponse": true,
+      "indice": "Que vient-il juste après 999 ?",
+      "explication": "Vrai : après 999 vient 1 000. 999 est plus petit.",
+      "verification": "999 + 1 = 1 000, donc 999 < 1 000.",
+      "chronoSecondes": 6,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-F-007",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres jusqu'à mille ; demi-droite graduée de 10 en 10 et de 100 en 100 ; supérieur à, inférieur à, compris entre)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Trois cent deux est plus grand que trois cent vingt. C'est bien écrit ? Vrai ou faux ?",
+      "enonce": "302 > 320",
+      "reponse": false,
+      "indice": "Mêmes centaines : compare les dizaines.",
+      "explication": "Faux : 302 a 0 dizaine, 320 en a 2. Donc 302 < 320.",
+      "verification": "Centaines égales (3), dizaines 0 < 2, donc 302 < 320 : « 302 > 320 » est faux.",
+      "chronoSecondes": 6,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-F-008",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres jusqu'à mille ; demi-droite graduée de 10 en 10 et de 100 en 100 ; supérieur à, inférieur à, compris entre)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Huit cent quarante-cinq est inférieur à huit cent cinquante-quatre. Inférieur veut dire plus petit. Vrai ou faux ?",
+      "enonce": "845 est inférieur à 854.",
+      "reponse": true,
+      "indice": "« Inférieur à » veut dire « plus petit que ».",
+      "explication": "Vrai : 8 centaines tous les deux, mais 4 dizaines, c'est moins que 5 dizaines.",
+      "verification": "Centaines égales (8), dizaines 4 < 5, donc 845 < 854.",
+      "chronoSecondes": 6,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres jusqu'à mille ; demi-droite graduée de 10 en 10 et de 100 en 100 ; supérieur à, inférieur à, compris entre)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Six cents est plus petit que cinq cent quatre-vingt-dix-neuf. C'est bien écrit ? Vrai ou faux ?",
+      "enonce": "600 < 599",
+      "reponse": false,
+      "indice": "Combien de centaines dans chaque nombre ?",
+      "explication": "Faux : 600 a 6 centaines, 599 n'en a que 5. Il faut écrire 600 > 599.",
+      "verification": "599 + 1 = 600, donc 600 > 599 : « 600 < 599 » est faux.",
+      "chronoSecondes": 6,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-F-010",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres jusqu'à mille ; demi-droite graduée de 10 en 10 et de 100 en 100 ; supérieur à, inférieur à, compris entre)",
+      "notionSuperieure": "CE1",
+      "consigne": "Range du plus petit au plus grand.",
+      "consigneOrale": "Range les nombres du plus petit au plus grand.",
+      "ordre": [
+        "109",
+        "190",
+        "901",
+        "910",
+        "919"
+      ],
+      "indice": "Centaines d'abord, puis dizaines, puis unités.",
+      "explication": "109 et 190 ont 1 centaine (0 dizaine avant 9 dizaines) ; 901, 910, 919 ont 9 centaines.",
+      "verification": "109 < 190 < 901 < 910 < 919.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-F-011",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres jusqu'à mille ; demi-droite graduée de 10 en 10 et de 100 en 100 ; supérieur à, inférieur à, compris entre)",
+      "notionSuperieure": "CE1",
+      "consigne": "Range du plus grand au plus petit.",
+      "consigneOrale": "Range les nombres du plus grand au plus petit.",
+      "ordre": [
+        "765",
+        "756",
+        "675",
+        "657",
+        "567"
+      ],
+      "indice": "Les mêmes chiffres partout : regarde les centaines, puis les dizaines.",
+      "explication": "765 et 756 ont 7 centaines (6 dizaines avant 5) ; 675 et 657 en ont 6 ; 567 en a 5.",
+      "verification": "765 > 756 > 675 > 657 > 567.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-F-012",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres jusqu'à mille ; demi-droite graduée de 10 en 10 et de 100 en 100 ; supérieur à, inférieur à, compris entre)",
+      "notionSuperieure": "CE1",
+      "consigne": "Range du plus petit au plus grand.",
+      "consigneOrale": "Range les nombres du plus petit au plus grand.",
+      "ordre": [
+        "98",
+        "340",
+        "403",
+        "430",
+        "1 000"
+      ],
+      "indice": "Un nombre à deux chiffres est plus petit qu'un nombre à trois chiffres.",
+      "explication": "98 n'a pas de centaine ; 340 en a 3 ; 403 et 430 en ont 4 ; 1 000 est le plus grand.",
+      "verification": "98 < 340 < 403 < 430 < 1 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-F-013",
+      "intensite": "feu",
+      "type": "placer",
+      "attendu": "CP-MA-07",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres jusqu'à mille ; demi-droite graduée de 10 en 10 et de 100 en 100 ; supérieur à, inférieur à, compris entre)",
+      "notionSuperieure": "CE1",
+      "consigne": "Place 370 sur la droite.",
+      "consigneOrale": "Place le nombre trois cent soixante-dix sur la droite. Elle avance de dix en dix.",
+      "enonce": "Place 370.",
+      "droite": {
+        "min": 300,
+        "max": 400,
+        "pas": 10
+      },
+      "reponse": 370,
+      "tolerance": 0,
+      "indice": "Chaque petit bond vaut dix.",
+      "explication": "370, c'est 300 et encore 7 bonds de dix.",
+      "verification": "300 + 7 × 10 = 370 ; 360 < 370 < 380.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-F-014",
+      "intensite": "feu",
+      "type": "placer",
+      "attendu": "CP-MA-07",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres jusqu'à mille ; demi-droite graduée de 10 en 10 et de 100 en 100 ; supérieur à, inférieur à, compris entre)",
+      "notionSuperieure": "CE1",
+      "consigne": "Place 430 sur la droite.",
+      "consigneOrale": "Place le nombre quatre cent trente sur la droite. Elle avance de dix en dix.",
+      "enonce": "Place 430.",
+      "droite": {
+        "min": 200,
+        "max": 600,
+        "pas": 10
+      },
+      "reponse": 430,
+      "tolerance": 0,
+      "indice": "Trouve 400, puis avance de bonds de dix.",
+      "explication": "430, c'est 400 et encore 3 bonds de dix.",
+      "verification": "400 + 3 × 10 = 430 ; 400 < 430 < 450.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-F-015",
+      "intensite": "feu",
+      "type": "placer",
+      "attendu": "CP-MA-07",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres jusqu'à mille ; demi-droite graduée de 10 en 10 et de 100 en 100 ; supérieur à, inférieur à, compris entre)",
+      "notionSuperieure": "CE1",
+      "consigne": "Place 700 sur la droite.",
+      "consigneOrale": "Place le nombre sept cents sur la droite. Elle avance de cent en cent.",
+      "enonce": "Place 700.",
+      "droite": {
+        "min": 0,
+        "max": 1000,
+        "pas": 100
+      },
+      "reponse": 700,
+      "tolerance": 0,
+      "indice": "Chaque bond vaut cent.",
+      "explication": "700, c'est 7 bonds de cent depuis 0, entre 600 et 800.",
+      "verification": "7 × 100 = 700 ; 600 < 700 < 800.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-F-016",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres jusqu'à mille ; demi-droite graduée de 10 en 10 et de 100 en 100 ; supérieur à, inférieur à, compris entre)",
+      "notionSuperieure": "CE1",
+      "consigne": "Glisse le bon signe.",
+      "consigneOrale": "Glisse le bon signe entre quatre cent quatre-vingt-deux et quatre cent vingt-huit.",
+      "texte": "482 ___ 428",
+      "etiquettes": [
+        "<",
+        ">",
+        "="
+      ],
+      "reponses": [
+        ">"
+      ],
+      "indice": "Mêmes centaines : compare les dizaines.",
+      "explication": "4 centaines tous les deux ; 8 dizaines, c'est plus que 2 : 482 > 428.",
+      "verification": "Centaines égales (4), dizaines 8 > 2, donc 482 > 428.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-F-017",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres jusqu'à mille ; demi-droite graduée de 10 en 10 et de 100 en 100 ; supérieur à, inférieur à, compris entre)",
+      "notionSuperieure": "CE1",
+      "consigne": "Glisse le bon signe.",
+      "consigneOrale": "Glisse le bon signe entre sept cent sept et sept cent soixante-dix.",
+      "texte": "707 ___ 770",
+      "etiquettes": [
+        "<",
+        ">",
+        "="
+      ],
+      "reponses": [
+        "<"
+      ],
+      "indice": "Mêmes centaines : compare les dizaines.",
+      "explication": "707 a 0 dizaine, 770 en a 7 : 707 < 770.",
+      "verification": "Centaines égales (7), dizaines 0 < 7, donc 707 < 770.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-F-018",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres jusqu'à mille ; demi-droite graduée de 10 en 10 et de 100 en 100 ; supérieur à, inférieur à, compris entre)",
+      "notionSuperieure": "CE1",
+      "consigne": "Mets la centaine juste avant 347 et la centaine juste après.",
+      "consigneOrale": "Mets la centaine juste avant trois cent quarante-sept et la centaine juste après.",
+      "texte": "___ < 347 < ___",
+      "etiquettes": [
+        "300",
+        "400",
+        "30",
+        "40"
+      ],
+      "reponses": [
+        "300",
+        "400"
+      ],
+      "indice": "347, c'est 3 centaines et encore un peu.",
+      "explication": "347 a 3 centaines : il est après 300 et avant 400.",
+      "verification": "300 < 347 < 400 ; 300 et 400 se suivent (de cent en cent).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-COMP-F-019",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-MA-06",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres jusqu'à mille ; demi-droite graduée de 10 en 10 et de 100 en 100 ; supérieur à, inférieur à, compris entre)",
+      "notionSuperieure": "CE1",
+      "consigne": "Glisse le bon signe.",
+      "consigneOrale": "Glisse le bon signe entre deux cent cinquante et deux cents plus cinquante.",
+      "texte": "250 ___ 200 + 50",
+      "etiquettes": [
+        "<",
+        ">",
+        "="
+      ],
+      "reponses": [
+        "="
+      ],
+      "indice": "Calcule d'abord 200 + 50.",
+      "explication": "200 + 50 = 250. Des deux côtés, c'est 250 : on met =.",
+      "verification": "200 + 50 = 250, donc 250 = 200 + 50.",
+      "statut": "relu"
+    }
+  ]
+}

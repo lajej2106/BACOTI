@@ -1,0 +1,1163 @@
+{
+  "plateau": {
+    "id": "3e-svt-microbes-immunite",
+    "titre": "Microbes et immunité",
+    "niveau": "3e",
+    "matiere": "svt",
+    "attendus": [
+      "3E-SVT-22",
+      "3E-SVT-23",
+      "3E-SVT-24"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-SVT-IMMU-N-001",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-24",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Range chaque maladie selon le microbe qui la cause.",
+      "indice": "La tuberculose est due au « bacille » de Koch : un bacille est une bactérie.",
+      "explication": "Grippe, varicelle et rougeole sont dues à des virus ; tuberculose, tétanos et choléra à des bactéries.",
+      "verification": "Agents connus : virus de la grippe (Influenza), de la varicelle, de la rougeole ; bactéries Mycobacterium tuberculosis, Clostridium tetani, Vibrio cholerae.",
+      "statut": "relu",
+      "bacs": [
+        "Bactérie",
+        "Virus"
+      ],
+      "cartes": [
+        {
+          "texte": "Grippe",
+          "bac": "Virus"
+        },
+        {
+          "texte": "Tuberculose",
+          "bac": "Bactérie"
+        },
+        {
+          "texte": "Varicelle",
+          "bac": "Virus"
+        },
+        {
+          "texte": "Tétanos",
+          "bac": "Bactérie"
+        },
+        {
+          "texte": "Rougeole",
+          "bac": "Virus"
+        },
+        {
+          "texte": "Choléra",
+          "bac": "Bactérie"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-IMMU-N-002",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-22",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Bactérie ou virus ? Range chaque caractéristique.",
+      "indice": "Une seule des deux est une vraie cellule vivante.",
+      "explication": "La bactérie est une cellule qui se multiplie seule ; le virus, bien plus petit, doit entrer dans une cellule pour se multiplier.",
+      "verification": "Bactérie : cellule de 1 à quelques µm, division ; virus : environ 0,1 µm, multiplication seulement dans une cellule hôte, visible au microscope électronique.",
+      "statut": "relu",
+      "bacs": [
+        "Bactérie",
+        "Virus"
+      ],
+      "cartes": [
+        {
+          "texte": "C’est une cellule",
+          "bac": "Bactérie"
+        },
+        {
+          "texte": "Se multiplie seule en se divisant",
+          "bac": "Bactérie"
+        },
+        {
+          "texte": "Doit entrer dans une cellule pour se multiplier",
+          "bac": "Virus"
+        },
+        {
+          "texte": "Visible au microscope optique",
+          "bac": "Bactérie"
+        },
+        {
+          "texte": "Visible seulement au microscope électronique",
+          "bac": "Virus"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-IMMU-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-24",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Les antibiotiques agissent sur…",
+      "indice": "Le mot « antibiotique » ne parle pas des virus.",
+      "explication": "Les antibiotiques tuent les bactéries ou bloquent leur multiplication ; ils sont sans effet sur les virus.",
+      "verification": "Programme C4 p. 114 : action des antibiotiques ; fiche 3e SVT, erreur classique « antibiotique contre un virus ».",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "les bactéries",
+        "les virus",
+        "tous les microbes"
+      ],
+      "reponse": "les bactéries"
+    },
+    {
+      "id": "3E-SVT-IMMU-N-004",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-24",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pour soigner la grippe, il faut prendre des antibiotiques.",
+      "indice": "La grippe est due à un virus.",
+      "explication": "Faux : la grippe est due à un virus, et les antibiotiques n’agissent pas sur les virus.",
+      "verification": "Grippe : virus Influenza ; antibiotiques actifs sur les bactéries seulement (C4 p. 114).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-IMMU-N-005",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-22",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La plupart des bactéries de notre corps sont inoffensives ou utiles.",
+      "indice": "Pense aux bactéries de ton intestin.",
+      "explication": "Vrai : la plupart forment notre microbiote, par exemple dans l’intestin, et nous aident à digérer.",
+      "verification": "Fiche 3e SVT, erreur classique « toutes les bactéries sont dangereuses » ; C4 p. 113 (monde microbien hébergé par l’organisme).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-IMMU-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-24",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À quoi sert un vaccin ?",
+      "indice": "On se fait vacciner quand on est en bonne santé.",
+      "explication": "Le vaccin prévient la maladie : il prépare l’organisme avant la rencontre avec le microbe.",
+      "verification": "Fiche 3e SVT, erreur classique « le vaccin soigne » : le vaccin prévient (mémoire immunitaire).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "À éviter une maladie avant de rencontrer le microbe",
+        "À soigner une maladie déjà déclarée",
+        "À tuer les microbes dans le sang"
+      ],
+      "reponse": "À éviter une maladie avant de rencontrer le microbe"
+    },
+    {
+      "id": "3E-SVT-IMMU-N-007",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-SVT-23",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Remets les étapes d’une infection dans l’ordre.",
+      "indice": "Le microbe doit d’abord entrer dans le corps.",
+      "explication": "Le microbe entre par une plaie, se multiplie, puis les phagocytes arrivent et le détruisent.",
+      "verification": "Contamination, infection, puis réaction rapide (phagocytose) : C4 p. 114, réactions immunitaires.",
+      "statut": "relu",
+      "ordre": [
+        "Une épine fait une plaie dans la peau",
+        "Des bactéries entrent par la plaie",
+        "Les bactéries se multiplient",
+        "Les phagocytes arrivent sur place",
+        "Les phagocytes englobent et digèrent les bactéries"
+      ]
+    },
+    {
+      "id": "3E-SVT-IMMU-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-23",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelles cellules englobent et digèrent les microbes ?",
+      "indice": "« Phago » veut dire « manger ».",
+      "explication": "Les phagocytes, des globules blancs, englobent puis digèrent les microbes : c’est la phagocytose.",
+      "verification": "Phagocytose par les phagocytes (globules blancs) : réaction immunitaire rapide, C4 p. 114.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "Les phagocytes",
+        "Les globules rouges",
+        "Les plaquettes",
+        "Les neurones"
+      ],
+      "reponse": "Les phagocytes"
+    },
+    {
+      "id": "3E-SVT-IMMU-N-009",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-23",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La peau intacte empêche la plupart des microbes d’entrer dans le corps.",
+      "indice": "Pourquoi désinfecte-t-on une plaie ?",
+      "explication": "Vrai : la peau et les muqueuses sont des barrières naturelles ; une plaie ouvre un passage.",
+      "verification": "Barrières naturelles (peau, muqueuses) : première protection de l’organisme, C4 p. 114.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-IMMU-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-23",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Les anticorps sont fabriqués par…",
+      "indice": "Ce sont des globules blancs désignés par une lettre.",
+      "explication": "Les lymphocytes B fabriquent les anticorps, qui se fixent sur un microbe précis.",
+      "verification": "Lymphocytes B producteurs d’anticorps : réaction immunitaire spécifique, C4 p. 114.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "les lymphocytes B",
+        "les phagocytes",
+        "les globules rouges",
+        "les bactéries"
+      ],
+      "reponse": "les lymphocytes B"
+    },
+    {
+      "id": "3E-SVT-IMMU-N-011",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-24",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Antiseptique ou antibiotique ? Range chaque phrase.",
+      "indice": "L’un se met sur la peau, l’autre se prend comme médicament.",
+      "explication": "L’antiseptique tue les microbes sur la peau ou une plaie ; l’antibiotique est un médicament qui agit dans le corps contre les bactéries.",
+      "verification": "C4 p. 114 : « action des antiseptiques et des antibiotiques » ; antiseptique = usage externe, antibiotique = médicament contre les bactéries.",
+      "statut": "relu",
+      "bacs": [
+        "Antiseptique",
+        "Antibiotique"
+      ],
+      "cartes": [
+        {
+          "texte": "Se met sur une plaie pour la désinfecter",
+          "bac": "Antiseptique"
+        },
+        {
+          "texte": "Agit à la surface de la peau",
+          "bac": "Antiseptique"
+        },
+        {
+          "texte": "Se prend comme médicament, sur ordonnance",
+          "bac": "Antibiotique"
+        },
+        {
+          "texte": "Agit dans le corps contre les bactéries",
+          "bac": "Antibiotique"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-IMMU-N-012",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-22",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un virus est une cellule.",
+      "indice": "Un virus peut-il se multiplier tout seul ?",
+      "explication": "Faux : un virus n’est pas une cellule ; il doit entrer dans une cellule pour être multiplié.",
+      "verification": "Le virus n’a pas d’organisation cellulaire et se multiplie seulement dans une cellule hôte.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-IMMU-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-23",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Après une piqûre d’épine, la peau devient rouge, chaude, gonflée et douloureuse. C’est…",
+      "indice": "Ces quatre signes montrent que l’organisme réagit sur place.",
+      "explication": "C’est la réaction inflammatoire : les phagocytes arrivent en nombre sur le lieu de l’infection.",
+      "verification": "Signes de la réaction inflammatoire : rougeur, chaleur, gonflement, douleur ; réaction rapide, C4 p. 114.",
+      "statut": "relu",
+      "choix": [
+        "une réaction inflammatoire",
+        "une allergie au bois",
+        "une production d’anticorps",
+        "une vaccination"
+      ],
+      "reponse": "une réaction inflammatoire"
+    },
+    {
+      "id": "3E-SVT-IMMU-N-014",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-24",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Ce geste prévient-il une maladie ou soigne-t-il une maladie ?",
+      "indice": "Prévenir, c’est agir avant d’être malade.",
+      "explication": "Hygiène, vaccination et désinfection préviennent ; l’antibiotique soigne une infection bactérienne déjà là.",
+      "verification": "C4 p. 114 : politiques de prévention (hygiène, vaccination, antiseptiques) ; antibiotique = traitement.",
+      "statut": "relu",
+      "bacs": [
+        "Prévenir",
+        "Soigner"
+      ],
+      "cartes": [
+        {
+          "texte": "Se laver les mains",
+          "bac": "Prévenir"
+        },
+        {
+          "texte": "Se faire vacciner",
+          "bac": "Prévenir"
+        },
+        {
+          "texte": "Désinfecter une plaie pour éviter qu’elle s’infecte",
+          "bac": "Prévenir"
+        },
+        {
+          "texte": "Prendre un antibiotique contre une angine due à une bactérie",
+          "bac": "Soigner"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-IMMU-N-015",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-23",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un anticorps contre la varicelle protège aussi contre la grippe.",
+      "indice": "Un anticorps reconnaît-il tous les microbes ?",
+      "explication": "Faux : un anticorps est spécifique, il ne reconnaît qu’un seul microbe.",
+      "verification": "Fiche 3e SVT, erreur classique : un anticorps est spécifique d’un antigène.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-IMMU-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-22",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le microbiote intestinal, c’est…",
+      "indice": "« Micro » comme dans microbe.",
+      "explication": "C’est l’ensemble des micro-organismes, surtout des bactéries, qui vivent dans notre intestin.",
+      "verification": "Microbiote intestinal : notion clé du brevet (sujet de référence n° 3, IG p. 9) ; C4 p. 113.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "les micro-organismes qui vivent dans l’intestin",
+        "une maladie de l’intestin",
+        "un médicament pour digérer"
+      ],
+      "reponse": "les micro-organismes qui vivent dans l’intestin"
+    },
+    {
+      "id": "3E-SVT-IMMU-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-22",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "On trouve des bactéries presque partout : dans le sol, l’eau, l’air, sur la peau.",
+      "indice": "Le programme parle d’« ubiquité » du monde bactérien.",
+      "explication": "Vrai : les bactéries sont présentes dans presque tous les milieux, y compris notre corps.",
+      "verification": "C4 p. 113 : « ubiquité, diversité et évolution du monde bactérien ».",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-IMMU-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-24",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une personne vaccinée contre la rougeole rencontre le virus. Le plus souvent…",
+      "indice": "Le vaccin a laissé une mémoire dans l’organisme.",
+      "explication": "Son organisme reconnaît vite le virus et l’élimine avant qu’elle tombe malade.",
+      "verification": "Vaccination et mémoire immunitaire : réponse rapide au second contact, C4 p. 114.",
+      "statut": "relu",
+      "choix": [
+        "elle ne tombe pas malade",
+        "elle tombe plus gravement malade",
+        "le vaccin détruit le virus à l’entrée du nez"
+      ],
+      "reponse": "elle ne tombe pas malade"
+    },
+    {
+      "id": "3E-SVT-IMMU-B-001",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-SVT-24",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Un antibiotique est-il utile contre cette maladie ?",
+      "indice": "Cherche d’abord si le microbe est une bactérie ou un virus.",
+      "explication": "Utile contre les maladies dues à des bactéries (angine à streptocoque, tuberculose, plaie infectée) ; inutile contre les virus (grippe, rhume, covid-19).",
+      "verification": "Streptocoque, Mycobacterium tuberculosis = bactéries (tuberculose déjà triée « bactérie » en N-001) ; grippe, rhume, covid-19 = virus ; antibiotiques sans effet sur les virus. Coqueluche retirée à la relecture : un élève de 3e ne peut pas savoir qu’elle est bactérienne.",
+      "statut": "relu",
+      "bacs": [
+        "Antibiotique utile",
+        "Antibiotique inutile"
+      ],
+      "cartes": [
+        {
+          "texte": "Angine due à une bactérie (streptocoque)",
+          "bac": "Antibiotique utile"
+        },
+        {
+          "texte": "Tuberculose",
+          "bac": "Antibiotique utile"
+        },
+        {
+          "texte": "Plaie infectée par une bactérie",
+          "bac": "Antibiotique utile"
+        },
+        {
+          "texte": "Grippe",
+          "bac": "Antibiotique inutile"
+        },
+        {
+          "texte": "Rhume",
+          "bac": "Antibiotique inutile"
+        },
+        {
+          "texte": "Covid-19",
+          "bac": "Antibiotique inutile"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-IMMU-B-002",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-SVT-23",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Remets dans l’ordre la réaction immunitaire contre une bactérie.",
+      "indice": "La réaction rapide vient avant celle des lymphocytes.",
+      "explication": [
+        "Les bactéries franchissent la peau et provoquent une réaction inflammatoire avec phagocytose.",
+        "Les lymphocytes B qui reconnaissent la bactérie se multiplient et produisent des anticorps.",
+        "Les anticorps se fixent sur les bactéries, que les phagocytes éliminent ; des lymphocytes mémoire restent."
+      ],
+      "verification": "Explication globale de la réaction immunitaire : barrières, phagocytose, lymphocytes, anticorps, mémoire (C4 p. 114 ; fiche, Bouillant 3E-SVT-23).",
+      "statut": "relu",
+      "ordre": [
+        "Des bactéries franchissent la peau",
+        "Réaction inflammatoire et phagocytose",
+        "Les lymphocytes B qui reconnaissent la bactérie se multiplient",
+        "Ils produisent des anticorps",
+        "Les anticorps se fixent sur les bactéries",
+        "Les phagocytes éliminent les bactéries neutralisées",
+        "Des lymphocytes mémoire restent dans l’organisme"
+      ]
+    },
+    {
+      "id": "3E-SVT-IMMU-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-23",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le rôle des lymphocytes T est de…",
+      "indice": "Les lymphocytes B ont déjà le rôle des anticorps.",
+      "explication": "Les lymphocytes T détruisent les cellules du corps infectées par un virus.",
+      "verification": "Lymphocytes T : destruction des cellules infectées (réaction spécifique, C4 p. 114, « réactions immunitaires ») ; terme employé dans les cours et fiches de révision du brevet de 3e (ex. L’Étudiant, fiche « Le système immunitaire »).",
+      "statut": "relu",
+      "choix": [
+        "détruire les cellules infectées par un virus",
+        "produire des anticorps",
+        "englober tous les microbes sans les reconnaître",
+        "transporter le dioxygène"
+      ],
+      "reponse": "détruire les cellules infectées par un virus"
+    },
+    {
+      "id": "3E-SVT-IMMU-B-004",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-SVT-23",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Range chaque défense selon sa rapidité.",
+      "indice": "Les lymphocytes ne réagissent qu’à un microbe précis.",
+      "explication": "Inflammation et phagocytose sont immédiates et visent tout microbe ; anticorps et lymphocytes T visent un microbe précis et demandent plusieurs jours au premier contact.",
+      "verification": "Réaction rapide non spécifique (phagocytose) et réaction plus lente spécifique (lymphocytes, anticorps), C4 p. 114.",
+      "statut": "relu",
+      "bacs": [
+        "Immédiate, contre tout microbe",
+        "Plus lente, contre un microbe précis"
+      ],
+      "cartes": [
+        {
+          "texte": "Phagocytose",
+          "bac": "Immédiate, contre tout microbe"
+        },
+        {
+          "texte": "Réaction inflammatoire",
+          "bac": "Immédiate, contre tout microbe"
+        },
+        {
+          "texte": "Production d’anticorps",
+          "bac": "Plus lente, contre un microbe précis"
+        },
+        {
+          "texte": "Destruction des cellules infectées par les lymphocytes T",
+          "bac": "Plus lente, contre un microbe précis"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-IMMU-B-005",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-22",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Prendre un antibiotique contre un rhume peut favoriser des bactéries résistantes.",
+      "indice": "L’antibiotique agit quand même sur les bactéries de ton corps.",
+      "explication": "Vrai : inutile contre le virus du rhume, il tue les bactéries sensibles du corps et laisse se multiplier les résistantes.",
+      "verification": "C4 p. 113 : évolution du monde bactérien, « dont la résistance aux antibiotiques » ; sélection des bactéries résistantes.",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-IMMU-B-006",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-SVT-22",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Remets dans l’ordre l’apparition d’une résistance aux antibiotiques.",
+      "indice": "Les bactéries résistantes existent déjà avant le traitement.",
+      "explication": "L’antibiotique ne crée pas la résistance : il trie les bactéries, et seules les résistantes survivent et se multiplient.",
+      "verification": "Résistance par mutation au hasard puis sélection par l’antibiotique (C4 p. 113, évolution du monde bactérien ; sélection naturelle 3E-SVT-16).",
+      "statut": "relu",
+      "ordre": [
+        "Par hasard, quelques bactéries d’une population sont résistantes",
+        "On utilise un antibiotique",
+        "Les bactéries sensibles sont tuées",
+        "Les bactéries résistantes survivent et se multiplient",
+        "La population est surtout faite de bactéries résistantes"
+      ]
+    },
+    {
+      "id": "3E-SVT-IMMU-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-23",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Au deuxième contact avec le même microbe, la production d’anticorps est…",
+      "indice": "Les lymphocytes mémoire sont déjà prêts.",
+      "explication": "Grâce aux lymphocytes mémoire, la réponse est plus rapide et produit plus d’anticorps.",
+      "verification": "Mémoire immunitaire : réponse secondaire plus rapide et plus forte, base de la vaccination (C4 p. 114).",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "choix": [
+        "plus rapide et plus forte",
+        "plus lente et plus faible",
+        "identique au premier contact",
+        "nulle, le microbe est ignoré"
+      ],
+      "reponse": "plus rapide et plus forte"
+    },
+    {
+      "id": "3E-SVT-IMMU-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-24",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi certains vaccins demandent-ils des rappels ?",
+      "indice": "Pense à ce que le vaccin laisse dans l’organisme.",
+      "explication": "Le rappel entretient la mémoire immunitaire, qui diminue avec le temps pour certains vaccins.",
+      "verification": "Vaccination et mémoire immunitaire (C4 p. 114) ; rappels prévus au calendrier vaccinal (ex. tétanos).",
+      "statut": "relu",
+      "choix": [
+        "Pour entretenir la mémoire immunitaire",
+        "Pour soigner la maladie si elle est apparue",
+        "Parce que le premier vaccin rend malade",
+        "Pour tuer les bactéries résistantes"
+      ],
+      "reponse": "Pour entretenir la mémoire immunitaire"
+    },
+    {
+      "id": "3E-SVT-IMMU-B-009",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-24",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un vaccin contient des anticorps prêts à agir.",
+      "indice": "Qui fabrique les anticorps après un vaccin ?",
+      "explication": "Faux : le vaccin apporte un microbe rendu inoffensif ou un morceau de microbe ; c’est l’organisme qui fabrique ses anticorps et sa mémoire.",
+      "verification": "Principe de la vaccination : déclencher une réponse immunitaire et une mémoire sans la maladie (C4 p. 114).",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-IMMU-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-24",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que contient le plus souvent un vaccin ?",
+      "indice": "Il doit faire réagir l’organisme sans le rendre malade.",
+      "explication": "Un microbe tué ou affaibli, ou un morceau de microbe : l’organisme réagit et garde une mémoire.",
+      "verification": "Composition des vaccins : microbe tué, atténué, fragment ou toxine rendue inoffensive (C4 p. 114, vaccination).",
+      "statut": "relu",
+      "choix": [
+        "Un microbe tué, affaibli ou un morceau de microbe",
+        "Des anticorps",
+        "Un antibiotique",
+        "Des globules blancs"
+      ],
+      "reponse": "Un microbe tué, affaibli ou un morceau de microbe"
+    },
+    {
+      "id": "3E-SVT-IMMU-B-011",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-24",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un antiseptique s’avale pour soigner une infection à l’intérieur du corps.",
+      "indice": "Où met-on un antiseptique ?",
+      "explication": "Faux : un antiseptique s’applique sur la peau ou une plaie ; contre une infection bactérienne interne, c’est l’antibiotique.",
+      "verification": "C4 p. 114 : action des antiseptiques (usage externe) et des antibiotiques (médicament).",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-IMMU-B-012",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-SVT-22",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Bactérie ou virus ?",
+      "indice": "Compare les tailles : 1 µm = 0,001 mm.",
+      "explication": "VIH et virus de la covid-19 sont des virus d’environ 0,1 µm ; le bacille de Koch et les bactéries du microbiote sont des bactéries de l’ordre du µm.",
+      "verification": "VIH, SARS-CoV-2 = virus (~0,1 µm) ; bacille de Koch = bactérie ; bactéries : environ 1 à quelques µm.",
+      "statut": "relu",
+      "bacs": [
+        "Bactérie",
+        "Virus"
+      ],
+      "cartes": [
+        {
+          "texte": "VIH",
+          "bac": "Virus"
+        },
+        {
+          "texte": "Bacille de Koch",
+          "bac": "Bactérie"
+        },
+        {
+          "texte": "Responsable de la covid-19",
+          "bac": "Virus"
+        },
+        {
+          "texte": "Aide à la digestion dans l’intestin",
+          "bac": "Bactérie"
+        },
+        {
+          "texte": "Taille d’environ 0,1 µm",
+          "bac": "Virus"
+        },
+        {
+          "texte": "Taille d’environ 2 µm",
+          "bac": "Bactérie"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-IMMU-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-22",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Calcule.",
+      "enonce": "Dans cet exercice, on suppose qu’une bactérie se divise en deux toutes les 20 minutes. Combien de bactéries au bout d’une heure, en partant d’une seule ?",
+      "indice": "Compte le nombre de divisions en une heure, puis double à chaque fois.",
+      "explication": [
+        "En 60 minutes : 60 ÷ 20 = 3 divisions.",
+        "1 → 2 → 4 → 8 : il y a 8 bactéries."
+      ],
+      "verification": "60 ÷ 20 = 3 ; 2 × 2 × 2 = 8. Durée de 20 min : valeur courante en conditions idéales (ex. Escherichia coli), donnée par l’énoncé.",
+      "statut": "relu",
+      "choix": [
+        "8",
+        "3",
+        "6",
+        "60"
+      ],
+      "reponse": "8"
+    },
+    {
+      "id": "3E-SVT-IMMU-B-014",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-24",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Se faire vacciner protège aussi des personnes qui ne peuvent pas être vaccinées.",
+      "indice": "Un microbe qui ne trouve personne à infecter circule-t-il bien ?",
+      "explication": "Vrai : quand beaucoup de personnes sont vaccinées, le microbe circule moins et protège les plus fragiles.",
+      "verification": "Vaccination comme politique de prévention collective (C4 p. 114).",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-IMMU-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-23",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Quelle définition est juste ?",
+      "enonce": "Un antigène est…",
+      "indice": "L’anticorps se fixe sur lui.",
+      "explication": "Un antigène est une molécule, par exemple à la surface d’un microbe, reconnue comme étrangère et sur laquelle se fixe l’anticorps.",
+      "verification": "Antigène / anticorps : reconnaissance spécifique (C4 p. 114, réactions immunitaires ; fiche, erreur classique 3E-SVT-23).",
+      "statut": "relu",
+      "choix": [
+        "une molécule étrangère reconnue par un anticorps",
+        "une cellule qui fabrique des anticorps",
+        "un médicament contre les virus",
+        "un globule blanc qui mange les microbes"
+      ],
+      "reponse": "une molécule étrangère reconnue par un anticorps"
+    },
+    {
+      "id": "3E-SVT-IMMU-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-24",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le médecin ne prescrit pas d’antibiotique pour une angine due à un virus. Pourquoi ?",
+      "indice": "Une angine peut venir d’un virus ou d’une bactérie.",
+      "explication": "L’antibiotique serait sans effet sur le virus et favoriserait des bactéries résistantes.",
+      "verification": "Antibiotiques sans effet sur les virus ; usage inutile = sélection de résistances (C4 p. 113-114).",
+      "statut": "relu",
+      "choix": [
+        "Il serait inutile contre le virus et favoriserait les résistances",
+        "L’angine guérit plus vite sans globules blancs",
+        "Les antibiotiques ne marchent que sur la peau",
+        "Le virus deviendrait une bactérie"
+      ],
+      "reponse": "Il serait inutile contre le virus et favoriserait les résistances"
+    },
+    {
+      "id": "3E-SVT-IMMU-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-23",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La rougeur et le gonflement autour d’une plaie montrent que l’organisme se défend.",
+      "indice": "Qui arrive en nombre sur la plaie ?",
+      "explication": "Vrai : c’est la réaction inflammatoire, qui amène les phagocytes sur le lieu de l’infection.",
+      "verification": "Réaction inflammatoire : première étape de la réaction immunitaire (C4 p. 114).",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-IMMU-F-001",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-SVT-24",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agents pathogènes et maladies vectorielles »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de. Quel rôle joue chacun dans la maladie de l’être humain : pathogène, vecteur ou hôte ?",
+      "indice": "Le vecteur transporte le pathogène d’un hôte à l’autre.",
+      "explication": "Plasmodium, virus de la dengue et bactérie de Lyme sont des pathogènes ; moustiques et tique sont des vecteurs ; l’être humain est l’hôte.",
+      "verification": "Programme de 2de : pathogène, vecteur, hôte ; paludisme (Plasmodium, anophèle), dengue (virus, moustique Aedes), maladie de Lyme (bactérie Borrelia, tique). Le moustique et la tique hébergent aussi le pathogène : la consigne centre sur la maladie de l’être humain (hôte = l’humain malade, vecteur = celui qui transmet).",
+      "statut": "relu",
+      "bacs": [
+        "Agent pathogène",
+        "Vecteur",
+        "Hôte"
+      ],
+      "cartes": [
+        {
+          "texte": "Plasmodium (paludisme)",
+          "bac": "Agent pathogène"
+        },
+        {
+          "texte": "Virus de la dengue",
+          "bac": "Agent pathogène"
+        },
+        {
+          "texte": "Bactérie de la maladie de Lyme",
+          "bac": "Agent pathogène"
+        },
+        {
+          "texte": "Moustique anophèle",
+          "bac": "Vecteur"
+        },
+        {
+          "texte": "Tique",
+          "bac": "Vecteur"
+        },
+        {
+          "texte": "Être humain infecté",
+          "bac": "Hôte"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-IMMU-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-24",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agents pathogènes et maladies vectorielles »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de. Quelle définition est juste ?",
+      "enonce": "Une épidémie, c’est…",
+      "indice": "« Épi » : une vague qui passe.",
+      "explication": "Une épidémie est une augmentation rapide du nombre de malades dans une région pendant une période ; une endémie est une présence permanente.",
+      "verification": "Programme de 2de, notions fondamentales : « épidémie/endémie ».",
+      "statut": "relu",
+      "choix": [
+        "une forte hausse du nombre de malades pendant une période",
+        "une maladie toujours présente dans une région",
+        "une maladie transmise par un insecte",
+        "une personne qui porte le microbe sans être malade"
+      ],
+      "reponse": "une forte hausse du nombre de malades pendant une période"
+    },
+    {
+      "id": "3E-SVT-IMMU-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-24",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agents pathogènes et maladies vectorielles »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de.",
+      "enonce": "Le paludisme est présent en permanence dans certaines régions tropicales. On parle…",
+      "indice": "Ce n’est pas une vague, c’est durable.",
+      "explication": "On parle d’endémie : la maladie est installée durablement dans la région.",
+      "verification": "Programme de 2de : « épidémie/endémie » ; paludisme endémique dans des zones tropicales.",
+      "statut": "relu",
+      "choix": [
+        "d’endémie",
+        "d’épidémie",
+        "de vaccination",
+        "de symbiose"
+      ],
+      "reponse": "d’endémie"
+    },
+    {
+      "id": "3E-SVT-IMMU-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-24",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agents pathogènes et maladies vectorielles »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de.",
+      "enonce": "Un porteur sain est une personne qui…",
+      "indice": "Il est « porteur » sans être malade.",
+      "explication": "Il héberge le pathogène sans symptômes, mais peut le transmettre.",
+      "verification": "Programme de 2de, notions fondamentales : « porteur sain » ; réservoir humain « malade ou non ».",
+      "statut": "relu",
+      "choix": [
+        "héberge le pathogène sans être malade",
+        "est vaccinée contre toutes les maladies",
+        "n’a aucun microbe sur elle",
+        "soigne les malades"
+      ],
+      "reponse": "héberge le pathogène sans être malade"
+    },
+    {
+      "id": "3E-SVT-IMMU-F-005",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-24",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agents pathogènes et maladies vectorielles »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de. Vrai ou faux ?",
+      "enonce": "Le paludisme est causé par un virus transmis par un moustique.",
+      "indice": "Le pathogène du paludisme s’appelle Plasmodium.",
+      "explication": "Faux : le moustique transmet bien la maladie, mais Plasmodium n’est pas un virus, c’est un être unicellulaire à noyau (un eucaryote).",
+      "verification": "Programme de 2de : pathogènes = « virus, certaines bactéries ou certains eucaryotes » ; Plasmodium = eucaryote unicellulaire, vecteur anophèle.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-IMMU-F-006",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-24",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agents pathogènes et maladies vectorielles »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de. Vrai ou faux ?",
+      "enonce": "Le réservoir d’un pathogène peut être un animal qui n’est pas malade.",
+      "indice": "Relis la définition de « porteur sain ».",
+      "explication": "Vrai : un animal peut héberger un pathogène sans symptômes et le transmettre.",
+      "verification": "Programme de 2de : « Le réservoir de pathogènes peut être humain ou animal (malade ou non) ».",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-IMMU-F-007",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-SVT-24",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agents pathogènes et maladies vectorielles »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de. Transmission directe ou par un vecteur ?",
+      "indice": "Un vecteur est souvent un insecte ou une tique.",
+      "explication": "VIH, grippe et covid-19 passent directement d’une personne à l’autre ; paludisme, dengue et maladie de Lyme passent par un moustique ou une tique.",
+      "verification": "Programme de 2de : transmission directe (exemple du VIH) et vectorielle (exemple du paludisme) ; dengue (Aedes), Lyme (tique).",
+      "statut": "relu",
+      "bacs": [
+        "Directe",
+        "Par un vecteur"
+      ],
+      "cartes": [
+        {
+          "texte": "VIH",
+          "bac": "Directe"
+        },
+        {
+          "texte": "Grippe",
+          "bac": "Directe"
+        },
+        {
+          "texte": "Covid-19",
+          "bac": "Directe"
+        },
+        {
+          "texte": "Paludisme",
+          "bac": "Par un vecteur"
+        },
+        {
+          "texte": "Dengue",
+          "bac": "Par un vecteur"
+        },
+        {
+          "texte": "Maladie de Lyme",
+          "bac": "Par un vecteur"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-IMMU-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-22",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Microbiote humain et santé »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de. Quelle définition est juste ?",
+      "enonce": "Entre nous et notre microbiote, il y a une symbiose. Cela veut dire que…",
+      "indice": "« Sym » : ensemble.",
+      "explication": "Dans une symbiose, les deux partenaires tirent un bénéfice : les bactéries sont nourries, nous digérons mieux et sommes mieux protégés.",
+      "verification": "Programme de 2de « Microbiote humain et santé » : symbiose, relation bénéfique ; rôle dans la digestion et l’immunité.",
+      "statut": "relu",
+      "choix": [
+        "les deux partenaires y gagnent",
+        "seules les bactéries y gagnent, à nos dépens",
+        "les deux partenaires se nuisent",
+        "les bactéries ne sont que de passage"
+      ],
+      "reponse": "les deux partenaires y gagnent"
+    },
+    {
+      "id": "3E-SVT-IMMU-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-22",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Microbiote humain et santé »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de. Vrai ou faux ?",
+      "enonce": "Un traitement antibiotique peut modifier le microbiote intestinal.",
+      "indice": "Le microbiote est surtout fait de bactéries.",
+      "explication": "Vrai : l’antibiotique tue aussi des bactéries utiles de l’intestin et change la composition du microbiote.",
+      "verification": "Programme de 2de : le microbiote « évolue en fonction de différents facteurs comme l’alimentation (présence de fibres) ou les traitements antibiotiques ».",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-IMMU-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-22",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Microbiote humain et santé »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de.",
+      "enonce": "Le microbiote d’un être humain se met en place…",
+      "indice": "Le bébé reçoit ses premiers microbes de sa mère.",
+      "explication": "Dès la naissance, à partir du microbiote maternel, puis il évolue avec l’alimentation.",
+      "verification": "Programme de 2de : « Le microbiote se met en place dès la naissance » ; « microbiote maternel et construction de la symbiose ».",
+      "statut": "relu",
+      "choix": [
+        "dès la naissance",
+        "à la puberté",
+        "à l’âge adulte",
+        "seulement après une maladie"
+      ],
+      "reponse": "dès la naissance"
+    },
+    {
+      "id": "3E-SVT-IMMU-F-011",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-22",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Microbiote humain et santé »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de. Vrai ou faux ?",
+      "enonce": "Une bactérie habituellement inoffensive du microbiote peut rendre malade si les défenses immunitaires sont affaiblies.",
+      "indice": "Inoffensive… tant que l’organisme la contrôle.",
+      "explication": "Vrai : certains micro-organismes bénins peuvent devenir pathogènes quand le système immunitaire est affaibli.",
+      "verification": "Programme de 2de : « Certains microorganismes normalement bénins du microbiote peuvent devenir pathogènes […] en cas d’affaiblissement du système immunitaire ».",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-IMMU-F-012",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "3E-SVT-24",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agents pathogènes et maladies vectorielles »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de. Remets dans l’ordre la transmission du paludisme.",
+      "indice": "Le moustique doit d’abord s’infecter.",
+      "explication": "Le moustique prélève Plasmodium chez une personne malade ; le pathogène se développe en lui, puis il le transmet en piquant une autre personne.",
+      "verification": "Programme de 2de : le vecteur « assure la maturation et/ou la multiplication du pathogène » ; cycle du paludisme (anophèle, Plasmodium).",
+      "statut": "relu",
+      "ordre": [
+        "Un moustique anophèle pique une personne infectée",
+        "Il aspire des Plasmodium avec le sang",
+        "Les Plasmodium se développent et se multiplient dans le moustique",
+        "Le moustique pique une personne saine",
+        "Les Plasmodium passent dans le sang de cette personne"
+      ]
+    },
+    {
+      "id": "3E-SVT-IMMU-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-24",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agents pathogènes et maladies vectorielles »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de.",
+      "enonce": "Pourquoi supprimer les eaux stagnantes aide-t-il à lutter contre le paludisme ?",
+      "indice": "Où vivent les jeunes moustiques ?",
+      "explication": "Les larves de moustiques se développent dans les eaux stagnantes : moins de vecteurs, moins de transmission.",
+      "verification": "Programme de 2de : connaître le vecteur permet d’envisager les luttes ; larves d’anophèles aquatiques (eaux stagnantes).",
+      "statut": "relu",
+      "choix": [
+        "Les larves de moustiques s’y développent",
+        "Plasmodium se transmet en buvant cette eau",
+        "Cette eau affaiblit les globules blancs",
+        "Le virus du paludisme y vit"
+      ],
+      "reponse": "Les larves de moustiques s’y développent"
+    },
+    {
+      "id": "3E-SVT-IMMU-F-014",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-SVT-24",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agents pathogènes et maladies vectorielles »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de. Range chaque moyen de lutte contre le paludisme.",
+      "indice": "Agit-il sur le moustique, sur la piqûre ou sur le malade ?",
+      "explication": "Insecticides et assèchement réduisent les moustiques ; moustiquaire et vêtements longs évitent la piqûre ; le médicament antipaludique soigne le malade.",
+      "verification": "Programme de 2de : modes de lutte contre les maladies vectorielles (lutte contre le vecteur, protection individuelle, traitements).",
+      "statut": "relu",
+      "bacs": [
+        "Réduit les moustiques",
+        "Évite la piqûre",
+        "Soigne le malade"
+      ],
+      "cartes": [
+        {
+          "texte": "Insecticide dans les maisons",
+          "bac": "Réduit les moustiques"
+        },
+        {
+          "texte": "Assèchement des mares",
+          "bac": "Réduit les moustiques"
+        },
+        {
+          "texte": "Dormir sous une moustiquaire",
+          "bac": "Évite la piqûre"
+        },
+        {
+          "texte": "Vêtements longs le soir",
+          "bac": "Évite la piqûre"
+        },
+        {
+          "texte": "Médicament antipaludique",
+          "bac": "Soigne le malade"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-IMMU-F-015",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-24",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agents pathogènes et maladies vectorielles »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de. Vrai ou faux ?",
+      "enonce": "Le changement climatique peut étendre certaines maladies vectorielles à de nouvelles régions.",
+      "indice": "Les moustiques aiment la chaleur.",
+      "explication": "Vrai : quand le climat se réchauffe, des vecteurs comme le moustique tigre s’installent plus loin, avec les pathogènes qu’ils transmettent.",
+      "verification": "Programme de 2de : « Le changement climatique peut étendre la transmission de certains pathogènes en dehors de leurs zones historiques ».",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-IMMU-F-016",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-24",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agents pathogènes et maladies vectorielles »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de.",
+      "enonce": "Le moustique tigre, installé en France, peut transmettre…",
+      "indice": "Le paludisme a un autre moustique vecteur.",
+      "explication": "Le moustique tigre peut transmettre des virus comme la dengue ; le paludisme est transmis par l’anophèle, le VIH et la tuberculose ne passent pas par un moustique.",
+      "verification": "Aedes albopictus : vecteur de la dengue, du chikungunya, du Zika ; paludisme : anophèle ; programme de 2de (exemples chikungunya, dengue).",
+      "statut": "relu",
+      "choix": [
+        "la dengue",
+        "le paludisme",
+        "le VIH",
+        "la tuberculose"
+      ],
+      "reponse": "la dengue"
+    }
+  ]
+}

@@ -1,0 +1,1531 @@
+{
+  "plateau": {
+    "id": "3e-maths-calcul-litteral",
+    "titre": "Calcul littéral et équations",
+    "niveau": "3e",
+    "matiere": "maths",
+    "attendus": [
+      "3E-MA-08",
+      "3E-MA-09",
+      "3E-MA-10",
+      "3E-MA-11",
+      "3E-MA-12",
+      "3E-MA-13"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-MA-LITT-N-001",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Résous l'équation. Donne la valeur de x.",
+      "enonce": "3x − 7 = 11",
+      "indice": "Commence par ajouter 7 des deux côtés.",
+      "explication": [
+        "3x − 7 = 11",
+        "On ajoute 7 des deux côtés : 3x = 18.",
+        "On divise par 3 : x = 6."
+      ],
+      "verification": "3 × 6 − 7 = 18 − 7 = 11.",
+      "statut": "relu",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6",
+        "x=6",
+        "x = 6"
+      ],
+      "clavier": "calcul"
+    },
+    {
+      "id": "3E-MA-LITT-N-002",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Résous l'équation. Donne la valeur de x.",
+      "enonce": "x + 9 = 5",
+      "indice": "Pour isoler x, enlève 9 des deux côtés.",
+      "explication": [
+        "x + 9 = 5",
+        "On enlève 9 des deux côtés : x = 5 − 9.",
+        "x = −4."
+      ],
+      "verification": "−4 + 9 = 5.",
+      "chronoSecondes": 45,
+      "statut": "relu",
+      "reponse": "-4",
+      "reponsesAcceptees": [
+        "-4",
+        "x=-4",
+        "x = -4",
+        "−4",
+        "x=−4",
+        "x = −4"
+      ],
+      "clavier": "calcul"
+    },
+    {
+      "id": "3E-MA-LITT-N-003",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Résous l'équation. Donne la valeur de x.",
+      "enonce": "−3x = 12",
+      "indice": "x est multiplié par −3 : divise les deux côtés par −3. Attention au signe.",
+      "explication": [
+        "−3x = 12",
+        "On divise par −3 : x = 12 ÷ (−3).",
+        "x = −4 (un positif divisé par un négatif donne un négatif)."
+      ],
+      "verification": "−3 × (−4) = 12.",
+      "chronoSecondes": 45,
+      "statut": "relu",
+      "reponse": "-4",
+      "reponsesAcceptees": [
+        "-4",
+        "x=-4",
+        "x = -4",
+        "−4",
+        "x=−4",
+        "x = −4"
+      ],
+      "clavier": "calcul"
+    },
+    {
+      "id": "3E-MA-LITT-N-004",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Résous l'équation. Donne la valeur de x.",
+      "enonce": "5x + 4 = 29",
+      "indice": "Enlève d'abord 4 des deux côtés, puis divise.",
+      "explication": [
+        "5x + 4 = 29",
+        "On enlève 4 : 5x = 25.",
+        "On divise par 5 : x = 5."
+      ],
+      "verification": "5 × 5 + 4 = 25 + 4 = 29.",
+      "statut": "relu",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5",
+        "x=5",
+        "x = 5"
+      ],
+      "clavier": "calcul"
+    },
+    {
+      "id": "3E-MA-LITT-N-005",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Résous l'équation. Donne la valeur de x.",
+      "enonce": "2x − 9 = −1",
+      "indice": "Ajoute 9 des deux côtés.",
+      "explication": [
+        "2x − 9 = −1",
+        "On ajoute 9 : 2x = 8.",
+        "On divise par 2 : x = 4."
+      ],
+      "verification": "2 × 4 − 9 = 8 − 9 = −1.",
+      "statut": "relu",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4",
+        "x=4",
+        "x = 4"
+      ],
+      "clavier": "calcul"
+    },
+    {
+      "id": "3E-MA-LITT-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-11",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Quelle est la solution ?",
+      "enonce": "7x = 5",
+      "indice": "7x veut dire 7 × x. Quelle opération défait une multiplication ?",
+      "explication": [
+        "7x = 5",
+        "x est multiplié par 7 : on divise les deux côtés par 7.",
+        "x = 5/7 (on ne soustrait pas 7 : ce n'est pas une addition)."
+      ],
+      "verification": "7 × 5/7 = 35/7 = 5.",
+      "chronoSecondes": 45,
+      "statut": "relu",
+      "choix": [
+        "x = 5/7",
+        "x = −2",
+        "x = 7/5",
+        "x = 35"
+      ],
+      "reponse": "x = 5/7"
+    },
+    {
+      "id": "3E-MA-LITT-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-08",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Quel est l'opposé de cette expression ?",
+      "enonce": "3x − 7",
+      "indice": "L'opposé change le signe de chaque terme, pas seulement du premier.",
+      "explication": [
+        "−(3x − 7) : le moins change le signe des deux termes.",
+        "3x devient −3x et −7 devient +7.",
+        "L'opposé est −3x + 7."
+      ],
+      "verification": "(3x − 7) + (−3x + 7) = 0 : la somme d'une expression et de son opposé vaut 0.",
+      "chronoSecondes": 45,
+      "statut": "relu",
+      "choix": [
+        "−3x + 7",
+        "−3x − 7",
+        "3x + 7"
+      ],
+      "reponse": "−3x + 7"
+    },
+    {
+      "id": "3E-MA-LITT-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-09",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Développe.",
+      "enonce": "4(2x + 3)",
+      "indice": "Le 4 multiplie chaque terme de la parenthèse.",
+      "explication": [
+        "4(2x + 3) = 4 × 2x + 4 × 3",
+        "= 8x + 12."
+      ],
+      "verification": "Pour x = 1 : 4 × (2 + 3) = 20 et 8 + 12 = 20.",
+      "chronoSecondes": 45,
+      "statut": "relu",
+      "choix": [
+        "8x + 12",
+        "8x + 3",
+        "6x + 7",
+        "8x + 7"
+      ],
+      "reponse": "8x + 12"
+    },
+    {
+      "id": "3E-MA-LITT-N-009",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-MA-09",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Développe : place les bons nombres.",
+      "indice": "Multiplie 5 par x, puis 5 par 2.",
+      "explication": [
+        "5(x − 2) = 5 × x − 5 × 2",
+        "= 5x − 10."
+      ],
+      "verification": "Pour x = 3 : 5 × (3 − 2) = 5 et 5 × 3 − 10 = 5.",
+      "statut": "relu",
+      "texte": "5(x − 2) = ___x − ___",
+      "etiquettes": [
+        "5",
+        "10",
+        "2",
+        "7",
+        "3"
+      ],
+      "reponses": [
+        "5",
+        "10"
+      ]
+    },
+    {
+      "id": "3E-MA-LITT-N-010",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-MA-09",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Réduis : place les bons nombres.",
+      "indice": "On ajoute les x entre eux ; le nombre seul reste à part.",
+      "explication": [
+        "3x + 5x + 2",
+        "3x + 5x = 8x.",
+        "Forme réduite : 8x + 2."
+      ],
+      "verification": "Pour x = 1 : 3 + 5 + 2 = 10 et 8 + 2 = 10.",
+      "statut": "relu",
+      "texte": "3x + 5x + 2 = ___x + ___",
+      "etiquettes": [
+        "8",
+        "2",
+        "15",
+        "10",
+        "7"
+      ],
+      "reponses": [
+        "8",
+        "2"
+      ]
+    },
+    {
+      "id": "3E-MA-LITT-N-011",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-MA-08",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Écris l'opposé : place les bons nombres.",
+      "indice": "Le moins devant la parenthèse change le signe de chaque terme.",
+      "explication": [
+        "−(2x − 5)",
+        "2x devient −2x et −5 devient +5.",
+        "−(2x − 5) = −2x + 5."
+      ],
+      "verification": "(2x − 5) + (−2x + 5) = 0.",
+      "statut": "relu",
+      "texte": "−(2x − 5) = ___x + ___",
+      "etiquettes": [
+        "−2",
+        "5",
+        "2",
+        "−5"
+      ],
+      "reponses": [
+        "−2",
+        "5"
+      ]
+    },
+    {
+      "id": "3E-MA-LITT-N-012",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-MA-09",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Relie chaque expression à sa forme factorisée.",
+      "indice": "Cherche le plus grand nombre qui divise les deux termes.",
+      "explication": [
+        "6x + 9 = 3 × 2x + 3 × 3 = 3(2x + 3).",
+        "10x + 15 = 5(2x + 3).",
+        "4x − 8 = 4(x − 2).",
+        "7x − 14 = 7(x − 2)."
+      ],
+      "verification": "On redéveloppe : 3(2x + 3) = 6x + 9 ; 5(2x + 3) = 10x + 15 ; 4(x − 2) = 4x − 8 ; 7(x − 2) = 7x − 14.",
+      "statut": "relu",
+      "paires": [
+        [
+          "6x + 9",
+          "3(2x + 3)"
+        ],
+        [
+          "10x + 15",
+          "5(2x + 3)"
+        ],
+        [
+          "4x − 8",
+          "4(x − 2)"
+        ],
+        [
+          "7x − 14",
+          "7(x − 2)"
+        ]
+      ]
+    },
+    {
+      "id": "3E-MA-LITT-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-10",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Factorise.",
+      "enonce": "x² − 64",
+      "indice": "64 est un carré : 64 = 8². Pense à a² − b².",
+      "explication": [
+        "x² − 64 = x² − 8²",
+        "a² − b² = (a − b)(a + b), avec a = x et b = 8.",
+        "x² − 64 = (x − 8)(x + 8)."
+      ],
+      "verification": "(x − 8)(x + 8) = x² + 8x − 8x − 64 = x² − 64.",
+      "chronoSecondes": 45,
+      "statut": "relu",
+      "choix": [
+        "(x − 8)(x + 8)",
+        "(x − 8)²",
+        "(x − 32)(x + 32)",
+        "x(x − 64)"
+      ],
+      "reponse": "(x − 8)(x + 8)"
+    },
+    {
+      "id": "3E-MA-LITT-N-014",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-MA-10",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Relie chaque produit à sa forme développée.",
+      "indice": "(x − a)(x + a) donne toujours x² moins un carré.",
+      "explication": [
+        "(x − a)(x + a) = x² + ax − ax − a² = x² − a².",
+        "Avec a = 3, 5, 1, 7 : x² − 9, x² − 25, x² − 1, x² − 49."
+      ],
+      "verification": "(x − 3)(x + 3) = x² − 9 ; (x − 5)(x + 5) = x² − 25 ; (x − 1)(x + 1) = x² − 1 ; (x − 7)(x + 7) = x² − 49.",
+      "statut": "relu",
+      "paires": [
+        [
+          "(x − 3)(x + 3)",
+          "x² − 9"
+        ],
+        [
+          "(x − 5)(x + 5)",
+          "x² − 25"
+        ],
+        [
+          "(x − 1)(x + 1)",
+          "x² − 1"
+        ],
+        [
+          "(x − 7)(x + 7)",
+          "x² − 49"
+        ]
+      ]
+    },
+    {
+      "id": "3E-MA-LITT-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-12",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Résous l'équation.",
+      "enonce": "x² = 49",
+      "indice": "Quel nombre, multiplié par lui-même, donne 49 ? Pense aussi aux nombres négatifs.",
+      "explication": [
+        "7² = 49 et (−7)² = 49.",
+        "L'équation x² = 49 a deux solutions : x = 7 ou x = −7."
+      ],
+      "verification": "7 × 7 = 49 ; (−7) × (−7) = 49.",
+      "chronoSecondes": 45,
+      "statut": "relu",
+      "choix": [
+        "x = 7 ou x = −7",
+        "x = 7",
+        "x = 24,5",
+        "x = −7"
+      ],
+      "reponse": "x = 7 ou x = −7"
+    },
+    {
+      "id": "3E-MA-LITT-N-016",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-12",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Cette équation a deux solutions. Donne la solution positive.",
+      "enonce": "(x − 3)(x + 5) = 0",
+      "indice": "Un produit est nul quand l'un des facteurs est nul.",
+      "explication": [
+        "(x − 3)(x + 5) = 0",
+        "x − 3 = 0 ou x + 5 = 0.",
+        "x = 3 ou x = −5. La solution positive est 3."
+      ],
+      "verification": "(3 − 3)(3 + 5) = 0 × 8 = 0.",
+      "chronoSecondes": 45,
+      "statut": "relu",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3",
+        "x=3",
+        "x = 3"
+      ],
+      "clavier": "calcul"
+    },
+    {
+      "id": "3E-MA-LITT-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-12",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Quelles sont les solutions ?",
+      "enonce": "(x − 2)(x + 4) = 0",
+      "indice": "Cherche quand x − 2 vaut 0, puis quand x + 4 vaut 0.",
+      "explication": [
+        "Un produit est nul si l'un de ses facteurs est nul.",
+        "x − 2 = 0 donne x = 2 ; x + 4 = 0 donne x = −4."
+      ],
+      "verification": "(2 − 2)(2 + 4) = 0 ; (−4 − 2)(−4 + 4) = 0.",
+      "chronoSecondes": 45,
+      "statut": "relu",
+      "choix": [
+        "x = 2 ou x = −4",
+        "x = −2 ou x = 4",
+        "x = 2",
+        "x = 8"
+      ],
+      "reponse": "x = 2 ou x = −4"
+    },
+    {
+      "id": "3E-MA-LITT-N-018",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-13",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Trouve le nombre.",
+      "enonce": "Je pense à un nombre. Je le multiplie par 4, puis j'ajoute 3. Je trouve 31.",
+      "indice": "Appelle x le nombre et écris l'équation 4x + 3 = 31.",
+      "explication": [
+        "On note x le nombre : 4x + 3 = 31.",
+        "4x = 28.",
+        "x = 7."
+      ],
+      "verification": "7 × 4 = 28 ; 28 + 3 = 31.",
+      "statut": "relu",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7",
+        "x=7",
+        "x = 7"
+      ],
+      "clavier": "calcul"
+    },
+    {
+      "id": "3E-MA-LITT-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-13",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Quelle équation traduit le problème ?",
+      "enonce": "Bacoti a le triple du nombre de pièces de {prenom}. À eux deux, ils ont 48 pièces. On note x le nombre de pièces de {prenom}.",
+      "indice": "Si {prenom} a x pièces, combien Bacoti en a-t-il ? Puis additionne.",
+      "explication": [
+        "{prenom} a x pièces, Bacoti en a 3x.",
+        "À eux deux : x + 3x = 48.",
+        "Donc 4x = 48 et x = 12."
+      ],
+      "verification": "{prenom} : 12 pièces ; Bacoti : 36 pièces ; 12 + 36 = 48 et 36 = 3 × 12.",
+      "chronoSecondes": 45,
+      "statut": "relu",
+      "choix": [
+        "x + 3x = 48",
+        "3x = 48",
+        "x + 3 = 48",
+        "x × 3x = 48"
+      ],
+      "reponse": "x + 3x = 48"
+    },
+    {
+      "id": "3E-MA-LITT-B-001",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-MA-09",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Développe par double distributivité.",
+      "indice": "Écris (2x − 3)(2x − 3) et multiplie chaque terme par chaque terme.",
+      "explication": [
+        "(2x − 3)² = (2x − 3)(2x − 3)",
+        "= 4x² − 6x − 6x + 9",
+        "= 4x² − 12x + 9."
+      ],
+      "verification": "Pour x = 2 : (4 − 3)² = 1 et 16 − 24 + 9 = 1.",
+      "statut": "relu",
+      "texte": "(2x − 3)² = ___x² − ___x + ___",
+      "etiquettes": [
+        "4",
+        "12",
+        "9",
+        "6",
+        "2",
+        "−9"
+      ],
+      "reponses": [
+        "4",
+        "12",
+        "9"
+      ]
+    },
+    {
+      "id": "3E-MA-LITT-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-09",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Développe et réduis.",
+      "enonce": "(x + 3)²",
+      "indice": "(x + 3)² = (x + 3)(x + 3) : il y a quatre produits.",
+      "explication": [
+        "(x + 3)(x + 3) = x² + 3x + 3x + 9",
+        "= x² + 6x + 9.",
+        "Oublier les produits 3x donne la réponse fausse x² + 9."
+      ],
+      "verification": "Pour x = 1 : 4² = 16 et 1 + 6 + 9 = 16.",
+      "chronoSecondes": 30,
+      "statut": "relu",
+      "choix": [
+        "x² + 6x + 9",
+        "x² + 9",
+        "x² + 3x + 9",
+        "2x + 6"
+      ],
+      "reponse": "x² + 6x + 9"
+    },
+    {
+      "id": "3E-MA-LITT-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-09",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Développe et réduis.",
+      "enonce": "3(2x + 1) − (6 − x)",
+      "indice": "Le moins devant la parenthèse change le signe de chacun de ses termes.",
+      "explication": [
+        "3(2x + 1) = 6x + 3.",
+        "−(6 − x) = −6 + x.",
+        "6x + 3 − 6 + x = 7x − 3."
+      ],
+      "verification": "Pour x = 1 : 3 × 3 − (6 − 1) = 9 − 5 = 4 et 7 − 3 = 4.",
+      "chronoSecondes": 30,
+      "statut": "relu",
+      "choix": [
+        "7x − 3",
+        "5x − 3",
+        "7x + 9",
+        "5x + 9"
+      ],
+      "reponse": "7x − 3"
+    },
+    {
+      "id": "3E-MA-LITT-B-004",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-MA-09",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Développe et réduis : place les coefficients.",
+      "indice": "Quatre produits : 3x × x, 3x × (−4), 2 × x, 2 × (−4).",
+      "explication": [
+        "(3x + 2)(x − 4) = 3x² − 12x + 2x − 8",
+        "= 3x² − 10x − 8.",
+        "Écrit avec des +, cela fait 3x² + (−10)x + (−8)."
+      ],
+      "verification": "Pour x = 1 : 5 × (−3) = −15 et 3 − 10 − 8 = −15.",
+      "statut": "relu",
+      "texte": "(3x + 2)(x − 4) = 3x² + (___)x + (___)",
+      "etiquettes": [
+        "−10",
+        "−8",
+        "10",
+        "−14",
+        "8",
+        "−6"
+      ],
+      "reponses": [
+        "−10",
+        "−8"
+      ]
+    },
+    {
+      "id": "3E-MA-LITT-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-10",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Factorise le plus possible.",
+      "enonce": "16x² − 144",
+      "indice": "Mets d'abord 16 en facteur, puis regarde ce qui reste.",
+      "explication": [
+        "16x² − 144 = 16(x² − 9).",
+        "x² − 9 = x² − 3² = (x − 3)(x + 3).",
+        "Donc 16x² − 144 = 16(x − 3)(x + 3)."
+      ],
+      "verification": "16(x − 3)(x + 3) = 16(x² − 9) = 16x² − 144.",
+      "chronoSecondes": 30,
+      "statut": "relu",
+      "choix": [
+        "16(x − 3)(x + 3)",
+        "(4x − 12)²",
+        "16(x − 9)(x + 9)",
+        "(16x − 144)(16x + 144)"
+      ],
+      "reponse": "16(x − 3)(x + 3)"
+    },
+    {
+      "id": "3E-MA-LITT-B-006",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-MA-10",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Relie chaque expression à sa forme factorisée.",
+      "indice": "Repère les deux carrés : 9x² = (3x)², 25 = 5².",
+      "explication": [
+        "a² − b² = (a − b)(a + b).",
+        "9x² − 25 = (3x)² − 5² ; 25x² − 9 = (5x)² − 3².",
+        "4x² − 1 = (2x)² − 1² ; x² − 81 = x² − 9²."
+      ],
+      "verification": "(3x − 5)(3x + 5) = 9x² − 25 ; (5x − 3)(5x + 3) = 25x² − 9 ; (2x − 1)(2x + 1) = 4x² − 1 ; (x − 9)(x + 9) = x² − 81.",
+      "statut": "relu",
+      "paires": [
+        [
+          "9x² − 25",
+          "(3x − 5)(3x + 5)"
+        ],
+        [
+          "25x² − 9",
+          "(5x − 3)(5x + 3)"
+        ],
+        [
+          "4x² − 1",
+          "(2x − 1)(2x + 1)"
+        ],
+        [
+          "x² − 81",
+          "(x − 9)(x + 9)"
+        ]
+      ]
+    },
+    {
+      "id": "3E-MA-LITT-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Résous l'équation. Donne la valeur exacte de x.",
+      "enonce": "5(7 − 2,2x) = 9 − 6x",
+      "indice": "Développe le membre de gauche, puis regroupe les x d'un même côté.",
+      "explication": [
+        "5(7 − 2,2x) = 35 − 11x.",
+        "35 − 11x = 9 − 6x",
+        "35 − 9 = 11x − 6x, donc 26 = 5x.",
+        "x = 26 ÷ 5 = 5,2."
+      ],
+      "verification": "Gauche : 5 × (7 − 2,2 × 5,2) = 5 × (7 − 11,44) = 5 × (−4,44) = −22,2. Droite : 9 − 6 × 5,2 = 9 − 31,2 = −22,2.",
+      "statut": "relu",
+      "reponse": "5,2",
+      "reponsesAcceptees": [
+        "5,2",
+        "x=5,2",
+        "x = 5,2",
+        "5,20",
+        "x=5,20",
+        "x = 5,20",
+        "26/5",
+        "x=26/5",
+        "x = 26/5",
+        "5.2",
+        "x=5.2"
+      ],
+      "clavier": "calcul"
+    },
+    {
+      "id": "3E-MA-LITT-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Résous l'équation. Donne la valeur exacte de x.",
+      "enonce": "7x − 4 = 3x + 18",
+      "indice": "Regroupe les x à gauche et les nombres à droite.",
+      "explication": [
+        "7x − 3x = 18 + 4",
+        "4x = 22",
+        "x = 22 ÷ 4 = 5,5."
+      ],
+      "verification": "7 × 5,5 − 4 = 38,5 − 4 = 34,5 ; 3 × 5,5 + 18 = 16,5 + 18 = 34,5.",
+      "statut": "relu",
+      "reponse": "5,5",
+      "reponsesAcceptees": [
+        "5,5",
+        "x=5,5",
+        "x = 5,5",
+        "5,50",
+        "x=5,50",
+        "x = 5,50",
+        "11/2",
+        "x=11/2",
+        "x = 11/2",
+        "5.5",
+        "x=5.5"
+      ],
+      "clavier": "calcul"
+    },
+    {
+      "id": "3E-MA-LITT-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Résous l'équation.",
+      "enonce": "2(x − 3) = 5x + 9",
+      "indice": "Développe d'abord. Attention au signe en changeant de membre.",
+      "explication": [
+        "2x − 6 = 5x + 9",
+        "−6 − 9 = 5x − 2x",
+        "−15 = 3x",
+        "x = −5."
+      ],
+      "verification": "2 × (−5 − 3) = 2 × (−8) = −16 ; 5 × (−5) + 9 = −25 + 9 = −16.",
+      "statut": "relu",
+      "reponse": "-5",
+      "reponsesAcceptees": [
+        "-5",
+        "x=-5",
+        "x = -5",
+        "−5",
+        "x=−5",
+        "x = −5"
+      ],
+      "clavier": "calcul"
+    },
+    {
+      "id": "3E-MA-LITT-B-010",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Résous l'équation. Donne la valeur exacte de x.",
+      "enonce": "6x + 5 = 2x − 9",
+      "indice": "Enlève 2x des deux côtés, puis enlève 5.",
+      "explication": [
+        "6x − 2x = −9 − 5",
+        "4x = −14",
+        "x = −14 ÷ 4 = −3,5."
+      ],
+      "verification": "6 × (−3,5) + 5 = −21 + 5 = −16 ; 2 × (−3,5) − 9 = −7 − 9 = −16.",
+      "statut": "relu",
+      "reponse": "-3,5",
+      "reponsesAcceptees": [
+        "-3,5",
+        "x=-3,5",
+        "x = -3,5",
+        "−3,5",
+        "x=−3,5",
+        "x = −3,5",
+        "-3,50",
+        "x=-3,50",
+        "x = -3,50",
+        "−3,50",
+        "x=−3,50",
+        "x = −3,50",
+        "-7/2",
+        "x=-7/2",
+        "x = -7/2",
+        "−7/2",
+        "x=−7/2",
+        "x = −7/2",
+        "-3.5",
+        "x=-3.5"
+      ],
+      "clavier": "calcul"
+    },
+    {
+      "id": "3E-MA-LITT-B-011",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Résous l'équation. Donne la valeur exacte de x.",
+      "enonce": "3x + 2 = −12",
+      "indice": "Enlève 2 des deux côtés. La division ne tombe pas juste : garde une fraction.",
+      "explication": [
+        "3x = −12 − 2 = −14",
+        "x = −14/3.",
+        "−4,67 n'est qu'une valeur approchée, pas la valeur exacte."
+      ],
+      "verification": "3 × (−14/3) = −14 ; −14 + 2 = −12.",
+      "statut": "relu",
+      "reponse": "-14/3",
+      "reponsesAcceptees": [
+        "-14/3",
+        "x=-14/3",
+        "x = -14/3",
+        "−14/3",
+        "x=−14/3",
+        "x = −14/3"
+      ],
+      "clavier": "calcul"
+    },
+    {
+      "id": "3E-MA-LITT-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-12",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Résous l'équation.",
+      "enonce": "x² = 20",
+      "indice": "20 n'est pas un carré parfait, mais il a bien une racine carrée. Et n'oublie pas les négatifs.",
+      "explication": [
+        "x² = 20 a deux solutions, car 20 est positif.",
+        "x = √20 ou x = −√20."
+      ],
+      "verification": "(√20)² = 20 et (−√20)² = 20.",
+      "chronoSecondes": 30,
+      "statut": "relu",
+      "choix": [
+        "x = √20 ou x = −√20",
+        "x = √20",
+        "x = 10 ou x = −10",
+        "x = 400"
+      ],
+      "reponse": "x = √20 ou x = −√20"
+    },
+    {
+      "id": "3E-MA-LITT-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-12",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Résous l'équation.",
+      "enonce": "x² = −9",
+      "indice": "Un carré peut-il être négatif ?",
+      "explication": [
+        "Le carré d'un nombre est toujours positif ou nul.",
+        "Aucun nombre n'a pour carré −9 : pas de solution."
+      ],
+      "verification": "3² = 9 et (−3)² = 9 : jamais −9.",
+      "chronoSecondes": 30,
+      "statut": "relu",
+      "choix": [
+        "Aucune solution",
+        "x = 3 ou x = −3",
+        "x = −3",
+        "x = −4,5"
+      ],
+      "reponse": "Aucune solution"
+    },
+    {
+      "id": "3E-MA-LITT-B-014",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-12",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Cette équation a deux solutions. Donne la plus petite.",
+      "enonce": "(2,5x − 7)(8x − 9,6) = 0",
+      "indice": "Un produit est nul si l'un des facteurs est nul : résous deux petites équations.",
+      "explication": [
+        "2,5x − 7 = 0 donne x = 7 ÷ 2,5 = 2,8.",
+        "8x − 9,6 = 0 donne x = 9,6 ÷ 8 = 1,2.",
+        "La plus petite solution est 1,2."
+      ],
+      "verification": "8 × 1,2 = 9,6 donc 8 × 1,2 − 9,6 = 0 ; 2,5 × 2,8 = 7 donc l'autre facteur s'annule en 2,8.",
+      "statut": "relu",
+      "reponse": "1,2",
+      "reponsesAcceptees": [
+        "1,2",
+        "x=1,2",
+        "x = 1,2",
+        "1,20",
+        "x=1,20",
+        "x = 1,20",
+        "6/5",
+        "x=6/5",
+        "x = 6/5",
+        "1.2",
+        "x=1.2"
+      ],
+      "clavier": "calcul"
+    },
+    {
+      "id": "3E-MA-LITT-B-015",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-MA-12",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Vérifie le développement, puis résous.",
+      "indice": "Développe (x − 2)(x − 3), puis utilise la règle du produit nul.",
+      "explication": [
+        "(x − 2)(x − 3) = x² − 3x − 2x + 6 = x² − 5x + 6.",
+        "Donc x² − 5x + 6 = 0 s'écrit (x − 2)(x − 3) = 0.",
+        "x − 2 = 0 ou x − 3 = 0 : x = 2 ou x = 3."
+      ],
+      "verification": "2² − 5 × 2 + 6 = 4 − 10 + 6 = 0 ; 3² − 5 × 3 + 6 = 9 − 15 + 6 = 0.",
+      "statut": "relu",
+      "texte": "(x − 2)(x − 3) = x² − ___x + ___. Donc x² − 5x + 6 = 0 a deux solutions : la plus petite est ___, la plus grande est ___.",
+      "etiquettes": [
+        "5",
+        "6",
+        "2",
+        "3",
+        "−2",
+        "−3",
+        "1"
+      ],
+      "reponses": [
+        "5",
+        "6",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "3E-MA-LITT-B-016",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-13",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Réponds par un nombre entier d'années.",
+      "enonce": "Un récupérateur d'eau coûte 199 €. Il fait économiser 55 € d'eau par an, mais son entretien coûte 13 € par an. La facture d'eau de la famille est de 545 € par an. Au bout de combien d'années le récupérateur est-il remboursé ?",
+      "indice": "Une donnée ne sert à rien. Calcule d'abord ce qu'on gagne vraiment chaque année.",
+      "explication": [
+        "Gain par an : 55 − 13 = 42 €.",
+        "Après 4 ans : 4 × 42 = 168 €, moins que 199 €.",
+        "Après 5 ans : 5 × 42 = 210 €, plus que 199 €.",
+        "Il faut 5 ans. Les 545 € ne servent pas."
+      ],
+      "verification": "4 × 42 = 168 < 199 ; 5 × 42 = 210 ≥ 199.",
+      "statut": "relu",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-MA-LITT-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-13",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Quelle équation permet de trouver la largeur x ?",
+      "enonce": "Un rectangle a un périmètre de 30 cm. Sa longueur mesure 3 cm de plus que sa largeur x.",
+      "indice": "Écris la longueur avec x. Le périmètre, c'est le tour complet du rectangle : 4 côtés.",
+      "explication": [
+        "Longueur : x + 3.",
+        "Périmètre : 2(x + x + 3) = 30.",
+        "4x + 6 = 30, donc x = 6 : largeur 6 cm, longueur 9 cm."
+      ],
+      "verification": "2 × (6 + 9) = 30.",
+      "chronoSecondes": 30,
+      "statut": "relu",
+      "choix": [
+        "2(x + x + 3) = 30",
+        "x + x + 3 = 30",
+        "x(x + 3) = 30",
+        "2x + 3 = 30"
+      ],
+      "reponse": "2(x + x + 3) = 30"
+    },
+    {
+      "id": "3E-MA-LITT-B-018",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-13",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Donne le plus petit des trois nombres.",
+      "enonce": "La somme de trois nombres entiers qui se suivent est 96.",
+      "indice": "Appelle n le plus petit. Les deux suivants s'écrivent avec n.",
+      "explication": [
+        "n + (n + 1) + (n + 2) = 96",
+        "3n + 3 = 96",
+        "3n = 93, donc n = 31."
+      ],
+      "verification": "31 + 32 + 33 = 96.",
+      "statut": "relu",
+      "reponse": "31",
+      "reponsesAcceptees": [
+        "31"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-MA-LITT-B-019",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-MA-08",
+      "source": "Attendus de fin d'année de 3e et repères annuels de progression cycle 4, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme de cycle 4 (BO n° 31 du 30 juillet 2020)",
+      "consigne": "Relie chaque expression à sa forme sans parenthèses.",
+      "indice": "Le moins devant la parenthèse change le signe de chaque terme, y compris les termes déjà négatifs.",
+      "explication": [
+        "−(x − 4) = −x + 4.",
+        "−(−x − 4) = x + 4.",
+        "−(x + 4) = −x − 4.",
+        "−(4 − x) = −4 + x = x − 4."
+      ],
+      "verification": "Pour x = 1 : −(1 − 4) = 3 = −1 + 4 ; −(−1 − 4) = 5 = 1 + 4 ; −(1 + 4) = −5 = −1 − 4 ; −(4 − 1) = −3 = 1 − 4.",
+      "statut": "relu",
+      "paires": [
+        [
+          "−(x − 4)",
+          "−x + 4"
+        ],
+        [
+          "−(−x − 4)",
+          "x + 4"
+        ],
+        [
+          "−(x + 4)",
+          "−x − 4"
+        ],
+        [
+          "−(4 − x)",
+          "x − 4"
+        ]
+      ]
+    },
+    {
+      "id": "3E-MA-LITT-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-09",
+      "source": "Programme de mathématiques de seconde (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026) ; en 3e, seules a² − b² et (a + b)(a − b) sont attendues (attendus de fin d'année de 3e, eduscol 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Développe avec la formule.",
+      "enonce": "(x − 7)²   [rappel : (a − b)² = a² − 2ab + b²]",
+      "indice": "Ici a = x et b = 7. Combien vaut 2ab ?",
+      "explication": [
+        "a = x, b = 7.",
+        "a² = x² ; 2ab = 2 × x × 7 = 14x ; b² = 49.",
+        "(x − 7)² = x² − 14x + 49."
+      ],
+      "verification": "Pour x = 1 : (−6)² = 36 et 1 − 14 + 49 = 36.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "x² − 14x + 49",
+        "x² − 49",
+        "x² + 49",
+        "x² − 7x + 49"
+      ],
+      "reponse": "x² − 14x + 49"
+    },
+    {
+      "id": "3E-MA-LITT-F-002",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "3E-MA-09",
+      "source": "Programme de mathématiques de seconde (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026) ; en 3e, seules a² − b² et (a + b)(a − b) sont attendues (attendus de fin d'année de 3e, eduscol 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Développe avec (a + b)² = a² + 2ab + b².",
+      "indice": "Ici a = 3x et b = 4. Attention : (3x)² = 9x².",
+      "explication": [
+        "a² = (3x)² = 9x².",
+        "2ab = 2 × 3x × 4 = 24x.",
+        "b² = 16.",
+        "(3x + 4)² = 9x² + 24x + 16."
+      ],
+      "verification": "Pour x = 1 : 7² = 49 et 9 + 24 + 16 = 49.",
+      "statut": "relu",
+      "texte": "(3x + 4)² = ___x² + ___x + ___",
+      "etiquettes": [
+        "9",
+        "24",
+        "16",
+        "12",
+        "6",
+        "8"
+      ],
+      "reponses": [
+        "9",
+        "24",
+        "16"
+      ]
+    },
+    {
+      "id": "3E-MA-LITT-F-003",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "3E-MA-10",
+      "source": "Programme de mathématiques de seconde (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026) ; en 3e, seules a² − b² et (a + b)(a − b) sont attendues (attendus de fin d'année de 3e, eduscol 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Factorise avec (a − b)² = a² − 2ab + b².",
+      "indice": "4x² est le carré de quoi ? Et 25 ?",
+      "explication": [
+        "4x² = (2x)² et 25 = 5².",
+        "2 × 2x × 5 = 20x : c'est bien le terme du milieu.",
+        "4x² − 20x + 25 = (2x − 5)²."
+      ],
+      "verification": "(2x − 5)² = 4x² − 20x + 25 ; pour x = 1 : 9 = 4 − 20 + 25.",
+      "statut": "relu",
+      "texte": "4x² − 20x + 25 = (___x − ___)²",
+      "etiquettes": [
+        "2",
+        "5",
+        "4",
+        "25",
+        "10"
+      ],
+      "reponses": [
+        "2",
+        "5"
+      ]
+    },
+    {
+      "id": "3E-MA-LITT-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-09",
+      "source": "Programme de mathématiques de seconde (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026) ; en 3e, seules a² − b² et (a + b)(a − b) sont attendues (attendus de fin d'année de 3e, eduscol 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule de tête avec (a + b)² = a² + 2ab + b².",
+      "enonce": "101² = (100 + 1)²",
+      "indice": "a = 100, b = 1 : calcule a², 2ab, b², puis ajoute.",
+      "explication": [
+        "100² = 10 000",
+        "2 × 100 × 1 = 200",
+        "1² = 1",
+        "101² = 10 000 + 200 + 1 = 10 201."
+      ],
+      "verification": "101 × 101 = 101 × 100 + 101 = 10 100 + 101 = 10 201.",
+      "statut": "relu",
+      "reponse": "10201",
+      "reponsesAcceptees": [
+        "10201",
+        "10 201"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-MA-LITT-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-09",
+      "source": "Programme de mathématiques de seconde (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026) ; en 3e, seules a² − b² et (a + b)(a − b) sont attendues (attendus de fin d'année de 3e, eduscol 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule de tête avec (a − b)² = a² − 2ab + b².",
+      "enonce": "99² = (100 − 1)²",
+      "indice": "a = 100, b = 1. Attention au signe du terme du milieu.",
+      "explication": [
+        "100² = 10 000",
+        "2 × 100 × 1 = 200",
+        "1² = 1",
+        "99² = 10 000 − 200 + 1 = 9 801."
+      ],
+      "verification": "99 × 99 = 99 × 100 − 99 = 9 900 − 99 = 9 801.",
+      "statut": "relu",
+      "reponse": "9801",
+      "reponsesAcceptees": [
+        "9801",
+        "9 801"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-MA-LITT-F-006",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-MA-10",
+      "source": "Programme de mathématiques de seconde (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026) ; en 3e, seules a² − b² et (a + b)(a − b) sont attendues (attendus de fin d'année de 3e, eduscol 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque expression à sa forme développée.",
+      "indice": "Deux de ces produits donnent un terme en x, deux n'en donnent pas.",
+      "explication": [
+        "(x + 1)² = x² + 2x + 1.",
+        "(x − 1)² = x² − 2x + 1.",
+        "(x + 1)(x − 1) = x² − 1.",
+        "(1 − x)(1 + x) = 1 − x²."
+      ],
+      "verification": "Pour x = 2 : 9 = 4 + 4 + 1 ; 1 = 4 − 4 + 1 ; 3 = 4 − 1 ; −3 = 1 − 4.",
+      "statut": "relu",
+      "paires": [
+        [
+          "(x + 1)²",
+          "x² + 2x + 1"
+        ],
+        [
+          "(x − 1)²",
+          "x² − 2x + 1"
+        ],
+        [
+          "(x + 1)(x − 1)",
+          "x² − 1"
+        ],
+        [
+          "(1 − x)(1 + x)",
+          "1 − x²"
+        ]
+      ]
+    },
+    {
+      "id": "3E-MA-LITT-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-10",
+      "source": "Programme de mathématiques de seconde (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026) ; en 3e, seules a² − b² et (a + b)(a − b) sont attendues (attendus de fin d'année de 3e, eduscol 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Factorise.",
+      "enonce": "9x² + 6x + 1",
+      "indice": "Cherche une forme (a + b)² : quels sont a² et b² ?",
+      "explication": [
+        "9x² = (3x)² et 1 = 1².",
+        "2 × 3x × 1 = 6x : c'est bien le terme du milieu.",
+        "9x² + 6x + 1 = (3x + 1)²."
+      ],
+      "verification": "(3x + 1)² = 9x² + 6x + 1 ; pour x = 1 : 16 = 9 + 6 + 1.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "(3x + 1)²",
+        "(9x + 1)²",
+        "(3x + 1)(3x − 1)",
+        "(3x + 6)²"
+      ],
+      "reponse": "(3x + 1)²"
+    },
+    {
+      "id": "3E-MA-LITT-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-11",
+      "source": "Programme de mathématiques de seconde (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Résous l'inéquation.",
+      "enonce": "2x + 1 < 9",
+      "indice": "On résout comme une équation : on enlève 1, puis on divise par 2 (positif).",
+      "explication": [
+        "2x < 8",
+        "On divise par 2, nombre positif : le sens ne change pas.",
+        "x < 4."
+      ],
+      "verification": "x = 3 : 7 < 9 vrai ; x = 4 : 9 < 9 faux ; x = 5 : 11 < 9 faux.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "x < 4",
+        "x > 4",
+        "x < 5",
+        "x < 3"
+      ],
+      "reponse": "x < 4"
+    },
+    {
+      "id": "3E-MA-LITT-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-11",
+      "source": "Programme de mathématiques de seconde (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Résous l'inéquation.",
+      "enonce": "−3x + 2 ≥ 11",
+      "indice": "Diviser par un nombre négatif change le sens de l'inégalité.",
+      "explication": [
+        "−3x ≥ 9",
+        "On divise par −3, négatif : ≥ devient ≤.",
+        "x ≤ −3."
+      ],
+      "verification": "x = −3 : 9 + 2 = 11 ≥ 11 vrai ; x = −4 : 14 ≥ 11 vrai ; x = 0 : 2 ≥ 11 faux.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "x ≤ −3",
+        "x ≥ −3",
+        "x ≤ 3",
+        "x ≥ 3"
+      ],
+      "reponse": "x ≤ −3"
+    },
+    {
+      "id": "3E-MA-LITT-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-11",
+      "source": "Programme de mathématiques de seconde (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Quel intervalle donne toutes les solutions ?",
+      "enonce": "x − 5 > −2",
+      "indice": "Résous d'abord. Le crochet est tourné vers l'extérieur quand la borne n'est pas comprise.",
+      "explication": [
+        "x > −2 + 5, donc x > 3.",
+        "3 n'est pas solution (inégalité stricte) : crochet ouvert.",
+        "Solutions : ]3 ; +∞[."
+      ],
+      "verification": "x = 3 : −2 > −2 faux ; x = 4 : −1 > −2 vrai.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "]3 ; +∞[",
+        "[3 ; +∞[",
+        "]−∞ ; 3[",
+        "]−7 ; +∞["
+      ],
+      "reponse": "]3 ; +∞["
+    },
+    {
+      "id": "3E-MA-LITT-F-011",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Programme de mathématiques de seconde (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Donne le plus grand nombre entier solution.",
+      "enonce": "5x − 3 < 2x + 12",
+      "indice": "Résous l'inéquation, puis regarde si la borne est comprise.",
+      "explication": [
+        "5x − 2x < 12 + 3",
+        "3x < 15",
+        "x < 5 : 5 n'est pas solution, le plus grand entier est 4."
+      ],
+      "verification": "x = 4 : 17 < 20 vrai ; x = 5 : 22 < 22 faux.",
+      "statut": "relu",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4",
+        "x=4",
+        "x = 4"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-MA-LITT-F-012",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Programme de mathématiques de seconde (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Donne le plus petit nombre entier solution.",
+      "enonce": "−2x + 7 ≤ 1",
+      "indice": "Attention : en divisant par un nombre négatif, le sens change.",
+      "explication": [
+        "−2x ≤ −6",
+        "On divise par −2 : ≤ devient ≥.",
+        "x ≥ 3 : le plus petit entier est 3."
+      ],
+      "verification": "x = 3 : −6 + 7 = 1 ≤ 1 vrai ; x = 2 : −4 + 7 = 3 ≤ 1 faux.",
+      "statut": "relu",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3",
+        "x=3",
+        "x = 3"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-MA-LITT-F-013",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-12",
+      "source": "Programme de mathématiques de seconde (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Résous l'équation.",
+      "enonce": "(2x − 6) / (x + 1) = 0",
+      "indice": "Un quotient est nul quand son numérateur est nul… et son dénominateur ne l'est pas.",
+      "explication": [
+        "Numérateur nul : 2x − 6 = 0, donc x = 3.",
+        "Dénominateur pour x = 3 : 3 + 1 = 4, pas nul.",
+        "Solution : x = 3."
+      ],
+      "verification": "(2 × 3 − 6) / (3 + 1) = 0 / 4 = 0.",
+      "statut": "relu",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3",
+        "x=3",
+        "x = 3"
+      ],
+      "clavier": "calcul"
+    },
+    {
+      "id": "3E-MA-LITT-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-12",
+      "source": "Programme de mathématiques de seconde (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Résous l'équation.",
+      "enonce": "(x² − 9) / (x − 3) = 0",
+      "indice": "On ne peut pas diviser par 0 : une valeur est interdite.",
+      "explication": [
+        "Numérateur nul : x² = 9, donc x = 3 ou x = −3.",
+        "Pour x = 3 le dénominateur vaut 0 : valeur interdite.",
+        "Seule solution : x = −3."
+      ],
+      "verification": "x = −3 : (9 − 9) / (−3 − 3) = 0 / (−6) = 0 ; x = 3 : division par 0, impossible.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "x = −3",
+        "x = 3 ou x = −3",
+        "x = 3",
+        "Aucune solution"
+      ],
+      "reponse": "x = −3"
+    },
+    {
+      "id": "3E-MA-LITT-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-12",
+      "source": "Programme de mathématiques de seconde (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Pour quelles valeurs de x ce produit est-il strictement négatif ?",
+      "enonce": "(x − 1)(x + 2)",
+      "indice": "Fais un tableau de signes : chaque facteur change de signe en une valeur.",
+      "explication": [
+        "x − 1 s'annule en 1, x + 2 en −2.",
+        "Entre −2 et 1, les deux facteurs sont de signes contraires : produit négatif.",
+        "Ailleurs, ils ont le même signe : produit positif."
+      ],
+      "verification": "x = 0 : (−1) × 2 = −2 < 0 ; x = 2 : 1 × 4 = 4 > 0 ; x = −3 : (−4) × (−1) = 4 > 0.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "−2 < x < 1",
+        "x < −2 ou x > 1",
+        "−1 < x < 2",
+        "x > 1"
+      ],
+      "reponse": "−2 < x < 1"
+    },
+    {
+      "id": "3E-MA-LITT-F-016",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "3E-MA-11",
+      "source": "Programme de mathématiques de seconde (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris l'ensemble des solutions sous forme d'intervalle.",
+      "indice": "Résous 3x − 6 ≤ 0. La borne est-elle comprise ?",
+      "explication": [
+        "3x ≤ 6, donc x ≤ 2.",
+        "Tous les nombres jusqu'à 2, 2 compris.",
+        "Intervalle : ]−∞ ; 2]."
+      ],
+      "verification": "x = 2 : 0 ≤ 0 vrai ; x = 3 : 3 ≤ 0 faux ; x = −10 : −36 ≤ 0 vrai.",
+      "statut": "relu",
+      "texte": "3x − 6 ≤ 0 a pour solutions ]___ ; ___]",
+      "etiquettes": [
+        "−∞",
+        "2",
+        "+∞",
+        "−2",
+        "3"
+      ],
+      "reponses": [
+        "−∞",
+        "2"
+      ]
+    },
+    {
+      "id": "3E-MA-LITT-F-017",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-MA-11",
+      "source": "Programme de mathématiques de seconde (arrêté du 26 février 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque inégalité à son intervalle.",
+      "indice": "Crochet tourné vers le nombre : il est compris. Tourné vers l'extérieur : il ne l'est pas.",
+      "explication": [
+        "x > 2 : ]2 ; +∞[ (2 exclu).",
+        "x ≥ 2 : [2 ; +∞[ (2 compris).",
+        "x < 2 : ]−∞ ; 2[.",
+        "x ≤ 2 : ]−∞ ; 2]."
+      ],
+      "verification": "Test de 2 : solution de x ≥ 2 et x ≤ 2 seulement ; les crochets fermés sont du côté de 2 dans [2 ; +∞[ et ]−∞ ; 2].",
+      "statut": "relu",
+      "paires": [
+        [
+          "x > 2",
+          "]2 ; +∞["
+        ],
+        [
+          "x ≥ 2",
+          "[2 ; +∞["
+        ],
+        [
+          "x < 2",
+          "]−∞ ; 2["
+        ],
+        [
+          "x ≤ 2",
+          "]−∞ ; 2]"
+        ]
+      ]
+    }
+  ]
+}
