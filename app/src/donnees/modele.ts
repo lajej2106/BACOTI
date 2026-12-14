@@ -2,6 +2,7 @@
 // Référence : docs/archi/adr-001-pile.md § 4.2.
 
 import type { Intensite, Niveau } from '../jeu/banque';
+import type { ReglagesVoix } from '../voix';
 
 /** Version du format. Toute évolution : version + 1 et une migration dans `stockage.ts`. */
 export const VERSION = 1;
@@ -12,6 +13,10 @@ export interface Reglages {
   son: boolean;
   voix: boolean;
   moinsAnimations: boolean;
+  /** Clé du service de transcription (Google) : propre à l'appareil, jamais dans le fichier d'export. */
+  cleTranscription?: string;
+  /** Voix de Bacoti choisie ; absent = préréglage d'origine (complété à la lecture par `completerReglagesVoix`). */
+  voixBacoti?: ReglagesVoix;
 }
 
 export interface Profil {

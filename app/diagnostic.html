@@ -10,7 +10,7 @@
 <body>
   <main class="diagnostic">
     <h1 class="titre">Diagnostic de l'appareil</h1>
-    <p>Rien n'est envoyé nulle part : les résultats restent sur cette page.</p>
+    <p>Les résultats restent sur cette page. Seul l'essai de reconnaissance complète peut envoyer le son dit à Google, si une clé est saisie dans les réglages du jeu.</p>
     <p class="retour"><a class="btn btn-discret" href="index.html">Retour au jeu</a></p>
 
     <section class="panneau">
@@ -65,6 +65,18 @@
         <button class="btn btn-sec" type="button" id="rec-bouton">Enregistrer 3 s puis réécouter</button>
       </div>
       <audio id="rec-lecteur" controls hidden></audio>
+    </section>
+
+    <section class="panneau">
+      <h2 class="titre">Reconnaissance complète (micro du jeu)</h2>
+      <dl class="verdict">
+        <dt>Clé Google dans les réglages</dt><dd id="complet-cle"></dd>
+        <dt>Essai</dt><dd id="complet-essai"></dd>
+        <dt>Moteur qui a répondu</dt><dd id="complet-moteur"></dd>
+      </dl>
+      <div class="actions">
+        <button class="btn btn-sec" type="button" id="complet-bouton">Essayer la reconnaissance complète</button>
+      </div>
     </section>
 
     <section class="panneau">

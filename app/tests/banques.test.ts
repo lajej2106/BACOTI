@@ -39,9 +39,9 @@ describe('banques réelles (contenu/banques)', () => {
 describe('validateur : exemples valides, un par type', () => {
   const exemples = listerJson(dossierExemples);
 
-  it('couvre les 12 types', () => {
+  it('couvre les 14 types', () => {
     const types = exemples.map((e) => (lire(dossierExemples, e) as { exercices: { type: string }[] }).exercices[0]!.type);
-    expect(types.sort()).toEqual(['corriger', 'dictee', 'ecouter', 'geometrie', 'paires', 'placer', 'qcm', 'ranger', 'saisie', 'trier', 'trous', 'vrai-faux']);
+    expect(types.sort()).toEqual(['corriger', 'dictee', 'ecouter', 'geometrie', 'lire', 'oral', 'paires', 'placer', 'qcm', 'ranger', 'saisie', 'trier', 'trous', 'vrai-faux']);
   });
 
   it.each(exemples)('%s est accepté', (fichier) => {
@@ -66,7 +66,13 @@ describe('validateur : une violation refusée par règle', () => {
   it.each<[string, string, (b: { plateau: Ex; exercices: Ex[] }, e: Ex) => void, string]>([
     ['champ obligatoire manquant', 'qcm', (_b, e) => { delete e.indice; }, 'indice obligatoire'],
     ['intensité inconnue', 'qcm', (_b, e) => { e.intensite = 'tiede'; }, 'intensite inconnue'],
-    ['type pas encore géré', 'qcm', (_b, e) => { e.type = 'lire'; }, 'type inconnu'],
+    ['type pas encore géré (camera)', 'qcm', (_b, e) => { e.type = 'camera'; }, 'type inconnu'],
+    ['lire : texteALire vide', 'lire', (_b, e) => { e.texteALire = '  '; }, 'texteALire obligatoire'],
+    ['lire : seuil à 0', 'lire', (_b, e) => { e.seuil = 0; }, 'seuil'],
+    ['lire : seuil supérieur à 1', 'lire', (_b, e) => { e.seuil = 1.2; }, 'seuil'],
+    ['oral : reponse hors reponsesAcceptees', 'oral', (_b, e) => { e.reponsesAcceptees = ['douze']; }, 'absente de reponsesAcceptees'],
+    ['oral : reponsesAcceptees vide', 'oral', (_b, e) => { e.reponsesAcceptees = []; }, 'reponsesAcceptees'],
+    ['oral : nombre sans écriture en chiffres', 'oral', (_b, e) => { e.reponse = 'douze'; e.reponsesAcceptees = ['douze', 'une douzaine']; }, 'chiffres'],
     ['statut inconnu', 'qcm', (_b, e) => { e.statut = 'publie'; }, 'statut'],
     ['relu avec source à confirmer', 'qcm', (_b, e) => { e.statut = 'relu'; e.source = 'à confirmer'; }, 'statut relu interdit'],
     ['niveau du plateau inconnu', 'qcm', (b) => { b.plateau.niveau = 'ce3'; }, 'plateau.niveau inconnu'],

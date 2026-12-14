@@ -6,7 +6,7 @@ type Obj = Record<string, unknown>;
 const NIVEAUX = ['cp', 'ce1', 'ce2', 'cm1', 'cm2', '6e', '5e', '4e', '3e'];
 const MATIERES = ['francais', 'maths', 'anglais', 'emc', 'sciences', 'histoire-geo', 'sciences-techno', 'svt', 'physique-chimie', 'technologie'];
 const INTENSITES = ['normal', 'bouillant', 'feu'];
-const TYPES = ['qcm', 'vrai-faux', 'trier', 'ranger', 'paires', 'saisie', 'dictee', 'ecouter', 'placer', 'trous', 'corriger', 'geometrie'];
+const TYPES = ['qcm', 'vrai-faux', 'trier', 'ranger', 'paires', 'saisie', 'dictee', 'ecouter', 'placer', 'trous', 'corriger', 'geometrie', 'lire', 'oral'];
 
 const estObjet = (v: unknown): v is Obj => typeof v === 'object' && v !== null && !Array.isArray(v);
 const estTexte = (v: unknown): v is string => typeof v === 'string' && v.trim() !== '';
@@ -153,6 +153,19 @@ function validerExercice(ex: Obj, niveau: string, refuser: (regle: string) => vo
     else {
       if (estTexte(ex.texte) && ex.texte.split('___').length - 1 !== ex.reponses.length) refuser('nombre de ___ différent du nombre de reponses');
       if (Array.isArray(ex.etiquettes) && ex.reponses.some((r) => !(ex.etiquettes as unknown[]).includes(r))) refuser('reponse absente de etiquettes');
+    }
+  } else if (t === 'lire') {
+    if (!estTexte(ex.texteALire)) refuser('texteALire obligatoire');
+    if (ex.seuil !== undefined && !(typeof ex.seuil === 'number' && ex.seuil > 0 && ex.seuil <= 1)) refuser('seuil : nombre dans ]0 ; 1]');
+  } else if (t === 'oral') {
+    if (!estTexte(ex.reponse)) refuser('reponse obligatoire');
+    if (!estListeTextes(ex.reponsesAcceptees, 1, 99)) refuser('reponsesAcceptees : liste non vide');
+    else if (estTexte(ex.reponse)) {
+      const acceptees = ex.reponsesAcceptees.map(nettoyer);
+      if (!acceptees.includes(nettoyer(ex.reponse))) refuser('reponse absente de reponsesAcceptees');
+      else if (!acceptees.some((r) => /\d/.test(r)) && !(acceptees.length === 1 && !/\d/.test(ex.reponse))) {
+        refuser('reponsesAcceptees : au moins une écriture en chiffres (ou un seul mot)');
+      }
     }
   } else if (t === 'geometrie') {
     validerGeometrie(ex, refuser);

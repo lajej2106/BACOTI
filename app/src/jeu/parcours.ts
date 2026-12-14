@@ -93,6 +93,7 @@ export function texteBonneReponse(ex: Exercice): string {
     case 'ecouter':
     case 'saisie':
     case 'dictee':
+    case 'oral':
       return ex.reponse;
     case 'vrai-faux':
       return ex.reponse ? 'Vrai' : 'Faux';
@@ -112,6 +113,8 @@ export function texteBonneReponse(ex: Exercice): string {
       return ex.fautes.map((f) => `${f.faux} → ${f.correct}`).join(' · ');
     case 'geometrie':
       return ''; // une figure ne se dit pas en texte : pas de Souffleur sur ces cases
+    case 'lire':
+      return ''; // le texte est déjà sous les yeux de l'enfant : pas de Souffleur
   }
 }
 

@@ -1,0 +1,61 @@
+/* Cases micro : « lire » (et le bloc micro repris par « oral »). */
+.lire-texte {
+  margin: 0 0 1.2rem;
+  padding: .6rem 1rem;
+  border-radius: var(--rayon, 18px);
+  background: var(--surface-2);
+  box-shadow: inset 0 0 0 3px var(--bord);
+  text-align: center;
+  font-size: calc(2.4rem * var(--echelle, 1));
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.micro { margin-bottom: 1rem; }
+
+.btn-micro {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .6rem;
+  min-width: min(100%, 16rem);
+  min-height: calc(var(--cible, 64px) * 1.4);
+  margin: 0 auto .6rem;
+  padding: .5em 2em;
+  border: 0;
+  border-radius: var(--rayon, 18px);
+  background: var(--accent-2);
+  color: var(--tuile-encre);
+  font-family: var(--police-titre);
+  font-weight: var(--titre-graisse, 700);
+  font-size: calc(1.9rem * var(--echelle, 1));
+  box-shadow: 0 0 0 2px var(--accent-2), 0 0 24px rgb(45 226 230 / .45);
+}
+.btn-micro:active { transform: translateY(2px); }
+/* « J'écoute » : couleur et anneau changent, sans animation. */
+.btn-micro.ecoute {
+  background: var(--accent);
+  color: var(--accent-encre);
+  box-shadow: 0 0 0 4px var(--encre), 0 0 0 8px var(--accent), 0 0 32px rgb(255 61 187 / .6);
+}
+.btn-micro:disabled { opacity: .7; cursor: default; }
+
+.micro-etat {
+  margin: 0;
+  min-height: 1.5em;
+  text-align: center;
+  color: var(--encre);
+  font-weight: 700;
+  font-size: calc(1.2rem * var(--echelle, 1));
+}
+
+.lire-declare {
+  display: flex;
+  margin: 0 auto;
+  font-size: calc(1.3rem * var(--echelle, 1));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-micro:active { transform: none; }
+}

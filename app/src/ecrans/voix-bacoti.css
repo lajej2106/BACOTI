@@ -1,0 +1,28 @@
+/* Voix de Bacoti : préréglages, curseurs, choix de la voix. Mots et boutons communs : app.css, reglages.css. */
+.voix-corps { width: min(760px, 100% - 2rem); }
+.voix-panneau { display: flex; flex-direction: column; gap: .8rem; }
+.voix-panneau .btn { align-self: flex-start; }
+
+.tuiles-voix { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: .8rem; }
+.tuile-voix {
+  display: flex; flex-direction: column; align-items: center; gap: .3rem; min-height: var(--cible); padding: .6rem .4rem;
+  border: 0; border-radius: var(--rayon-petit); background: var(--surface-2); color: var(--encre);
+  box-shadow: 0 0 0 2px var(--bord); font: inherit; font-weight: 700; font-size: calc(1.05rem * var(--echelle));
+  transition: transform .1s;
+}
+.tuile-voix:hover { transform: translateY(-3px); box-shadow: 0 0 0 2px var(--accent-2), 0 0 18px rgb(45 226 230 / .4); }
+.tuile-voix[aria-pressed="true"] { background: var(--accent); color: var(--accent-encre); }
+.tuile-voix-bacoti { width: 72px; height: 72px; display: block; }
+.tuile-voix-bacoti svg { width: 100%; height: 100%; }
+
+.curseur-voix { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .2rem 1rem; }
+.curseur-voix .reglages-lib { grid-column: 1 / -1; margin: 0; }
+.curseur-voix input { width: 100%; min-height: 44px; accent-color: var(--accent-2); }
+.curseur-valeur { min-width: 4.5ch; text-align: right; font-weight: 700; font-size: calc(1.1rem * var(--echelle)); font-variant-numeric: tabular-nums; }
+
+.liste-voix { max-width: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tuile-voix { transition: none; }
+  .tuile-voix:hover { transform: none; }
+}

@@ -154,6 +154,12 @@ export function exporter(storage: StockageWeb, maintenant: Date = new Date()): s
   for (const cle of clesBacoti(storage)) {
     donnees[cle] = genreDe(cle) ? lire(storage, cle, horloge) : storage.getItem(cle);
   }
+  // La clé du service de transcription reste sur l'appareil : le fichier peut circuler.
+  const profil = donnees[CLE_PROFIL];
+  if (estObjet(profil) && estObjet(profil.reglages)) {
+    const { cleTranscription: _, ...reglages } = profil.reglages;
+    donnees[CLE_PROFIL] = { ...profil, reglages };
+  }
   return JSON.stringify({ application: 'bacoti', version: VERSION, date: maintenant.toISOString(), donnees }, null, 2);
 }
 

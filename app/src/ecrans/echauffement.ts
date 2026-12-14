@@ -3,8 +3,7 @@
 import './echauffement.css';
 import { ageDe, type Age, type Ecran } from '../app';
 import { dessinerBacoti } from '../bacoti/bacoti';
-import type { Intensite, Niveau } from '../jeu/banque';
-import { codesGenerateurs, genererQuestion } from '../jeu/generateurs';
+import { codeDe, genererQuestion } from '../jeu/generateurs';
 import { apresReponse, etatInitial } from '../jeu/generateurs/seance';
 import { finEchauffement, jourDeJeu } from '../jeu/echauffement';
 import { prixPasserEchauffement } from '../jeu/economie';
@@ -20,12 +19,6 @@ const PHRASES: Record<Age, (prix: number) => string> = {
   grand: (prix) => `Balance de 5 min. Sinon c’est ${prix} Cotis, à toi de voir.`,
 };
 const TITRE = '5 minutes de calcul mental et on lance le concert !';
-
-/** Code du générateur d'une question (`ECH-<niveau>-<code>-<valeurs>`) ; les codes peuvent contenir un tiret (PB-PROP). */
-function codeDe(id: string, niveau: Niveau, intensite: Intensite): string | undefined {
-  const fin = id.split('-').slice(2).join('-');
-  return codesGenerateurs(niveau, intensite).filter((c) => fin.startsWith(`${c}-`)).sort((a, b) => b.length - a.length)[0];
-}
 
 function minutesSecondes(ms: number): string {
   const secondes = Math.ceil(Math.max(0, ms) / 1000);
@@ -105,6 +98,7 @@ export const ecran: Ecran = (zone, contexte) => {
     const lire = bouton('', 'btn btn-sec btn-rond que-petit', () => void parler(TITRE, 'fr', { obligatoire: true }));
     lire.setAttribute('aria-label', 'Écouter');
     lire.append(ic('i-hp'));
+    if (dejaFait) actions.append(bouton('Retour à l’accueil', 'btn btn-discret', () => contexte.naviguer('accueil')));
     phase(() => section('X12', TITRE, lire, bulle, serieDe(partie.echauffement.serie), actions));
   }
 
@@ -118,7 +112,7 @@ export const ecran: Ecran = (zone, contexte) => {
   function seance(): () => void {
     let etat = etatInitial(stockage.lirePartie(niveau).echauffement.derniereIntensite);
     let justes = 0;
-    let fausseSurCetteQuestion = false;
+    const dejaFait = stockage.lirePartie(niveau).echauffement.dernierJour === jourDeJeu(new Date());
     const dejaPosees = new Set<string>();
     let precedente: { code?: string } = {};
     const fin = performance.now() + DUREE_MS;
@@ -137,19 +131,20 @@ export const ecran: Ecran = (zone, contexte) => {
       aides: false,
       enregistrer: false,
       enchainer: 800,
+      unEssai: true,
+      // Sortir n'est permis que si l'échauffement du jour est fait : sinon ce serait un moyen de contourner « Passer ».
+      quitter: dejaFait ? { libelle: 'Arrêter', action: () => contexte.naviguer('accueil') } : undefined,
       titre: () => 'La Balance',
       // Les 5 minutes écoulées, la question en cours se termine puis la séance s'arrête.
       prochaine: () => {
         if (performance.now() >= fin) return null;
-        fausseSurCetteQuestion = false;
         const question = genererQuestion(niveau, etat.intensite, Math.random, undefined, { code: precedente.code, ids: dejaPosees });
         dejaPosees.add(question.id);
-        precedente = { code: codeDe(question.id, niveau, etat.intensite) };
+        precedente = { code: codeDe(question) };
         return question;
       },
       surReponse: (juste) => {
-        if (juste && !fausseSurCetteQuestion) justes += 1;
-        if (!juste) fausseSurCetteQuestion = true;
+        if (juste) justes += 1;
         etat = apresReponse(etat, juste);
         intensite.textContent = NOMS_INTENSITES[etat.intensite];
       },

@@ -1,7 +1,7 @@
 // Navigation : un seul écran à l'écran, chargé à la demande depuis app/src/ecrans/<nom>.ts.
 // Un écran est une fonction (zone, contexte, params) qui dessine dans la zone et rend sa fonction de nettoyage.
 import './app.css';
-import { activerVoix, arreter } from './voix';
+import { activerVoix, arreter, reglerVoix } from './voix';
 import { jourDeJeu } from './jeu/echauffement';
 import type { Niveau } from './jeu/banque';
 import { poserIcones } from './icones';
@@ -9,7 +9,7 @@ import type { creerStockage } from './donnees/stockage';
 import type { Profil } from './donnees/modele';
 
 export type NomEcran = 'titre' | 'premier-lancement' | 'echauffement' | 'accueil' | 'festival' | 'ambiance'
-  | 'morceau' | 'bilan' | 'reglages' | 'loge' | 'battle';
+  | 'morceau' | 'bilan' | 'reglages' | 'loge' | 'battle' | 'voix-bacoti';
 
 export interface Contexte {
   stockage: ReturnType<typeof creerStockage>;
@@ -77,6 +77,7 @@ export function appliquerProfil(profil: Profil | null): void {
   else delete racine.dataset.age;
   racine.classList.toggle('moins-anim', profil?.reglages.moinsAnimations ?? false);
   activerVoix(profil?.reglages.voix ?? true);
+  reglerVoix(profil?.reglages.voixBacoti);
 }
 
 /** Premier écran après le titre : échauffement tant qu'il n'est pas fait aujourd'hui, sinon accueil. */

@@ -6,7 +6,7 @@ import { dessinerBacoti } from '../bacoti/bacoti';
 import { NIVEAUX } from '../donnees/modele';
 import { MANCHES, chronoDuTour, ordreDesTours, reglesDesJoueurs, vainqueur, type Joueur } from '../jeu/battle';
 import type { Niveau } from '../jeu/banque';
-import { codesGenerateurs, genererQuestion } from '../jeu/generateurs';
+import { codeDe, genererQuestion } from '../jeu/generateurs';
 import { bouton, el, ic } from './festival';
 import { jouerMorceau } from './morceau';
 
@@ -17,12 +17,6 @@ interface Duel {
   surnoms: [string, string];
   classes: [Niveau, Niveau];
   handicap: boolean;
-}
-
-/** Code du générateur d'une question (`ECH-<niveau>-<code>-<valeurs>`) ; les codes peuvent contenir un tiret. */
-function codeDe(id: string, niveau: Niveau): string | undefined {
-  const fin = id.split('-').slice(2).join('-');
-  return codesGenerateurs(niveau, 'normal').filter((c) => fin.startsWith(`${c}-`)).sort((a, b) => b.length - a.length)[0];
 }
 
 export const ecran: Ecran =(zone, contexte) => {
@@ -135,7 +129,7 @@ export const ecran: Ecran =(zone, contexte) => {
           donnee = true;
           const question = genererQuestion(niveau, 'normal', Math.random, undefined, { code: precedent, ids: posees });
           posees.add(question.id);
-          precedent = codeDe(question.id, niveau);
+          precedent = codeDe(question);
           return { ...question, chronoSecondes: chronoDuTour(question.chronoSecondes, coefChrono) };
         },
         surFin: (resultat) => {

@@ -5,6 +5,8 @@ import * as corriger from './corriger';
 import * as dictee from './dictee';
 import * as ecouter from './ecouter';
 import * as geometrie from './geometrie/geometrie';
+import * as lire from './lire';
+import * as oral from './oral';
 import * as paires from './paires';
 import * as placer from './placer';
 import * as qcm from './qcm';
@@ -36,6 +38,8 @@ const CASES: { [T in TypeCase]: Afficheur<T> } = {
   'trous': trous.afficher,
   'corriger': corriger.afficher,
   'geometrie': geometrie.afficher,
+  'lire': lire.afficher,
+  'oral': oral.afficher,
 };
 
 /** Affiche la case du type de l'exercice ; renvoie son nettoyage. */

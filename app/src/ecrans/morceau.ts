@@ -15,6 +15,8 @@ import { arreter, parler } from '../voix';
 import { bouton, el, enTete, ic, pastilleCotis, styleDe, trouverBanque } from './festival';
 
 const TEMPS_BONUS_SECONDES = 15;
+/** Temps ajouté à `enchainer` après une réponse fausse, pour lire la bonne réponse. */
+const LECTURE_BONNE_REPONSE_MS = 2500;
 const FIN_EXPLICATION = 'Cette question reviendra plus tard';
 const ATTENTE: Record<Intensite, ExpressionId> = { normal: 'X02', bouillant: 'X14', feu: 'X15' };
 const AIDES: { aide: Aide; nom: string; icone: string }[] = [
@@ -42,9 +44,10 @@ export interface OptionsMorceau {
   enregistrer?: boolean;
   /** Temps par question en secondes, à la place du `chronoSecondes` de l'exercice. */
   chronoParQuestion?: number;
-  /** Après une bonne réponse, passe seul à la case suivante au bout de ce délai (ms), sans « Continuer ». */
+  /** Passe seul à la case suivante au bout de ce délai (ms) après une bonne réponse, sans « Continuer » ;
+   *  avec `unEssai`, aussi après une fausse, 2,5 s plus tard pour laisser lire la bonne réponse. */
   enchainer?: number;
-  /** Une seule réponse par case : pas de réessai ni d'explication ; juste ou faux, puis on passe. */
+  /** Une seule réponse par case : pas de réessai ni d'explication ; un faux (ou temps écoulé) montre la bonne réponse, puis on passe. */
   unEssai?: boolean;
   /** Prénom mis à la place de {prenom} dans les textes ; défaut : celui du profil (Battle : surnom du joueur). */
   prenom?: string;
@@ -244,8 +247,10 @@ export function jouerMorceau(zone: HTMLElement, options: OptionsMorceau): () => 
     erreur = true;
     aRevoir.add(ex.id);
     if (options.unEssai) {
+      // Une seule réponse : la bonne s'affiche avant de passer.
+      const bonne = remplacerPrenom(texteBonneReponse(original), prenom);
+      dire(bonne ? `${dits.erreur} La réponse : ${bonne}` : dits.erreur, 'X08');
       terminerCase('faux');
-      dire(dits.erreur, 'X08');
       return;
     }
     if (suiteCase.montrerExplication) {
@@ -262,9 +267,9 @@ export function jouerMorceau(zone: HTMLElement, options: OptionsMorceau): () => 
     zoneCase.inert = fin !== 'explication'; // la case reste visible mais ne se touche plus (l'explication, si)
     arreterChrono();
     majAides();
-    if (fin === 'juste' && options.enchainer !== undefined) {
+    if ((fin === 'juste' || fin === 'faux') && options.enchainer !== undefined) {
       suite.replaceChildren();
-      enchainement = setTimeout(caseSuivante, options.enchainer);
+      enchainement = setTimeout(caseSuivante, options.enchainer + (fin === 'faux' ? LECTURE_BONNE_REPONSE_MS : 0));
       return;
     }
     const continuer = bouton('Continuer', 'btn btn-geant', caseSuivante);

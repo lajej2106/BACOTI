@@ -19,6 +19,7 @@ const FAMILLE_DU_NIVEAU: Record<Niveau, Famille> = {
 /** Part des petits problèmes dans une séance : environ 1 question sur 5 (4 calculs pour 1 problème). */
 const PART_DES_PROBLEMES = 0.2;
 /** Nombre de tirages avant d'accepter une question déjà vue (il y a toujours assez de variété en pratique). */
+const INTENSITES: Intensite[] = ['normal', 'bouillant', 'feu'];
 const ESSAIS_MAX = 50;
 
 /** Ce qu'une séance veut éviter : le code de la question précédente et les questions déjà posées. */
@@ -56,6 +57,16 @@ function choisir(liste: Generateur[], hasard: Hasard, exclu?: string): Generateu
   const calculs = sources.filter((g) => !g.probleme);
   const groupe = chance(hasard, PART_DES_PROBLEMES) ? problemes : calculs;
   return parmi(hasard, groupe.length > 0 ? groupe : sources);
+}
+
+/** Code du générateur d'une question (`ECH-<niveau>-<code>-<valeurs>`) ; les codes peuvent contenir un tiret. */
+export function codeDe(question: Exercice): string | undefined {
+  const [, niveau, ...suite] = question.id.split('-');
+  const famille = (Object.keys(CATALOGUES) as Famille[]).find((f) => f.toUpperCase() === niveau);
+  if (!famille) return undefined;
+  const fin = suite.join('-');
+  const codes = INTENSITES.flatMap((i) => CATALOGUES[famille][i].map((g) => g.code));
+  return codes.filter((c) => fin.startsWith(`${c}-`)).sort((a, b) => b.length - a.length)[0];
 }
 
 // ---------- Étiquette « Notion de … » ----------

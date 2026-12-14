@@ -1,5 +1,6 @@
 import './styles/base.css';
 import './styles/diagnostic.css';
+import { cleEnregistree, ecouter } from './ecoute/ecoute';
 
 type Etat = 'ok' | 'non' | 'info';
 
@@ -193,6 +194,32 @@ function diagnostiquerEnregistrement(): void {
   });
 }
 
+/** Les deux moteurs du jeu, comme dans une case micro : 6 s pour dire une phrase. */
+function diagnostiquerReconnaissanceComplete(): void {
+  const cle = cleEnregistree();
+  verdict('complet-cle', cle ? 'présente' : 'absente (seule la reconnaissance du navigateur sera essayée)', cle ? 'ok' : 'info');
+  verdict('complet-essai', 'pas encore essayé');
+  verdict('complet-moteur', '—');
+  const bouton = element<HTMLButtonElement>('complet-bouton');
+  bouton.addEventListener('click', async () => {
+    bouton.disabled = true;
+    verdict('complet-essai', 'dis « le chat dort sur le lit » (6 s)…');
+    verdict('complet-moteur', '—');
+    const resultat = await ecouter('fr', {
+      cle, secondesMax: 6, continu: true,
+      surEtat: (etat) => { if (etat === 'transcription') verdict('complet-essai', 'envoi au service…'); },
+    });
+    if ('indisponible' in resultat) {
+      verdict('complet-essai', `indisponible : ${resultat.indisponible}`, 'non');
+    } else {
+      const texte = resultat.transcription ? `texte reconnu : « ${resultat.transcription} »` : 'rien entendu';
+      verdict('complet-essai', texte, resultat.transcription ? 'ok' : 'non');
+      verdict('complet-moteur', resultat.moteur === 'navigateur' ? 'reconnaissance du navigateur' : 'service Google (enregistrement)', 'info');
+    }
+    bouton.disabled = false;
+  });
+}
+
 function rapport(): string {
   const prefixes: Record<Etat, string> = { ok: 'OK', non: 'NON', info: '--' };
   const lignes: string[] = [`Diagnostic BACOTI du ${new Date().toISOString()}`];
@@ -226,6 +253,7 @@ function brancherCopie(): void {
 diagnostiquerNavigateur();
 diagnostiquerReconnaissance();
 diagnostiquerEnregistrement();
+diagnostiquerReconnaissanceComplete();
 brancherCopie();
 void diagnostiquerVoix();
 void diagnostiquerStockage();

@@ -1,4 +1,4 @@
-// E8 : réglages. Prénom, classe, son, voix, moins d'animations, export et import de la progression.
+// E8 : réglages. Prénom, classe, son, voix, moins d'animations, clé du micro, export et import de la progression.
 import './reglages.css';
 import { appliquerProfil, libelleClasse, type Ecran } from '../app';
 import { exporter, importer, nomFichierExport } from '../donnees/stockage';
@@ -57,7 +57,13 @@ export const ecran: Ecran = (zone, contexte, params) => {
         </div>
         ${interrupteur('son', 'Son')}
         ${interrupteur('voix', 'Voix de Bacoti')}
+        <button type="button" class="btn btn-sec reglages-voix" data-voix>Choisir la voix de Bacoti</button>
         ${interrupteur('moinsAnimations', 'Moins d’animations')}
+        <div class="reglages-micro">
+          <label class="reglages-lib" for="r-cle">Clé du service de reconnaissance vocale (Google)</label>
+          <input id="r-cle" class="saisie" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="aide-cle">
+          <p class="reglages-aide" id="aide-cle">À remplir par un adulte, pour le micro sur iPad. Elle reste sur cet appareil et ne part pas dans le fichier d’export. Seul le son de la réponse est envoyé à Google.</p>
+        </div>
         <div class="reglages-progression">
           <p class="reglages-lib" id="lib-prog">Ma progression</p>
           <div class="reglages-fichiers" role="group" aria-labelledby="lib-prog">
@@ -99,11 +105,19 @@ export const ecran: Ecran = (zone, contexte, params) => {
     else champPrenom.value = profil!.prenom;
   });
 
+  const champCle = zone.querySelector<HTMLInputElement>('#r-cle')!;
+  champCle.value = profil.reglages.cleTranscription ?? '';
+  champCle.addEventListener('change', () => {
+    champCle.value = champCle.value.trim();
+    enregistrer({ reglages: { cleTranscription: champCle.value || undefined } }); // vide : clé retirée
+  });
+
   zone.addEventListener('click', surClic);
   function surClic(ev: MouseEvent): void {
-    const cible = (ev.target as HTMLElement).closest<HTMLElement>('[data-classe], [data-exporter], [data-retour], [data-remplacer], [data-annuler]');
+    const cible = (ev.target as HTMLElement).closest<HTMLElement>('[data-classe], [data-exporter], [data-retour], [data-remplacer], [data-annuler], [data-voix]');
     if (!cible) return;
     if (cible.dataset.retour !== undefined) contexte.naviguer('accueil');
+    else if (cible.dataset.voix !== undefined) contexte.naviguer('voix-bacoti');
     else if (cible.dataset.classe) {
       enregistrer({ classe: cible.dataset.classe as Niveau });
       zone.querySelectorAll<HTMLElement>('[data-classe]').forEach((b) => b.setAttribute('aria-pressed', String(b === cible)));

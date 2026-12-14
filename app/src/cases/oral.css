@@ -1,0 +1,9 @@
+/* Case « oral » : le bloc micro vient de lire.css (importé par lire.ts), le clavier de clavier.css. */
+
+.oral-ou {
+  margin: 0 0 .8rem;
+  text-align: center;
+  color: var(--encre-douce);
+  font-weight: 700;
+  font-size: calc(1.1rem * var(--echelle, 1));
+}

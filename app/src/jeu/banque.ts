@@ -21,7 +21,11 @@ export interface Ecouter extends ExerciceCommun { type: 'ecouter'; texteOral: st
 export interface Placer extends ExerciceCommun { type: 'placer'; droite: { min: number; max: number; pas: number }; reponse: number; tolerance?: number }
 export interface Trous extends ExerciceCommun { type: 'trous'; texte: string; etiquettes: string[]; reponses: string[] }
 export interface Corriger extends ExerciceCommun { type: 'corriger'; texte: string; fautes: { faux: string; correct: string; choix: string[] }[] }
-export type Exercice = Qcm | VraiFaux | Trier | Ranger | Paires | Saisie | Dictee | Ecouter | Placer | Trous | Corriger | Geometrie;
+/** Lire à voix haute ; `langue` absente : français. */
+export interface Lire extends ExerciceCommun { type: 'lire'; texteALire: string; seuil?: number; langue?: 'fr' | 'en' }
+/** Répondre à l'oral ; `langue` absente : français. */
+export interface Oral extends ExerciceCommun { type: 'oral'; reponse: string; reponsesAcceptees: string[]; langue?: 'fr' | 'en' }
+export type Exercice = Qcm | VraiFaux | Trier | Ranger | Paires | Saisie | Dictee | Ecouter | Placer | Trous | Corriger | Geometrie | Lire | Oral;
 
 export interface Plateau { id: string; titre: string; niveau: Niveau; matiere: string; attendus: string[] }
 export interface Banque { plateau: Plateau; exercices: Exercice[] }
@@ -35,4 +39,6 @@ export interface ReponsesParType {
   'trous': string[];                         // une étiquette par trou, dans l'ordre
   'corriger': { faux: string; correction: string }[]; // mots touchés et correction choisie
   'geometrie': ReponseGeometrie;
+  'lire': { transcription: string } | { declare: true };   // declare : « Je l'ai lu », sans micro
+  'oral': { transcription: string } | { saisie: string };   // saisie : réponse tapée au clavier du jeu
 }
