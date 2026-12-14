@@ -1,0 +1,17 @@
+# Local only
+docs/
+maquette/
+.claude/settings.local.json
+*.local
+.env*
+
+# Build
+node_modules/
+dist/
+coverage/
+
+# Editors and system
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
