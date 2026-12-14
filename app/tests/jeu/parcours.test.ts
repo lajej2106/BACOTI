@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import type { Exercice, Intensite } from '../../src/jeu/banque';
 import { gainParcours } from '../../src/jeu/economie';
-import { apresReponse, resultatParcours, tirerParcours } from '../../src/jeu/parcours';
+import { partieNeuve, type PartieNiveau } from '../../src/donnees/modele';
+import { appliquerFinParcours, apresReponse, resultatParcours, tirerParcours } from '../../src/jeu/parcours';
 
 type Type = 'qcm' | 'vrai-faux' | 'saisie';
 
@@ -197,6 +198,77 @@ describe('résultat du parcours', () => {
         }
       }
     }
+  });
+});
+
+describe('fin de parcours enregistrée dans la partie', () => {
+  const resultat = (bonnes: number, intensite: Intensite = 'normal', dejaValide = false) =>
+    resultatParcours({ bonnes, cases: 10, intensite, dejaValide });
+
+  function partie(): PartieNiveau {
+    const p = partieNeuve();
+    p.cotis = 50;
+    p.progression = {
+      'maths-ce1': { normal: { meilleureNote: 16, valide: true, parcours: 3 }, bouillant: { meilleureNote: 8, valide: false, parcours: 1 } },
+      'francais-ce1': { normal: { meilleureNote: 12, valide: true, parcours: 2 } },
+    };
+    p.casesARevoir = { 'maths-ce1': ['a', 'b', 'c'], 'francais-ce1': ['x'] };
+    return p;
+  }
+
+  const fin = (p: PartieNiveau, r: ReturnType<typeof resultatParcours>, extra: { reussies?: string[]; aRevoir?: string[]; intensite?: Intensite } = {}) =>
+    appliquerFinParcours(p, { plateauId: 'maths-ce1', intensite: extra.intensite ?? 'normal', resultat: r, reussies: extra.reussies ?? [], aRevoir: extra.aRevoir ?? [] });
+
+  it('une note plus basse n\'écrase pas la meilleure note', () => {
+    expect(fin(partie(), resultat(5)).progression['maths-ce1'].normal?.meilleureNote).toBe(16);
+  });
+
+  it('une note plus haute remplace la meilleure note', () => {
+    expect(fin(partie(), resultat(9)).progression['maths-ce1'].normal?.meilleureNote).toBe(18);
+  });
+
+  it('validé puis parcours raté : reste validé', () => {
+    expect(fin(partie(), resultat(2, 'normal', true)).progression['maths-ce1'].normal?.valide).toBe(true);
+  });
+
+  it('un parcours réussi valide une intensité pas encore validée', () => {
+    const r = fin(partie(), resultat(10, 'bouillant'), { intensite: 'bouillant' });
+    expect(r.progression['maths-ce1'].bouillant).toEqual({ meilleureNote: 20, valide: true, parcours: 2 });
+  });
+
+  it('première partie d\'une intensité : entrée créée avec 1 parcours', () => {
+    const r = fin(partie(), resultat(4, 'feu'), { intensite: 'feu' });
+    expect(r.progression['maths-ce1'].feu).toEqual({ meilleureNote: 8, valide: false, parcours: 1 });
+  });
+
+  it('compte un parcours de plus', () => {
+    expect(fin(partie(), resultat(7)).progression['maths-ce1'].normal?.parcours).toBe(4);
+  });
+
+  it('ajoute le gain aux Cotis', () => {
+    const r = resultat(7, 'normal', true);
+    expect(fin(partie(), r).cotis).toBe(50 + r.gain);
+  });
+
+  it('cases à revoir : anciennes gardées, nouvelles ajoutées sans doublon, réussies retirées', () => {
+    const r = fin(partie(), resultat(5), { aRevoir: ['d', 'a'], reussies: ['b'] });
+    expect([...r.casesARevoir['maths-ce1']].sort()).toEqual(['a', 'c', 'd']);
+  });
+
+  it('les autres plateaux et intensités sont inchangés', () => {
+    const avant = partie();
+    const r = fin(avant, resultat(7), { aRevoir: ['d'] });
+    expect(r.progression['francais-ce1']).toEqual(avant.progression['francais-ce1']);
+    expect(r.progression['maths-ce1'].bouillant).toEqual(avant.progression['maths-ce1'].bouillant);
+    expect(r.casesARevoir['francais-ce1']).toEqual(['x']);
+    expect(r.achats).toEqual(avant.achats);
+  });
+
+  it('la partie d\'entrée n\'est pas modifiée', () => {
+    const avant = partie();
+    const copie = structuredClone(avant);
+    fin(avant, resultat(10), { aRevoir: ['d'], reussies: ['a'] });
+    expect(avant).toEqual(copie);
   });
 });
 

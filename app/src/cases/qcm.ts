@@ -1,5 +1,6 @@
 import './qcm.css';
 import type { Qcm } from '../jeu/banque';
+import { toucheLibre } from './clavier';
 
 const FORMES = ['triangle', 'losange', 'rond', 'carre'];
 
@@ -27,7 +28,7 @@ export function afficherChoix(zone: HTMLElement, choix: string[], onReponse: (re
 
   // Touches 1 à 4 ; Entrée ou espace valident la tuile qui a le focus (comportement natif d'un bouton).
   const surTouche = (e: KeyboardEvent) => {
-    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (!toucheLibre(zone, e)) return;
     const i = Number(e.key) - 1;
     const reponse = choix[i];
     if (reponse !== undefined) {

@@ -15,6 +15,13 @@ const TOUCHES: Record<TypeClavier, string[][]> = {
   ],
 };
 
+/** Vrai si une touche du clavier physique concerne la case : pas de zone inerte, pas de focus sur un contrôle étranger à la zone. */
+export function toucheLibre(zone: HTMLElement, e: KeyboardEvent): boolean {
+  if (e.ctrlKey || e.metaKey || e.altKey || zone.closest('[inert]')) return false;
+  const cible = e.target instanceof Element ? e.target : null;
+  return !cible || zone.contains(cible) || !cible.closest('button, a, input, select, textarea');
+}
+
 /** Caractères acceptés au clavier physique : exactement ceux de l'écran (majuscules comprises pour les lettres). */
 function caracteresAcceptes(type: TypeClavier): Set<string> {
   const tous = TOUCHES[type].flat();
@@ -30,6 +37,7 @@ export function monterClavier(zone: HTMLElement, type: TypeClavier, onValider: (
   const acceptes = caracteresAcceptes(type);
   let valeur = '';
   let majuscule = false;
+  let envoye = false;
   const lettres: { touche: HTMLButtonElement; c: string }[] = [];
 
   const champ = document.createElement('output');
@@ -52,7 +60,7 @@ export function monterClavier(zone: HTMLElement, type: TypeClavier, onValider: (
   };
   const ajouter = (c: string) => { valeur += c; majuscule = false; maj(); };
   const effacer = () => { valeur = valeur.slice(0, -1); maj(); };
-  const envoyer = () => { if (valeur !== '') onValider(valeur); };
+  const envoyer = () => { if (valeur === '' || envoye) return; envoye = true; onValider(valeur); };
 
   for (const rangee of TOUCHES[type]) {
     const ligne = document.createElement('div');
@@ -76,7 +84,7 @@ export function monterClavier(zone: HTMLElement, type: TypeClavier, onValider: (
   maj();
 
   const surTouche = (e: KeyboardEvent) => {
-    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (envoye || !toucheLibre(zone, e)) return;
     if (e.key === 'Backspace') { e.preventDefault(); effacer(); }
     else if (e.key === 'Enter') { e.preventDefault(); envoyer(); }
     else {

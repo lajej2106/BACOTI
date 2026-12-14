@@ -1,5 +1,6 @@
 import './vrai-faux.css';
 import type { VraiFaux } from '../jeu/banque';
+import { toucheLibre } from './clavier';
 
 const DISTANCE_BALAYAGE = 60;
 
@@ -39,7 +40,7 @@ export function afficher(zone: HTMLElement, _exercice: VraiFaux, options: { onRe
   });
 
   const surTouche = (e: KeyboardEvent) => {
-    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (!toucheLibre(zone, e)) return;
     if (e.key === 'ArrowRight') { e.preventDefault(); repondre(true); }
     else if (e.key === 'ArrowLeft') { e.preventDefault(); repondre(false); }
   };

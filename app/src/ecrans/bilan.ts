@@ -7,7 +7,7 @@ import type { Intensite } from '../jeu/banque';
 import { SEUILS_VALIDATION } from '../jeu/note';
 import { disques } from '../jeu/parcours';
 import { parler } from '../voix';
-import { INTENSITES, NOMS_INTENSITES, bouton, el, ic } from './festival';
+import { INTENSITES, NOMS_INTENSITES, bouton, el, ic, styleDe } from './festival';
 
 export const ecran: Ecran = (zone, contexte, params) => {
   const matiere = String(params.matiere ?? '');
@@ -23,6 +23,7 @@ export const ecran: Ecran = (zone, contexte, params) => {
   const perso = el('div', 'bilan-perso');
   const bacoti = dessinerBacoti(perso, {
     expression: valide ? 'X06' : 'X07', ambiance: intensite, moinsAnimations: profil?.reglages.moinsAnimations,
+    style: profil ? styleDe(contexte.stockage.lirePartie(profil.classe).bacoti.style) : undefined,
   });
 
   const titre = valide ? `Scène validée en ${NOMS_INTENSITES[intensite]} !` : 'Concert terminé';

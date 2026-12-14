@@ -1,7 +1,8 @@
 // E4 Festival : les scènes (plateaux) d'une matière pour la classe de l'enfant, chacune avec ses 3 ambiances.
-// Exporte aussi ce que partagent les écrans du concert (E4 à E7) : banques, noms, phrases de Bacoti, en-tête.
+// Exporte aussi ce que partagent les écrans du concert (E4 à E7) : banques, noms d'ambiance, en-tête.
 import './festival.css';
-import type { Ecran } from '../app';
+import { matiere as infosMatiere, type Ecran } from '../app';
+import { STYLES, type StyleId } from '../bacoti/bacoti';
 import { lireBanques } from '../contenu';
 import { icone } from '../icones';
 import type { Banque, Intensite, Niveau } from '../jeu/banque';
@@ -9,25 +10,6 @@ import type { PartieNiveau } from '../donnees/modele';
 
 export const INTENSITES: Intensite[] = ['normal', 'bouillant', 'feu'];
 export const NOMS_INTENSITES: Record<Intensite, string> = { normal: 'Normal', bouillant: 'Bouillant', feu: 'Je suis en Feu' };
-
-export const NOMS_MATIERES: Record<string, string> = {
-  'francais': 'Français', 'maths': 'Maths', 'anglais': 'Anglais', 'emc': 'EMC', 'sciences': 'Sciences',
-  'histoire-geo': 'Histoire-géo', 'sciences-techno': 'Sciences et technologie', 'svt': 'SVT',
-  'physique-chimie': 'Physique-chimie', 'technologie': 'Technologie',
-};
-
-/** Phrases de Bacoti (06-personnage-et-univers.md, « Comment Bacoti parle »), par cycle. */
-const PHRASES = {
-  cycle2: { bravo: 'Bravo !', erreur: 'Oups ! On réessaie ?', monter: 'Plus fort ?' },
-  cycle3: { bravo: 'Bien joué, ça sonne juste !', erreur: 'Fausse note… mais tu y étais presque !', monter: 'Tu montes le son ? Ambiance Bouillant !' },
-  cycle4: { bravo: 'Propre.', erreur: 'Raté de peu.', monter: 'On passe en Bouillant ?' },
-};
-
-export function phrases(niveau: Niveau) {
-  if (niveau === 'cp' || niveau === 'ce1' || niveau === 'ce2') return PHRASES.cycle2;
-  if (niveau === 'cm1' || niveau === 'cm2' || niveau === '6e') return PHRASES.cycle3;
-  return PHRASES.cycle4;
-}
 
 /** Banques de la matière pour la classe (les fichiers sont validés par `npm test`). */
 export function banquesDe(niveau: Niveau, matiere: string): Banque[] {
@@ -68,14 +50,20 @@ export function pastilleCotis(cotis: number): HTMLElement {
   return p;
 }
 
-/** Bouton retour rond, titre, solde de Cotis. */
-export function enTete(titre: HTMLElement, retour: { libelle: string; action: () => void }, cotis: number): HTMLElement {
+/** Bouton retour rond, titre, solde de Cotis (absent : pas de solde). */
+export function enTete(titre: HTMLElement, retour: { libelle: string; action: () => void }, cotis?: number): HTMLElement {
   const tete = el('header', 'concert-tete');
   const b = bouton('', 'btn btn-sec btn-rond', retour.action);
   b.append(ic('i-retour'));
   b.setAttribute('aria-label', retour.libelle);
-  tete.append(b, titre, pastilleCotis(cotis));
+  tete.append(b, titre);
+  if (cotis !== undefined) tete.append(pastilleCotis(cotis));
   return tete;
+}
+
+/** Style de musique porté par Bacoti ; un identifiant inconnu (donnée ancienne ou abîmée) donne le style de base. */
+export function styleDe(id: string): StyleId | undefined {
+  return STYLES.find((s) => s.id === id)?.id;
 }
 
 export function validee(partie: PartieNiveau, plateau: string, intensite: Intensite): boolean {
@@ -90,7 +78,7 @@ export const ecran: Ecran = (zone, contexte, params) => {
     return () => {};
   }
   const partie = contexte.stockage.lirePartie(profil.classe);
-  const nom = NOMS_MATIERES[matiere] ?? matiere;
+  const nom = infosMatiere(matiere).nom;
 
   const section = el('section', 'ecran ecran-festival');
   const titre = el('h1', 'titre', `Festival ${nom}`);

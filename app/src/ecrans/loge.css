@@ -1,0 +1,68 @@
+/* E9 La Loge : Bacoti habillé, 10 tuiles de style. Repris de maquette/css/ecrans.css (§ E9). */
+
+.concert-corps.loge { display: grid; grid-template-columns: minmax(260px, 380px) minmax(0, 1fr); gap: clamp(1rem, 2.5vw, 2rem); align-items: start; }
+.loge-scene { position: sticky; top: 1rem; display: flex; flex-direction: column; align-items: center; gap: .8rem; text-align: center; }
+.loge-perso { position: relative; width: min(260px, 100%); padding-top: 1rem; }
+.loge-perso::before {
+  content: ""; position: absolute; inset: 20% 0 0; border-radius: 50%;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--s1) 45%, transparent), transparent);
+}
+.loge-perso > svg { position: relative; display: block; width: 100%; height: auto; }
+.loge-nom { font-size: calc(2.4rem * var(--echelle)); margin: 0; }
+.loge-action { display: flex; flex-direction: column; align-items: center; gap: .5rem; min-height: calc(var(--cible) * 1.2); }
+.loge-action .btn-geant { font-size: calc(1.4rem * var(--echelle)); padding-inline: 1.2em; }
+.loge-encore { margin: 0; font-weight: 700; color: var(--encre); }
+.etiquette-porte {
+  margin: 0; display: inline-flex; align-items: center; gap: .4em; border-radius: 99px;
+  font-size: calc(1.2rem * var(--echelle)); font-weight: 700; padding: .4em 1em; background: var(--juste); color: #06281a;
+}
+.etiquette-porte .ic { width: 1.2em; height: 1.2em; }
+
+.styles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(calc(150px * var(--echelle)), 1fr)); gap: 1rem; }
+.style-tuile {
+  width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; gap: .4rem; padding: .9rem .6rem .7rem;
+  min-height: calc(var(--cible) * 1.9); border: 0; border-radius: var(--rayon); background: var(--surface); color: var(--encre);
+  box-shadow: 0 0 0 2px var(--bord); transition: transform .12s ease;
+}
+.style-tuile:hover { transform: translateY(-3px); }
+.style-tuile[aria-pressed="true"] { box-shadow: 0 0 0 4px var(--s1), 0 0 22px color-mix(in srgb, var(--s1) 55%, transparent); transform: translateY(-3px); }
+.style-picto {
+  width: calc(64px * var(--echelle)); height: calc(64px * var(--echelle)); display: grid; place-items: center;
+  border-radius: 50%; background: var(--s1); color: #14101c; --surface: var(--s1);
+}
+.style-picto .ic { width: calc(40px * var(--echelle)); height: calc(40px * var(--echelle)); }
+.style-nom { font-family: var(--police-titre); font-weight: var(--titre-graisse); font-stretch: var(--titre-largeur); font-size: calc(1.25rem * var(--echelle)); line-height: 1.1; }
+.style-nuances { display: flex; gap: 3px; }
+.style-nuances span { width: 18px; height: 8px; border-radius: 4px; background: var(--s1); box-shadow: 0 0 0 1px rgb(255 255 255 / .35); }
+.style-nuances span:nth-child(2) { background: var(--s2); }
+.style-nuances span:nth-child(3) { background: var(--s3); }
+.style-pied { margin-top: auto; display: inline-flex; align-items: center; gap: .3rem; font-weight: 700; min-height: 1.9em; }
+.style-pied .ic { width: 1.3em; height: 1.3em; }
+.style-prix { display: inline-flex; align-items: center; gap: .3rem; }
+.style-pied.porte { padding: .1em .6em; border-radius: 99px; background: var(--juste); color: #06281a; }
+
+/* Trois nuances par style (06-personnage-et-univers.md, styles de musique) */
+.sty-pop { --s1: #ff7a59; --s2: #fff0d9; --s3: #ff98b0; }
+.sty-electro { --s1: #19f0ff; --s2: #ff2bd6; --s3: #06060c; }
+.sty-rock { --s1: #ff4b3e; --s2: #ffd60a; --s3: #120808; }
+.sty-metal { --s1: #a9b4c2; --s2: #ff7a1a; --s3: #0c0d10; }
+.sty-dub { --s1: #3ddc84; --s2: #ffd23f; --s3: #8b1e1e; }
+.sty-reggae { --s1: #ffd000; --s2: #2fd165; --s3: #e0352b; }
+.sty-classique { --s1: #e8c15a; --s2: #f4f4f4; --s3: #0a0a0a; }
+.sty-hiphop { --s1: #b98aff; --s2: #ffc83d; --s3: #3a1a6a; }
+.sty-jazz { --s1: #e09a5c; --s2: #f0b98a; --s3: #0a1430; }
+.sty-disco { --s1: #ff5fb8; --s2: #c58bff; --s3: #ffe3f3; }
+
+@media (prefers-reduced-motion: reduce) {
+  .style-tuile { transition: none; }
+  .style-tuile:hover, .style-tuile[aria-pressed="true"] { transform: none; }
+}
+.moins-anim .style-tuile { transition: none; }
+.moins-anim .style-tuile:hover, .moins-anim .style-tuile[aria-pressed="true"] { transform: none; }
+
+@media (max-width: 1000px) {
+  .concert-corps.loge { grid-template-columns: 1fr; }
+  .loge-scene { position: static; display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; text-align: left; justify-items: start; column-gap: 1.5rem; }
+  .loge-perso { width: 180px; grid-row: 1 / span 2; }
+  .loge-action { align-items: flex-start; min-height: 0; }
+}

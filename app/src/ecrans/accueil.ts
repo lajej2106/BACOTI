@@ -1,26 +1,11 @@
 // E3 : accueil. Prénom, Cotis et série de la classe, un festival par matière présente dans les banques, Loge, Battle, Réglages.
 import './accueil.css';
 import { dessinerBacoti, STYLES, type StyleId } from '../bacoti/bacoti';
-import { ageDe, libelleClasse, type Age, type Ecran } from '../app';
+import { libelleClasse, matiere as infosMatiere, phrases, type Ecran } from '../app';
 import { lireBanques } from '../contenu';
 import type { Banque, Niveau } from '../jeu/banque';
 import { icone } from '../icones';
 import { parler } from '../voix';
-
-interface Festival { nom: string; icone: string }
-
-const FESTIVALS: Record<string, Festival> = {
-  'francais': { nom: 'Français', icone: 'm-francais' },
-  'maths': { nom: 'Maths', icone: 'm-maths' },
-  'anglais': { nom: 'Anglais', icone: 'm-anglais' },
-  'histoire-geo': { nom: 'Histoire-géo', icone: 'm-hg' },
-  'sciences': { nom: 'Sciences', icone: 'm-monde' },
-  'sciences-techno': { nom: 'Sciences et technologie', icone: 'm-sciences' },
-  'svt': { nom: 'SVT', icone: 'm-svt' },
-  'physique-chimie': { nom: 'Physique-chimie', icone: 'm-pc' },
-  'technologie': { nom: 'Technologie', icone: 'm-techno' },
-  'emc': { nom: 'EMC', icone: 'm-emc' },
-};
 
 // Ordre des festivals par cycle (08-ecrans.md) ; une matière absente de la liste passe à la fin.
 const ORDRE_CYCLE_2 = ['francais', 'maths', 'sciences', 'histoire-geo', 'anglais', 'emc'];
@@ -32,13 +17,6 @@ function ordreDe(classe: Niveau): string[] {
   if (classe === '5e' || classe === '4e' || classe === '3e') return ORDRE_CYCLE_4;
   return ORDRE_CYCLE_3;
 }
-
-// Phrases d'accueil de Bacoti (06-personnage-et-univers.md, « Comment Bacoti parle »), selon l'âge.
-const ACCUEIL: Record<Age, string> = {
-  petit: 'Coucou {prenom} ! On joue ?',
-  moyen: 'Salut {prenom} ! Le festival t’attend.',
-  grand: 'Salut {prenom}. La salle est chaude, on y va ?',
-};
 
 function styleDe(id: string): StyleId | undefined {
   return STYLES.find((s) => s.id === id && s.id !== 'pop')?.id;
@@ -53,7 +31,7 @@ export const ecran: Ecran = (zone, contexte) => {
   }
   const partie = stockage.lirePartie(profil.classe);
   const moinsAnimations = profil.reglages.moinsAnimations;
-  const phrase = ACCUEIL[ageDe(profil.classe)].replace('{prenom}', profil.prenom);
+  const phrase = phrases(profil.classe).accueil.replace('{prenom}', profil.prenom);
 
   // Une scène = un plateau ; elle est validée dès qu'une de ses intensités l'est.
   const parMatiere = new Map<string, { total: number; valides: number }>();
@@ -72,7 +50,7 @@ export const ecran: Ecran = (zone, contexte) => {
 
   const tuile = (matiere: string, i: number) => {
     const { total, valides } = parMatiere.get(matiere)!;
-    const festival = FESTIVALS[matiere] ?? { nom: matiere, icone: 'm-monde' };
+    const festival = infosMatiere(matiere);
     return `<li><button type="button" class="festival c${(i % 4) + 1}" data-matiere="${matiere}">
       <span class="festival-icone">${icone(festival.icone)}</span>
       <span class="festival-nom">${festival.nom}</span>
@@ -125,7 +103,7 @@ export const ecran: Ecran = (zone, contexte) => {
     if (!cible) return;
     if (cible.dataset.matiere) contexte.naviguer('festival', { matiere: cible.dataset.matiere });
     else if (cible.dataset.vers) contexte.naviguer(cible.dataset.vers as 'loge' | 'battle' | 'reglages');
-    else void parler(phrase, 'fr');
+    else void parler(phrase, 'fr', { obligatoire: true });
   };
   zone.addEventListener('click', surClic);
   return () => zone.removeEventListener('click', surClic);

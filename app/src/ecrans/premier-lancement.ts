@@ -84,7 +84,7 @@ export const ecran: Ecran = (zone, contexte) => {
     const cible = (ev.target as HTMLElement).closest<HTMLElement>('[data-classe], [data-lire]');
     if (!cible) return;
     if (cible.dataset.lire) {
-      void parler(cible.dataset.lire, 'fr');
+      void parler(cible.dataset.lire, 'fr', { obligatoire: true });
       return;
     }
     const classe = cible.dataset.classe as Niveau;

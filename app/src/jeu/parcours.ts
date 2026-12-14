@@ -1,6 +1,7 @@
 // Moteur d'un parcours (concert) : tirage des 10 cases, résultat final, suite donnée à une réponse.
 // Logique pure, sans DOM : les écrans (ecrans/morceau.ts, ecrans/bilan.ts) s'en servent.
 
+import type { PartieNiveau } from '../donnees/modele';
 import type { Exercice, Intensite } from './banque';
 import { gainParcours } from './economie';
 import { estValide, noteSur20 } from './note';
@@ -35,6 +36,43 @@ export function resultatParcours(parcours: { bonnes: number; cases: number; inte
   const premiereValidation = valide && !parcours.dejaValide;
   const gain = gainParcours({ intensite: parcours.intensite, valide, premiereValidation, note });
   return { note, valide, gain, premiereValidation };
+}
+
+/**
+ * Partie après un parcours (sans modifier celle reçue) : meilleure note, validation qui ne se perd jamais,
+ * un parcours de plus, gain en Cotis ; cases à revoir : les anciennes restent (sauf celles réussies),
+ * les ratées s'ajoutent.
+ */
+export function appliquerFinParcours(
+  partie: PartieNiveau,
+  fin: {
+    plateauId: string;
+    intensite: Intensite;
+    resultat: { note: number; valide: boolean; gain: number };
+    reussies: string[];
+    aRevoir: string[];
+  },
+): PartieNiveau {
+  const { plateauId, intensite, resultat } = fin;
+  const avant = partie.progression[plateauId]?.[intensite];
+  const ratees = new Set(fin.aRevoir);
+  const anciennes = (partie.casesARevoir[plateauId] ?? []).filter((id) => !fin.reussies.includes(id) && !ratees.has(id));
+  return {
+    ...partie,
+    cotis: partie.cotis + resultat.gain,
+    progression: {
+      ...partie.progression,
+      [plateauId]: {
+        ...partie.progression[plateauId],
+        [intensite]: {
+          meilleureNote: Math.max(avant?.meilleureNote ?? 0, resultat.note),
+          valide: (avant?.valide ?? false) || resultat.valide,
+          parcours: (avant?.parcours ?? 0) + 1,
+        },
+      },
+    },
+    casesARevoir: { ...partie.casesARevoir, [plateauId]: [...anciennes, ...ratees] },
+  };
 }
 
 /** Compteur d'échecs d'une case après une réponse ; remis à 0 par une réussite ou par l'explication. */

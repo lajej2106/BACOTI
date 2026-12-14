@@ -31,6 +31,38 @@ export function libelleClasse(niveau: Niveau): string {
   return LIBELLES[niveau];
 }
 
+/** Matières (festivals) : nom affiché et icône (`icones.ts`). */
+export const MATIERES: Record<string, { nom: string; icone: string }> = {
+  'francais': { nom: 'Français', icone: 'm-francais' },
+  'maths': { nom: 'Maths', icone: 'm-maths' },
+  'anglais': { nom: 'Anglais', icone: 'm-anglais' },
+  'histoire-geo': { nom: 'Histoire-géo', icone: 'm-hg' },
+  'sciences': { nom: 'Sciences', icone: 'm-monde' },
+  'sciences-techno': { nom: 'Sciences et technologie', icone: 'm-sciences' },
+  'svt': { nom: 'SVT', icone: 'm-svt' },
+  'physique-chimie': { nom: 'Physique-chimie', icone: 'm-pc' },
+  'technologie': { nom: 'Technologie', icone: 'm-techno' },
+  'emc': { nom: 'EMC', icone: 'm-emc' },
+};
+
+export function matiere(id: string): { nom: string; icone: string } {
+  return MATIERES[id] ?? { nom: id, icone: 'm-monde' };
+}
+
+/** Phrases de Bacoti (06-personnage-et-univers.md, « Comment Bacoti parle »), selon l'âge. */
+export const PHRASES: Record<Age, { accueil: string; bravo: string; erreur: string; monter: string }> = {
+  petit: { accueil: 'Coucou {prenom} ! On joue ?', bravo: 'Bravo !', erreur: 'Oups ! On réessaie ?', monter: 'Plus fort ?' },
+  moyen: {
+    accueil: 'Salut {prenom} ! Le festival t’attend.', bravo: 'Bien joué, ça sonne juste !',
+    erreur: 'Fausse note… mais tu y étais presque !', monter: 'Tu montes le son ? Ambiance Bouillant !',
+  },
+  grand: { accueil: 'Salut {prenom}. La salle est chaude, on y va ?', bravo: 'Propre.', erreur: 'Raté de peu.', monter: 'On passe en Bouillant ?' },
+};
+
+export function phrases(niveau: Niveau) {
+  return PHRASES[ageDe(niveau)];
+}
+
 /** Cycle 2 (CP à CE2) : petit ; cycle 3 (CM1 à 6e) : moyen ; cycle 4 : grand. */
 export function ageDe(niveau: Niveau): Age {
   if (niveau === 'cp' || niveau === 'ce1' || niveau === 'ce2') return 'petit';

@@ -1,16 +1,17 @@
-// E6 Morceau : joue un parcours de 10 cases (consigne lue, chrono, aides, réessai, explication pas à pas),
+// E6 Morceau. `jouerMorceau` joue une suite de cases (consigne lue, chrono, aides, réessai, explication pas à pas) :
+// il sert au concert (l'écran ci-dessous), à l'échauffement et à la Battle. L'écran tire les 10 cases,
 // enregistre le résultat puis ouvre le bilan (E7).
 import './morceau.css';
-import type { Ecran } from '../app';
-import { STYLES, dessinerBacoti, type ExpressionId, type StyleId } from '../bacoti/bacoti';
+import { phrases, type Contexte, type Ecran } from '../app';
+import { dessinerBacoti, type ExpressionId } from '../bacoti/bacoti';
 import { afficherCase } from '../cases';
 import { melanger } from '../cases/glisser';
-import type { Exercice, Intensite } from '../jeu/banque';
+import type { Exercice, Intensite, Niveau } from '../jeu/banque';
 import { corriger } from '../jeu/correction';
 import { prixAide, type Aide } from '../jeu/economie';
-import { apresReponse, resultatParcours, texteBonneReponse, tirerParcours } from '../jeu/parcours';
+import { apresReponse, appliquerFinParcours, resultatParcours, texteBonneReponse, tirerParcours } from '../jeu/parcours';
 import { arreter, parler } from '../voix';
-import { bouton, el, enTete, ic, phrases, trouverBanque } from './festival';
+import { bouton, el, enTete, ic, pastilleCotis, styleDe, trouverBanque } from './festival';
 
 const TEMPS_BONUS_SECONDES = 15;
 const FIN_EXPLICATION = 'Cette question reviendra plus tard';
@@ -22,58 +23,99 @@ const AIDES: { aide: Aide; nom: string; icone: string }[] = [
   { aide: 'souffleur', nom: 'Le Souffleur', icone: 'i-souffleur' },
 ];
 
-type Etat = 'attente' | 'juste' | 'explication' | 'souffle';
+export interface OptionsMorceau {
+  stockage: Contexte['stockage'];
+  /** Classe jouée : voix automatique au CP, phrases de Bacoti, Cotis des aides. */
+  niveau: Niveau;
+  /** Case suivante ; appelée au départ puis après chaque case terminée. `null` : fin du morceau. */
+  prochaine(): Exercice | null;
+  /** Nombre de cases prévu, pour « Morceau 3 / 10 » (absent : « Morceau 3 »). */
+  total?: number;
+  /** Titre de la case n (1, 2…) ; remplace « Morceau n / total » (ex. « Joueur 2 »). */
+  titre?(numero: number): string;
+  /** Ambiance de Bacoti et du fond ; défaut : normal. */
+  intensite?: Intensite;
+  /** Aides payées en Cotis de la classe ; défaut : oui. */
+  aides?: boolean;
+  /** Garde le compteur d'échecs de chaque case dans la partie (au 3e, explication) ; défaut : oui. */
+  enregistrer?: boolean;
+  /** Temps par question en secondes, à la place du `chronoSecondes` de l'exercice. */
+  chronoParQuestion?: number;
+  /** Après une bonne réponse, passe seul à la case suivante au bout de ce délai (ms), sans « Continuer ». */
+  enchainer?: number;
+  /** Une seule réponse par case : pas de réessai ni d'explication ; juste ou faux, puis on passe. */
+  unEssai?: boolean;
+  /** Bouton retour de l'en-tête (absent : pas de bouton). */
+  quitter?: { libelle: string; action(): void };
+  /** À chaque essai : juste ou faux (temps écoulé = faux ; Souffleur = juste). */
+  surReponse?(juste: boolean, exercice: Exercice): void;
+  surFin(resultat: ResultatMorceau): void;
+}
 
-export const ecran: Ecran = (zone, contexte, params) => {
-  const matiere = String(params.matiere ?? '');
-  const plateauId = String(params.plateau ?? '');
-  const intensite = String(params.intensite ?? 'normal') as Intensite;
-  const profil = contexte.stockage.lireProfil();
-  const banque = trouverBanque(plateauId);
-  if (!profil || !banque) {
-    contexte.naviguer(profil ? 'festival' : 'titre', { matiere });
-    return () => {};
-  }
-  const niveau = profil.classe;
+export interface ResultatMorceau {
+  /** Cases justes au premier essai (aides et Souffleur compris s'ils viennent avant toute erreur). */
+  bonnes: number;
+  cases: number;
+  /** Ids réussis sans erreur. */
+  reussies: string[];
+  /** Ids ratés au moins une fois, expliqués ou soufflés : à reproposer. */
+  aRevoir: string[];
+}
+
+type Etat = 'attente' | 'juste' | 'faux' | 'explication' | 'souffle';
+
+/** Joue des cases jusqu'à ce que `prochaine()` rende `null`, puis appelle `surFin`. Renvoie le nettoyage. */
+export function jouerMorceau(zone: HTMLElement, options: OptionsMorceau): () => void {
+  const { stockage, niveau } = options;
+  const intensite = options.intensite ?? 'normal';
+  const avecAides = options.aides ?? true;
+  const enregistrer = options.enregistrer ?? true;
   const auCP = niveau === 'cp';
   const dits = phrases(niveau);
-  const lirePartie = () => contexte.stockage.lirePartie(niveau);
+  const lirePartie = () => stockage.lirePartie(niveau);
   const ecrirePartie = (modifier: (p: ReturnType<typeof lirePartie>) => void) => {
     const partie = lirePartie();
     modifier(partie);
-    contexte.stockage.ecrirePartie(niveau, partie);
-    return partie;
+    stockage.ecrirePartie(niveau, partie);
   };
-  const styleLu = lirePartie().bacoti.style;
-  const style = STYLES.some((s) => s.id === styleLu) ? (styleLu as StyleId) : undefined;
+  const style = styleDe(lirePartie().bacoti.style);
+  const echecsEnMemoire = new Map<string, number>();
+  const lireEchecs = (id: string) => (enregistrer ? lirePartie().echecs[id] : echecsEnMemoire.get(id)) ?? 0;
+  const ecrireEchecs = (id: string, n: number) => {
+    if (!enregistrer) echecsEnMemoire.set(id, n);
+    else ecrirePartie((p) => {
+      if (n > 0) p.echecs[id] = n;
+      else delete p.echecs[id];
+    });
+  };
 
-  const cases = tirerParcours(banque.exercices, intensite, lirePartie().casesARevoir[plateauId] ?? []);
   const usages: Record<Aide, number> = { puce: 0, tri: 0, temps: 0, souffleur: 0 };
   const aRevoir = new Set<string>();
   const reussies = new Set<string>();
   let bonnes = 0;
+  let numero = 0;
+  let fini = false;
 
-  // Morceau en cours
-  let index = 0;
+  // Case en cours
+  let ex: Exercice;
   let etat: Etat = 'attente';
   let erreur = false;
   let aidesDeLaCase = new Set<Aide>();
   let nettoyerCase = () => {};
-  let caseAffichee: Exercice | undefined; // l'exercice tel qu'affiché (choix réduits par le Tri du DJ)
+  let caseAffichee: Exercice; // l'exercice tel qu'affiché (choix réduits par le Tri du DJ)
   let finChrono = 0;
   let minuteur: ReturnType<typeof setInterval> | undefined;
+  let enchainement: ReturnType<typeof setTimeout> | undefined;
 
   const section = el('section', `ecran morceau amb-${intensite}`);
-  const compteur = el('span', 'chiffre');
   const titreMorceau = el('p', 'titre morceau-num');
-  titreMorceau.append('Morceau ', compteur);
-  const quitter = { libelle: 'Quitter le concert', action: () => contexte.naviguer('ambiance', { matiere, plateau: plateauId }) };
-  let tete = enTete(titreMorceau, quitter, lirePartie().cotis);
+  let tete = creerTete();
   const temps = el('progress', 'morceau-temps');
   temps.setAttribute('aria-label', 'Temps qui reste');
   const perso = el('div', 'morceau-perso');
-  const bacoti = dessinerBacoti(perso, { expression: ATTENTE[intensite], ambiance: intensite, style, moinsAnimations: profil.reglages.moinsAnimations });
-  const hp = boutonHautParleur(() => consigneOrale(cases[index]));
+  const profil = stockage.lireProfil();
+  const bacoti = dessinerBacoti(perso, { expression: ATTENTE[intensite], ambiance: intensite, style, moinsAnimations: profil?.reglages.moinsAnimations });
+  const hp = boutonHautParleur(() => consigneOrale(ex));
   hp.setAttribute('aria-label', 'Écouter la consigne');
   const notion = el('p', 'morceau-notion');
   const consigne = el('p', 'morceau-consigne');
@@ -91,28 +133,39 @@ export const ecran: Ecran = (zone, contexte, params) => {
   const aides = el('div', 'morceau-aides');
   aides.setAttribute('role', 'group');
   aides.setAttribute('aria-label', 'Aides');
+  aides.hidden = !avecAides;
   const suite = el('div', 'morceau-suite');
   const corps = el('div', 'concert-corps morceau-corps');
   corps.append(haut, zoneCase, aides, suite);
   section.append(tete, temps, corps);
   zone.replaceChildren(section);
 
-  if (cases.length === 0) {
-    enonce.textContent = 'Les morceaux de cette ambiance arrivent bientôt.';
-    hp.hidden = true;
-    temps.hidden = true;
-    suite.append(bouton('Retour', 'btn btn-geant', quitter.action));
-    return nettoyer;
-  }
-  commencerCase();
+  caseSuivante();
   return nettoyer;
 
   function nettoyer() {
+    fini = true;
     arreterChrono();
+    clearTimeout(enchainement);
     arreter();
     nettoyerCase();
     bacoti.nettoyer();
     zone.replaceChildren();
+  }
+
+  function creerTete(): HTMLElement {
+    const cotis = avecAides ? lirePartie().cotis : undefined;
+    if (options.quitter) return enTete(titreMorceau, options.quitter, cotis);
+    const t = el('header', 'concert-tete');
+    t.append(titreMorceau);
+    if (cotis !== undefined) t.append(pastilleCotis(cotis));
+    return t;
+  }
+
+  function majCotis() {
+    const nouvelle = creerTete();
+    tete.replaceWith(nouvelle);
+    tete = nouvelle;
   }
 
   function dire(texte: string, expression: ExpressionId) {
@@ -121,19 +174,26 @@ export const ecran: Ecran = (zone, contexte, params) => {
     if (auCP && texte) void parler(texte, 'fr');
   }
 
-  function majCotis() {
-    const nouvelle = enTete(titreMorceau, quitter, lirePartie().cotis);
-    tete.replaceWith(nouvelle);
-    tete = nouvelle;
+  function caseSuivante() {
+    if (fini) return;
+    const prochaine = options.prochaine();
+    if (!prochaine) {
+      fini = true;
+      arreterChrono();
+      options.surFin({ bonnes, cases: numero, reussies: [...reussies], aRevoir: [...aRevoir] });
+      return;
+    }
+    ex = prochaine;
+    numero += 1;
+    commencerCase();
   }
 
   function commencerCase() {
-    const ex = cases[index];
     etat = 'attente';
     zoneCase.inert = false;
     erreur = false;
     aidesDeLaCase = new Set();
-    compteur.textContent = `${index + 1} / ${cases.length}`;
+    titreMorceau.textContent = options.titre?.(numero) ?? `Morceau ${numero}${options.total ? ` / ${options.total}` : ''}`;
     // Une notion d'une classe au-dessus est toujours annoncée à l'enfant.
     notion.textContent = ex.notionSuperieure ? `Notion de ${ex.notionSuperieure}` : '';
     notion.hidden = !ex.notionSuperieure;
@@ -157,17 +217,15 @@ export const ecran: Ecran = (zone, contexte, params) => {
     nettoyerCase();
     nettoyerCase = afficherCase(zoneCase, affiche, (reponse) => {
       if (etat !== 'attente') return;
-      repondre(corriger(cases[index], reponse as never));
+      repondre(corriger(ex, reponse as never));
     });
   }
 
   function repondre(juste: boolean) {
-    const ex = cases[index];
-    const suiteCase = apresReponse(lirePartie().echecs[ex.id] ?? 0, juste);
-    ecrirePartie((p) => {
-      if (suiteCase.echecs > 0) p.echecs[ex.id] = suiteCase.echecs;
-      else delete p.echecs[ex.id];
-    });
+    const suiteCase = apresReponse(lireEchecs(ex.id), juste);
+    ecrireEchecs(ex.id, suiteCase.echecs);
+    options.surReponse?.(juste, ex);
+    if (fini) return; // l'appelant a pu tout arrêter dans `surReponse`
     if (juste) {
       if (!erreur) {
         bonnes += 1;
@@ -179,12 +237,17 @@ export const ecran: Ecran = (zone, contexte, params) => {
     }
     erreur = true;
     aRevoir.add(ex.id);
+    if (options.unEssai) {
+      terminerCase('faux');
+      dire(dits.erreur, 'X08');
+      return;
+    }
     if (suiteCase.montrerExplication) {
-      montrerExplication(ex);
+      montrerExplication();
       return;
     }
     dire(dits.erreur, 'X08');
-    if (caseAffichee) monterCase(caseAffichee);
+    monterCase(caseAffichee);
     demarrerChrono(); // nouvel essai, temps complet
   }
 
@@ -193,13 +256,18 @@ export const ecran: Ecran = (zone, contexte, params) => {
     zoneCase.inert = fin !== 'explication'; // la case reste visible mais ne se touche plus (l'explication, si)
     arreterChrono();
     majAides();
+    if (fin === 'juste' && options.enchainer !== undefined) {
+      suite.replaceChildren();
+      enchainement = setTimeout(caseSuivante, options.enchainer);
+      return;
+    }
     const continuer = bouton('Continuer', 'btn btn-geant', caseSuivante);
     continuer.append(ic('i-suivant'));
     suite.replaceChildren(continuer);
     continuer.focus();
   }
 
-  function montrerExplication(ex: Exercice) {
+  function montrerExplication() {
     etat = 'explication';
     arreterChrono();
     majAides();
@@ -238,39 +306,10 @@ export const ecran: Ecran = (zone, contexte, params) => {
     etapeSuivante();
   }
 
-  function caseSuivante() {
-    index += 1;
-    if (index < cases.length) {
-      commencerCase();
-      return;
-    }
-    finirParcours();
-  }
-
-  function finirParcours() {
-    const dejaValide = lirePartie().progression[plateauId]?.[intensite]?.valide ?? false;
-    const resultat = resultatParcours({ bonnes, cases: cases.length, intensite, dejaValide });
-    ecrirePartie((p) => {
-      const avant = p.progression[plateauId]?.[intensite];
-      p.progression[plateauId] = {
-        ...p.progression[plateauId],
-        [intensite]: {
-          meilleureNote: Math.max(avant?.meilleureNote ?? 0, resultat.note),
-          valide: (avant?.valide ?? false) || resultat.valide,
-          parcours: (avant?.parcours ?? 0) + 1,
-        },
-      };
-      p.cotis += resultat.gain;
-      const liste = (p.casesARevoir[plateauId] ?? []).filter((id) => !reussies.has(id) && !aRevoir.has(id));
-      p.casesARevoir[plateauId] = [...liste, ...aRevoir];
-    });
-    contexte.naviguer('bilan', { matiere, plateau: plateauId, intensite, ...resultat });
-  }
-
   // ---------- Chrono ----------
   function demarrerChrono() {
     arreterChrono();
-    const secondes = cases[index].chronoSecondes;
+    const secondes = options.chronoParQuestion ?? ex.chronoSecondes;
     temps.hidden = !secondes;
     if (!secondes) return;
     finChrono = performance.now() + secondes * 1000;
@@ -291,19 +330,19 @@ export const ecran: Ecran = (zone, contexte, params) => {
   }
 
   // ---------- Aides ----------
-  function aideDisponible(aide: Aide, ex: Exercice): boolean {
+  function aideDisponible(aide: Aide): boolean {
     if (aide === 'tri') return (ex.type === 'qcm' || ex.type === 'ecouter') && ex.choix.length > 2;
-    if (aide === 'temps') return Boolean(ex.chronoSecondes);
+    if (aide === 'temps') return Boolean(options.chronoParQuestion ?? ex.chronoSecondes);
     if (aide === 'souffleur') return texteBonneReponse(ex) !== '';
     return true;
   }
 
   function majAides() {
-    const ex = cases[index];
+    if (!avecAides) return;
     const solde = lirePartie().cotis;
     aides.replaceChildren();
     for (const { aide, nom, icone } of AIDES) {
-      if (!aideDisponible(aide, ex)) continue;
+      if (!aideDisponible(aide)) continue;
       const prix = prixAide(aide, usages[aide]);
       const b = bouton('', 'aide', () => utiliserAide(aide));
       const cout = el('span', 'prix');
@@ -317,7 +356,6 @@ export const ecran: Ecran = (zone, contexte, params) => {
   }
 
   function utiliserAide(aide: Aide) {
-    const ex = cases[index];
     const prix = prixAide(aide, usages[aide]);
     if (etat !== 'attente' || lirePartie().cotis < prix) return;
     ecrirePartie((p) => { p.cotis -= prix; });
@@ -329,20 +367,63 @@ export const ecran: Ecran = (zone, contexte, params) => {
     if (aide === 'temps') finChrono += TEMPS_BONUS_SECONDES * 1000;
     if (aide === 'tri' && (ex.type === 'qcm' || ex.type === 'ecouter')) monterCase({ ...ex, choix: trierChoix(ex.choix, ex.reponse) });
     if (aide === 'souffleur') {
-      // La case compte comme réussie (aide = réussite), mais elle reviendra pour être faite seule.
-      bonnes += 1;
+      // Avant toute erreur, la case compte comme réussie (aide = réussite) ; elle reviendra pour être faite seule.
+      if (!erreur) bonnes += 1;
       aRevoir.add(ex.id);
-      ecrirePartie((p) => { delete p.echecs[ex.id]; });
+      ecrireEchecs(ex.id, 0);
+      options.surReponse?.(true, ex);
+      if (fini) return;
       terminerCase('souffle');
       dire(`La réponse : ${texteBonneReponse(ex)}`, 'X11');
       return;
     }
     majAides();
   }
+}
+
+/** E6 : un concert de 10 cases tirées dans la banque du plateau, à l'intensité choisie. */
+export const ecran: Ecran = (zone, contexte, params) => {
+  const matiere = String(params.matiere ?? '');
+  const plateauId = String(params.plateau ?? '');
+  const intensite = String(params.intensite ?? 'normal') as Intensite;
+  const profil = contexte.stockage.lireProfil();
+  const banque = trouverBanque(plateauId);
+  if (!profil || !banque) {
+    contexte.naviguer(profil ? 'festival' : 'titre', { matiere });
+    return () => {};
+  }
+  const niveau = profil.classe;
+  const { stockage } = contexte;
+  const quitter = { libelle: 'Quitter le concert', action: () => contexte.naviguer('ambiance', { matiere, plateau: plateauId }) };
+  const cases = tirerParcours(banque.exercices, intensite, stockage.lirePartie(niveau).casesARevoir[plateauId] ?? []);
+
+  if (cases.length === 0) {
+    const section = el('section', 'ecran morceau');
+    const corps = el('div', 'concert-corps');
+    corps.append(el('h1', 'titre morceau-enonce', 'Les morceaux de cette ambiance arrivent bientôt.'),
+      bouton('Retour', 'btn btn-geant', quitter.action));
+    section.append(corps);
+    zone.replaceChildren(section);
+    return () => zone.replaceChildren();
+  }
+
+  const file = [...cases];
+  return jouerMorceau(zone, {
+    stockage, niveau, intensite, quitter,
+    total: cases.length,
+    prochaine: () => file.shift() ?? null,
+    surFin: (fin) => {
+      const partie = stockage.lirePartie(niveau);
+      const dejaValide = partie.progression[plateauId]?.[intensite]?.valide ?? false;
+      const resultat = resultatParcours({ bonnes: fin.bonnes, cases: fin.cases, intensite, dejaValide });
+      stockage.ecrirePartie(niveau, appliquerFinParcours(partie, { plateauId, intensite, resultat, reussies: fin.reussies, aRevoir: fin.aRevoir }));
+      contexte.naviguer('bilan', { matiere, plateau: plateauId, intensite, ...resultat });
+    },
+  });
 };
 
 function boutonHautParleur(texte: () => string): HTMLButtonElement {
-  const b = bouton('', 'btn btn-sec btn-rond', () => void parler(texte(), 'fr'));
+  const b = bouton('', 'btn btn-sec btn-rond', () => void parler(texte(), 'fr', { obligatoire: true }));
   b.append(ic('i-hp'));
   return b;
 }

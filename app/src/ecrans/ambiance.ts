@@ -1,12 +1,12 @@
 // E5 Choix de l'ambiance : Normal, Bouillant, Je suis en Feu, avec seuil, temps par question et gain.
 import './ambiance.css';
-import type { Ecran } from '../app';
+import { phrases, type Ecran } from '../app';
 import { dessinerBacoti, type ExpressionId } from '../bacoti/bacoti';
 import type { Intensite } from '../jeu/banque';
 import { GAINS_PARCOURS } from '../jeu/economie';
 import { SEUILS_VALIDATION } from '../jeu/note';
 import { parler } from '../voix';
-import { INTENSITES, NOMS_INTENSITES, bouton, el, enTete, ic, phrases, trouverBanque, validee } from './festival';
+import { INTENSITES, NOMS_INTENSITES, bouton, el, enTete, ic, styleDe, trouverBanque, validee } from './festival';
 
 const BACOTI_AMBIANCE: Record<Intensite, ExpressionId> = { normal: 'NORMAL', bouillant: 'X14', feu: 'X15' };
 
@@ -21,6 +21,7 @@ export const ecran: Ecran = (zone, contexte, params) => {
   }
   const partie = contexte.stockage.lirePartie(profil.classe);
   const moinsAnimations = profil.reglages.moinsAnimations;
+  const style = styleDe(partie.bacoti.style);
 
   const section = el('section', 'ecran ambiance');
   const titre = el('h1', 'titre', banque.plateau.titre);
@@ -33,7 +34,7 @@ export const ecran: Ecran = (zone, contexte, params) => {
   if (profil.classe === 'cp') void parler(monter, 'fr');
 
   const cartes = el('div', 'ambiance-cartes');
-  const nettoyages = [dessinerBacoti(tete, { expression: 'X14', cadre: 'tete', moinsAnimations }).nettoyer];
+  const nettoyages = [dessinerBacoti(tete, { expression: 'X14', cadre: 'tete', style, moinsAnimations }).nettoyer];
   for (const intensite of INTENSITES) {
     const relus = banque.exercices.filter((ex) => ex.intensite === intensite && ex.statut === 'relu');
     const carte = bouton('', `carte-amb carte-${intensite}`, () =>
@@ -43,7 +44,7 @@ export const ecran: Ecran = (zone, contexte, params) => {
     if (intensite === 'feu') carte.append(el('span', 'etiquette-feu', 'Notions de la classe suivante'));
     const perso = el('span', 'amb-perso');
     carte.append(perso);
-    nettoyages.push(dessinerBacoti(perso, { expression: BACOTI_AMBIANCE[intensite], moinsAnimations }).nettoyer);
+    nettoyages.push(dessinerBacoti(perso, { expression: BACOTI_AMBIANCE[intensite], style, moinsAnimations }).nettoyer);
 
     const chronos = relus.flatMap((ex) => (ex.chronoSecondes ? [ex.chronoSecondes] : []));
     const temps = chronos.length > 0 ? `${Math.min(...chronos)} s` : 'Libre';
