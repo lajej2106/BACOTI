@@ -1,0 +1,660 @@
+{
+  "plateau": {
+    "id": "3e-emc-institutions",
+    "titre": "Les institutions de la Ve République",
+    "niveau": "3e",
+    "matiere": "emc",
+    "attendus": ["3E-EMC-01", "3E-EMC-02", "3E-EMC-03"]
+  },
+  "exercices": [
+    {
+      "id": "3E-EMC-INST-N-001", "intensite": "normal", "type": "qcm", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qui vote la loi ?",
+      "choix": ["Le président de la République", "Le Parlement", "Le Premier ministre", "Le Conseil constitutionnel"],
+      "reponse": "Le Parlement",
+      "indice": "Pense aux élus qui siègent dans les deux assemblées.",
+      "explication": "C'est le Parlement (Assemblée nationale et Sénat) qui vote la loi. Le président, lui, la promulgue.",
+      "verification": "Constitution, art. 24 : « Le Parlement vote la loi. » ; art. 10 : le président « promulgue les lois ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-N-002", "intensite": "normal", "type": "qcm", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le Parlement comprend…",
+      "choix": ["l'Assemblée nationale et le Sénat", "l'Assemblée nationale et le Gouvernement", "le Sénat et le Conseil constitutionnel", "le président et le Premier ministre"],
+      "reponse": "l'Assemblée nationale et le Sénat",
+      "indice": "Le Parlement français a deux chambres : celle des députés et celle des sénateurs.",
+      "explication": "Le Parlement a deux assemblées : l'Assemblée nationale (les députés) et le Sénat (les sénateurs).",
+      "verification": "Constitution, art. 24 : le Parlement « comprend l'Assemblée nationale et le Sénat ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-N-003", "intensite": "normal", "type": "vrai-faux", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le président de la République est élu pour cinq ans.",
+      "reponse": true,
+      "indice": "On parle de « quinquennat ».",
+      "explication": "Vrai : le mandat du président dure cinq ans (le quinquennat, adopté en 2000).",
+      "verification": "Constitution, art. 6 : « élu pour cinq ans au suffrage universel direct » ; quinquennat adopté en 2000 (programme de 3e).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-N-004", "intensite": "normal", "type": "vrai-faux", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les sénateurs sont élus directement par tous les citoyens.",
+      "reponse": false,
+      "indice": "Les citoyens votent-ils eux-mêmes aux élections sénatoriales ?",
+      "explication": "Faux : le Sénat est élu au suffrage indirect, par des élus (les « grands électeurs »). Ce sont les députés qui sont élus au suffrage direct.",
+      "verification": "Constitution, art. 24 : les députés « sont élus au suffrage direct » ; le Sénat « est élu au suffrage indirect ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-N-005", "intensite": "normal", "type": "qcm", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qui dirige l'action du Gouvernement ?",
+      "choix": ["Le Premier ministre", "Le président de l'Assemblée nationale", "Le président du Sénat", "Un juge"],
+      "reponse": "Le Premier ministre",
+      "indice": "C'est le chef des ministres.",
+      "explication": "Le Premier ministre dirige l'action du Gouvernement ; les assemblées ont chacune leur propre président.",
+      "verification": "Constitution, art. 21 : « Le Premier ministre dirige l'action du Gouvernement. »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-N-006", "intensite": "normal", "type": "qcm", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qui nomme le Premier ministre ?",
+      "choix": ["Le président de la République", "Les députés", "Le Sénat", "Les citoyens, par un vote"],
+      "reponse": "Le président de la République",
+      "indice": "Le Premier ministre n'est pas élu : il est choisi par une seule personne.",
+      "explication": "Le Premier ministre n'est pas élu : il est nommé par le président de la République.",
+      "verification": "Constitution, art. 8 : « Le Président de la République nomme le Premier ministre. »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-N-007", "intensite": "normal", "type": "trier", "attendu": "3E-EMC-01",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Range chaque institution dans son pouvoir.",
+      "bacs": ["Pouvoir exécutif", "Pouvoir législatif", "Pouvoir judiciaire"],
+      "cartes": [
+        { "texte": "Le président de la République", "bac": "Pouvoir exécutif" },
+        { "texte": "Le Premier ministre", "bac": "Pouvoir exécutif" },
+        { "texte": "L'Assemblée nationale", "bac": "Pouvoir législatif" },
+        { "texte": "Le Sénat", "bac": "Pouvoir législatif" },
+        { "texte": "Un tribunal", "bac": "Pouvoir judiciaire" },
+        { "texte": "Un juge", "bac": "Pouvoir judiciaire" }
+      ],
+      "indice": "Législatif : faire les lois. Exécutif : les faire appliquer. Judiciaire : juger.",
+      "explication": "Le président et le Gouvernement forment l'exécutif, le Parlement (Assemblée nationale et Sénat) le législatif, les juges et les tribunaux le judiciaire.",
+      "verification": "Constitution : titres II et III (président, Gouvernement), titre IV et art. 24 (Parlement), titre VIII « De l'autorité judiciaire ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-N-008", "intensite": "normal", "type": "trier", "attendu": "3E-EMC-01",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Range chaque action dans le pouvoir qui la fait.",
+      "bacs": ["Pouvoir exécutif", "Pouvoir législatif", "Pouvoir judiciaire"],
+      "cartes": [
+        { "texte": "Voter la loi", "bac": "Pouvoir législatif" },
+        { "texte": "Contrôler l'action du Gouvernement", "bac": "Pouvoir législatif" },
+        { "texte": "Conduire la politique de la nation", "bac": "Pouvoir exécutif" },
+        { "texte": "Promulguer une loi", "bac": "Pouvoir exécutif" },
+        { "texte": "Juger une personne accusée de vol", "bac": "Pouvoir judiciaire" },
+        { "texte": "Trancher un conflit entre deux voisins devant un tribunal", "bac": "Pouvoir judiciaire" }
+      ],
+      "indice": "Demande-toi qui le fait : le Parlement, le président et le Gouvernement, ou un juge ?",
+      "explication": "Le Parlement vote la loi et contrôle le Gouvernement ; le Gouvernement conduit la politique et le président promulgue ; les juges jugent.",
+      "verification": "Constitution, art. 24 (Parlement : vote la loi, contrôle le Gouvernement) ; art. 20 (Gouvernement : « détermine et conduit la politique de la nation ») ; art. 10 (président : promulgue) ; titre VIII (autorité judiciaire).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-N-009", "intensite": "normal", "type": "paires", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Relie chaque institution à son rôle.",
+      "paires": [
+        ["Le Parlement", "Vote la loi"],
+        ["Le Gouvernement", "Détermine et conduit la politique de la nation"],
+        ["Le Conseil constitutionnel", "Vérifie qu'une loi respecte la Constitution"],
+        ["L'autorité judiciaire", "Gardienne de la liberté individuelle"]
+      ],
+      "indice": "Commence par le plus sûr : qui vote la loi ?",
+      "explication": "Chaque institution a son rôle fixé par la Constitution : le Parlement vote, le Gouvernement gouverne, le Conseil constitutionnel contrôle les lois, l'autorité judiciaire juge et garde la liberté individuelle.",
+      "verification": "Constitution, art. 24 ; art. 20 ; art. 61 (le Conseil constitutionnel « se prononce » sur la conformité des lois à la Constitution) ; art. 66 (« L'autorité judiciaire, gardienne de la liberté individuelle »).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-N-010", "intensite": "normal", "type": "ranger", "attendu": "3E-EMC-03",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Remets dans l'ordre le trajet d'une loi.",
+      "ordre": [
+        "Le Gouvernement dépose un projet de loi",
+        "Une première assemblée débat et vote le texte",
+        "La seconde assemblée vote le même texte",
+        "Le président de la République promulgue la loi",
+        "La loi est publiée au Journal officiel"
+      ],
+      "indice": "La loi est votée par les deux assemblées avant d'être signée par le président.",
+      "explication": "Le texte est examiné par les deux assemblées jusqu'à un texte identique, puis promulgué par le président et publié au Journal officiel.",
+      "verification": "Constitution, art. 39 (initiative), art. 45 (examen « successivement dans les deux assemblées […] en vue de l'adoption d'un texte identique »), art. 10 (promulgation).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-N-011", "intensite": "normal", "type": "trous", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Complète la phrase.",
+      "texte": "Le Parlement ___ la loi. Il comprend l'Assemblée nationale et le ___.",
+      "etiquettes": ["vote", "promulgue", "Sénat", "Gouvernement"],
+      "reponses": ["vote", "Sénat"],
+      "indice": "Le président signe la loi ; le Parlement fait autre chose.",
+      "explication": "Le Parlement vote la loi ; il est formé de l'Assemblée nationale et du Sénat.",
+      "verification": "Constitution, art. 24 : « Le Parlement vote la loi. […] Il comprend l'Assemblée nationale et le Sénat. »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-N-012", "intensite": "normal", "type": "trous", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Complète la phrase.",
+      "texte": "Le président de la République est élu pour ___ ans au suffrage universel ___.",
+      "etiquettes": ["cinq", "sept", "direct", "indirect"],
+      "reponses": ["cinq", "direct"],
+      "indice": "Ce sont tous les électeurs qui votent à l'élection présidentielle.",
+      "explication": "Le président est élu pour cinq ans par tous les électeurs. Le mandat de sept ans (septennat) a été remplacé par le quinquennat en 2000.",
+      "verification": "Constitution, art. 6 : « élu pour cinq ans au suffrage universel direct » ; quinquennat en 2000 (programme de 3e).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-N-013", "intensite": "normal", "type": "vrai-faux", "attendu": "3E-EMC-03",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une loi s'applique dès que les députés l'ont votée.",
+      "reponse": false,
+      "indice": "Combien d'assemblées doivent voter, et qui signe ensuite ?",
+      "explication": "Faux : il faut aussi le vote du Sénat, puis la promulgation par le président et la publication au Journal officiel.",
+      "verification": "Constitution, art. 45 (examen par les deux assemblées) et art. 10 (promulgation) ; livret eduscol EMC 3e 2026, p. 8.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-N-014", "intensite": "normal", "type": "qcm", "attendu": "3E-EMC-01",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "En quelle année a été adoptée la Constitution de la Ve République ?",
+      "choix": ["1789", "1946", "1958", "1962"],
+      "reponse": "1958",
+      "indice": "Elle porte la date du 4 octobre.",
+      "explication": "La Constitution de la Ve République date du 4 octobre 1958. 1789 est l'année de la Déclaration des droits de l'homme, 1946 celle de la IVe République.",
+      "verification": "Constitution du 4 octobre 1958 (Conseil constitutionnel, texte en vigueur).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-N-015", "intensite": "normal", "type": "vrai-faux", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le président de la République vote les lois.",
+      "reponse": false,
+      "indice": "Le président intervient à la fin du trajet de la loi, mais pas pour la voter.",
+      "explication": "Faux : la loi est votée par le Parlement ; le président la promulgue, c'est-à-dire la signe pour qu'elle s'applique.",
+      "verification": "Constitution, art. 24 (« Le Parlement vote la loi ») et art. 10 (le président « promulgue les lois »).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-N-016", "intensite": "normal", "type": "paires", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Relie chaque personne à l'institution dont elle fait partie.",
+      "paires": [
+        ["Un député", "L'Assemblée nationale"],
+        ["Un sénateur", "Le Sénat"],
+        ["Un ministre", "Le Gouvernement"]
+      ],
+      "indice": "Les mots se ressemblent : sénateur et Sénat…",
+      "explication": "Les députés siègent à l'Assemblée nationale, les sénateurs au Sénat ; les ministres forment le Gouvernement avec le Premier ministre.",
+      "verification": "Constitution, art. 24 (députés à l'Assemblée nationale, Sénat) et art. 8 (le président nomme les « membres du Gouvernement »).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-N-017", "intensite": "normal", "type": "qcm", "attendu": "3E-EMC-03",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qui promulgue la loi une fois qu'elle est votée ?",
+      "choix": ["Le président de la République", "Le Premier ministre", "Le président du Sénat", "Le Conseil constitutionnel"],
+      "reponse": "Le président de la République",
+      "indice": "C'est le chef de l'État.",
+      "explication": "Le président de la République promulgue la loi : il la signe pour qu'elle puisse s'appliquer.",
+      "verification": "Constitution, art. 10 : « Le Président de la République promulgue les lois ».",
+      "statut": "relu"
+    },
+
+    {
+      "id": "3E-EMC-INST-B-001", "intensite": "bouillant", "type": "qcm", "attendu": "3E-EMC-03",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un texte de loi écrit et déposé par des députés s'appelle…",
+      "choix": ["une proposition de loi", "un projet de loi", "un décret", "une ordonnance"],
+      "reponse": "une proposition de loi",
+      "indice": "Les parlementaires « proposent », le Gouvernement a un « projet ».",
+      "explication": "Un texte venant des parlementaires est une proposition de loi ; un texte venant du Gouvernement est un projet de loi.",
+      "verification": "Constitution, art. 39 : l'initiative des lois appartient « concurremment au Premier ministre et aux membres du Parlement » ; art. 45 : « projet ou proposition de loi » ; livret eduscol EMC 3e 2026, p. 9.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-B-002", "intensite": "bouillant", "type": "qcm", "attendu": "3E-EMC-03",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un projet de loi vient…",
+      "choix": ["du Gouvernement", "des députés", "des sénateurs", "du Conseil constitutionnel"],
+      "reponse": "du Gouvernement",
+      "indice": "Il est discuté en conseil des ministres avant d'arriver au Parlement.",
+      "explication": "Le projet de loi vient du Gouvernement : il est délibéré en conseil des ministres. Les députés et sénateurs déposent des propositions de loi.",
+      "verification": "Constitution, art. 39 : « Les projets de loi sont délibérés en conseil des ministres après avis du Conseil d'État ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-B-003", "intensite": "bouillant", "type": "vrai-faux", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le Premier ministre préside l'Assemblée nationale.",
+      "reponse": false,
+      "indice": "Le Premier ministre fait partie de l'exécutif ; l'Assemblée, du législatif.",
+      "explication": "Faux : le Premier ministre dirige le Gouvernement. L'Assemblée nationale a son propre président, choisi parmi les députés.",
+      "verification": "Constitution, art. 21 (le Premier ministre « dirige l'action du Gouvernement ») ; art. 32 (le président de l'Assemblée nationale est élu pour la durée de la législature).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-B-004", "intensite": "bouillant", "type": "vrai-faux", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Depuis 1958, le président de la République est élu au suffrage universel direct.",
+      "reponse": false,
+      "indice": "Une révision de la Constitution a changé le mode d'élection du président quelques années après 1958.",
+      "explication": "Faux : l'élection du président au suffrage universel direct date de la révision de 1962. Avant, il était élu par un collège d'élus.",
+      "verification": "Programme de 3e, thème 1 : modifications de la Constitution, « élection du président au suffrage universel direct (1962) » ; Constitution, art. 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-B-005", "intensite": "bouillant", "type": "trier", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Comment chacun obtient-il sa place ?",
+      "bacs": ["Élu au suffrage direct", "Élu au suffrage indirect", "Nommé"],
+      "cartes": [
+        { "texte": "Le président de la République", "bac": "Élu au suffrage direct" },
+        { "texte": "Un député", "bac": "Élu au suffrage direct" },
+        { "texte": "Un sénateur", "bac": "Élu au suffrage indirect" },
+        { "texte": "Le Premier ministre", "bac": "Nommé" },
+        { "texte": "Un ministre", "bac": "Nommé" },
+        { "texte": "Un des neuf membres du Conseil constitutionnel", "bac": "Nommé" }
+      ],
+      "indice": "Direct : tous les électeurs votent. Indirect : des élus votent. Nommé : personne ne vote.",
+      "explication": "Président et députés sont élus par tous les électeurs ; les sénateurs par des élus ; le Premier ministre, les ministres et les membres du Conseil constitutionnel sont nommés.",
+      "verification": "Constitution, art. 6 (président, suffrage universel direct) ; art. 24 (députés au suffrage direct, Sénat au suffrage indirect) ; art. 8 (Premier ministre et ministres nommés) ; art. 56 (membres du Conseil constitutionnel nommés).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-B-006", "intensite": "bouillant", "type": "paires", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur ; Code électoral, art. LO 275",
+      "consigne": "Relie chaque mandat à sa durée.",
+      "paires": [
+        ["Président de la République", "5 ans"],
+        ["Sénateur", "6 ans"],
+        ["Membre du Conseil constitutionnel", "9 ans"]
+      ],
+      "indice": "Le mandat du président est le plus court des trois.",
+      "explication": "Président : 5 ans. Sénateur : 6 ans. Membre du Conseil constitutionnel : 9 ans, sans renouvellement possible.",
+      "verification": "Constitution, art. 6 (« élu pour cinq ans ») ; Code électoral, art. LO 275 (« Les sénateurs sont élus pour six ans ») ; Constitution, art. 56 (mandat de « neuf ans »).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-B-007", "intensite": "bouillant", "type": "ranger", "attendu": "3E-EMC-03",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » (« suivre le trajet d'élaboration d'une loi […] par exemple la loi Veil de 1975 ») ; Constitution du 4 octobre 1958",
+      "consigne": "Remets dans l'ordre le trajet de la loi Veil (1975).",
+      "ordre": [
+        "La ministre de la Santé, Simone Veil, présente le projet de loi aux députés",
+        "L'Assemblée nationale débat et vote le texte",
+        "Le Sénat examine le texte et le Parlement l'adopte définitivement",
+        "Saisi par des députés, le Conseil constitutionnel juge la loi conforme à la Constitution",
+        "Le président de la République promulgue la loi le 17 janvier 1975"
+      ],
+      "indice": "Le contrôle du Conseil constitutionnel a lieu avant la signature du président.",
+      "explication": "Le projet du Gouvernement est voté par les deux assemblées ; des députés saisissent le Conseil constitutionnel, qui juge la loi conforme ; le président la promulgue ensuite.",
+      "verification": "Conseil constitutionnel, décision n° 74-54 DC du 15 janvier 1975 (saisine par des députés le 20 décembre 1974 ; dispositions « pas contraires à la Constitution ») ; loi du 17 janvier 1975 (livret eduscol EMC 3e 2026, p. 7-8) ; Constitution, art. 61 et 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-B-008", "intensite": "bouillant", "type": "qcm", "attendu": "3E-EMC-03",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une fois la loi définitivement adoptée et transmise au Gouvernement, le président doit la promulguer dans un délai de…",
+      "choix": ["15 jours", "48 heures", "3 mois", "1 an"],
+      "reponse": "15 jours",
+      "indice": "Un délai de deux semaines environ.",
+      "explication": "Le président promulgue la loi dans les quinze jours qui suivent sa transmission au Gouvernement.",
+      "verification": "Constitution, art. 10 : « promulgue les lois dans les quinze jours qui suivent la transmission au Gouvernement de la loi définitivement adoptée ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-B-009", "intensite": "bouillant", "type": "vrai-faux", "attendu": "3E-EMC-01",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le Parlement contrôle l'action du Gouvernement.",
+      "reponse": true,
+      "indice": "Relis le rôle du Parlement dans la Constitution : il ne fait pas que voter la loi.",
+      "explication": "Vrai : le Parlement vote la loi, contrôle l'action du Gouvernement et évalue les politiques publiques.",
+      "verification": "Constitution, art. 24 : « Le Parlement vote la loi. Il contrôle l'action du Gouvernement. Il évalue les politiques publiques. » ; programme de 3e : « contrôle de l'action du gouvernement par le Parlement ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-B-010", "intensite": "bouillant", "type": "trous", "attendu": "3E-EMC-03",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Complète la phrase.",
+      "texte": "Un ___ de loi vient du Gouvernement ; une ___ de loi vient des parlementaires.",
+      "etiquettes": ["projet", "proposition", "décret", "ordonnance"],
+      "reponses": ["projet", "proposition"],
+      "indice": "Les parlementaires « proposent ».",
+      "explication": "Projet de loi : texte du Gouvernement. Proposition de loi : texte de députés ou de sénateurs.",
+      "verification": "Constitution, art. 39 (initiative du Premier ministre et des membres du Parlement ; « projets de loi » délibérés en conseil des ministres) ; livret eduscol EMC 3e 2026, p. 9.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-B-011", "intensite": "bouillant", "type": "trous", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Complète la phrase.",
+      "texte": "Les députés sont élus au suffrage ___ ; les sénateurs sont élus au suffrage ___.",
+      "etiquettes": ["direct", "indirect", "censitaire"],
+      "reponses": ["direct", "indirect"],
+      "indice": "Les citoyens ne votent eux-mêmes que pour l'une des deux assemblées.",
+      "explication": "Les citoyens élisent directement les députés ; les sénateurs sont élus par des élus (les grands électeurs).",
+      "verification": "Constitution, art. 24 : les députés « sont élus au suffrage direct » ; le Sénat « est élu au suffrage indirect ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-B-012", "intensite": "bouillant", "type": "qcm", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur ; Code électoral, art. L. 280",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qui élit les sénateurs ?",
+      "choix": ["Des élus : députés, sénateurs, conseillers régionaux et départementaux, délégués des conseils municipaux", "Tous les électeurs inscrits", "Les députés seuls", "Le président de la République"],
+      "reponse": "Des élus : députés, sénateurs, conseillers régionaux et départementaux, délégués des conseils municipaux",
+      "indice": "Le Sénat représente les collectivités territoriales : pense à leurs élus.",
+      "explication": "Les sénateurs sont élus au suffrage indirect par un collège d'élus, les « grands électeurs ».",
+      "verification": "Constitution, art. 24 (Sénat « élu au suffrage indirect ») ; Code électoral, art. L. 280 (collège : députés et sénateurs, conseillers régionaux, conseillers départementaux, délégués des conseils municipaux).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-B-013", "intensite": "bouillant", "type": "vrai-faux", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le président de la République peut dissoudre le Sénat.",
+      "reponse": false,
+      "indice": "La dissolution ne concerne qu'une seule des deux assemblées.",
+      "explication": "Faux : le président peut dissoudre l'Assemblée nationale, pas le Sénat.",
+      "verification": "Constitution, art. 12 : le président « peut […] prononcer la dissolution de l'Assemblée nationale ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-B-014", "intensite": "bouillant", "type": "qcm", "attendu": "3E-EMC-01",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle institution peut renverser le Gouvernement en votant une motion de censure ?",
+      "choix": ["L'Assemblée nationale", "Le Sénat", "Le Conseil constitutionnel", "Le président de la République"],
+      "reponse": "L'Assemblée nationale",
+      "indice": "C'est l'assemblée élue directement par les citoyens.",
+      "explication": "Seule l'Assemblée nationale peut voter une motion de censure ; si elle est adoptée, le Gouvernement doit démissionner.",
+      "verification": "Constitution, art. 49 : « L'Assemblée nationale met en cause la responsabilité du Gouvernement par le vote d'une motion de censure » ; art. 50.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-B-015", "intensite": "bouillant", "type": "paires", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Relie chaque institution à son rôle.",
+      "paires": [
+        ["Le président de la République", "Veille au respect de la Constitution, chef des armées"],
+        ["Le Premier ministre", "Dirige l'action du Gouvernement"],
+        ["Le Sénat", "Représente les collectivités territoriales"],
+        ["Le Conseil constitutionnel", "Vérifie que les lois respectent la Constitution"],
+        ["L'autorité judiciaire", "Gardienne de la liberté individuelle"]
+      ],
+      "indice": "Attention : « veiller au respect » de la Constitution et « vérifier les lois » ne sont pas faits par la même institution.",
+      "explication": "Le président veille au respect de la Constitution et commande les armées ; le Conseil constitutionnel, lui, contrôle que chaque loi est conforme à la Constitution.",
+      "verification": "Constitution, art. 5 et 15 (président) ; art. 21 (Premier ministre) ; art. 24 (Sénat) ; art. 61 (Conseil constitutionnel) ; art. 66 (autorité judiciaire).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-B-016", "intensite": "bouillant", "type": "trier", "attendu": "3E-EMC-01",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Range chaque action dans le pouvoir qui la fait.",
+      "bacs": ["Pouvoir exécutif", "Pouvoir législatif", "Pouvoir judiciaire"],
+      "cartes": [
+        { "texte": "Nommer le Premier ministre", "bac": "Pouvoir exécutif" },
+        { "texte": "Présider le conseil des ministres", "bac": "Pouvoir exécutif" },
+        { "texte": "Évaluer les politiques publiques", "bac": "Pouvoir législatif" },
+        { "texte": "Voter le budget de l'État (loi de finances)", "bac": "Pouvoir législatif" },
+        { "texte": "Condamner l'auteur d'un délit", "bac": "Pouvoir judiciaire" },
+        { "texte": "Être gardienne de la liberté individuelle", "bac": "Pouvoir judiciaire" }
+      ],
+      "indice": "Le budget de l'État est une loi : qui vote les lois ?",
+      "explication": "Le président nomme le Premier ministre et préside le conseil des ministres (exécutif) ; le Parlement vote le budget et évalue les politiques (législatif) ; les juges condamnent les délits et l'autorité judiciaire est gardienne de la liberté individuelle (judiciaire).",
+      "verification": "Constitution, art. 8 et 9 (président) ; art. 24 et 47 (« Le Parlement vote les projets de loi de finances ») ; art. 66 (autorité judiciaire).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-B-017", "intensite": "bouillant", "type": "vrai-faux", "attendu": "3E-EMC-03",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un texte de loi est toujours examiné d'abord par l'Assemblée nationale, puis par le Sénat.",
+      "reponse": false,
+      "indice": "Pense à une proposition de loi écrite par des sénateurs : où est-elle examinée en premier ?",
+      "explication": "Faux : la plupart des textes peuvent commencer par l'une ou l'autre assemblée. Seules certaines lois ont un ordre imposé (budget : Assemblée d'abord).",
+      "verification": "Constitution, art. 45 (examen « successivement dans les deux assemblées ») ; art. 39 (projets de loi de finances et de financement de la sécurité sociale « soumis en premier lieu à l'Assemblée nationale »).",
+      "statut": "relu"
+    },
+
+    {
+      "id": "3E-EMC-INST-F-001", "intensite": "feu", "type": "qcm", "attendu": "3E-EMC-03",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis.",
+      "enonce": "Le Premier ministre utilise l'article 49 alinéa 3 sur un projet de loi. Aucune motion de censure n'est votée. Conséquence ?",
+      "choix": ["Le texte est considéré comme adopté", "Le texte est rejeté", "Le Gouvernement démissionne", "Le Sénat tranche"],
+      "reponse": "Le texte est considéré comme adopté",
+      "indice": "Le 49.3 permet de faire passer un texte sans vote sur le texte lui-même.",
+      "explication": "Avec le 49.3, le texte est considéré comme adopté, sauf si l'Assemblée vote une motion de censure, qui renverserait le Gouvernement.",
+      "verification": "Constitution, art. 49, al. 3 : « ce projet est considéré comme adopté, sauf si une motion de censure, déposée dans les vingt-quatre heures qui suivent, est votée ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-F-002", "intensite": "feu", "type": "qcm", "attendu": "3E-EMC-03",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis.",
+      "enonce": "L'Assemblée nationale adopte une motion de censure. Que doit-il se passer ?",
+      "choix": ["Le Premier ministre remet la démission du Gouvernement au président", "Le président de la République démissionne", "L'Assemblée nationale est dissoute automatiquement", "Le Sénat est renouvelé"],
+      "reponse": "Le Premier ministre remet la démission du Gouvernement au président",
+      "indice": "La motion de censure vise le Gouvernement, pas le président.",
+      "explication": "Une motion de censure adoptée renverse le Gouvernement : le Premier ministre doit remettre sa démission au président. La dissolution n'est jamais automatique.",
+      "verification": "Constitution, art. 50 : « le Premier ministre doit remettre au Président de la République la démission du Gouvernement » ; art. 12 (dissolution : décision du président).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-F-003", "intensite": "feu", "type": "qcm", "attendu": "3E-EMC-03",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis.",
+      "enonce": "Pour être déposée, une motion de censure doit être signée par au moins…",
+      "choix": ["un dixième des députés", "soixante députés", "la moitié des députés", "tous les députés"],
+      "reponse": "un dixième des députés",
+      "indice": "Ce n'est pas le nombre exigé pour saisir le Conseil constitutionnel.",
+      "explication": "Il faut la signature d'au moins un dixième des membres de l'Assemblée ; pour être adoptée, elle doit ensuite obtenir la majorité des membres.",
+      "verification": "Constitution, art. 49, al. 2 : motion « recevable que si elle est signée par un dixième au moins des membres de l'Assemblée nationale » ; adoptée « à la majorité des membres composant l'Assemblée ». Les « soixante députés » sont ceux de l'art. 61.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-F-004", "intensite": "feu", "type": "ranger", "attendu": "3E-EMC-03",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Remets dans l'ordre.",
+      "ordre": [
+        "Les deux assemblées votent des versions différentes du texte",
+        "Une commission mixte paritaire, de députés et de sénateurs, cherche un texte commun",
+        "La commission ne trouve pas d'accord",
+        "Après une nouvelle lecture, le Gouvernement demande à l'Assemblée nationale de statuer définitivement",
+        "Le président de la République promulgue la loi"
+      ],
+      "indice": "Quand les deux assemblées ne s'entendent pas, on cherche d'abord un compromis ; l'Assemblée n'a le dernier mot qu'ensuite.",
+      "explication": [
+        "En cas de désaccord, une commission mixte paritaire cherche un texte commun.",
+        "Si elle échoue, le Gouvernement peut donner le dernier mot à l'Assemblée nationale.",
+        "La loi adoptée est ensuite promulguée par le président."
+      ],
+      "verification": "Constitution, art. 45, al. 2 à 4 (commission mixte paritaire ; « Si la commission mixte ne parvient pas à l'adoption d'un texte commun », le Gouvernement peut, après une nouvelle lecture, demander à l'Assemblée nationale de statuer définitivement) ; art. 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-F-005", "intensite": "feu", "type": "vrai-faux", "attendu": "3E-EMC-03",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Soixante sénateurs peuvent saisir le Conseil constitutionnel avant la promulgation d'une loi.",
+      "reponse": true,
+      "indice": "Relis l'article 61 : il cite des groupes de parlementaires. De quelles assemblées ?",
+      "explication": "Vrai : soixante députés ou soixante sénateurs peuvent demander au Conseil constitutionnel de contrôler une loi avant sa promulgation.",
+      "verification": "Constitution, art. 61, al. 2 : saisine « par le Président de la République, le Premier ministre, le président de l'Assemblée nationale, le président du Sénat ou soixante députés ou soixante sénateurs ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-F-006", "intensite": "feu", "type": "vrai-faux", "attendu": "3E-EMC-03",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un citoyen peut écrire au Conseil constitutionnel pour bloquer une loi votée qui n'est pas encore promulguée.",
+      "reponse": false,
+      "indice": "Relis la liste de ceux qui peuvent saisir le Conseil avant la promulgation.",
+      "explication": "Faux : avant la promulgation, seuls le président, le Premier ministre, les présidents des deux assemblées, 60 députés ou 60 sénateurs peuvent saisir le Conseil. Un citoyen ne peut agir qu'après, au cours d'un procès (QPC).",
+      "verification": "Constitution, art. 61, al. 2 (liste des autorités de saisine) ; art. 61-1 (question prioritaire de constitutionnalité, posée « à l'occasion d'une instance en cours devant une juridiction »).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-F-007", "intensite": "feu", "type": "trier", "attendu": "3E-EMC-03",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Qui peut saisir le Conseil constitutionnel avant la promulgation d'une loi ?",
+      "bacs": ["Peut le saisir", "Ne peut pas le saisir"],
+      "cartes": [
+        { "texte": "Le président de la République", "bac": "Peut le saisir" },
+        { "texte": "Le Premier ministre", "bac": "Peut le saisir" },
+        { "texte": "Le président du Sénat", "bac": "Peut le saisir" },
+        { "texte": "60 députés", "bac": "Peut le saisir" },
+        { "texte": "10 députés", "bac": "Ne peut pas le saisir" },
+        { "texte": "Un maire", "bac": "Ne peut pas le saisir" },
+        { "texte": "Un citoyen seul", "bac": "Ne peut pas le saisir" }
+      ],
+      "indice": "La liste est courte : quatre responsables d'institutions, ou un groupe de parlementaires assez nombreux.",
+      "explication": "Peuvent saisir le Conseil avant la promulgation : le président, le Premier ministre, les présidents des deux assemblées, 60 députés ou 60 sénateurs.",
+      "verification": "Constitution, art. 61, al. 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-F-008", "intensite": "feu", "type": "qcm", "attendu": "3E-EMC-03",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis.",
+      "enonce": "Avec l'autorisation du Parlement, le Gouvernement prend lui-même, pour un temps limité, des mesures qui relèvent normalement de la loi. Comment s'appellent-elles ?",
+      "choix": ["Des ordonnances", "Des propositions de loi", "Des QPC", "Des motions de censure"],
+      "reponse": "Des ordonnances",
+      "indice": "Article 38 de la Constitution.",
+      "explication": "Ce sont des ordonnances : le Parlement autorise le Gouvernement à agir à sa place, pendant un délai limité.",
+      "verification": "Constitution, art. 38 : « Le Gouvernement peut, pour l'exécution de son programme, demander au Parlement l'autorisation de prendre par ordonnances, pendant un délai limité, des mesures qui sont normalement du domaine de la loi. »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-F-009", "intensite": "feu", "type": "qcm", "attendu": "3E-EMC-03",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis.",
+      "enonce": "Selon l'article 11, qui peut soumettre un projet de loi au référendum ?",
+      "choix": ["Le président, sur proposition du Gouvernement ou des deux assemblées", "Le Premier ministre seul", "Le président du Sénat", "Le Conseil constitutionnel"],
+      "reponse": "Le président, sur proposition du Gouvernement ou des deux assemblées",
+      "indice": "C'est le chef de l'État qui décide, mais pas tout seul : quelqu'un doit le lui proposer.",
+      "explication": "Le président peut soumettre certains projets de loi au référendum, sur proposition du Gouvernement ou sur proposition conjointe des deux assemblées.",
+      "verification": "Constitution, art. 11, al. 1 : « Le Président de la République, sur proposition du Gouvernement […] ou sur proposition conjointe des deux Assemblées […], peut soumettre au référendum tout projet de loi » portant sur certains domaines.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-F-010", "intensite": "feu", "type": "vrai-faux", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un président de la République réélu deux fois de suite peut se présenter pour un troisième mandat consécutif.",
+      "reponse": false,
+      "indice": "La réforme de 2008 a ajouté une limite à l'article 6.",
+      "explication": "Faux : depuis la révision de 2008, nul ne peut exercer plus de deux mandats présidentiels consécutifs.",
+      "verification": "Constitution, art. 6, al. 2 : « Nul ne peut exercer plus de deux mandats consécutifs. » (loi constitutionnelle n° 2008-724 du 23 juillet 2008).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-F-011", "intensite": "feu", "type": "paires", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Le Conseil constitutionnel : relie.",
+      "paires": [
+        ["Membres nommés par le président de la République", "3"],
+        ["Durée du mandat d'un membre nommé", "9 ans, non renouvelable"],
+        ["Renouvellement du Conseil", "Par tiers tous les 3 ans"],
+        ["Anciens présidents de la République", "Membres de droit, à vie"]
+      ],
+      "indice": "Neuf membres nommés, répartis entre trois autorités.",
+      "explication": "Le Conseil compte neuf membres nommés pour neuf ans (trois par le président de la République, trois par chaque président d'assemblée), renouvelés par tiers ; les anciens présidents en sont membres de droit.",
+      "verification": "Constitution, art. 56 : « neuf membres, dont le mandat dure neuf ans et n'est pas renouvelable » ; « se renouvelle par tiers tous les trois ans » ; « Trois des membres sont nommés par le Président de la République » ; anciens présidents membres « de droit » et « à vie ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-F-012", "intensite": "feu", "type": "trous", "attendu": "3E-EMC-02",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958 ; Code électoral, art. LO 275 et LO 276",
+      "consigne": "Complète.",
+      "texte": "Les sénateurs sont élus pour ___ ans et le Sénat est renouvelé par ___ tous les trois ans.",
+      "etiquettes": ["cinq", "six", "neuf", "moitié", "tiers"],
+      "reponses": ["six", "moitié"],
+      "indice": "Si on renouvelle une partie tous les trois ans, combien de parts faut-il pour faire tout le mandat ?",
+      "explication": "Les sénateurs ont un mandat de six ans ; la moitié des sièges est renouvelée tous les trois ans.",
+      "verification": "Code électoral, art. LO 275 (« Les sénateurs sont élus pour six ans ») et LO 276 (« Le Sénat est renouvelable par moitié ») ; 6 ÷ 2 = 3 ans entre deux renouvellements.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-F-013", "intensite": "feu", "type": "vrai-faux", "attendu": "3E-EMC-03",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Avec l'article 49 alinéa 3, le Premier ministre peut faire adopter autant de lois ordinaires qu'il le veut.",
+      "reponse": false,
+      "indice": "Relis la dernière phrase de l'article 49, alinéa 3.",
+      "explication": "Faux : il est utilisable sans limite pour les lois de finances et de financement de la sécurité sociale, mais pour un seul autre texte par session.",
+      "verification": "Constitution, art. 49, al. 3 : projets de loi de finances ou de financement de la sécurité sociale ; « Le Premier ministre peut, en outre, recourir à cette procédure pour un autre projet ou une proposition de loi par session. »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-F-014", "intensite": "feu", "type": "trous", "attendu": "3E-EMC-01", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Complète.",
+      "texte": "L'État de droit est le fruit d'une triple évolution : la ___ de la politique, l'affirmation des ___ fondamentaux de la personne humaine et la mise en place d'une ___ des normes.",
+      "etiquettes": ["sécularisation", "centralisation", "droits", "devoirs", "hiérarchie", "séparation"],
+      "reponses": ["sécularisation", "droits", "hiérarchie"],
+      "indice": "Le pouvoir politique se détache de la religion ; les règles sont rangées de la plus haute à la plus basse.",
+      "explication": "Au lycée, on apprend que l'État de droit est né de trois évolutions : un pouvoir politique séparé du religieux, des droits fondamentaux affirmés, et des règles rangées en hiérarchie avec la Constitution au sommet.",
+      "verification": "Programme d'EMC de 2de, thème 1 : l'État de droit, « fruit d'une triple évolution : la sécularisation de la politique […], l'affirmation des droits fondamentaux de la personne humaine et la mise en place d'une hiérarchie des normes » (fiche 3e-emc, § 3).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-F-015", "intensite": "feu", "type": "vrai-faux", "attendu": "3E-EMC-01", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Si la France ne respecte pas un droit fondamental, elle peut être condamnée par la Cour européenne des droits de l'homme, à Strasbourg.",
+      "reponse": true,
+      "indice": "Les institutions françaises sont elles-mêmes contrôlées, y compris de l'extérieur.",
+      "explication": "Vrai : en matière de droits fondamentaux, l'État est contrôlé par des cours européennes, celle de Strasbourg (Conseil de l'Europe) et celle de Luxembourg (Union européenne).",
+      "verification": "Programme d'EMC de 2de, thème 1 : contrôle de l'État « par les cours européennes de Strasbourg et de Luxembourg » en matière de droits fondamentaux (fiche 3e-emc, § 3) ; programme de 3e, thème 1 (Conseil de l'Europe).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-INST-F-016", "intensite": "feu", "type": "qcm", "attendu": "3E-EMC-01", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Choisis.",
+      "enonce": "Dans l'État de droit, la « sécularisation de la politique » signifie que…",
+      "choix": ["le pouvoir politique ne tire plus son autorité de la religion", "l'État interdit les religions", "les lois sont votées par les chefs religieux", "chaque citoyen doit être athée"],
+      "reponse": "le pouvoir politique ne tire plus son autorité de la religion",
+      "indice": "La laïcité n'interdit pas de croire.",
+      "explication": "Séculariser la politique, c'est séparer le pouvoir politique de l'autorité religieuse ; cela n'interdit à personne de croire ou de ne pas croire.",
+      "verification": "Programme d'EMC de 2de, thème 1 (« sécularisation de la politique » ; « la laïcité n'est pas l'athéisme ») ; programme de 3e : « l'autorité politique est indépendante des autorités religieuses ».",
+      "statut": "relu"
+    }
+  ]
+}
