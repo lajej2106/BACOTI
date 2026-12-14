@@ -5,6 +5,7 @@ import { exporter, importer, nomFichierExport } from '../donnees/stockage';
 import { NIVEAUX, type Reglages } from '../donnees/modele';
 import type { Niveau } from '../jeu/banque';
 import { icone } from '../icones';
+import { chercherMiseAJour, libelleVersion } from '../mise-a-jour';
 
 const NOM_PARTAGE = 'Ma progression BACOTI';
 
@@ -73,6 +74,11 @@ export const ecran: Ecran = (zone, contexte, params) => {
           <p class="reglages-message" role="status" data-message></p>
           ${abimes ? '<p class="reglages-aide">Des données abîmées ont été mises de côté sur cet appareil. Elles sont gardées dans le fichier d’export.</p>' : ''}
         </div>
+        <div class="reglages-version">
+          <p class="reglages-aide">${libelleVersion()}</p>
+          <button type="button" class="btn btn-sec reglages-voix" data-maj>Chercher une mise à jour</button>
+          <p class="reglages-message" role="status" data-message-maj></p>
+        </div>
       </div>
     </div>
     <dialog class="panneau reglages-dialogue" aria-labelledby="t-confirmer">
@@ -114,10 +120,11 @@ export const ecran: Ecran = (zone, contexte, params) => {
 
   zone.addEventListener('click', surClic);
   function surClic(ev: MouseEvent): void {
-    const cible = (ev.target as HTMLElement).closest<HTMLElement>('[data-classe], [data-exporter], [data-retour], [data-remplacer], [data-annuler], [data-voix]');
+    const cible = (ev.target as HTMLElement).closest<HTMLElement>('[data-classe], [data-exporter], [data-retour], [data-remplacer], [data-annuler], [data-voix], [data-maj]');
     if (!cible) return;
     if (cible.dataset.retour !== undefined) contexte.naviguer('accueil');
     else if (cible.dataset.voix !== undefined) contexte.naviguer('voix-bacoti');
+    else if (cible.dataset.maj !== undefined) void chercher(cible as HTMLButtonElement);
     else if (cible.dataset.classe) {
       enregistrer({ classe: cible.dataset.classe as Niveau });
       zone.querySelectorAll<HTMLElement>('[data-classe]').forEach((b) => b.setAttribute('aria-pressed', String(b === cible)));
@@ -133,6 +140,19 @@ export const ecran: Ecran = (zone, contexte, params) => {
       if (resultat.ok) contexte.naviguer('reglages', { message: 'Progression importée.' });
       else message.textContent = `Import refusé : ${resultat.raison}`;
     }
+  }
+
+  const messageMaj = zone.querySelector<HTMLElement>('[data-message-maj]')!;
+  const TEXTES_MAJ = {
+    nouvelle: 'Nouvelle version trouvée : le jeu va se relancer.',
+    'a-jour': 'Tu as la dernière version.',
+    'hors-ligne': 'Pas de connexion : réessaie quand tu seras en ligne.',
+  };
+  async function chercher(bouton: HTMLButtonElement): Promise<void> {
+    bouton.disabled = true;
+    messageMaj.textContent = 'Recherche…';
+    messageMaj.textContent = TEXTES_MAJ[await chercherMiseAJour()];
+    bouton.disabled = false;
   }
 
   zone.addEventListener('change', surChangement);

@@ -1,8 +1,22 @@
 import { defineConfig } from 'vitest/config';
 import { VitePWA } from 'vite-plugin-pwa';
+import { execSync } from 'node:child_process';
+
+/** Hash court du commit : GITHUB_SHA en CI, sinon git ; rien si indisponible. */
+function hashCommit(): string {
+  if (process.env.GITHUB_SHA) return process.env.GITHUB_SHA.slice(0, 7);
+  try {
+    return execSync('git rev-parse --short HEAD', { stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim();
+  } catch {
+    return '';
+  }
+}
 
 export default defineConfig({
   base: '/BACOTI/',
+  define: {
+    __VERSION__: JSON.stringify({ date: new Date().toISOString(), commit: hashCommit() }),
+  },
   server: {
     // Les banques d'exercices sont dans contenu/, à la racine du dépôt, hors de app/.
     fs: { allow: ['..'] },
@@ -15,6 +29,7 @@ export default defineConfig({
   plugins: [
     VitePWA({
       registerType: 'autoUpdate',
+      injectRegister: false, // enregistrement fait dans src/mise-a-jour.ts
       includeAssets: ['apple-touch-icon.png'],
       manifest: {
         name: 'BACOTI',

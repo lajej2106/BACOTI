@@ -24,3 +24,6 @@
 @media (max-width: 1000px) {
   .classes-reglages { grid-template-columns: repeat(5, 1fr); }
 }
+
+.reglages-version { display: flex; flex-direction: column; gap: .5rem; border-top: 2px solid color-mix(in srgb, var(--bord) 30%, transparent); padding-top: .6rem; }
+.reglages-version .reglages-message { margin: 0; }
