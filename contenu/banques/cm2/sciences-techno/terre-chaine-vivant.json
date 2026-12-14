@@ -1,0 +1,2105 @@
+{
+  "plateau": {
+    "id": "cm2-sciences-techno-terre-chaine-vivant",
+    "titre": "La Terre et la chaîne du vivant",
+    "niveau": "cm2",
+    "matiere": "sciences-techno",
+    "attendus": [
+      "CM2-ST-65",
+      "CM2-ST-66",
+      "CM2-ST-67",
+      "CM2-ST-68",
+      "CM2-ST-69",
+      "CM2-ST-70",
+      "CM2-ST-71",
+      "CM2-ST-72",
+      "CM2-ST-73",
+      "CM2-ST-74",
+      "CM2-ST-75",
+      "CM2-ST-76",
+      "CM2-ST-77",
+      "CM2-ST-78"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-ST-TERRE-N-001",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-ST-65",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Range les planètes de la plus proche à la plus éloignée du Soleil.",
+      "indice": "La Terre est la troisième. Les quatre petites planètes rocheuses sont les plus proches du Soleil.",
+      "explication": "Dans l'ordre depuis le Soleil : Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune.",
+      "verification": "Ordre des huit planètes du système solaire (Union astronomique internationale, 2006) : Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune.",
+      "statut": "relu",
+      "ordre": [
+        "Mercure",
+        "Vénus",
+        "Terre",
+        "Mars",
+        "Jupiter",
+        "Saturne",
+        "Uranus",
+        "Neptune"
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-65",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le Soleil est…",
+      "indice": "Il produit sa propre lumière, comme les points brillants du ciel la nuit.",
+      "explication": "Le Soleil est une étoile : il produit sa lumière. Les planètes, comme la Terre, tournent autour de lui.",
+      "verification": "Le Soleil est l'étoile du système solaire ; erreur classique de la fiche CM2-ST-65 (« le Soleil est une planète »).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "une étoile",
+        "une planète",
+        "un satellite"
+      ],
+      "reponse": "une étoile"
+    },
+    {
+      "id": "CM2-ST-TERRE-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-65",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La Lune est le satellite naturel de la Terre.",
+      "indice": "Un satellite tourne autour d'une planète.",
+      "explication": "Vrai : la Lune tourne autour de la Terre, c'est son satellite naturel. Ce n'est pas une planète.",
+      "verification": "La Lune est l'unique satellite naturel de la Terre ; erreur classique de la fiche CM2-ST-65 (« la Lune est une planète »).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-TERRE-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-65",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "En partant du Soleil, à quelle place se trouve la Terre ?",
+      "indice": "Avant la Terre, il y a Mercure et Vénus.",
+      "explication": "Mercure, puis Vénus, puis la Terre : la Terre est la 3e planète en partant du Soleil.",
+      "verification": "Ordre des planètes : Mercure (1re), Vénus (2e), Terre (3e), Mars (4e).",
+      "statut": "relu",
+      "choix": [
+        "1re",
+        "2e",
+        "3e",
+        "4e"
+      ],
+      "reponse": "3e"
+    },
+    {
+      "id": "CM2-ST-TERRE-N-005",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-66",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Ces phrases parlent-elles de la météo ou du climat ?",
+      "indice": "La météo parle d'un jour précis ; le climat parle de ce qui se passe d'habitude, année après année.",
+      "explication": "La météo, c'est le temps qu'il fait à un moment donné. Le climat, c'est le temps habituel d'une région sur de nombreuses années.",
+      "verification": "Météo = état de l'atmosphère à un lieu et un moment ; climat = moyennes sur une longue durée (30 ans pour Météo-France). Exemples de la fiche, erreur classique CM2-ST-66.",
+      "statut": "relu",
+      "bacs": [
+        "Météo",
+        "Climat"
+      ],
+      "cartes": [
+        {
+          "texte": "Demain, il pleuvra à Lyon.",
+          "bac": "Météo"
+        },
+        {
+          "texte": "En Bretagne, il pleut souvent en hiver.",
+          "bac": "Climat"
+        },
+        {
+          "texte": "Cet après-midi, le vent souffle fort.",
+          "bac": "Météo"
+        },
+        {
+          "texte": "Au bord de la Méditerranée, les étés sont chauds et secs.",
+          "bac": "Climat"
+        },
+        {
+          "texte": "Ce matin, il a gelé dans mon jardin.",
+          "bac": "Météo"
+        },
+        {
+          "texte": "En montagne, les hivers sont froids et neigeux.",
+          "bac": "Climat"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-66",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La météo décrit…",
+      "indice": "Pense au bulletin météo de la télévision : il parle de demain ou de la semaine.",
+      "explication": "La météo parle du temps sur une courte durée. Le temps habituel sur de nombreuses années, c'est le climat.",
+      "verification": "Distinction météorologie / climat (attendu CM2-ST-66) ; climat calculé sur 30 ans (normales de Météo-France).",
+      "statut": "relu",
+      "choix": [
+        "le temps qu'il fait à un endroit pendant quelques heures ou quelques jours",
+        "le temps habituel d'une région sur de nombreuses années",
+        "l'ordre des saisons"
+      ],
+      "reponse": "le temps qu'il fait à un endroit pendant quelques heures ou quelques jours"
+    },
+    {
+      "id": "CM2-ST-TERRE-N-007",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-ST-67",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Relie chaque appareil à ce qu'il mesure.",
+      "indice": "« Pluvio » fait penser à la pluie ; « thermo » à la chaleur.",
+      "explication": "Le thermomètre mesure la température, le pluviomètre la pluie tombée et l'anémomètre la vitesse du vent.",
+      "verification": "Les trois capteurs cités par le programme (CM2-ST-67) et leur mesure ; erreur classique « anémomètre pour la pluie ».",
+      "statut": "relu",
+      "paires": [
+        [
+          "Thermomètre",
+          "La température"
+        ],
+        [
+          "Pluviomètre",
+          "La quantité de pluie"
+        ],
+        [
+          "Anémomètre",
+          "La vitesse du vent"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-67",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Choisis le bon appareil.",
+      "enonce": "Pour mesurer la quantité de pluie tombée, j'utilise…",
+      "indice": "Cherche le nom qui ressemble au mot « pluie ».",
+      "explication": "Le pluviomètre recueille la pluie : on lit la hauteur d'eau tombée en millimètres.",
+      "verification": "Pluviomètre : mesure des précipitations en mm (attendu CM2-ST-67).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "un pluviomètre",
+        "un anémomètre",
+        "un thermomètre"
+      ],
+      "reponse": "un pluviomètre"
+    },
+    {
+      "id": "CM2-ST-TERRE-N-009",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-68",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Range chaque phénomène : activité interne ou externe de la Terre ?",
+      "indice": "« Interne » veut dire « qui vient de l'intérieur » de la Terre, sous nos pieds.",
+      "explication": "Séismes et volcans viennent de l'intérieur de la Terre. Le vent, les courants et les vagues agissent à sa surface.",
+      "verification": "Exemples donnés par le programme (CM2-ST-68) : séismes, volcans (activité interne) ; vents, courants océaniques (activité externe) ; érosion par les vagues : activité externe.",
+      "statut": "relu",
+      "bacs": [
+        "Activité interne",
+        "Activité externe"
+      ],
+      "cartes": [
+        {
+          "texte": "Un séisme",
+          "bac": "Activité interne"
+        },
+        {
+          "texte": "Un volcan en éruption",
+          "bac": "Activité interne"
+        },
+        {
+          "texte": "Le vent",
+          "bac": "Activité externe"
+        },
+        {
+          "texte": "Un courant océanique",
+          "bac": "Activité externe"
+        },
+        {
+          "texte": "Les vagues qui creusent une falaise",
+          "bac": "Activité externe"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-N-010",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-68",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un volcan en éruption montre que l'intérieur de la Terre est actif.",
+      "indice": "D'où vient la lave qui sort du volcan ?",
+      "explication": "Vrai : la lave vient de l'intérieur de la Terre. Le volcan est un indice de son activité interne.",
+      "verification": "Volcans cités par le programme comme indice de l'activité interne de la Terre (CM2-ST-68).",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-TERRE-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-69",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La géothermie utilise…",
+      "indice": "« Géo » veut dire « Terre », et « therm » veut dire « chaleur ».",
+      "explication": "La géothermie récupère la chaleur du sous-sol pour chauffer des bâtiments ou produire de l'électricité.",
+      "verification": "Géothermie : exemple de ressource liée à l'activité de la Terre cité par le programme (CM2-ST-69).",
+      "statut": "relu",
+      "choix": [
+        "la chaleur qui vient de l'intérieur de la Terre",
+        "la force du vent",
+        "la lumière du Soleil"
+      ],
+      "reponse": "la chaleur qui vient de l'intérieur de la Terre"
+    },
+    {
+      "id": "CM2-ST-TERRE-N-012",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-69",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le sable et l'argile, pris dans le sol, servent à construire des maisons.",
+      "indice": "Avec quoi fait-on le béton et les briques ?",
+      "explication": "Vrai : le sable sert à faire le béton, l'argile à faire les briques et les tuiles.",
+      "verification": "Matériaux de construction : exemple de ressource naturelle cité par le programme (CM2-ST-69) ; béton = ciment + sable + graviers + eau ; briques et tuiles en argile cuite.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-TERRE-N-013",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-ST-70",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Relie chaque risque à une façon de s'en protéger.",
+      "indice": "Demande-toi ce que chaque danger abîme : le sol qui tremble, l'eau qui monte, le vent, la lave.",
+      "explication": "Chaque risque naturel a sa prévention : bâtiments solides contre les séismes, pas de maisons en zone inondable, abri pendant une tempête, surveillance des volcans.",
+      "verification": "Risques cités par le programme (séisme, volcan, tempête…) et modalités de prévention (CM2-ST-70) ; mesures conformes aux consignes de georisques.gouv.fr (séisme : s'abriter ; inondation : zones inondables non constructibles).",
+      "statut": "relu",
+      "paires": [
+        [
+          "Séisme",
+          "Construire des bâtiments qui résistent aux secousses"
+        ],
+        [
+          "Inondation",
+          "Ne pas construire là où la rivière peut déborder"
+        ],
+        [
+          "Tempête",
+          "Rester à l'abri quand l'alerte est donnée"
+        ],
+        [
+          "Volcan",
+          "Surveiller le volcan et évacuer les habitants"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-70",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pendant un séisme, tu es en classe. Que fais-tu ?",
+      "indice": "Pendant les secousses, des objets et des vitres peuvent tomber ou se casser.",
+      "explication": "On se protège sous un meuble solide, loin des fenêtres. On sort seulement quand les secousses sont finies.",
+      "verification": "Consigne officielle pendant un séisme : s'abriter sous un meuble solide, s'éloigner des fenêtres (georisques.gouv.fr).",
+      "statut": "relu",
+      "choix": [
+        "Je m'abrite sous une table solide",
+        "Je cours dans l'escalier",
+        "Je me colle contre la fenêtre"
+      ],
+      "reponse": "Je m'abrite sous une table solide"
+    },
+    {
+      "id": "CM2-ST-TERRE-N-015",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-71",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Écosystème : structure, fonctionnement, dynamique »",
+      "consigne": "Dans la mare : milieu de vie ou être vivant ?",
+      "indice": "Un être vivant naît, grandit, se nourrit et meurt. Une plante aussi !",
+      "explication": "L'eau, la vase et les pierres forment le milieu de vie. Animaux et plantes sont les êtres vivants de l'écosystème.",
+      "verification": "Écosystème = milieu de vie + êtres vivants + interactions (CM2-ST-71) ; nénuphar et roseau sont des végétaux, donc vivants.",
+      "statut": "relu",
+      "bacs": [
+        "Milieu de vie",
+        "Être vivant"
+      ],
+      "cartes": [
+        {
+          "texte": "L'eau",
+          "bac": "Milieu de vie"
+        },
+        {
+          "texte": "La vase",
+          "bac": "Milieu de vie"
+        },
+        {
+          "texte": "Les pierres",
+          "bac": "Milieu de vie"
+        },
+        {
+          "texte": "La grenouille",
+          "bac": "Être vivant"
+        },
+        {
+          "texte": "Le nénuphar",
+          "bac": "Être vivant"
+        },
+        {
+          "texte": "La libellule",
+          "bac": "Être vivant"
+        },
+        {
+          "texte": "Le roseau",
+          "bac": "Être vivant"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-71",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Écosystème : structure, fonctionnement, dynamique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un écosystème, c'est…",
+      "indice": "Un écosystème contient plusieurs choses à la fois.",
+      "explication": "Un écosystème réunit un milieu, tous les êtres vivants qui l'habitent et les liens entre eux.",
+      "verification": "Définition du programme (CM2-ST-71) : milieu de vie, ensemble des êtres vivants et interactions en son sein.",
+      "statut": "relu",
+      "choix": [
+        "un milieu de vie, les êtres vivants qui y vivent et leurs relations",
+        "seulement les animaux d'une forêt",
+        "seulement les plantes d'un jardin"
+      ],
+      "reponse": "un milieu de vie, les êtres vivants qui y vivent et leurs relations"
+    },
+    {
+      "id": "CM2-ST-TERRE-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-72",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Écosystème : structure, fonctionnement, dynamique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le renard attrape et mange un lapin. Comment s'appelle cette relation ?",
+      "indice": "Un des deux animaux chasse l'autre pour le manger.",
+      "explication": "Quand un animal chasse et mange un autre animal, c'est la prédation : le renard est le prédateur, le lapin la proie.",
+      "verification": "Prédation : relation entre espèces citée par le programme (CM2-ST-72) ; le renard roux chasse le lapin de garenne.",
+      "statut": "relu",
+      "choix": [
+        "La prédation",
+        "La coopération",
+        "La compétition"
+      ],
+      "reponse": "La prédation"
+    },
+    {
+      "id": "CM2-ST-TERRE-N-018",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-72",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Écosystème : structure, fonctionnement, dynamique »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'abeille et la fleur s'aident : l'abeille prend le nectar et transporte le pollen d'une fleur à l'autre.",
+      "indice": "Chacune des deux y gagne-t-elle quelque chose ?",
+      "explication": "Vrai : l'abeille se nourrit et la fleur est pollinisée. C'est une coopération.",
+      "verification": "Coopération (relation citée par le programme, CM2-ST-72) : pollinisation par les abeilles, qui récoltent nectar et pollen.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-TERRE-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-73",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Écosystème : structure, fonctionnement, dynamique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Les mousses poussent surtout dans les endroits…",
+      "indice": "Pense aux endroits où tu en vois : au pied des arbres, sur les pierres à l'ombre.",
+      "explication": "Les mousses ont besoin de beaucoup d'humidité : on les trouve surtout à l'ombre et dans les lieux humides.",
+      "verification": "Répartition des êtres vivants reliée aux facteurs humidité et ensoleillement (CM2-ST-73) ; les mousses (bryophytes) dépendent de l'eau pour vivre et se reproduire.",
+      "statut": "relu",
+      "choix": [
+        "humides et ombragés",
+        "secs et très ensoleillés",
+        "sans eau du tout"
+      ],
+      "reponse": "humides et ombragés"
+    },
+    {
+      "id": "CM2-ST-TERRE-N-020",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-73",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Écosystème : structure, fonctionnement, dynamique »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Sous les grands arbres d'une forêt, il y a moins de lumière qu'au milieu d'une clairière.",
+      "indice": "Que font les feuilles des grands arbres au-dessus de ta tête ?",
+      "explication": "Vrai : le feuillage des arbres arrête une grande partie de la lumière. Les plantes du sous-bois ne sont donc pas les mêmes que celles de la clairière.",
+      "verification": "Ensoleillement, facteur abiotique cité par le programme (CM2-ST-73) ; le couvert des arbres réduit la lumière au sol.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-TERRE-N-021",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-74",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le veau grandit et devient plus lourd. D'où vient la matière de son corps ?",
+      "indice": "Que doit faire un animal tous les jours pour grandir ?",
+      "explication": "Un animal fabrique sa matière avec la nourriture qu'il mange : le veau boit du lait puis mange de l'herbe.",
+      "verification": "Attendu CM2-ST-74 : la production de matière par les animaux vient de leur consommation de nourriture provenant d'autres êtres vivants.",
+      "statut": "relu",
+      "choix": [
+        "Du lait qu'il boit et de l'herbe qu'il mange",
+        "De l'air qu'il respire seulement",
+        "De rien : elle apparaît toute seule"
+      ],
+      "reponse": "Du lait qu'il boit et de l'herbe qu'il mange"
+    },
+    {
+      "id": "CM2-ST-TERRE-N-022",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-74",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une vache peut produire du lait sans manger.",
+      "indice": "Le lait est de la matière : d'où vient-elle ?",
+      "explication": "Faux : la vache fabrique son lait grâce à la nourriture qu'elle mange, surtout de l'herbe.",
+      "verification": "Attendu CM2-ST-74 : la matière produite par un animal vient de la nourriture qu'il consomme.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-TERRE-N-023",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-75",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une plante bien arrosée est restée deux semaines dans un placard noir. Elle est devenue pâle et molle. De quoi a-t-elle manqué ?",
+      "indice": "Elle a été arrosée et elle était dans son pot. Qu'est-ce qui manque dans un placard fermé ?",
+      "explication": "Sans lumière, une plante verte jaunit et s'affaiblit : elle a besoin de lumière pour vivre.",
+      "verification": "Besoin des végétaux (CM2-ST-75) : expérience classique, une plante privée de lumière s'étiole (pâle, tiges molles).",
+      "statut": "relu",
+      "choix": [
+        "De lumière",
+        "D'eau",
+        "De terre"
+      ],
+      "reponse": "De lumière"
+    },
+    {
+      "id": "CM2-ST-TERRE-N-024",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-75",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une plante verte a besoin d'eau pour vivre.",
+      "indice": "Que se passe-t-il quand on oublie d'arroser une plante ?",
+      "explication": "Vrai : sans eau, la plante fane puis meurt. L'eau est un de ses besoins.",
+      "verification": "Besoin des végétaux (CM2-ST-75) : l'eau, puisée dans le sol par les racines (fiche, erreur classique CM2-ST-75).",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-TERRE-N-025",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-76",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Par quoi commence toujours une chaîne alimentaire ?",
+      "indice": "Le premier maillon ne mange aucun autre être vivant.",
+      "explication": "Une chaîne alimentaire commence toujours par un végétal : il fabrique sa propre matière.",
+      "verification": "Place singulière des végétaux à la base des réseaux alimentaires (CM2-ST-76) ; erreur classique « mettre un animal au début ».",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "Un végétal",
+        "Un animal herbivore",
+        "Un animal carnivore"
+      ],
+      "reponse": "Un végétal"
+    },
+    {
+      "id": "CM2-ST-TERRE-N-026",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-76",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le renard peut être au début d'une chaîne alimentaire.",
+      "indice": "Le renard mange-t-il d'autres êtres vivants ?",
+      "explication": "Faux : le renard mange d'autres animaux. Une chaîne commence toujours par un végétal.",
+      "verification": "CM2-ST-76 : végétaux à la base des chaînes ; le renard est un carnivore (il mange surtout des rongeurs et des lapins).",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-TERRE-N-027",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-ST-77",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Range cette chaîne alimentaire : « … est mangé par … ».",
+      "indice": "Commence par celui qui ne mange personne.",
+      "explication": "L'herbe est mangée par le lapin, qui est mangé par le renard : herbe → lapin → renard.",
+      "verification": "Exemple juste de la fiche (erreur classique CM2-ST-77) : herbe → lapin → renard, la flèche veut dire « est mangé par ».",
+      "statut": "relu",
+      "ordre": [
+        "Herbe",
+        "Lapin",
+        "Renard"
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-N-028",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-ST-77",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Range cette chaîne alimentaire : « … est mangé par … ».",
+      "indice": "Un végétal est toujours au début.",
+      "explication": "La salade est mangée par la limace, qui est mangée par le hérisson.",
+      "verification": "La limace mange des feuilles de salade ; le hérisson mange des limaces (insectivore et mangeur de mollusques).",
+      "statut": "relu",
+      "ordre": [
+        "Salade",
+        "Limace",
+        "Hérisson"
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-N-029",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-78",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Conséquences des actions humaines »",
+      "consigne": "Ces actions sont-elles bonnes ou mauvaises pour la nature ?",
+      "indice": "Demande-toi si l'action aide les animaux et les plantes à vivre, ou si elle les gêne.",
+      "explication": "Les haies et les hôtels à insectes abritent des animaux ; les déchets et l'arrachage des haies abîment leur milieu.",
+      "verification": "Répercussions positives et négatives des actions humaines sur l'environnement proche (CM2-ST-78) ; les haies servent d'abri et de nourriture à de nombreuses espèces.",
+      "statut": "relu",
+      "bacs": [
+        "Bonne pour la nature",
+        "Mauvaise pour la nature"
+      ],
+      "cartes": [
+        {
+          "texte": "Planter une haie",
+          "bac": "Bonne pour la nature"
+        },
+        {
+          "texte": "Installer un hôtel à insectes",
+          "bac": "Bonne pour la nature"
+        },
+        {
+          "texte": "Ramasser les déchets dans un bois",
+          "bac": "Bonne pour la nature"
+        },
+        {
+          "texte": "Jeter des papiers par terre",
+          "bac": "Mauvaise pour la nature"
+        },
+        {
+          "texte": "Jeter un sac plastique dans la rivière",
+          "bac": "Mauvaise pour la nature"
+        },
+        {
+          "texte": "Arracher toutes les haies d'un champ",
+          "bac": "Mauvaise pour la nature"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-N-030",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-78",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Conséquences des actions humaines »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Jeter un sac plastique dans la rivière ne gêne pas les animaux.",
+      "indice": "Un poisson ou une tortue peut-il le prendre pour de la nourriture ?",
+      "explication": "Faux : le plastique reste très longtemps dans l'eau, et des animaux l'avalent ou s'y emmêlent.",
+      "verification": "Répercussion négative d'une action humaine (CM2-ST-78) ; les sacs plastiques mettent des centaines d'années à se dégrader et sont ingérés par des animaux aquatiques.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-TERRE-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-65",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Une seule phrase est juste. Laquelle ?",
+      "enonce": "Le système solaire",
+      "indice": "Rappelle-toi : étoile, planète, satellite. Qui tourne autour de qui ?",
+      "explication": "Le Soleil est une étoile, la Lune est un satellite, et la Terre est la 3e planète en partant du Soleil.",
+      "verification": "Erreurs classiques de la fiche (CM2-ST-65) : « le Soleil est une planète », « la Lune est une planète » ; ordre des planètes : Mercure, Vénus, Terre.",
+      "statut": "relu",
+      "choix": [
+        "La Lune est une planète.",
+        "Le Soleil est une planète très chaude.",
+        "La Terre est la troisième planète en partant du Soleil.",
+        "La Terre est une étoile."
+      ],
+      "reponse": "La Terre est la troisième planète en partant du Soleil."
+    },
+    {
+      "id": "CM2-ST-TERRE-B-002",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-ST-65",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Étoile, planète ou satellite ?",
+      "indice": "Une étoile brille par elle-même ; un satellite tourne autour d'une planète.",
+      "explication": "Le Soleil est une étoile ; la Terre, Mars et Jupiter sont des planètes ; la Lune est le satellite de la Terre.",
+      "verification": "Classification UAI : Soleil = étoile ; Terre, Mars, Jupiter = planètes ; Lune = satellite naturel de la Terre.",
+      "statut": "relu",
+      "bacs": [
+        "Étoile",
+        "Planète",
+        "Satellite"
+      ],
+      "cartes": [
+        {
+          "texte": "Le Soleil",
+          "bac": "Étoile"
+        },
+        {
+          "texte": "La Terre",
+          "bac": "Planète"
+        },
+        {
+          "texte": "Mars",
+          "bac": "Planète"
+        },
+        {
+          "texte": "Jupiter",
+          "bac": "Planète"
+        },
+        {
+          "texte": "La Lune",
+          "bac": "Satellite"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-B-003",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-ST-78",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Conséquences des actions humaines »",
+      "consigne": "Ces actions aident-elles ou abîment-elles la nature proche ?",
+      "indice": "Pense aux insectes, aux oiseaux et aux petits animaux : trouvent-ils un abri, de la nourriture, ou un danger ?",
+      "explication": "Fleurs, mares et passages offrent abri et nourriture. La lumière la nuit, le béton et les désherbants chassent ou tuent des êtres vivants.",
+      "verification": "CM2-ST-78 : répercussions positives et négatives ; la pollution lumineuse perturbe insectes nocturnes et chauves-souris ; les désherbants détruisent les plantes sauvages et nuisent aux insectes.",
+      "statut": "relu",
+      "bacs": [
+        "Elle aide",
+        "Elle abîme"
+      ],
+      "cartes": [
+        {
+          "texte": "Laisser une bande d'herbes fleuries au bord du champ",
+          "bac": "Elle aide"
+        },
+        {
+          "texte": "Creuser une mare dans le jardin de l'école",
+          "bac": "Elle aide"
+        },
+        {
+          "texte": "Construire un passage pour les animaux sous la route",
+          "bac": "Elle aide"
+        },
+        {
+          "texte": "Éclairer les jardins toute la nuit",
+          "bac": "Elle abîme"
+        },
+        {
+          "texte": "Remplacer une haie par un mur en béton",
+          "bac": "Elle abîme"
+        },
+        {
+          "texte": "Mettre des désherbants chimiques dans le jardin",
+          "bac": "Elle abîme"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-B-004",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-ST-65",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Range ces planètes de la plus proche à la plus éloignée du Soleil.",
+      "indice": "Il en manque deux : retrouve d'abord la place de la Terre.",
+      "explication": "Mercure (absente ici), Vénus, Terre, Mars, Jupiter, Saturne, Uranus (absente ici), Neptune.",
+      "verification": "Ordre des huit planètes : Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune ; sans Mercure ni Uranus : Vénus, Terre, Mars, Jupiter, Saturne, Neptune.",
+      "statut": "relu",
+      "ordre": [
+        "Vénus",
+        "Terre",
+        "Mars",
+        "Jupiter",
+        "Saturne",
+        "Neptune"
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-B-005",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-ST-66",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Météo ou climat ?",
+      "indice": "Cherche les mots qui parlent d'un moment précis (demain, cette semaine) ou d'une habitude (en général, sur 30 ans).",
+      "explication": "Un jour ou une semaine précise : c'est la météo. Ce qui se répète d'habitude pendant de nombreuses années : c'est le climat.",
+      "verification": "Climat = moyennes sur 30 ans (normales de Météo-France) ; météo = temps à un moment donné. Jours de pluie (≥ 1 mm) par an, moyenne 1981-2010 Météo-France : Brest ≈ 159, Marseille ≈ 53 (vérifié le 2026-12-14).",
+      "statut": "relu",
+      "bacs": [
+        "Météo",
+        "Climat"
+      ],
+      "cartes": [
+        {
+          "texte": "Demain matin, du brouillard est prévu en Bourgogne.",
+          "bac": "Météo"
+        },
+        {
+          "texte": "Sur la côte méditerranéenne, les étés sont chauds et secs.",
+          "bac": "Climat"
+        },
+        {
+          "texte": "Sur 30 ans, il pleut plus souvent en Bretagne qu'au bord de la Méditerranée.",
+          "bac": "Climat"
+        },
+        {
+          "texte": "Le 14 juillet dernier, il y a eu un orage à Lille.",
+          "bac": "Météo"
+        },
+        {
+          "texte": "En montagne, il fait en général plus froid qu'en plaine.",
+          "bac": "Climat"
+        },
+        {
+          "texte": "Cette semaine, la neige est tombée en Alsace.",
+          "bac": "Météo"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-B-006",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-66",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un seul été très chaud suffit pour dire que le climat d'une région a changé.",
+      "indice": "Le climat se calcule sur combien d'années ?",
+      "explication": "Faux : un été, c'est de la météo. Le climat se mesure sur de nombreuses années, environ 30 ans.",
+      "verification": "Le climat est défini par des moyennes sur 30 ans (Organisation météorologique mondiale, Météo-France) ; un été isolé relève de la météo.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-TERRE-B-007",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-ST-67",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Relie chaque appareil à ce qu'il mesure.",
+      "indice": "Deux appareils parlent du vent : l'un mesure sa force, l'autre montre d'où il souffle.",
+      "explication": "Thermomètre : température ; pluviomètre : pluie ; anémomètre : vitesse du vent ; girouette : direction du vent.",
+      "verification": "Capteurs du programme (CM2-ST-67) plus la girouette (Bouillant de la fiche) ; la girouette s'oriente face au vent et indique sa provenance.",
+      "statut": "relu",
+      "paires": [
+        [
+          "Thermomètre",
+          "La température de l'air"
+        ],
+        [
+          "Pluviomètre",
+          "La hauteur de pluie en millimètres"
+        ],
+        [
+          "Anémomètre",
+          "La vitesse du vent"
+        ],
+        [
+          "Girouette",
+          "La direction d'où vient le vent"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-67",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Lis le relevé et choisis la bonne réponse.",
+      "enonce": "Relevé de la semaine — lundi : 12 °C, 3 mm de pluie ; mardi : 15 °C, 0 mm ; mercredi : 9 °C, 11 mm ; jeudi : 14 °C, 4 mm. Quel jour a été le plus pluvieux ?",
+      "indice": "Regarde seulement les millimètres de pluie, pas les degrés.",
+      "explication": "Mercredi, il est tombé 11 mm de pluie : c'est le plus grand nombre de millimètres de la semaine.",
+      "verification": "3 mm, 0 mm, 11 mm, 4 mm : le maximum est 11 mm (mercredi). Mardi est le jour le plus chaud (15 °C), piège à éviter.",
+      "statut": "relu",
+      "choix": [
+        "Lundi",
+        "Mardi",
+        "Mercredi",
+        "Jeudi"
+      ],
+      "reponse": "Mercredi"
+    },
+    {
+      "id": "CM2-ST-TERRE-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-78",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Conséquences des actions humaines »",
+      "consigne": "Choisis la conséquence la plus probable.",
+      "enonce": "Une commune arrête d'utiliser des pesticides dans ses parcs.",
+      "indice": "Les pesticides tuent des insectes. De quoi se nourrissent beaucoup d'oiseaux ?",
+      "explication": "Sans pesticides, les insectes reviennent ; les oiseaux qui les mangent aussi. C'est une répercussion positive.",
+      "verification": "CM2-ST-78 ; « zéro phyto » des espaces publics (loi Labbé, en vigueur depuis 2017) ; les pesticides réduisent les populations d'insectes, nourriture de nombreux oiseaux.",
+      "statut": "relu",
+      "choix": [
+        "Il y aura plus d'insectes et d'oiseaux dans les parcs.",
+        "Les fleurs sauvages vont disparaître.",
+        "Les oiseaux vont quitter les parcs."
+      ],
+      "reponse": "Il y aura plus d'insectes et d'oiseaux dans les parcs."
+    },
+    {
+      "id": "CM2-ST-TERRE-B-010",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-ST-68",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Activité interne ou externe de la Terre ?",
+      "indice": "Est-ce que ça vient des profondeurs de la Terre, ou de l'air et de l'eau à sa surface ?",
+      "explication": "Séismes, lave et sources chaudes viennent de l'intérieur de la Terre. Vent, vagues et courants agissent en surface.",
+      "verification": "CM2-ST-68 : séismes, volcans (interne) ; vents, courants océaniques (externe). Les sources chaudes naturelles sont chauffées par la chaleur interne du sous-sol.",
+      "statut": "relu",
+      "bacs": [
+        "Activité interne",
+        "Activité externe"
+      ],
+      "cartes": [
+        {
+          "texte": "Un tremblement de terre",
+          "bac": "Activité interne"
+        },
+        {
+          "texte": "La lave qui coule d'un volcan",
+          "bac": "Activité interne"
+        },
+        {
+          "texte": "Une source d'eau chaude naturelle",
+          "bac": "Activité interne"
+        },
+        {
+          "texte": "Une dune déplacée par le vent",
+          "bac": "Activité externe"
+        },
+        {
+          "texte": "Une falaise creusée par les vagues",
+          "bac": "Activité externe"
+        },
+        {
+          "texte": "Un courant océanique comme le Gulf Stream",
+          "bac": "Activité externe"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-68",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Sur une carte du monde, les volcans et les séismes se trouvent souvent dans les mêmes régions. Pourquoi ?",
+      "indice": "D'où viennent les secousses et la lave ?",
+      "explication": "Volcans et séismes viennent de l'intérieur de la Terre : ils sont nombreux dans les zones où le sous-sol est très actif.",
+      "verification": "CM2-ST-68 ; la répartition mondiale des volcans et des séismes coïncide (ceinture de feu du Pacifique, par exemple).",
+      "statut": "relu",
+      "choix": [
+        "Ce sont deux signes de l'activité interne de la Terre",
+        "Ils sont tous les deux provoqués par le vent",
+        "Ils sont tous les deux provoqués par la pluie"
+      ],
+      "reponse": "Ce sont deux signes de l'activité interne de la Terre"
+    },
+    {
+      "id": "CM2-ST-TERRE-B-012",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-ST-69",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Relie chaque ressource à son utilisation.",
+      "indice": "Pense à une maison : les murs, le toit, le trottoir devant, le chauffage.",
+      "explication": "Les sociétés humaines tirent du sol des matériaux de construction et de la chaleur (géothermie).",
+      "verification": "CM2-ST-69 (matériaux de construction, géothermie) ; ciment fabriqué à partir de calcaire et d'argile cuits ; tuiles et briques en argile cuite ; ardoise pour les toitures ; granite pour pavés et bordures.",
+      "statut": "relu",
+      "paires": [
+        [
+          "Argile",
+          "Briques et tuiles"
+        ],
+        [
+          "Calcaire",
+          "Ciment"
+        ],
+        [
+          "Ardoise",
+          "Toits des maisons"
+        ],
+        [
+          "Granite",
+          "Pavés et bordures de trottoir"
+        ],
+        [
+          "Chaleur du sous-sol",
+          "Chauffer des bâtiments"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-69",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La géothermie utilise la chaleur du Soleil.",
+      "indice": "Que veut dire « géo » ?",
+      "explication": "Faux : la géothermie utilise la chaleur de l'intérieur de la Terre, pas celle du Soleil.",
+      "verification": "Géothermie = exploitation de la chaleur du sous-sol (CM2-ST-69).",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-TERRE-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-70",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On pose de gros blocs de pierre au pied d'une falaise, au bord de la mer. Contre quel risque ?",
+      "indice": "Qu'est-ce qui frappe le pied de la falaise à chaque marée ?",
+      "explication": "Les vagues usent le pied des falaises. Les blocs de pierre (enrochements) les protègent et ralentissent l'érosion.",
+      "verification": "Érosion littorale : risque cité par le programme (CM2-ST-70) ; les enrochements sont un ouvrage de protection du littoral.",
+      "statut": "relu",
+      "choix": [
+        "L'érosion du littoral par les vagues",
+        "Un séisme",
+        "Une éruption volcanique",
+        "La sécheresse"
+      ],
+      "reponse": "L'érosion du littoral par les vagues"
+    },
+    {
+      "id": "CM2-ST-TERRE-B-015",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-ST-70",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Range les couleurs de la vigilance météo, de la moins grave à la plus grave.",
+      "indice": "Pense aux feux de circulation : quelle couleur dit « danger » ?",
+      "explication": "Vert : pas de vigilance particulière ; jaune : être attentif ; orange : être très vigilant ; rouge : vigilance absolue.",
+      "verification": "Carte de vigilance de Météo-France : quatre niveaux, vert, jaune, orange, rouge.",
+      "statut": "relu",
+      "ordre": [
+        "Vert",
+        "Jaune",
+        "Orange",
+        "Rouge"
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-B-016",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-70",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pendant une inondation, il faut aller chercher sa voiture au parking souterrain.",
+      "indice": "Où monte l'eau en premier dans un bâtiment ?",
+      "explication": "Faux : les sous-sols se remplissent d'eau très vite. On monte dans les étages et on ne va pas chercher sa voiture.",
+      "verification": "Consignes officielles en cas d'inondation : ne pas descendre dans les sous-sols, ne pas aller chercher sa voiture, se réfugier en hauteur (georisques.gouv.fr).",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-TERRE-B-017",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-ST-71",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Écosystème : structure, fonctionnement, dynamique »",
+      "consigne": "Dans la forêt, range chaque élément.",
+      "indice": "Une relation fait toujours intervenir deux êtres vivants.",
+      "explication": "Un écosystème, c'est le milieu (pluie, sol, température), les êtres vivants et les relations entre eux.",
+      "verification": "CM2-ST-71 : milieu de vie, ensemble des êtres vivants, interactions ; l'écureuil roux mange des glands ; la chouette hulotte chasse les mulots.",
+      "statut": "relu",
+      "bacs": [
+        "Milieu de vie",
+        "Être vivant",
+        "Relation entre êtres vivants"
+      ],
+      "cartes": [
+        {
+          "texte": "La pluie",
+          "bac": "Milieu de vie"
+        },
+        {
+          "texte": "Le sol",
+          "bac": "Milieu de vie"
+        },
+        {
+          "texte": "La température",
+          "bac": "Milieu de vie"
+        },
+        {
+          "texte": "Le chêne",
+          "bac": "Être vivant"
+        },
+        {
+          "texte": "L'écureuil",
+          "bac": "Être vivant"
+        },
+        {
+          "texte": "Le champignon",
+          "bac": "Être vivant"
+        },
+        {
+          "texte": "L'écureuil mange des glands",
+          "bac": "Relation entre êtres vivants"
+        },
+        {
+          "texte": "La chouette chasse le mulot",
+          "bac": "Relation entre êtres vivants"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-71",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Écosystème : structure, fonctionnement, dynamique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans une mare, lequel n'est pas un être vivant ?",
+      "indice": "La lentille d'eau est une toute petite plante qui flotte.",
+      "explication": "La vase fait partie du milieu de vie. La grenouille, la lentille d'eau (une plante) et la larve de libellule sont vivantes.",
+      "verification": "CM2-ST-71 ; la lentille d'eau est une plante à fleurs aquatique ; la vase est un dépôt de boue au fond de l'eau.",
+      "statut": "relu",
+      "choix": [
+        "La grenouille",
+        "La lentille d'eau",
+        "La vase",
+        "La larve de libellule"
+      ],
+      "reponse": "La vase"
+    },
+    {
+      "id": "CM2-ST-TERRE-B-019",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-ST-72",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Écosystème : structure, fonctionnement, dynamique »",
+      "consigne": "Relie chaque relation à son exemple.",
+      "indice": "Pour chaque exemple, demande-toi qui y gagne et qui y perd.",
+      "explication": "Prédation : l'un mange l'autre. Coopération : les deux y gagnent. Compétition : les deux veulent la même chose. Parasitisme : l'un vit sur l'autre et se nourrit à ses dépens, en général sans le tuer.",
+      "verification": "CM2-ST-72 : « coopérations, prédation, etc. » ; compétition et parasitisme sont d'autres relations entre espèces ; la tique est un parasite qui se nourrit de sang.",
+      "statut": "relu",
+      "paires": [
+        [
+          "Prédation",
+          "La chouette attrape un mulot"
+        ],
+        [
+          "Coopération",
+          "L'abeille butine et transporte le pollen"
+        ],
+        [
+          "Compétition",
+          "Deux arbres voisins se disputent la lumière"
+        ],
+        [
+          "Parasitisme",
+          "La tique se nourrit du sang du chevreuil"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-B-020",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-72",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Écosystème : structure, fonctionnement, dynamique »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un lichen est formé d'un champignon et d'une algue (ou d'une bactérie) qui vivent ensemble et s'aident.",
+      "indice": "Le lichen est une association : deux êtres vivants différents en un.",
+      "explication": "Vrai : l'algue (ou la bactérie) fabrique de la nourriture grâce à la lumière, le champignon la protège et garde l'humidité. C'est une coopération.",
+      "verification": "Le lichen est une association à bénéfice réciproque entre un champignon et une algue (ou une cyanobactérie) ; coopération (CM2-ST-72).",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-TERRE-B-021",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-73",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Écosystème : structure, fonctionnement, dynamique »",
+      "consigne": "Choisis ce qu'on peut conclure.",
+      "enonce": "Dans une boîte, un côté est sec et éclairé, l'autre humide et sombre. On y met des cloportes. Dix minutes plus tard, presque tous sont du côté humide et sombre.",
+      "indice": "Où sont presque tous les cloportes à la fin ?",
+      "explication": "Presque tous ont choisi le côté humide et sombre : c'est le milieu qu'ils préfèrent, comme sous les pierres et les feuilles mortes.",
+      "verification": "CM2-ST-73 (humidité, ensoleillement) ; expérience classique de choix du milieu chez le cloporte, qui recherche l'humidité et l'obscurité.",
+      "statut": "relu",
+      "choix": [
+        "Les cloportes préfèrent les milieux humides et sombres",
+        "Les cloportes aiment la lumière",
+        "Les cloportes se placent au hasard"
+      ],
+      "reponse": "Les cloportes préfèrent les milieux humides et sombres"
+    },
+    {
+      "id": "CM2-ST-TERRE-B-022",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-73",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Écosystème : structure, fonctionnement, dynamique »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En montagne, le versant au soleil et le versant à l'ombre ont souvent des plantes différentes.",
+      "indice": "Les deux versants reçoivent-ils autant de lumière et de chaleur ?",
+      "explication": "Vrai : le versant ensoleillé est plus chaud et plus sec, le versant à l'ombre plus frais et humide. Les plantes n'y sont pas les mêmes.",
+      "verification": "CM2-ST-73 : répartition des êtres vivants reliée à l'ensoleillement et à la température ; différence de végétation entre adret (ensoleillé) et ubac (ombragé).",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-TERRE-B-023",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-74",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une poule mange du blé et des vers, et elle boit. Elle pond des œufs. D'où vient la matière des œufs ?",
+      "indice": "Une poule qui ne mange plus pond-elle encore ?",
+      "explication": "La poule fabrique ses œufs avec la nourriture qu'elle prend : du blé (un végétal) et des vers (des animaux).",
+      "verification": "CM2-ST-74 : la matière produite par un animal vient de la nourriture provenant d'autres êtres vivants.",
+      "statut": "relu",
+      "choix": [
+        "De ce que la poule mange et boit",
+        "De l'air seulement",
+        "De rien : la poule la crée"
+      ],
+      "reponse": "De ce que la poule mange et boit"
+    },
+    {
+      "id": "CM2-ST-TERRE-B-024",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-74",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un mouton qui ne mangerait plus continuerait à produire autant de laine.",
+      "indice": "La laine est de la matière. D'où vient la matière d'un animal ?",
+      "explication": "Faux : la laine est fabriquée avec la nourriture du mouton. Sans nourriture, il ne peut pas en produire autant.",
+      "verification": "CM2-ST-74 : production de matière (laine, lait, œufs, croissance) reliée à la consommation de nourriture.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-TERRE-B-025",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-75",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pour savoir si une plante a besoin de lumière, on prend deux plantes pareilles. Que doit-on changer entre les deux ?",
+      "indice": "Si on change deux choses à la fois, peut-on savoir laquelle a compté ?",
+      "explication": "On ne change qu'une chose à la fois : ici la lumière. Tout le reste (eau, terre, pot) reste pareil.",
+      "verification": "CM2-ST-75 « expérimenter pour identifier quelques besoins des végétaux » ; démarche d'investigation : un seul facteur varie entre l'expérience et le témoin.",
+      "statut": "relu",
+      "choix": [
+        "Seulement la lumière",
+        "La lumière et l'eau",
+        "Seulement l'eau",
+        "Rien du tout"
+      ],
+      "reponse": "Seulement la lumière"
+    },
+    {
+      "id": "CM2-ST-TERRE-B-026",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-ST-75",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Résultats d'une expérience : comment va chaque plante après trois semaines ?",
+      "indice": "Il faut que la plante ait tous ses besoins à la fois.",
+      "explication": "Une plante verte a besoin à la fois de lumière et d'eau. S'il manque l'une des deux, elle dépérit.",
+      "verification": "CM2-ST-75 ; besoins des végétaux chlorophylliens : lumière et eau (entre autres) ; sans l'un des deux, la plante s'affaiblit en quelques semaines.",
+      "statut": "relu",
+      "bacs": [
+        "Elle pousse bien",
+        "Elle dépérit"
+      ],
+      "cartes": [
+        {
+          "texte": "Lumière et eau",
+          "bac": "Elle pousse bien"
+        },
+        {
+          "texte": "Lumière, mais pas d'eau",
+          "bac": "Elle dépérit"
+        },
+        {
+          "texte": "Eau, mais pas de lumière",
+          "bac": "Elle dépérit"
+        },
+        {
+          "texte": "Ni eau ni lumière",
+          "bac": "Elle dépérit"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-B-027",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-76",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans la mer, par quoi commencent la plupart des chaînes alimentaires ?",
+      "indice": "Même dans la mer, le premier maillon est un végétal.",
+      "explication": "Dans la mer, les chaînes commencent par des algues, souvent minuscules (le plancton végétal).",
+      "verification": "CM2-ST-76 ; le phytoplancton (algues microscopiques) est à la base de la plupart des réseaux alimentaires marins.",
+      "statut": "relu",
+      "choix": [
+        "Des algues microscopiques",
+        "Des petits poissons",
+        "Des requins",
+        "Du sable"
+      ],
+      "reponse": "Des algues microscopiques"
+    },
+    {
+      "id": "CM2-ST-TERRE-B-028",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-76",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les animaux herbivores sont à la base des chaînes alimentaires.",
+      "indice": "Que mangent les herbivores ?",
+      "explication": "Faux : les herbivores mangent des végétaux. Ce sont les végétaux qui sont à la base.",
+      "verification": "CM2-ST-76 : végétaux à la base des réseaux alimentaires ; erreur classique « mettre un animal au début ».",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-TERRE-B-029",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-ST-77",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Range cette chaîne alimentaire : « … est mangé par … ».",
+      "indice": "Le plus petit animal mange la feuille, le plus grand chasse les oiseaux.",
+      "explication": "La feuille de chêne est mangée par la chenille, la chenille par la mésange, la mésange par l'épervier.",
+      "verification": "Les chenilles mangent les feuilles de chêne ; les mésanges nourrissent leurs petits de chenilles ; l'épervier d'Europe chasse surtout des petits oiseaux comme les mésanges.",
+      "statut": "relu",
+      "ordre": [
+        "Feuille de chêne",
+        "Chenille",
+        "Mésange",
+        "Épervier"
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-B-030",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-77",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Choisis ce qui se passe le plus probablement.",
+      "enonce": "Réseau : herbe → lapin → renard ; herbe → mulot → renard. Une maladie fait disparaître les lapins.",
+      "indice": "Suis les flèches qui arrivent au renard : que lui reste-t-il à manger ?",
+      "explication": "Sans lapins, le renard chasse davantage les mulots, qui risquent de devenir moins nombreux. L'herbe, moins mangée, pousse davantage.",
+      "verification": "Bouillant de la fiche (CM2-ST-77 : dire ce qui arrive si une espèce disparaît) ; le renard est carnivore et ne se nourrit pas d'herbe.",
+      "statut": "relu",
+      "choix": [
+        "Le renard mange plus de mulots",
+        "Le renard se met à manger de l'herbe",
+        "L'herbe disparaît",
+        "Rien ne change pour les mulots"
+      ],
+      "reponse": "Le renard mange plus de mulots"
+    },
+    {
+      "id": "CM2-ST-TERRE-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-65",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Mouvements »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une année, c'est le temps que met…",
+      "indice": "Qui tourne autour de qui dans le système solaire ?",
+      "explication": "La Terre tourne autour du Soleil en un an (environ 365 jours) et sur elle-même en un jour (environ 24 h).",
+      "verification": "Colonne 6e : année = révolution de la Terre autour du Soleil (≈ 365,25 jours) ; jour = rotation de la Terre sur son axe.",
+      "statut": "relu",
+      "choix": [
+        "la Terre pour faire un tour autour du Soleil",
+        "la Terre pour tourner sur elle-même",
+        "la Lune pour faire un tour autour de la Terre",
+        "le Soleil pour faire un tour autour de la Terre"
+      ],
+      "reponse": "la Terre pour faire un tour autour du Soleil"
+    },
+    {
+      "id": "CM2-ST-TERRE-F-002",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-65",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Lumière »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En France, il fait plus chaud en été parce que la Terre est alors plus proche du Soleil.",
+      "indice": "Pense à la hauteur du Soleil dans le ciel et à la longueur des journées.",
+      "explication": "Faux : la Terre est même un peu plus proche du Soleil début janvier ! En été, le Soleil monte plus haut et les jours sont plus longs.",
+      "verification": "Colonne 6e : saisons liées à l'inclinaison des rayons du Soleil et à la durée du jour (France hexagonale) ; la Terre est au plus près du Soleil (périhélie) début janvier.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-TERRE-F-003",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-65",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Lumière »",
+      "notionSuperieure": "6e",
+      "consigne": "En France hexagonale : été ou hiver ?",
+      "indice": "En été, le Soleil se couche tard et monte haut ; c'est l'inverse en hiver.",
+      "explication": "En été, en France, le Soleil monte haut à midi et les jours sont longs. En hiver, il reste bas et les nuits sont longues.",
+      "verification": "Colonne 6e (exemples pris en France hexagonale) ; solstice d'été vers le 21 juin (jour le plus long), solstice d'hiver vers le 21 décembre (jour le plus court) dans l'hémisphère Nord.",
+      "statut": "relu",
+      "bacs": [
+        "Été",
+        "Hiver"
+      ],
+      "cartes": [
+        {
+          "texte": "Les jours sont longs",
+          "bac": "Été"
+        },
+        {
+          "texte": "À midi, le Soleil est haut dans le ciel",
+          "bac": "Été"
+        },
+        {
+          "texte": "Le jour le plus long, vers le 21 juin",
+          "bac": "Été"
+        },
+        {
+          "texte": "Les nuits sont longues",
+          "bac": "Hiver"
+        },
+        {
+          "texte": "À midi, le Soleil est bas dans le ciel",
+          "bac": "Hiver"
+        },
+        {
+          "texte": "Le jour le plus court, vers le 21 décembre",
+          "bac": "Hiver"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-65",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « La Terre, une planète active »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi la vie existe-t-elle sur Terre ?",
+      "indice": "Que faut-il à un être vivant pour boire, respirer et ne pas geler ni brûler ?",
+      "explication": "La Terre a de l'eau liquide, de l'air et une température ni trop chaude ni trop froide : la vie y est possible.",
+      "verification": "Colonne 6e : conditions de la vie sur Terre (eau liquide, atmosphère, température) ; la plus grosse planète est Jupiter, la plus proche du Soleil est Mercure.",
+      "statut": "relu",
+      "choix": [
+        "Elle a de l'eau liquide, une atmosphère et une température adaptée",
+        "C'est la plus grosse planète du système solaire",
+        "C'est la planète la plus proche du Soleil",
+        "Elle n'a pas d'atmosphère"
+      ],
+      "reponse": "Elle a de l'eau liquide, une atmosphère et une température adaptée"
+    },
+    {
+      "id": "CM2-ST-TERRE-F-005",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-66",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « La Terre, une planète active »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Depuis environ 150 ans, la température moyenne de la Terre augmente, surtout à cause des activités humaines.",
+      "indice": "Depuis quand utilise-t-on beaucoup de charbon et de pétrole ?",
+      "explication": "Vrai : c'est le réchauffement climatique. Brûler du charbon, du pétrole et du gaz renforce l'effet de serre.",
+      "verification": "Colonne 6e : réchauffement climatique récent ; GIEC (6e rapport, 2021) : réchauffement d'environ 1,1 °C depuis 1850-1900, causé sans équivoque par les activités humaines.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-TERRE-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-66",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Mélanges »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle action humaine renforce le réchauffement climatique ?",
+      "indice": "Laquelle rejette beaucoup de dioxyde de carbone dans l'air ?",
+      "explication": "Brûler du pétrole, du charbon ou du gaz rejette du dioxyde de carbone, un gaz à effet de serre. Les arbres, eux, en absorbent.",
+      "verification": "Colonne 6e : gaz à effet de serre ; la combustion des énergies fossiles rejette du CO₂ (GIEC) ; les arbres absorbent du CO₂ en poussant ; une éolienne ne rejette pas de CO₂ en fonctionnant.",
+      "statut": "relu",
+      "choix": [
+        "Brûler du pétrole, du charbon et du gaz",
+        "Planter des arbres",
+        "Produire de l'électricité avec des éoliennes"
+      ],
+      "reponse": "Brûler du pétrole, du charbon et du gaz"
+    },
+    {
+      "id": "CM2-ST-TERRE-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-67",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Calcule et choisis la bonne réponse.",
+      "enonce": "Pluie relevée — lundi : 3 mm ; mardi : 0 mm ; mercredi : 11 mm ; jeudi : 4 mm. Combien de millimètres de pluie sont tombés en tout ?",
+      "indice": "Additionne les quatre jours, sans oublier celui où il n'a pas plu.",
+      "explication": [
+        "3 + 0 = 3",
+        "3 + 11 = 14",
+        "14 + 4 = 18 : il est tombé 18 mm de pluie."
+      ],
+      "verification": "3 + 0 + 11 + 4 = 18 mm. Distracteurs : 11 (le jour le plus pluvieux), 14 (jeudi oublié), 17 (erreur de calcul).",
+      "statut": "relu",
+      "choix": [
+        "18 mm",
+        "11 mm",
+        "14 mm",
+        "17 mm"
+      ],
+      "reponse": "18 mm"
+    },
+    {
+      "id": "CM2-ST-TERRE-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-67",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un « vent d'ouest » est un vent qui…",
+      "indice": "La girouette montre d'où vient le vent.",
+      "explication": "Un vent porte le nom de la direction d'où il vient : le vent d'ouest souffle de l'ouest vers l'est.",
+      "verification": "Convention météorologique : la direction d'un vent est celle d'où il souffle (Météo-France) ; la girouette pointe vers cette direction.",
+      "chronoSecondes": 4,
+      "statut": "relu",
+      "choix": [
+        "vient de l'ouest",
+        "va vers l'ouest"
+      ],
+      "reponse": "vient de l'ouest"
+    },
+    {
+      "id": "CM2-ST-TERRE-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-68",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Attention au piège !",
+      "enonce": "Lequel de ces phénomènes n'est PAS dû à l'activité interne de la Terre ?",
+      "indice": "Trois viennent des profondeurs, un seul se passe dans l'air.",
+      "explication": "Une tempête est un phénomène de l'atmosphère, donc externe. Séismes, volcans et sources chaudes viennent de l'intérieur de la Terre.",
+      "verification": "CM2-ST-68 : séismes, volcans (interne), vents (externe) ; une tempête est un vent très fort ; les sources chaudes sont chauffées par la chaleur interne.",
+      "statut": "relu",
+      "choix": [
+        "Une tempête",
+        "Un séisme",
+        "Une éruption volcanique",
+        "Une source d'eau chaude naturelle"
+      ],
+      "reponse": "Une tempête"
+    },
+    {
+      "id": "CM2-ST-TERRE-F-010",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-68",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une très grande vague, appelée tsunami, peut être provoquée par un séisme sous la mer.",
+      "indice": "Que se passe-t-il pour l'eau quand le fond de la mer bouge brusquement ?",
+      "explication": "Vrai : quand le fond de la mer est secoué, toute l'eau au-dessus est déplacée et forme un tsunami.",
+      "verification": "CM2-ST-68 et 70 ; la plupart des tsunamis sont déclenchés par des séismes sous-marins (exemple : Japon, 11 mars 2011).",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-TERRE-F-011",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-69",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Conversions d'énergie »",
+      "notionSuperieure": "6e",
+      "consigne": "Ressource renouvelable ou non renouvelable ?",
+      "indice": "Une ressource renouvelable se renouvelle en moins d'une vie humaine ; les autres existent en quantité limitée et ne se reforment pas aussi vite.",
+      "explication": "Soleil, vent, eau et bois replanté se renouvellent vite. Pétrole, charbon, gaz et uranium sont en quantité limitée.",
+      "verification": "Colonne 6e : ressources renouvelables ou non à l'échelle de la vie humaine (Soleil, vent, eau, bois / pétrole, charbon, uranium) ; gaz naturel : énergie fossile.",
+      "statut": "relu",
+      "bacs": [
+        "Renouvelable",
+        "Non renouvelable"
+      ],
+      "cartes": [
+        {
+          "texte": "La lumière du Soleil",
+          "bac": "Renouvelable"
+        },
+        {
+          "texte": "Le vent",
+          "bac": "Renouvelable"
+        },
+        {
+          "texte": "L'eau des rivières",
+          "bac": "Renouvelable"
+        },
+        {
+          "texte": "Le bois, si l'on replante",
+          "bac": "Renouvelable"
+        },
+        {
+          "texte": "Le pétrole",
+          "bac": "Non renouvelable"
+        },
+        {
+          "texte": "Le charbon",
+          "bac": "Non renouvelable"
+        },
+        {
+          "texte": "Le gaz naturel",
+          "bac": "Non renouvelable"
+        },
+        {
+          "texte": "L'uranium",
+          "bac": "Non renouvelable"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-F-012",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-69",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Conversions d'énergie »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le charbon se reforme assez vite pour qu'on puisse en utiliser autant qu'on veut.",
+      "indice": "Le charbon vient de plantes enfouies il y a très, très longtemps.",
+      "explication": "Faux : le charbon met des millions d'années à se former. À l'échelle d'une vie humaine, il ne se renouvelle pas.",
+      "verification": "Colonne 6e : charbon = ressource non renouvelable ; formé à partir de végétaux enfouis pendant des millions d'années.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-TERRE-F-013",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CM2-ST-70",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Séisme : range les bons gestes dans l'ordre.",
+      "indice": "On ne sort jamais pendant que le sol tremble.",
+      "explication": "Pendant les secousses, on s'abrite. Après, on sort par l'escalier et on s'éloigne de ce qui pourrait s'effondrer.",
+      "verification": "Consignes officielles séisme (georisques.gouv.fr) : pendant, s'abriter sous un meuble solide, loin des fenêtres ; après, sortir par les escaliers et s'éloigner de ce qui pourrait s'effondrer (vérifié le 2026-12-14).",
+      "statut": "relu",
+      "ordre": [
+        "Pendant les secousses, s'abriter sous une table solide",
+        "Quand les secousses s'arrêtent, sortir par l'escalier",
+        "Rejoindre un endroit dégagé, loin des bâtiments"
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-70",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « La Terre, une planète singulière et active »",
+      "consigne": "Attention au piège !",
+      "enonce": "Pour se protéger des séismes, quelle mesure est vraiment possible ?",
+      "indice": "Les scientifiques savent où les séismes sont fréquents, mais pas quand ils arrivent.",
+      "explication": "On ne sait pas prévoir la date d'un séisme. On construit donc des bâtiments parasismiques dans les régions à risque.",
+      "verification": "CM2-ST-70 ; fiche INERIS/BRGM « risque séisme » : aucun moyen fiable de prévoir où, quand et avec quelle puissance se produira un séisme ; règles de construction parasismique en vigueur en France dans les zones à risque.",
+      "statut": "relu",
+      "choix": [
+        "Construire des bâtiments qui résistent aux secousses",
+        "Prévoir le jour exact du prochain séisme",
+        "Construire une digue autour de la ville",
+        "Planter des arbres pour arrêter les secousses"
+      ],
+      "reponse": "Construire des bâtiments qui résistent aux secousses"
+    },
+    {
+      "id": "CM2-ST-TERRE-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-71",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Écosystème : structure, fonctionnement, dynamique »",
+      "consigne": "Choisis la description la plus complète.",
+      "enonce": "Laquelle décrit un écosystème entier ?",
+      "indice": "Il faut trois choses : un milieu, des êtres vivants, des relations.",
+      "explication": "Un écosystème réunit le milieu, tous les êtres vivants et leurs relations. Seule la première réponse ne laisse rien de côté.",
+      "verification": "CM2-ST-71 : écosystème caractérisé par son milieu de vie, l'ensemble des êtres vivants et les interactions en son sein.",
+      "statut": "relu",
+      "choix": [
+        "Une mare : l'eau, la vase, les plantes, les animaux et leurs relations",
+        "Les grenouilles d'une mare",
+        "L'eau et la vase d'une mare",
+        "Les plantes et les animaux d'une mare, sans leur milieu"
+      ],
+      "reponse": "Une mare : l'eau, la vase, les plantes, les animaux et leurs relations"
+    },
+    {
+      "id": "CM2-ST-TERRE-F-016",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-71",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Écosystème : structure, fonctionnement, dynamique »",
+      "consigne": "Sur la plage rocheuse, range chaque élément.",
+      "indice": "La marée n'est pas vivante : c'est la mer qui monte et descend.",
+      "explication": "Eau salée, rochers et marée forment le milieu ; moules, crabes et algues sont vivants ; manger et être mangé sont des relations.",
+      "verification": "CM2-ST-71 ; le crabe vert (Carcinus maenas) se nourrit notamment de moules ; les goélands mangent des crabes sur l'estran.",
+      "statut": "relu",
+      "bacs": [
+        "Milieu de vie",
+        "Être vivant",
+        "Relation entre êtres vivants"
+      ],
+      "cartes": [
+        {
+          "texte": "L'eau salée",
+          "bac": "Milieu de vie"
+        },
+        {
+          "texte": "Les rochers",
+          "bac": "Milieu de vie"
+        },
+        {
+          "texte": "La marée",
+          "bac": "Milieu de vie"
+        },
+        {
+          "texte": "La moule",
+          "bac": "Être vivant"
+        },
+        {
+          "texte": "Le crabe vert",
+          "bac": "Être vivant"
+        },
+        {
+          "texte": "L'algue",
+          "bac": "Être vivant"
+        },
+        {
+          "texte": "Le crabe mange la moule",
+          "bac": "Relation entre êtres vivants"
+        },
+        {
+          "texte": "Le goéland mange le crabe",
+          "bac": "Relation entre êtres vivants"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-F-017",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-ST-72",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Écosystème : structure, fonctionnement, dynamique »",
+      "consigne": "Relie chaque exemple à sa relation.",
+      "indice": "La coccinelle est une grande mangeuse de pucerons ; la puce pique le chien pour boire son sang.",
+      "explication": "Poisson-clown et anémone se protègent l'un l'autre ; la coccinelle mange les pucerons ; la puce vit aux dépens du chien ; arbre et herbes se disputent la lumière et l'eau.",
+      "verification": "CM2-ST-72 (coopération, prédation, etc.) ; association poisson-clown / anémone à bénéfice réciproque ; coccinelle prédatrice de pucerons ; puce parasite du chien.",
+      "statut": "relu",
+      "paires": [
+        [
+          "Le poisson-clown et l'anémone de mer",
+          "Coopération"
+        ],
+        [
+          "La coccinelle et le puceron",
+          "Prédation"
+        ],
+        [
+          "La puce et le chien",
+          "Parasitisme"
+        ],
+        [
+          "Un jeune arbre et les hautes herbes autour de lui",
+          "Compétition"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-F-018",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-72",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Écosystème : structure, fonctionnement, dynamique »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans une relation de prédation, le prédateur et la proie y gagnent tous les deux.",
+      "indice": "Que devient la proie ?",
+      "explication": "Faux : le prédateur se nourrit, mais la proie est mangée. Quand les deux y gagnent, c'est une coopération.",
+      "verification": "CM2-ST-72 : prédation (un gagnant, la proie meurt) à distinguer de la coopération (bénéfice pour les deux).",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-TERRE-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-73",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Écosystème »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Comment le hérisson passe-t-il l'hiver ?",
+      "indice": "Il se cache dans un tas de feuilles et ne bouge presque plus jusqu'au printemps.",
+      "explication": "Le hérisson hiberne : il dort profondément tout l'hiver, quand il fait froid et que les insectes manquent.",
+      "verification": "Colonne 6e : adaptations à la mauvaise saison (hibernation, migration, graines) ; le hérisson d'Europe hiberne de novembre à mars environ.",
+      "statut": "relu",
+      "choix": [
+        "Il hiberne",
+        "Il part vers l'Afrique",
+        "Il change de couleur"
+      ],
+      "reponse": "Il hiberne"
+    },
+    {
+      "id": "CM2-ST-TERRE-F-020",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-ST-73",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Écosystème »",
+      "notionSuperieure": "6e",
+      "consigne": "Relie chaque être vivant à sa façon de passer l'hiver.",
+      "indice": "Un seul de ces animaux part très loin ; l'écureuil, lui, ne dort pas tout l'hiver.",
+      "explication": "Les êtres vivants passent la mauvaise saison de façons différentes : migrer, hiberner, survivre sous forme de graines, perdre ses feuilles, manger ses réserves.",
+      "verification": "Colonne 6e : adaptations à la mauvaise saison ; hirondelle rustique : migration en Afrique ; marmotte : hibernation ; tournesol : plante annuelle qui meurt à l'automne, ses graines passent l'hiver (le coquelicot, souvent levé dès l'automne en rosette, a été écarté) ; chêne pédonculé : feuilles caduques ; écureuil roux : ne hiberne pas, cache des réserves.",
+      "statut": "relu",
+      "paires": [
+        [
+          "Hirondelle",
+          "Elle migre vers l'Afrique"
+        ],
+        [
+          "Marmotte",
+          "Elle hiberne dans un terrier"
+        ],
+        [
+          "Tournesol",
+          "Il meurt à l'automne ; ses graines passent l'hiver"
+        ],
+        [
+          "Chêne",
+          "Il perd ses feuilles"
+        ],
+        [
+          "Écureuil roux",
+          "Il mange les réserves qu'il a cachées"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-F-021",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-74",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Attention au piège !",
+      "enonce": "Une chenille mange beaucoup de feuilles et devient bien plus grosse. D'où vient la matière de son corps ?",
+      "indice": "Un animal ne fabrique pas sa matière comme une plante.",
+      "explication": "Un animal fabrique sa matière avec ce qu'il mange : la chenille grossit grâce aux feuilles.",
+      "verification": "CM2-ST-74 : production de matière par les animaux reliée à leur consommation de nourriture provenant d'autres êtres vivants.",
+      "statut": "relu",
+      "choix": [
+        "Des feuilles qu'elle a mangées",
+        "De la lumière du Soleil",
+        "De l'air seulement",
+        "De la terre"
+      ],
+      "reponse": "Des feuilles qu'elle a mangées"
+    },
+    {
+      "id": "CM2-ST-TERRE-F-022",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CM2-ST-74",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Range le trajet de la matière jusqu'à ton assiette.",
+      "indice": "Le fromage est fabriqué avec quelque chose que produit la vache.",
+      "explication": "La vache mange de l'herbe, fabrique du lait avec, et le lait sert à faire le fromage.",
+      "verification": "CM2-ST-74 : la vache produit du lait grâce à l'herbe consommée ; le fromage est fabriqué à partir du lait.",
+      "statut": "relu",
+      "ordre": [
+        "Herbe",
+        "Vache",
+        "Lait",
+        "Fromage"
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-F-023",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-75",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pour fabriquer sa propre matière, une plante verte a besoin…",
+      "indice": "Une plante ne mange pas : elle fabrique sa matière à partir de choses qui ne sont pas vivantes.",
+      "explication": "La plante verte fabrique sa matière avec la lumière, l'eau, les sels minéraux du sol et le dioxyde de carbone de l'air.",
+      "verification": "Colonne 6e : végétaux producteurs primaires (lumière, eau, sels minéraux, dioxyde de carbone) ; erreur classique CM2-ST-75 « la plante mange la terre ».",
+      "statut": "relu",
+      "choix": [
+        "de lumière, d'eau, de sels minéraux et de dioxyde de carbone",
+        "de terre qu'elle mange par les racines",
+        "de sucre qu'elle prend dans le sol",
+        "de petits insectes"
+      ],
+      "reponse": "de lumière, d'eau, de sels minéraux et de dioxyde de carbone"
+    },
+    {
+      "id": "CM2-ST-TERRE-F-024",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-75",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une plante grandit en mangeant la terre de son pot.",
+      "indice": "Quand une plante a beaucoup grandi, la terre du pot a-t-elle disparu ?",
+      "explication": "Faux : la terre du pot ne diminue presque pas. La plante prend surtout de l'eau dans le sol et fabrique sa propre matière.",
+      "verification": "Erreur classique de la fiche (CM2-ST-75) : « la plante mange la terre » → elle a besoin de lumière et d'eau et fabrique sa propre matière.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-TERRE-F-025",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-76",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "notionSuperieure": "6e",
+      "consigne": "Producteur, consommateur ou décomposeur ?",
+      "indice": "Les producteurs fabriquent leur matière ; les décomposeurs transforment les restes morts.",
+      "explication": "Les végétaux produisent la matière, les animaux la consomment, et les décomposeurs transforment les restes en sels minéraux pour les plantes.",
+      "verification": "Colonne 6e : végétaux producteurs primaires ; décomposeurs du sol (champignons, bactéries) qui transforment la matière morte en sels minéraux.",
+      "statut": "relu",
+      "bacs": [
+        "Producteur",
+        "Consommateur",
+        "Décomposeur"
+      ],
+      "cartes": [
+        {
+          "texte": "Le blé",
+          "bac": "Producteur"
+        },
+        {
+          "texte": "L'algue",
+          "bac": "Producteur"
+        },
+        {
+          "texte": "Le chêne",
+          "bac": "Producteur"
+        },
+        {
+          "texte": "Le lapin",
+          "bac": "Consommateur"
+        },
+        {
+          "texte": "Le renard",
+          "bac": "Consommateur"
+        },
+        {
+          "texte": "La mésange",
+          "bac": "Consommateur"
+        },
+        {
+          "texte": "Le champignon des feuilles mortes",
+          "bac": "Décomposeur"
+        },
+        {
+          "texte": "Les bactéries du sol",
+          "bac": "Décomposeur"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-F-026",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-76",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "S'il n'y avait plus aucun végétal, les animaux carnivores pourraient quand même survivre longtemps.",
+      "indice": "Que mangent les proies des carnivores ?",
+      "explication": "Faux : sans végétaux, les herbivores meurent de faim, puis les carnivores qui les mangent aussi.",
+      "verification": "CM2-ST-76 : végétaux à la base de tous les réseaux alimentaires ; toute chaîne commence par un végétal.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-TERRE-F-027",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CM2-ST-77",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Range cette chaîne alimentaire de la mer : « … est mangé par … ».",
+      "indice": "Le premier maillon est un végétal, même s'il est minuscule.",
+      "explication": "Les algues microscopiques sont mangées par les petits crustacés, eux-mêmes mangés par le hareng, lui-même mangé par le phoque.",
+      "verification": "Le hareng se nourrit de zooplancton (petits crustacés), lui-même nourri de phytoplancton ; les phoques mangent notamment des harengs.",
+      "statut": "relu",
+      "ordre": [
+        "Algues microscopiques",
+        "Petits crustacés",
+        "Hareng",
+        "Phoque"
+      ]
+    },
+    {
+      "id": "CM2-ST-TERRE-F-028",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-77",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Place des êtres vivants dans les chaînes alimentaires »",
+      "consigne": "Choisis ce qui se passe le plus probablement d'abord.",
+      "enonce": "Réseau : blé → mulot → chouette ; blé → mulot → renard ; herbe → lapin → renard. Une maladie fait disparaître les chouettes.",
+      "indice": "Qui était mangé par la chouette ? Il a maintenant un prédateur de moins.",
+      "explication": "Les mulots ont un prédateur de moins : ils se multiplient et mangent davantage de blé. Le renard en mange encore, mais pas assez pour compenser.",
+      "verification": "CM2-ST-77 (lire un réseau, dire ce qui arrive si une espèce disparaît) ; la chouette effraie et la hulotte se nourrissent largement de petits rongeurs comme le mulot.",
+      "statut": "relu",
+      "choix": [
+        "Les mulots deviennent plus nombreux et mangent plus de blé",
+        "Les mulots disparaissent aussi",
+        "Le blé pousse mieux",
+        "Les lapins disparaissent"
+      ],
+      "reponse": "Les mulots deviennent plus nombreux et mangent plus de blé"
+    },
+    {
+      "id": "CM2-ST-TERRE-F-029",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-78",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Mélanges »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel gaz, rejeté quand on brûle du pétrole, renforce l'effet de serre ?",
+      "indice": "Les plantes l'absorbent pour fabriquer leur matière.",
+      "explication": "Le dioxyde de carbone est un gaz à effet de serre. Brûler du pétrole en rejette beaucoup.",
+      "verification": "Colonne 6e : composition de l'air, gaz à effet de serre ; le dioxygène et le diazote ne sont pas des gaz à effet de serre ; la combustion des hydrocarbures produit du CO₂.",
+      "statut": "relu",
+      "choix": [
+        "Le dioxyde de carbone",
+        "Le dioxygène",
+        "Le diazote"
+      ],
+      "reponse": "Le dioxyde de carbone"
+    },
+    {
+      "id": "CM2-ST-TERRE-F-030",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-78",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Conséquences des actions humaines »",
+      "consigne": "Attention aux pièges : cette action aide-t-elle ou abîme-t-elle la nature ?",
+      "indice": "Le bois mort est une maison et un repas pour beaucoup d'êtres vivants ; un animal d'aquarium n'est pas chez lui dans la rivière.",
+      "explication": "Bois mort, nuit noire et passages aident la faune. Tondre les fleurs, relâcher une espèce qui n'est pas d'ici ou détruire une zone humide abîment le milieu.",
+      "verification": "CM2-ST-78 ; le bois mort abrite insectes et décomposeurs ; la pollution lumineuse perturbe la faune nocturne ; le poisson rouge relâché est une espèce introduite qui concurrence les espèces locales ; les zones humides abritent une grande biodiversité.",
+      "statut": "relu",
+      "bacs": [
+        "Elle aide",
+        "Elle abîme"
+      ],
+      "cartes": [
+        {
+          "texte": "Laisser du bois mort au sol dans un parc",
+          "bac": "Elle aide"
+        },
+        {
+          "texte": "Éteindre l'éclairage des rues au milieu de la nuit",
+          "bac": "Elle aide"
+        },
+        {
+          "texte": "Construire un passage pour la faune sous une autoroute",
+          "bac": "Elle aide"
+        },
+        {
+          "texte": "Tondre très souvent tous les coins fleuris",
+          "bac": "Elle abîme"
+        },
+        {
+          "texte": "Relâcher son poisson rouge dans la rivière",
+          "bac": "Elle abîme"
+        },
+        {
+          "texte": "Assécher une zone humide pour y construire",
+          "bac": "Elle abîme"
+        }
+      ]
+    }
+  ]
+}

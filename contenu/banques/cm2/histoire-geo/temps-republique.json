@@ -1,0 +1,663 @@
+{
+  "plateau": {
+    "id": "cm2-histoire-geo-temps-republique",
+    "titre": "Le temps de la République",
+    "niveau": "cm2",
+    "matiere": "histoire-geo",
+    "attendus": ["CM2-HG-03", "CM2-HG-06", "CM2-HG-07", "CM2-HG-08", "CM2-HG-09"]
+  },
+  "exercices": [
+    {
+      "id": "CM2-HG-REP-N-001", "intensite": "normal", "type": "qcm", "attendu": "CM2-HG-07",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "En quelle année la République est-elle née en France ?",
+      "choix": ["1789", "1792", "1804", "1892"], "reponse": "1792",
+      "indice": "En 1892, la République fête ses 100 ans. Fais le calcul à l'envers.",
+      "explication": "La République est proclamée en septembre 1792, trois ans après le début de la Révolution (1789).",
+      "verification": "Naissance de la République : septembre 1792 (BO n° 22 du 28 mai 2026, CM2 thème 1) ; 1892 − 100 = 1792.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-N-002", "intensite": "normal", "type": "vrai-faux", "attendu": "CM2-HG-07",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En 1892, la République fête ses 100 ans.",
+      "reponse": true,
+      "indice": "La République est née en 1792. Ajoute 100 ans.",
+      "explication": "1792 + 100 = 1892 : en 1892, la République a 100 ans. C'est son centenaire.",
+      "verification": "Le programme : « 1892, la République fête ses cent ans » (BO 31/2020, p. 70) ; 1792 + 100 = 1892.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-N-003", "intensite": "normal", "type": "trier", "attendu": "CM2-HG-08",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Range chaque carte : symbole de la République ou pas ?",
+      "bacs": ["Symbole de la République", "Pas un symbole de la République"],
+      "cartes": [
+        { "texte": "Le drapeau bleu, blanc, rouge", "bac": "Symbole de la République" },
+        { "texte": "La Marseillaise", "bac": "Symbole de la République" },
+        { "texte": "Liberté, Égalité, Fraternité", "bac": "Symbole de la République" },
+        { "texte": "La tour Eiffel", "bac": "Pas un symbole de la République" },
+        { "texte": "La baguette de pain", "bac": "Pas un symbole de la République" },
+        { "texte": "Le béret", "bac": "Pas un symbole de la République" }
+      ],
+      "indice": "Un symbole de la République, on le voit sur les mairies et pendant les cérémonies officielles. Un objet célèbre n'est pas forcément un symbole.",
+      "explication": "Le drapeau, l'hymne (la Marseillaise) et la devise sont des symboles de la République. La tour Eiffel, la baguette et le béret sont célèbres, mais ce ne sont pas des symboles officiels.",
+      "verification": "Constitution du 4 octobre 1958, art. 2 : emblème « drapeau tricolore, bleu, blanc, rouge », hymne « La Marseillaise », devise « Liberté, Égalité, Fraternité ». Liste reprise par le BO n° 22 du 28 mai 2026, CM2 thème 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-N-004", "intensite": "normal", "type": "qcm", "attendu": "CM2-HG-08",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Quelle est la devise de la République française ?",
+      "choix": ["Liberté, Égalité, Fraternité", "Égalité, Liberté, Fraternité", "Liberté, Égalité, Amitié"], "reponse": "Liberté, Égalité, Fraternité",
+      "indice": "Elle est écrite sur la façade des mairies et des écoles. Regarde bien l'ordre des mots.",
+      "explication": "La devise est « Liberté, Égalité, Fraternité », toujours dans cet ordre.",
+      "verification": "Constitution du 4 octobre 1958, art. 2 : « La devise de la République est «Liberté, Égalité, Fraternité» ».",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-N-005", "intensite": "normal", "type": "qcm", "attendu": "CM2-HG-08",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Quelles sont les couleurs du drapeau français, dans l'ordre ?",
+      "choix": ["bleu, blanc, rouge", "rouge, blanc, bleu", "bleu, blanc, vert", "blanc, bleu, rouge"], "reponse": "bleu, blanc, rouge",
+      "indice": "Le blanc est au milieu. On commence par la couleur du côté du mât.",
+      "explication": "Le drapeau tricolore est bleu, blanc, rouge : le bleu est du côté du mât.",
+      "verification": "Constitution du 4 octobre 1958, art. 2 : « L'emblème national est le drapeau tricolore, bleu, blanc, rouge ».",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-N-006", "intensite": "normal", "type": "paires", "attendu": "CM2-HG-08",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Relie chaque symbole de la République à ce qu'il est.",
+      "paires": [
+        ["Marianne", "Une femme coiffée d'un bonnet phrygien"],
+        ["La Marseillaise", "L'hymne national, que l'on chante"],
+        ["Le 14 Juillet", "La fête nationale"],
+        ["Liberté, Égalité, Fraternité", "La devise"],
+        ["Le drapeau tricolore", "Bleu, blanc, rouge"]
+      ],
+      "indice": "Un hymne se chante, une devise s'écrit, une fête a une date.",
+      "explication": "Marianne représente la République ; la Marseillaise est l'hymne ; le 14 Juillet est la fête nationale ; la devise est « Liberté, Égalité, Fraternité » ; le drapeau est bleu, blanc, rouge.",
+      "verification": "Constitution de 1958, art. 2 (drapeau, hymne, devise) ; BO n° 22 du 28 mai 2026, CM2 thème 2 (Marianne, 14 Juillet) ; Élysée, page « Marianne » : « bonnet phrygien » (lue le 2026-12-14).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-N-007", "intensite": "normal", "type": "vrai-faux", "attendu": "CM2-HG-08",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La tour Eiffel est un symbole de la République.",
+      "reponse": false,
+      "indice": "Pense aux symboles que l'on voit sur les mairies et pendant les cérémonies officielles.",
+      "explication": "La tour Eiffel est un monument très célèbre de Paris, mais ce n'est pas un symbole de la République.",
+      "verification": "Symboles : drapeau, Marseillaise, devise (Constitution de 1958, art. 2), Marianne et 14 Juillet (BO n° 22/2026, CM2 thème 2) ; la tour Eiffel n'y figure pas. Erreur classique de la fiche CM2-HG-08.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-N-008", "intensite": "normal", "type": "ranger", "attendu": "CM2-HG-03",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Range ces événements du plus ancien au plus récent.",
+      "ordre": [
+        "1789 : début de la Révolution française",
+        "1792 : naissance de la République",
+        "1848 : les hommes obtiennent tous le droit de vote",
+        "1870 : la République est proclamée à nouveau",
+        "1892 : la République fête ses 100 ans"
+      ],
+      "indice": "Regarde les années : la plus petite est la plus ancienne.",
+      "explication": "On range les dates de la plus petite à la plus grande : 1789, 1792, 1848, 1870, 1892.",
+      "verification": "1789 < 1792 < 1848 < 1870 < 1892. Dates : fiche CM2-HG, « Repères vérifiés » (BO 31/2020 p. 70 ; BO 22/2026 CM2 thèmes 1 et 2).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-N-009", "intensite": "normal", "type": "trous", "attendu": "CM2-HG-07",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Complète avec les bonnes années.",
+      "texte": "En ___, la République est proclamée. Cent ans plus tard, en ___, elle fête son anniversaire.",
+      "etiquettes": ["1792", "1892", "1789", "1889"], "reponses": ["1792", "1892"],
+      "indice": "Les deux années ont 100 ans d'écart. La Révolution commence avant la République.",
+      "explication": "La République naît en 1792 ; 1792 + 100 = 1892. Attention : 1789, c'est le début de la Révolution.",
+      "verification": "Septembre 1792 : naissance de la République (BO 22/2026, CM2 thème 1) ; 1792 + 100 = 1892 (BO 31/2020, p. 70).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-N-010", "intensite": "normal", "type": "qcm", "attendu": "CM2-HG-06",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Pratiquer différents langages », p. 68",
+      "consigne": "Dans une république, qui dirige le pays ?",
+      "choix": ["Des représentants élus par les citoyens", "Un roi qui reçoit le pouvoir de son père", "Un empereur qui garde le pouvoir toute sa vie"], "reponse": "Des représentants élus par les citoyens",
+      "indice": "Dans une république, on vote.",
+      "explication": "Dans une république, il n'y a ni roi ni empereur : les citoyens élisent ceux qui dirigent.",
+      "verification": "Constitution de 1958, art. 2 : principe de la République « gouvernement du peuple, par le peuple et pour le peuple » ; art. 3 : la souveraineté appartient au peuple, qui l'exerce par ses représentants.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-N-011", "intensite": "normal", "type": "vrai-faux", "attendu": "CM2-HG-07",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En 1848, tous les hommes adultes obtiennent le droit de vote.",
+      "reponse": true,
+      "indice": "On appelle cela le suffrage universel masculin. Masculin veut dire : pour les hommes.",
+      "explication": "En 1848, la IIe République donne le droit de vote à tous les hommes de 21 ans et plus. Les femmes devront attendre 1944.",
+      "verification": "Décret du 5 mars 1848 : suffrage universel masculin, hommes de 21 ans (vie-publique.fr, fiche « La IIe République (1848-1851) ») ; BO 22/2026, CM2 thème 2 ; vote des femmes : 1944 (BO 22/2026, CM2 thème 6).",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-N-012", "intensite": "normal", "type": "qcm", "attendu": "CM2-HG-07",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Que décide la République en 1848 pour les colonies françaises ?",
+      "choix": ["L'esclavage est aboli", "Les colonies deviennent des pays indépendants", "Les femmes obtiennent le droit de vote"], "reponse": "L'esclavage est aboli",
+      "indice": "Aboli veut dire : supprimé pour toujours.",
+      "explication": "En 1848, la France abolit l'esclavage dans ses colonies : les esclaves deviennent libres.",
+      "verification": "Décrets du 27 avril 1848 abolissant l'esclavage dans les colonies (vie-publique.fr, fiche IIe République) ; BO 22/2026, CM2 thème 2 (« abolition définitive de l'esclavage »). Femmes : 1944 ; indépendances : XXe siècle.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-N-013", "intensite": "normal", "type": "qcm", "attendu": "CM2-HG-09",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Que veut dire « coloniser » un territoire ?",
+      "choix": ["Un pays prend le contrôle d'un territoire lointain et de ses habitants", "Deux pays signent un accord de paix", "Un pays choisit de devenir une république"], "reponse": "Un pays prend le contrôle d'un territoire lointain et de ses habitants",
+      "indice": "Une colonie est dirigée par un autre pays, souvent très loin.",
+      "explication": "Coloniser, c'est prendre le contrôle d'un territoire et de ses habitants. Ce territoire s'appelle une colonie.",
+      "verification": "Définition usuelle : une colonie est un territoire dirigé par un pays étranger, souvent lointain (Larousse, « colonie ») ; le programme parle d'un « nouveau processus de colonisation » (BO 31/2020, p. 70).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-N-014", "intensite": "normal", "type": "vrai-faux", "attendu": "CM2-HG-09",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Au XIXe siècle, la France prend le contrôle de nombreux territoires, surtout en Afrique et en Asie.",
+      "reponse": true,
+      "indice": "Pense à l'Algérie, au Sénégal ou au Vietnam.",
+      "explication": "Au XIXe siècle, la France se construit un grand empire colonial, surtout en Afrique et en Asie.",
+      "verification": "Larousse, « Empire colonial français » : conquête de l'Algérie à partir de 1830, protectorat sur la Tunisie (1881), Annam et Tonkin (Asie, 1885) ; la IIIe République est « la grande époque » de l'expansion coloniale.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-N-015", "intensite": "normal", "type": "trous", "attendu": "CM2-HG-08",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Complète avec les bonnes étiquettes.",
+      "texte": "Le drapeau français est ___, blanc, ___. L'hymne national s'appelle la ___.",
+      "etiquettes": ["bleu", "rouge", "Marseillaise", "vert", "jaune", "Normande"], "reponses": ["bleu", "rouge", "Marseillaise"],
+      "indice": "Le drapeau a trois couleurs ; l'hymne porte le nom d'une grande ville du Sud.",
+      "explication": "Le drapeau est bleu, blanc, rouge et l'hymne national est la Marseillaise.",
+      "verification": "Constitution de 1958, art. 2 : « drapeau tricolore, bleu, blanc, rouge » ; « L'hymne national est «La Marseillaise» ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-N-016", "intensite": "normal", "type": "paires", "attendu": "CM2-HG-06",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Pratiquer différents langages », p. 68",
+      "consigne": "Relie chaque mot à sa définition.",
+      "paires": [
+        ["Monarchie", "Un roi dirige le pays"],
+        ["Empire", "Un empereur dirige le pays"],
+        ["République", "Des représentants élus dirigent le pays"],
+        ["Colonie", "Territoire dirigé par un pays lointain"]
+      ],
+      "indice": "Cherche le mot caché dans chaque définition : roi, empereur, élus…",
+      "explication": "Monarchie : un roi. Empire : un empereur. République : des élus. Colonie : un territoire dirigé par un autre pays.",
+      "verification": "Lexique du thème « Le temps de la République » (BO 31/2020, p. 70 : « différentes expériences politiques », « colonisation ») ; définitions usuelles (dictionnaire Larousse).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-N-017", "intensite": "normal", "type": "qcm", "attendu": "CM2-HG-08",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Quel jour est la fête nationale ?",
+      "choix": ["Le 14 juillet", "Le 11 novembre", "Le 1er janvier", "Le 8 mai"], "reponse": "Le 14 juillet",
+      "indice": "Ce jour-là, il y a un grand défilé et des feux d'artifice, en été.",
+      "explication": "La fête nationale est le 14 juillet, en souvenir de la prise de la Bastille (1789) et de la fête de la Fédération (1790).",
+      "verification": "Fête nationale le 14 juillet depuis la loi du 6 juillet 1880, qui rappelle à la fois le 14 juillet 1789 et la fête de la Fédération du 14 juillet 1790 (vie-publique.fr, « Que célèbre-t-on le 14 juillet ? », lue le 2026-12-14) ; BO 22/2026, CM2 thème 2 (14 Juillet parmi les symboles). 11 novembre et 8 mai : fins des guerres mondiales.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+
+    {
+      "id": "CM2-HG-REP-B-001", "intensite": "bouillant", "type": "vrai-faux", "attendu": "CM2-HG-07",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La République est née en 1789.",
+      "reponse": false,
+      "indice": "1789, c'est le début de quelque chose… mais il y a encore un roi.",
+      "explication": "En 1789 commence la Révolution, mais le roi Louis XVI règne encore. La République naît en 1792.",
+      "verification": "1789 : début de la Révolution ; septembre 1792 : naissance de la République (BO 22/2026, CM2 thème 1). Erreur classique de la fiche CM2-HG-07.",
+      "chronoSecondes": 7, "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-B-002", "intensite": "bouillant", "type": "vrai-faux", "attendu": "CM2-HG-07",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En 1892, la France fête les 100 ans de la Révolution.",
+      "reponse": false,
+      "indice": "Calcule 1892 − 100. Que se passe-t-il cette année-là ?",
+      "explication": "1892 − 100 = 1792 : on fête les 100 ans de la République. Les 100 ans de la Révolution, c'était en 1889.",
+      "verification": "BO 31/2020, p. 70 : « 1892, la République fête ses cent ans » ; 1892 − 100 = 1792 ; 1789 + 100 = 1889. Erreur classique de la fiche CM2-HG-07.",
+      "chronoSecondes": 7, "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-B-003", "intensite": "bouillant", "type": "ranger", "attendu": "CM2-HG-03",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Range ces événements du plus ancien au plus récent (sans les dates !).",
+      "ordre": [
+        "Début de la Révolution française",
+        "Naissance de la Ire République",
+        "Napoléon Bonaparte sacré empereur",
+        "Vote de tous les hommes et fin de l'esclavage",
+        "Proclamation de la IIIe République",
+        "La République fête ses 100 ans"
+      ],
+      "indice": "Retrouve les dates dans ta tête : 1789, 1792, 1804, 1848, 1870, 1892.",
+      "explication": "1789 Révolution, 1792 Ire République, 1804 Napoléon empereur, 1848 suffrage universel masculin et abolition de l'esclavage, 1870 IIIe République, 1892 centenaire.",
+      "verification": "1789 < 1792 < 1804 (sacre le 2 décembre) < 1848 < 1870 < 1892 ; dates : fiche CM2-HG, « Repères vérifiés » (BO 22/2026 CM2 thèmes 1 et 2 ; BO 31/2020 p. 70).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-B-004", "intensite": "bouillant", "type": "paires", "attendu": "CM2-HG-03",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Relie chaque date à son événement.",
+      "paires": [
+        ["1792", "Naissance de la République"],
+        ["1804", "Napoléon Bonaparte sacré empereur"],
+        ["1848", "Droit de vote pour tous les hommes"],
+        ["1870", "Proclamation de la IIIe République"],
+        ["1892", "Les 100 ans de la République"]
+      ],
+      "indice": "Commence par celle que tu connais le mieux : 100 ans après la naissance de la République.",
+      "explication": "1792 naissance, 1804 Napoléon empereur, 1848 suffrage universel masculin, 1870 IIIe République, 1892 centenaire.",
+      "verification": "Fiche CM2-HG, « Repères vérifiés » : sept. 1792, 2 déc. 1804, 1848 (décret du 5 mars), 1870 (4 septembre), 1892 = 1792 + 100.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-B-005", "intensite": "bouillant", "type": "trier", "attendu": "CM2-HG-08",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Symbole de la République ou pas ? Attention aux pièges.",
+      "bacs": ["Symbole de la République", "Pas un symbole de la République"],
+      "cartes": [
+        { "texte": "Marianne", "bac": "Symbole de la République" },
+        { "texte": "Le 14 Juillet", "bac": "Symbole de la République" },
+        { "texte": "La Marseillaise", "bac": "Symbole de la République" },
+        { "texte": "Liberté, Égalité, Fraternité", "bac": "Symbole de la République" },
+        { "texte": "La fleur de lys", "bac": "Pas un symbole de la République" },
+        { "texte": "La couronne", "bac": "Pas un symbole de la République" },
+        { "texte": "La tour Eiffel", "bac": "Pas un symbole de la République" },
+        { "texte": "Le croissant", "bac": "Pas un symbole de la République" }
+      ],
+      "indice": "Certains symboles sont ceux des rois, pas de la République.",
+      "explication": "Marianne, le 14 Juillet, la Marseillaise et la devise sont des symboles de la République. La fleur de lys et la couronne étaient des symboles des rois.",
+      "verification": "Symboles : Constitution de 1958, art. 2 ; BO 22/2026, CM2 thème 2 (Marianne, 14 Juillet). La fleur de lys est l'emblème de la monarchie française (Larousse, « fleur de lis »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-B-006", "intensite": "bouillant", "type": "qcm", "attendu": "CM2-HG-07",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "En 1848, qui obtient le droit de vote ?",
+      "choix": ["Les hommes de 21 ans et plus", "Les hommes et les femmes de 21 ans et plus", "Seulement les hommes riches", "Les hommes et les femmes de 18 ans et plus"], "reponse": "Les hommes de 21 ans et plus",
+      "indice": "Le suffrage de 1848 est « universel masculin ».",
+      "explication": "En 1848, tous les hommes de 21 ans et plus peuvent voter, riches ou pauvres. Les femmes, elles, votent seulement à partir de 1944.",
+      "verification": "Décret du 5 mars 1848 : suffrage universel masculin, hommes de 21 ans (vie-publique.fr, fiche « La IIe République (1848-1851) ») ; femmes : 1944 (BO 22/2026, CM2 thème 6). Erreur classique de la fiche CM2-HG-11.",
+      "chronoSecondes": 7, "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-B-007", "intensite": "bouillant", "type": "vrai-faux", "attendu": "CM2-HG-07",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En 1848, les femmes obtiennent aussi le droit de vote.",
+      "reponse": false,
+      "indice": "Le suffrage de 1848 s'appelle « universel masculin ».",
+      "explication": "En 1848, seuls les hommes obtiennent le droit de vote. Les femmes votent pour la première fois en 1945, après l'avoir obtenu en 1944.",
+      "verification": "Décret du 5 mars 1848 : suffrage masculin (vie-publique.fr) ; droit de vote des femmes : ordonnance du 21 avril 1944, art. 17 (BO 22/2026, CM2 thème 6 ; vie-publique.fr, « Grandes étapes de la conquête du droit de vote des femmes ») ; premier vote : élections municipales du 29 avril 1945 (eduscol, « Le 29 avril 1945, les Françaises votent »), lues le 2026-12-14.",
+      "chronoSecondes": 7, "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-B-008", "intensite": "bouillant", "type": "qcm", "attendu": "CM2-HG-07",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Pourquoi la République est-elle proclamée en septembre 1870 ?",
+      "choix": ["L'empereur Napoléon III a été battu et fait prisonnier par les Prussiens", "Le roi Louis XVI vient d'être chassé", "La France vient de gagner une guerre contre la Prusse"], "reponse": "L'empereur Napoléon III a été battu et fait prisonnier par les Prussiens",
+      "indice": "En 1870, la France n'a pas de roi : elle a un empereur, et elle est en guerre.",
+      "explication": "En 1870, Napoléon III est vaincu à Sedan et fait prisonnier. À Paris, le 4 septembre, la République est proclamée : c'est la IIIe République.",
+      "verification": "Capitulation de Napoléon III à Sedan le 2 septembre 1870 ; proclamation de la République le 4 septembre 1870 à l'Hôtel de Ville de Paris (vie-publique.fr, « Que célèbre-t-on le 4 septembre ? » ; assemblee-nationale.fr, « La République proclamée »). Louis XVI : mort en 1793.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-B-009", "intensite": "bouillant", "type": "trous", "attendu": "CM2-HG-07",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Complète ce résumé.",
+      "texte": "La IIe République naît en ___ et la IIIe République en ___. Entre les deux, Napoléon III dirige le pays : c'est le Second ___.",
+      "etiquettes": ["1848", "1870", "1792", "1804", "Empire", "Royaume"], "reponses": ["1848", "1870", "Empire"],
+      "indice": "Napoléon III est un empereur, comme son oncle Napoléon Ier.",
+      "explication": "IIe République en 1848, Second Empire de Napoléon III de 1852 à 1870, puis IIIe République en 1870.",
+      "verification": "IIe République 1848 (vie-publique.fr, fiche « La IIe République (1848-1851) ») ; Second Empire 1852-1870 ; IIIe République proclamée le 4 septembre 1870 (vie-publique.fr). Fiche CM2-HG : Républiques 1792, 1848, 1870, 1946, 1958 (BO 22/2026).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-B-010", "intensite": "bouillant", "type": "qcm", "attendu": "CM2-HG-09",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "En quelle année la France commence-t-elle la conquête de l'Algérie ?",
+      "choix": ["1789", "1830", "1892", "1914"], "reponse": "1830",
+      "indice": "C'est entre le sacre de Napoléon Ier (1804) et la IIe République (1848).",
+      "explication": "La France commence la conquête de l'Algérie en 1830, avec la prise d'Alger. Elle durera de longues années.",
+      "verification": "Larousse, « Empire colonial français » : le second empire colonial commence en 1830 avec la prise d'Alger (5 juillet 1830).",
+      "chronoSecondes": 7, "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-B-011", "intensite": "bouillant", "type": "vrai-faux", "attendu": "CM2-HG-09",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans les colonies, la plupart des habitants colonisés avaient les mêmes droits que les citoyens français.",
+      "reponse": false,
+      "indice": "Pense au droit de vote : les colonisés le recevaient-ils ?",
+      "explication": "La plupart des habitants des colonies n'avaient pas les mêmes droits que les citoyens français : ils ne pouvaient pas voter, par exemple.",
+      "verification": "Loi n° 46-940 du 7 mai 1946 (dite Lamine Guèye), article unique : à partir du 1er juin 1946, « tous les ressortissants des territoires d'outre-mer (Algérie comprise) ont la qualité de citoyen » ; avant cette loi, la plupart des colonisés étaient des « sujets », pas des citoyens, et ne votaient pas (texte reproduit sur mjp.univ-perp.fr, « Grandes lois de la République », lu le 2026-12-14). « La plupart » : quelques colonisés étaient citoyens (ex. les quatre communes du Sénégal).",
+      "chronoSecondes": 7, "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-B-012", "intensite": "bouillant", "type": "trier", "attendu": "CM2-HG-09",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Ces territoires ont fait partie de l'empire colonial français. Range-les par continent.",
+      "bacs": ["Afrique", "Asie"],
+      "cartes": [
+        { "texte": "Algérie", "bac": "Afrique" },
+        { "texte": "Sénégal", "bac": "Afrique" },
+        { "texte": "Madagascar", "bac": "Afrique" },
+        { "texte": "Vietnam", "bac": "Asie" },
+        { "texte": "Cambodge", "bac": "Asie" },
+        { "texte": "Laos", "bac": "Asie" }
+      ],
+      "indice": "L'Indochine française, en Asie, regroupait trois pays d'aujourd'hui.",
+      "explication": "Algérie, Sénégal et Madagascar sont en Afrique ; Vietnam, Cambodge et Laos (l'ancienne Indochine) sont en Asie.",
+      "verification": "Larousse, « Empire colonial français » : Algérie, Afrique-Occidentale française (dont le Sénégal), Madagascar ; Indochine (Annam, Tonkin, Cochinchine = Vietnam actuel ; Cambodge ; Laos). Madagascar est une île de l'océan Indien rattachée au continent africain.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-B-013", "intensite": "bouillant", "type": "paires", "attendu": "CM2-HG-06",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Pratiquer différents langages », p. 68",
+      "consigne": "Relie chaque mot à sa définition.",
+      "paires": [
+        ["Abolition", "Suppression d'une loi ou d'une pratique"],
+        ["Suffrage", "Vote"],
+        ["Proclamer", "Annoncer officiellement"],
+        ["Centenaire", "Anniversaire des 100 ans"],
+        ["Hymne", "Chant officiel d'un pays"]
+      ],
+      "indice": "« Cent » se cache dans un des mots.",
+      "explication": "Abolir l'esclavage, c'est le supprimer ; le suffrage, c'est le vote ; on proclame la République ; 1892 est le centenaire de la République ; la Marseillaise est l'hymne.",
+      "verification": "Définitions usuelles (dictionnaire Larousse : abolition, suffrage, proclamer, centenaire, hymne) ; lexique du thème 1 (BO 31/2020, p. 70).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-B-014", "intensite": "bouillant", "type": "qcm", "attendu": "CM2-HG-08",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Qui a écrit la Marseillaise ?",
+      "choix": ["Rouget de Lisle", "Victor Hugo", "Jules Ferry", "Napoléon Bonaparte"], "reponse": "Rouget de Lisle",
+      "indice": "C'était un jeune officier, en 1792, à Strasbourg.",
+      "explication": "Rouget de Lisle, un officier, écrit ce chant en 1792 à Strasbourg pour les soldats. Il devient l'hymne national.",
+      "verification": "Élysée, « La Marseillaise de Rouget de Lisle » (lue le 2026-12-14) : composée dans la nuit du 25 au 26 avril 1792 à Strasbourg par Claude-Joseph Rouget de Lisle, capitaine du génie, sous le titre « Chant de guerre pour l'armée du Rhin ».",
+      "chronoSecondes": 7, "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-B-015", "intensite": "bouillant", "type": "vrai-faux", "attendu": "CM2-HG-08",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le drapeau bleu, blanc, rouge est né pendant la Révolution française.",
+      "reponse": true,
+      "indice": "Avant, le drapeau du roi était blanc.",
+      "explication": "Le drapeau tricolore naît pendant la Révolution : sa forme est fixée en 1794.",
+      "verification": "Élysée, « Le drapeau français » (lue le 2026-12-14) : cocarde tricolore en juillet 1789, forme définitive fixée par la Convention le 15 février 1794 (27 pluviôse an II).",
+      "chronoSecondes": 7, "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-B-016", "intensite": "bouillant", "type": "trous", "attendu": "CM2-HG-07",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Complète ce qui se passe en 1848.",
+      "texte": "En 1848, la République donne le droit de vote à tous les ___ et abolit l'___ dans les colonies.",
+      "etiquettes": ["hommes", "femmes", "esclavage", "école", "impôt"], "reponses": ["hommes", "esclavage"],
+      "indice": "Le suffrage de 1848 est « masculin ». Et dans les colonies, des personnes n'étaient pas libres.",
+      "explication": "En 1848 : suffrage universel masculin (les hommes votent) et abolition de l'esclavage.",
+      "verification": "Décret du 5 mars 1848 (suffrage universel masculin) et décrets du 27 avril 1848 (abolition de l'esclavage) : vie-publique.fr, fiche « La IIe République (1848-1851) » ; BO 22/2026, CM2 thème 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-B-017", "intensite": "bouillant", "type": "vrai-faux", "attendu": "CM2-HG-07",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les 200 ans de la République tombent en 1992.",
+      "reponse": true,
+      "indice": "La République est née en 1792. Ajoute 200 ans.",
+      "explication": "1792 + 200 = 1992 : la République a eu 200 ans en 1992.",
+      "verification": "1792 + 200 = 1992 (fiche CM2-HG, « Au-delà », CM2-HG-07).",
+      "chronoSecondes": 7, "statut": "relu"
+    },
+
+    {
+      "id": "CM2-HG-REP-F-001", "intensite": "feu", "type": "ranger", "attendu": "CM2-HG-03",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Range du plus ancien au plus récent.",
+      "ordre": [
+        "La prise de la Bastille",
+        "La naissance de la Ire République",
+        "Le sacre de Napoléon Ier",
+        "Une révolution chasse le roi Charles X",
+        "La naissance de la IIe République",
+        "Napoléon III devient empereur",
+        "La proclamation de la IIIe République",
+        "Le centenaire de la République"
+      ],
+      "indice": "Deux Napoléon : l'oncle d'abord, le neveu ensuite. Et la révolution qui chasse Charles X a lieu en 1830.",
+      "explication": ["1789 : prise de la Bastille.", "1792 : Ire République ; 1804 : Napoléon Ier.", "1830 : Charles X chassé ; 1848 : IIe République.", "1852 : Napoléon III empereur ; 1870 : IIIe République ; 1892 : centenaire."],
+      "verification": "14 juillet 1789 ; sept. 1792 ; 2 déc. 1804 ; juillet 1830 (BO 31/2020 p. 70 cite 1830) ; février 1848 ; 2 déc. 1852 (Second Empire) ; 4 sept. 1870 (vie-publique.fr) ; 1892 = 1792 + 100.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-F-002", "intensite": "feu", "type": "paires", "attendu": "CM2-HG-07",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Relie chaque République à l'année où elle commence.",
+      "paires": [
+        ["Ire République", "1792"],
+        ["IIe République", "1848"],
+        ["IIIe République", "1870"],
+        ["IVe République", "1946"],
+        ["Ve République", "1958"]
+      ],
+      "indice": "La Ve République est celle d'aujourd'hui ; elle a commencé avec le général de Gaulle.",
+      "explication": "Ire 1792, IIe 1848, IIIe 1870, IVe 1946, Ve 1958 : la France vit aujourd'hui sous la Ve République.",
+      "verification": "Fiche CM2-HG, « Au-delà » CM2-HG-07 : Ire 1792, IIe 1848, IIIe 1870, IVe 1946, Ve 1958 (BO 22/2026, CM2 thèmes 1, 2 et 6).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-F-003", "intensite": "feu", "type": "qcm", "attendu": "CM2-HG-07",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Combien de Républiques la France a-t-elle connues jusqu'à aujourd'hui ?",
+      "choix": ["3", "4", "5", "6"], "reponse": "5",
+      "indice": "Celle d'aujourd'hui porte le numéro de la dernière.",
+      "explication": "Cinq Républiques : 1792, 1848, 1870, 1946 et 1958. Aujourd'hui, c'est la Ve.",
+      "verification": "Républiques : 1792, 1848, 1870, 1946, 1958 (BO 22/2026) ; la Constitution du 4 octobre 1958 est toujours en vigueur.",
+      "chronoSecondes": 4, "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-F-004", "intensite": "feu", "type": "vrai-faux", "attendu": "CM2-HG-07",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "De 1792 à 1892, la France a toujours été une république.",
+      "reponse": false,
+      "indice": "Pense à Napoléon Ier, à Charles X, à Napoléon III…",
+      "explication": "Entre 1792 et 1892, la France a aussi connu des empereurs (Napoléon Ier, Napoléon III) et des rois (dont Charles X et Louis-Philippe).",
+      "verification": "Premier Empire 1804-1814/1815 ; rois de 1814 à 1848 (Louis XVIII, Charles X, Louis-Philippe) ; Second Empire 1852-1870. Le programme parle de « différentes expériences politiques » (BO 31/2020, p. 70).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-F-005", "intensite": "feu", "type": "trier", "attendu": "CM2-HG-07",
+      "notionSuperieure": "4e",
+      "source": "Programme du cycle 4, BOEN spécial n° 11 du 26 novembre 2015, histoire 4e, thème 3 « Société, culture et politique dans la France du XIXe siècle » (« Une difficile conquête : voter de 1815 à 1870 »)",
+      "consigne": "Qui dirigeait la France : un roi, un empereur ou la République ?",
+      "bacs": ["Monarchie (un roi)", "Empire (un empereur)", "République"],
+      "cartes": [
+        { "texte": "Charles X, en 1825", "bac": "Monarchie (un roi)" },
+        { "texte": "Louis-Philippe, en 1840", "bac": "Monarchie (un roi)" },
+        { "texte": "Napoléon Ier, en 1810", "bac": "Empire (un empereur)" },
+        { "texte": "Napoléon III, en 1860", "bac": "Empire (un empereur)" },
+        { "texte": "Louis-Napoléon Bonaparte, président élu en 1848", "bac": "République" },
+        { "texte": "Gambetta proclame la République, en 1870", "bac": "République" }
+      ],
+      "indice": "Attention : Louis-Napoléon Bonaparte a d'abord été président, avant de devenir empereur.",
+      "explication": "Charles X et Louis-Philippe sont des rois ; Napoléon Ier et Napoléon III sont des empereurs. En 1848, Louis-Napoléon Bonaparte est élu président de la IIe République ; il deviendra l'empereur Napoléon III en 1852.",
+      "verification": "Charles X roi 1824-1830 ; Louis-Philippe roi 1830-1848 ; Napoléon Ier empereur 1804-1814/1815 ; Napoléon III empereur 1852-1870 ; Louis-Napoléon élu président le 10 décembre 1848 ; Gambetta proclame la République le 4 septembre 1870 (assemblee-nationale.fr, « La République proclamée »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-F-006", "intensite": "feu", "type": "qcm", "attendu": "CM2-HG-07",
+      "notionSuperieure": "4e",
+      "source": "Programme du cycle 4, BOEN spécial n° 11 du 26 novembre 2015, histoire 4e, thème 3 « Société, culture et politique dans la France du XIXe siècle » (« Une difficile conquête : voter de 1815 à 1870 »)",
+      "consigne": "En 1848, les hommes élisent pour la première fois un président de la République. Que devient-il ensuite ?",
+      "choix": ["Il devient l'empereur Napoléon III", "Il devient roi de France", "Il devient ministre de l'école", "Aucune de ces réponses"], "reponse": "Il devient l'empereur Napoléon III",
+      "indice": "Ce président s'appelle Louis-Napoléon Bonaparte. Regarde son nom de famille.",
+      "explication": "Louis-Napoléon Bonaparte, neveu de Napoléon Ier, est élu président en 1848. Il prend le pouvoir par la force en 1851 et devient l'empereur Napoléon III en 1852.",
+      "verification": "Élection présidentielle du 10 décembre 1848 au suffrage universel masculin ; coup d'État du 2 décembre 1851 ; Second Empire proclamé le 2 décembre 1852 (vie-publique.fr, fiche « La IIe République (1848-1851) »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-F-007", "intensite": "feu", "type": "vrai-faux", "attendu": "CM2-HG-07",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La IIIe République est proclamée après une victoire de la France contre la Prusse.",
+      "reponse": false,
+      "indice": "Que devient Napoléon III à Sedan ?",
+      "explication": "C'est après une défaite : Napoléon III est battu à Sedan et fait prisonnier. Deux jours plus tard, la République est proclamée.",
+      "verification": "Capitulation de Sedan le 2 septembre 1870 ; proclamation de la République le 4 septembre 1870 (vie-publique.fr, « Que célèbre-t-on le 4 septembre ? »).",
+      "chronoSecondes": 4, "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-F-008", "intensite": "feu", "type": "qcm", "attendu": "CM2-HG-07",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Pourquoi fête-t-on les 100 ans de la République en 1892, et pas en 1889 ?",
+      "choix": ["1889 marque les 100 ans de la Révolution ; 1892, les 100 ans de la République", "La fête de 1889 a été annulée à cause de la pluie", "La République est née en 1789", "Aucune de ces réponses"], "reponse": "1889 marque les 100 ans de la Révolution ; 1892, les 100 ans de la République",
+      "indice": "Calcule 1889 − 100 et 1892 − 100.",
+      "explication": "1889 − 100 = 1789 (la Révolution) ; 1892 − 100 = 1792 (la République). Ce ne sont pas les mêmes anniversaires.",
+      "verification": "1789 + 100 = 1889 ; 1792 + 100 = 1892 (BO 31/2020, p. 70 : « 1892, la République fête ses cent ans »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-F-009", "intensite": "feu", "type": "trous", "attendu": "CM2-HG-08",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Complète la devise, dans le bon ordre.",
+      "texte": "La devise « ___, ___, ___ » devient un principe de la République en 1848. Elle est inscrite sur les bâtiments publics en 1880.",
+      "etiquettes": ["Liberté", "Égalité", "Fraternité", "Amitié", "Paix"], "reponses": ["Liberté", "Égalité", "Fraternité"],
+      "indice": "L'ordre compte : le mot qui commence la devise est aussi celui que représente le bonnet de Marianne.",
+      "explication": "La devise est « Liberté, Égalité, Fraternité » : principe de la République en 1848, gravée sur les bâtiments publics en 1880.",
+      "verification": "Élysée, « Liberté, Égalité, Fraternité » (lue le 2026-12-14) : principe de la République avec la révolution de 1848, inscrite dans la Constitution ; sur les frontons des édifices publics à l'occasion du 14 juillet 1880. Bonnet phrygien = emblème de la liberté (Élysée, « Marianne »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-F-010", "intensite": "feu", "type": "qcm", "attendu": "CM2-HG-08",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "En quelle année la Marseillaise devient-elle pour de bon l'hymne national ?",
+      "choix": ["1789", "1792", "1879", "1892"], "reponse": "1879",
+      "indice": "Piège : l'année où elle a été écrite n'est pas celle où elle devient l'hymne. Cherche sous la IIIe République.",
+      "explication": "Écrite en 1792, la Marseillaise est déclarée chant national en 1795, puis mise de côté par les rois et les empereurs. La IIIe République la choisit pour de bon comme hymne national en 1879.",
+      "verification": "Élysée, « La Marseillaise de Rouget de Lisle » (lue le 2026-12-14) : composée dans la nuit du 25 au 26 avril 1792 ; « déclarée chant national le 14 juillet 1795 » ; « La IIIe République choisit la Marseillaise en 1879 comme hymne national ». 1795 n'est pas proposé : 1879 est la seule réponse défendable.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-F-011", "intensite": "feu", "type": "qcm", "attendu": "CM2-HG-03",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Quelle année n'est PAS le début d'une République ?",
+      "choix": ["1792", "1804", "1848", "1870"], "reponse": "1804",
+      "indice": "Cette année-là, un homme est sacré à Notre-Dame de Paris.",
+      "explication": "En 1804, Napoléon Bonaparte devient empereur : c'est le début d'un Empire. 1792, 1848 et 1870 sont des débuts de République.",
+      "verification": "Sacre de Napoléon Ier le 2 décembre 1804 à Notre-Dame (BO 22/2026, CM2 thème 1) ; Républiques 1792, 1848, 1870.",
+      "chronoSecondes": 4, "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-F-012", "intensite": "feu", "type": "vrai-faux", "attendu": "CM2-HG-09",
+      "notionSuperieure": "4e",
+      "source": "Programme du cycle 4, BOEN spécial n° 11 du 26 novembre 2015, histoire 4e, thème 2 « L'Europe et le monde au XIXe siècle » (« Conquêtes et sociétés coloniales »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Jules Ferry, connu pour l'école gratuite, laïque et obligatoire, a aussi défendu la colonisation.",
+      "reponse": true,
+      "indice": "Jules Ferry a été chef du gouvernement au moment de conquêtes en Afrique et en Asie.",
+      "explication": "Jules Ferry a fait les lois sur l'école, et il a aussi défendu l'expansion coloniale de la France, par exemple en Tunisie (1881).",
+      "verification": "Le 28 juillet 1885, Jules Ferry justifie à la Chambre la politique d'expansion coloniale (assemblee-nationale.fr, « Grands moments d'éloquence : Georges Clemenceau, 31 juillet 1885 », lue le 2026-12-14) ; eduscol, ressource 4e « L'Europe et le monde au XIXe siècle » (mars 2016) : « l'action de Jules Ferry » dans le sous-thème « Conquêtes et sociétés coloniales » ; protectorat sur la Tunisie en 1881 (Larousse, « Empire colonial français »), Ferry étant président du Conseil.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-F-013", "intensite": "feu", "type": "ranger", "attendu": "CM2-HG-09",
+      "notionSuperieure": "4e",
+      "source": "Programme du cycle 4, BOEN spécial n° 11 du 26 novembre 2015, histoire 4e, thème 2 « L'Europe et le monde au XIXe siècle » (« Conquêtes et sociétés coloniales »)",
+      "consigne": "Range ces faits de l'empire colonial du plus ancien au plus récent.",
+      "ordre": [
+        "Début de la conquête de l'Algérie",
+        "Abolition de l'esclavage dans les colonies",
+        "La Tunisie passe sous protectorat français",
+        "Le Maroc passe sous protectorat français"
+      ],
+      "indice": "La conquête de l'Algérie commence sous un roi ; le Maroc est la dernière grande conquête, juste avant la Première Guerre mondiale.",
+      "explication": "1830 : conquête de l'Algérie ; 1848 : abolition de l'esclavage ; 1881 : Tunisie ; 1912 : Maroc. Un protectorat est un territoire où un chef local reste en place, mais où la France a le vrai pouvoir.",
+      "verification": "Larousse, « Empire colonial français » : prise d'Alger 1830, protectorat sur la Tunisie 1881, protectorat sur le Maroc 1912 ; abolition : décrets du 27 avril 1848 (vie-publique.fr). 1830 < 1848 < 1881 < 1912.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-F-014", "intensite": "feu", "type": "qcm", "attendu": "CM2-HG-06",
+      "notionSuperieure": "4e",
+      "source": "Programme du cycle 4, BOEN spécial n° 11 du 26 novembre 2015, histoire 4e, thème 2 « L'Europe et le monde au XIXe siècle » (« Conquêtes et sociétés coloniales »)",
+      "consigne": "Un chef local reste en place, mais c'est la France qui a le vrai pouvoir. Comment s'appelle ce territoire ?",
+      "choix": ["Un protectorat", "Une république", "Un département", "Aucune de ces réponses"], "reponse": "Un protectorat",
+      "indice": "Le mot contient « protéger » : la France disait protéger ce territoire.",
+      "explication": "Un protectorat, comme la Tunisie (1881) ou le Maroc (1912), garde son chef, mais la France contrôle le pays.",
+      "verification": "Larousse, « protectorat » : régime où un État exerce un contrôle sur un autre, qui garde ses institutions ; Tunisie 1881, Maroc 1912 (Larousse, « Empire colonial français »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-F-015", "intensite": "feu", "type": "paires", "attendu": "CM2-HG-06",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Pratiquer différents langages », p. 68",
+      "consigne": "Relie chaque mot à sa définition.",
+      "paires": [
+        ["Abolir", "Supprimer officiellement"],
+        ["Proclamer", "Annoncer officiellement"],
+        ["Suffrage universel masculin", "Tous les hommes adultes votent"],
+        ["Coup d'État", "Prise du pouvoir par la force"],
+        ["Devise", "Phrase courte qui dit des valeurs"],
+        ["Allégorie", "Personnage qui représente une idée, comme Marianne"]
+      ],
+      "indice": "Deux définitions commencent pareil : regarde bien le verbe (supprimer ou annoncer).",
+      "explication": "On abolit l'esclavage, on proclame la République, le suffrage masculin fait voter les hommes, un coup d'État prend le pouvoir par la force, la devise dit les valeurs, Marianne est une allégorie de la République.",
+      "verification": "Définitions usuelles (dictionnaire Larousse) ; Marianne « allégorie de la République » (Élysée, « Marianne », lue le 2026-12-14) ; coup d'État du 2 décembre 1851.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-F-016", "intensite": "feu", "type": "trous", "attendu": "CM2-HG-07",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Complète les anniversaires de la République.",
+      "texte": "Les 100 ans de la République tombent en ___ ; ses 200 ans en ___.",
+      "etiquettes": ["1889", "1892", "1989", "1992", "1792"], "reponses": ["1892", "1992"],
+      "indice": "Ne confonds pas la République (1792) et la Révolution (1789).",
+      "explication": "1792 + 100 = 1892 ; 1792 + 200 = 1992. 1889 et 1989 sont les anniversaires de la Révolution.",
+      "verification": "1792 + 100 = 1892 ; 1792 + 200 = 1992 ; 1789 + 100 = 1889 ; 1789 + 200 = 1989.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-F-017", "intensite": "feu", "type": "vrai-faux", "attendu": "CM2-HG-08",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le 14 juillet est devenu la fête nationale dès 1789.",
+      "reponse": false,
+      "indice": "C'est la IIIe République qui a choisi ce jour comme fête nationale.",
+      "explication": "La Bastille est prise le 14 juillet 1789, mais ce jour ne devient la fête nationale qu'en 1880, sous la IIIe République.",
+      "verification": "Loi du 6 juillet 1880 (article unique) : « La République adopte comme jour de fête nationale annuelle le 14 juillet » ; première célébration le 14 juillet 1880 (service-public.gouv.fr, actualité A16680 ; vie-publique.fr, « Que célèbre-t-on le 14 juillet ? », lues le 2026-12-14). Le 14 juillet 1790 (fête de la Fédération) n'était pas non plus une fête nationale officielle.",
+      "chronoSecondes": 4, "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-REP-F-018", "intensite": "feu", "type": "trier", "attendu": "CM2-HG-08",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), histoire CM2, thème 1, p. 70",
+      "consigne": "Symbole de la République, ou symbole d'un roi ou d'un empereur ?",
+      "bacs": ["Symbole de la République", "Symbole d'un roi ou d'un empereur"],
+      "cartes": [
+        { "texte": "Marianne", "bac": "Symbole de la République" },
+        { "texte": "Le drapeau tricolore", "bac": "Symbole de la République" },
+        { "texte": "Liberté, Égalité, Fraternité", "bac": "Symbole de la République" },
+        { "texte": "La fleur de lys", "bac": "Symbole d'un roi ou d'un empereur" },
+        { "texte": "La couronne", "bac": "Symbole d'un roi ou d'un empereur" },
+        { "texte": "L'aigle impérial", "bac": "Symbole d'un roi ou d'un empereur" }
+      ],
+      "indice": "« Impérial » vient d'« empereur ». Les rois portent une couronne.",
+      "explication": "Marianne, le drapeau et la devise sont républicains. La fleur de lys et la couronne étaient les symboles des rois, l'aigle celui des empereurs Napoléon Ier et Napoléon III.",
+      "verification": "Constitution de 1958, art. 2 ; BO 22/2026, CM2 thème 2 ; fleur de lys, emblème de la monarchie française, et aigle, emblème du Premier et du Second Empire (Larousse, « fleur de lis », « aigle »).",
+      "statut": "relu"
+    }
+  ]
+}
