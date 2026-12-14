@@ -1,0 +1,11 @@
+{
+  "plateau": { "id": "cm2-francais-exemple", "titre": "Exemple corriger", "niveau": "cm2", "matiere": "francais", "attendus": ["EX-01"] },
+  "exercices": [
+    {
+      "id": "CM2-FR-EX-N-11", "intensite": "normal", "type": "corriger", "attendu": "Exemple", "source": "Programme officiel, cycle 3",
+      "consigne": "Consigne courte.", "consigneOrale": "Consigne lue.", "indice": "Un petit coup de pouce.",
+      "explication": "Une phrase d'explication.", "verification": "Vérification refaite.", "statut": "brouillon",
+      "texte": "Les enfants joue dans la cour.", "fautes": [{"faux": "joue", "correct": "jouent", "choix": ["jouent", "joues"]}]
+    }
+  ]
+}

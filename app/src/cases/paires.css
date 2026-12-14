@@ -1,0 +1,50 @@
+.paires-colonnes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(1rem, 4vw, 3rem);
+}
+
+.paires-colonne {
+  display: flex;
+  flex-direction: column;
+  gap: .8rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.paires-carte {
+  --lien: var(--bord, #4a3a9a);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+  width: 100%;
+}
+
+.paires-carte[data-lien="1"] { --lien: var(--t1); }
+.paires-carte[data-lien="2"] { --lien: var(--t2); }
+.paires-carte[data-lien="3"] { --lien: var(--t3); }
+.paires-carte[data-lien="4"] { --lien: var(--t4); }
+
+.paires-carte[data-lien] {
+  box-shadow: 0 0 0 4px var(--lien);
+}
+
+.paires-carte[aria-pressed="true"] {
+  box-shadow: var(--lueur, 0 0 0 4px currentcolor);
+}
+
+/* Le numéro double la couleur : deux mots reliés portent le même numéro. */
+.paires-numero {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 1.8em;
+  height: 1.8em;
+  border-radius: 50%;
+  background: var(--lien);
+  color: var(--tuile-encre, #140c33);
+  font-size: .8em;
+  font-weight: 800;
+}

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#140c33">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>BACOTI : diagnostic de l'appareil</title>
+</head>
+<body>
+  <main class="diagnostic">
+    <h1 class="titre">Diagnostic de l'appareil</h1>
+    <p>Rien n'est envoyé nulle part : les résultats restent sur cette page.</p>
+    <p class="retour"><a class="btn btn-discret" href="index.html">Retour au jeu</a></p>
+
+    <section class="panneau">
+      <h2 class="titre">Navigateur</h2>
+      <dl class="verdict">
+        <dt>Navigateur</dt><dd id="ua"></dd>
+        <dt>Écran d'accueil</dt><dd id="ecran-accueil"></dd>
+      </dl>
+    </section>
+
+    <section class="panneau">
+      <h2 class="titre">Voix</h2>
+      <dl class="verdict">
+        <dt>Voix française</dt><dd id="voix-fr"></dd>
+        <dt>Voix anglaise (en-GB)</dt><dd id="voix-en"></dd>
+      </dl>
+      <div class="actions">
+        <button class="btn btn-sec" type="button" id="ecouter-fr">Écouter en français</button>
+        <button class="btn btn-sec" type="button" id="ecouter-en">Écouter en anglais</button>
+      </div>
+    </section>
+
+    <section class="panneau">
+      <h2 class="titre">Stockage</h2>
+      <dl class="verdict">
+        <dt>Stockage durable</dt><dd id="stockage-persist"></dd>
+        <dt>Place utilisée</dt><dd id="stockage-estimation"></dd>
+      </dl>
+    </section>
+
+    <section class="panneau">
+      <h2 class="titre">Reconnaissance vocale</h2>
+      <dl class="verdict">
+        <dt>Disponible</dt><dd id="reco-present"></dd>
+        <dt>Essai</dt><dd id="reco-essai"></dd>
+      </dl>
+      <div class="actions">
+        <button class="btn btn-sec" type="button" id="reco-bouton">Essayer : dis bonjour</button>
+      </div>
+    </section>
+
+    <section class="panneau">
+      <h2 class="titre">Enregistrement du micro</h2>
+      <dl class="verdict" id="enregistrement">
+        <dt>MediaRecorder</dt><dd id="rec-present"></dd>
+      </dl>
+      <dl class="verdict" id="formats"></dl>
+      <dl class="verdict">
+        <dt>Essai</dt><dd id="rec-essai"></dd>
+      </dl>
+      <div class="actions">
+        <button class="btn btn-sec" type="button" id="rec-bouton">Enregistrer 3 s puis réécouter</button>
+      </div>
+      <audio id="rec-lecteur" controls hidden></audio>
+    </section>
+
+    <section class="panneau">
+      <h2 class="titre">Rapport</h2>
+      <div class="actions">
+        <button class="btn" type="button" id="copier">Copier le rapport</button>
+      </div>
+      <p id="copie-etat" role="status"></p>
+      <textarea id="rapport" class="rapport" rows="14" readonly hidden></textarea>
+    </section>
+  </main>
+  <script type="module" src="/src/diagnostic.ts"></script>
+</body>
+</html>

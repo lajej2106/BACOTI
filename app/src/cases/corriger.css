@@ -1,0 +1,56 @@
+.corriger-texte {
+  margin: 0 0 1.2rem;
+  font-size: calc(1.8rem * var(--echelle, 1));
+  line-height: 2.4;
+}
+
+.corriger-mot {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 .15em;
+  border: 0;
+  border-bottom: 3px dotted var(--encre-douce, #c4b8ee);
+  border-radius: var(--rayon-petit, 12px) var(--rayon-petit, 12px) 0 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+
+.corriger-mot[aria-expanded="true"] {
+  background: var(--surface-2, #2f2070);
+  box-shadow: var(--lueur, 0 0 0 3px currentcolor);
+}
+
+/* Le soulignement plein et la coche doublent la couleur. */
+.corriger-mot[data-etat="corrige"] {
+  border-bottom: 3px solid var(--juste, #3ff0a1);
+  color: var(--juste, #3ff0a1);
+}
+
+.corriger-mot[data-etat="corrige"]::after {
+  content: " ✓";
+  font-size: .7em;
+}
+
+.corriger-mot:focus-visible {
+  outline: 4px solid var(--focus, #2de2e6);
+  outline-offset: 3px;
+}
+
+.corriger-choix {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .7rem;
+  padding: 1rem;
+  border-radius: var(--rayon, 18px);
+  background: var(--surface, #221653);
+  box-shadow: 0 0 0 2px var(--accent-2, #2de2e6);
+}
+
+.corriger-choix p {
+  flex-basis: 100%;
+  margin: 0;
+  text-align: center;
+}

@@ -1,0 +1,27 @@
+.ranger-liste {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .8rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: rang;
+}
+
+.ranger-liste li {
+  counter-increment: rang;
+}
+
+.ranger-carte::before {
+  content: counter(rang);
+  display: inline-grid;
+  place-items: center;
+  width: 1.8em;
+  height: 1.8em;
+  margin-right: .6em;
+  border-radius: 50%;
+  background: var(--accent-2, #2de2e6);
+  color: var(--accent-encre, #1a0b2e);
+  font-size: .8em;
+}

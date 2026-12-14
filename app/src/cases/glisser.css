@@ -1,0 +1,56 @@
+/* Éléments que l'on peut attraper au doigt (trier, ranger, trous). */
+.glissable {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.glissable.glisse {
+  position: relative;
+  z-index: 10;
+  translate: var(--dx, 0) var(--dy, 0);
+  box-shadow: var(--lueur, 0 0 0 3px currentcolor);
+  cursor: grabbing;
+}
+
+/* Carte choisie au toucher ou au clavier, en attente de sa cible. */
+.glissable[aria-pressed="true"] {
+  box-shadow: var(--lueur, 0 0 0 3px currentcolor);
+}
+
+/* Commun aux cases du groupe B. */
+.case-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.2rem;
+}
+
+.case-aide {
+  margin: 0 0 .8rem;
+  color: var(--encre-douce);
+  font-size: calc(1rem * var(--echelle, 1));
+  text-align: center;
+}
+
+.carte {
+  min-height: var(--cible, 64px);
+  min-width: 44px;
+  padding: .4rem 1.1rem;
+  border: 0;
+  border-radius: var(--rayon-petit, 12px);
+  background: var(--surface-2, #2f2070);
+  color: var(--encre, #fff);
+  box-shadow: 0 0 0 2px var(--bord, #4a3a9a);
+  font-family: var(--police-texte);
+  font-weight: 600;
+  font-size: calc(1.4rem * var(--echelle, 1));
+}
+
+.carte:focus-visible {
+  outline: 4px solid var(--focus, #2de2e6);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .carte { transition: box-shadow .12s ease; }
+}

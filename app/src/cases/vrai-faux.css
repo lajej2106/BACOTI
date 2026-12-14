@@ -1,0 +1,56 @@
+.vf {
+  display: grid;
+  gap: 1rem;
+  /* le balayage horizontal est pour nous, le défilement vertical reste au navigateur */
+  touch-action: pan-y;
+  user-select: none;
+  padding: 1rem 0;
+}
+
+.vf-aide {
+  margin: 0;
+  text-align: center;
+  color: var(--encre-douce);
+  font-size: calc(1.2rem * var(--echelle, 1));
+}
+
+.vf-boutons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(.7rem, 1.5vw, 1.2rem);
+}
+
+.vf-bouton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .8rem;
+  min-height: calc(var(--cible, 64px) * 1.6);
+  border: 0;
+  border-radius: var(--rayon, 18px);
+  color: var(--tuile-encre);
+  font-family: var(--police-titre);
+  font-weight: var(--titre-graisse, 700);
+  font-size: calc(2.2rem * var(--echelle, 1));
+  background: var(--t);
+  box-shadow: 0 0 0 2px var(--t), 0 0 24px color-mix(in srgb, var(--t) 50%, transparent);
+  transition: transform .1s ease;
+}
+.vf-vrai { --t: var(--t2); }
+.vf-faux { --t: var(--t1); }
+.vf-bouton:hover { transform: translateY(-3px); }
+.vf-bouton:active { transform: translateY(3px); }
+
+/* Coche et croix : le sens se lit sans la couleur. */
+.vf-forme {
+  width: 1.1em;
+  height: 1.1em;
+  background: var(--tuile-encre);
+}
+.vf-forme.coche { clip-path: polygon(8% 55%, 22% 41%, 40% 59%, 78% 16%, 92% 30%, 40% 88%); }
+.vf-forme.croix { clip-path: polygon(14% 0, 50% 36%, 86% 0, 100% 14%, 64% 50%, 100% 86%, 86% 100%, 50% 64%, 14% 100%, 0 86%, 36% 50%, 0 14%); }
+
+@media (prefers-reduced-motion: reduce) {
+  .vf-bouton { transition: none; }
+  .vf-bouton:hover, .vf-bouton:active { transform: none; }
+}

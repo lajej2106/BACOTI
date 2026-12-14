@@ -1,0 +1,33 @@
+.trous-texte {
+  margin: 0 0 1.4rem;
+  font-size: calc(1.8rem * var(--echelle, 1));
+  line-height: 2.6;
+  text-align: center;
+}
+
+.trous-trou {
+  min-width: max(6rem, 44px);
+  min-height: 44px;
+  margin: 0 .3rem;
+  padding: .1rem .8rem;
+  border: 0;
+  border-bottom: 4px solid var(--accent-2, #2de2e6);
+  border-radius: var(--rayon-petit, 12px) var(--rayon-petit, 12px) 0 0;
+  background: var(--surface, #221653);
+  color: var(--encre, #fff);
+  font-weight: 600;
+  vertical-align: middle;
+}
+
+.trous-trou:focus-visible {
+  outline: 4px solid var(--focus, #2de2e6);
+  outline-offset: 3px;
+}
+
+.trous-reserve {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .7rem;
+  min-height: var(--cible, 64px);
+}

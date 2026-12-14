@@ -1,0 +1,15 @@
+/* Page de diagnostic de l'appareil */
+.diagnostic { max-width: 52rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; display: grid; gap: 1rem; }
+.diagnostic h1 { font-size: 2rem; }
+.diagnostic h2 { font-size: 1.3rem; margin: 0 0 .5rem; }
+.diagnostic p { margin: .25rem 0; }
+.verdict { display: grid; grid-template-columns: auto 1fr; gap: .25rem .75rem; align-items: baseline; margin: 0; }
+.verdict dt { font-weight: 700; }
+.verdict dd { margin: 0; overflow-wrap: anywhere; }
+.verdict dd::before { content: "-- "; font-weight: 700; color: var(--encre-douce); }
+.verdict dd[data-etat="ok"]::before { content: "OK "; color: var(--juste); }
+.verdict dd[data-etat="non"]::before { content: "NON "; color: var(--bouillant); }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: .75rem; }
+.actions .btn { min-height: 48px; font-size: 1rem; }
+.retour { margin: 0; }
+.rapport { width: 100%; background: var(--fond); color: var(--encre); border: 2px solid var(--bord); border-radius: var(--rayon-petit); padding: .75rem; font: .9rem/1.4 ui-monospace, Consolas, monospace; }

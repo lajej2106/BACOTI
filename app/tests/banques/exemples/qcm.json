@@ -1,0 +1,11 @@
+{
+  "plateau": { "id": "cm2-maths-exemple", "titre": "Exemple qcm", "niveau": "cm2", "matiere": "maths", "attendus": ["EX-01"] },
+  "exercices": [
+    {
+      "id": "CM2-MA-EX-N-01", "intensite": "normal", "type": "qcm", "attendu": "Exemple", "source": "Programme officiel, cycle 3",
+      "consigne": "Consigne courte.", "consigneOrale": "Consigne lue.", "indice": "Un petit coup de pouce.",
+      "explication": "Une phrase d'explication.", "verification": "Vérification refaite.", "statut": "brouillon",
+      "enonce": "Combien font 3 + 4 ?", "choix": ["6", "7", "8"], "reponse": "7"
+    }
+  ]
+}

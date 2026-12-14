@@ -1,0 +1,54 @@
+.choix {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(.7rem, 1.5vw, 1.2rem);
+}
+
+.tuile {
+  --t: var(--t1);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-height: calc(var(--cible, 64px) * 1.25);
+  padding: .6rem 1.3rem;
+  border: 0;
+  border-radius: var(--rayon, 18px);
+  background: var(--t);
+  color: var(--tuile-encre);
+  text-align: left;
+  box-shadow: 0 0 0 2px var(--t), 0 0 24px color-mix(in srgb, var(--t) 50%, transparent);
+  transition: transform .1s ease;
+}
+.tuile.t2 { --t: var(--t2); }
+.tuile.t3 { --t: var(--t3); }
+.tuile.t4 { --t: var(--t4); }
+.tuile:hover { transform: translateY(-3px); }
+.tuile:active { transform: translateY(3px); }
+
+.tuile-texte {
+  font-family: var(--police-titre);
+  font-weight: var(--titre-graisse, 700);
+  font-stretch: var(--titre-largeur, 100%);
+  font-size: calc(2rem * var(--echelle, 1));
+  font-variant-numeric: tabular-nums;
+}
+
+/* La forme double la couleur : triangle, losange, rond, carré. */
+.forme {
+  flex: none;
+  width: calc(36px * var(--echelle, 1));
+  height: calc(36px * var(--echelle, 1));
+  background: var(--tuile-encre);
+}
+.forme.triangle { clip-path: polygon(50% 6%, 96% 92%, 4% 92%); }
+.forme.losange { clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+.forme.rond { border-radius: 50%; }
+.forme.carre { border-radius: 4px; }
+
+@media (max-width: 560px) {
+  .choix { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tuile { transition: none; }
+  .tuile:hover, .tuile:active { transform: none; }
+}
