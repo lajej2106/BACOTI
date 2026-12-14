@@ -48,8 +48,7 @@ export function corriger<E extends Exercice>(exercice: E, reponse: ReponsesParTy
     case 'oral': {
       const r = reponse as ReponsesParType['oral'];
       if ('saisie' in r) return estAcceptee(r.saisie, ex.reponsesAcceptees);
-      const dits = mots(r.transcription);
-      return ex.reponsesAcceptees.some((acceptee) => contientSuite(dits, mots(acceptee)));
+      return oralJuste(mots(r.transcription), ex.reponsesAcceptees.map(mots), /^-?\d+(,\d+)?$/.test(ex.reponse.trim()));
     }
   }
 }
@@ -75,13 +74,38 @@ function partLue(texteALire: string, transcription: string): number {
   return ligne[dits.length] / attendus.length;
 }
 
-/** Vrai si `groupe` apparaît tel quel, mots consécutifs, dans `dits`. */
-function contientSuite(dits: string[], groupe: string[]): boolean {
-  if (groupe.length === 0) return false;
-  for (let i = 0; i + groupe.length <= dits.length; i++) {
-    if (groupe.every((mot, k) => dits[i + k] === mot)) return true;
+/**
+ * Mots qui disent un nombre (français et anglais). « un », « une », « one » n'y sont pas : ce sont aussi des
+ * articles ou des pronoms (« c'est un douze »).
+ */
+const MOTS_NOMBRES = new Set([
+  'zero', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix', 'onze', 'douze', 'treize',
+  'quatorze', 'quinze', 'seize', 'vingt', 'vingts', 'trente', 'quarante', 'cinquante', 'soixante', 'septante',
+  'huitante', 'octante', 'nonante', 'cent', 'cents', 'mille', 'million', 'millions', 'milliard', 'milliards',
+  'two', 'three', 'four', 'five', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen',
+  'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty', 'thirty', 'forty', 'fifty', 'sixty',
+  'seventy', 'eighty', 'ninety', 'hundred', 'thousand',
+]);
+
+/**
+ * Une réponse acceptée est dite (mots consécutifs). Pour une réponse numérique, aucun autre nombre (en chiffres
+ * ou en lettres) ne doit être dit en plus : « 11 ou 12 » pour 12 est faux, « c'est douze » est juste.
+ * Une réponse en mots n'a pas ce contrôle (on ne sait pas quels autres mots seraient « une autre réponse »).
+ */
+function oralJuste(dits: string[], acceptees: string[][], numerique: boolean): boolean {
+  const pris = new Array<boolean>(dits.length).fill(false);
+  let trouve = false;
+  for (const groupe of [...acceptees].sort((a, b) => b.length - a.length)) {
+    if (groupe.length === 0) continue;
+    for (let i = 0; i + groupe.length <= dits.length; i++) {
+      if (groupe.every((mot, k) => dits[i + k] === mot && !pris[i + k])) {
+        groupe.forEach((_, k) => { pris[i + k] = true; });
+        trouve = true;
+      }
+    }
   }
-  return false;
+  if (!trouve || !numerique) return trouve;
+  return dits.every((mot, i) => pris[i] || !(/^\d+$/.test(mot) || MOTS_NOMBRES.has(mot)));
 }
 
 function estAcceptee(saisie: string, acceptees: string[]): boolean {

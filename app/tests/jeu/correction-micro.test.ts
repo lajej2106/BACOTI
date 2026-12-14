@@ -72,6 +72,15 @@ describe('oral', () => {
     expect(corriger(douze, { transcription: 'treize' })).toBe(false);
     expect(corriger(douze, { transcription: '' })).toBe(false);
   });
+  it('plusieurs nombres dits, dont la bonne réponse : faux', () => {
+    expect(corriger(douze, { transcription: '10 11 12 13' })).toBe(false);
+    expect(corriger(douze, { transcription: '11 ou 12' })).toBe(false);
+    expect(corriger(douze, { transcription: 'douze ou treize' })).toBe(false);
+  });
+  it('une seule réponse dite : juste', () => {
+    expect(corriger(douze, { transcription: "c'est douze" })).toBe(true);
+    expect(corriger(douze, { transcription: '12' })).toBe(true);
+  });
   it('groupe de mots : « vingt et un » entier requis', () => {
     const vingtEtUn = oral('21', ['21', 'vingt et un']);
     expect(corriger(vingtEtUn, { transcription: "c'est vingt et un" })).toBe(true);

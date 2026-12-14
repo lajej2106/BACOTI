@@ -99,6 +99,15 @@ describe('export / import', () => {
     expect(p.reglages.cleTranscription).toBe('CLE-TEST')
   })
 
+  it('l’export ne contient pas la clé d’une copie abîmée de l’appareil', () => {
+    const s = stockageRempli()
+    s.setItem(
+      'bacoti.abime.2026-12-14T10:00:00.000Z.bacoti.profil',
+      '{"prenom":"Zoé","reglages":{"cleTranscription":"CLE-SECRETE"',
+    )
+    expect(exporter(s)).not.toContain('CLE-SECRETE')
+  })
+
   it('import refusé et stockage intact pour un texte abîmé', () => {
     const cible = stockageRempli()
     const avant = cible.contenu()

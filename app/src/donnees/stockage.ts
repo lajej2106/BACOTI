@@ -156,11 +156,33 @@ export function exporter(storage: StockageWeb, maintenant: Date = new Date()): s
   }
   // La clé du service de transcription reste sur l'appareil : le fichier peut circuler.
   const profil = donnees[CLE_PROFIL];
-  if (estObjet(profil) && estObjet(profil.reglages)) {
-    const { cleTranscription: _, ...reglages } = profil.reglages;
-    donnees[CLE_PROFIL] = { ...profil, reglages };
+  const cleActuelle = estObjet(profil) && estObjet(profil.reglages) ? profil.reglages.cleTranscription : undefined;
+  if (estObjet(profil)) donnees[CLE_PROFIL] = sansCleTranscription(profil);
+  for (const cle of Object.keys(donnees)) {
+    const texte = donnees[cle];
+    if (cle.startsWith(PREFIXE_ABIME) && typeof texte === 'string') {
+      donnees[cle] = copieSansCleTranscription(texte, typeof cleActuelle === 'string' ? cleActuelle : '');
+    }
   }
   return JSON.stringify({ application: 'bacoti', version: VERSION, date: maintenant.toISOString(), donnees }, null, 2);
+}
+
+function sansCleTranscription(profil: Objet): Objet {
+  if (!estObjet(profil.reglages) || !('cleTranscription' in profil.reglages)) return profil;
+  const { cleTranscription: _, ...reglages } = profil.reglages;
+  return { ...profil, reglages };
+}
+
+/**
+ * Copie mise de côté, débarrassée de toute clé de transcription : objet lisible nettoyé champ par champ ;
+ * sinon, toute paire `"cleTranscription": "…"` retirée du texte, ainsi que la clé actuelle de l'appareil.
+ */
+function copieSansCleTranscription(texte: string, cleActuelle: string): string {
+  const donnee = analyser(texte);
+  let propre = estObjet(donnee) ? JSON.stringify(sansCleTranscription(donnee)) : texte;
+  if (propre === JSON.stringify(donnee)) propre = texte; // rien retiré : texte gardé tel quel
+  propre = propre.replace(/"cleTranscription"\s*:\s*"(?:[^"\\]|\\.)*"?\s*,?/g, '');
+  return cleActuelle.length >= 8 ? propre.replaceAll(cleActuelle, '') : propre;
 }
 
 /**

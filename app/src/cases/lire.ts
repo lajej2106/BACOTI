@@ -17,7 +17,7 @@ const REAFFICHAGE_MS = 3000;
 
 /**
  * Gros bouton micro + état visible + phrase entendue. Ne rend la main (`surTexte`) que si quelque chose a été entendu ;
- * `surEchec` : micro indisponible, rien entendu, ou case réaffichée après une réponse fausse.
+ * `surEchec` : micro indisponible, refusé, hors ligne, service refusé, ou rien entendu (jamais après une réponse entendue).
  * Renvoie le nettoyage (coupe le micro, rien n'est envoyé).
  */
 export function monterMicro(zone: HTMLElement, reglage: {
@@ -50,7 +50,6 @@ export function monterMicro(zone: HTMLElement, reglage: {
   }
   const deja = entendu?.id === reglage.id && Date.now() - entendu.quand < REAFFICHAGE_MS ? entendu.texte : '';
   repos(deja ? `J’ai entendu : « ${deja} »` : '');
-  if (deja) reglage.surEchec?.();
 
   bouton.addEventListener('click', async () => {
     if (fini) {
@@ -111,7 +110,10 @@ export function afficher(zone: HTMLElement, exercice: Lire, options: { onReponse
   const nettoyerMicro = monterMicro(micro, {
     id: exercice.id, libelle: 'Je lis', langue, continu: true, secondesMax: 20,
     aide: 'Lis à voix haute et touche « Je l’ai lu ».',
-    surTexte: (transcription) => options.onReponse({ transcription }),
+    surTexte: (transcription) => {
+      declare.hidden = true; // une lecture entendue, même fausse, se réessaie au micro
+      options.onReponse({ transcription });
+    },
     surEchec: () => { declare.hidden = false; },
   });
 
