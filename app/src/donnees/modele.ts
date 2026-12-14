@@ -42,8 +42,8 @@ export interface PartieNiveau {
   casesARevoir: Record<string, string[]>;
   /** Par identifiant de case : échecs cumulés (au 3e, Bacoti montre l'explication pas à pas). */
   echecs: Record<string, number>;
-  /** Jours de jeu au format AAAA-MM-JJ (le jour change à 4 h). */
-  echauffement: { dernierJour: string | null; serie: number; dernierRefait: string | null };
+  /** Jours de jeu au format AAAA-MM-JJ (le jour change à 4 h) ; `derniereIntensite` : où s'est finie la dernière séance. */
+  echauffement: { dernierJour: string | null; serie: number; dernierRefait: string | null; derniereIntensite?: Intensite };
 }
 
 export const REGLAGES_DEFAUT: Reglages = { son: true, voix: true, moinsAnimations: false };

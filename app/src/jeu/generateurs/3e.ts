@@ -333,8 +333,8 @@ function pbProp(h: Hasard, o: Origine): Exercice {
     const c: Champs = {
       ...reperes(o, '3E-MA-44', 'Proportionnalité'), valeurs: ['A', objets, n1, euros(p1), n2], consigne,
       enonce: `${perso} achète ${n1} ${objets} pour ${euros(p1)} €. Combien coûtent ${n2} ${objets} ?`,
-      indice: `Cherche d'abord le prix d'un seul ${objet}.`,
-      explication: `${euros(p1)} € ÷ ${n1} = ${euros(u)} € le ${objet} ; ${euros(u)} € × ${n2} = ${euros(r)} €.`, verification: `${euros(p1)} ÷ ${n1} × ${n2} = ${euros(r)}`,
+      indice: `Cherche d'abord le prix pour 1 ${objet}.`,
+      explication: `${euros(p1)} € ÷ ${n1} = ${euros(u)} € pour 1 ${objet} ; ${euros(u)} € × ${n2} = ${euros(r)} €.`, verification: `${euros(p1)} ÷ ${n1} × ${n2} = ${euros(r)}`,
     };
     return saisie3e(o, c, decimal(r, 2, 10_000), ecrituresDe(ecrituresEuros(r)));
   }
@@ -346,7 +346,7 @@ function pbProp(h: Hasard, o: Origine): Exercice {
   const c: Champs = {
     ...reperes(o, '3E-MA-44', 'Proportionnalité'), valeurs: ['B', n1, m1, n2], consigne,
     enonce: `Pour ${n1} personnes, une recette demande ${m1} g de farine. ${perso} cuisine pour ${n2} personnes. Combien de grammes de farine faut-il ?`,
-    indice: 'Cherche d\'abord la farine pour une personne.', explication: `${m1} ÷ ${n1} = ${u} g pour une personne ; ${u} × ${n2} = ${r} g.`,
+    indice: 'Cherche d\'abord la farine pour 1 personne.', explication: `${m1} ÷ ${n1} = ${u} g pour une personne ; ${u} × ${n2} = ${r} g.`,
     verification: `${m1} ÷ ${n1} × ${n2} = ${r}`,
   };
   return saisie3e(o, c, nb(r), ecrituresEntier(r));

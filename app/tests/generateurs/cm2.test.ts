@@ -162,8 +162,8 @@ describe('CM2 Normal : plages et exclusions', () => {
   it('FRACQ : fraction irréductible d\'une quantité d\'objets (N multiple de b, de 10 à 100, N ÷ b ≠ 1)', () => {
     for (const e of tirages('cm2', 'normal', 'FRACQ')) {
       const t = e.enonce!;
-      const m = /(\d+)\/(\d+) de (\d+)/.exec(t), mot = /(moitié|tiers|quart|dixième) de (\d+)/.exec(t);
-      const [a, b, N] = m ? [Number(m[1]), Number(m[2]), Number(m[3])] : [1, { moitié: 2, tiers: 3, quart: 4, dixième: 10 }[mot![1] as 'moitié'], Number(mot![2])];
+      const m = /(\d+)\/(\d+) de (\d+)/.exec(t), mot = /(moitié|tiers|quart|cinquième|dixième) de (\d+)/.exec(t);
+      const [a, b, N] = m ? [Number(m[1]), Number(m[2]), Number(m[3])] : [1, { moitié: 2, tiers: 3, quart: 4, cinquième: 5, dixième: 10 }[mot![1] as 'moitié'], Number(mot![2])];
       expect([2, 3, 4, 5, 10], msg(e)).toContain(b);
       expect(dans(a, 1, b - 1) && pgcd(a, b) === 1, msg(e)).toBe(true);
       expect(N % b === 0 && dans(N, 10, 100) && N / b !== 1, msg(e)).toBe(true);

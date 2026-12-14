@@ -1,0 +1,26 @@
+/* T11 Battle : préparation, passage de l'appareil, résultat. */
+.battle-corps { gap: 1.4rem; }
+.battle-centre { align-items: center; text-align: center; justify-content: center; }
+.battle-joueurs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; }
+.battle-joueur { display: flex; flex-direction: column; gap: .8rem; }
+.battle-joueur .titre { font-size: calc(1.8rem * var(--echelle)); }
+.battle-classe-question { margin: 0; font-weight: 700; color: var(--encre-douce); }
+.battle-classes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .5rem; }
+.battle-classes .tuile-classe { min-width: 44px; min-height: 44px; }
+.battle-handicap { font-weight: 700; font-size: calc(1.2rem * var(--echelle)); }
+.battle-handicap input { min-width: 72px; min-height: 44px; }
+.battle-passe { font-size: clamp(2rem, 5vw, 3.6rem); overflow-wrap: anywhere; }
+.battle-perso { width: clamp(160px, 24vw, 260px); }
+.battle-scores { list-style: none; margin: 0; padding: 0; display: flex; gap: 1.2rem; flex-wrap: wrap; justify-content: center; }
+.battle-scores li {
+  display: flex; flex-direction: column; align-items: center; gap: .3rem; min-width: 10rem; padding: .8rem 1.4rem;
+  border-radius: var(--rayon-petit); background: var(--surface-2); box-shadow: 0 0 0 3px var(--bord);
+  font-size: calc(1.8rem * var(--echelle));
+}
+.battle-scores .gagnant { box-shadow: 0 0 0 4px var(--accent-2), 0 0 24px rgb(45 226 230 / .45); }
+.battle-score-nom { font-weight: 700; overflow-wrap: anywhere; }
+.battle-actions { display: flex; gap: 1.2rem; flex-wrap: wrap; justify-content: center; }
+
+@media (max-width: 700px) {
+  .battle-joueurs { grid-template-columns: 1fr; }
+}

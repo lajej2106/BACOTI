@@ -534,7 +534,7 @@ function pbGroupes(h: Hasard, o: Origine): Exercice {
   const somme = repeter(p, q);
   const champs = probleme({
     ...reperes(o, 'CP-MA-19', 'problemes'), valeurs: [`G${g}`, objets, p, q],
-    indice: g === 0 ? 'Dessine les boites et compte.' : g === 1 ? `Fais des paquets de ${q} jusqu'à ${t}.` : `Donne 1 ${objets.slice(0, -1)} à chacun, puis recommence.`,
+    indice: g === 0 ? 'Dessine les boites et compte.' : g === 1 ? `Fais des paquets de ${q} jusqu'à ${t}.` : `Distribue les ${objets} un à un, chacun son tour, jusqu'à ce qu'il n'en reste plus.`,
     explication: g === 0 ? `${somme} = ${t}.` : g === 1 ? `${somme} = ${t} : ${p} paquets.` : `${somme} = ${t} : chaque ami en a ${q}.`,
     verification: g === 0 ? `${p} × ${q} = ${t}` : g === 1 ? `${t} ÷ ${q} = ${p}` : `${t} ÷ ${p} = ${q}`,
   }, phrases[g]);

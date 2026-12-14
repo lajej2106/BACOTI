@@ -9,6 +9,7 @@ import { melanger } from '../cases/glisser';
 import type { Exercice, Intensite, Niveau } from '../jeu/banque';
 import { corriger } from '../jeu/correction';
 import { prixAide, type Aide } from '../jeu/economie';
+import { personnaliser, remplacerPrenom } from '../jeu/personnaliser';
 import { apresReponse, appliquerFinParcours, resultatParcours, texteBonneReponse, tirerParcours } from '../jeu/parcours';
 import { arreter, parler } from '../voix';
 import { bouton, el, enTete, ic, pastilleCotis, styleDe, trouverBanque } from './festival';
@@ -45,6 +46,8 @@ export interface OptionsMorceau {
   enchainer?: number;
   /** Une seule réponse par case : pas de réessai ni d'explication ; juste ou faux, puis on passe. */
   unEssai?: boolean;
+  /** Prénom mis à la place de {prenom} dans les textes ; défaut : celui du profil (Battle : surnom du joueur). */
+  prenom?: string;
   /** Bouton retour de l'en-tête (absent : pas de bouton). */
   quitter?: { libelle: string; action(): void };
   /** À chaque essai : juste ou faux (temps écoulé = faux ; Souffleur = juste). */
@@ -71,6 +74,7 @@ export function jouerMorceau(zone: HTMLElement, options: OptionsMorceau): () => 
   const avecAides = options.aides ?? true;
   const enregistrer = options.enregistrer ?? true;
   const auCP = niveau === 'cp';
+  const prenom = options.prenom ?? stockage.lireProfil()?.prenom ?? '';
   const dits = phrases(niveau);
   const lirePartie = () => stockage.lirePartie(niveau);
   const ecrirePartie = (modifier: (p: ReturnType<typeof lirePartie>) => void) => {
@@ -97,7 +101,8 @@ export function jouerMorceau(zone: HTMLElement, options: OptionsMorceau): () => 
   let fini = false;
 
   // Case en cours
-  let ex: Exercice;
+  let original: Exercice; // tel que dans la banque : sert à la correction
+  let ex: Exercice; // tel que montré et lu : {prenom} remplacé
   let etat: Etat = 'attente';
   let erreur = false;
   let aidesDeLaCase = new Set<Aide>();
@@ -183,7 +188,8 @@ export function jouerMorceau(zone: HTMLElement, options: OptionsMorceau): () => 
       options.surFin({ bonnes, cases: numero, reussies: [...reussies], aRevoir: [...aRevoir] });
       return;
     }
-    ex = prochaine;
+    original = prochaine;
+    ex = personnaliser(prochaine, prenom);
     numero += 1;
     commencerCase();
   }
@@ -217,7 +223,7 @@ export function jouerMorceau(zone: HTMLElement, options: OptionsMorceau): () => 
     nettoyerCase();
     nettoyerCase = afficherCase(zoneCase, affiche, (reponse) => {
       if (etat !== 'attente') return;
-      repondre(corriger(ex, reponse as never));
+      repondre(corriger(original, reponseDeLaBanque(reponse) as never));
     });
   }
 
@@ -306,6 +312,13 @@ export function jouerMorceau(zone: HTMLElement, options: OptionsMorceau): () => 
     etapeSuivante();
   }
 
+  /** Un choix affiché (prénom remplacé) redevient le choix de la banque, pour la correction. */
+  function reponseDeLaBanque(reponse: unknown): unknown {
+    if ((ex.type !== 'qcm' && ex.type !== 'ecouter') || (original.type !== 'qcm' && original.type !== 'ecouter')) return reponse;
+    const i = ex.choix.indexOf(reponse as string);
+    return i >= 0 ? original.choix[i] : reponse;
+  }
+
   // ---------- Chrono ----------
   function demarrerChrono() {
     arreterChrono();
@@ -333,7 +346,7 @@ export function jouerMorceau(zone: HTMLElement, options: OptionsMorceau): () => 
   function aideDisponible(aide: Aide): boolean {
     if (aide === 'tri') return (ex.type === 'qcm' || ex.type === 'ecouter') && ex.choix.length > 2;
     if (aide === 'temps') return Boolean(options.chronoParQuestion ?? ex.chronoSecondes);
-    if (aide === 'souffleur') return texteBonneReponse(ex) !== '';
+    if (aide === 'souffleur') return texteBonneReponse(original) !== '';
     return true;
   }
 
@@ -365,7 +378,9 @@ export function jouerMorceau(zone: HTMLElement, options: OptionsMorceau): () => 
 
     if (aide === 'puce') dire(ex.indice, 'X11');
     if (aide === 'temps') finChrono += TEMPS_BONUS_SECONDES * 1000;
-    if (aide === 'tri' && (ex.type === 'qcm' || ex.type === 'ecouter')) monterCase({ ...ex, choix: trierChoix(ex.choix, ex.reponse) });
+    if (aide === 'tri' && (ex.type === 'qcm' || ex.type === 'ecouter') && (original.type === 'qcm' || original.type === 'ecouter')) {
+      monterCase({ ...ex, choix: trierChoix(ex.choix, ex.choix[original.choix.indexOf(original.reponse)]) });
+    }
     if (aide === 'souffleur') {
       // Avant toute erreur, la case compte comme réussie (aide = réussite) ; elle reviendra pour être faite seule.
       if (!erreur) bonnes += 1;
@@ -374,7 +389,7 @@ export function jouerMorceau(zone: HTMLElement, options: OptionsMorceau): () => 
       options.surReponse?.(true, ex);
       if (fini) return;
       terminerCase('souffle');
-      dire(`La réponse : ${texteBonneReponse(ex)}`, 'X11');
+      dire(`La réponse : ${remplacerPrenom(texteBonneReponse(original), prenom)}`, 'X11');
       return;
     }
     majAides();

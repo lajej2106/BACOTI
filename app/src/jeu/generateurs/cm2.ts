@@ -9,7 +9,12 @@ import {
 
 const PROGRAMME = 'Programme cycle 3 (BO n° 16 du 17/04/2025)';
 const PERSONNAGES = ['Bacoti', '{prenom}'];
+/** Objets des problèmes ; « places » seulement dans les achats. */
 const OBJETS = ['billets de concert', 'badges', 'posters', 'cordes de guitare', 'baguettes de batterie', 'autocollants', 'cartes', 'bonbons', 'places'];
+const SANS_PLACES = OBJETS.filter((objet) => objet !== 'places');
+const FEMININS = new Set(['cordes de guitare', 'baguettes de batterie', 'cartes', 'places']);
+/** « l'un » ou « l'une » selon le genre de l'objet. */
+const lUn = (objet: string) => (FEMININS.has(objet) ? "l'une" : "l'un");
 
 /** Attendu, source et étiquette de notion selon l'intensité (Feu : notion de 6e). */
 function reperes(o: Origine, attendu: string, sousPartie: string) {
@@ -138,7 +143,7 @@ function fracRel(h: Hasard, o: Origine): Exercice {
   return qcmCM2(h, o, c, r, [...addition, ...Object.values(TEXTE_QUARTS)]);
 }
 
-const NOMS_FRACTION: Record<number, string> = { 2: 'la moitié', 3: 'le tiers', 4: 'le quart', 10: 'le dixième' };
+const NOMS_FRACTION: Record<number, string> = { 2: 'la moitié', 3: 'le tiers', 4: 'le quart', 5: 'le cinquième', 10: 'le dixième' };
 
 function fracQ(h: Hasard, o: Origine): Exercice {
   if (o.intensite === 'bouillant') return fracQGrandeur(h, o);
@@ -148,12 +153,12 @@ function fracQ(h: Hasard, o: Origine): Exercice {
     const N = b * entre(h, 2, Math.floor(100 / b));
     return pgcd(a, b) === 1 && N >= 10 && N <= 100 ? { a, b, N } : null;
   });
-  const objets = parmi(h, OBJETS);
+  const objets = parmi(h, SANS_PLACES);
   const q = N / b;
   const r = q * a;
   const c: Champs = {
     ...reperes(o, 'CM2-MA-17', 'Fractions'), valeurs: [a, b, N, objets], consigne,
-    enonce: a === 1 && NOMS_FRACTION[b] ? `Combien font ${NOMS_FRACTION[b]} de ${N} ${objets} ?` : `Combien font les ${a}/${b} de ${N} ${objets} ?`,
+    enonce: a === 1 && NOMS_FRACTION[b] ? `Combien fait ${NOMS_FRACTION[b]} de ${N} ${objets} ?` : `Combien font les ${a}/${b} de ${N} ${objets} ?`,
     indice: `Cherche d'abord 1/${b} de ${N}.`,
     explication: a === 1 ? `${N} ÷ ${b} = ${q}.` : `${N} ÷ ${b} = ${q} ; ${q} × ${a} = ${r}.`,
     verification: `${N} ÷ ${b} × ${a} = ${r}`,
@@ -670,14 +675,14 @@ function pbAchat(h: Hasard, o: Origine): Exercice {
   const r = n * p;
   const c: Champs = {
     ...reperes(o, 'CM2-MA-36', 'Résolution de problèmes'), valeurs: [objets, n, p], consigne,
-    enonce: `${perso} achète ${n} ${objets} à ${p} € l'un. Combien d'euros faut-il payer ?`,
+    enonce: `${perso} achète ${n} ${objets} à ${p} € ${lUn(objets)}. Combien d'euros faut-il payer ?`,
     indice: `${n} fois ${p} €.`, explication: `${n} × ${p} = ${r} ; il faut payer ${r} €.`, verification: `${n} × ${p} = ${r}`,
   };
   return saisieCM2(o, c, String(r));
 }
 
 function pbPartage(h: Hasard, o: Origine): Exercice {
-  const objets = parmi(h, OBJETS);
+  const objets = parmi(h, SANS_PLACES);
   const { k, q } = tirerTel(() => {
     const k = entre(h, 2, 9);
     const q = entre(h, 3, 15);
@@ -710,7 +715,7 @@ function pbEcart1(h: Hasard, o: Origine): Exercice {
 }
 
 function pbFois(h: Hasard, o: Origine): Exercice {
-  const objets = parmi(h, OBJETS);
+  const objets = parmi(h, SANS_PLACES);
   const { a, k } = tirerTel(() => {
     const a = entre(h, 3, 12);
     const k = entre(h, 2, 9);
@@ -728,7 +733,7 @@ function pbFois(h: Hasard, o: Origine): Exercice {
 const FRACTIONS_DONNEES: Record<number, string> = { 2: 'la moitié', 3: 'le tiers', 4: 'le quart', 10: 'le dixième' };
 
 function pbPart(h: Hasard, o: Origine): Exercice {
-  const objets = parmi(h, OBJETS);
+  const objets = parmi(h, SANS_PLACES);
   const b = parmi(h, [2, 3, 4, 10]);
   const N = b * entre(h, Math.ceil(12 / b), Math.floor(100 / b));
   const r = N / b;
@@ -759,7 +764,7 @@ function pb2Rendu(h: Hasard, o: Origine): Exercice {
   const [p, t, r] = [decimal(p10, 1), decimal(total, 1), decimal(r10, 1)];
   const c: Champs = {
     ...reperes(o, 'CM2-MA-35', 'Résolution de problèmes'), valeurs: [objets, n, p, B], consigne,
-    enonce: agencer(h, `${perso} achète ${n} ${objets} à ${p} € l'un et paie avec un billet de ${B} €.`, donneeInutile(h), 'Combien d\'euros doit-on rendre ?'),
+    enonce: agencer(h, `${perso} achète ${n} ${objets} à ${p} € ${lUn(objets)} et paie avec un billet de ${B} €.`, donneeInutile(h), 'Combien d\'euros doit-on rendre ?'),
     indice: 'D\'abord le prix total, ensuite la monnaie.', explication: `${n} × ${p} = ${t} € ; ${B} − ${t} = ${r} €.`,
     verification: `${B} − ${n} × ${p} = ${r}`,
   };
@@ -816,7 +821,7 @@ function pb2Achat2(h: Hasard, o: Origine): Exercice {
   const [t1, t2] = [decimal(p1, 1), decimal(p2, 1)];
   const c: Champs = {
     ...reperes(o, 'CM2-MA-37', 'Résolution de problèmes'), valeurs: [o1, n1, t1, o2, n2, t2], consigne,
-    enonce: agencer(h, `Bacoti achète ${n1} ${o1} à ${t1} € l'un et ${n2} ${o2} à ${t2} € l'un.`, donneeInutile(h), 'Combien paie-t-il en tout ?'),
+    enonce: agencer(h, `Bacoti achète ${n1} ${o1} à ${t1} € ${lUn(o1)} et ${n2} ${o2} à ${t2} € ${lUn(o2)}.`, donneeInutile(h), 'Combien paie-t-il en tout ?'),
     indice: 'Calcule chaque achat, puis ajoute.',
     explication: `${n1} × ${t1} = ${decimal(a, 1)} ; ${n2} × ${t2} = ${decimal(b, 1)} ; ${decimal(a, 1)} + ${decimal(b, 1)} = ${decimal(r10, 1)} €.`,
     verification: `${n1} × ${t1} + ${n2} × ${t2} = ${decimal(r10, 1)}`,
@@ -856,7 +861,7 @@ function pbfRemise(h: Hasard, o: Origine): Exercice {
 }
 
 function pbfUnite(h: Hasard, o: Origine): Exercice {
-  const objets = parmi(h, OBJETS);
+  const objets = parmi(h, SANS_PLACES);
   const { a, b, u } = tirerTel(() => {
     const a = entre(h, 2, 9);
     const b = entre(h, 2, 9);
@@ -866,7 +871,7 @@ function pbfUnite(h: Hasard, o: Origine): Exercice {
   const c: Champs = {
     ...reperes(o, 'CM2-MA-38', 'Proportionnalité'), valeurs: [objets, a, b, u], consigne,
     enonce: `${a} ${objets} coûtent ${a * u} €. Combien coûtent ${b} ${objets} ?`,
-    indice: 'Cherche d\'abord le prix d\'un seul.', explication: `${a * u} ÷ ${a} = ${u} € l'un ; ${b} × ${u} = ${r} €.`, verification: `${a * u} ÷ ${a} × ${b} = ${r}`,
+    indice: 'Cherche d\'abord le prix d\'un seul.', explication: `${a * u} ÷ ${a} = ${u} € ${lUn(objets)} ; ${b} × ${u} = ${r} €.`, verification: `${a * u} ÷ ${a} × ${b} = ${r}`,
   };
   return saisieCM2(o, c, String(r));
 }

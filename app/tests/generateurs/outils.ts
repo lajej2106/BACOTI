@@ -196,7 +196,7 @@ export function valeurReponse(texte: string): Rat | null {
 }
 
 const OPERANDE = `(?:\\d+(?:${ESP}\\d{3})*(?:[,.]\\d+)?|\\?|…)`;
-const MOTS_FRAC: Record<string, number> = { moitié: 2, tiers: 3, quart: 4, dixième: 10 };
+const MOTS_FRAC: Record<string, number> = { moitié: 2, tiers: 3, quart: 4, cinquième: 5, dixième: 10 };
 
 /** Réécrit les phrases (« le double de 7 », « les 3/4 de 20 », « 25 % de 600 ») en calcul. */
 function enCalcul(brut: string): string {
@@ -204,7 +204,7 @@ function enCalcul(brut: string): string {
   let t = brut.replace(/[\u00a0\u202f\u2009]/g, ' ').replace(/\s+/g, ' ').trim();
   t = t.replace(/Réponds en [^.?]*[.?]?/gi, '').trim();
   t = t.replace(new RegExp(`(?:l[ea] )?double de (${OPERANDE})`, 'giu'), '2×($1)');
-  t = t.replace(new RegExp(`(?:l[ea] )?(moitié|tiers|quart|dixième) de (${OPERANDE})${MOTS}`, 'giu'), (_m, mot: string, o: string) => `(${o})÷${MOTS_FRAC[mot.toLowerCase()]}`);
+  t = t.replace(new RegExp(`(?:l[ea] )?(moitié|tiers|quart|cinquième|dixième) de (${OPERANDE})${MOTS}`, 'giu'), (_m, mot: string, o: string) => `(${o})÷${MOTS_FRAC[mot.toLowerCase()]}`);
   t = t.replace(new RegExp(`les (\\d+/\\d+) de (${OPERANDE})${MOTS}`, 'giu'), '($1)×($2)');
   t = t.replace(new RegExp(`(\\d+(?:[,.]\\d+)?) ?% de (${OPERANDE})${MOTS}`, 'giu'), '(($1)÷100)×($2)');
   return t;
@@ -218,7 +218,7 @@ export function calculerEnonce(brut: string): Rat | null {
     let sub: Rat | null = null;
     if (pour) { sub = nombreDeTexte(pour[1].replace('−', '').replace('-', '')); if (/[−-]/.test(pour[1])) sub = rneg(sub); t = t.slice(0, pour.index); }
     if (t.includes(':')) t = t.slice(t.lastIndexOf(':') + 1);
-    t = t.replace(/(?<![\p{L}])(Calcule|Résous|Quel|Quelle|est|Combien|font|vaut|Écris|Complète|donne|sous forme décimale|sous forme de fraction irréductible|le|la|les|de|du)(?![\p{L}])/giu, ' ');
+    t = t.replace(/(?<![\p{L}])(Calcule|Résous|Quel|Quelle|est|Combien|font|fait|vaut|Écris|Complète|donne|sous forme décimale|sous forme de fraction irréductible|le|la|les|de|du)(?![\p{L}])/giu, ' ');
     t = t.replace(/\s(?:kg|g|m|L|€)\s*(?=\??\s*\.?$)/, ' ').replace(/\s+/g, ' ').trim().replace(/\.$/, '').trim();
     if (!t.includes('=')) t = t.replace(/\?\s*$/, '').trim();
     if (/\p{L}/u.test(t.replace(/x/g, ""))) return null;

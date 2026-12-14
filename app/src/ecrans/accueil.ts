@@ -5,6 +5,7 @@ import { libelleClasse, matiere as infosMatiere, phrases, type Ecran } from '../
 import { lireBanques } from '../contenu';
 import type { Banque, Niveau } from '../jeu/banque';
 import { icone } from '../icones';
+import { jourDeJeu } from '../jeu/echauffement';
 import { parler } from '../voix';
 
 // Ordre des festivals par cycle (08-ecrans.md) ; une matière absente de la liste passe à la fin.
@@ -88,6 +89,7 @@ export const ecran: Ecran = (zone, contexte) => {
         ${lien('loge', 'i-loge', 'La Loge')}
         ${lien('battle', 'i-cible', 'Battle')}
         ${lien('reglages', 'i-reglages', 'Réglages')}
+        ${partie.echauffement.dernierJour === jourDeJeu(new Date()) ? '<button type="button" class="btn btn-discret" data-vers="echauffement">Refaire l’échauffement</button>' : ''}
       </div>
     </div>
   </section>`;
@@ -102,7 +104,7 @@ export const ecran: Ecran = (zone, contexte) => {
     const cible = (ev.target as HTMLElement).closest<HTMLElement>('[data-matiere], [data-vers], [data-lire]');
     if (!cible) return;
     if (cible.dataset.matiere) contexte.naviguer('festival', { matiere: cible.dataset.matiere });
-    else if (cible.dataset.vers) contexte.naviguer(cible.dataset.vers as 'loge' | 'battle' | 'reglages');
+    else if (cible.dataset.vers) contexte.naviguer(cible.dataset.vers as 'loge' | 'battle' | 'reglages' | 'echauffement');
     else void parler(phrase, 'fr', { obligatoire: true });
   };
   zone.addEventListener('click', surClic);
