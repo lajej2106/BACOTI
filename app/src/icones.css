@@ -1,0 +1,28 @@
+/* Icônes : traits et couleurs des symboles du sprite (icones.ts), repris de maquette/css/commun.css § 4. */
+.icones-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+.ic { width: 1.4em; height: 1.4em; flex: none; overflow: visible; }
+.ic-trait { fill: none; stroke: currentColor; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.ic-trait.fin { stroke-width: 2.5; }
+.ic-trait.epais { stroke-width: 6; }
+.ic-plein { fill: currentColor; }
+.ic-creux { fill: var(--surface, #fff); }
+.ic-creux-trait { fill: none; stroke: var(--surface, #fff); stroke-width: 3; stroke-linecap: round; }
+.ic-dents { fill: none; stroke: currentColor; stroke-width: 8; stroke-dasharray: 6 5.8; }
+.ic-texte { fill: currentColor; font: 900 22px var(--police-titre, sans-serif); }
+.ic-texte.petit { font-size: 13px; }
+.ic-coti { fill: #ffc83d; stroke: #2a1a33; stroke-width: 3; }
+.ic-coti-grave, .ic-coti-puce { fill: none; stroke: #b07800; stroke-width: 2.5; stroke-linecap: round; }
+.ic-reflet { fill: none; stroke: #fff; stroke-width: 2.5; stroke-linecap: round; opacity: .8; }
+.ic-vinyle { fill: #1d1620; stroke: #2a1a33; stroke-width: 2; }
+.ic-sillon { fill: none; stroke: #4a3d52; stroke-width: 1.5; }
+.ic-etiquette { fill: var(--disque, var(--accent-2, #ff4fa3)); }
+.ic-trou { fill: #1d1620; }
+.ic-reflet-disque { fill: none; stroke: #fff; stroke-width: 2; opacity: .35; stroke-linecap: round; }
+.ic-flamme { fill: #ff8c1a; stroke: #2a1a33; stroke-width: 3; stroke-linejoin: round; }
+.ic-flamme-coeur { fill: #ffd166; }
+
+/* Disques de réussite (bilan) */
+.bronze { --disque: #d98b4a; }
+.argent { --disque: #d6dbe6; }
+.or { --disque: #ffc83d; }

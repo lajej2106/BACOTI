@@ -1,0 +1,62 @@
+/* E4 Festival, et ce que partagent les écrans du concert (E4 à E7) : en-tête, corps. Bulle, pastille, btn-rond : app.css. */
+
+/* ---------- Commun au concert ---------- */
+.concert-tete {
+  display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;
+  padding: .8rem clamp(1rem, 3vw, 2rem);
+}
+.concert-tete .titre { font-size: calc(2rem * var(--echelle)); margin-right: auto; }
+.concert-corps {
+  width: min(1200px, 100% - clamp(2rem, 6vw, 5rem)); margin-inline: auto; padding-block: 1rem 2.5rem;
+  display: flex; flex-direction: column; gap: 1.5rem;
+}
+.bulle:empty { visibility: hidden; }
+
+/* ---------- Pastilles d'ambiance (validée ou non) ---------- */
+.pip {
+  width: 36px; height: 36px; display: inline-grid; place-items: center; border-radius: 50%;
+  background: var(--surface); box-shadow: 0 0 0 3px var(--bord);
+}
+.pip::before { content: ""; width: 18px; height: 18px; background: currentColor; opacity: .3; }
+.pip-normal { color: var(--normal); }
+.pip-normal::before { border-radius: 50%; }
+.pip-bouillant { color: var(--bouillant); }
+.pip-bouillant::before { clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+.pip-feu { color: var(--feu); }
+.pip-feu::before { clip-path: polygon(50% 0, 85% 45%, 80% 85%, 50% 100%, 20% 85%, 15% 45%); }
+.pip-ok { box-shadow: 0 0 0 3px currentColor; }
+.pip-ok::before { opacity: 1; }
+
+/* ---------- E4 ---------- */
+.scenes {
+  list-style: none; margin: 0; padding: 1.5rem; display: flex; flex-wrap: wrap; justify-content: space-around;
+  gap: 2rem; border-radius: var(--rayon); background: color-mix(in srgb, var(--surface) 35%, transparent);
+  box-shadow: inset 0 0 0 3px color-mix(in srgb, var(--bord) 60%, transparent);
+}
+.scene:nth-child(even) { margin-top: 3rem; }
+.scene-noeud {
+  display: flex; flex-direction: column; align-items: center; gap: .5rem; padding: .5rem; border: 0;
+  background: none; color: var(--encre);
+}
+.scene-disque {
+  width: calc(130px * var(--echelle)); height: calc(130px * var(--echelle)); padding: 9px; border-radius: 50%;
+  background: var(--surface); box-shadow: 0 0 0 5px var(--accent), 0 0 24px rgb(255 61 187 / .55); transition: transform .15s ease;
+}
+.scene-noeud:hover .scene-disque, .scene-noeud:focus-visible .scene-disque { transform: scale(1.05); }
+.scene-num, .scene-nom {
+  font-family: var(--police-titre); font-weight: var(--titre-graisse); font-stretch: var(--titre-largeur);
+}
+.scene-num {
+  font-size: calc(1.4rem * var(--echelle)); padding: .1em .6em; border-radius: var(--rayon-petit);
+  background: var(--surface); box-shadow: 0 0 0 3px var(--bord);
+}
+.scene-nom { font-size: calc(1.1rem * var(--echelle)); color: var(--encre-douce); max-width: 14em; text-align: center; }
+.scene-pips { display: flex; gap: .4rem; }
+.scenes-vide { color: var(--encre-douce); }
+.scenes-legende {
+  display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; list-style: none; padding: 0; margin: 0;
+  color: var(--encre-douce); font-weight: 600;
+}
+.scenes-legende li { display: flex; align-items: center; gap: .5rem; }
+.scenes-legende .pip { width: 26px; height: 26px; }
+.scenes-legende .pip::before { width: 14px; height: 14px; }

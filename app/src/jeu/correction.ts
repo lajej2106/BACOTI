@@ -1,3 +1,4 @@
+import { corrigerGeometrie } from '../cases/geometrie/correction';
 import type { Exercice, ReponsesParType } from './banque';
 
 /** Écart de calcul flottant toléré sur la droite graduée (0,1 + 0,2 ≠ 0,3 en JavaScript). */
@@ -35,6 +36,8 @@ export function corriger<E extends Exercice>(exercice: E, reponse: ReponsesParTy
       for (const touche of reponse as ReponsesParType['corriger']) corrections.set(touche.faux, touche.correction);
       return ex.fautes.every((faute) => corrections.get(faute.faux) === faute.correct);
     }
+    case 'geometrie':
+      return corrigerGeometrie(ex, reponse as ReponsesParType['geometrie']);
   }
 }
 

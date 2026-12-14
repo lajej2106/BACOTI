@@ -1,29 +1,36 @@
 import './clavier.css';
 
-export type TypeClavier = 'chiffres' | 'lettres';
+export type TypeClavier = 'chiffres' | 'calcul' | 'lettres';
 
+const CHIFFRES = [['7', '8', '9'], ['4', '5', '6'], ['1', '2', '3'], ['0', ',', '-']];
 const TOUCHES: Record<TypeClavier, string[][]> = {
-  chiffres: [['7', '8', '9'], ['4', '5', '6'], ['1', '2', '3'], ['0', ',', '-']],
+  chiffres: CHIFFRES,
+  calcul: [['7', '8', '9', '/'], ['4', '5', '6', 'x'], ['1', '2', '3', '='], ['0', ',', '-']],
   lettres: [
     [...'azertyuiop'],
     [...'qsdfghjklm'],
     [...'wxcvbn'],
-    [...'éèêàâùûîïôçœ'],
-    ["'", '-'],
+    [...'àâçéèêëîïôùûüÿœæ'],
+    ["'", '-', ' '],
   ],
 };
 
-const CARACTERES_PHYSIQUES: Record<TypeClavier, RegExp> = {
-  chiffres: /^[0-9,-]$/,
-  lettres: /^[a-zéèêëàâùûîïôçœ'-]$/,
-};
+/** Caractères acceptés au clavier physique : exactement ceux de l'écran (majuscules comprises pour les lettres). */
+function caracteresAcceptes(type: TypeClavier): Set<string> {
+  const tous = TOUCHES[type].flat();
+  if (type === 'lettres') tous.push(...tous.map((c) => c.toUpperCase()));
+  return new Set(tous);
+}
 
 /**
  * Champ de réponse + clavier du jeu (pas celui du système, qui recouvrirait l'écran).
  * Le clavier physique est accepté aussi.
  */
 export function monterClavier(zone: HTMLElement, type: TypeClavier, onValider: (valeur: string) => void): () => void {
+  const acceptes = caracteresAcceptes(type);
   let valeur = '';
+  let majuscule = false;
+  const lettres: { touche: HTMLButtonElement; c: string }[] = [];
 
   const champ = document.createElement('output');
   champ.className = 'champ-reponse';
@@ -38,20 +45,30 @@ export function monterClavier(zone: HTMLElement, type: TypeClavier, onValider: (
     champ.textContent = valeur;
     champ.classList.toggle('vide', valeur === '');
     valider.disabled = valeur === '';
+    if (type === 'lettres') {
+      majTouche.setAttribute('aria-pressed', String(majuscule));
+      for (const { touche: t, c } of lettres) t.textContent = majuscule ? c.toUpperCase() : c;
+    }
   };
-  const ajouter = (c: string) => { valeur += c; maj(); };
+  const ajouter = (c: string) => { valeur += c; majuscule = false; maj(); };
   const effacer = () => { valeur = valeur.slice(0, -1); maj(); };
   const envoyer = () => { if (valeur !== '') onValider(valeur); };
 
   for (const rangee of TOUCHES[type]) {
     const ligne = document.createElement('div');
     ligne.className = 'clavier-rangee';
-    for (const c of rangee) ligne.append(touche(c, 'touche', () => ajouter(c)));
+    for (const c of rangee) {
+      const t = touche(c === ' ' ? 'espace' : c, c === ' ' ? 'touche touche-espace' : 'touche', () => ajouter(majuscule ? c.toUpperCase() : c));
+      if (c !== ' ' && c !== "'" && c !== '-') lettres.push({ touche: t, c });
+      ligne.append(t);
+    }
     grille.append(ligne);
   }
+  const majTouche = touche('Maj', 'touche touche-maj', () => { majuscule = !majuscule; maj(); }, 'Majuscule pour la lettre suivante');
   const actions = document.createElement('div');
   actions.className = 'clavier-rangee';
   const valider = touche('Valider', 'touche touche-valider', envoyer);
+  if (type === 'lettres') actions.append(majTouche);
   actions.append(touche('Effacer', 'touche touche-effacer', effacer, 'Effacer la dernière lettre'), valider);
   grille.append(actions);
 
@@ -63,8 +80,8 @@ export function monterClavier(zone: HTMLElement, type: TypeClavier, onValider: (
     if (e.key === 'Backspace') { e.preventDefault(); effacer(); }
     else if (e.key === 'Enter') { e.preventDefault(); envoyer(); }
     else {
-      const c = (type === 'chiffres' && e.key === '.' ? ',' : e.key).toLowerCase();
-      if (CARACTERES_PHYSIQUES[type].test(c)) { e.preventDefault(); ajouter(c); }
+      const c = type !== 'lettres' && e.key === '.' ? ',' : e.key;
+      if (acceptes.has(c)) { e.preventDefault(); ajouter(c); }
     }
   };
   document.addEventListener('keydown', surTouche);

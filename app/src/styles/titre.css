@@ -1,8 +1,0 @@
-/* Écran titre provisoire */
-.titre-ecran {
-  min-height: 100vh; display: grid; place-content: center; justify-items: center; gap: 2.5rem;
-  padding: 2rem; text-align: center;
-}
-.titre-ecran .logo { font-size: clamp(3.5rem, 16vw, 8rem); }
-.titre-ecran .bientot { margin: 0; color: var(--encre-douce); }
-.lien-diagnostic { position: fixed; right: .5rem; bottom: .5rem; }

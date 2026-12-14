@@ -1,0 +1,75 @@
+/* Cadre commun des écrans : âge de l'enfant, mise en page, bulle de Bacoti, pastilles, interrupteurs.
+   Repris de maquette/css/commun.css et ecrans.css. L'âge est posé par app.ts (`data-age` sur <html>). */
+
+/* ---------- Âge de l'enfant (08 : cibles, texte, style) ---------- */
+:root[data-age="petit"] { --echelle: 1.22; --cible: 96px; --fond: #24166a; --surface: #33228a; --surface-2: #4430a8; --rayon: 30px; --rayon-petit: 22px; }
+:root[data-age="moyen"] { --echelle: 1.06; --cible: 72px; }
+:root[data-age="grand"] { --echelle: .94; --cible: 52px; --fond: #0d0824; --surface: #1a1140; --rayon: 10px; --rayon-petit: 6px; }
+:root[data-age="petit"] .pas-petit { display: none !important; }
+:root:not([data-age="petit"]) .que-petit { display: none !important; }
+
+/* ---------- Mise en page ---------- */
+.ecran { min-height: 100vh; display: flex; flex-direction: column; position: relative; }
+.corps { width: min(1200px, 100% - clamp(2rem, 6vw, 5rem)); margin-inline: auto; padding-block: 1rem 4.5rem; flex: 1; display: flex; flex-direction: column; gap: 1.5rem; }
+.tete-ecran { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.tete-ecran .titre { font-size: calc(2.4rem * var(--echelle)); }
+.chiffre { font-family: var(--police-titre); font-weight: var(--titre-graisse); font-variant-numeric: tabular-nums; font-stretch: var(--titre-largeur); }
+h1:focus { outline: none; }
+.btn-rond { width: var(--cible); padding: 0; border-radius: 50%; }
+.btn .ic { width: 1.2em; height: 1.2em; }
+.btn-sec .ic { color: var(--accent-2); }
+.btn:disabled { background: var(--surface-2); color: var(--encre-douce); box-shadow: 0 0 0 2px var(--bord); cursor: not-allowed; transform: none; }
+
+.ecran-bientot { align-items: center; justify-content: center; padding: 2rem 1rem; }
+.ecran-bientot .panneau { display: flex; flex-direction: column; align-items: flex-start; gap: 1.2rem; }
+.ecran-bientot p { margin: 0; font-size: calc(1.2rem * var(--echelle)); }
+
+/* ---------- Bulle de Bacoti ---------- */
+.bulle {
+  position: relative; display: inline-block; max-width: 30ch; padding: .7em 1.1em; margin: 0;
+  background: var(--surface); color: var(--encre); border-radius: var(--rayon);
+  font-weight: 700; font-size: calc(1.15rem * var(--echelle)); line-height: 1.3;
+  box-shadow: 0 0 0 2px var(--accent-2), 0 0 18px rgb(45 226 230 / .35);
+}
+.bulle::before {
+  content: ""; position: absolute; left: -12px; top: 50%; width: 20px; height: 20px; margin-top: -10px;
+  background: var(--surface); transform: rotate(45deg); box-shadow: -2px 2px 0 0 var(--accent-2);
+}
+.parle { display: flex; align-items: center; gap: 1.4rem; }
+
+/* ---------- HUD : prénom, Cotis, série ---------- */
+.hud { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: .75rem clamp(1rem, 3vw, 2rem); }
+.hud-joueur { display: flex; align-items: center; gap: .8rem; }
+.hud-avatar { width: calc(56px * var(--echelle)); height: calc(56px * var(--echelle)); border-radius: 50%; background: var(--surface-2); box-shadow: 0 0 0 3px var(--bord); overflow: hidden; }
+.hud-nom { font-family: var(--police-titre); font-weight: var(--titre-graisse); font-stretch: var(--titre-largeur); font-size: calc(1.4rem * var(--echelle)); line-height: 1; }
+.hud-classe { font-size: .85em; color: var(--encre-douce); }
+.hud-droite { display: flex; align-items: center; gap: .7rem; flex-wrap: wrap; }
+.pastille {
+  display: inline-flex; align-items: center; gap: .4em; padding: .3em .9em .3em .4em; min-height: 44px;
+  border-radius: 999px; background: rgb(0 0 0 / .3); box-shadow: 0 0 0 2px var(--bord); font-size: calc(1.2rem * var(--echelle));
+}
+.pastille .ic { width: 1.6em; height: 1.6em; }
+
+/* ---------- Champ de saisie et interrupteur ---------- */
+.saisie {
+  width: 100%; max-width: 520px; min-height: calc(var(--cible) * .9); padding: 0 .8em; font-size: calc(1.6rem * var(--echelle));
+  font-weight: 700; border: 0; border-radius: var(--rayon-petit); background: var(--surface-2); color: var(--encre);
+  box-shadow: inset 0 0 0 3px var(--bord);
+}
+.inter { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: var(--cible); }
+.inter input { appearance: none; width: 72px; height: 40px; border-radius: 999px; background: var(--oups); position: relative; margin: 0; flex: none; box-shadow: 0 0 0 3px var(--bord); cursor: pointer; }
+.inter input::after { content: ""; position: absolute; top: 5px; left: 5px; width: 30px; height: 30px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 2px var(--bord); transition: transform .15s ease; }
+.inter input:checked { background: var(--juste); }
+.inter input:checked::after { transform: translateX(32px); }
+/* Le sens ne tient pas à la couleur seule : la position du rond et un coche dans le curseur. */
+.inter input:checked::before { content: "✓"; position: absolute; left: 12px; top: 6px; font-weight: 900; color: #06281a; line-height: 1.2; }
+
+/* ---------- Tuile de classe (premier lancement, réglages) ---------- */
+.tuile-classe {
+  min-height: calc(var(--cible) * 1.15); border: 0; border-radius: var(--rayon-petit);
+  font-family: var(--police-titre); font-weight: var(--titre-graisse); font-stretch: var(--titre-largeur);
+  font-size: calc(2rem * var(--echelle)); background: var(--surface-2); color: var(--encre);
+  box-shadow: 0 0 0 2px var(--bord); transition: transform .1s;
+}
+.tuile-classe:hover { transform: translateY(-3px); box-shadow: 0 0 0 2px var(--accent-2), 0 0 18px rgb(45 226 230 / .4); }
+.tuile-classe[aria-pressed="true"] { background: var(--accent); color: var(--accent-encre); }

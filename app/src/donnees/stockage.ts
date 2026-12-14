@@ -159,7 +159,8 @@ export function exporter(storage: StockageWeb, maintenant: Date = new Date()): s
 
 /**
  * Contrôle tout le fichier avant d'écrire quoi que ce soit ; en cas de refus, rien n'est effacé.
- * Accepté : profil et parties remplacés entièrement (les données mises de côté sur l'appareil restent).
+ * Accepté : profil et parties remplacés entièrement (les données mises de côté sur l'appareil restent ;
+ * une copie abîmée du fichier qui porte le nom d'une copie de l'appareil est renommée `<clé>.2`, `.3`…).
  */
 export function importer(storage: StockageWeb, texte: string): ResultatImport {
   const refus = (raison: string): ResultatImport => ({ ok: false, raison });
@@ -187,14 +188,32 @@ export function importer(storage: StockageWeb, texte: string): ResultatImport {
   }
   if (!aEcrire.some(([cle]) => cle === CLE_PROFIL)) return refus('Ce fichier ne contient pas de profil.');
 
-  const aRemplacer = clesBacoti(storage).filter((cle) => !cle.startsWith(PREFIXE_ABIME));
+  // Une copie abîmée déjà sur l'appareil n'est jamais écrasée : celle du fichier prend un autre nom.
+  const libre = (cle: string) => {
+    let nom = cle;
+    for (let n = 2; storage.getItem(nom) !== null; n++) nom = `${cle}.${n}`;
+    return nom;
+  };
+  const ecritures = aEcrire.flatMap(([cle, valeur]): [string, string][] => {
+    if (!cle.startsWith(PREFIXE_ABIME)) return [[cle, valeur]];
+    return storage.getItem(cle) === valeur ? [] : [[libre(cle), valeur]];
+  });
+
+  // Profil en premier : c'est lui qu'on remet d'abord si la restauration manque de place.
+  const aRemplacer = clesBacoti(storage)
+    .filter((cle) => !cle.startsWith(PREFIXE_ABIME))
+    .sort((a, b) => Number(b === CLE_PROFIL) - Number(a === CLE_PROFIL));
   const avant = aRemplacer.map((cle): [string, string | null] => [cle, storage.getItem(cle)]);
+  const ecrites: string[] = [];
   try {
     for (const cle of aRemplacer) storage.removeItem(cle);
-    for (const [cle, valeur] of aEcrire) storage.setItem(cle, valeur);
+    for (const [cle, valeur] of ecritures) {
+      ecrites.push(cle);
+      storage.setItem(cle, valeur);
+    }
   } catch {
-    // Plus de place : on remet l'appareil comme avant.
-    for (const [cle] of aEcrire) if (!cle.startsWith(PREFIXE_ABIME)) storage.removeItem(cle);
+    // Plus de place : on retire tout ce que l'import a écrit, puis on remet l'appareil comme avant.
+    for (const cle of ecrites) storage.removeItem(cle);
     for (const [cle, valeur] of avant) if (valeur !== null) storage.setItem(cle, valeur);
     return refus('Il n’y a pas assez de place sur l’appareil pour importer ce fichier.');
   }

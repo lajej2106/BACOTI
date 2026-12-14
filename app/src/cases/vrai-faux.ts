@@ -4,7 +4,12 @@ import type { VraiFaux } from '../jeu/banque';
 const DISTANCE_BALAYAGE = 60;
 
 export function afficher(zone: HTMLElement, _exercice: VraiFaux, options: { onReponse(reponse: boolean): void }): () => void {
-  const { onReponse } = options;
+  let repondu = false;
+  const repondre = (reponse: boolean) => {
+    if (repondu) return;
+    repondu = true;
+    options.onReponse(reponse);
+  };
   const conteneur = document.createElement('div');
   conteneur.className = 'vf';
 
@@ -14,8 +19,8 @@ export function afficher(zone: HTMLElement, _exercice: VraiFaux, options: { onRe
 
   const boutons = document.createElement('div');
   boutons.className = 'vf-boutons';
-  const faux = bouton('Faux', 'vf-faux', 'croix', () => onReponse(false));
-  const vrai = bouton('Vrai', 'vf-vrai', 'coche', () => onReponse(true));
+  const faux = bouton('Faux', 'vf-faux', 'croix', () => repondre(false));
+  const vrai = bouton('Vrai', 'vf-vrai', 'coche', () => repondre(true));
   boutons.append(faux, vrai);
 
   conteneur.append(aide, boutons);
@@ -29,14 +34,14 @@ export function afficher(zone: HTMLElement, _exercice: VraiFaux, options: { onRe
     if (departX === null) return;
     const dx = e.clientX - departX;
     departX = null;
-    if (dx >= DISTANCE_BALAYAGE) onReponse(true);
-    else if (dx <= -DISTANCE_BALAYAGE) onReponse(false);
+    if (dx >= DISTANCE_BALAYAGE) repondre(true);
+    else if (dx <= -DISTANCE_BALAYAGE) repondre(false);
   });
 
   const surTouche = (e: KeyboardEvent) => {
     if (e.ctrlKey || e.metaKey || e.altKey) return;
-    if (e.key === 'ArrowRight') { e.preventDefault(); onReponse(true); }
-    else if (e.key === 'ArrowLeft') { e.preventDefault(); onReponse(false); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); repondre(true); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); repondre(false); }
   };
   document.addEventListener('keydown', surTouche);
 

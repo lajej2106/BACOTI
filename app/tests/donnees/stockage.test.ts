@@ -124,6 +124,117 @@ describe('export / import', () => {
   })
 })
 
+describe('quota dépassé pendant un import', () => {
+  function stockageQuota(initial: Record<string, string>, limite: number) {
+    const m = new Map(Object.entries(initial))
+    const taille = () => [...m].reduce((n, [k, v]) => n + k.length + v.length, 0)
+    return {
+      m,
+      get length() {
+        return m.size
+      },
+      key: (i: number) => [...m.keys()][i] ?? null,
+      getItem: (k: string) => (m.has(k) ? m.get(k)! : null),
+      removeItem: (k: string) => void m.delete(k),
+      clear: () => m.clear(),
+      setItem: (k: string, v: string) => {
+        const apres = taille() - (m.has(k) ? k.length + m.get(k)!.length : 0) + k.length + String(v).length
+        if (apres > limite) throw new DOMException('quota', 'QuotaExceededError')
+        m.set(k, String(v))
+      },
+    }
+  }
+
+  /** Export d'un appareil complet, avec les copies abîmées placées AVANT le profil et les parties. */
+  function fichierCopiesAvant(copies: Record<string, string>) {
+    const f = JSON.parse(exporter(stockageRempli()))
+    f.donnees = { ...copies, ...f.donnees }
+    return JSON.stringify(f)
+  }
+
+  it('copies abîmées du fichier écrites avant les parties, quota en cours de route : état d’avant', () => {
+    const copies = Object.fromEntries([0, 1, 2].map((i) => [`bacoti.abime.fichier${i}`, 'y'.repeat(50)]))
+    const texte = fichierCopiesAvant(copies)
+    const depart = fauxStorage()
+    const st = creerStockage(depart)
+    st.ecrireProfil({ ...profil, prenom: 'Léa', classe: 'cp' } as never)
+    st.ecrirePartie('cp', partieCP as never)
+    st.ecrirePartie('ce1', { ...partieCP, cotis: 7 } as never)
+    // quota : 5 octets de moins que l'état final d'un import réussi, donc la dernière clé écrite déborde,
+    // après les copies abîmées
+    const essai = fauxStorage(depart.contenu())
+    expect(importer(essai, texte)).toEqual({ ok: true })
+    const tailleFinale = Object.entries(essai.contenu()).reduce((n, [k, v]) => n + k.length + v.length, 0)
+    const cible = stockageQuota(depart.contenu(), tailleFinale - 5)
+    const avant = Object.fromEntries(cible.m)
+
+    let resultat: { ok: boolean } | undefined
+    try {
+      resultat = importer(cible, texte)
+    } catch {
+      resultat = undefined
+    }
+    if (resultat) expect(resultat.ok).toBe(false)
+    expect(Object.fromEntries(cible.m)).toEqual(avant)
+  })
+
+  it('une copie abîmée de l’appareil n’est jamais écrasée par celle du fichier', () => {
+    const cle = 'bacoti.abime.2026-12-14T10:00:00.000Z.bacoti.profil'
+    const depart = stockageRempli()
+    depart.setItem(cle, 'texte A')
+    const texte = fichierCopiesAvant({ [cle]: 'texte B' })
+    expect(importer(depart, texte)).toEqual({ ok: true })
+    expect(Object.values(depart.contenu()).some((v) => v.includes('texte A'))).toBe(true)
+  })
+
+  it('import qui déborde : rien n’est perdu, le stockage est celui d’avant', () => {
+    // Fichier volumineux : profil, parties et copies abîmées
+    const gros = fauxStorage()
+    const g = creerStockage(gros)
+    g.ecrireProfil(profil as never)
+    g.ecrirePartie('cm2', partieCM2 as never)
+    g.ecrirePartie('cp', partieCP as never)
+    for (let i = 0; i < 5; i++) gros.setItem(`bacoti.abime.${i}`, 'x'.repeat(400))
+    const texte = exporter(gros)
+
+    // Stockage cible : petit profil + 2 parties, quota juste au-dessus de son contenu
+    const depart = stockageRempli()
+    creerStockage(depart).ecrirePartie('cp', partieCP as never)
+    const m = new Map(Object.entries(depart.contenu()))
+    const taille = () => [...m].reduce((n, [k, v]) => n + k.length + v.length, 0)
+    const limite = taille() + 300
+    let debordements = 0
+    const cible = {
+      get length() {
+        return m.size
+      },
+      key: (i: number) => [...m.keys()][i] ?? null,
+      getItem: (k: string) => (m.has(k) ? m.get(k)! : null),
+      removeItem: (k: string) => void m.delete(k),
+      clear: () => m.clear(),
+      setItem: (k: string, v: string) => {
+        const apres = taille() - (m.has(k) ? k.length + m.get(k)!.length : 0) + k.length + String(v).length
+        if (apres > limite) {
+          debordements++
+          throw new DOMException('quota', 'QuotaExceededError')
+        }
+        m.set(k, String(v))
+      },
+    }
+    const avant = Object.fromEntries(m)
+
+    let resultat: { ok: boolean } | undefined
+    try {
+      resultat = importer(cible, texte)
+    } catch {
+      resultat = undefined // lever est admis, à condition de ne rien perdre
+    }
+    expect(debordements).toBeGreaterThan(0)
+    if (resultat) expect(resultat.ok).toBe(false)
+    expect(Object.fromEntries(m)).toEqual(avant)
+  })
+})
+
 describe('donnée illisible', () => {
   it('JSON cassé sous bacoti.profil : pas de plantage, texte d’origine conservé', () => {
     const casse = '{"prenom":"Zoé","classe":'

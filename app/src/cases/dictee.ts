@@ -15,7 +15,7 @@ export function afficher(zone: HTMLElement, exercice: Dictee, options: { onRepon
   zone.replaceChildren(ecouter, etat, saisie);
 
   ecouter.addEventListener('click', async () => {
-    await parler(exercice.motDicte, 'fr');
+    await parler(exercice.motDicte, 'fr', { obligatoire: true });
     etat.textContent = voixDisponible('fr') ? '' : "Pas de voix sur cet appareil : demande à un adulte de te lire le mot.";
   });
   const nettoyerClavier = monterClavier(saisie, 'lettres', options.onReponse);

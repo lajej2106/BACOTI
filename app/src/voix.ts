@@ -3,14 +3,12 @@
 export type Langue = 'fr' | 'en';
 
 const LANGUE_VOIX: Record<Langue, string> = { fr: 'fr-FR', en: 'en-GB' };
-const ATTENTE_VOIX_MS = 1500;
 
 let voixActive = true;
 
-/** Réglage « voix coupée » : `activerVoix(false)` rend `parler` muet. */
+/** Réglage « voix de Bacoti » : coupe seulement les consignes lues, pas la lecture demandée par une case (`obligatoire`). */
 export function activerVoix(on: boolean): void {
   voixActive = on;
-  if (!on) arreter();
 }
 
 export function arreter(): void {
@@ -29,33 +27,26 @@ export function voixDisponible(langue: Langue): boolean {
   return 'speechSynthesis' in window && choisirVoix(langue) !== undefined;
 }
 
-function attendreVoix(): Promise<void> {
+/**
+ * Lit le texte à voix haute ; se termine à la fin de la lecture (ou après un délai de garde).
+ * Sans voix, sans API, ou voix coupée (hors `obligatoire`) : rend la main tout de suite.
+ * La lecture démarre dans le même geste que l'appel (iPad) : aucune attente avant `speak`.
+ */
+export function parler(texte: string, langue: Langue, options: { obligatoire?: boolean } = {}): Promise<void> {
+  if ((!voixActive && !options.obligatoire) || !('speechSynthesis' in window)) return Promise.resolve();
   const synthese = window.speechSynthesis;
-  if (synthese.getVoices().length > 0) return Promise.resolve();
-  return new Promise((resolve) => {
-    const fin = () => {
-      clearTimeout(minuteur);
-      synthese.removeEventListener('voiceschanged', fin);
-      resolve();
-    };
-    const minuteur = setTimeout(fin, ATTENTE_VOIX_MS);
-    synthese.addEventListener('voiceschanged', fin);
-  });
-}
-
-/** Lit le texte à voix haute ; se termine à la fin de la lecture. Sans voix ou voix coupée : rend la main tout de suite. */
-export async function parler(texte: string, langue: Langue): Promise<void> {
-  if (!voixActive || !('speechSynthesis' in window)) return;
-  await attendreVoix();
+  const listeVide = synthese.getVoices().length === 0;
   const voix = choisirVoix(langue);
-  if (!voix) return;
-  window.speechSynthesis.cancel();
-  await new Promise<void>((resolve) => {
+  if (!listeVide && !voix) return Promise.resolve();
+  return new Promise<void>((resolve) => {
     const lecture = new SpeechSynthesisUtterance(texte);
-    lecture.voice = voix;
+    if (voix) lecture.voice = voix;
     lecture.lang = LANGUE_VOIX[langue];
-    lecture.onend = () => resolve();
-    lecture.onerror = () => resolve();
-    window.speechSynthesis.speak(lecture);
+    const fin = () => { clearTimeout(garde); resolve(); };
+    const garde = setTimeout(fin, 3000 + texte.length * 120);
+    lecture.onend = fin;
+    lecture.onerror = fin;
+    synthese.cancel();
+    synthese.speak(lecture);
   });
 }

@@ -1,0 +1,16 @@
+{
+  "plateau": { "id": "cm2-maths-exemple", "titre": "Exemple geometrie", "niveau": "cm2", "matiere": "maths", "attendus": ["EX-01"] },
+  "exercices": [
+    {
+      "id": "CM2-MA-EX-N-12", "intensite": "normal", "type": "geometrie", "attendu": "Exemple", "source": "Programme officiel, cycle 3",
+      "consigne": "Trace la perpendiculaire à (AB) passant par C.", "consigneOrale": "Consigne lue.", "indice": "Utilise l'équerre.",
+      "explication": "L'équerre posée sur (AB) donne l'angle droit.", "verification": "AB a pour direction (6 ; 3), soit (2 ; 1). Le trait de C(3 ; 5) vers (4 ; 3) a pour direction (1 ; -2) : 2 x 1 + 1 x (-2) = 0, donc perpendiculaire.", "statut": "brouillon",
+      "figure": {
+        "largeur": 9, "hauteur": 8, "quadrillage": true,
+        "points": [{ "nom": "A", "x": 1, "y": 1 }, { "nom": "B", "x": 7, "y": 4 }, { "nom": "C", "x": 3, "y": 5 }],
+        "segments": [["A", "B"]]
+      },
+      "tache": { "sorte": "perpendiculaire", "droite": ["A", "B"], "par": "C" }
+    }
+  ]
+}

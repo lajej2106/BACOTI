@@ -16,7 +16,7 @@ export function afficher(zone: HTMLElement, exercice: Ecouter, options: { onRepo
   zone.replaceChildren(ecouter, texte, choix);
 
   ecouter.addEventListener('click', async () => {
-    await parler(exercice.texteOral, exercice.langue);
+    await parler(exercice.texteOral, exercice.langue, { obligatoire: true });
     // Sans voix sur l'appareil, le texte reste affiché pour que l'exercice reste faisable.
     texte.textContent = voixDisponible(exercice.langue) ? '' : exercice.texteOral;
   });

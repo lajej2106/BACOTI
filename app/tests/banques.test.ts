@@ -39,9 +39,9 @@ describe('banques réelles (contenu/banques)', () => {
 describe('validateur : exemples valides, un par type', () => {
   const exemples = listerJson(dossierExemples);
 
-  it('couvre les 11 types', () => {
+  it('couvre les 12 types', () => {
     const types = exemples.map((e) => (lire(dossierExemples, e) as { exercices: { type: string }[] }).exercices[0]!.type);
-    expect(types.sort()).toEqual(['corriger', 'dictee', 'ecouter', 'paires', 'placer', 'qcm', 'ranger', 'saisie', 'trier', 'trous', 'vrai-faux']);
+    expect(types.sort()).toEqual(['corriger', 'dictee', 'ecouter', 'geometrie', 'paires', 'placer', 'qcm', 'ranger', 'saisie', 'trier', 'trous', 'vrai-faux']);
   });
 
   it.each(exemples)('%s est accepté', (fichier) => {
@@ -88,9 +88,36 @@ describe('validateur : une violation refusée par règle', () => {
     ['trous : nombre de ___ incohérent', 'trous', (_b, e) => { e.reponses = ['chat']; }, 'nombre de ___'],
     ['trous : reponse hors étiquettes', 'trous', (_b, e) => { e.reponses = ['chat', 'lune']; }, 'absente de etiquettes'],
     ['corriger : correct hors choix', 'corriger', (_b, e) => { (e.fautes as Ex[])[0]!.choix = ['joues', 'jouais']; }, 'correct absent de choix'],
+    ['geometrie : noms de points en double', 'geometrie', (_b, e) => { ((e.figure as Ex).points as Ex[])[1]!.nom = 'A'; }, 'noms de points non uniques'],
+    ['geometrie : droite cite un point inexistant', 'geometrie', (_b, e) => { (e.tache as Ex).droite = ['A', 'Z']; }, 'droite cite un point inexistant'],
+    ['geometrie : par cite un point inexistant', 'geometrie', (_b, e) => { (e.tache as Ex).par = 'Z'; }, 'par cite un point inexistant'],
+    ['geometrie : sorte inconnue', 'geometrie', (_b, e) => { (e.tache as Ex).sorte = 'rotation'; }, 'tache.sorte inconnue'],
+    ['geometrie : bonne segment hors figure', 'geometrie', (_b, e) => { e.tache = { sorte: 'selectionner', bonne: { segment: ['B', 'C'] } }; }, 'segment inexistant'],
+    ['geometrie : bonne point inexistant', 'geometrie', (_b, e) => { e.tache = { sorte: 'selectionner', bonne: { point: 'Z' } }; }, 'point inexistant'],
+    ['geometrie : bonne angle sans deux segments', 'geometrie', (_b, e) => { e.tache = { sorte: 'selectionner', bonne: { angle: ['B', 'A', 'C'] } }; }, 'angle non formé'],
+    ['geometrie : bons angle sans deux segments', 'geometrie', (_b, e) => { e.tache = { sorte: 'angles-droits', bons: [['B', 'A', 'C']] }; }, 'angle non formé'],
+    ['geometrie : triangle angleDroitEn inexistant', 'geometrie', (_b, e) => { e.tache = { sorte: 'triangle-rectangle', angleDroitEn: 'Z' }; }, 'angleDroitEn'],
+    ['paires : texte en double dans une colonne', 'paires', (_b, e) => { e.paires = [['a', '1'], ['b', '2'], ['a', '3']]; }, 'texte en double dans une colonne'],
+    ['saisie : clavier inconnu (calcul, chiffres, lettres seulement)', 'saisie', (_b, e) => { e.clavier = 'azerty'; }, 'clavier'],
+    ['saisie : aucune réponse tapable sur le clavier chiffres', 'saisie', (_b, e) => { e.reponse = 'un'; e.reponsesAcceptees = ['un', '1/2']; }, 'tapable'],
+    ['saisie : 1/2 pas tapable sans clavier calcul', 'saisie', (_b, e) => { e.reponse = '1/2'; e.reponsesAcceptees = ['1/2']; }, 'tapable'],
+    ['dictée : aucune réponse tapable sur lettres', 'dictee', (_b, e) => { e.reponse = 'chat2'; e.reponsesAcceptees = ['chat2']; }, 'tapable'],
+    ['placer : reponse entre deux crans', 'placer', (_b, e) => { e.reponse = 5.5; e.tolerance = 0.2; }, 'cran'],
+    ['corriger : faux avec apostrophe ou espace', 'corriger', (_b, e) => { const f = (e.fautes as Ex[])[0]!; f.faux = 'enfants joue'; }, 'sans apostrophe ni espace'],
+    ['corriger : faux morceau de mot', 'corriger', (_b, e) => { e.texte = 'Il boit un verre.'; e.fautes = [{ faux: 'ver', correct: 'vert', choix: ['vert', 'verre'] }]; }, 'pas un mot entier'],
+    ['corriger : faux présent deux fois dans le texte', 'corriger', (_b, e) => { e.texte = 'Il joue et elle joue.'; e.fautes = [{ faux: 'joue', correct: 'jouent', choix: ['jouent', 'joues'] }]; }, 'plusieurs fois'],
     ['corriger : deux fautes avec le même faux', 'corriger', (_b, e) => { const f = e.fautes as Ex[]; f.push({ ...f[0]! }); }, 'faux en double'],
     ['corriger : faux absent du texte', 'corriger', (_b, e) => { (e.fautes as Ex[])[0]!.faux = 'dort'; }, 'faux absent du texte'],
   ])('%s', (_nom, type, modifier, regle) => refus(type, modifier, regle));
+
+  it('saisie : calcul accepte 1/2, tolérance de placer et cran valides', () => {
+    const b = structuredClone(exemple('saisie'));
+    Object.assign(b.exercices[0]!, { clavier: 'calcul', reponse: '1/2', reponsesAcceptees: ['1/2', '0,5'] });
+    expect(validerBanque(b, 'cm2/maths/exemple.json')).toEqual([]);
+    const p = structuredClone(exemple('placer'));
+    Object.assign(p.exercices[0]!, { reponse: 5.2, tolerance: 0.2 });
+    expect(validerBanque(p, 'cm2/maths/exemple.json')).toEqual([]);
+  });
 
   it('chemin incohérent avec plateau.niveau / matiere / id', () => {
     refus('qcm', () => {}, 'dossier niveau', 'ce1/maths/exemple.json');

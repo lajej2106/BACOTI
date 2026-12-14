@@ -1,2 +1,7 @@
 import './styles/base.css';
-import './styles/titre.css';
+import { demarrer } from './app';
+import { creerStockage, demanderPersistance } from './donnees/stockage';
+
+void demanderPersistance();
+
+demarrer(document.getElementById('app')!, creerStockage(localStorage));

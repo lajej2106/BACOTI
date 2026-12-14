@@ -1,6 +1,6 @@
 /* Bacoti : parties SVG et couleurs, reprises de la maquette (maquette/css/bacoti.css).
-   Les parties sont définies dans un <svg class="bacoti-defs"> et instanciées par <use> : leurs règles sont donc
-   préfixées par .bacoti-defs, alors que les couleurs (variables) se posent sur .bacoti, qui les transmet aux <use>. */
+   Les règles des parties ne sont pas préfixées : les copies rendues par <use> ne descendent pas de .bacoti-defs.
+   Les couleurs (variables) se posent sur .bacoti, qui les transmet aux <use>. */
 .bacoti {
   --trait: #2a1a33;          /* contour foncé épais */
   --c-corps: #ff7a59;        /* corail-orangé */
@@ -71,103 +71,103 @@
 .bacoti.style-reggae { --c-casque: #1f9d4a; --c-casque-fonce: #0f5a29; }
 .bacoti.style-jazz { --c-casque: #d9894a; --c-casque-fonce: #8a4f22; }
 .bacoti.style-disco { --c-casque: #ff5fb8; --c-casque-fonce: #a8327a; }
-.bacoti-defs .f-visiere { fill: var(--c-visiere); }
-.bacoti-defs .led { fill: none; stroke: var(--c-led); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 7 6; }
-.bacoti-defs .f-blouson { fill: var(--c-blouson); }
-.bacoti-defs .f-clou { fill: var(--c-clou); }
-.bacoti-defs .f-cheveux { fill: var(--c-cheveux); }
-.bacoti-defs .f-bracelet { fill: var(--c-bracelet); }
-.bacoti-defs .f-bonnet-dub { fill: var(--c-bonnet-dub); }
-.bacoti-defs .f-bonnet-revers { fill: var(--c-bonnet-revers); }
-.bacoti-defs .f-enceinte { fill: var(--c-enceinte); }
-.bacoti-defs .f-hp-enceinte { fill: var(--c-hp-enceinte); }
-.bacoti-defs .f-rasta-r { fill: var(--c-rasta-r); }
-.bacoti-defs .f-rasta-j { fill: var(--c-rasta-j); }
-.bacoti-defs .f-rasta-v { fill: var(--c-rasta-v); }
-.bacoti-defs .dread-t { fill: none; stroke: var(--trait); stroke-width: 13; stroke-linecap: round; }
-.bacoti-defs .dread-c { fill: none; stroke: var(--c-dread); stroke-width: 7; stroke-linecap: round; stroke-dasharray: 6 3; }
-.bacoti-defs .f-noeud { fill: var(--c-noeud); }
-.bacoti-defs .baguette-t { fill: none; stroke: var(--trait); stroke-width: 8; stroke-linecap: round; }
-.bacoti-defs .baguette-c { fill: none; stroke: var(--c-baguette); stroke-width: 3.5; stroke-linecap: round; }
-.bacoti-defs .f-casquette { fill: var(--c-casquette); }
-.bacoti-defs .chaine-t { fill: none; stroke: var(--trait); stroke-width: 8; stroke-linecap: round; }
-.bacoti-defs .chaine-c { fill: none; stroke: var(--c-chaine); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 5 2; }
-.bacoti-defs .f-chapeau { fill: var(--c-chapeau); }
-.bacoti-defs .f-ruban-chapeau { fill: var(--c-ruban-chapeau); }
-.bacoti-defs .saxo-t { fill: none; stroke: var(--trait); stroke-width: 15; stroke-linecap: round; stroke-linejoin: round; }
-.bacoti-defs .saxo-c { fill: none; stroke: var(--c-saxo); stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
-.bacoti-defs .f-saxo { fill: var(--c-saxo); }
-.bacoti-defs .afro-t { fill: var(--c-afro); stroke: var(--trait); stroke-width: 8; }
-.bacoti-defs .afro-c { fill: var(--c-afro); }
-.bacoti-defs .f-disco { fill: var(--c-disco); }
-.bacoti-defs .facettes { fill: none; stroke: #8a94a3; stroke-width: 1.5; }
+.f-visiere { fill: var(--c-visiere); }
+.led { fill: none; stroke: var(--c-led); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 7 6; }
+.f-blouson { fill: var(--c-blouson); }
+.f-clou { fill: var(--c-clou); }
+.f-cheveux { fill: var(--c-cheveux); }
+.f-bracelet { fill: var(--c-bracelet); }
+.f-bonnet-dub { fill: var(--c-bonnet-dub); }
+.f-bonnet-revers { fill: var(--c-bonnet-revers); }
+.f-enceinte { fill: var(--c-enceinte); }
+.f-hp-enceinte { fill: var(--c-hp-enceinte); }
+.f-rasta-r { fill: var(--c-rasta-r); }
+.f-rasta-j { fill: var(--c-rasta-j); }
+.f-rasta-v { fill: var(--c-rasta-v); }
+.dread-t { fill: none; stroke: var(--trait); stroke-width: 13; stroke-linecap: round; }
+.dread-c { fill: none; stroke: var(--c-dread); stroke-width: 7; stroke-linecap: round; stroke-dasharray: 6 3; }
+.f-noeud { fill: var(--c-noeud); }
+.baguette-t { fill: none; stroke: var(--trait); stroke-width: 8; stroke-linecap: round; }
+.baguette-c { fill: none; stroke: var(--c-baguette); stroke-width: 3.5; stroke-linecap: round; }
+.f-casquette { fill: var(--c-casquette); }
+.chaine-t { fill: none; stroke: var(--trait); stroke-width: 8; stroke-linecap: round; }
+.chaine-c { fill: none; stroke: var(--c-chaine); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 5 2; }
+.f-chapeau { fill: var(--c-chapeau); }
+.f-ruban-chapeau { fill: var(--c-ruban-chapeau); }
+.saxo-t { fill: none; stroke: var(--trait); stroke-width: 15; stroke-linecap: round; stroke-linejoin: round; }
+.saxo-c { fill: none; stroke: var(--c-saxo); stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+.f-saxo { fill: var(--c-saxo); }
+.afro-t { fill: var(--c-afro); stroke: var(--trait); stroke-width: 8; }
+.afro-c { fill: var(--c-afro); }
+.f-disco { fill: var(--c-disco); }
+.facettes { fill: none; stroke: #8a94a3; stroke-width: 1.5; }
 
 /* ===== Parties du SVG ===== */
 .bacoti-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
 .bacoti { display: block; width: 100%; height: auto; overflow: visible; }
 .bacoti.cadre-tete { overflow: hidden; }
-.bacoti-defs .t { stroke: var(--trait); stroke-width: 4; stroke-linejoin: round; stroke-linecap: round; }
-.bacoti-defs .t-fin { stroke: var(--trait); stroke-width: 2.5; stroke-linejoin: round; }
-.bacoti-defs .trait-ligne { fill: none; stroke: var(--trait); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
-.bacoti-defs .trait-ligne.fin { stroke-width: 3.5; }
-.bacoti-defs .trait-corps { fill: none; stroke: var(--trait); stroke-width: 5; stroke-linejoin: round; }
-.bacoti-defs .f-corps { fill: var(--c-corps); }
-.bacoti-defs .f-ombre { fill: var(--c-ombre); }
-.bacoti-defs .f-ventre { fill: var(--c-ventre); }
-.bacoti-defs .f-joues { fill: var(--c-joues); }
-.bacoti-defs .f-boule { fill: var(--c-boule); }
-.bacoti-defs .f-oeil { fill: var(--c-oeil); }
-.bacoti-defs .f-pupille { fill: var(--c-pupille); }
-.bacoti-defs .f-blanc { fill: var(--c-blanc, #fff); }
-.bacoti-defs .f-trait { fill: var(--trait); }
-.bacoti-defs .f-bouche { fill: var(--c-bouche); }
-.bacoti-defs .f-langue { fill: var(--c-langue); }
-.bacoti-defs .f-basket { fill: var(--c-basket); }
-.bacoti-defs .f-semelle { fill: var(--c-semelle); }
-.bacoti-defs .lacet { fill: none; stroke: var(--c-semelle); stroke-width: 2.5; stroke-linecap: round; }
-.bacoti-defs .f-casque { fill: var(--c-casque); }
-.bacoti-defs .f-casque-fonce { fill: var(--c-casque-fonce); }
-.bacoti-defs .casque-arceau-t { fill: none; stroke: var(--trait); stroke-width: 10; stroke-linecap: round; }
-.bacoti-defs .casque-arceau { fill: none; stroke: var(--c-casque); stroke-width: 4.5; stroke-linecap: round; }
-.bacoti-defs .f-note { fill: var(--c-note); }
-.bacoti-defs .f-etincelle { fill: var(--c-etincelle); }
-.bacoti-defs .f-goutte { fill: var(--c-goutte); }
-.bacoti-defs .vapeur-t { fill: var(--c-vapeur); stroke: var(--trait); stroke-width: 7; }
-.bacoti-defs .vapeur-c { fill: var(--c-vapeur); }
-.bacoti-defs .f-flamme { fill: var(--c-flamme); }
-.bacoti-defs .f-flamme-coeur { fill: var(--c-flamme-coeur); }
-.bacoti-defs .lunette-contour { fill: none; stroke: var(--trait); stroke-width: 11; stroke-linejoin: round; }
-.bacoti-defs .lunette-verre { fill: var(--c-verre); stroke: var(--c-lunettes); stroke-width: 5; stroke-linejoin: round; }
-.bacoti-defs .reflet { fill: none; stroke: var(--c-blanc, #fff); stroke-width: 3; stroke-linecap: round; }
-.bacoti-defs .f-guitare { fill: var(--c-guitare); }
-.bacoti-defs .f-manche { fill: var(--c-manche); }
-.bacoti-defs .corde { fill: none; stroke: #fff; stroke-width: 1.2; }
-.bacoti-defs .f-coti { fill: var(--c-coti); }
-.bacoti-defs .coti-grave { fill: none; stroke: var(--c-coti-fonce); stroke-width: 2.5; stroke-linecap: round; }
-.bacoti-defs .f-coti-fonce { fill: var(--c-coti-fonce); }
-.bacoti-defs .f-toque { fill: var(--c-toque); }
-.bacoti-defs .gland { fill: none; stroke: var(--c-gland); stroke-width: 3; stroke-linecap: round; }
-.bacoti-defs .f-gland { fill: var(--c-gland); }
-.bacoti-defs .f-bonnet { fill: var(--c-bonnet); }
-.bacoti-defs .f-bonnet-bord { fill: var(--c-bonnet-bord); }
-.bacoti-defs .f-bandeau { fill: var(--c-bandeau); }
-.bacoti-defs .bandeau-raie { fill: none; stroke: var(--c-bandeau-raie); stroke-width: 3.5; }
-.bacoti-defs .f-photo { fill: var(--c-photo); }
-.bacoti-defs .f-objectif { fill: var(--c-objectif); }
-.bacoti-defs .f-diplome { fill: var(--c-diplome); }
-.bacoti-defs .f-ruban { fill: var(--c-ruban); }
-.bacoti-defs .f-ombre-sol { fill: var(--c-ombre-sol); }
-.bacoti-defs .texte-bd { font-family: "Arial Black", "Segoe UI", system-ui, sans-serif; font-weight: 900;
+.t { stroke: var(--trait); stroke-width: 4; stroke-linejoin: round; stroke-linecap: round; }
+.t-fin { stroke: var(--trait); stroke-width: 2.5; stroke-linejoin: round; }
+.trait-ligne { fill: none; stroke: var(--trait); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.trait-ligne.fin { stroke-width: 3.5; }
+.trait-corps { fill: none; stroke: var(--trait); stroke-width: 5; stroke-linejoin: round; }
+.f-corps { fill: var(--c-corps); }
+.f-ombre { fill: var(--c-ombre); }
+.f-ventre { fill: var(--c-ventre); }
+.f-joues { fill: var(--c-joues); }
+.f-boule { fill: var(--c-boule); }
+.f-oeil { fill: var(--c-oeil); }
+.f-pupille { fill: var(--c-pupille); }
+.f-blanc { fill: var(--c-blanc, #fff); }
+.f-trait { fill: var(--trait); }
+.f-bouche { fill: var(--c-bouche); }
+.f-langue { fill: var(--c-langue); }
+.f-basket { fill: var(--c-basket); }
+.f-semelle { fill: var(--c-semelle); }
+.lacet { fill: none; stroke: var(--c-semelle); stroke-width: 2.5; stroke-linecap: round; }
+.f-casque { fill: var(--c-casque); }
+.f-casque-fonce { fill: var(--c-casque-fonce); }
+.casque-arceau-t { fill: none; stroke: var(--trait); stroke-width: 10; stroke-linecap: round; }
+.casque-arceau { fill: none; stroke: var(--c-casque); stroke-width: 4.5; stroke-linecap: round; }
+.f-note { fill: var(--c-note); }
+.f-etincelle { fill: var(--c-etincelle); }
+.f-goutte { fill: var(--c-goutte); }
+.vapeur-t { fill: var(--c-vapeur); stroke: var(--trait); stroke-width: 7; }
+.vapeur-c { fill: var(--c-vapeur); }
+.f-flamme { fill: var(--c-flamme); }
+.f-flamme-coeur { fill: var(--c-flamme-coeur); }
+.lunette-contour { fill: none; stroke: var(--trait); stroke-width: 11; stroke-linejoin: round; }
+.lunette-verre { fill: var(--c-verre); stroke: var(--c-lunettes); stroke-width: 5; stroke-linejoin: round; }
+.reflet { fill: none; stroke: var(--c-blanc, #fff); stroke-width: 3; stroke-linecap: round; }
+.f-guitare { fill: var(--c-guitare); }
+.f-manche { fill: var(--c-manche); }
+.corde { fill: none; stroke: #fff; stroke-width: 1.2; }
+.f-coti { fill: var(--c-coti); }
+.coti-grave { fill: none; stroke: var(--c-coti-fonce); stroke-width: 2.5; stroke-linecap: round; }
+.f-coti-fonce { fill: var(--c-coti-fonce); }
+.f-toque { fill: var(--c-toque); }
+.gland { fill: none; stroke: var(--c-gland); stroke-width: 3; stroke-linecap: round; }
+.f-gland { fill: var(--c-gland); }
+.f-bonnet { fill: var(--c-bonnet); }
+.f-bonnet-bord { fill: var(--c-bonnet-bord); }
+.f-bandeau { fill: var(--c-bandeau); }
+.bandeau-raie { fill: none; stroke: var(--c-bandeau-raie); stroke-width: 3.5; }
+.f-photo { fill: var(--c-photo); }
+.f-objectif { fill: var(--c-objectif); }
+.f-diplome { fill: var(--c-diplome); }
+.f-ruban { fill: var(--c-ruban); }
+.f-ombre-sol { fill: var(--c-ombre-sol); }
+.texte-bd { font-family: "Arial Black", "Segoe UI", system-ui, sans-serif; font-weight: 900;
             fill: var(--c-note); stroke: var(--trait); stroke-width: 2.5; paint-order: stroke; }
 /* membres : un trait foncé large sous un trait de couleur plus fin = contour épais sans géométrie en double */
-.bacoti-defs .bras-t { fill: none; stroke: var(--trait); stroke-width: 15; stroke-linecap: round; }
-.bacoti-defs .bras-c { fill: none; stroke: var(--c-corps); stroke-width: 7.5; stroke-linecap: round; }
-.bacoti-defs .jambe-t { fill: none; stroke: var(--trait); stroke-width: 18; stroke-linecap: round; }
-.bacoti-defs .jambe-c { fill: none; stroke: var(--c-corps); stroke-width: 10.5; stroke-linecap: round; }
-.bacoti-defs .patte-t { fill: none; stroke: var(--trait); stroke-width: 11; stroke-linecap: round; }
-.bacoti-defs .patte-c { fill: none; stroke: var(--c-corps); stroke-width: 4.5; stroke-linecap: round; }
-.bacoti-defs .ant-t { fill: none; stroke: var(--trait); stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
-.bacoti-defs .ant-c { fill: none; stroke: var(--c-corps); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.bras-t { fill: none; stroke: var(--trait); stroke-width: 15; stroke-linecap: round; }
+.bras-c { fill: none; stroke: var(--c-corps); stroke-width: 7.5; stroke-linecap: round; }
+.jambe-t { fill: none; stroke: var(--trait); stroke-width: 18; stroke-linecap: round; }
+.jambe-c { fill: none; stroke: var(--c-corps); stroke-width: 10.5; stroke-linecap: round; }
+.patte-t { fill: none; stroke: var(--trait); stroke-width: 11; stroke-linecap: round; }
+.patte-c { fill: none; stroke: var(--c-corps); stroke-width: 4.5; stroke-linecap: round; }
+.ant-t { fill: none; stroke: var(--trait); stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+.ant-c { fill: none; stroke: var(--c-corps); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
 
 /* ===== Animations légères : clignement et antennes ===== */
 .bacoti .oeil, .bacoti .antenne { transform-origin: 0 0; }

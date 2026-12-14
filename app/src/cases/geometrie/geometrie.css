@@ -1,0 +1,80 @@
+/* Case de géométrie : barre d'outils, figure SVG (unités du dessin = carreaux du quadrillage). */
+
+.geo-outils {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .5rem;
+  margin-bottom: .8rem;
+}
+
+.geo-outil {
+  min-width: 44px;
+  min-height: max(44px, var(--cible, 64px) * .8);
+  padding: .3rem 1rem;
+  border: 0;
+  border-radius: var(--rayon-petit, 12px);
+  background: var(--surface);
+  color: var(--encre);
+  box-shadow: 0 0 0 2px var(--bord);
+  font-weight: 700;
+  font-size: calc(1rem * var(--echelle, 1));
+}
+.geo-outil[aria-pressed="true"] {
+  background: var(--accent-2);
+  color: var(--tuile-encre);
+  box-shadow: 0 0 0 2px var(--accent-2), 0 0 16px rgb(45 226 230 / .5);
+}
+.geo-outil:disabled { opacity: .5; cursor: not-allowed; }
+
+.geo-svg {
+  display: block;
+  width: 100%;
+  max-height: 65vh;
+  border-radius: var(--rayon, 18px);
+  background: var(--surface);
+  box-shadow: 0 0 0 2px var(--bord);
+  touch-action: none;          /* le doigt dessine au lieu de faire défiler la page */
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+.geo-svg:focus-visible { outline: 4px solid var(--focus); outline-offset: 3px; }
+
+/* Traits en pixels quelle que soit la taille de la figure. */
+.geo-svg line, .geo-svg circle, .geo-svg path, .geo-svg polyline { vector-effect: non-scaling-stroke; }
+
+.geo-grille { stroke: var(--bord); stroke-width: 1px; }
+.geo-axe { stroke: var(--t3); stroke-width: 2px; stroke-dasharray: 8 6; }
+.geo-segment { stroke: var(--encre); stroke-width: 3px; stroke-linecap: round; }
+.geo-point { fill: var(--encre); }
+.geo-nom, .geo-etiquette {
+  fill: var(--encre);
+  font-family: var(--police-texte);
+  font-weight: 700;
+  font-size: .6px;             /* en carreaux */
+  text-anchor: middle;
+  dominant-baseline: central;
+  pointer-events: none;
+}
+.geo-etiquette { fill: var(--encre-douce); font-size: .5px; }
+.geo-code { fill: none; stroke: var(--encre); stroke-width: 2px; }
+
+/* Tracés de l'enfant */
+.geo-trace { fill: none; stroke: var(--accent); stroke-width: 4px; stroke-linecap: round; filter: drop-shadow(0 0 3px rgb(255 61 187 / .6)); }
+.geo-main { fill: none; stroke: var(--encre-douce); stroke-width: 2px; opacity: .6; }
+.geo-apercu-trait { fill: none; stroke: var(--accent); stroke-width: 3px; stroke-dasharray: 6 6; }
+.geo-reference { stroke: var(--accent-2); stroke-width: 8px; stroke-linecap: round; opacity: .6; }
+.geo-premier { fill: var(--accent); }
+.geo-curseur { fill: none; stroke: var(--focus); stroke-width: 3px; }
+.geo-svg:not(:focus-visible) .geo-curseur { display: none; }
+
+/* Éléments à toucher : zone large et invisible, marque visible au survol, au focus et une fois choisi. */
+.geo-choix { cursor: pointer; outline: none; }
+.geo-zone { fill: transparent; stroke: transparent; stroke-width: 44px; pointer-events: all; }
+circle.geo-zone { stroke: none; }
+.geo-choix-marque { fill: none; stroke: color-mix(in srgb, var(--encre-douce) 35%, transparent); stroke-width: 4px; }
+.geo-choix:hover .geo-choix-marque, .geo-choix:focus-visible .geo-choix-marque { stroke: var(--focus); stroke-width: 6px; }
+.geo-choix[aria-pressed="true"] .geo-choix-marque { stroke: var(--accent); stroke-width: 6px; }
+.geo-marqueur { fill: none; stroke: var(--accent); stroke-width: 3px; }
+.geo-choix:not([aria-pressed="true"]) .geo-marqueur { display: none; }
