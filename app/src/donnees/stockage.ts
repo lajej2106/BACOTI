@@ -185,7 +185,7 @@ export function importer(storage: StockageWeb, texte: string): ResultatImport {
     if (genreDe(cle)) {
       const donnee = interpreter(cle, valeur);
       if (!donnee) return refus('Ce fichier contient des données abîmées ou d’une version inconnue.');
-      aEcrire.push([cle, JSON.stringify(donnee)]);
+      aEcrire.push([cle, JSON.stringify(cle === CLE_PROFIL ? garderCleTranscription(storage, donnee) : donnee)]);
     } else if (cle.startsWith(PREFIXE) && typeof valeur === 'string') {
       aEcrire.push([cle, valeur]);
     } else {
@@ -224,6 +224,14 @@ export function importer(storage: StockageWeb, texte: string): ResultatImport {
     return refus('Il n’y a pas assez de place sur l’appareil pour importer ce fichier.');
   }
   return { ok: true };
+}
+
+/** La clé du service de transcription n'est pas dans les fichiers d'export : celle de l'appareil est gardée. */
+function garderCleTranscription(storage: StockageWeb, profil: Objet): Objet {
+  const actuel = analyser(storage.getItem(CLE_PROFIL) ?? '');
+  const cle = estObjet(actuel) && estObjet(actuel.reglages) ? actuel.reglages.cleTranscription : undefined;
+  if (typeof cle !== 'string' || !cle) return profil;
+  return { ...profil, reglages: { ...(estObjet(profil.reglages) ? profil.reglages : {}), cleTranscription: cle } };
 }
 
 /** `bacoti-<prénom>-<AAAA-MM-JJ>.json`, date locale ; le prénom est réduit aux lettres, chiffres et tirets. */

@@ -154,7 +154,10 @@ function validerExercice(ex: Obj, niveau: string, refuser: (regle: string) => vo
       if (estTexte(ex.texte) && ex.texte.split('___').length - 1 !== ex.reponses.length) refuser('nombre de ___ différent du nombre de reponses');
       if (Array.isArray(ex.etiquettes) && ex.reponses.some((r) => !(ex.etiquettes as unknown[]).includes(r))) refuser('reponse absente de etiquettes');
     }
-  } else if (t === 'lire') {
+  } else if (t === 'lire' || t === 'oral') {
+    if (ex.langue !== undefined && ex.langue !== 'fr' && ex.langue !== 'en') refuser('langue : fr ou en');
+  }
+  if (t === 'lire') {
     if (!estTexte(ex.texteALire)) refuser('texteALire obligatoire');
     if (ex.seuil !== undefined && !(typeof ex.seuil === 'number' && ex.seuil > 0 && ex.seuil <= 1)) refuser('seuil : nombre dans ]0 ; 1]');
   } else if (t === 'oral') {

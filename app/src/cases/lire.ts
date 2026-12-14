@@ -16,11 +16,12 @@ let entendu: { id: string; texte: string; quand: number } | null = null;
 const REAFFICHAGE_MS = 3000;
 
 /**
- * Gros bouton micro + état visible + phrase entendue. Ne rend la main (`surTexte`) que si quelque chose a été entendu.
+ * Gros bouton micro + état visible + phrase entendue. Ne rend la main (`surTexte`) que si quelque chose a été entendu ;
+ * `surEchec` : micro indisponible, rien entendu, ou case réaffichée après une réponse fausse.
  * Renvoie le nettoyage (coupe le micro, rien n'est envoyé).
  */
 export function monterMicro(zone: HTMLElement, reglage: {
-  id: string; libelle: string; langue: Langue; continu: boolean; secondesMax: number; aide: string; surTexte(texte: string): void;
+  id: string; libelle: string; langue: Langue; continu: boolean; secondesMax: number; aide: string; surTexte(texte: string): void; surEchec?(): void;
 }): () => void {
   const cle = cleEnregistree();
   const bouton = document.createElement('button');
@@ -44,10 +45,12 @@ export function monterMicro(zone: HTMLElement, reglage: {
   if (!ecoutePossible(cle)) {
     bouton.hidden = true;
     etat.textContent = `${MESSAGES['sans-micro']} ${reglage.aide}`;
+    reglage.surEchec?.();
     return () => zone.replaceChildren();
   }
   const deja = entendu?.id === reglage.id && Date.now() - entendu.quand < REAFFICHAGE_MS ? entendu.texte : '';
   repos(deja ? `J’ai entendu : « ${deja} »` : '');
+  if (deja) reglage.surEchec?.();
 
   bouton.addEventListener('click', async () => {
     if (fini) {
@@ -68,11 +71,14 @@ export function monterMicro(zone: HTMLElement, reglage: {
     });
     if (annule.signal.aborted) return;
     if ('indisponible' in resultat) {
-      if (resultat.indisponible !== 'annule') repos(`${MESSAGES[resultat.indisponible]} ${reglage.aide}`);
+      if (resultat.indisponible === 'annule') return;
+      repos(`${MESSAGES[resultat.indisponible]} ${reglage.aide}`);
+      reglage.surEchec?.();
       return;
     }
     if (!resultat.transcription) {
       repos('Je n’ai rien entendu. Réessaie !');
+      reglage.surEchec?.();
       return;
     }
     entendu = { id: reglage.id, texte: resultat.transcription, quand: Date.now() };
@@ -98,6 +104,7 @@ export function afficher(zone: HTMLElement, exercice: Lire, options: { onReponse
   declare.type = 'button';
   declare.className = 'btn btn-sec lire-declare';
   declare.textContent = 'Je l’ai lu';
+  declare.hidden = true; // alternative montrée seulement quand le micro n'a pas pu servir
   declare.addEventListener('click', () => options.onReponse({ declare: true }));
   zone.replaceChildren(texte, micro, declare);
 
@@ -105,6 +112,7 @@ export function afficher(zone: HTMLElement, exercice: Lire, options: { onReponse
     id: exercice.id, libelle: 'Je lis', langue, continu: true, secondesMax: 20,
     aide: 'Lis à voix haute et touche « Je l’ai lu ».',
     surTexte: (transcription) => options.onReponse({ transcription }),
+    surEchec: () => { declare.hidden = false; },
   });
 
   return () => {

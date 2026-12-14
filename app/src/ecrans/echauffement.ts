@@ -1,24 +1,24 @@
-// E2 La Balance : l'échauffement du jour. Trois temps : l'accueil (jouer ou passer contre des Cotis), 5 minutes de
-// calcul mental jouées par `jouerMorceau` avec une intensité qui s'adapte, puis le petit bilan.
+// E2 La Balance : l'échauffement du jour. Trois temps : l'accueil (jouer ou passer contre des Cotis), 3 minutes de
+// calcul mental toujours en Normal, jouées par `jouerMorceau`, puis le petit bilan.
 import './echauffement.css';
 import { ageDe, type Age, type Ecran } from '../app';
 import { dessinerBacoti } from '../bacoti/bacoti';
 import { codeDe, genererQuestion } from '../jeu/generateurs';
-import { apresReponse, etatInitial } from '../jeu/generateurs/seance';
 import { finEchauffement, jourDeJeu } from '../jeu/echauffement';
 import { prixPasserEchauffement } from '../jeu/economie';
 import { parler } from '../voix';
 import { jouerMorceau } from './morceau';
-import { NOMS_INTENSITES, bouton, el, ic, styleDe } from './festival';
+import { bouton, el, ic, styleDe } from './festival';
 
-const DUREE_MS = 5 * 60 * 1000;
+const DUREE_MINUTES = 3;
+const DUREE_MS = DUREE_MINUTES * 60 * 1000;
 const FLAMMES_MAX = 7;
 const PHRASES: Record<Age, (prix: number) => string> = {
   petit: () => 'On s’échauffe !',
-  moyen: () => 'La Balance, 5 minutes, et on lance le concert !',
-  grand: (prix) => `Balance de 5 min. Sinon c’est ${prix} Cotis, à toi de voir.`,
+  moyen: () => 'La Balance, 3 minutes, et on lance le concert !',
+  grand: (prix) => `Balance de 3 min. Sinon c’est ${prix} Cotis, à toi de voir.`,
 };
-const TITRE = '5 minutes de calcul mental et on lance le concert !';
+const TITRE = '3 minutes de calcul mental et on lance le concert !';
 
 function minutesSecondes(ms: number): string {
   const secondes = Math.ceil(Math.max(0, ms) / 1000);
@@ -110,7 +110,6 @@ export const ecran: Ecran = (zone, contexte) => {
   }
 
   function seance(): () => void {
-    let etat = etatInitial(stockage.lirePartie(niveau).echauffement.derniereIntensite);
     let justes = 0;
     const dejaFait = stockage.lirePartie(niveau).echauffement.dernierJour === jourDeJeu(new Date());
     const dejaPosees = new Set<string>();
@@ -118,16 +117,14 @@ export const ecran: Ecran = (zone, contexte) => {
     const fin = performance.now() + DUREE_MS;
 
     const chrono = el('p', 'echauf-chrono');
-    const intensite = el('span', 'echauf-intensite');
     const reste = el('span', 'chiffre');
     const resteLu = el('span', 'sr', 'Temps restant ');
-    chrono.append(intensite, ' ', resteLu, reste);
+    chrono.append(resteLu, reste);
     const jeu = el('div');
     zone.replaceChildren(chrono, jeu);
 
     const nettoyerMorceau = jouerMorceau(jeu, {
       stockage, niveau,
-      intensite: etat.intensite,
       aides: false,
       enregistrer: false,
       enchainer: 800,
@@ -135,18 +132,16 @@ export const ecran: Ecran = (zone, contexte) => {
       // Sortir n'est permis que si l'échauffement du jour est fait : sinon ce serait un moyen de contourner « Passer ».
       quitter: dejaFait ? { libelle: 'Arrêter', action: () => contexte.naviguer('accueil') } : undefined,
       titre: () => 'La Balance',
-      // Les 5 minutes écoulées, la question en cours se termine puis la séance s'arrête.
+      // Les 3 minutes écoulées, la question en cours se termine puis la séance s'arrête.
       prochaine: () => {
         if (performance.now() >= fin) return null;
-        const question = genererQuestion(niveau, etat.intensite, Math.random, undefined, { code: precedente.code, ids: dejaPosees });
+        const question = genererQuestion(niveau, 'normal', Math.random, undefined, { code: precedente.code, ids: dejaPosees });
         dejaPosees.add(question.id);
         precedente = { code: codeDe(question) };
         return question;
       },
       surReponse: (juste) => {
         if (juste) justes += 1;
-        etat = apresReponse(etat, juste);
-        intensite.textContent = NOMS_INTENSITES[etat.intensite];
       },
       surFin: terminer,
     });
@@ -155,7 +150,6 @@ export const ecran: Ecran = (zone, contexte) => {
       const ms = fin - performance.now();
       reste.textContent = minutesSecondes(ms);
     };
-    intensite.textContent = NOMS_INTENSITES[etat.intensite];
     tic();
     const minuteur = setInterval(tic, 250);
     return () => {
@@ -166,7 +160,6 @@ export const ecran: Ecran = (zone, contexte) => {
 
     function terminer() {
       const { partie, cotis } = finEchauffement(stockage.lirePartie(niveau), { maintenant: new Date(), passe: false });
-      partie.echauffement.derniereIntensite = etat.intensite;
       stockage.ecrirePartie(niveau, partie);
       phase(() => bilan(justes, cotis, partie.echauffement.serie));
     }

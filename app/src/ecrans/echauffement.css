@@ -26,7 +26,6 @@
   display: inline-flex; align-items: center; gap: .6em; min-height: 44px; padding: .3em 1em; border-radius: 999px;
   background: rgb(0 0 0 / .45); box-shadow: 0 0 0 2px var(--bord); font-weight: 700; font-size: calc(1.2rem * var(--echelle));
 }
-.echauf-intensite { color: var(--encre-douce); }
 
 /* Bilan */
 .echauf-justes { margin: 0; font-size: calc(1.8rem * var(--echelle)); font-weight: 700; }

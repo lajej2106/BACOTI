@@ -70,6 +70,8 @@ describe('validateur : une violation refusée par règle', () => {
     ['lire : texteALire vide', 'lire', (_b, e) => { e.texteALire = '  '; }, 'texteALire obligatoire'],
     ['lire : seuil à 0', 'lire', (_b, e) => { e.seuil = 0; }, 'seuil'],
     ['lire : seuil supérieur à 1', 'lire', (_b, e) => { e.seuil = 1.2; }, 'seuil'],
+    ['lire : langue inconnue', 'lire', (_b, e) => { e.langue = 'de'; }, 'langue'],
+    ['oral : langue inconnue', 'oral', (_b, e) => { e.langue = 'es'; }, 'langue'],
     ['oral : reponse hors reponsesAcceptees', 'oral', (_b, e) => { e.reponsesAcceptees = ['douze']; }, 'absente de reponsesAcceptees'],
     ['oral : reponsesAcceptees vide', 'oral', (_b, e) => { e.reponsesAcceptees = []; }, 'reponsesAcceptees'],
     ['oral : nombre sans écriture en chiffres', 'oral', (_b, e) => { e.reponse = 'douze'; e.reponsesAcceptees = ['douze', 'une douzaine']; }, 'chiffres'],

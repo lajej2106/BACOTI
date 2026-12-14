@@ -81,6 +81,24 @@ describe('export / import', () => {
     expect(st.lirePartie('cm2')).toMatchObject(partieCM2)
   })
 
+  it('l’export ne contient jamais la clé de transcription', () => {
+    const s = fauxStorage()
+    creerStockage(s).ecrireProfil({ ...profil, reglages: { ...profil.reglages, cleTranscription: 'CLE-TEST' } } as never)
+    expect(exporter(s)).not.toContain('CLE-TEST')
+    expect(exporter(s)).not.toContain('cleTranscription')
+  })
+
+  it('l’import garde la clé de transcription de l’appareil', () => {
+    const fichier = exporter(stockageRempli())
+    expect(fichier).not.toContain('cleTranscription')
+    const cible = fauxStorage()
+    creerStockage(cible).ecrireProfil({ ...profil, reglages: { ...profil.reglages, cleTranscription: 'CLE-TEST' } } as never)
+    expect(importer(cible, fichier)).toEqual({ ok: true })
+    const p = creerStockage(cible).lireProfil() as { prenom: string; reglages: { cleTranscription?: string } }
+    expect(p.prenom).toBe('Zoé')
+    expect(p.reglages.cleTranscription).toBe('CLE-TEST')
+  })
+
   it('import refusé et stockage intact pour un texte abîmé', () => {
     const cible = stockageRempli()
     const avant = cible.contenu()

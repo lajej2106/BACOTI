@@ -55,6 +55,7 @@
   margin: 0 auto;
   font-size: calc(1.3rem * var(--echelle, 1));
 }
+.lire-declare[hidden] { display: none; }
 
 @media (prefers-reduced-motion: reduce) {
   .btn-micro:active { transform: none; }
