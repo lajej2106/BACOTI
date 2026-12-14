@@ -11,7 +11,8 @@ dev / maquettiste, skills, garde-fous) en a été reprise. Rien d'Airbus, de Git
 
 | Dossier | Rôle |
 |---|---|
-| `app/` | Code de l'application. **Pile technique à décider** (ADR dans `docs/archi/`), dossier créé à ce moment-là |
+| `app/` | Code de l'application : Vite + TypeScript, PWA servie par GitHub Pages (`docs/archi/adr-001-pile.md`) |
+| `contenu/` | Banques d'exercices en JSON, écrites par le PO |
 | `maquette/` | Maquette statique HTML/CSS/JS, ouvrable par double-clic. Tout écran nouveau ou modifié y passe avant le dev |
 | `docs/` | Documentation en Markdown : produit, tickets, architecture. Point d'entrée **`docs/INDEX.md`** |
 | `.claude/` | Profils (`agents/`), méthodes (`skills/`), garde-fous (`hooks/`, `profils/settings/`), règles de code (`rules/`, à créer avec la pile) |
@@ -34,11 +35,9 @@ Dépôt Git : `lajej2106/BACOTI` (public). `docs/` et `maquette/` restent locaux
 
 ## Travailler : git, profils, tickets
 
-- **Git** : lecture libre (`status`, `diff`, `log`, `blame`). Toute commande qui écrit
-  (`add`, `commit`, `checkout`, `stash`, `reset`…) **uniquement à la demande de Jeremy**, jamais à l'initiative de
-  Claude ; par défaut les fichiers restent modifiés et une passation est rédigée. `git push` est bloqué
-  (`.claude/settings.json` + `.claude/hooks/garde-git.ps1`) : Jeremy pousse lui-même. À dire dans la consigne de
-  tout sous-agent.
+- **Git** : Claude est **autonome** : à la fin de chaque tâche vérifiée, la session principale commite et pousse sur
+  `main` sans demander (message en français, ligne `Co-Authored-By`). Les sous-agents ne font aucun git qui écrit
+  (à dire dans leur consigne). Jamais de secret ni de prénom réel d'enfant dans un commit.
 - **Profils** : `claude --agent <po|dev|lead-tech|maquettiste>` (ou `.\.claude\profils\lancer.ps1 <profil>`).
   Définitions dans `.claude/agents/` ; sous-agents `Explore` (Haiku, lecture seule), `relecteur` (Opus, lecture
   seule, skill `relecteur`), `dev` (Sonnet), `dev-senior` (Opus), `testeur` (Sonnet, tests en test first),

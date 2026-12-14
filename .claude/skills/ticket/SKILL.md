@@ -36,7 +36,7 @@ Un ticket, c'est **un dossier et une ligne de tableau** :
 | Analyse | exigences en cours, questions ouvertes |
 | À développer | exigences validées par Jeremy |
 | En cours | développement commencé |
-| À relire | fichiers modifiés prêts, passation écrite : Jeremy relit (et commite) |
+| À relire | commité et poussé, passation écrite : Jeremy relit |
 | Livré | Jeremy l'a dit. Ne jamais le déduire |
 
 ## 4. Avant de travailler, dire à Jeremy en quelques lignes

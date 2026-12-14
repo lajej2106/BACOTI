@@ -30,7 +30,7 @@ partie se chargent quand tu ouvres un fichier (`.claude/rules/`) ; commandes dan
 ## Règles
 - **Uniquement des fichiers de test** (et données de test) parmi ceux attribués. Jamais le code de production : un
   défaut trouvé se décrit dans ton retour.
-- **Aucun git qui écrit.**
+- **Aucun git qui écrit** (la session qui te pilote commite et pousse).
 - Tu ne peux pas poser de question à Jeremy : un critère ambigu se signale au lead-tech, avec l'interprétation testée.
 
 ## Retour (court)

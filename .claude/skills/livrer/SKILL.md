@@ -1,6 +1,6 @@
 ---
 name: livrer
-description: Méthode de développement d'un ticket BACOTI — comprendre, explorer l'existant, écrire les tests, coder, vérifier, faire relire, puis passation (sans commit à l'initiative de Claude). À utiliser pour implémenter un ticket analysé ou un correctif dont la cause est connue.
+description: Méthode de développement d'un ticket BACOTI — comprendre, explorer l'existant, écrire les tests, coder, vérifier, faire relire, puis commit, push sur main et passation. À utiliser pour implémenter un ticket analysé ou un correctif dont la cause est connue.
 argument-hint: "[BAC-xxx]"
 ---
 
@@ -39,4 +39,5 @@ Ticket : `$ARGUMENTS`. Si son dossier n'est pas encore lu, commencer par le skil
   confirmé, pas le reste.
 
 ## 5. Passation
-Skill `passation`. Pas de `git add` ni de commit sauf si Jeremy le demande.
+Commit (message en français, `Co-Authored-By`) et `git push` sur `main`, par la session principale, puis skill
+`passation`.

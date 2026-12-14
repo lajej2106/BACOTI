@@ -34,7 +34,7 @@ maquette statique navigable, ouvrable par double-clic, par laquelle passe tout �
 - **Local** : aucune ressource distante (CDN, police en ligne, image hébergée). Tout est dans `maquette/`.
 - HTML/CSS/JS natifs, sans bibliothèque ajoutée sauf accord de Jeremy.
 - Un écran ajouté est relié à l'index de la maquette et aux parcours qui y mènent.
-- **Aucun git qui écrit.**
+- **Git** : `maquette/` est hors git ; en sous-agent, aucun git qui écrit (la session qui te pilote commite).
 
 ## En sous-agent du PO
 - Le PO t'écrit le Markdown source et le périmètre. Tu fais les écrans demandés ou tu reportes ce Markdown en HTML ;

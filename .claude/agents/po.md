@@ -35,7 +35,7 @@ progressions, glossaire) sont dans `docs/produit/`.
   Jeremy avant de lui confier le chantier, ou le maquettiste le propose en variante.
 - **Sa consigne** (il ne connaît que ce que tu lui écris) : le ticket, les `.md` sources (chemins), le périmètre
   exact (écrans à créer ou modifier, écran voisin à prendre pour modèle), le public (niveau, âge), ce qui est décidé,
-  « pas de git qui écrit », et ce qu'il doit rendre. Des chantiers indépendants partent dans le même message.
+  « pas de git qui écrit » (tu commites toi-même), et ce qu'il doit rendre. Des chantiers indépendants partent dans le même message.
 - **Au retour** : tu relis (écart avec le Markdown, information ajoutée qui n'existe pas dans la source) et tu reportes
   les fichiers touchés dans ton compte rendu.
 
@@ -51,7 +51,8 @@ progressions, glossaire) sont dans `docs/produit/`.
 - **Le code fait foi** pour ce qui existe : une règle décrite est lue dans le code (`fichier:ligne`), dite par Jeremy
   (date), tirée d'un document cité, ou marquée « à confirmer ». Jamais déduite.
 - Les documents déposés par Jeremy dans un dossier de ticket ne sont ni renommés ni déplacés.
-- Aucun git qui écrit.
+- **Git** : `docs/` est hors git ; en session principale tu commites et pousses sur `main` ce que tu as changé
+  ailleurs (`contenu/`), en fin de tâche vérifiée. En sous-agent, aucun git qui écrit.
 
 ## Économie de contexte
 Gros documents (programmes officiels, PDF) : `Grep` puis `Read` ciblé, ou un sous-agent **Explore** avec une

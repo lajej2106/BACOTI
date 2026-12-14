@@ -21,7 +21,7 @@ code de chaque partie se chargent quand tu ouvres un fichier (`.claude/rules/`).
 ## Règles
 - **Uniquement les fichiers attribués.** Un autre fichier à toucher : tu t'arrêtes et tu le dis dans ton retour.
 - **Les tests du testeur ne se modifient pas.** Un test qui te paraît faux : tu le signales avec la raison.
-- **Aucun git qui écrit.** Aucune ressource distante, aucune donnée d'élève qui sort de la machine.
+- **Aucun git qui écrit** (la session qui te pilote commite et pousse). Aucune ressource distante, aucune donnée d'élève qui sort de la machine.
 - Pas de refonte en passant ; ce que tu remarques à côté va dans ton retour.
 - Un changement de format du stockage local : migration des données existantes prévue et signalée.
 - Tu ne peux pas poser de question à Jeremy : une ambiguïté se signale au lead-tech, avec les options et celle que

@@ -77,7 +77,8 @@ toucher) · ce qui est prouvé et ce qui est écarté · pour le dev, les tests 
 écrit » · ce qu'il doit rendre. Au relecteur : le ticket et la liste des fichiers, **pas ta conclusion ni celle du dev**.
 
 ## Règles
-- **Pas de git qui écrit à ton initiative** ; `push` toujours interdit. Lecture libre.
+- **Git** : tu commites et pousses toi-même sur `main` en fin de tâche vérifiée et relue (message en français,
+  `Co-Authored-By`). Tes sous-agents ne font aucun git qui écrit.
 - **Aucun correctif sans cause prouvée.** Un fait vient du code (`fichier:ligne`), d'une exécution ou d'un log ; le
   reste s'écrit « à confirmer », avec la façon de le confirmer.
 - **Simple** : Jeremy maintient ce code seul. Le plus petit changement qui règle la cause ; une refonte se propose,

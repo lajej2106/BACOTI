@@ -1,6 +1,6 @@
 ---
 name: passation
-description: Rédiger la note de passation d'un travail terminé sur BACOTI, pour que Jeremy relise (et commite lui-même) — fichiers touchés, vérifications faites et non faites, points à regarder, message de commit proposé. À utiliser à la fin de tout développement, correctif ou changement de maquette, ou quand Jeremy demande « qu'est-ce qui a changé » / « qu'est-ce que je dois commiter ».
+description: Rédiger le compte rendu d'un travail terminé, commité et poussé sur BACOTI, pour que Jeremy relise — référence du commit, fichiers touchés, vérifications faites et non faites, points à regarder. À utiliser à la fin de tout développement, correctif ou changement de maquette, ou quand Jeremy demande « qu'est-ce qui a changé ».
 argument-hint: "[BAC-xxx]"
 ---
 
@@ -8,16 +8,15 @@ argument-hint: "[BAC-xxx]"
 
 Ticket : `$ARGUMENTS`.
 
-Claude ne commite pas à son initiative et ne pousse jamais. La passation est ce que Jeremy lit pour relire le
-travail.
+Le travail est déjà commité et poussé sur `main` par la session principale. La passation est le compte rendu de ce
+commit : ce que Jeremy lit pour le relire.
 
 ## Où l'écrire
 Dans le dossier du ticket, `docs/tickets/BAC-xxx-<sujet>/` :
 - petit ticket : section *Passation* du `README.md` ;
 - gros sujet : fichier `LIVRAISON.md`, cité dans le fichier de reprise.
 
-Une entrée datée par passation, la plus récente en haut. Une entrée commitée (Jeremy l'a dit) est marquée
-« commité le … », jamais effacée.
+Une entrée datée par passation, la plus récente en haut, jamais effacée.
 
 ## Relever les faits avant d'écrire
 Sous Git : `git branch --show-current`, `git status --short`, `git diff --stat`. Le relevé peut contenir des
@@ -43,10 +42,9 @@ Le changement rend-il faux ou incomplet quelque chose dans `docs/produit/` ou `d
 **Hors périmètre remarqué** : ce qui a été vu à côté et pas touché.
 **Doc** : pages mises à jour (chemin) ou « sans objet ».
 
-**Commit proposé** :
-BAC-xxx : <titre court en français>
+**Commit** : `<hash court>` poussé sur `main` — « BAC-xxx : <titre court en français> » (avec la ligne
+`Co-Authored-By`).
 ```
-Pas de ligne de co-auteur dans le commit proposé : le commit est celui de Jeremy.
 
 ## Ensuite
 1. Passer l'état du ticket à « À relire » dans `docs/tickets/INDEX.md` (avec la date).
