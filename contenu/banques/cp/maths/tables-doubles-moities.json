@@ -1,0 +1,1259 @@
+{
+  "plateau": {
+    "id": "cp-maths-tables-doubles-moities",
+    "titre": "Tables d'addition, doubles, moitiés",
+    "niveau": "cp",
+    "matiere": "maths",
+    "attendus": [
+      "CP-MA-13",
+      "CP-MA-14"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CP-MA-TABL-N-001",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-13",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "reponse": "8",
+      "reponsesAcceptees": [
+        "8"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Calcule.",
+      "consigneOrale": "Cinq plus trois, ça fait combien ?",
+      "enonce": "5 + 3 = …",
+      "indice": "Pars de 5 et avance de 3 sur tes doigts.",
+      "explication": "5 + 3 = 8 : depuis 5, on avance de trois : 6, 7, 8.",
+      "verification": "5 + 3 = 8",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-N-002",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-13",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "reponse": "8",
+      "reponsesAcceptees": [
+        "8"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris le nombre qui manque.",
+      "consigneOrale": "Quatre plus combien, ça fait douze ?",
+      "enonce": "4 + … = 12",
+      "indice": "Pars de 4 et compte jusqu'à 12.",
+      "explication": "4 + 8 = 12 : de 4 à 12, il y a huit bonds.",
+      "verification": "4 + 8 = 12",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-N-003",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-13",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris le nombre qui manque.",
+      "consigneOrale": "Dix, c'est sept plus combien ?",
+      "enonce": "10 = 7 + …",
+      "indice": "Combien faut-il ajouter à 7 pour aller jusqu'à 10 ?",
+      "explication": "7 + 3 = 10, donc 10 = 7 + 3.",
+      "verification": "7 + 3 = 10",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-13",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Sept plus cinq, ça fait combien ?",
+      "enonce": "7 + 5 = …",
+      "choix": [
+        "11",
+        "12",
+        "13",
+        "2"
+      ],
+      "reponse": "12",
+      "indice": "Garde 7 dans ta tête, puis avance de 5 : ne compte pas le 7.",
+      "explication": "7 + 5 = 12 : 7 + 3 = 10, puis encore 2, ça fait 12.",
+      "verification": "7 + 5 = 12 ; 11 = erreur « on compte le 7 », 2 = soustraction",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-13",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Choisis le nombre qui manque.",
+      "consigneOrale": "Six plus combien, ça fait dix ?",
+      "enonce": "6 + … = 10",
+      "choix": [
+        "4",
+        "5",
+        "16"
+      ],
+      "reponse": "4",
+      "indice": "Pense à tes deux mains : 6 doigts levés, combien en manque-t-il pour 10 ?",
+      "explication": "6 + 4 = 10 : avec 6 doigts levés, il en reste 4 à lever.",
+      "verification": "6 + 4 = 10 ; 16 = 6 + 10",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-13",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Huit plus deux, ça fait dix. Vrai ou faux ?",
+      "enonce": "8 + 2 = 10",
+      "reponse": true,
+      "indice": "Pars de 8 et avance de 2.",
+      "explication": "C'est vrai : 8, puis 9, puis 10.",
+      "verification": "8 + 2 = 10",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-13",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Six plus trois, ça fait huit. Vrai ou faux ?",
+      "enonce": "6 + 3 = 8",
+      "reponse": false,
+      "indice": "Pars de 6 et avance de 3, sans compter le 6.",
+      "explication": "C'est faux : 6 + 3 = 9 (7, 8, 9).",
+      "verification": "6 + 3 = 9, et non 8",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-N-008",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Relie chaque double à son résultat.",
+      "consigneOrale": "Relie chaque double à son résultat. Le double, c'est deux fois le même nombre.",
+      "paires": [
+        [
+          "double de 2",
+          "4"
+        ],
+        [
+          "double de 5",
+          "10"
+        ],
+        [
+          "double de 7",
+          "14"
+        ],
+        [
+          "double de 9",
+          "18"
+        ]
+      ],
+      "indice": "Le double de 5, c'est 5 + 5.",
+      "explication": "2 + 2 = 4, 5 + 5 = 10, 7 + 7 = 14, 9 + 9 = 18.",
+      "verification": "2+2=4 ; 5+5=10 ; 7+7=14 ; 9+9=18",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "reponse": "12",
+      "reponsesAcceptees": [
+        "12"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris le double.",
+      "consigneOrale": "Quel est le double de six ?",
+      "enonce": "Le double de 6, c'est …",
+      "indice": "Le double de 6, c'est 6 + 6.",
+      "explication": "Le double de 6 est 12, car 6 + 6 = 12.",
+      "verification": "6 + 6 = 12",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Choisis le double.",
+      "consigneOrale": "Quel est le double de quarante ?",
+      "enonce": "Le double de 40, c'est …",
+      "choix": [
+        "8",
+        "80",
+        "60",
+        "42"
+      ],
+      "reponse": "80",
+      "indice": "Le double de 4, c'est 8. Et le double de 4 dizaines ?",
+      "explication": "40 + 40 = 80 : 4 dizaines plus 4 dizaines, ça fait 8 dizaines.",
+      "verification": "40 + 40 = 80 ; 8 = oubli de la dizaine",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-N-011",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris la moitié.",
+      "consigneOrale": "Quelle est la moitié de quatorze ?",
+      "enonce": "La moitié de 14, c'est …",
+      "indice": "Quel nombre ajouté à lui-même fait 14 ?",
+      "explication": "La moitié de 14 est 7, car 7 + 7 = 14.",
+      "verification": "7 + 7 = 14",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Choisis la moitié.",
+      "consigneOrale": "Quelle est la moitié de soixante ?",
+      "enonce": "La moitié de 60, c'est …",
+      "choix": [
+        "3",
+        "30",
+        "20",
+        "120"
+      ],
+      "reponse": "30",
+      "indice": "La moitié de 6, c'est 3. Et la moitié de 6 dizaines ?",
+      "explication": "La moitié de 60 est 30, car 30 + 30 = 60.",
+      "verification": "30 + 30 = 60 ; 3 = oubli de la dizaine ; 120 = double",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "La moitié de cent, c'est cinquante. Vrai ou faux ?",
+      "enonce": "La moitié de 100, c'est 50.",
+      "reponse": true,
+      "indice": "Que fait 50 + 50 ?",
+      "explication": "C'est vrai : 50 + 50 = 100.",
+      "verification": "50 + 50 = 100",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-N-014",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Le double de vingt, c'est vingt-deux. Vrai ou faux ?",
+      "enonce": "Le double de 20, c'est 22.",
+      "reponse": false,
+      "indice": "Le double de 20, c'est 20 + 20.",
+      "explication": "C'est faux : le double de 20 est 40, car 20 + 20 = 40.",
+      "verification": "20 + 20 = 40, et non 22",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-N-015",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Relie chaque moitié à son résultat.",
+      "consigneOrale": "Relie chaque moitié à son résultat. La moitié, c'est partager en deux parts égales.",
+      "paires": [
+        [
+          "moitié de 10",
+          "5"
+        ],
+        [
+          "moitié de 16",
+          "8"
+        ],
+        [
+          "moitié de 20",
+          "10"
+        ],
+        [
+          "moitié de 80",
+          "40"
+        ]
+      ],
+      "indice": "La moitié de 10 : quel nombre plus lui-même fait 10 ?",
+      "explication": "5 + 5 = 10, 8 + 8 = 16, 10 + 10 = 20, 40 + 40 = 80.",
+      "verification": "5+5=10 ; 8+8=16 ; 10+10=20 ; 40+40=80",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-N-016",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-13",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris le nombre qui manque.",
+      "consigneOrale": "Combien plus six, ça fait treize ?",
+      "enonce": "… + 6 = 13",
+      "indice": "Pense à 6 + 6, puis encore un peu.",
+      "explication": "7 + 6 = 13 : 6 + 6 = 12, et un de plus fait 13.",
+      "verification": "7 + 6 = 13",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-N-017",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CP-MA-13",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Relie chaque calcul à son résultat.",
+      "consigneOrale": "Relie chaque calcul à son résultat.",
+      "paires": [
+        [
+          "3 + 4",
+          "7"
+        ],
+        [
+          "2 + 8",
+          "10"
+        ],
+        [
+          "6 + 6",
+          "12"
+        ],
+        [
+          "9 + 5",
+          "14"
+        ]
+      ],
+      "indice": "Commence par le calcul que tu connais le mieux.",
+      "explication": "3 + 4 = 7, 2 + 8 = 10, 6 + 6 = 12, 9 + 5 = 14.",
+      "verification": "3+4=7 ; 2+8=10 ; 6+6=12 ; 9+5=14",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-N-018",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "reponse": "100",
+      "reponsesAcceptees": [
+        "100"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris le double.",
+      "consigneOrale": "Quel est le double de cinquante ?",
+      "enonce": "Le double de 50, c'est …",
+      "indice": "Le double de 5, c'est 10. Et le double de 5 dizaines ?",
+      "explication": "Le double de 50 est 100, car 50 + 50 = 100.",
+      "verification": "50 + 50 = 100",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-13",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Neuf plus six, ça fait combien ?",
+      "enonce": "9 + 6 = …",
+      "choix": [
+        "14",
+        "15",
+        "16"
+      ],
+      "reponse": "15",
+      "indice": "9, c'est presque 10. Que fait 10 + 6 ?",
+      "explication": "9 + 6 = 15 : 10 + 6 = 16, et 9 c'est un de moins, donc 15.",
+      "verification": "9 + 6 = 15 ; 14 = erreur « on compte le 9 »",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-13",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris le nombre qui manque.",
+      "consigneOrale": "Quinze, c'est huit plus combien ?",
+      "enonce": "15 = 8 + …",
+      "indice": "De 8 à 10, combien ? Puis de 10 à 15 ?",
+      "explication": "8 + 7 = 15 : 8 + 2 = 10, puis 10 + 5 = 15 ; 2 + 5 = 7.",
+      "verification": "8 + 7 = 15",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-13",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "reponse": "8",
+      "reponsesAcceptees": [
+        "8"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris le nombre qui manque.",
+      "consigneOrale": "Combien plus sept, ça fait quinze ?",
+      "enonce": "… + 7 = 15",
+      "indice": "Pense à 7 + 7, puis ajoute encore un peu.",
+      "explication": "8 + 7 = 15 : 7 + 7 = 14, et un de plus fait 15.",
+      "verification": "8 + 7 = 15",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-13",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris le nombre qui manque.",
+      "consigneOrale": "Seize, c'est combien plus neuf ?",
+      "enonce": "16 = … + 9",
+      "indice": "9, c'est presque 10. Que faut-il ajouter à 10 pour faire 16 ?",
+      "explication": "7 + 9 = 16 : 10 + 6 = 16, et 9 c'est un de moins que 10, donc il faut un de plus : 7.",
+      "verification": "7 + 9 = 16",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "reponse": "9",
+      "reponsesAcceptees": [
+        "9"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris la moitié.",
+      "consigneOrale": "Quelle est la moitié de dix-huit ?",
+      "enonce": "La moitié de 18, c'est …",
+      "indice": "Quel nombre ajouté à lui-même fait 18 ?",
+      "explication": "La moitié de 18 est 9, car 9 + 9 = 18.",
+      "verification": "9 + 9 = 18",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Choisis la moitié.",
+      "consigneOrale": "Quelle est la moitié de quarante ?",
+      "enonce": "La moitié de 40, c'est …",
+      "choix": [
+        "2",
+        "10",
+        "20",
+        "80"
+      ],
+      "reponse": "20",
+      "indice": "La moitié de 4, c'est 2. Et la moitié de 4 dizaines ?",
+      "explication": "La moitié de 40 est 20, car 20 + 20 = 40.",
+      "verification": "20 + 20 = 40 ; 2 = oubli de la dizaine ; 80 = double ; 10 = quart",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "reponse": "50",
+      "reponsesAcceptees": [
+        "50"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris la moitié.",
+      "consigneOrale": "Quelle est la moitié de cent ?",
+      "enonce": "La moitié de 100, c'est …",
+      "indice": "100, c'est 10 dizaines. Partage les dizaines en deux tas égaux.",
+      "explication": "La moitié de 100 est 50, car 50 + 50 = 100.",
+      "verification": "50 + 50 = 100",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Choisis la moitié.",
+      "consigneOrale": "Quelle est la moitié de seize ?",
+      "enonce": "La moitié de 16, c'est …",
+      "choix": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "reponse": "8",
+      "indice": "Quel nombre ajouté à lui-même fait 16 ?",
+      "explication": "La moitié de 16 est 8, car 8 + 8 = 16.",
+      "verification": "8 + 8 = 16 ; 6+6=12, 7+7=14, 9+9=18",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "reponse": "11",
+      "reponsesAcceptees": [
+        "11"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Calcule en deux étapes.",
+      "consigneOrale": "Prends le double de quatre, puis ajoute trois. Combien ça fait ?",
+      "enonce": "Double de 4, puis + 3 → …",
+      "indice": "Commence par le double de 4. Ensuite seulement, ajoute 3.",
+      "explication": [
+        "Le double de 4, c'est 8.",
+        "8 + 3 = 11."
+      ],
+      "verification": "4 + 4 = 8 ; 8 + 3 = 11",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "reponse": "11",
+      "reponsesAcceptees": [
+        "11"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Calcule en deux étapes.",
+      "consigneOrale": "Prends la moitié de douze, puis ajoute cinq. Combien ça fait ?",
+      "enonce": "Moitié de 12, puis + 5 → …",
+      "indice": "Commence par la moitié de 12. Ensuite seulement, ajoute 5.",
+      "explication": [
+        "La moitié de 12, c'est 6.",
+        "6 + 5 = 11."
+      ],
+      "verification": "6 + 6 = 12 ; 6 + 5 = 11",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-B-009",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-13",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Sept plus huit, c'est pareil que huit plus sept. Vrai ou faux ?",
+      "enonce": "7 + 8 = 8 + 7",
+      "reponse": true,
+      "indice": "Calcule les deux côtés.",
+      "explication": "C'est vrai : les deux font 15. Dans une addition, on peut changer l'ordre.",
+      "verification": "7 + 8 = 15 ; 8 + 7 = 15",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-B-010",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-13",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Neuf plus quatre, ça fait douze. Vrai ou faux ?",
+      "enonce": "9 + 4 = 12",
+      "reponse": false,
+      "indice": "9, c'est presque 10. Que fait 10 + 4 ?",
+      "explication": "C'est faux : 9 + 4 = 13.",
+      "verification": "9 + 4 = 13, et non 12",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-B-011",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "La moitié de soixante, c'est trois. Vrai ou faux ?",
+      "enonce": "La moitié de 60, c'est 3.",
+      "reponse": false,
+      "indice": "Que fait 3 + 3 ? Est-ce que ça fait 60 ?",
+      "explication": "C'est faux : la moitié de 60 est 30, car 30 + 30 = 60.",
+      "verification": "3 + 3 = 6, et non 60 ; 30 + 30 = 60",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-B-012",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Relie chaque calcul à son résultat.",
+      "consigneOrale": "Relie chaque calcul à son résultat. Attention, tout est mélangé.",
+      "paires": [
+        [
+          "double de 8",
+          "16"
+        ],
+        [
+          "moitié de 40",
+          "20"
+        ],
+        [
+          "7 + 6",
+          "13"
+        ],
+        [
+          "moitié de 100",
+          "50"
+        ],
+        [
+          "double de 30",
+          "60"
+        ]
+      ],
+      "indice": "Un double, c'est le nombre plus lui-même. Une moitié, c'est un des deux morceaux égaux.",
+      "explication": "8 + 8 = 16 ; 20 + 20 = 40 ; 7 + 6 = 13 ; 50 + 50 = 100 ; 30 + 30 = 60.",
+      "verification": "8+8=16 ; 20+20=40 ; 7+6=13 ; 50+50=100 ; 30+30=60",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-B-013",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CP-MA-13",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Relie chaque calcul au nombre qui manque.",
+      "consigneOrale": "Relie chaque calcul au nombre qui manque.",
+      "paires": [
+        [
+          "… + 6 = 14",
+          "8"
+        ],
+        [
+          "9 + … = 12",
+          "3"
+        ],
+        [
+          "13 = 7 + …",
+          "6"
+        ],
+        [
+          "10 = 3 + …",
+          "7"
+        ]
+      ],
+      "indice": "Pour chaque calcul, cherche ce qu'il faut ajouter.",
+      "explication": "8 + 6 = 14 ; 9 + 3 = 12 ; 7 + 6 = 13 ; 3 + 7 = 10.",
+      "verification": "8+6=14 ; 9+3=12 ; 7+6=13 ; 3+7=10",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-13",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Quel calcul fait 13 ?",
+      "consigneOrale": "Quel calcul fait treize ?",
+      "choix": [
+        "6 + 6",
+        "7 + 6",
+        "8 + 6",
+        "4 + 8"
+      ],
+      "reponse": "7 + 6",
+      "indice": "Calcule chaque addition, une par une.",
+      "explication": "7 + 6 = 13. Les autres font 12, 14 et 12.",
+      "verification": "6+6=12 ; 7+6=13 ; 8+6=14 ; 4+8=12",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-B-015",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Calcule en deux étapes.",
+      "consigneOrale": "Prends le double de sept, puis ajoute six. Combien ça fait ?",
+      "enonce": "Double de 7, puis + 6 → …",
+      "indice": "Commence par le double de 7. Ensuite, ajoute 6.",
+      "explication": [
+        "Le double de 7, c'est 14.",
+        "14 + 6 = 20."
+      ],
+      "verification": "7 + 7 = 14 ; 14 + 6 = 20",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-B-016",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Calcule en deux étapes.",
+      "consigneOrale": "Prends la moitié de quatre-vingts, puis encore la moitié. Combien ça fait ?",
+      "enonce": "Moitié de 80, puis encore moitié → …",
+      "indice": "Commence par la moitié de 80. Puis cherche la moitié de ce nombre.",
+      "explication": [
+        "La moitié de 80, c'est 40.",
+        "La moitié de 40, c'est 20."
+      ],
+      "verification": "40 + 40 = 80 ; 20 + 20 = 40",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-13",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Choisis le nombre qui manque.",
+      "consigneOrale": "Combien plus huit, ça fait dix-sept ?",
+      "enonce": "… + 8 = 17",
+      "choix": [
+        "8",
+        "9",
+        "10",
+        "25"
+      ],
+      "reponse": "9",
+      "indice": "Pense à 8 + 8, puis ajoute encore un peu.",
+      "explication": "9 + 8 = 17 : 8 + 8 = 16, et un de plus fait 17.",
+      "verification": "9 + 8 = 17 ; 25 = 17 + 8",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-B-018",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-13",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Six plus sept, ça fait quatorze. Vrai ou faux ?",
+      "enonce": "6 + 7 = 14",
+      "reponse": false,
+      "indice": "Pense à 6 + 6, puis un de plus.",
+      "explication": "C'est faux : 6 + 7 = 13, car 6 + 6 = 12 et un de plus fait 13.",
+      "verification": "6 + 7 = 13, et non 14",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-13",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "reponse": "9",
+      "reponsesAcceptees": [
+        "9"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris le nombre qui manque.",
+      "consigneOrale": "Dix-huit, c'est neuf plus combien ?",
+      "enonce": "18 = 9 + …",
+      "indice": "C'est un double que tu connais.",
+      "explication": "9 + 9 = 18 : c'est le double de 9.",
+      "verification": "9 + 9 = 18",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-B-020",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Mémoriser des faits numériques »",
+      "reponse": "100",
+      "reponsesAcceptees": [
+        "100"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Calcule en deux étapes.",
+      "consigneOrale": "Prends le double de quarante, puis ajoute vingt. Combien ça fait ?",
+      "enonce": "Double de 40, puis + 20 → …",
+      "indice": "Commence par le double de 40. Ensuite, ajoute 2 dizaines.",
+      "explication": [
+        "Le double de 40, c'est 80.",
+        "80 + 20 = 100."
+      ],
+      "verification": "40 + 40 = 80 ; 80 + 20 = 100",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-F-001",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-12",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Mémoriser des faits numériques »",
+      "notionSuperieure": "CE1",
+      "reponse": "12",
+      "reponsesAcceptees": [
+        "12"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Calcule. Le signe × veut dire « fois ».",
+      "consigneOrale": "Trois fois quatre, ça fait combien ? Trois fois quatre, c'est quatre plus quatre plus quatre.",
+      "enonce": "3 × 4 = …",
+      "indice": "3 fois 4, c'est 4 + 4 + 4.",
+      "explication": "3 × 4 = 12, car 4 + 4 + 4 = 12.",
+      "verification": "4 + 4 + 4 = 12",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-12",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Mémoriser des faits numériques »",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Deux fois cinq, ça fait combien ?",
+      "enonce": "2 × 5 = …",
+      "choix": [
+        "7",
+        "10",
+        "25",
+        "52"
+      ],
+      "reponse": "10",
+      "indice": "2 fois 5, c'est le double de 5.",
+      "explication": "2 × 5 = 10, car 5 + 5 = 10.",
+      "verification": "5 + 5 = 10 ; 7 = 2 + 5",
+      "chronoSecondes": 6,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Mémoriser des faits numériques »",
+      "notionSuperieure": "CE1",
+      "reponse": "26",
+      "reponsesAcceptees": [
+        "26"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris le double.",
+      "consigneOrale": "Quel est le double de treize ?",
+      "enonce": "Le double de 13, c'est …",
+      "indice": "13, c'est 10 + 3. Prends le double de chaque morceau.",
+      "explication": "Le double de 13 est 26 : le double de 10 est 20, le double de 3 est 6, et 20 + 6 = 26.",
+      "verification": "13 + 13 = 26",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Mémoriser des faits numériques »",
+      "notionSuperieure": "CE1",
+      "reponse": "50",
+      "reponsesAcceptees": [
+        "50"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris le double.",
+      "consigneOrale": "Quel est le double de vingt-cinq ?",
+      "enonce": "Le double de 25, c'est …",
+      "indice": "25, c'est 20 + 5. Prends le double de chaque morceau.",
+      "explication": "Le double de 25 est 50 : le double de 20 est 40, le double de 5 est 10, et 40 + 10 = 50.",
+      "verification": "25 + 25 = 50",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Mémoriser des faits numériques »",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis le double.",
+      "consigneOrale": "Quel est le double de trente-cinq ?",
+      "enonce": "Le double de 35, c'est …",
+      "choix": [
+        "60",
+        "65",
+        "70",
+        "610"
+      ],
+      "reponse": "70",
+      "indice": "35, c'est 30 + 5. Prends le double de chaque morceau.",
+      "explication": "Le double de 35 est 70 : le double de 30 est 60, le double de 5 est 10, et 60 + 10 = 70.",
+      "verification": "35 + 35 = 70 ; 610 = « 6 » et « 10 » collés ; 60 = oubli du double de 5",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-F-006",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Mémoriser des faits numériques »",
+      "notionSuperieure": "CE1",
+      "reponse": "90",
+      "reponsesAcceptees": [
+        "90"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris le double.",
+      "consigneOrale": "Quel est le double de quarante-cinq ?",
+      "enonce": "Le double de 45, c'est …",
+      "indice": "45, c'est 40 + 5. Prends le double de chaque morceau.",
+      "explication": "Le double de 45 est 90 : le double de 40 est 80, le double de 5 est 10, et 80 + 10 = 90.",
+      "verification": "45 + 45 = 90",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-F-007",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Mémoriser des faits numériques »",
+      "notionSuperieure": "CE1",
+      "reponse": "14",
+      "reponsesAcceptees": [
+        "14"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris la moitié.",
+      "consigneOrale": "Quelle est la moitié de vingt-huit ?",
+      "enonce": "La moitié de 28, c'est …",
+      "indice": "28, c'est 20 + 8. Prends la moitié de chaque morceau.",
+      "explication": "La moitié de 28 est 14 : la moitié de 20 est 10, la moitié de 8 est 4, et 10 + 4 = 14.",
+      "verification": "14 + 14 = 28",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Mémoriser des faits numériques »",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis la moitié.",
+      "consigneOrale": "Quelle est la moitié de vingt-six ?",
+      "enonce": "La moitié de 26, c'est …",
+      "choix": [
+        "12",
+        "13",
+        "23",
+        "52"
+      ],
+      "reponse": "13",
+      "indice": "26, c'est 20 + 6. Prends la moitié de chaque morceau.",
+      "explication": "La moitié de 26 est 13 : la moitié de 20 est 10, la moitié de 6 est 3, et 10 + 3 = 13.",
+      "verification": "13 + 13 = 26 ; 52 = double",
+      "chronoSecondes": 6,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les quatre opérations »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Quinze est un nombre pair. Vrai ou faux ? Un nombre pair se partage en deux parts égales, sans reste.",
+      "enonce": "15 est un nombre pair.",
+      "reponse": false,
+      "indice": "Peux-tu partager 15 jetons en deux tas égaux, sans qu'il en reste ?",
+      "explication": "C'est faux : 7 + 7 = 14 et 8 + 8 = 16, alors 15 ne se partage pas en deux parts égales. 15 est impair.",
+      "verification": "15 = 7 + 8 ; 15 n'est le double d'aucun nombre entier ; chiffre des unités 5 → impair",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-F-010",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les quatre opérations »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dix-huit est un nombre pair. Vrai ou faux ?",
+      "enonce": "18 est un nombre pair.",
+      "reponse": true,
+      "indice": "18, est-ce le double d'un nombre ?",
+      "explication": "C'est vrai : 18 = 9 + 9, c'est le double de 9. 18 est pair.",
+      "verification": "9 + 9 = 18 ; chiffre des unités 8 → pair",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-F-011",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CP-MA-12",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Mémoriser des faits numériques »",
+      "notionSuperieure": "CE1",
+      "consigne": "Relie chaque calcul à son résultat. × veut dire « fois ».",
+      "consigneOrale": "Relie chaque calcul à son résultat. Le signe fois veut dire : on ajoute plusieurs fois le même nombre.",
+      "paires": [
+        [
+          "2 × 3",
+          "6"
+        ],
+        [
+          "3 × 3",
+          "9"
+        ],
+        [
+          "5 × 4",
+          "20"
+        ],
+        [
+          "10 × 3",
+          "30"
+        ]
+      ],
+      "indice": "2 × 3, c'est 3 + 3.",
+      "explication": "3 + 3 = 6 ; 3 + 3 + 3 = 9 ; 4 + 4 + 4 + 4 + 4 = 20 ; 10 fois 3, c'est 3 dizaines : 30.",
+      "verification": "2×3=6 ; 3×3=9 ; 5×4=20 ; 10×3=30",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les fractions »",
+      "notionSuperieure": "CE1",
+      "consigne": "Le quart, c'est la moitié de la moitié. Combien vaut le quart de 8 ?",
+      "consigneOrale": "Le quart, c'est la moitié de la moitié. Combien vaut le quart de huit ?",
+      "choix": [
+        "2",
+        "4",
+        "6",
+        "12"
+      ],
+      "reponse": "2",
+      "indice": "Prends la moitié de 8, puis encore la moitié.",
+      "explication": [
+        "La moitié de 8, c'est 4.",
+        "La moitié de 4, c'est 2. Le quart de 8 est 2."
+      ],
+      "verification": "8 ÷ 4 = 2 ; 2 + 2 + 2 + 2 = 8 ; 4 = moitié seulement",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-F-013",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Mémoriser des faits numériques »",
+      "notionSuperieure": "CE1",
+      "reponse": "100",
+      "reponsesAcceptees": [
+        "100"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Calcule.",
+      "consigneOrale": "Quatre fois vingt-cinq, ça fait combien ?",
+      "enonce": "4 × 25 = …",
+      "indice": "25 + 25, c'est le double de 25. Et deux fois ce double ?",
+      "explication": [
+        "25 + 25 = 50.",
+        "50 + 50 = 100. Donc 4 × 25 = 100."
+      ],
+      "verification": "25 + 25 + 25 + 25 = 100",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-F-014",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Mémoriser des faits numériques »",
+      "notionSuperieure": "CE1",
+      "consigne": "Relie chaque double à son résultat.",
+      "consigneOrale": "Relie chaque double à son résultat.",
+      "paires": [
+        [
+          "double de 11",
+          "22"
+        ],
+        [
+          "double de 12",
+          "24"
+        ],
+        [
+          "double de 14",
+          "28"
+        ],
+        [
+          "double de 15",
+          "30"
+        ]
+      ],
+      "indice": "Double de 12 : le double de 10, plus le double de 2.",
+      "explication": "11 + 11 = 22 ; 12 + 12 = 24 ; 14 + 14 = 28 ; 15 + 15 = 30.",
+      "verification": "11+11=22 ; 12+12=24 ; 14+14=28 ; 15+15=30",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-F-015",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Mémoriser des faits numériques »",
+      "notionSuperieure": "CE1",
+      "reponse": "12",
+      "reponsesAcceptees": [
+        "12"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris la moitié.",
+      "consigneOrale": "Quelle est la moitié de vingt-quatre ?",
+      "enonce": "La moitié de 24, c'est …",
+      "indice": "24, c'est 20 + 4. Prends la moitié de chaque morceau.",
+      "explication": "La moitié de 24 est 12 : la moitié de 20 est 10, la moitié de 4 est 2, et 10 + 2 = 12.",
+      "verification": "12 + 12 = 24",
+      "chronoSecondes": 6,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-F-016",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-14",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les quatre opérations »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel nombre est impair ?",
+      "consigneOrale": "Quel nombre est impair ? Un nombre impair ne se partage pas en deux parts égales.",
+      "choix": [
+        "8",
+        "12",
+        "17",
+        "20"
+      ],
+      "reponse": "17",
+      "indice": "Cherche le nombre qui n'est le double d'aucun nombre.",
+      "explication": "17 est impair : 8 + 8 = 16 et 9 + 9 = 18, il n'y a pas de double qui fait 17.",
+      "verification": "8 = 4+4 ; 12 = 6+6 ; 20 = 10+10 ; 17 = 8+9 → impair",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-F-017",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-12",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les quatre opérations »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Six fois deux, c'est pareil que deux fois six. Vrai ou faux ?",
+      "enonce": "6 × 2 = 2 × 6",
+      "reponse": true,
+      "indice": "Calcule les deux côtés.",
+      "explication": "C'est vrai : les deux font 12. 2 + 2 + 2 + 2 + 2 + 2 = 12 et 6 + 6 = 12.",
+      "verification": "6 × 2 = 12 ; 2 × 6 = 12",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-F-018",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-12",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Mémoriser des faits numériques »",
+      "notionSuperieure": "CE1",
+      "reponse": "25",
+      "reponsesAcceptees": [
+        "25"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Calcule.",
+      "consigneOrale": "Cinq fois cinq, ça fait combien ?",
+      "enonce": "5 × 5 = …",
+      "indice": "5 × 5, c'est 5 + 5 + 5 + 5 + 5.",
+      "explication": "5 × 5 = 25 : 5, 10, 15, 20, 25.",
+      "verification": "5 + 5 + 5 + 5 + 5 = 25",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-TABL-F-019",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-12",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Mémoriser des faits numériques »",
+      "notionSuperieure": "CE1",
+      "reponse": "70",
+      "reponsesAcceptees": [
+        "70"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Calcule.",
+      "consigneOrale": "Dix fois sept, ça fait combien ?",
+      "enonce": "10 × 7 = …",
+      "indice": "10 fois 7, c'est 7 dizaines.",
+      "explication": "10 × 7 = 70 : 7 dizaines, c'est 70.",
+      "verification": "7 × 10 = 70",
+      "chronoSecondes": 6,
+      "statut": "relu"
+    }
+  ]
+}

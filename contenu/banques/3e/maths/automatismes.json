@@ -1,0 +1,1307 @@
+{
+  "plateau": {
+    "id": "3e-maths-automatismes",
+    "titre": "Automatismes du brevet",
+    "niveau": "3e",
+    "matiere": "maths",
+    "attendus": [
+      "3E-MA-01",
+      "3E-MA-02",
+      "3E-MA-04",
+      "3E-MA-06",
+      "3E-MA-10",
+      "3E-MA-11",
+      "3E-MA-20",
+      "3E-MA-37",
+      "3E-MA-40",
+      "3E-MA-42"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-MA-AUTO-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-37",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis l’écriture décimale.",
+      "enonce": "3/4 = ?",
+      "choix": [
+        "0,34",
+        "0,75",
+        "3,4",
+        "0,3"
+      ],
+      "reponse": "0,75",
+      "indice": "3/4, c’est trois quarts : un quart vaut 0,25.",
+      "explication": "1/4 = 0,25, donc 3/4 = 3 × 0,25 = 0,75.",
+      "verification": "3 ÷ 4 = 0,75.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-N-002",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-37",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule de tête.",
+      "enonce": "25 % de 400 = ?",
+      "reponse": "100",
+      "indice": "25 %, c’est le quart.",
+      "explication": "25 % = 1/4 ; le quart de 400 est 100.",
+      "verification": "400 ÷ 4 = 100.",
+      "reponsesAcceptees": [
+        "100"
+      ],
+      "clavier": "chiffres",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-N-003",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-37",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "(−7) + 12 = ?",
+      "reponse": "5",
+      "indice": "Les signes sont différents : fais la différence des distances à zéro.",
+      "explication": "12 − 7 = 5 et 12 est le plus éloigné de zéro : le résultat est positif.",
+      "verification": "−7 + 12 = 5.",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-N-004",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-37",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "(−6) × 4 = ?",
+      "reponse": "−24",
+      "indice": "Un seul facteur négatif : quel signe pour le produit ?",
+      "explication": "6 × 4 = 24 ; un facteur négatif → produit négatif : −24.",
+      "verification": "(−6) × 4 = −24.",
+      "reponsesAcceptees": [
+        "−24",
+        "-24"
+      ],
+      "clavier": "chiffres",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-N-005",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-37",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "3 + 4 × 2 = 14",
+      "reponse": false,
+      "indice": "Quelle opération passe en premier ?",
+      "explication": "La multiplication passe avant l’addition : 3 + 8 = 11, pas 14.",
+      "verification": "4 × 2 = 8 ; 3 + 8 = 11 ≠ 14.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-01",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne valeur.",
+      "enonce": "2³ = ?",
+      "choix": [
+        "6",
+        "8",
+        "9",
+        "5"
+      ],
+      "reponse": "8",
+      "indice": "2³, c’est 2 multiplié trois fois par lui-même.",
+      "explication": "2³ = 2 × 2 × 2 = 8 (et pas 2 × 3).",
+      "verification": "2 × 2 = 4 ; 4 × 2 = 8.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-01",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne valeur.",
+      "enonce": "10⁻³ = ?",
+      "choix": [
+        "−1 000",
+        "0,001",
+        "0,000 1",
+        "−0,001"
+      ],
+      "reponse": "0,001",
+      "indice": "Un exposant négatif ne rend pas le nombre négatif.",
+      "explication": "10⁻³ = 1/10³ = 1/1 000 = 0,001.",
+      "verification": "1 ÷ 1 000 = 0,001 (3 chiffres après la virgule).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-04",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Choisis la bonne valeur.",
+      "enonce": "10⁴ = ?",
+      "choix": [
+        "1 000",
+        "10 000",
+        "40",
+        "100 000"
+      ],
+      "reponse": "10 000",
+      "indice": "Compte les zéros : l’exposant te les donne.",
+      "explication": "10⁴ = 1 suivi de 4 zéros = 10 000.",
+      "verification": "10 × 10 × 10 × 10 = 10 000.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-06",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Écris la fraction irréductible.",
+      "enonce": "6/8 = ?",
+      "reponse": "3/4",
+      "reponsesAcceptees": [
+        "3/4"
+      ],
+      "indice": "6 et 8 sont tous les deux pairs.",
+      "explication": "On divise le numérateur et le dénominateur par 2 : 6/8 = 3/4.",
+      "verification": "6 ÷ 2 = 3 ; 8 ÷ 2 = 4 ; 3 et 4 n’ont pas de diviseur commun autre que 1.",
+      "clavier": "calcul",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-N-010",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-02",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Calcule.",
+      "enonce": "2/7 + 3/7 = ?",
+      "reponse": "5/7",
+      "reponsesAcceptees": [
+        "5/7"
+      ],
+      "indice": "Même dénominateur : il ne change pas.",
+      "explication": "On ajoute les numérateurs et on garde le dénominateur : 5/7.",
+      "verification": "2 + 3 = 5 ; dénominateur 7 → 5/7.",
+      "clavier": "calcul",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-N-011",
+      "intensite": "normal",
+      "type": "placer",
+      "attendu": "3E-MA-37",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Place 3/2 sur la droite.",
+      "enonce": "Où se trouve 3/2 ?",
+      "droite": {
+        "min": 0,
+        "max": 3,
+        "pas": 0.5
+      },
+      "reponse": 1.5,
+      "tolerance": 0,
+      "indice": "3/2, c’est trois moitiés.",
+      "explication": "3/2 = 1,5 : entre 1 et 2, au milieu.",
+      "verification": "3 ÷ 2 = 1,5.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-N-012",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Résous l’équation.",
+      "enonce": "x + 9 = 5",
+      "reponse": "−4",
+      "indice": "Enlève 9 des deux côtés.",
+      "explication": "x = 5 − 9 = −4.",
+      "verification": "−4 + 9 = 5 ✓.",
+      "reponsesAcceptees": [
+        "−4",
+        "x=−4",
+        "x = −4",
+        "-4",
+        "x=-4",
+        "x = -4"
+      ],
+      "clavier": "calcul",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-N-013",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Résous l’équation.",
+      "enonce": "3x = 21",
+      "reponse": "7",
+      "indice": "Divise les deux côtés par le même nombre.",
+      "explication": "x = 21 ÷ 3 = 7.",
+      "verification": "3 × 7 = 21 ✓.",
+      "reponsesAcceptees": [
+        "7",
+        "x=7",
+        "x = 7"
+      ],
+      "clavier": "calcul",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-10",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis le développement.",
+      "enonce": "(x + 5)(x − 5) = ?",
+      "choix": [
+        "x² − 25",
+        "x² + 25",
+        "x² − 10x + 25",
+        "x² − 10"
+      ],
+      "reponse": "x² − 25",
+      "indice": "Développe : x × x, puis x × (−5), puis 5 × x, puis 5 × (−5).",
+      "explication": "x² − 5x + 5x − 25 = x² − 25.",
+      "verification": "x = 2 : (7)(−3) = −21 et 4 − 25 = −21 ✓.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-N-015",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-40",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La moyenne de 4 ; 8 ; 12 est 8.",
+      "reponse": true,
+      "indice": "Additionne les valeurs, puis divise par leur nombre.",
+      "explication": "(4 + 8 + 12) ÷ 3 = 24 ÷ 3 = 8.",
+      "verification": "4 + 8 + 12 = 24 ; 24 ÷ 3 = 8.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-N-016",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-40",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Donne la médiane.",
+      "enonce": "3 ; 8 ; 5 ; 12 ; 7",
+      "reponse": "7",
+      "indice": "Range d’abord les valeurs dans l’ordre.",
+      "explication": "Rangée : 3 ; 5 ; 7 ; 8 ; 12. La valeur du milieu est 7.",
+      "verification": "5 valeurs → la 3e : 7.",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "clavier": "chiffres",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-42",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Convertis.",
+      "enonce": "2,5 km = ?",
+      "choix": [
+        "250 m",
+        "2 500 m",
+        "25 000 m",
+        "25 m"
+      ],
+      "reponse": "2 500 m",
+      "indice": "1 km = 1 000 m.",
+      "explication": "2,5 × 1 000 = 2 500 m.",
+      "verification": "2,5 km = 2 km + 500 m = 2 500 m.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-N-018",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Calcule le nouveau prix (en €).",
+      "enonce": "Un livre à 50 € augmente de 10 %.",
+      "reponse": "55",
+      "reponsesAcceptees": [
+        "55",
+        "55,00",
+        "55.00",
+        "55,0",
+        "55.0"
+      ],
+      "indice": "10 % de 50, c’est le dixième de 50.",
+      "explication": "10 % de 50 = 5 ; 50 + 5 = 55 €.",
+      "verification": "50 × 1,1 = 55.",
+      "clavier": "chiffres",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-N-019",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-37",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "123 est divisible par 3.",
+      "reponse": true,
+      "indice": "Additionne les chiffres de 123.",
+      "explication": "1 + 2 + 3 = 6, et 6 est dans la table de 3 : 123 est divisible par 3.",
+      "verification": "123 = 3 × 41.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-42",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis l’aire.",
+      "enonce": "Rectangle de 6 cm sur 4 cm.",
+      "choix": [
+        "20 cm²",
+        "24 cm²",
+        "10 cm²",
+        "24 cm"
+      ],
+      "reponse": "24 cm²",
+      "indice": "Aire d’un rectangle : longueur × largeur.",
+      "explication": "6 × 4 = 24 cm² (20 cm serait le périmètre).",
+      "verification": "6 × 4 = 24 ; unité d’aire : cm².",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-N-021",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-37",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "9² = 18",
+      "reponse": false,
+      "indice": "9², c’est 9 multiplié par lui-même.",
+      "explication": "9² = 9 × 9 = 81, pas 9 × 2.",
+      "verification": "9 × 9 = 81 ≠ 18.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-02",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Calcule.",
+      "enonce": "2/3 + 1/4 = ?",
+      "choix": [
+        "3/7",
+        "11/12",
+        "3/12",
+        "2/12"
+      ],
+      "reponse": "11/12",
+      "indice": "Mets d’abord les deux fractions sur le même dénominateur.",
+      "explication": [
+        "2/3 = 8/12 et 1/4 = 3/12.",
+        "8/12 + 3/12 = 11/12."
+      ],
+      "verification": "2/3 + 1/4 ≈ 0,667 + 0,25 = 0,917 ≈ 11/12.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-02",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Calcule.",
+      "enonce": "(2/3) ÷ (4/5) = ?",
+      "choix": [
+        "8/15",
+        "5/6",
+        "6/5",
+        "2/15"
+      ],
+      "reponse": "5/6",
+      "indice": "Diviser par une fraction, c’est multiplier par son inverse.",
+      "explication": [
+        "2/3 × 5/4 = 10/12.",
+        "10/12 = 5/6."
+      ],
+      "verification": "(2/3) ÷ (4/5) ≈ 0,667 ÷ 0,8 = 0,833 = 5/6.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-06",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Écris la fraction irréductible.",
+      "enonce": "66/30 = ?",
+      "reponse": "11/5",
+      "reponsesAcceptees": [
+        "11/5"
+      ],
+      "indice": "Cherche le plus grand diviseur commun à 66 et 30.",
+      "explication": "66 = 6 × 11 et 30 = 6 × 5 : 66/30 = 11/5.",
+      "verification": "11 et 5 sont premiers entre eux ; 11 × 6 = 66, 5 × 6 = 30.",
+      "clavier": "calcul",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-04",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Notation scientifique ?",
+      "enonce": "0,000 52",
+      "choix": [
+        "5,2 × 10⁴",
+        "52 × 10⁻⁵",
+        "5,2 × 10⁻⁴",
+        "5,2 × 10⁻³"
+      ],
+      "reponse": "5,2 × 10⁻⁴",
+      "indice": "Le nombre est plus petit que 1 : l’exposant est négatif.",
+      "explication": "On décale la virgule de 4 rangs vers la droite pour obtenir 5,2 : 5,2 × 10⁻⁴.",
+      "verification": "5,2 ÷ 10 000 = 0,000 52.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-04",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Notation scientifique ?",
+      "enonce": "52 000",
+      "choix": [
+        "52 × 10³",
+        "5,2 × 10⁴",
+        "5,2 × 10³",
+        "0,52 × 10⁵"
+      ],
+      "reponse": "5,2 × 10⁴",
+      "indice": "Le premier nombre doit être entre 1 et 10 (10 exclu).",
+      "explication": "52 000 = 5,2 × 10 000 = 5,2 × 10⁴ ; 52 × 10³ a la bonne valeur mais 52 > 10.",
+      "verification": "5,2 × 10 000 = 52 000.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-01",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Simplifie.",
+      "enonce": "10⁵ × 10⁻² = ?",
+      "choix": [
+        "10³",
+        "10⁻¹⁰",
+        "10⁷",
+        "1"
+      ],
+      "reponse": "10³",
+      "indice": "10⁵ = 100 000 et 10⁻² = 0,01.",
+      "explication": "100 000 × 0,01 = 1 000 = 10³.",
+      "verification": "5 + (−2) = 3.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-37",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "−3² = ?",
+      "choix": [
+        "9",
+        "−9",
+        "−6",
+        "6"
+      ],
+      "reponse": "−9",
+      "indice": "Sans parenthèses, le carré ne porte que sur le 3.",
+      "explication": "−3² = −(3 × 3) = −9 ; c’est (−3)² qui vaut 9.",
+      "verification": "3² = 9, puis le signe moins : −9.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-37",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "(−2,5) × 4 − 3 = ?",
+      "reponse": "−13",
+      "indice": "Multiplication d’abord.",
+      "explication": "(−2,5) × 4 = −10 ; −10 − 3 = −13.",
+      "verification": "2,5 × 4 = 10 ; −10 − 3 = −13.",
+      "reponsesAcceptees": [
+        "−13",
+        "-13"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Résous (fraction irréductible).",
+      "enonce": "7x = 5",
+      "reponse": "5/7",
+      "indice": "On divise, on ne soustrait pas.",
+      "explication": "x = 5 ÷ 7 = 5/7.",
+      "verification": "7 × 5/7 = 5 ✓.",
+      "reponsesAcceptees": [
+        "5/7",
+        "x=5/7",
+        "x = 5/7"
+      ],
+      "clavier": "calcul",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-010",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Résous.",
+      "enonce": "−3x = 12",
+      "reponse": "−4",
+      "indice": "Divise par −3, signe compris.",
+      "explication": "x = 12 ÷ (−3) = −4.",
+      "verification": "−3 × (−4) = 12 ✓.",
+      "reponsesAcceptees": [
+        "−4",
+        "x=−4",
+        "x = −4",
+        "-4",
+        "x=-4",
+        "x = -4"
+      ],
+      "clavier": "calcul",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-011",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Résous.",
+      "enonce": "2x + 7 = 4",
+      "reponse": "−3/2",
+      "reponsesAcceptees": [
+        "−3/2",
+        "x=−3/2",
+        "x = −3/2",
+        "-3/2",
+        "x=-3/2",
+        "x = -3/2",
+        "−1,5",
+        "x=−1,5",
+        "x = −1,5",
+        "−1.5",
+        "x=−1.5",
+        "x = −1.5",
+        "-1,5",
+        "x=-1,5",
+        "x = -1,5",
+        "-1.5",
+        "x=-1.5",
+        "x = -1.5"
+      ],
+      "indice": "Enlève 7 des deux côtés, puis divise.",
+      "explication": [
+        "2x = 4 − 7 = −3.",
+        "x = −3/2 = −1,5."
+      ],
+      "verification": "2 × (−1,5) + 7 = −3 + 7 = 4 ✓.",
+      "clavier": "calcul",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-10",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Factorise.",
+      "enonce": "x² − 64",
+      "choix": [
+        "(x − 8)²",
+        "(x − 8)(x + 8)",
+        "(x − 32)(x + 32)",
+        "(x + 8)²"
+      ],
+      "reponse": "(x − 8)(x + 8)",
+      "indice": "64 est le carré de quel nombre ? Pense à a² − b².",
+      "explication": "x² − 64 = x² − 8² = (x − 8)(x + 8).",
+      "verification": "(x − 8)(x + 8) = x² + 8x − 8x − 64 = x² − 64 ✓.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-10",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Factorise.",
+      "enonce": "9x² − 25",
+      "choix": [
+        "(9x − 5)(9x + 5)",
+        "(3x − 5)(3x + 5)",
+        "(3x − 5)²",
+        "(3x − 25)(3x + 25)"
+      ],
+      "reponse": "(3x − 5)(3x + 5)",
+      "indice": "9x² est le carré de quoi ? Et 25 ?",
+      "explication": "9x² − 25 = (3x)² − 5² = (3x − 5)(3x + 5).",
+      "verification": "(3x − 5)(3x + 5) = 9x² + 15x − 15x − 25 = 9x² − 25 ✓.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Par quoi multiplier ?",
+      "enonce": "Baisse de 20 %",
+      "choix": [
+        "× 0,2",
+        "× 0,8",
+        "× 1,2",
+        "× 0,02"
+      ],
+      "reponse": "× 0,8",
+      "indice": "Après la baisse, il reste quel pourcentage du prix ?",
+      "explication": "100 % − 20 % = 80 % : on multiplie par 0,8.",
+      "verification": "1 − 20/100 = 0,8.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-015",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Baisse de combien de % ? (nombre seul)",
+      "enonce": "Multiplier par 0,85",
+      "reponse": "15",
+      "indice": "0,85 = 85 %. Combien manque-t-il pour 100 % ?",
+      "explication": "1 − 0,85 = 0,15 : baisse de 15 %.",
+      "verification": "100 % − 85 % = 15 %.",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-016",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-40",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La médiane de 2 ; 9 ; 4 ; 11 ; 6 ; 8 est 7.",
+      "reponse": true,
+      "indice": "Range la série ; 6 valeurs : il y a deux valeurs au milieu.",
+      "explication": "Rangée : 2 ; 4 ; 6 ; 8 ; 9 ; 11. Médiane = (6 + 8) ÷ 2 = 7.",
+      "verification": "(6 + 8) ÷ 2 = 7.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-017",
+      "intensite": "bouillant",
+      "type": "placer",
+      "attendu": "3E-MA-40",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Place la probabilité.",
+      "enonce": "Urne : 3 boules rouges, 5 bleues. Probabilité de tirer une rouge ?",
+      "droite": {
+        "min": 0,
+        "max": 1,
+        "pas": 0.125
+      },
+      "reponse": 0.375,
+      "tolerance": 0,
+      "indice": "Combien de boules en tout ? Combien de rouges ?",
+      "explication": "3 rouges sur 8 boules : 3/8 = 0,375.",
+      "verification": "3 + 5 = 8 ; 3 ÷ 8 = 0,375.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-42",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Convertis.",
+      "enonce": "3 m² = ?",
+      "choix": [
+        "300 cm²",
+        "3 000 cm²",
+        "30 000 cm²",
+        "300 000 cm²"
+      ],
+      "reponse": "30 000 cm²",
+      "indice": "1 m = 100 cm, donc 1 m² = 100 × 100 cm².",
+      "explication": "1 m² = 10 000 cm² ; 3 m² = 30 000 cm².",
+      "verification": "3 × 10 000 = 30 000.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-42",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Convertis.",
+      "enonce": "2,5 L = ?",
+      "choix": [
+        "25 cm³",
+        "250 cm³",
+        "2 500 cm³",
+        "25 000 cm³"
+      ],
+      "reponse": "2 500 cm³",
+      "indice": "1 L = 1 dm³ = 1 000 cm³.",
+      "explication": "2,5 × 1 000 = 2 500 cm³.",
+      "verification": "1 L = 1 000 cm³ ; 2,5 × 1 000 = 2 500.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-020",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-37",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "4 527 est divisible par 9.",
+      "reponse": true,
+      "indice": "Additionne les chiffres.",
+      "explication": "4 + 5 + 2 + 7 = 18, et 18 est dans la table de 9.",
+      "verification": "4 527 = 9 × 503.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-B-021",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-42",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Convertis en m/s (nombre seul).",
+      "enonce": "72 km/h = ? m/s",
+      "reponse": "20",
+      "indice": "72 km = 72 000 m et 1 h = 3 600 s.",
+      "explication": "72 000 m ÷ 3 600 s = 20 m/s.",
+      "verification": "20 × 3 600 = 72 000.",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-F-001",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-02",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Calcule.",
+      "enonce": "1/2 + 2/3 × 3/4 = ?",
+      "reponse": "1",
+      "reponsesAcceptees": [
+        "1",
+        "1/1"
+      ],
+      "indice": "Priorités !",
+      "explication": [
+        "2/3 × 3/4 = 6/12 = 1/2.",
+        "1/2 + 1/2 = 1."
+      ],
+      "verification": "0,5 + 0,5 = 1.",
+      "clavier": "calcul",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-02",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Calcule (irréductible).",
+      "enonce": "(1/3 − 1/4) ÷ (1/6) = ?",
+      "reponse": "1/2",
+      "reponsesAcceptees": [
+        "1/2",
+        "0,5",
+        "0.5"
+      ],
+      "indice": "Parenthèse d’abord, puis multiplie par l’inverse.",
+      "explication": [
+        "1/3 − 1/4 = 4/12 − 3/12 = 1/12.",
+        "1/12 × 6 = 6/12 = 1/2."
+      ],
+      "verification": "(1/12) ÷ (1/6) = 6/12 = 0,5.",
+      "clavier": "calcul",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-04",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Notation scientifique ?",
+      "enonce": "(6 × 10⁵) × (4 × 10⁻²)",
+      "choix": [
+        "24 × 10³",
+        "2,4 × 10⁴",
+        "2,4 × 10³",
+        "10 × 10³"
+      ],
+      "reponse": "2,4 × 10⁴",
+      "indice": "Nombres ensemble, puissances de 10 ensemble, puis vérifie le premier facteur.",
+      "explication": [
+        "6 × 4 = 24 ; 10⁵ × 10⁻² = 10³.",
+        "24 × 10³ = 2,4 × 10⁴."
+      ],
+      "verification": "600 000 × 0,04 = 24 000 = 2,4 × 10⁴.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-04",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Notation scientifique ?",
+      "enonce": "(8 × 10⁻³) ÷ (2 × 10⁻⁵)",
+      "choix": [
+        "4 × 10²",
+        "4 × 10⁻⁸",
+        "4 × 10⁻²",
+        "6 × 10²"
+      ],
+      "reponse": "4 × 10²",
+      "indice": "Diviser par 10⁻⁵, c’est multiplier par 10⁵.",
+      "explication": "8 ÷ 2 = 4 ; 10⁻³ ÷ 10⁻⁵ = 10² : 4 × 10².",
+      "verification": "0,008 ÷ 0,000 02 = 400.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-01",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis.",
+      "enonce": "2⁻³ = ?",
+      "choix": [
+        "−8",
+        "−6",
+        "1/8",
+        "1/6"
+      ],
+      "reponse": "1/8",
+      "indice": "Exposant négatif = inverse.",
+      "explication": "2⁻³ = 1/2³ = 1/8.",
+      "verification": "2³ = 8 ; 1/8 = 0,125 = 2⁻³.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-20",
+      "source": "Programme de mathématiques de 2de, arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026 (prolonge les attendus de 3e, BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Évolution totale ?",
+      "enonce": "+20 % puis −20 %",
+      "choix": [
+        "0 %",
+        "−4 %",
+        "+4 %",
+        "−40 %"
+      ],
+      "reponse": "−4 %",
+      "indice": "Multiplie les deux coefficients.",
+      "explication": "1,2 × 0,8 = 0,96 : baisse de 4 %.",
+      "verification": "100 € → 120 € → 96 €.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-F-007",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Programme de mathématiques de 2de, arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026 (prolonge les attendus de 3e, BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Baisse de combien de % pour revenir au prix de départ ? (nombre seul)",
+      "enonce": "Un prix a augmenté de 25 %.",
+      "reponse": "20",
+      "indice": "Cherche le coefficient qui annule × 1,25.",
+      "explication": "1 ÷ 1,25 = 0,8 : il faut une baisse de 20 %, pas de 25 %.",
+      "verification": "100 → 125 ; 125 × 0,8 = 100.",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-10",
+      "source": "Programme de mathématiques de 2de, arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026 (prolonge les attendus de 3e, BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Développe.",
+      "enonce": "(x + 3)²",
+      "choix": [
+        "x² + 9",
+        "x² + 3x + 9",
+        "x² + 6x + 9",
+        "x² + 6x + 6"
+      ],
+      "reponse": "x² + 6x + 9",
+      "indice": "(x + 3)² = (x + 3)(x + 3) : n’oublie pas les doubles produits.",
+      "explication": "(a + b)² = a² + 2ab + b² : x² + 6x + 9.",
+      "verification": "x = 1 : 4² = 16 et 1 + 6 + 9 = 16 ✓.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-10",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Factorise complètement.",
+      "enonce": "16x² − 144",
+      "choix": [
+        "16(x − 3)(x + 3)",
+        "16(x − 9)(x + 9)",
+        "(4x − 12)²",
+        "16(x − 3)²"
+      ],
+      "reponse": "16(x − 3)(x + 3)",
+      "indice": "Mets d’abord 16 en facteur.",
+      "explication": [
+        "16x² − 144 = 16(x² − 9).",
+        "x² − 9 = (x − 3)(x + 3)."
+      ],
+      "verification": "16(x² − 9) = 16x² − 144 ✓.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-F-010",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Résous.",
+      "enonce": "5(7 − 2,2x) = 9 − 6x",
+      "reponse": "5,2",
+      "reponsesAcceptees": [
+        "5,2",
+        "x=5,2",
+        "x = 5,2",
+        "5.2",
+        "x=5.2",
+        "x = 5.2",
+        "26/5",
+        "x=26/5",
+        "x = 26/5"
+      ],
+      "indice": "Développe, puis regroupe les x d’un côté.",
+      "explication": [
+        "35 − 11x = 9 − 6x.",
+        "26 = 5x, donc x = 5,2."
+      ],
+      "verification": "5 × (7 − 11,44) = −22,2 et 9 − 31,2 = −22,2 ✓.",
+      "clavier": "calcul",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-11",
+      "source": "Programme de mathématiques de 2de, arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026 (prolonge les attendus de 3e, BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis les solutions.",
+      "enonce": "−2x + 6 < 0",
+      "choix": [
+        "x < 3",
+        "x > 3",
+        "x < −3",
+        "x > −3"
+      ],
+      "reponse": "x > 3",
+      "indice": "Diviser par un nombre négatif change le sens.",
+      "explication": [
+        "−2x < −6.",
+        "On divise par −2 : le sens change, x > 3."
+      ],
+      "verification": "x = 4 : −8 + 6 = −2 < 0 ✓ ; x = 0 : 6 < 0 ✗.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-F-012",
+      "intensite": "feu",
+      "type": "placer",
+      "attendu": "3E-MA-37",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Place le résultat.",
+      "enonce": "(−1,5) × 2 + 4,5",
+      "droite": {
+        "min": -5,
+        "max": 5,
+        "pas": 0.5
+      },
+      "reponse": 1.5,
+      "tolerance": 0,
+      "indice": "Multiplication d’abord.",
+      "explication": "(−1,5) × 2 = −3 ; −3 + 4,5 = 1,5.",
+      "verification": "−3 + 4,5 = 1,5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-F-013",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-37",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "−2² + (−3)² = 5",
+      "reponse": true,
+      "indice": "Attention à ce que porte chaque carré.",
+      "explication": "−2² = −4 et (−3)² = 9 ; −4 + 9 = 5.",
+      "verification": "−4 + 9 = 5 ✓.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-40",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Moyenne ?",
+      "enonce": "12 (coefficient 2) et 15 (coefficient 1)",
+      "choix": [
+        "13",
+        "13,5",
+        "14",
+        "12"
+      ],
+      "reponse": "13",
+      "indice": "12 compte deux fois.",
+      "explication": "(12 × 2 + 15) ÷ 3 = 39 ÷ 3 = 13 (13,5 oublie les coefficients).",
+      "verification": "24 + 15 = 39 ; 39 ÷ 3 = 13.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-F-015",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-40",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Trouve la 5e note.",
+      "enonce": "Moyenne de 5 notes : 12. Quatre notes : 10 ; 14 ; 9 ; 13.",
+      "reponse": "14",
+      "indice": "Moyenne 12 sur 5 notes : quel total ?",
+      "explication": [
+        "Total : 12 × 5 = 60.",
+        "60 − (10 + 14 + 9 + 13) = 60 − 46 = 14."
+      ],
+      "verification": "(10 + 14 + 9 + 13 + 14) ÷ 5 = 60 ÷ 5 = 12 ✓.",
+      "reponsesAcceptees": [
+        "14"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-F-016",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-37",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "1,2 = 6/5 = 120 %",
+      "reponse": true,
+      "indice": "Écris chaque nombre en décimal.",
+      "explication": "6/5 = 1,2 et 120 % = 120/100 = 1,2.",
+      "verification": "6 ÷ 5 = 1,2 ; 120 ÷ 100 = 1,2.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-F-017",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-42",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Convertis.",
+      "enonce": "1 m³/s = ? L/h",
+      "choix": [
+        "3 600 L/h",
+        "60 000 L/h",
+        "3 600 000 L/h",
+        "1 000 L/h"
+      ],
+      "reponse": "3 600 000 L/h",
+      "indice": "1 m³ = 1 000 L et 1 h = 3 600 s.",
+      "explication": "1 000 L par seconde × 3 600 s = 3 600 000 L/h.",
+      "verification": "1 000 × 3 600 = 3 600 000.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-F-018",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-06",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Écris la fraction irréductible.",
+      "enonce": "7 140/2 310 = ?",
+      "reponse": "34/11",
+      "reponsesAcceptees": [
+        "34/11"
+      ],
+      "indice": "Les deux nombres finissent par 0, et ce n’est que le début.",
+      "explication": [
+        "Divise par 10 : 714/231.",
+        "Divise par 21 (= 3 × 7) : 34/11."
+      ],
+      "verification": "34 × 210 = 7 140 ; 11 × 210 = 2 310 ; 34 = 2 × 17 et 11 premier.",
+      "clavier": "calcul",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-40",
+      "source": "Liste indicative d'automatismes de l'épreuve de mathématiques du DNB (eduscol, octobre 2025) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Probabilité ?",
+      "enonce": "Jeu de 32 cartes (4 rois, 8 cœurs). On tire une carte : roi ou cœur ?",
+      "choix": [
+        "3/8",
+        "11/32",
+        "1/32",
+        "1/4"
+      ],
+      "reponse": "11/32",
+      "indice": "Le roi de cœur est à la fois un roi et un cœur.",
+      "explication": "4 rois + 8 cœurs − 1 (le roi de cœur compté deux fois) = 11 cartes : 11/32.",
+      "verification": "4 + 8 − 1 = 11 cartes sur 32.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-AUTO-F-020",
+      "intensite": "feu",
+      "type": "placer",
+      "attendu": "3E-MA-02",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Place −7/4.",
+      "enonce": "Où se trouve −7/4 ?",
+      "droite": {
+        "min": -3,
+        "max": 1,
+        "pas": 0.25
+      },
+      "reponse": -1.75,
+      "tolerance": 0,
+      "indice": "7/4, c’est 1 et des quarts.",
+      "explication": "7/4 = 1,75, donc −7/4 = −1,75 : entre −2 et −1.",
+      "verification": "7 ÷ 4 = 1,75.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    }
+  ]
+}

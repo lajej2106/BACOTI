@@ -1,0 +1,1316 @@
+{
+  "plateau": {
+    "id": "3e-anglais-preterit",
+    "titre": "Back in time : le prétérit",
+    "niveau": "3e",
+    "matiere": "anglais",
+    "attendus": [
+      "3E-AN-04",
+      "3E-AN-10",
+      "3E-AN-17"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-AN-PRET-N-001",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Relie chaque verbe à son prétérit. Exemple : go → went.",
+      "indice": "Ces verbes sont irréguliers : leur prétérit ne finit pas par -ed.",
+      "explication": "Les verbes irréguliers ont un prétérit à apprendre par cœur : saw, bought, took, ate, made.",
+      "verification": "see → saw ; buy → bought ; take → took ; eat → ate ; make → made (liste des verbes irréguliers courants).",
+      "paires": [
+        [
+          "see",
+          "saw"
+        ],
+        [
+          "buy",
+          "bought"
+        ],
+        [
+          "take",
+          "took"
+        ],
+        [
+          "eat",
+          "ate"
+        ],
+        [
+          "make",
+          "made"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-N-002",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Relie chaque verbe à son prétérit.",
+      "indice": "Aucun de ces prétérits ne finit par -ed : ils sont tous irréguliers.",
+      "explication": "Prétérits irréguliers courants : had, came, wrote, gave, drank.",
+      "verification": "have → had ; come → came ; write → wrote ; give → gave ; drink → drank.",
+      "paires": [
+        [
+          "have",
+          "had"
+        ],
+        [
+          "come",
+          "came"
+        ],
+        [
+          "write",
+          "wrote"
+        ],
+        [
+          "give",
+          "gave"
+        ],
+        [
+          "drink",
+          "drank"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-N-003",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Relie chaque verbe à son prétérit.",
+      "indice": "Un seul de ces prétérits finit par -ght.",
+      "explication": "Prétérits irréguliers à connaître : found, thought, left, spoke, swam, met.",
+      "verification": "find → found ; think → thought ; leave → left ; speak → spoke ; swim → swam ; meet → met.",
+      "paires": [
+        [
+          "find",
+          "found"
+        ],
+        [
+          "think",
+          "thought"
+        ],
+        [
+          "leave",
+          "left"
+        ],
+        [
+          "speak",
+          "spoke"
+        ],
+        [
+          "swim",
+          "swam"
+        ],
+        [
+          "meet",
+          "met"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-N-004",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le prétérit du verbe. Exemple : see → saw.",
+      "enonce": "go → ?",
+      "indice": "Ce n'est pas « goed » : le mot ne ressemble pas du tout à go.",
+      "explication": "go est irrégulier : son prétérit est went (I went to London).",
+      "verification": "go → went (participe passé : gone).",
+      "reponse": "went",
+      "reponsesAcceptees": [
+        "went",
+        "Went"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-N-005",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le prétérit du verbe.",
+      "enonce": "buy → ?",
+      "indice": "Il finit par -ght, comme le prétérit de think.",
+      "explication": "buy est irrégulier : I bought a new phone.",
+      "verification": "buy → bought (participe passé : bought).",
+      "reponse": "bought",
+      "reponsesAcceptees": [
+        "bought",
+        "Bought"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-N-006",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Complète avec le verbe be au prétérit.",
+      "enonce": "I ___ tired yesterday.",
+      "indice": "be a deux formes au prétérit : une pour I, he, she, it et une pour you, we, they.",
+      "explication": "Avec I, he, she, it, be devient was ; avec you, we, they, il devient were.",
+      "verification": "be au prétérit : I / he / she / it was ; you / we / they were.",
+      "reponse": "was",
+      "reponsesAcceptees": [
+        "was",
+        "Was"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-N-007",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Complète avec le verbe be au prétérit.",
+      "enonce": "They ___ at the cinema last night.",
+      "indice": "Le sujet est they : pluriel.",
+      "explication": "Avec they, be au prétérit devient were.",
+      "verification": "be au prétérit : you / we / they were.",
+      "reponse": "were",
+      "reponsesAcceptees": [
+        "were",
+        "Were"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-N-008",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le verbe entre parenthèses au prétérit.",
+      "enonce": "We ___ (watch) a film last night.",
+      "indice": "watch est un verbe régulier.",
+      "explication": "Un verbe régulier prend -ed au prétérit : watch → watched.",
+      "verification": "Verbe régulier : base + -ed → watched.",
+      "reponse": "watched",
+      "reponsesAcceptees": [
+        "watched",
+        "Watched"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le verbe entre parenthèses au prétérit.",
+      "enonce": "She ___ (study) for her test.",
+      "indice": "Le verbe finit par consonne + y : le y change avant -ed.",
+      "explication": "Consonne + y : le y devient i, puis on ajoute -ed : study → studied.",
+      "verification": "Orthographe du prétérit régulier : consonne + y → -ied (study → studied).",
+      "reponse": "studied",
+      "reponsesAcceptees": [
+        "studied",
+        "Studied"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-N-010",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le verbe entre parenthèses au prétérit.",
+      "enonce": "The bus ___ (stop) in front of the school.",
+      "indice": "Verbe court qui finit par une voyelle + une consonne : regarde la dernière lettre.",
+      "explication": "Un verbe court en consonne-voyelle-consonne double sa consonne finale : stop → stopped.",
+      "verification": "Orthographe du prétérit régulier : doublement de la consonne finale (stop → stopped).",
+      "reponse": "stopped",
+      "reponsesAcceptees": [
+        "stopped",
+        "Stopped"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "He ___ to London last summer.",
+      "indice": "last summer : l'action est finie, dans le passé.",
+      "explication": "go est irrégulier : son prétérit est went, jamais « goed ».",
+      "verification": "go → went ; « goed » n'existe pas ; goes et go sont des formes du présent.",
+      "choix": [
+        "went",
+        "goed",
+        "goes",
+        "go"
+      ],
+      "reponse": "went",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-17",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 31 et p. 3 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "Did you ___ the match yesterday?",
+      "indice": "did porte déjà la marque du passé.",
+      "explication": "Après did, le verbe reste à la base verbale : Did you see…?",
+      "verification": "Question au prétérit : Did + sujet + base verbale (see).",
+      "choix": [
+        "see",
+        "saw",
+        "seen",
+        "seed"
+      ],
+      "reponse": "see",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne forme négative.",
+      "enonce": "I ___ my homework yesterday.",
+      "indice": "Une seule marque du passé suffit dans la phrase.",
+      "explication": "À la forme négative : didn't + base verbale. On dit I didn't do, pas I didn't did.",
+      "verification": "Négation au prétérit : did not / didn't + base verbale (do).",
+      "choix": [
+        "didn't do",
+        "didn't did",
+        "don't did",
+        "not did"
+      ],
+      "reponse": "didn't do",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-17",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 31 et p. 3 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis le mot qui manque.",
+      "enonce": "Where ___ you go last summer?",
+      "indice": "Il faut un auxiliaire au passé devant you.",
+      "explication": "Pour poser une question au prétérit, on utilise did : Where did you go?",
+      "verification": "Question au prétérit : mot interrogatif + did + sujet + base verbale.",
+      "choix": [
+        "did",
+        "do",
+        "were",
+        "went"
+      ],
+      "reponse": "did",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-04",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 7 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Dans la phrase « She walked to school. », quel indice montre que l'action est passée ?",
+      "indice": "Regarde la fin du verbe.",
+      "explication": "Le suffixe -ed sur walk indique un prétérit régulier : l'action est passée.",
+      "verification": "walk + -ed = walked, prétérit régulier (S1 p. 7 : repérer les temps par les suffixes -ed, -ing).",
+      "choix": [
+        "le suffixe -ed",
+        "le suffixe -ing",
+        "le mot she",
+        "le mot school"
+      ],
+      "reponse": "le suffixe -ed",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-N-016",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Cette phrase est-elle correcte ?",
+      "enonce": "He didn't went to school.",
+      "indice": "Compte les marques du passé dans la phrase.",
+      "explication": "Faux : après didn't, le verbe est à la base verbale. On dit He didn't go to school.",
+      "verification": "Négation au prétérit : didn't + base verbale (go), pas went.",
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Cette phrase est-elle correcte ?",
+      "enonce": "We ate pizza last night.",
+      "indice": "Quel est le prétérit de eat ?",
+      "explication": "Vrai : eat est irrégulier, son prétérit est ate.",
+      "verification": "eat → ate (participe passé : eaten).",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-N-018",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-17",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 31 et p. 3 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Cette question est-elle correcte ?",
+      "enonce": "What did you saw?",
+      "indice": "Après did, que devient le verbe ?",
+      "explication": "Faux : did porte déjà le passé, le verbe reste à la base verbale. On dit What did you see?",
+      "verification": "Question au prétérit : What + did + sujet + base verbale (see).",
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-N-019",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Cette phrase est-elle correcte ?",
+      "enonce": "They was very happy.",
+      "indice": "Le sujet est they : pluriel.",
+      "explication": "Faux : avec they, be au prétérit devient were. On dit They were very happy.",
+      "verification": "be au prétérit : you / we / they were.",
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-N-020",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Place les bons verbes au prétérit.",
+      "texte": "Last Saturday, I ___ to the park and I ___ my friends there.",
+      "indice": "Les deux verbes sont irréguliers : go et meet.",
+      "explication": "go → went et meet → met : deux prétérits irréguliers.",
+      "verification": "go → went ; meet → met ; « goed » n'existe pas ; go et meet sont des bases verbales.",
+      "etiquettes": [
+        "went",
+        "met",
+        "go",
+        "meet",
+        "goed"
+      ],
+      "reponses": [
+        "went",
+        "met"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-N-021",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-AN-17",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 31 et p. 3 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Complète la question au prétérit.",
+      "texte": "___ you ___ your grandparents last week?",
+      "indice": "last week : passé. Il faut l'auxiliaire du passé, puis la base verbale.",
+      "explication": "Question au prétérit : Did + sujet + base verbale (visit).",
+      "verification": "Did you visit…? : did au début, verbe à la base verbale.",
+      "etiquettes": [
+        "Did",
+        "Do",
+        "visit",
+        "visited",
+        "Were"
+      ],
+      "reponses": [
+        "Did",
+        "visit"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-001",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16, p. 30 et p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Relie chaque verbe à son prétérit.",
+      "indice": "Plusieurs se terminent par -ght, mais pas tous avec la même voyelle.",
+      "explication": "catch → caught et teach → taught (-aught) ; bring → brought et fight → fought (-ought).",
+      "verification": "catch → caught ; teach → taught ; bring → brought ; fight → fought ; fly → flew ; choose → chose.",
+      "paires": [
+        [
+          "catch",
+          "caught"
+        ],
+        [
+          "teach",
+          "taught"
+        ],
+        [
+          "bring",
+          "brought"
+        ],
+        [
+          "fight",
+          "fought"
+        ],
+        [
+          "fly",
+          "flew"
+        ],
+        [
+          "choose",
+          "chose"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-002",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16, p. 30 et p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Relie chaque prétérit à son participe passé.",
+      "indice": "Le participe passé sert après have : I have gone, I have seen…",
+      "explication": "Prétérit et participe passé sont souvent différents : went / gone, saw / seen.",
+      "verification": "went / gone ; saw / seen ; took / taken ; wrote / written ; ate / eaten ; began / begun.",
+      "paires": [
+        [
+          "went",
+          "gone"
+        ],
+        [
+          "saw",
+          "seen"
+        ],
+        [
+          "took",
+          "taken"
+        ],
+        [
+          "wrote",
+          "written"
+        ],
+        [
+          "ate",
+          "eaten"
+        ],
+        [
+          "began",
+          "begun"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-003",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16, p. 30 et p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Relie chaque verbe à son prétérit.",
+      "indice": "Trois de ces prétérits se terminent par -t.",
+      "explication": "hold → held, feel → felt, lose → lost, mean → meant, steal → stole, rise → rose.",
+      "verification": "hold → held ; feel → felt ; lose → lost ; mean → meant ; steal → stole ; rise → rose.",
+      "paires": [
+        [
+          "hold",
+          "held"
+        ],
+        [
+          "feel",
+          "felt"
+        ],
+        [
+          "lose",
+          "lost"
+        ],
+        [
+          "mean",
+          "meant"
+        ],
+        [
+          "steal",
+          "stole"
+        ],
+        [
+          "rise",
+          "rose"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16, p. 30 et p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le prétérit.",
+      "enonce": "throw → ?",
+      "indice": "Même schéma que grow → grew ou know → knew.",
+      "explication": "throw est irrégulier : threw (participe passé : thrown).",
+      "verification": "throw → threw → thrown.",
+      "reponse": "threw",
+      "reponsesAcceptees": [
+        "threw",
+        "Threw"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16, p. 30 et p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le prétérit.",
+      "enonce": "freeze → ?",
+      "indice": "Même schéma que speak → spoke ou choose → chose.",
+      "explication": "freeze est irrégulier : froze (participe passé : frozen).",
+      "verification": "freeze → froze → frozen.",
+      "reponse": "froze",
+      "reponsesAcceptees": [
+        "froze",
+        "Froze"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16, p. 30 et p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le prétérit.",
+      "enonce": "lend → ?",
+      "indice": "Le d final devient une autre consonne, comme send → sent.",
+      "explication": "lend (prêter) est irrégulier : lent. Ne pas confondre avec learn.",
+      "verification": "lend → lent → lent (comme send → sent, spend → spent).",
+      "reponse": "lent",
+      "reponsesAcceptees": [
+        "lent",
+        "Lent"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16, p. 30 et p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le prétérit.",
+      "enonce": "shake → ?",
+      "indice": "Même schéma que take → took.",
+      "explication": "shake est irrégulier : shook (participe passé : shaken).",
+      "verification": "shake → shook → shaken.",
+      "reponse": "shook",
+      "reponsesAcceptees": [
+        "shook",
+        "Shook"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16, p. 30 et p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le prétérit (deux orthographes sont admises).",
+      "enonce": "learn → ?",
+      "indice": "En anglais britannique, on l'écrit souvent avec un t final.",
+      "explication": "learn a deux prétérits admis : learnt (fréquent en anglais britannique) et learned.",
+      "verification": "learn → learnt / learned (les deux formes sont dans les dictionnaires britanniques).",
+      "reponse": "learnt",
+      "reponsesAcceptees": [
+        "learnt",
+        "Learnt",
+        "learned",
+        "Learned"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16, p. 30 et p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le verbe au prétérit (deux orthographes sont admises).",
+      "enonce": "Last night I ___ (dream) about a dragon.",
+      "indice": "Comme learn, ce verbe a une forme en -t et une forme en -ed.",
+      "explication": "dream a deux prétérits admis : dreamt (fréquent en anglais britannique) et dreamed.",
+      "verification": "dream → dreamt / dreamed (les deux formes sont dans les dictionnaires britanniques).",
+      "reponse": "dreamt",
+      "reponsesAcceptees": [
+        "dreamt",
+        "Dreamt",
+        "dreamed",
+        "Dreamed"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-010",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16, p. 30 et p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le verbe au prétérit en be + V-ing.",
+      "enonce": "The phone rang while I ___ (have) a shower.",
+      "indice": "L'action était en cours quand le téléphone a sonné.",
+      "explication": "Une action en cours dans le passé se met au prétérit en be + V-ing : I was having a shower.",
+      "verification": "Prétérit en be + V-ing : was / were + V-ing ; sujet I → was having.",
+      "reponse": "was having",
+      "reponsesAcceptees": [
+        "was having",
+        "Was having"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-011",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-AN-04",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 7 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le verbe au past perfect.",
+      "enonce": "When we arrived at the cinema, the film ___ (already / start).",
+      "indice": "Le film a commencé avant notre arrivée : antériorité dans le passé.",
+      "explication": "Pour une action antérieure à une autre action passée, on emploie le past perfect : had + participe passé.",
+      "verification": "Past perfect : had + participe passé ; already se place entre had et started.",
+      "reponse": "had already started",
+      "reponsesAcceptees": [
+        "had already started",
+        "Had already started"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-012",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16, p. 30 et p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le verbe à la forme négative du prétérit.",
+      "enonce": "I ___ (not / understand) the question, so I asked the teacher.",
+      "indice": "Auxiliaire du passé + not, puis le verbe sans marque du passé.",
+      "explication": "Négation au prétérit : didn't (did not) + base verbale : I didn't understand.",
+      "verification": "did not / didn't + base verbale (understand).",
+      "reponse": "didn't understand",
+      "reponsesAcceptees": [
+        "didn't understand",
+        "didn’t understand",
+        "Didn't understand",
+        "Didn’t understand",
+        "did not understand",
+        "Did not understand"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16, p. 30 et p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "While she ___ dinner, the lights went out.",
+      "indice": "while : l'action était en train de se dérouler.",
+      "explication": "Avec while, l'action en cours se met au prétérit en be + V-ing : she was cooking.",
+      "verification": "Prétérit en be + V-ing : was + cooking (sujet she, singulier).",
+      "choix": [
+        "was cooking",
+        "were cooking",
+        "cooked",
+        "was cook"
+      ],
+      "reponse": "was cooking",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-04",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 7 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "When I got to the station, the train ___.",
+      "indice": "Le train est parti avant que j'arrive.",
+      "explication": "Le départ du train est antérieur à mon arrivée : past perfect, had left.",
+      "verification": "Past perfect : had + participe passé (leave → left → left).",
+      "choix": [
+        "had left",
+        "has left",
+        "have left",
+        "was leave"
+      ],
+      "reponse": "had left",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-17",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), p. 31 et p. 3 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis le mot qui manque.",
+      "enonce": "What ___ you doing at 8 o'clock last night?",
+      "indice": "Regarde la forme du verbe : doing.",
+      "explication": "doing indique le prétérit en be + V-ing : l'auxiliaire est be, au passé avec you : were.",
+      "verification": "Question au prétérit en be + V-ing : What + were + you + V-ing.",
+      "choix": [
+        "were",
+        "was",
+        "did",
+        "do"
+      ],
+      "reponse": "were",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-04",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 7 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Lis : « Mrs Andrews was marking tests. Suddenly, the door opened. » Quelle action était en cours ?",
+      "indice": "Cherche le verbe en be + V-ing.",
+      "explication": "was marking (be + V-ing) décrit l'action en cours ; opened (prétérit simple) est l'événement qui l'interrompt.",
+      "verification": "was marking = prétérit en be + V-ing (action en cours) ; opened = prétérit simple (événement).",
+      "choix": [
+        "Mrs Andrews corrigeait des copies.",
+        "La porte s'ouvrait déjà.",
+        "Mrs Andrews ouvrait la porte."
+      ],
+      "reponse": "Mrs Andrews corrigeait des copies.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-10",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16, p. 30 et p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Cette phrase est-elle correcte ?",
+      "enonce": "She brang her book to class.",
+      "indice": "bring ne suit pas le schéma de sing → sang.",
+      "explication": "Faux : le prétérit de bring est brought. On dit She brought her book to class.",
+      "verification": "bring → brought → brought.",
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-018",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-04",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 7 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Cette phrase est-elle correcte ?",
+      "enonce": "Two days ago, I was reading when the phone rang.",
+      "indice": "Une action en cours, puis un événement qui l'interrompt.",
+      "explication": "Vrai : was reading (action en cours) est interrompue par rang (prétérit de ring).",
+      "verification": "Prétérit en be + V-ing + when + prétérit simple ; ring → rang → rung.",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-019",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-17",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), p. 31 et p. 3 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Cette question est-elle correcte ?",
+      "enonce": "Didn't they knew the answer?",
+      "indice": "Après didn't, le verbe garde-t-il la marque du passé ?",
+      "explication": "Faux : après didn't, le verbe est à la base verbale. On dit Didn't they know the answer?",
+      "verification": "Question négative au prétérit : Didn't + sujet + base verbale (know).",
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-020",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-AN-04",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 7 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Place les bonnes formes.",
+      "texte": "I ___ along the street when I ___ an old friend.",
+      "indice": "Une action longue en cours, puis une action courte qui survient.",
+      "explication": "L'action en cours : was walking (be + V-ing) ; l'événement soudain : saw (prétérit simple).",
+      "verification": "I was walking (was + V-ing, sujet I) ; see → saw ; « were walking » ne va pas avec I.",
+      "etiquettes": [
+        "was walking",
+        "were walking",
+        "saw",
+        "seen",
+        "seeing"
+      ],
+      "reponses": [
+        "was walking",
+        "saw"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-021",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-AN-04",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 7 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Place les bonnes formes. Sens : les voleurs se sont enfuis avant l'arrivée de la police.",
+      "texte": "By the time the police ___, the thieves ___.",
+      "indice": "L'action la plus ancienne prend had + participe passé.",
+      "explication": "L'action la plus ancienne se met au past perfect (had escaped) ; la plus récente au prétérit (arrived).",
+      "verification": "By the time + prétérit, principale au past perfect (had + participe passé).",
+      "etiquettes": [
+        "arrived",
+        "had escaped",
+        "arriving",
+        "has escaped",
+        "have escaped"
+      ],
+      "reponses": [
+        "arrived",
+        "had escaped"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-B-022",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-AN-17",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), p. 31 et p. 3 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Complète la question.",
+      "texte": "___ did you ___ when you heard the news?",
+      "indice": "On demande ce que la personne a fait.",
+      "explication": "What + did + sujet + base verbale : What did you do…?",
+      "verification": "Question au prétérit : mot interrogatif + did + sujet + base verbale (do).",
+      "etiquettes": [
+        "What",
+        "Where",
+        "do",
+        "did",
+        "done"
+      ],
+      "reponses": [
+        "What",
+        "do"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-AN-10",
+      "source": "Livret d'accompagnement de programme, anglais, lycée 2de-1re-Tle (eduscol, 2026), p. 7-8 (« used to ») ; programme de lycée, BO n° 22 du 29 mai 2025",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "When I was little, I ___ in the countryside.",
+      "indice": "Une habitude du passé qui n'existe plus.",
+      "explication": "used to + base verbale exprime une habitude ou un état passé révolu : I used to live.",
+      "verification": "used to + base verbale (live) ; « use to » sans d est faux à l'affirmative.",
+      "choix": [
+        "used to live",
+        "use to live",
+        "was used to live",
+        "used to living"
+      ],
+      "reponse": "used to live",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-AN-10",
+      "source": "Livret d'accompagnement de programme, anglais, lycée 2de-1re-Tle (eduscol, 2026), p. 7-8 (« used to ») ; programme de lycée, BO n° 22 du 29 mai 2025",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "My dad ___ coffee, but now he drinks it every morning.",
+      "indice": "À la négative, c'est did qui porte le passé.",
+      "explication": "Négation : didn't use to + base verbale (le d de used disparaît après didn't).",
+      "verification": "did not / didn't + use to + base verbale (like).",
+      "choix": [
+        "didn't use to like",
+        "don't use to like",
+        "wasn't used to like",
+        "didn't use to liked"
+      ],
+      "reponse": "didn't use to like",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-AN-17",
+      "source": "Livret d'accompagnement de programme, anglais, lycée 2de-1re-Tle (eduscol, 2026), p. 7-8 (« used to ») ; programme de lycée, BO n° 22 du 29 mai 2025",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis le mot qui manque.",
+      "enonce": "___ you use to play football?",
+      "indice": "used to se comporte comme un verbe ordinaire au passé dans une question.",
+      "explication": "Question : Did + sujet + use to + base verbale.",
+      "verification": "Did you use to play…? (did porte le passé, use sans d).",
+      "choix": [
+        "Did",
+        "Do",
+        "Were",
+        "Used"
+      ],
+      "reponse": "Did",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-AN-10",
+      "source": "Livret d'accompagnement de programme, anglais, lycée 2de-1re-Tle (eduscol, 2026), p. 7-8 (« used to ») ; programme de lycée, BO n° 22 du 29 mai 2025",
+      "notionSuperieure": "2de",
+      "consigne": "Quelle phrase est correcte ?",
+      "indice": "Une seule respecte : used to + base verbale.",
+      "explication": "used to est suivi de la base verbale : We used to live in Lyon.",
+      "verification": "used to + base verbale (live) ; « use to » et « used to living » sont faux ici.",
+      "choix": [
+        "We used to live in Lyon.",
+        "We use to live in Lyon.",
+        "We used to living in Lyon.",
+        "We were used to live in Lyon."
+      ],
+      "reponse": "We used to live in Lyon.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-AN-10",
+      "source": "Livret d'accompagnement de programme, anglais, lycée 2de-1re-Tle (eduscol, 2026), p. 7-8 (« used to ») ; programme de lycée, BO n° 22 du 29 mai 2025",
+      "notionSuperieure": "2de",
+      "consigne": "Traduis : « Hier, j'ai mangé une pomme. »",
+      "indice": "Une action unique, datée : est-ce une habitude ?",
+      "explication": "Une action unique se met au prétérit simple : I ate an apple yesterday. Aucune des trois phrases proposées n'est juste.",
+      "verification": "Action unique datée → prétérit simple (eat → ate) ; used to = habitude ; « eated » n'existe pas.",
+      "choix": [
+        "I used to eat an apple yesterday.",
+        "I use to eat an apple yesterday.",
+        "I eated an apple yesterday.",
+        "Aucune de ces réponses"
+      ],
+      "reponse": "Aucune de ces réponses",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-AN-10",
+      "source": "Livret d'accompagnement de programme, anglais, lycée 2de-1re-Tle (eduscol, 2026), p. 7-8 (« used to ») ; programme de lycée, BO n° 22 du 29 mai 2025",
+      "notionSuperieure": "2de",
+      "consigne": "Pourquoi dit-on « I went to the gym twice last week » et pas « I used to go » ?",
+      "indice": "Que dit used to : une habitude ou un nombre de fois ?",
+      "explication": "used to décrit une habitude passée révolue, pas des actions comptées ou datées : on emploie alors le prétérit simple.",
+      "verification": "Action comptée et datée (twice last week) → prétérit simple went.",
+      "choix": [
+        "used to ne s'emploie pas pour un nombre de fois précis",
+        "used to ne s'emploie qu'au présent",
+        "used to ne s'emploie qu'à la forme négative"
+      ],
+      "reponse": "used to ne s'emploie pas pour un nombre de fois précis",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-F-007",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-10",
+      "source": "Livret d'accompagnement de programme, anglais, lycée 2de-1re-Tle (eduscol, 2026), p. 7-8 (« used to ») ; programme de lycée, BO n° 22 du 29 mai 2025",
+      "notionSuperieure": "2de",
+      "consigne": "Cette phrase est-elle correcte ?",
+      "enonce": "I used to go to Spain three times.",
+      "indice": "used to et un nombre de fois précis vont-ils ensemble ?",
+      "explication": "Faux : avec un nombre de fois précis, on emploie le prétérit simple : I went to Spain three times.",
+      "verification": "Action comptée → prétérit simple (go → went).",
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-F-008",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-10",
+      "source": "Livret d'accompagnement de programme, anglais, lycée 2de-1re-Tle (eduscol, 2026), p. 7-8 (« used to ») ; programme de lycée, BO n° 22 du 29 mai 2025",
+      "notionSuperieure": "2de",
+      "consigne": "Cette phrase est-elle correcte ?",
+      "enonce": "When she was ten, she use to walk to school.",
+      "indice": "À la forme affirmative, regarde la fin de use.",
+      "explication": "Faux : à l'affirmative, on écrit used to : she used to walk to school.",
+      "verification": "Affirmative : used to + base verbale (use to seulement après did).",
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-17",
+      "source": "Livret d'accompagnement de programme, anglais, lycée 2de-1re-Tle (eduscol, 2026), p. 7-8 (« used to ») ; programme de lycée, BO n° 22 du 29 mai 2025",
+      "notionSuperieure": "2de",
+      "consigne": "Cette question est-elle correcte ?",
+      "enonce": "Did you use to have long hair?",
+      "indice": "Après did, use perd son d.",
+      "explication": "Vrai : Did + sujet + use to + base verbale.",
+      "verification": "Question : Did you use to have…? (did porte le passé).",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-F-010",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-10",
+      "source": "Livret d'accompagnement de programme, anglais, lycée 2de-1re-Tle (eduscol, 2026), p. 7-8 (« used to ») ; programme de lycée, BO n° 22 du 29 mai 2025",
+      "notionSuperieure": "2de",
+      "consigne": "Cette phrase parle de ce que tu fais aujourd'hui. Est-elle correcte ?",
+      "enonce": "I use to play tennis on Sundays.",
+      "indice": "used to existe-t-il au présent ?",
+      "explication": "Faux : used to n'existe qu'au passé. Pour une habitude actuelle : I usually play tennis on Sundays.",
+      "verification": "used to = habitude passée seulement ; habitude présente : présent simple + usually.",
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-F-011",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-10",
+      "source": "Livret d'accompagnement de programme, anglais, lycée 2de-1re-Tle (eduscol, 2026), p. 7-8 (« used to ») ; programme de lycée, BO n° 22 du 29 mai 2025",
+      "notionSuperieure": "2de",
+      "consigne": "Cette phrase est-elle correcte ?",
+      "enonce": "There used to be a castle on this hill.",
+      "indice": "used to marche aussi avec there + be.",
+      "explication": "Vrai : There used to be… décrit un état passé qui n'existe plus.",
+      "verification": "There + used to + be (base verbale).",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-F-012",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-AN-10",
+      "source": "Livret d'accompagnement de programme, anglais, lycée 2de-1re-Tle (eduscol, 2026), p. 7-8 (« used to ») ; programme de lycée, BO n° 22 du 29 mai 2025",
+      "notionSuperieure": "2de",
+      "consigne": "Complète avec la forme négative de used to.",
+      "enonce": "I ___ like carrots, but now I love them.",
+      "indice": "Auxiliaire du passé + not, puis use to.",
+      "explication": "Négation : didn't use to (ou, plus soutenu en anglais britannique, used not to) + base verbale.",
+      "verification": "did not / didn't use to + base verbale ; variante britannique soutenue : used not to.",
+      "reponse": "didn't use to",
+      "reponsesAcceptees": [
+        "didn't use to",
+        "didn’t use to",
+        "Didn't use to",
+        "Didn’t use to",
+        "did not use to",
+        "Did not use to",
+        "used not to",
+        "Used not to"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-F-013",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-AN-10",
+      "source": "Livret d'accompagnement de programme, anglais, lycée 2de-1re-Tle (eduscol, 2026), p. 7-8 (« used to ») ; programme de lycée, BO n° 22 du 29 mai 2025",
+      "notionSuperieure": "2de",
+      "consigne": "Complète avec used to et le verbe be.",
+      "enonce": "There ___ a cinema here, but it closed in 2015.",
+      "indice": "Un état passé qui n'existe plus : trois mots.",
+      "explication": "There used to be… : il y avait autrefois (et plus maintenant).",
+      "verification": "used to + base verbale (be).",
+      "reponse": "used to be",
+      "reponsesAcceptees": [
+        "used to be",
+        "Used to be"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-F-014",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-AN-17",
+      "source": "Livret d'accompagnement de programme, anglais, lycée 2de-1re-Tle (eduscol, 2026), p. 7-8 (« used to ») ; programme de lycée, BO n° 22 du 29 mai 2025",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le mot qui manque.",
+      "enonce": "___ he use to live in Scotland?",
+      "indice": "use est écrit sans d : quel auxiliaire porte le passé ?",
+      "explication": "Question avec used to : Did + sujet + use to + base verbale.",
+      "verification": "Did he use to live…? (did porte le passé).",
+      "reponse": "Did",
+      "reponsesAcceptees": [
+        "did",
+        "Did"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-F-015",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-AN-10",
+      "source": "Livret d'accompagnement de programme, anglais, lycée 2de-1re-Tle (eduscol, 2026), p. 7-8 (« used to ») ; programme de lycée, BO n° 22 du 29 mai 2025",
+      "notionSuperieure": "2de",
+      "consigne": "Complète avec used to et le verbe entre parenthèses.",
+      "enonce": "Look at this photo: I ___ (have) curly hair when I was five!",
+      "indice": "Un état passé qui n'est plus vrai.",
+      "explication": "used to + base verbale : I used to have curly hair.",
+      "verification": "used to + base verbale (have), pas had.",
+      "reponse": "used to have",
+      "reponsesAcceptees": [
+        "used to have",
+        "Used to have"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-F-016",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "3E-AN-10",
+      "source": "Livret d'accompagnement de programme, anglais, lycée 2de-1re-Tle (eduscol, 2026), p. 7-8 (« used to ») ; programme de lycée, BO n° 22 du 29 mai 2025",
+      "notionSuperieure": "2de",
+      "consigne": "Place les bonnes formes. Sens : « Ma grand-mère allait au travail à vélo, mais elle ne conduisait pas. »",
+      "texte": "My grandmother ___ ride a bike to work, but she ___ drive.",
+      "indice": "Une habitude passée, puis une habitude passée qui n'existait pas.",
+      "explication": "Affirmative : used to ; négative : didn't use to (sans d après didn't).",
+      "verification": "used to + base verbale ; didn't use to + base verbale.",
+      "etiquettes": [
+        "used to",
+        "didn't use to",
+        "use to",
+        "wasn't use to",
+        "was used to"
+      ],
+      "reponses": [
+        "used to",
+        "didn't use to"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-F-017",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "3E-AN-10",
+      "source": "Livret d'accompagnement de programme, anglais, lycée 2de-1re-Tle (eduscol, 2026), p. 7-8 (« used to ») ; programme de lycée, BO n° 22 du 29 mai 2025",
+      "notionSuperieure": "2de",
+      "consigne": "Place les bonnes formes.",
+      "texte": "Last year, I ___ to Rome once. As a child, I ___ to the seaside every August.",
+      "indice": "once : une seule fois. every August : une habitude.",
+      "explication": "Action unique (once) : prétérit simple went ; habitude passée révolue : used to go.",
+      "verification": "go → went (action comptée) ; used to + base verbale (go) pour l'habitude.",
+      "etiquettes": [
+        "went",
+        "used to go",
+        "used to went",
+        "use to go"
+      ],
+      "reponses": [
+        "went",
+        "used to go"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-PRET-F-018",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-AN-10",
+      "source": "Livret d'accompagnement de programme, anglais, lycée 2de-1re-Tle (eduscol, 2026), p. 7-8 (« used to ») ; programme de lycée, BO n° 22 du 29 mai 2025",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque phrase à son sens.",
+      "indice": "used to = avant, mais plus maintenant.",
+      "explication": "used to : habitude passée révolue ; prétérit simple : action datée ; usually + présent : habitude actuelle.",
+      "verification": "used to (habitude passée) ; swam (prétérit de swim, action datée) ; usually swim (présent).",
+      "paires": [
+        [
+          "I used to swim.",
+          "Avant, je nageais (plus maintenant)."
+        ],
+        [
+          "I swam yesterday.",
+          "J'ai nagé hier."
+        ],
+        [
+          "I usually swim.",
+          "D'habitude, je nage."
+        ],
+        [
+          "I didn't use to swim.",
+          "Avant, je ne nageais pas."
+        ],
+        [
+          "Did you use to swim?",
+          "Est-ce que tu nageais, avant ?"
+        ]
+      ],
+      "statut": "relu"
+    }
+  ]
+}
