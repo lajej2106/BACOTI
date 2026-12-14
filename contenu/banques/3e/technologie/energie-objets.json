@@ -1,0 +1,658 @@
+{
+  "plateau": {
+    "id": "3e-technologie-energie-objets",
+    "titre": "L'énergie dans les objets",
+    "niveau": "3e",
+    "matiere": "technologie",
+    "attendus": ["3E-TE-07", "3E-TE-15"]
+  },
+  "exercices": [
+    {
+      "id": "3E-TE-ENER-N-001", "intensite": "normal", "type": "qcm", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un radiateur électrique convertit l'énergie électrique en énergie…",
+      "choix": ["thermique", "lumineuse", "cinétique", "potentielle"], "reponse": "thermique",
+      "indice": "Pense à ce que tu ressens quand tu poses la main près d'un radiateur.",
+      "explication": "Le radiateur sert à chauffer : il convertit l'énergie électrique en énergie thermique.",
+      "verification": "BO 2024 : conversions d'énergie du « radiateur » ; radiateur électrique : électrique → thermique.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-N-002", "intensite": "normal", "type": "qcm", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un moteur électrique convertit l'énergie électrique surtout en énergie…",
+      "choix": ["cinétique", "lumineuse", "potentielle", "électrique"], "reponse": "cinétique",
+      "indice": "Un moteur fait tourner quelque chose : c'est l'énergie du mouvement.",
+      "explication": "Le moteur électrique met en mouvement : il convertit l'énergie électrique en énergie cinétique (et un peu en chaleur).",
+      "verification": "BO 2024 : formes d'énergie « électrique, cinétique… » et conversion du « moteur électrique » : électrique → cinétique (pertes thermiques).",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-N-003", "intensite": "normal", "type": "qcm", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La dynamo d'un vélo est une génératrice. Elle convertit l'énergie…",
+      "choix": ["cinétique en énergie électrique", "électrique en énergie cinétique", "électrique en énergie lumineuse", "thermique en énergie cinétique"],
+      "reponse": "cinétique en énergie électrique",
+      "indice": "La dynamo ne marche que si la roue tourne. Qu'est-ce qu'elle produit pour le phare ?",
+      "explication": "La génératrice reçoit le mouvement de la roue (énergie cinétique) et fournit de l'énergie électrique. C'est l'inverse du moteur.",
+      "verification": "BO 2024 : conversion de la « génératrice » ; génératrice : cinétique → électrique (fiche 3e technologie, erreur classique « génératrice / moteur »).",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-N-004", "intensite": "normal", "type": "paires", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Relie chaque constituant à la conversion qu'il réalise.",
+      "paires": [
+        ["Moteur électrique", "électrique → cinétique"],
+        ["Lampe", "électrique → lumineuse"],
+        ["Radiateur", "électrique → thermique"],
+        ["Génératrice", "cinétique → électrique"]
+      ],
+      "indice": "Trois constituants reçoivent de l'énergie électrique ; un seul en produit.",
+      "explication": "Moteur, lampe et radiateur reçoivent de l'énergie électrique ; la génératrice, elle, en produit à partir d'un mouvement.",
+      "verification": "BO 2024 : conversions d'énergie de « moteur électrique, lampe, radiateur, génératrice » (vérin exclu, fiche § À confirmer 6).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-N-005", "intensite": "normal", "type": "trier", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie » et « … de la chaîne d'information »",
+      "consigne": "Range chaque constituant dans sa chaîne.",
+      "bacs": ["Chaîne d'énergie", "Chaîne d'information"],
+      "cartes": [
+        { "texte": "Batterie", "bac": "Chaîne d'énergie" },
+        { "texte": "Moteur électrique", "bac": "Chaîne d'énergie" },
+        { "texte": "Courroie", "bac": "Chaîne d'énergie" },
+        { "texte": "Capteur de température", "bac": "Chaîne d'information" },
+        { "texte": "Afficheur", "bac": "Chaîne d'information" },
+        { "texte": "Microcontrôleur", "bac": "Chaîne d'information" }
+      ],
+      "indice": "La chaîne d'énergie fait bouger, chauffer ou éclairer ; la chaîne d'information mesure, décide et affiche.",
+      "explication": "Batterie, moteur et courroie font circuler l'énergie jusqu'au mouvement. Capteur, microcontrôleur et afficheur traitent des informations.",
+      "verification": "BO 2024 : chaîne d'énergie = batterie, relais/interrupteur, moteur, mécanismes de transmission (courroies) ; chaîne d'information = capteurs, microcontrôleur, IHM (afficheurs).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-N-006", "intensite": "normal", "type": "trier", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Trie chaque objet selon l'énergie utile qu'il fournit.",
+      "bacs": ["Thermique", "Lumineuse", "Cinétique"],
+      "cartes": [
+        { "texte": "Grille-pain", "bac": "Thermique" },
+        { "texte": "Bouilloire", "bac": "Thermique" },
+        { "texte": "Lampe de poche", "bac": "Lumineuse" },
+        { "texte": "Lampadaire", "bac": "Lumineuse" },
+        { "texte": "Ventilateur", "bac": "Cinétique" },
+        { "texte": "Perceuse", "bac": "Cinétique" }
+      ],
+      "indice": "Demande-toi à quoi sert l'objet : chauffer, éclairer ou faire tourner ?",
+      "explication": "L'énergie utile est celle pour laquelle on achète l'objet : la chaleur du grille-pain, la lumière de la lampe, le mouvement du ventilateur.",
+      "verification": "Grille-pain, bouilloire : électrique → thermique ; lampes : électrique → lumineuse ; ventilateur, perceuse (moteur) : électrique → cinétique.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-N-007", "intensite": "normal", "type": "vrai-faux", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une lampe convertit toute l'énergie électrique qu'elle reçoit en lumière.",
+      "reponse": false,
+      "indice": "Une ampoule allumée depuis longtemps reste-t-elle froide ?",
+      "explication": "Une lampe chauffe : une partie de l'énergie électrique part en énergie thermique. Ce sont des pertes.",
+      "verification": "Fiche 3e technologie, erreur classique « oublier les pertes » : lampe : électrique → lumineuse + thermique.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-N-008", "intensite": "normal", "type": "vrai-faux", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les engrenages, les courroies et les chaînes transmettent un mouvement.",
+      "reponse": true,
+      "indice": "Pense à la chaîne de ton vélo : que fait-elle entre le pédalier et la roue ?",
+      "explication": "Ce sont des mécanismes de transmission : ils amènent le mouvement de rotation d'un arbre à un autre.",
+      "verification": "BO 2024 : « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) » ; courroie, chaîne, engrenage transmettent une rotation (fiche, erreur classique).",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-N-009", "intensite": "normal", "type": "vrai-faux", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie » et « … de la chaîne d'information »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un capteur fait partie de la chaîne d'énergie.",
+      "reponse": false,
+      "indice": "Un capteur mesure quelque chose. Il fait bouger l'objet ou il donne une information ?",
+      "explication": "Le capteur mesure (température, présence, distance) : il appartient à la chaîne d'information.",
+      "verification": "BO 2024 : les capteurs (température, présence, distance) sont cités dans la chaîne d'information ; fiche, erreur classique « capteur dans la chaîne d'énergie ».",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-N-010", "intensite": "normal", "type": "ranger", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Élaborer, à l'aide d'un schéma bloc, la chaîne d'énergie d'un OST »",
+      "consigne": "Voiture jouet : range les constituants dans le sens où circule l'énergie.",
+      "ordre": ["Batterie", "Interrupteur", "Moteur électrique", "Engrenages", "Roues"],
+      "indice": "Pars de là où l'énergie est stockée et termine par ce qui touche le sol.",
+      "explication": "L'énergie part de la batterie, passe par l'interrupteur, est convertie par le moteur, puis le mouvement est transmis par les engrenages aux roues.",
+      "verification": "Sens de circulation de l'énergie : batterie (réserve) → interrupteur (laisse passer ou coupe) → moteur (électrique → cinétique) → engrenages (transmission) → roues.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-N-011", "intensite": "normal", "type": "trous", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Complète avec les bonnes formes d'énergie.",
+      "texte": "La lampe convertit l'énergie ___ en énergie ___. Elle chauffe aussi : une partie part en énergie ___.",
+      "etiquettes": ["électrique", "lumineuse", "thermique", "cinétique", "potentielle"],
+      "reponses": ["électrique", "lumineuse", "thermique"],
+      "indice": "La lampe est branchée, elle éclaire… et elle chauffe.",
+      "explication": "Lampe : électrique → lumineuse (utile) + thermique (pertes).",
+      "verification": "BO 2024 : conversion de la « lampe » ; fiche, erreur classique « oublier les pertes ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-N-012", "intensite": "normal", "type": "qcm", "attendu": "3E-TE-15",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le choix d'une source d'énergie »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle source d'énergie choisir pour une lampe de poche qu'on emporte en randonnée ?",
+      "choix": ["Des piles ou une batterie", "Une prise de courant", "Un radiateur", "Une génératrice de centrale électrique"],
+      "reponse": "Des piles ou une batterie",
+      "indice": "En pleine forêt, il n'y a pas de prise.",
+      "explication": "Un objet qu'on transporte a besoin d'une source qu'il emporte avec lui : piles ou batterie.",
+      "verification": "Objet nomade, pas de réseau électrique en randonnée → source embarquée (piles ou batterie).",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-N-013", "intensite": "normal", "type": "qcm", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Vélo à assistance électrique : quel constituant convertit l'énergie électrique en mouvement ?",
+      "choix": ["Le moteur électrique", "La batterie", "La chaîne", "Le capteur de vitesse"],
+      "reponse": "Le moteur électrique",
+      "indice": "Cherche le constituant qui reçoit de l'électricité et fait tourner.",
+      "explication": "Le moteur convertit l'énergie électrique de la batterie en énergie cinétique ; la chaîne, elle, transmet le mouvement.",
+      "verification": "Moteur électrique : électrique → cinétique (BO 2024) ; batterie = réserve, chaîne = transmission, capteur = chaîne d'information.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-N-014", "intensite": "normal", "type": "qcm", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "L'eau retenue en hauteur derrière un barrage possède surtout de l'énergie…",
+      "choix": ["potentielle", "cinétique", "thermique", "lumineuse"], "reponse": "potentielle",
+      "indice": "L'eau ne bouge pas encore, mais elle est en hauteur.",
+      "explication": "Un objet en hauteur possède de l'énergie potentielle ; quand l'eau descend, elle devient de l'énergie cinétique.",
+      "verification": "BO 2024 : forme d'énergie « potentielle » ; eau immobile en hauteur → énergie potentielle (pas de vitesse, donc pas d'énergie cinétique notable).",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-N-015", "intensite": "normal", "type": "paires", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Relie chaque objet à l'énergie utile qu'il fournit.",
+      "paires": [
+        ["Ventilateur", "cinétique"],
+        ["Bouilloire", "thermique"],
+        ["Ampoule", "lumineuse"],
+        ["Dynamo de vélo", "électrique"]
+      ],
+      "indice": "Un seul de ces objets produit de l'électricité au lieu d'en consommer.",
+      "explication": "Ventilateur : mouvement ; bouilloire : chaleur ; ampoule : lumière ; dynamo : électricité à partir du mouvement de la roue.",
+      "verification": "Ventilateur (moteur) : électrique → cinétique ; bouilloire : électrique → thermique ; ampoule : électrique → lumineuse ; dynamo (génératrice) : cinétique → électrique.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-N-016", "intensite": "normal", "type": "vrai-faux", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un panneau photovoltaïque convertit l'énergie lumineuse en énergie électrique.",
+      "reponse": true,
+      "indice": "Où pose-t-on ces panneaux ? Sur les toits, au soleil.",
+      "explication": "Le panneau photovoltaïque reçoit la lumière du soleil et fournit de l'électricité.",
+      "verification": "Panneau photovoltaïque : lumineuse → électrique (deux formes de la liste du BO 2024 ; panneau cité dans le sujet de référence DNB 2027, document 1).",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-N-017", "intensite": "normal", "type": "trier", "attendu": "3E-TE-15",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le choix d'une source d'énergie »",
+      "consigne": "Trie les objets selon leur source d'énergie habituelle.",
+      "bacs": ["Piles ou batterie", "Prise de courant (secteur)"],
+      "cartes": [
+        { "texte": "Télécommande de télé", "bac": "Piles ou batterie" },
+        { "texte": "Montre connectée", "bac": "Piles ou batterie" },
+        { "texte": "Trottinette électrique", "bac": "Piles ou batterie" },
+        { "texte": "Réfrigérateur", "bac": "Prise de courant (secteur)" },
+        { "texte": "Four électrique", "bac": "Prise de courant (secteur)" },
+        { "texte": "Lave-linge", "bac": "Prise de courant (secteur)" }
+      ],
+      "indice": "Est-ce qu'on se déplace avec l'objet, ou reste-t-il toujours à la même place ?",
+      "explication": "Un objet qu'on déplace emporte sa source (piles, batterie) ; un appareil fixe qui consomme beaucoup est branché sur le secteur.",
+      "verification": "Objets nomades (télécommande, montre, trottinette) → source embarquée ; appareils fixes (réfrigérateur, four, lave-linge) → secteur.",
+      "statut": "relu"
+    },
+
+    {
+      "id": "3E-TE-ENER-B-001", "intensite": "bouillant", "type": "trier", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie » et « … de la chaîne d'information » ; sujet de référence DNB 2027, Q1",
+      "consigne": "Drone : range chaque constituant dans sa chaîne.",
+      "bacs": ["Chaîne d'énergie", "Chaîne d'information"],
+      "cartes": [
+        { "texte": "Panneau photovoltaïque", "bac": "Chaîne d'énergie" },
+        { "texte": "Batterie", "bac": "Chaîne d'énergie" },
+        { "texte": "Moteur électrique", "bac": "Chaîne d'énergie" },
+        { "texte": "Hélice", "bac": "Chaîne d'énergie" },
+        { "texte": "Caméra", "bac": "Chaîne d'information" },
+        { "texte": "Récepteur GPS", "bac": "Chaîne d'information" },
+        { "texte": "Microcontrôleur", "bac": "Chaîne d'information" }
+      ],
+      "indice": "Suis l'énergie du soleil jusqu'à ce qui fait voler le drone. Le reste sert à savoir ou à décider.",
+      "explication": "La caméra et le GPS recueillent des informations, le microcontrôleur les traite : chaîne d'information. Panneau, batterie, moteur et hélice : chaîne d'énergie.",
+      "verification": "Fiche 3e technologie, erreur classique « caméra dans la chaîne d'énergie » ; constituants du sujet de référence DNB 2027, document 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-B-002", "intensite": "bouillant", "type": "ranger", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Élaborer, à l'aide d'un schéma bloc, la chaîne d'énergie d'un OST »",
+      "consigne": "Éolienne à engrenages : range les constituants dans le sens de l'énergie.",
+      "ordre": ["Pales", "Engrenages (multiplicateur)", "Génératrice", "Câbles vers le réseau"],
+      "indice": "Tout commence par le vent qui pousse quelque chose.",
+      "explication": "Le vent fait tourner les pales ; les engrenages transmettent la rotation à la génératrice, qui fournit l'électricité envoyée par les câbles.",
+      "verification": "Vent → pales (cinétique) → engrenages (transmission) → génératrice (cinétique → électrique) → câbles (électrique).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-B-003", "intensite": "bouillant", "type": "ranger", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Barrage : range les étapes de l'énergie dans l'ordre.",
+      "ordre": [
+        "Énergie potentielle de l'eau en hauteur",
+        "Énergie cinétique de l'eau qui descend",
+        "Énergie cinétique de la turbine qui tourne",
+        "Énergie électrique fournie par la génératrice"
+      ],
+      "indice": "L'eau est d'abord immobile en haut ; l'électricité sort à la fin.",
+      "explication": "En descendant, l'eau prend de la vitesse ; elle fait tourner la turbine reliée à une génératrice qui produit l'électricité.",
+      "verification": "Potentielle (eau en hauteur) → cinétique (eau qui chute) → cinétique (rotation de la turbine) → électrique (génératrice : cinétique → électrique).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-B-004", "intensite": "bouillant", "type": "paires", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Relie chaque constituant à sa conversion.",
+      "paires": [
+        ["Moteur électrique", "électrique → cinétique"],
+        ["Génératrice", "cinétique → électrique"],
+        ["Panneau photovoltaïque", "lumineuse → électrique"],
+        ["Lampe", "électrique → lumineuse"],
+        ["Radiateur", "électrique → thermique"]
+      ],
+      "indice": "Attention aux flèches : moteur et génératrice font le chemin inverse l'un de l'autre, comme lampe et panneau.",
+      "explication": "Le moteur et la génératrice font des conversions inverses ; la lampe et le panneau photovoltaïque aussi.",
+      "verification": "BO 2024 : conversions de « moteur électrique, lampe, radiateur, génératrice » ; panneau photovoltaïque : lumineuse → électrique.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-B-005", "intensite": "bouillant", "type": "qcm", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Choisis la suite juste.",
+      "enonce": "Un vélo avec une dynamo qui allume le phare : quelle suite de formes d'énergie est juste ?",
+      "choix": ["cinétique → électrique → lumineuse", "électrique → cinétique → lumineuse", "lumineuse → électrique → cinétique", "cinétique → lumineuse → électrique"],
+      "reponse": "cinétique → électrique → lumineuse",
+      "indice": "Tout commence par tes jambes qui font tourner la roue.",
+      "explication": "La roue qui tourne (cinétique) entraîne la dynamo qui produit de l'électricité ; le phare la convertit en lumière.",
+      "verification": "Dynamo = génératrice : cinétique → électrique ; phare = lampe : électrique → lumineuse.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-B-006", "intensite": "bouillant", "type": "qcm", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) » ; calcul : proposition du PO (fiche 3e technologie, Bouillant)",
+      "consigne": "Calcule la vitesse de sortie.",
+      "enonce": "Un pignon menant de 12 dents tourne à 300 tr/min. Il entraîne une roue menée de 36 dents. À quelle vitesse tourne la roue ?",
+      "choix": ["100 tr/min", "900 tr/min", "300 tr/min", "36 tr/min"],
+      "reponse": "100 tr/min",
+      "indice": "La roue a trois fois plus de dents : tourne-t-elle plus vite ou moins vite ?",
+      "explication": ["Quand le pignon fait 1 tour, 12 dents passent : la roue de 36 dents fait 12 ÷ 36 = 1/3 de tour.", "300 × 12 ÷ 36 = 100 tr/min : la grande roue tourne moins vite."],
+      "verification": "300 × 12 = 3 600 ; 3 600 ÷ 36 = 100 tr/min (fiche 3e technologie, Bouillant, calcul refait).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-B-007", "intensite": "bouillant", "type": "qcm", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une petite roue dentée (menante) tourne dans le sens des aiguilles d'une montre. Elle engrène directement avec une grande roue. La grande roue…",
+      "choix": ["tourne en sens inverse, moins vite", "tourne dans le même sens, moins vite", "tourne en sens inverse, plus vite", "tourne dans le même sens, plus vite"],
+      "reponse": "tourne en sens inverse, moins vite",
+      "indice": "Imagine deux dents qui se poussent au point de contact. Et compte les tours : qui en fait le plus ?",
+      "explication": "Deux roues dentées en contact tournent en sens inverse. La grande roue a plus de dents : elle fait moins de tours.",
+      "verification": "Engrenage extérieur à deux roues : inversion du sens ; vitesse menée = vitesse menante × dents menante ÷ dents menée < vitesse menante si la menée est plus grande.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-B-008", "intensite": "bouillant", "type": "vrai-faux", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une courroie transforme le mouvement du moteur.",
+      "reponse": false,
+      "indice": "Le moteur tourne. Et la poulie au bout de la courroie, que fait-elle ?",
+      "explication": "La courroie transmet une rotation en rotation. Transformer, c'est changer de type de mouvement (rotation en translation, par exemple).",
+      "verification": "Fiche 3e technologie, erreur classique « transmettre / transformer » : courroie, chaîne, engrenage transmettent une rotation.",
+      "chronoSecondes": 7, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-B-009", "intensite": "bouillant", "type": "vrai-faux", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le relais appartient à la chaîne d'énergie : il laisse passer ou coupe l'énergie électrique vers le moteur.",
+      "reponse": true,
+      "indice": "Le relais est commandé par une information, mais regarde ce qui le traverse.",
+      "explication": "Le relais reçoit un ordre de la chaîne d'information, mais c'est l'énergie électrique du moteur qui le traverse : il est dans la chaîne d'énergie.",
+      "verification": "BO 2024, connaissances de la chaîne d'énergie : « fonctions de batterie, relais/interrupteur ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-B-010", "intensite": "bouillant", "type": "vrai-faux", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie » et « … de la chaîne d'information »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le moteur d'un robot est un capteur.",
+      "reponse": false,
+      "indice": "Un capteur mesure. Le moteur mesure-t-il quelque chose ?",
+      "explication": "Le moteur agit : il met le robot en mouvement (chaîne d'énergie). Le capteur mesure (chaîne d'information).",
+      "verification": "Fiche 3e technologie, erreur classique « capteur / actionneur » : le moteur agit, le capteur mesure.",
+      "chronoSecondes": 7, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-B-011", "intensite": "bouillant", "type": "trous", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Élaborer, à l'aide d'un schéma bloc, la chaîne d'énergie d'un OST »",
+      "consigne": "Complète le schéma bloc.",
+      "texte": "Batterie → énergie ___ → Moteur → énergie ___ → Roues. Le moteur chauffe : pertes en énergie ___.",
+      "etiquettes": ["électrique", "cinétique", "thermique", "lumineuse", "potentielle"],
+      "reponses": ["électrique", "cinétique", "thermique"],
+      "indice": "Sur chaque flèche, écris l'énergie qui circule à cet endroit.",
+      "explication": "La batterie fournit de l'énergie électrique ; le moteur la convertit en énergie cinétique pour les roues, et en perd une partie en chaleur.",
+      "verification": "Batterie → électrique ; moteur : électrique → cinétique + thermique (pertes).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-B-012", "intensite": "bouillant", "type": "qcm", "attendu": "3E-TE-15",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « L'assemblage de constituants » (choisir les constituants) ; sujet de référence DNB 2027, Q2",
+      "consigne": "Choisis le moteur qui respecte les deux exigences.",
+      "enonce": "Exigences : au moins 4 000 tr/min, et le plus léger possible. Moteur A : 3 000 tr/min, 60 g. Moteur B : 4 500 tr/min, 110 g. Moteur C : 6 000 tr/min, 140 g.",
+      "choix": ["Moteur A", "Moteur B", "Moteur C"],
+      "reponse": "Moteur B",
+      "indice": "Élimine d'abord ceux qui sont trop lents, puis compare les masses.",
+      "explication": "A est le plus léger mais trop lent (3 000 < 4 000). Parmi B et C, B est le plus léger.",
+      "verification": "A : 3 000 < 4 000, éliminé ; B : 4 500 ≥ 4 000, 110 g ; C : 6 000 ≥ 4 000, 140 g ; 110 < 140 → B.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-B-013", "intensite": "bouillant", "type": "qcm", "attendu": "3E-TE-15",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le choix d'une source d'énergie »",
+      "consigne": "Choisis la batterie.",
+      "enonce": "Un robot a besoin d'au moins 30 Wh, et il doit être le plus léger possible. A : 20 Wh, 150 g. B : 36 Wh, 250 g. C : 30 Wh, 280 g. D : 50 Wh, 300 g.",
+      "choix": ["Batterie A", "Batterie B", "Batterie C", "Batterie D"],
+      "reponse": "Batterie B",
+      "indice": "Garde celles qui ont assez d'énergie, puis prends la plus légère.",
+      "explication": "A n'a pas assez d'énergie. B, C et D suffisent ; B est la plus légère des trois.",
+      "verification": "A : 20 < 30, éliminée ; B : 36 ≥ 30, 250 g ; C : 30 ≥ 30, 280 g ; D : 50 ≥ 30, 300 g ; 250 < 280 < 300 → B.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-B-014", "intensite": "bouillant", "type": "qcm", "attendu": "3E-TE-15",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le choix d'une source d'énergie »",
+      "consigne": "Choisis la meilleure source d'énergie.",
+      "enonce": "Une station météo isolée en montagne, loin de tout réseau électrique, doit mesurer jour et nuit.",
+      "choix": ["Panneau photovoltaïque et batterie", "Panneau photovoltaïque seul", "Prise de courant", "Piles à changer chaque jour"],
+      "reponse": "Panneau photovoltaïque et batterie",
+      "indice": "Que se passe-t-il pour un panneau solaire à minuit ?",
+      "explication": "Le panneau produit le jour et recharge la batterie ; la batterie prend le relais la nuit.",
+      "verification": "Pas de réseau → pas de prise ; panneau seul : aucune production la nuit ; piles chaque jour : impossible en site isolé → panneau + batterie.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-B-015", "intensite": "bouillant", "type": "trier", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Forme d'énergie ou non ? Trie.",
+      "bacs": ["Forme d'énergie", "Pas une forme d'énergie"],
+      "cartes": [
+        { "texte": "Cinétique", "bac": "Forme d'énergie" },
+        { "texte": "Thermique", "bac": "Forme d'énergie" },
+        { "texte": "Potentielle", "bac": "Forme d'énergie" },
+        { "texte": "Lumineuse", "bac": "Forme d'énergie" },
+        { "texte": "Moteur", "bac": "Pas une forme d'énergie" },
+        { "texte": "Batterie", "bac": "Pas une forme d'énergie" },
+        { "texte": "Courroie", "bac": "Pas une forme d'énergie" }
+      ],
+      "indice": "Une forme d'énergie complète la phrase « de l'énergie… ». Un objet, non.",
+      "explication": "Cinétique, thermique, potentielle, lumineuse sont des formes d'énergie. Moteur, batterie et courroie sont des constituants.",
+      "verification": "BO 2024 : formes d'énergie « électrique, cinétique, potentielle, thermique, lumineuse » ; moteur, batterie, courroie : constituants cités dans la même section.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-B-016", "intensite": "bouillant", "type": "ranger", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Élaborer, à l'aide d'un schéma bloc, la chaîne d'énergie d'un OST »",
+      "consigne": "Perceuse sans fil : range la chaîne d'énergie.",
+      "ordre": ["Batterie", "Gâchette (interrupteur)", "Moteur électrique", "Engrenages", "Foret"],
+      "indice": "Le foret est au bout de la chaîne : c'est lui qui perce.",
+      "explication": "La batterie fournit l'énergie, la gâchette la laisse passer, le moteur la convertit en mouvement, les engrenages transmettent la rotation au foret.",
+      "verification": "Batterie → interrupteur → moteur (électrique → cinétique) → engrenages (transmission) → foret.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-B-017", "intensite": "bouillant", "type": "trous", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Complète.",
+      "texte": "La dynamo reçoit de l'énergie ___ de la roue et fournit de l'énergie ___ au phare, qui la convertit en énergie ___.",
+      "etiquettes": ["cinétique", "électrique", "lumineuse", "thermique", "potentielle"],
+      "reponses": ["cinétique", "électrique", "lumineuse"],
+      "indice": "Suis le trajet : roue, puis dynamo, puis phare.",
+      "explication": "Dynamo (génératrice) : cinétique → électrique ; phare (lampe) : électrique → lumineuse.",
+      "verification": "BO 2024 : conversions de la génératrice et de la lampe.",
+      "statut": "relu"
+    },
+
+    {
+      "id": "3E-TE-ENER-F-001", "intensite": "feu", "type": "trier", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie » et « … de la chaîne d'information »",
+      "consigne": "Portail automatique : trie.",
+      "bacs": ["Chaîne d'énergie", "Chaîne d'information"],
+      "cartes": [
+        { "texte": "Batterie de secours", "bac": "Chaîne d'énergie" },
+        { "texte": "Relais", "bac": "Chaîne d'énergie" },
+        { "texte": "Moteur électrique", "bac": "Chaîne d'énergie" },
+        { "texte": "Engrenages", "bac": "Chaîne d'énergie" },
+        { "texte": "Capteur de présence", "bac": "Chaîne d'information" },
+        { "texte": "Bouton de la télécommande", "bac": "Chaîne d'information" },
+        { "texte": "Microcontrôleur", "bac": "Chaîne d'information" }
+      ],
+      "indice": "Méfie-toi de celui qui reçoit des ordres mais laisse passer l'énergie.",
+      "explication": "Le relais est commandé par le microcontrôleur, mais il laisse passer l'énergie vers le moteur : chaîne d'énergie. Bouton et capteur donnent des informations.",
+      "verification": "BO 2024 : « relais/interrupteur » dans la chaîne d'énergie ; « capteurs », « microcontrôleur », IHM « boutons » dans la chaîne d'information.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-F-002", "intensite": "feu", "type": "qcm", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Choisis.",
+      "enonce": "Lequel convertit l'énergie cinétique en énergie électrique ?",
+      "choix": ["Le moteur électrique", "Le radiateur", "La lampe", "Aucune de ces réponses"],
+      "reponse": "Aucune de ces réponses",
+      "indice": "Le constituant qui fait cette conversion n'est peut-être pas dans la liste.",
+      "explication": "C'est la génératrice qui convertit l'énergie cinétique en électrique ; le moteur fait l'inverse.",
+      "verification": "Moteur : électrique → cinétique ; radiateur : électrique → thermique ; lampe : électrique → lumineuse ; génératrice (absente) : cinétique → électrique.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-F-003", "intensite": "feu", "type": "vrai-faux", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans une éolienne, la génératrice convertit l'énergie électrique en énergie cinétique.",
+      "reponse": false,
+      "indice": "Une éolienne consomme-t-elle de l'électricité ou en produit-elle ?",
+      "explication": "C'est l'inverse : la génératrice convertit l'énergie cinétique des pales en énergie électrique.",
+      "verification": "Génératrice : cinétique → électrique (BO 2024) ; électrique → cinétique est la conversion du moteur.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-F-004", "intensite": "feu", "type": "vrai-faux", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un petit moteur électrique de jouet qu'on fait tourner à la main peut produire de l'électricité.",
+      "reponse": true,
+      "indice": "Une dynamo ressemble beaucoup à un moteur.",
+      "explication": "Ce moteur peut fonctionner dans les deux sens : entraîné à la main, il devient une génératrice (cinétique → électrique).",
+      "verification": "Moteur à courant continu à aimants permanents entraîné mécaniquement : il fournit une tension (fonctionnement en génératrice, comme une dynamo).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-F-005", "intensite": "feu", "type": "ranger", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie » ; programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème « L'énergie, ses transferts et ses conversions » (formes d'énergie, conversions, bilan énergétique, conservation de l'énergie)",
+      "consigne": "Station de pompage : range les étapes.",
+      "ordre": [
+        "Électrique : le réseau alimente la pompe",
+        "Cinétique : la pompe fait monter l'eau",
+        "Potentielle : l'eau attend dans le bassin du haut",
+        "Cinétique : l'eau redescend et fait tourner la turbine",
+        "Électrique : la génératrice renvoie l'énergie au réseau"
+      ],
+      "indice": "On stocke l'énergie quand on en a trop, on la récupère plus tard.",
+      "explication": "Quand le réseau a trop d'électricité, on pompe l'eau vers le haut (stockage en énergie potentielle) ; quand on en manque, l'eau redescend dans une turbine reliée à une génératrice.",
+      "verification": "Pompe (moteur) : électrique → cinétique ; eau en hauteur : potentielle ; chute : potentielle → cinétique ; génératrice : cinétique → électrique.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-F-006", "intensite": "feu", "type": "qcm", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie » ; programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème « L'énergie, ses transferts et ses conversions » (formes d'énergie, conversions, bilan énergétique, conservation de l'énergie)",
+      "consigne": "Choisis.",
+      "enonce": "Une station de pompage rend moins d'électricité qu'elle n'en a consommé pour monter l'eau. Pourquoi ?",
+      "choix": [
+        "À chaque conversion, une partie de l'énergie part en chaleur",
+        "L'énergie disparaît pendant que l'eau attend en haut",
+        "La génératrice tourne à l'envers",
+        "C'est faux : elle rend plus qu'elle n'a consommé"
+      ],
+      "reponse": "À chaque conversion, une partie de l'énergie part en chaleur",
+      "indice": "Pense au moteur qui chauffe et à la lampe qui chauffe.",
+      "explication": "La pompe, la turbine et la génératrice chauffent et frottent : ces pertes en énergie thermique font qu'on récupère moins que ce qu'on a mis.",
+      "verification": "Chaque conversion réelle a des pertes, surtout thermiques (fiche 3e technologie, erreur classique « oublier les pertes ») ; l'énergie ne disparaît pas, elle part en chaleur. Pas de calcul de rendement (fiche § À confirmer 12).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-F-007", "intensite": "feu", "type": "trous", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie » et « … de la chaîne d'information »",
+      "consigne": "Complète.",
+      "texte": "Le radiateur convertit l'énergie ___ en énergie ___. Le thermostat mesure la température et fait couper le radiateur : la chaîne d'___ commande la chaîne d'___.",
+      "etiquettes": ["électrique", "thermique", "information", "énergie", "lumineuse", "cinétique"],
+      "reponses": ["électrique", "thermique", "information", "énergie"],
+      "indice": "Qui mesure et décide ? Qui chauffe ?",
+      "explication": "Le radiateur chauffe (chaîne d'énergie) ; le thermostat mesure et décide (chaîne d'information) et commande l'arrêt du chauffage.",
+      "verification": "Radiateur : électrique → thermique (BO 2024) ; la mesure de température relève de la chaîne d'information, qui commande la chaîne d'énergie.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-F-008", "intensite": "feu", "type": "qcm", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) » ; calcul : proposition du PO (fiche 3e technologie, Bouillant)",
+      "consigne": "Calcule.",
+      "enonce": "Vélo : plateau de 48 dents, pignon arrière de 16 dents. Tu pédales à 60 tr/min. À quelle vitesse tourne la roue arrière ?",
+      "choix": ["180 tr/min", "20 tr/min", "60 tr/min", "128 tr/min"],
+      "reponse": "180 tr/min",
+      "indice": "Pour un tour de pédalier, combien de tours fait le petit pignon ?",
+      "explication": ["Un tour de pédalier fait passer 48 maillons : le pignon de 16 dents fait 48 ÷ 16 = 3 tours.", "60 × 3 = 180 tr/min pour le pignon, donc pour la roue qui lui est fixée."],
+      "verification": "60 × 48 ÷ 16 = 2 880 ÷ 16 = 180 tr/min ; distracteur 20 = 60 × 16 ÷ 48 (rapport inversé).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-F-009", "intensite": "feu", "type": "qcm", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) » ; calcul : proposition du PO (fiche 3e technologie, Bouillant)",
+      "consigne": "Choisis.",
+      "enonce": "La roue A (10 dents) tourne à 300 tr/min. Elle entraîne la roue B (30 dents), qui entraîne la roue C (10 dents). Que fait C ?",
+      "choix": ["300 tr/min, même sens que A", "300 tr/min, sens inverse de A", "100 tr/min, sens inverse de A", "900 tr/min, même sens que A"],
+      "reponse": "300 tr/min, même sens que A",
+      "indice": "Fais-le en deux étapes : de A vers B, puis de B vers C. Le sens change à chaque contact.",
+      "explication": ["A → B : 300 × 10 ÷ 30 = 100 tr/min, sens inverse.", "B → C : 100 × 30 ÷ 10 = 300 tr/min, encore inversé : même sens que A."],
+      "verification": "300 × 10 ÷ 30 = 100 ; 100 × 30 ÷ 10 = 300 ; deux inversions de sens = même sens que A.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-F-010", "intensite": "feu", "type": "paires", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie » ; programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème « L'énergie, ses transferts et ses conversions » (formes d'énergie, conversions, bilan énergétique, conservation de l'énergie)",
+      "consigne": "Relie chaque réserve à l'énergie qu'elle stocke.",
+      "paires": [
+        ["Eau dans un bassin en hauteur", "potentielle"],
+        ["Grosse roue lourde qui tourne très vite (volant d'inertie)", "cinétique"],
+        ["Ballon d'eau chaude", "thermique"]
+      ],
+      "indice": "Hauteur, vitesse ou chaleur ?",
+      "explication": "L'eau en hauteur stocke de l'énergie potentielle, une roue lourde qui tourne de l'énergie cinétique, l'eau chaude de l'énergie thermique.",
+      "verification": "Position en hauteur → potentielle ; masse en rotation → cinétique ; eau chauffée → thermique (formes de la liste du BO 2024).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-F-011", "intensite": "feu", "type": "vrai-faux", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie » ; programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème « L'énergie, ses transferts et ses conversions » (formes d'énergie, conversions, bilan énergétique, conservation de l'énergie)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un ballon d'eau chaude qui chauffe la nuit stocke de l'énergie thermique pour la journée.",
+      "reponse": true,
+      "indice": "L'eau chauffée la nuit sert le matin sous la douche.",
+      "explication": "La résistance convertit l'énergie électrique en énergie thermique ; l'eau chaude, bien isolée, garde cette énergie jusqu'à son usage.",
+      "verification": "Résistance : électrique → thermique ; eau chaude dans une cuve isolée = réserve d'énergie thermique.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-F-012", "intensite": "feu", "type": "trier", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie » ; « efficacité énergétique » (« Caractériser et choisir un OST »)",
+      "consigne": "Trie.",
+      "bacs": ["Réduit les pertes", "Augmente les pertes"],
+      "cartes": [
+        { "texte": "Remplacer une lampe à incandescence par une LED", "bac": "Réduit les pertes" },
+        { "texte": "Graisser des engrenages secs", "bac": "Réduit les pertes" },
+        { "texte": "Une chaîne de vélo rouillée", "bac": "Augmente les pertes" },
+        { "texte": "Un roulement abîmé qui frotte", "bac": "Augmente les pertes" }
+      ],
+      "indice": "Les frottements et la chaleur inutile sont des pertes.",
+      "explication": "La LED chauffe bien moins qu'une lampe à incandescence pour la même lumière ; graisser réduit les frottements. La rouille et un roulement abîmé ajoutent des frottements.",
+      "verification": "Lampe à incandescence : l'essentiel de l'énergie part en chaleur, la LED en perd beaucoup moins ; frottements mécaniques → pertes thermiques, réduits par la lubrification.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-F-013", "intensite": "feu", "type": "qcm", "attendu": "3E-TE-15",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « L'assemblage de constituants » (choisir les constituants) ; sujet de référence DNB 2027, Q2",
+      "consigne": "Choisis le moteur.",
+      "enonce": "Exigences : au moins 5 000 tr/min, 100 g au plus, le moins cher. A : 6 000 tr/min, 90 g, 25 €. B : 5 500 tr/min, 80 g, 30 €. C : 7 000 tr/min, 120 g, 20 €. D : 4 500 tr/min, 60 g, 15 €.",
+      "choix": ["Moteur A", "Moteur B", "Moteur C", "Moteur D"],
+      "reponse": "Moteur A",
+      "indice": "Élimine avec chaque exigence l'une après l'autre ; le prix vient en dernier.",
+      "explication": "C est trop lourd, D trop lent. Restent A et B : A est le moins cher.",
+      "verification": "A : 6 000 ≥ 5 000, 90 ≤ 100 → garde ; B : 5 500 ≥ 5 000, 80 ≤ 100 → garde ; C : 120 > 100 → éliminé ; D : 4 500 < 5 000 → éliminé ; 25 € < 30 € → A.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-F-014", "intensite": "feu", "type": "ranger", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Élaborer, à l'aide d'un schéma bloc, la chaîne d'énergie d'un OST »",
+      "consigne": "Lampe à manivelle : range la chaîne d'énergie.",
+      "ordre": ["Manivelle tournée à la main", "Engrenages", "Génératrice", "Batterie", "Interrupteur", "LED"],
+      "indice": "On recharge d'abord en tournant, on éclaire plus tard.",
+      "explication": "La manivelle entraîne la génératrice par des engrenages ; l'électricité est gardée dans la batterie ; l'interrupteur la laisse passer vers la LED.",
+      "verification": "Manivelle (cinétique) → engrenages (transmission) → génératrice (cinétique → électrique) → batterie (réserve) → interrupteur → LED (électrique → lumineuse).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-F-015", "intensite": "feu", "type": "vrai-faux", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie » ; programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème « L'énergie, ses transferts et ses conversions » (formes d'énergie, conversions, bilan énergétique, conservation de l'énergie)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Quand une voiture électrique freine, son moteur peut servir de génératrice et recharger la batterie.",
+      "reponse": true,
+      "indice": "Une voiture qui ralentit perd de l'énergie cinétique. Où peut-elle aller ?",
+      "explication": "Au freinage, la voiture entraîne le moteur, qui fonctionne en génératrice : une partie de l'énergie cinétique revient en énergie électrique dans la batterie.",
+      "verification": "Freinage récupératif des véhicules électriques : machine électrique en génératrice, cinétique → électrique, recharge de la batterie.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-ENER-F-016", "intensite": "feu", "type": "trous", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie » et « … de la chaîne d'information »",
+      "consigne": "Complète.",
+      "texte": "Portail : le capteur de présence informe le ___ ; il commande le ___, qui laisse passer l'énergie électrique vers le ___.",
+      "etiquettes": ["microcontrôleur", "relais", "moteur", "afficheur", "engrenage"],
+      "reponses": ["microcontrôleur", "relais", "moteur"],
+      "indice": "L'information va vers le « cerveau », l'énergie va vers ce qui fait bouger.",
+      "explication": "Le microcontrôleur traite l'information du capteur et commande le relais ; le relais laisse passer l'énergie vers le moteur.",
+      "verification": "BO 2024 : capteur et microcontrôleur (chaîne d'information) ; relais/interrupteur et moteur (chaîne d'énergie).",
+      "statut": "relu"
+    }
+  ]
+}
