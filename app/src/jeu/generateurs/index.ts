@@ -12,7 +12,7 @@ const CATALOGUES: Record<Famille, Catalogue> = { cp: catalogueCP, cm2: catalogue
  * Seuls le CP, le CM2 et la 3e ont des générateurs décrits. Choix provisoire : les autres niveaux utilisent
  * le niveau documenté le plus proche (CE1 et CE2 comme le CP ; CM1 et 6e comme le CM2 ; 5e et 4e comme la 3e).
  */
-const FAMILLE_DU_NIVEAU: Record<Niveau, Famille> = {
+export const FAMILLE_DU_NIVEAU: Record<Niveau, Famille> = {
   cp: 'cp', ce1: 'cp', ce2: 'cp', cm1: 'cm2', cm2: 'cm2', '6e': 'cm2', '5e': '3e', '4e': '3e', '3e': '3e',
 };
 

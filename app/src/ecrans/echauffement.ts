@@ -3,7 +3,11 @@
 import './echauffement.css';
 import { ageDe, type Age, type Ecran } from '../app';
 import { dessinerBacoti } from '../bacoti/bacoti';
-import { codeDe, genererQuestion } from '../jeu/generateurs';
+import { lireBanques } from '../contenu';
+import type { Banque } from '../jeu/banque';
+import { codeDe } from '../jeu/generateurs';
+import { parmi } from '../jeu/generateurs/commun';
+import { questionEchauffementMaths } from '../jeu/generateurs/echauffement';
 import { finEchauffement, jourDeJeu } from '../jeu/echauffement';
 import { prixPasserEchauffement } from '../jeu/economie';
 import { parler } from '../voix';
@@ -114,6 +118,12 @@ export const ecran: Ecran = (zone, contexte) => {
     const dejaFait = stockage.lirePartie(niveau).echauffement.dernierJour === jourDeJeu(new Date());
     const dejaPosees = new Set<string>();
     let precedente: { code?: string } = {};
+    let rang = 0;
+    // QCM relus et de difficulté Normal des matières autres que les maths, pour la classe de l'enfant.
+    const autres = lireBanques().map((b) => b.contenu as Banque)
+      .filter((b) => b.plateau.niveau === niveau && b.plateau.matiere !== 'maths')
+      .flatMap((b) => b.exercices)
+      .filter((e) => e.type === 'qcm' && e.intensite === 'normal' && e.statut === 'relu');
     const fin = performance.now() + DUREE_MS;
 
     const chrono = el('p', 'echauf-chrono');
@@ -133,11 +143,15 @@ export const ecran: Ecran = (zone, contexte) => {
       quitter: dejaFait ? { libelle: 'Arrêter', action: () => contexte.naviguer('accueil') } : undefined,
       titre: () => 'La Balance',
       // Les 3 minutes écoulées, la question en cours se termine puis la séance s'arrête.
+      // Une question sur deux en maths, l'autre dans une autre matière (maths seulement s'il n'y en a plus).
       prochaine: () => {
         if (performance.now() >= fin) return null;
-        const question = genererQuestion(niveau, 'normal', Math.random, undefined, { code: precedente.code, ids: dejaPosees });
+        rang += 1;
+        const restantes = autres.filter((q) => !dejaPosees.has(q.id));
+        const autre = rang % 2 === 0 && restantes.length > 0 ? parmi(Math.random, restantes) : undefined;
+        const question = autre ?? questionEchauffementMaths(niveau, Math.random, { code: precedente.code, ids: dejaPosees });
         dejaPosees.add(question.id);
-        precedente = { code: codeDe(question) };
+        if (!autre) precedente = { code: codeDe(question) };
         return question;
       },
       surReponse: (juste) => {
