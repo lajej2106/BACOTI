@@ -1,0 +1,580 @@
+{
+  "plateau": {
+    "id": "cm2-francais-passe-simple",
+    "titre": "Le passé simple",
+    "niveau": "cm2",
+    "matiere": "francais",
+    "attendus": ["CM2-FR-23", "CM2-FR-27"]
+  },
+  "exercices": [
+    {
+      "id": "CM2-FR-PS-N-001", "intensite": "normal", "type": "saisie", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Écris le verbe au passé simple. Exemple : il marcher → il marcha.",
+      "enonce": "Ce jour-là, le chat (regarder) l'oiseau.",
+      "indice": "Regarder finit par -er : c'est un verbe du 1er groupe, comme marcher.",
+      "explication": "Au passé simple, les verbes en -er prennent -a avec il ou elle : le chat regarda.",
+      "verification": "1er groupe, 3e personne du singulier : radical regard- + -a = regarda.",
+      "reponse": "regarda", "reponsesAcceptees": ["regarda"], "clavier": "lettres", "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-N-002", "intensite": "normal", "type": "saisie", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Écris le verbe au passé simple. Exemple : ils marcher → ils marchèrent.",
+      "enonce": "Ce soir-là, les enfants (jouer) dans le jardin.",
+      "indice": "Le sujet est au pluriel et jouer est un verbe en -er.",
+      "explication": "Au passé simple, les verbes en -er prennent -èrent avec ils ou elles : les enfants jouèrent.",
+      "verification": "1er groupe, 3e personne du pluriel : radical jou- + -èrent = jouèrent.",
+      "reponse": "jouèrent", "reponsesAcceptees": ["jouèrent"], "clavier": "lettres", "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-N-003", "intensite": "normal", "type": "saisie", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Écris le verbe au passé simple. Exemple : il finir → il finit.",
+      "enonce": "Le roi (choisir) un cheval blanc.",
+      "indice": "Choisir se conjugue comme finir (nous choisissons) : c'est un verbe du 2e groupe.",
+      "explication": "Au passé simple, les verbes du 2e groupe prennent -it avec il ou elle : le roi choisit.",
+      "verification": "2e groupe, 3e personne du singulier : radical chois- + -it = choisit.",
+      "reponse": "choisit", "reponsesAcceptees": ["choisit"], "clavier": "lettres", "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-N-004", "intensite": "normal", "type": "saisie", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Écris le verbe au passé simple. Exemple : il être → il fut.",
+      "enonce": "Pendant la tempête, les marins (être) très courageux.",
+      "indice": "Être est irrégulier : pars de « il fut » et mets-le au pluriel.",
+      "explication": "Au passé simple, être fait il fut, ils furent.",
+      "verification": "Être au passé simple : je fus, tu fus, il fut, nous fûmes, vous fûtes, ils furent.",
+      "reponse": "furent", "reponsesAcceptees": ["furent"], "clavier": "lettres", "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-N-005", "intensite": "normal", "type": "saisie", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Écris le verbe au passé simple. Exemple : ils avoir → ils eurent.",
+      "enonce": "Soudain, la fillette (avoir) une idée.",
+      "indice": "Avoir est irrégulier : pars de « ils eurent » et mets-le au singulier.",
+      "explication": "Au passé simple, avoir fait il eut, ils eurent.",
+      "verification": "Avoir au passé simple : j'eus, tu eus, il eut, nous eûmes, vous eûtes, ils eurent.",
+      "reponse": "eut", "reponsesAcceptees": ["eut"], "clavier": "lettres", "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-N-006", "intensite": "normal", "type": "qcm", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Choisis le verbe au passé simple.",
+      "enonce": "Soudain, le vent ___ .",
+      "choix": ["tomba", "tombit", "tombait"], "reponse": "tomba",
+      "indice": "Tomber est un verbe en -er, comme chanter : il chanta.",
+      "explication": "Tomber est du 1er groupe : au passé simple, il tomba. « Tombait » est à l'imparfait.",
+      "verification": "1er groupe, 3e personne du singulier : tomb- + -a = tomba ; tombait = imparfait.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-N-007", "intensite": "normal", "type": "qcm", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Choisis le verbe au passé simple.",
+      "enonce": "Le soir, les voyageurs ___ au village.",
+      "choix": ["arrivèrent", "arrivirent", "arrivairent"], "reponse": "arrivèrent",
+      "indice": "Arriver est en -er. Avec ils, le passé simple du 1er groupe se termine par -èrent.",
+      "explication": "Arriver est du 1er groupe : ils arrivèrent, avec un accent grave sur le e.",
+      "verification": "1er groupe, 3e personne du pluriel : arriv- + -èrent = arrivèrent.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-N-008", "intensite": "normal", "type": "qcm", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Choisis le verbe au passé simple.",
+      "enonce": "Cet été-là, les tournesols ___ très vite.",
+      "choix": ["grandirent", "grandèrent", "grandissèrent"], "reponse": "grandirent",
+      "indice": "Grandir se conjugue comme finir : ils finirent.",
+      "explication": "Grandir est du 2e groupe : au passé simple, ils grandirent.",
+      "verification": "2e groupe, 3e personne du pluriel : grand- + -irent = grandirent.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-N-009", "intensite": "normal", "type": "qcm", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Choisis le verbe au passé simple.",
+      "enonce": "En voyant le gâteau, les invités ___ très surpris.",
+      "choix": ["furent", "fûrent", "étèrent"], "reponse": "furent",
+      "indice": "Être est irrégulier. L'accent circonflexe n'apparaît qu'avec nous et vous.",
+      "explication": "Être fait ils furent, sans accent : l'accent n'est que pour nous fûmes et vous fûtes.",
+      "verification": "Être au passé simple : il fut, nous fûmes, vous fûtes, ils furent.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-N-010", "intensite": "normal", "type": "paires", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Relie chaque verbe à sa forme au passé simple.",
+      "paires": [["chanter", "il chanta"], ["finir", "il finit"], ["être", "il fut"], ["avoir", "il eut"]],
+      "indice": "Commence par les verbes en -er et en -ir, puis garde être et avoir pour la fin.",
+      "explication": "Chanter (1er groupe) fait il chanta, finir (2e groupe) il finit ; être et avoir sont irréguliers : il fut, il eut.",
+      "verification": "1er groupe -a, 2e groupe -it ; être : il fut ; avoir : il eut.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-N-011", "intensite": "normal", "type": "paires", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Relie chaque verbe à sa forme au passé simple.",
+      "paires": [["parler", "ils parlèrent"], ["remplir", "ils remplirent"], ["avoir", "ils eurent"], ["marcher", "ils marchèrent"], ["être", "ils furent"]],
+      "indice": "Avec ils, les verbes en -er finissent par -èrent et ceux comme finir par -irent.",
+      "explication": "Parler et marcher (1er groupe) font -èrent, remplir (2e groupe) fait -irent ; être et avoir font ils furent et ils eurent.",
+      "verification": "1er groupe -èrent ; 2e groupe -irent ; être : ils furent ; avoir : ils eurent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-N-012", "intensite": "normal", "type": "trous", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Complète avec les verbes au passé simple.",
+      "texte": "Le loup ___ jusqu'à la maison. Les trois petits cochons ___ très peur.",
+      "etiquettes": ["marcha", "marchit", "eurent", "eut"], "reponses": ["marcha", "eurent"],
+      "indice": "Regarde si le sujet est au singulier ou au pluriel, puis le groupe du verbe.",
+      "explication": "Le loup marcha (1er groupe, -a). Les petits cochons sont plusieurs : ils eurent peur.",
+      "verification": "marcher, 3e pers. sing. : marcha ; avoir, 3e pers. plur. : eurent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-N-013", "intensite": "normal", "type": "trous", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Complète avec les verbes au passé simple.",
+      "texte": "La princesse ___ son panier de fleurs. Ses amies ___ avec elle.",
+      "etiquettes": ["remplit", "remplirent", "chantèrent", "chanta"], "reponses": ["remplit", "chantèrent"],
+      "indice": "Une princesse : singulier. Ses amies : pluriel.",
+      "explication": "La princesse remplit (2e groupe, -it). Ses amies sont plusieurs : elles chantèrent (1er groupe, -èrent).",
+      "verification": "remplir, 3e pers. sing. : remplit ; chanter, 3e pers. plur. : chantèrent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-N-014", "intensite": "normal", "type": "corriger", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Un verbe est mal écrit. Touche-le et corrige-le.",
+      "texte": "Le petit garçon tombit dans la boue. Ses parents arrivèrent vite.",
+      "fautes": [{ "faux": "tombit", "correct": "tomba", "choix": ["tomba", "tombat", "tombut"] }],
+      "indice": "Cherche le verbe en -er qui a pris la terminaison d'un verbe comme finir.",
+      "explication": "Tomber est du 1er groupe : il tomba. La terminaison -it est celle des verbes comme finir.",
+      "verification": "1er groupe, 3e personne du singulier : -a (tomba) ; arrivèrent est juste (-èrent).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-N-015", "intensite": "normal", "type": "corriger", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Un verbe est mal écrit. Touche-le et corrige-le.",
+      "texte": "Les élèves réussirent l'exercice et le maître parlit de leur travail.",
+      "fautes": [{ "faux": "parlit", "correct": "parla", "choix": ["parla", "parlat", "parlut"] }],
+      "indice": "Un des deux verbes finit par -er à l'infinitif.",
+      "explication": "Parler est du 1er groupe : il parla. Réussirent est juste : réussir est du 2e groupe.",
+      "verification": "parler, 3e pers. sing. : parla ; réussir, 3e pers. plur. : réussirent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-N-016", "intensite": "normal", "type": "qcm", "attendu": "CM2-FR-27",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : marques de temps et de personne)",
+      "consigne": "Choisis la bonne terminaison.",
+      "enonce": "Au passé simple, un verbe en -er avec « ils » se termine par :",
+      "choix": ["-èrent", "-irent", "-aient"], "reponse": "-èrent",
+      "indice": "Pense à « ils chantèrent ».",
+      "explication": "Les verbes en -er font -èrent avec ils : ils chantèrent. -irent est pour finir, -aient pour l'imparfait.",
+      "verification": "Passé simple du 1er groupe : -ai, -as, -a, -âmes, -âtes, -èrent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-N-017", "intensite": "normal", "type": "saisie", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Écris le verbe au passé simple. Exemple : ils finir → ils finirent.",
+      "enonce": "Ce jour-là, les joueurs (réussir) un beau match.",
+      "indice": "Réussir se conjugue comme finir (nous réussissons).",
+      "explication": "Réussir est du 2e groupe : au passé simple, ils réussirent.",
+      "verification": "2e groupe, 3e personne du pluriel : réuss- + -irent = réussirent.",
+      "reponse": "réussirent", "reponsesAcceptees": ["réussirent"], "clavier": "lettres", "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-N-018", "intensite": "normal", "type": "saisie", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Écris le verbe au passé simple. Exemple : il avoir → il eut.",
+      "enonce": "Dans la montagne, les voyageurs (avoir) froid.",
+      "indice": "Le sujet est au pluriel. Avoir est irrégulier.",
+      "explication": "Au passé simple, avoir fait ils eurent.",
+      "verification": "Avoir au passé simple : il eut, ils eurent.",
+      "reponse": "eurent", "reponsesAcceptees": ["eurent"], "clavier": "lettres", "statut": "relu"
+    },
+
+    {
+      "id": "CM2-FR-PS-B-001", "intensite": "bouillant", "type": "saisie", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Écris le verbe au passé simple.",
+      "enonce": "Ce matin-là, nous (prendre) le dernier train.",
+      "indice": "Prendre est irrégulier : il prit. N'oublie pas l'accent de nous.",
+      "explication": "Prendre fait nous prîmes : avec nous, le passé simple prend toujours un accent circonflexe.",
+      "verification": "Prendre au passé simple : je pris, tu pris, il prit, nous prîmes, vous prîtes, ils prirent.",
+      "reponse": "prîmes", "reponsesAcceptees": ["prîmes"], "clavier": "lettres", "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-B-002", "intensite": "bouillant", "type": "saisie", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Écris le verbe au passé simple.",
+      "enonce": "Ce jour-là, vous (faire) un gâteau énorme.",
+      "indice": "Faire est irrégulier : il fit. Avec vous, pense à l'accent.",
+      "explication": "Faire fait vous fîtes, avec un accent circonflexe sur le i. « Vous faites » est le présent.",
+      "verification": "Faire au passé simple : je fis, tu fis, il fit, nous fîmes, vous fîtes, ils firent.",
+      "reponse": "fîtes", "reponsesAcceptees": ["fîtes"], "clavier": "lettres", "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-B-003", "intensite": "bouillant", "type": "saisie", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Écris le verbe au passé simple.",
+      "enonce": "Le lendemain, nos cousins (venir) nous voir.",
+      "indice": "Venir est irrégulier : il vint.",
+      "explication": "Venir fait ils vinrent au passé simple.",
+      "verification": "Venir au passé simple : je vins, tu vins, il vint, nous vînmes, vous vîntes, ils vinrent.",
+      "reponse": "vinrent", "reponsesAcceptees": ["vinrent"], "clavier": "lettres", "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-B-004", "intensite": "bouillant", "type": "saisie", "attendu": "CM2-FR-27",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple, verbes en -ger)",
+      "consigne": "Écris le verbe au passé simple.",
+      "enonce": "Ce midi-là, je (manger) une pomme.",
+      "indice": "Manger s'écrit avec un e après le g devant a et o. Avec je, le 1er groupe finit par -ai.",
+      "explication": "Je mangeai : on garde le e après le g pour qu'il se prononce [j] devant a.",
+      "verification": "1er groupe, 1re pers. sing. : -ai ; verbe en -ger : e devant a → mangeai.",
+      "reponse": "mangeai", "reponsesAcceptees": ["mangeai"], "clavier": "lettres", "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-B-005", "intensite": "bouillant", "type": "saisie", "attendu": "CM2-FR-27",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple, verbes en -cer)",
+      "consigne": "Écris le verbe au passé simple.",
+      "enonce": "À midi pile, nous (commencer) la course.",
+      "indice": "Devant a, le c de commencer prend une cédille. Avec nous, pense à l'accent.",
+      "explication": "Nous commençâmes : une cédille sous le c devant a, et un accent circonflexe sur le a de nous.",
+      "verification": "1er groupe, 1re pers. plur. : -âmes ; verbe en -cer : ç devant a → commençâmes.",
+      "reponse": "commençâmes", "reponsesAcceptees": ["commençâmes"], "clavier": "lettres", "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-B-006", "intensite": "bouillant", "type": "saisie", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Écris le verbe au passé simple.",
+      "enonce": "Ce matin-là, tu (aller) chercher du pain.",
+      "indice": "Au passé simple, aller prend les terminaisons des verbes en -er.",
+      "explication": "Aller fait tu allas, comme tu chantas.",
+      "verification": "Aller au passé simple : j'allai, tu allas, il alla, nous allâmes, vous allâtes, ils allèrent.",
+      "reponse": "allas", "reponsesAcceptees": ["allas"], "clavier": "lettres", "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-B-007", "intensite": "bouillant", "type": "saisie", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Écris le verbe au passé simple.",
+      "enonce": "Cette nuit-là, les campeurs (voir) une étoile filante.",
+      "indice": "Voir est irrégulier : il vit.",
+      "explication": "Voir fait ils virent au passé simple (et non « ils voyèrent »).",
+      "verification": "Voir au passé simple : je vis, tu vis, il vit, nous vîmes, vous vîtes, ils virent.",
+      "reponse": "virent", "reponsesAcceptees": ["virent"], "clavier": "lettres", "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-B-008", "intensite": "bouillant", "type": "qcm", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Choisis le verbe au passé simple.",
+      "enonce": "Grâce au vélo, nous ___ partir à l'heure.",
+      "choix": ["pûmes", "pumes", "pouvâmes", "pouvîmes"], "reponse": "pûmes",
+      "indice": "Pouvoir fait il put. Avec nous, l'accent ne s'oublie jamais.",
+      "explication": "Pouvoir fait nous pûmes, avec un accent circonflexe sur le u.",
+      "verification": "Pouvoir au passé simple : je pus, tu pus, il put, nous pûmes, vous pûtes, ils purent.",
+      "chronoSecondes": 7, "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-B-009", "intensite": "bouillant", "type": "qcm", "attendu": "CM2-FR-27",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple, verbes en -cer)",
+      "consigne": "Choisis le verbe au passé simple.",
+      "enonce": "Elle ___ un caillou dans la rivière.",
+      "choix": ["lança", "lanca", "lancea"], "reponse": "lança",
+      "indice": "Lis la forme à voix haute : le c doit faire [s] devant a.",
+      "explication": "Devant a, le c prend une cédille pour garder le son [s] : elle lança.",
+      "verification": "Lancer, 3e pers. sing. : lanc- + -a, ç devant a → lança.",
+      "chronoSecondes": 7, "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-B-010", "intensite": "bouillant", "type": "qcm", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Dans quelle phrase « finit » est-il au passé simple ?",
+      "choix": ["Hier soir, Bacoti finit son puzzle avant le dîner.", "Chaque soir, Bacoti finit son puzzle avant le dîner.", "En ce moment, Bacoti finit son puzzle."], "reponse": "Hier soir, Bacoti finit son puzzle avant le dîner.",
+      "indice": "« Il finit » s'écrit pareil au présent et au passé simple : regarde les mots qui disent quand.",
+      "explication": "« Hier soir » place l'action dans le passé : finit est au passé simple. « Chaque soir » et « en ce moment » indiquent le présent.",
+      "verification": "Finir : présent il finit, passé simple il finit (formes identiques) ; seul le contexte (hier soir) donne le passé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-B-011", "intensite": "bouillant", "type": "qcm", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "À quel temps est le verbe « dit » ?",
+      "enonce": "Le géant prit son sac et dit au revoir.",
+      "choix": ["passé simple", "présent", "imparfait"], "reponse": "passé simple",
+      "indice": "« Il dit » s'écrit pareil à deux temps. Regarde l'autre verbe de la phrase.",
+      "explication": "Prit est au passé simple, et les deux actions se suivent dans le même récit : dit est donc au passé simple aussi.",
+      "verification": "Dire : présent il dit, passé simple il dit (identiques) ; prendre au passé simple : il prit.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-B-012", "intensite": "bouillant", "type": "paires", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Relie chaque forme à son verbe à l'infinitif.",
+      "paires": [["nous fûmes", "être"], ["nous eûmes", "avoir"], ["nous fîmes", "faire"], ["nous vîmes", "voir"], ["nous dîmes", "dire"]],
+      "indice": "Retire -mes et cherche « il fut », « il eut », « il fit », « il vit », « il dit ».",
+      "explication": "Ces verbes irréguliers ont le même radical à toutes les personnes : il fit, nous fîmes ; il vit, nous vîmes…",
+      "verification": "être : nous fûmes ; avoir : nous eûmes ; faire : nous fîmes ; voir : nous vîmes ; dire : nous dîmes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-B-013", "intensite": "bouillant", "type": "paires", "attendu": "CM2-FR-27",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : marques de personne du passé simple)",
+      "consigne": "Relie chaque pronom à la forme du verbe aller au passé simple.",
+      "paires": [["j'", "allai"], ["tu", "allas"], ["il", "alla"], ["nous", "allâmes"], ["vous", "allâtes"], ["ils", "allèrent"]],
+      "indice": "Aller se conjugue au passé simple comme chanter.",
+      "explication": "Aller prend les terminaisons du 1er groupe : -ai, -as, -a, -âmes, -âtes, -èrent.",
+      "verification": "Aller au passé simple : j'allai, tu allas, il alla, nous allâmes, vous allâtes, ils allèrent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-B-014", "intensite": "bouillant", "type": "trous", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Complète avec les verbes au passé simple.",
+      "texte": "Ce jour-là, nous ___ au parc et nous ___ un écureuil.",
+      "etiquettes": ["allâmes", "allames", "vîmes", "voyâmes"], "reponses": ["allâmes", "vîmes"],
+      "indice": "Avec nous, regarde bien les accents. Voir est irrégulier : il vit.",
+      "explication": "Nous allâmes (aller, comme chanter) et nous vîmes (voir, irrégulier), toujours avec un accent circonflexe.",
+      "verification": "aller, 1re pers. plur. : allâmes ; voir, 1re pers. plur. : vîmes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-B-015", "intensite": "bouillant", "type": "trous", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Complète avec les verbes au passé simple.",
+      "texte": "Les chevaliers ___ entrer dans le château, mais ils ne ___ pas ouvrir la porte : elle était fermée à clé.",
+      "etiquettes": ["voulurent", "voulirent", "purent", "pouvèrent"], "reponses": ["voulurent", "purent"],
+      "indice": "Vouloir et pouvoir font leur passé simple en -u- : il voulut, il put.",
+      "explication": "Ils voulurent (vouloir) et ils purent (pouvoir) : ces deux verbes prennent un u au passé simple.",
+      "verification": "vouloir, 3e pers. plur. : voulurent ; pouvoir, 3e pers. plur. : purent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-B-016", "intensite": "bouillant", "type": "corriger", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Trouve les verbes mal écrits et corrige-les.",
+      "texte": "Ce matin-là, nous nageames longtemps. Ensuite, les enfants mangairent un goûter et le moniteur prena des photos.",
+      "fautes": [
+        { "faux": "nageames", "correct": "nageâmes", "choix": ["nageâmes", "nagâmes", "nageâme"] },
+        { "faux": "mangairent", "correct": "mangèrent", "choix": ["mangèrent", "mangeèrent", "mangirent"] },
+        { "faux": "prena", "correct": "prit", "choix": ["prit", "prenit", "prendit"] }
+      ],
+      "indice": "Il y a trois fautes : un accent, une terminaison de pluriel, et un verbe irrégulier.",
+      "explication": ["Nous nageâmes : accent circonflexe avec nous, et on garde le e après le g devant a.", "Ils mangèrent : -èrent, et pas de e après le g devant è.", "Prendre est irrégulier : il prit."],
+      "verification": "nager, 1re pers. plur. : nageâmes ; manger, 3e pers. plur. : mangèrent ; prendre, 3e pers. sing. : prit.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-B-017", "intensite": "bouillant", "type": "corriger", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Trouve les verbes mal écrits et corrige-les.",
+      "texte": "Quand le clown arriva, les enfants voulirent le voir de près. Ce soir-là, nous fimes la fête.",
+      "fautes": [
+        { "faux": "voulirent", "correct": "voulurent", "choix": ["voulurent", "voulèrent", "vouleurent"] },
+        { "faux": "fimes", "correct": "fîmes", "choix": ["fîmes", "faisâmes", "fîmmes"] }
+      ],
+      "indice": "Il y a deux fautes. Vouloir fait il voulut ; avec nous, pense à l'accent.",
+      "explication": "Vouloir fait ils voulurent (avec un u). Faire fait nous fîmes, avec un accent circonflexe.",
+      "verification": "vouloir, 3e pers. plur. : voulurent ; faire, 1re pers. plur. : fîmes ; arriver, 3e pers. sing. : arriva (juste).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-B-018", "intensite": "bouillant", "type": "qcm", "attendu": "CM2-FR-27",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple, verbes en -ger)",
+      "consigne": "Choisis le verbe au passé simple.",
+      "enonce": "Après le jeu, les enfants ___ leurs jouets.",
+      "choix": ["rangèrent", "rangeèrent", "rangeairent"], "reponse": "rangèrent",
+      "indice": "On ajoute un e après le g seulement devant a ou o.",
+      "explication": "Devant è, le g se prononce déjà [j] : ils rangèrent, sans e.",
+      "verification": "Ranger, 3e pers. plur. : rang- + -èrent = rangèrent (pas de e devant è).",
+      "chronoSecondes": 7, "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-B-019", "intensite": "bouillant", "type": "saisie", "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple)",
+      "consigne": "Écris le verbe au passé simple.",
+      "enonce": "Ce jour-là, vous (être) les premiers à arriver.",
+      "indice": "Être fait il fut. Avec vous, n'oublie pas l'accent.",
+      "explication": "Être fait vous fûtes, avec un accent circonflexe sur le u.",
+      "verification": "Être au passé simple : je fus, tu fus, il fut, nous fûmes, vous fûtes, ils furent.",
+      "reponse": "fûtes", "reponsesAcceptees": ["fûtes"], "clavier": "lettres", "statut": "relu"
+    },
+
+    {
+      "id": "CM2-FR-PS-F-001", "intensite": "feu", "type": "qcm", "attendu": "CM2-FR-23", "notionSuperieure": "6e",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (valeurs des temps du récit)",
+      "consigne": "Choisis le temps qui convient.",
+      "enonce": "Bacoti lisait tranquillement. Soudain, un vase ___ de l'étagère.",
+      "choix": ["tomba", "tombait"], "reponse": "tomba",
+      "indice": "« Soudain » annonce une action brève qui arrive d'un coup.",
+      "explication": "Une action soudaine qui fait avancer l'histoire se met au passé simple. L'imparfait sert au décor (Bacoti lisait).",
+      "verification": "Valeurs des temps : passé simple = action de premier plan, brève ; imparfait = arrière-plan, description, durée.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-F-002", "intensite": "feu", "type": "qcm", "attendu": "CM2-FR-23", "notionSuperieure": "6e",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (valeurs des temps du récit)",
+      "consigne": "Choisis le temps qui convient.",
+      "enonce": "Le vieux pêcheur avait une habitude : chaque matin, il ___ la mer pendant des heures.",
+      "choix": ["regardait", "regarda"], "reponse": "regardait",
+      "indice": "« Une habitude », « chaque matin » : l'action se répète souvent.",
+      "explication": "Une habitude, une action qui se répète, se met à l'imparfait : il regardait.",
+      "verification": "Valeurs des temps : imparfait = habitude ou action répétée dans le passé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-F-003", "intensite": "feu", "type": "qcm", "attendu": "CM2-FR-23", "notionSuperieure": "6e",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (valeurs des temps du récit)",
+      "consigne": "Choisis le temps qui convient.",
+      "enonce": "Au début de l'histoire, le château ___ immense et sombre.",
+      "choix": ["était", "fut"], "reponse": "était",
+      "indice": "La phrase décrit le château : elle ne raconte pas une action.",
+      "explication": "Pour décrire un lieu ou un personnage dans un récit au passé, on emploie l'imparfait.",
+      "verification": "Valeurs des temps : imparfait = description, arrière-plan du récit.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-F-004", "intensite": "feu", "type": "trous", "attendu": "CM2-FR-23", "notionSuperieure": "6e",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (valeurs des temps du récit)",
+      "consigne": "Complète avec le temps qui convient.",
+      "texte": "Ce jour-là, le soleil brillait et les oiseaux ___ dans les arbres depuis l'aube. Tout à coup, Bacoti ___ dans la rivière.",
+      "etiquettes": ["chantaient", "chantèrent", "tomba", "tombait"], "reponses": ["chantaient", "tomba"],
+      "indice": "Une partie décrit le décor, l'autre raconte ce qui arrive d'un coup.",
+      "explication": "Le décor (les oiseaux chantaient depuis l'aube) est à l'imparfait ; l'action soudaine (tout à coup, Bacoti tomba) est au passé simple.",
+      "verification": "Imparfait = arrière-plan, durée (depuis l'aube) ; passé simple = action brève de premier plan (tout à coup).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-F-005", "intensite": "feu", "type": "trous", "attendu": "CM2-FR-23", "notionSuperieure": "6e",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (valeurs des temps du récit)",
+      "consigne": "Complète avec le temps qui convient.",
+      "texte": "Quand nous étions petits, nous ___ souvent au parc. Un jour, nous y ___ un hérisson.",
+      "etiquettes": ["allions", "allâmes", "vîmes", "voyions"], "reponses": ["allions", "vîmes"],
+      "indice": "« Souvent » et « un jour » ne disent pas la même chose.",
+      "explication": "« Souvent » : une habitude, donc l'imparfait (nous allions). « Un jour » : un événement unique, donc le passé simple (nous vîmes).",
+      "verification": "aller, imparfait, 1re pers. plur. : allions ; voir, passé simple, 1re pers. plur. : vîmes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-F-006", "intensite": "feu", "type": "qcm", "attendu": "CM2-FR-23", "notionSuperieure": "6e",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (valeurs des temps du récit)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans un récit au passé, quel temps sert surtout aux actions courtes qui font avancer l'histoire ?",
+      "choix": ["le passé simple", "l'imparfait", "le présent"], "reponse": "le passé simple",
+      "indice": "Pense à « Soudain, la porte s'ouvrit ».",
+      "explication": "Le passé simple raconte les actions principales, l'une après l'autre. L'imparfait décrit le décor.",
+      "verification": "Valeurs des temps : passé simple = premier plan ; imparfait = arrière-plan.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-F-007", "intensite": "feu", "type": "qcm", "attendu": "CM2-FR-23", "notionSuperieure": "6e",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (valeurs des temps du récit)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans un récit au passé, quel temps sert à décrire le décor et les personnages ?",
+      "choix": ["l'imparfait", "le passé simple", "le futur"], "reponse": "l'imparfait",
+      "indice": "Pense à « Il faisait nuit et le vent soufflait ».",
+      "explication": "L'imparfait décrit ce qui dure autour de l'histoire : le temps qu'il fait, les lieux, les personnages.",
+      "verification": "Valeurs des temps : imparfait = description, arrière-plan.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-F-008", "intensite": "feu", "type": "qcm", "attendu": "CM2-FR-27", "notionSuperieure": "6e",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (marques de temps du passé simple -u-, -û-) ; verbe courir hors de la liste du CM2",
+      "consigne": "Choisis le verbe au passé simple.",
+      "enonce": "Ce matin-là, vous ___ jusqu'à l'école.",
+      "choix": ["courûtes", "courutes", "courîtes"], "reponse": "courûtes",
+      "indice": "Courir fait son passé simple en -u-, comme vouloir. Avec vous, pense à l'accent.",
+      "explication": "Courir fait il courut, vous courûtes : un u, avec un accent circonflexe pour vous.",
+      "verification": "Courir au passé simple : je courus, tu courus, il courut, nous courûmes, vous courûtes, ils coururent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-F-009", "intensite": "feu", "type": "qcm", "attendu": "CM2-FR-27", "notionSuperieure": "6e",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (marques de temps du passé simple -in-, -în- ; imparfait -i-) ; verbe tenir hors de la liste du CM2",
+      "consigne": "Quelle forme est au passé simple ?",
+      "choix": ["nous tînmes", "nous tenions", "nous tenons"], "reponse": "nous tînmes",
+      "indice": "Avec nous, le passé simple porte toujours un accent circonflexe.",
+      "explication": "Nous tînmes est au passé simple (comme venir : nous vînmes). Nous tenions est à l'imparfait, nous tenons au présent.",
+      "verification": "tenir : passé simple je tins, il tint, nous tînmes ; imparfait nous tenions ; présent nous tenons.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-F-010", "intensite": "feu", "type": "paires", "attendu": "CM2-FR-27", "notionSuperieure": "6e",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (marques de temps du passé simple -i-, -î-, -u-, -û-, -in-) ; verbes hors de la liste du CM2",
+      "consigne": "Relie chaque verbe à sa forme au passé simple.",
+      "paires": [["mettre", "je mis"], ["écrire", "tu écrivis"], ["tenir", "il tint"], ["courir", "nous courûmes"], ["entendre", "vous entendîtes"], ["lire", "ils lurent"]],
+      "indice": "Pense à la forme avec il : il mit, il écrivit, il courut, il entendit, il lut…",
+      "explication": "Je mis (mettre), tu écrivis (écrire), il tint (tenir, comme venir), nous courûmes (courir), vous entendîtes (entendre), ils lurent (lire).",
+      "verification": "mettre : je mis ; écrire : tu écrivis ; tenir : il tint ; courir : nous courûmes ; entendre : vous entendîtes ; lire : ils lurent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-F-011", "intensite": "feu", "type": "saisie", "attendu": "CM2-FR-23", "notionSuperieure": "6e",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (valeurs des temps du récit)",
+      "consigne": "Écris le verbe à l'imparfait ou au passé simple, selon le sens.",
+      "enonce": "Le vent soufflait fort. Soudain, une tuile (tomber) du toit.",
+      "indice": "Le décor est déjà posé. Que se passe-t-il d'un coup ?",
+      "explication": "« Soudain » annonce une action brève : passé simple, une tuile tomba.",
+      "verification": "Action soudaine de premier plan → passé simple ; tomber, 3e pers. sing. : tomba.",
+      "reponse": "tomba", "reponsesAcceptees": ["tomba"], "clavier": "lettres", "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-F-012", "intensite": "feu", "type": "saisie", "attendu": "CM2-FR-23", "notionSuperieure": "6e",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (valeurs des temps du récit)",
+      "consigne": "Écris le verbe à l'imparfait ou au passé simple, selon le sens.",
+      "enonce": "Autrefois, il n'y avait pas de car : les enfants (aller) à l'école à pied tous les jours.",
+      "indice": "« Tous les jours » : l'action se répète.",
+      "explication": "Une habitude du passé se met à l'imparfait : les enfants allaient.",
+      "verification": "Habitude → imparfait ; aller, 3e pers. plur. : all- + -aient = allaient.",
+      "reponse": "allaient", "reponsesAcceptees": ["allaient"], "clavier": "lettres", "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-F-013", "intensite": "feu", "type": "saisie", "attendu": "CM2-FR-23", "notionSuperieure": "6e",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (valeurs des temps du récit)",
+      "consigne": "Écris le verbe à l'imparfait ou au passé simple, selon le sens.",
+      "enonce": "Bacoti dormait profondément quand le réveil (sonner).",
+      "indice": "Une action dure, une autre vient l'interrompre.",
+      "explication": "« Bacoti dormait » est l'action qui dure (imparfait) ; le réveil qui sonne l'interrompt d'un coup : passé simple, sonna.",
+      "verification": "Action qui interrompt une action en cours → passé simple ; sonner, 3e pers. sing. : sonna.",
+      "reponse": "sonna", "reponsesAcceptees": ["sonna"], "clavier": "lettres", "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-F-014", "intensite": "feu", "type": "corriger", "attendu": "CM2-FR-23", "notionSuperieure": "6e",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (valeurs des temps du récit)",
+      "consigne": "Deux verbes ne sont pas au bon temps. Corrige-les.",
+      "texte": "Bacoti lisait dans sa chambre. Soudain, il entendait un bruit et il regardait par la fenêtre.",
+      "fautes": [
+        { "faux": "entendait", "correct": "entendit", "choix": ["entendit", "entenda", "entendut"] },
+        { "faux": "regardait", "correct": "regarda", "choix": ["regarda", "regardit", "regardèrent"] }
+      ],
+      "indice": "Après « Soudain », les actions arrivent d'un coup, l'une après l'autre.",
+      "explication": "Lisait est juste : c'est le décor. Après « soudain », les actions qui se suivent sont au passé simple : il entendit, il regarda.",
+      "verification": "entendre, passé simple 3e pers. sing. : entendit ; regarder : regarda ; actions successives de premier plan → passé simple.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-F-015", "intensite": "feu", "type": "qcm", "attendu": "CM2-FR-23", "notionSuperieure": "6e",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (valeurs des temps du récit)",
+      "consigne": "Pourquoi le verbe est-il au passé simple ?",
+      "enonce": "Il faisait nuit. Soudain, la porte s'ouvrit.",
+      "choix": ["C'est une action brève qui fait avancer l'histoire.", "C'est une habitude.", "C'est une description du décor."], "reponse": "C'est une action brève qui fait avancer l'histoire.",
+      "indice": "Compare avec « Il faisait nuit », qui est à l'imparfait.",
+      "explication": "La porte s'ouvre d'un coup : c'est un événement de l'histoire, donc au passé simple. « Il faisait nuit » décrit le décor.",
+      "verification": "ouvrir, passé simple 3e pers. sing. : (s')ouvrit ; passé simple = premier plan ; imparfait = décor.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-PS-F-016", "intensite": "feu", "type": "saisie", "attendu": "CM2-FR-23", "notionSuperieure": "6e",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : passé simple) ; verbe écrire hors de la liste du CM2",
+      "consigne": "Écris le verbe au passé simple.",
+      "enonce": "Ce soir-là, les enfants (écrire) une longue lettre à leur grand-mère.",
+      "indice": "Écrire fait il écrivit : garde le v à toutes les personnes.",
+      "explication": "Écrire fait ils écrivirent au passé simple, avec le v de nous écrivons.",
+      "verification": "Écrire au passé simple : j'écrivis, tu écrivis, il écrivit, nous écrivîmes, vous écrivîtes, ils écrivirent.",
+      "reponse": "écrivirent", "reponsesAcceptees": ["écrivirent"], "clavier": "lettres", "statut": "relu"
+    }
+  ]
+}

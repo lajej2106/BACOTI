@@ -1,0 +1,1169 @@
+{
+  "plateau": {
+    "id": "cm2-anglais-hello-family",
+    "titre": "Hello! Me and my family",
+    "niveau": "cm2",
+    "matiere": "anglais",
+    "attendus": [
+      "CM2-AN-02",
+      "CM2-AN-05",
+      "CM2-AN-08",
+      "CM2-AN-10",
+      "CM2-AN-11"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-AN-HELLO-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-02",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 3-4 ; repères annuels de progression du cycle 3, « Établir un contact », A1",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Someone asks you: « How are you? »",
+      "indice": "« How are you? » demande comment tu vas, pas ton âge ni ton nom.",
+      "explication": "« How are you? » veut dire « Comment vas-tu ? ». On répond « I'm fine, thank you. » (Je vais bien, merci).",
+      "verification": "Formule de prise de contact A1 (AFA CM2 p. 3-4) ; erreur classique : répondre par l'âge.",
+      "chronoSecondes": 15,
+      "choix": [
+        "I'm fine, thank you.",
+        "I'm ten.",
+        "My name is Bacoti.",
+        "Goodbye!"
+      ],
+      "reponse": "I'm fine, thank you.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-02",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 3-4 ; repères annuels de progression du cycle 3, « Établir un contact », A1",
+      "consigne": "Tu arrives à l'école le matin. Que dis-tu ?",
+      "indice": "« morning » veut dire « matin ».",
+      "explication": "« Good morning » se dit le matin, « Good afternoon » l'après-midi, « Good night » le soir avant d'aller dormir.",
+      "verification": "Salutations A1 : Hello / Good morning / Good afternoon / Goodbye (AFA CM2 p. 3).",
+      "chronoSecondes": 15,
+      "choix": [
+        "Good morning!",
+        "Good night!",
+        "Goodbye!",
+        "Good afternoon!"
+      ],
+      "reponse": "Good morning!",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-02",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 3-4 ; repères annuels de progression du cycle 3, « Établir un contact », A1",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« Goodbye » veut dire « Au revoir ».",
+      "indice": "On le dit quand on part.",
+      "explication": "« Goodbye » (ou « Bye ») veut dire « Au revoir » ; « Hello » veut dire « Bonjour ».",
+      "verification": "Prise de congé A1 : Goodbye (AFA CM2 p. 3).",
+      "chronoSecondes": 15,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-N-004",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CM2-AN-02",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 3-4 ; repères annuels de progression du cycle 3, « Établir un contact », A1",
+      "consigne": "Écoute Bacoti. Que fait-il ?",
+      "indice": "Écoute bien : « My name is… » veut dire « Je m'appelle… ».",
+      "explication": "Bacoti dit « Bonjour ! Je m'appelle Bacoti. Enchanté ! » : il se présente.",
+      "verification": "Hello = Bonjour ; My name is = Je m'appelle ; Nice to meet you = Enchanté (formules A1, AFA CM2 p. 3-4 et 30).",
+      "texteOral": "Hello! My name is Bacoti. Nice to meet you!",
+      "langue": "en",
+      "choix": [
+        "Il se présente.",
+        "Il dit au revoir.",
+        "Il demande ton âge.",
+        "Il dit merci."
+      ],
+      "reponse": "Il se présente.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-N-005",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-AN-05",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 1, 7 et 9",
+      "consigne": "Relie chaque mot anglais à sa traduction.",
+      "indice": "« grand » dans « grandmother » fait penser à « grand-mère ».",
+      "explication": "mother = la mère, father = le père, sister = la sœur, brother = le frère, grandmother = la grand-mère.",
+      "verification": "Lexique de la famille, A1 (AFA CM2 p. 1 et 7).",
+      "paires": [
+        [
+          "mother",
+          "la mère"
+        ],
+        [
+          "father",
+          "le père"
+        ],
+        [
+          "sister",
+          "la sœur"
+        ],
+        [
+          "brother",
+          "le frère"
+        ],
+        [
+          "grandmother",
+          "la grand-mère"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-N-006",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-AN-02",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 3-4 ; repères annuels de progression du cycle 3, « Établir un contact », A1",
+      "consigne": "Relie chaque mot poli à sa traduction.",
+      "indice": "Commence par celui que tu connais le mieux : « Hello ».",
+      "explication": "Hello = Bonjour, Goodbye = Au revoir, Thank you = Merci, Please = S'il te plaît, Sorry = Pardon.",
+      "verification": "Formules de politesse A1 : salutation, prise de congé, « merci », « s'il vous plaît », « pardon » (repères annuels cycle 3, « Établir un contact », A1).",
+      "paires": [
+        [
+          "Hello",
+          "Bonjour"
+        ],
+        [
+          "Goodbye",
+          "Au revoir"
+        ],
+        [
+          "Thank you",
+          "Merci"
+        ],
+        [
+          "Please",
+          "S'il te plaît"
+        ],
+        [
+          "Sorry",
+          "Pardon"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-N-007",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-AN-11",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 14 et 30",
+      "consigne": "Complète avec les bonnes étiquettes.",
+      "indice": "Avec « My name », on dit « is » ; avec « I », on dit « am ».",
+      "explication": "My name is Bacoti. I am ten. Le verbe « be » donne « I am » et « it is » (My name = it).",
+      "verification": "Présent de be : I am, he/she/it is, we/you/they are ; « I am 12 years old » (AFA CM2 p. 14 et 30).",
+      "texte": "My name ___ Bacoti. I ___ ten.",
+      "etiquettes": [
+        "is",
+        "am",
+        "are",
+        "have"
+      ],
+      "reponses": [
+        "is",
+        "am"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-11",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 14 et 30",
+      "consigne": "Comment dit-on « J'ai dix ans » en anglais ?",
+      "indice": "En anglais, on ne « possède » pas son âge : on « l'est ».",
+      "explication": "En anglais, l'âge se dit avec « be » : « I am ten. » On ne dit jamais « I have ten years ».",
+      "verification": "Expression lexicalisée « I am 12 years old » (AFA CM2 p. 14 et 30) ; erreur classique CM2-AN-11.",
+      "chronoSecondes": 15,
+      "choix": [
+        "I am ten.",
+        "I have ten years.",
+        "I have ten.",
+        "I is ten."
+      ],
+      "reponse": "I am ten.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-AN-05",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 1, 7 et 9",
+      "consigne": "Écris en anglais : la sœur.",
+      "indice": "Le mot commence par la lettre s et a 6 lettres.",
+      "explication": "La sœur se dit « sister » ; le frère se dit « brother ».",
+      "verification": "Lexique de la famille, A1 (AFA CM2 p. 1 et 7).",
+      "clavier": "lettres",
+      "reponse": "sister",
+      "reponsesAcceptees": [
+        "sister",
+        "Sister",
+        "a sister",
+        "A sister"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-08",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 3",
+      "consigne": "Bacoti parle de sa maman. Choisis le bon mot.",
+      "enonce": "This is my mum. ___ is nice.",
+      "indice": "Pour une fille ou une femme, on utilise « elle ».",
+      "explication": "« She » veut dire « elle » : on l'utilise pour une fille ou une femme. « He » = il.",
+      "verification": "Pronoms personnels sujets I, you, he/she/it, we, you, they (AFA CM2 p. 3).",
+      "chronoSecondes": 15,
+      "choix": [
+        "She",
+        "He",
+        "It",
+        "They"
+      ],
+      "reponse": "She",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-N-011",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-08",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 3",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« he » veut dire « il » et « she » veut dire « elle ».",
+      "indice": "Pense à « This is my brother. He is ten. »",
+      "explication": "C'est vrai : « he » = il (un garçon, un homme), « she » = elle (une fille, une femme).",
+      "verification": "Pronoms personnels sujets (AFA CM2 p. 3).",
+      "chronoSecondes": 15,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-N-012",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 14, 30 et 32",
+      "consigne": "Complète avec le verbe « have » à la bonne forme.",
+      "indice": "Avec « he », « she » ou « it », « have » change de forme.",
+      "explication": "I have a brother. He has a dog. Avec he, she, it, « have » devient « has ».",
+      "verification": "Présent simple : I have / he has (AFA CM2 « Écrire », A1, p. 30).",
+      "texte": "I ___ a brother. He ___ a dog.",
+      "etiquettes": [
+        "have",
+        "has",
+        "am",
+        "is"
+      ],
+      "reponses": [
+        "have",
+        "has"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-N-013",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CM2-AN-05",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 1, 7 et 9",
+      "consigne": "Écoute. Qui est-ce ?",
+      "indice": "« grand » au début du mot, puis « father ».",
+      "explication": "« This is my grandfather. » veut dire « C'est mon grand-père. »",
+      "verification": "This is = C'est ; grandfather = grand-père (lexique de la famille, A1, AFA CM2 p. 1 et 7).",
+      "texteOral": "This is my grandfather.",
+      "langue": "en",
+      "choix": [
+        "C'est mon grand-père.",
+        "C'est ma grand-mère.",
+        "C'est mon père.",
+        "C'est mon frère."
+      ],
+      "reponse": "C'est mon grand-père.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 14, 30 et 32",
+      "consigne": "Choisis le bon mot.",
+      "enonce": "My sister ___ tennis.",
+      "indice": "My sister = she. Que faut-il ajouter au verbe avec « she » ?",
+      "explication": "Avec he, she ou it, on ajoute un -s au verbe : « She plays tennis. »",
+      "verification": "Présent simple, 3e personne du singulier : you play, she plays (AFA CM2 p. 30).",
+      "chronoSecondes": 15,
+      "choix": [
+        "plays",
+        "play",
+        "playing"
+      ],
+      "reponse": "plays",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-N-015",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-AN-11",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 14 et 30",
+      "consigne": "Écris en anglais : « Je m'appelle » (trois mots).",
+      "indice": "Mot à mot : « Mon nom est ».",
+      "explication": "« Je m'appelle » se dit « My name is » (mot à mot : mon nom est).",
+      "verification": "Se présenter à l'écrit : « My name is… » (AFA CM2 « Écrire », A1, p. 30).",
+      "clavier": "lettres",
+      "reponse": "My name is",
+      "reponsesAcceptees": [
+        "My name is",
+        "my name is",
+        "My name's",
+        "My name’s",
+        "my name's",
+        "my name’s"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-N-016",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-AN-11",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 14 et 30",
+      "consigne": "Écris en anglais : « J'ai dix ans. » Utilise le mot « ten ».",
+      "indice": "Commence par « I ». Le verbe n'est pas « have ».",
+      "explication": "On dit « I am ten. » (ou « I'm ten. ») ; on peut ajouter « years old ». « I » s'écrit toujours avec une majuscule.",
+      "verification": "« I am 12 years old » (AFA CM2 p. 14 et 30) ; âge ramené à dix ans (remarque d'âge de la fiche CM2).",
+      "clavier": "lettres",
+      "reponse": "I am ten.",
+      "reponsesAcceptees": [
+        "I am ten",
+        "I am ten.",
+        "I am ten!",
+        "I'm ten",
+        "I’m ten",
+        "I'm ten.",
+        "I’m ten.",
+        "I'm ten!",
+        "I’m ten!",
+        "I am ten years old",
+        "I am ten years old.",
+        "I am ten years old!",
+        "I'm ten years old",
+        "I’m ten years old",
+        "I'm ten years old.",
+        "I’m ten years old.",
+        "I'm ten years old!",
+        "I’m ten years old!",
+        "i am ten",
+        "i'm ten",
+        "i am ten years old",
+        "i'm ten years old"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-05",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 1, 7 et 9",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« brother » veut dire « sœur ».",
+      "indice": "Pense à « my brother and my sister ».",
+      "explication": "C'est faux : « brother » veut dire « frère » ; « sœur » se dit « sister ».",
+      "verification": "Lexique de la famille, A1 (AFA CM2 p. 1 et 7).",
+      "chronoSecondes": 15,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-N-018",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-AN-08",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 3",
+      "consigne": "Relie chaque mot anglais à sa traduction.",
+      "indice": "« I » est toujours en majuscule et veut dire « je ».",
+      "explication": "I = je, you = tu, he = il, she = elle, we = nous, they = ils ou elles.",
+      "verification": "Pronoms personnels sujets I, you, he/she/it, we, you, they (AFA CM2 p. 3).",
+      "paires": [
+        [
+          "I",
+          "je"
+        ],
+        [
+          "you",
+          "tu"
+        ],
+        [
+          "he",
+          "il"
+        ],
+        [
+          "she",
+          "elle"
+        ],
+        [
+          "we",
+          "nous"
+        ],
+        [
+          "they",
+          "ils ou elles"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-08",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 3",
+      "consigne": "Choisis le bon mot.",
+      "enonce": "Mrs Brown and ___ son.",
+      "indice": "En anglais, le possessif dépend de celui qui possède : ici, Mrs Brown.",
+      "explication": "Mrs Brown est une femme, donc « her son » (son fils à elle), même si le fils est un garçon.",
+      "verification": "Adjectifs possessifs my, your, his/her/its (AFA CM2 p. 3) ; erreur classique CM2-AN-08 (his / her accordé avec l'objet).",
+      "chronoSecondes": 7,
+      "choix": [
+        "her",
+        "his",
+        "its",
+        "their"
+      ],
+      "reponse": "her",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-08",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 3",
+      "consigne": "Choisis le bon mot.",
+      "enonce": "Mr Smith and ___ daughter.",
+      "indice": "Qui possède ? Un homme ou une femme ?",
+      "explication": "Mr Smith est un homme, donc « his daughter » (sa fille à lui).",
+      "verification": "Le possessif dépend du possesseur : un homme → his (AFA CM2 p. 3 ; erreur classique CM2-AN-08).",
+      "chronoSecondes": 7,
+      "choix": [
+        "his",
+        "her",
+        "he",
+        "him"
+      ],
+      "reponse": "his",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-B-003",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 14, 19 et 32",
+      "consigne": "Complète avec les bonnes étiquettes.",
+      "indice": "My uncle = he : le verbe change avec « he ».",
+      "explication": "My uncle lives in London. He has a car. Avec he, on ajoute -s (lives) et « have » devient « has ».",
+      "verification": "Présent simple à la 3e personne : he lives, he has (AFA CM2 p. 30 ; « He lives » cité p. 32).",
+      "texte": "My uncle ___ in London. He ___ a car.",
+      "etiquettes": [
+        "lives",
+        "live",
+        "has",
+        "have"
+      ],
+      "reponses": [
+        "lives",
+        "has"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 14, 19 et 32",
+      "consigne": "Écris le verbe « watch » à la bonne forme.",
+      "enonce": "My cousin ___ TV every evening.",
+      "indice": "My cousin = he ou she. Le verbe finit par -ch : on n'ajoute pas seulement un -s.",
+      "explication": "Après -ch, -sh, -s, -x ou -o, on ajoute -es : « watches ».",
+      "verification": "Présent d'une gamme plus large de verbes : « You watch, He fixes » (AFA CM2 A1+, p. 14) ; watch + -es = watches.",
+      "clavier": "lettres",
+      "reponse": "watches",
+      "reponsesAcceptees": [
+        "watches",
+        "Watches"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 14, 19 et 32",
+      "consigne": "Écris le verbe « fix » à la bonne forme.",
+      "enonce": "My grandad ___ bikes.",
+      "indice": "My grandad = he. Le verbe finit par -x.",
+      "explication": "Après -x, on ajoute -es : « He fixes bikes. » (Il répare des vélos.)",
+      "verification": "« He fixes » cité dans AFA CM2 A1+, p. 14 ; fix + -es = fixes.",
+      "clavier": "lettres",
+      "reponse": "fixes",
+      "reponsesAcceptees": [
+        "fixes",
+        "Fixes"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-02",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 3 ; repères annuels de progression du cycle 3, A1+",
+      "consigne": "Quelqu'un te dit « Thank you! ». Que réponds-tu ?",
+      "indice": "En français, on répondrait « De rien ! ».",
+      "explication": "« You're welcome. » veut dire « De rien » ou « Je t'en prie ».",
+      "verification": "Excuses et remerciements « sorry, thank you, you're welcome » (AFA CM2 A1+, p. 3).",
+      "chronoSecondes": 7,
+      "choix": [
+        "You're welcome.",
+        "Sorry.",
+        "Goodbye.",
+        "I'm fine."
+      ],
+      "reponse": "You're welcome.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-B-007",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CM2-AN-02",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 3 ; repères annuels de progression du cycle 3, A1+",
+      "consigne": "Écoute. Que veut dire la phrase ?",
+      "indice": "« late » veut dire « en retard ».",
+      "explication": "« Sorry, I'm late! » veut dire « Pardon, je suis en retard ! ». On s'excuse.",
+      "verification": "Sorry = pardon, désolé (AFA CM2 A1+, p. 3) ; I'm late = je suis en retard.",
+      "texteOral": "Sorry, I'm late!",
+      "langue": "en",
+      "choix": [
+        "Pardon, je suis en retard !",
+        "Merci, je suis content !",
+        "Bonjour, je suis là !",
+        "Au revoir, à demain !"
+      ],
+      "reponse": "Pardon, je suis en retard !",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-11",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 3, 14 et 21",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Where are you from?",
+      "indice": "« Where … from? » demande d'où tu viens.",
+      "explication": "« Where are you from? » veut dire « D'où viens-tu ? ». On répond « I'm from… » + le pays.",
+      "verification": "Where from? (AFA CM2 A1+, p. 3 et 21) ; « I'm from / I come from » (A1, p. 14).",
+      "chronoSecondes": 7,
+      "choix": [
+        "I'm from France.",
+        "I'm ten.",
+        "I'm fine, thanks.",
+        "I live in a house."
+      ],
+      "reponse": "I'm from France.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-11",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 3, 14 et 21",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "How old is your sister?",
+      "indice": "« How old » demande l'âge. Attention au piège du français.",
+      "explication": "« How old is your sister? » = « Quel âge a ta sœur ? ». On répond avec « be » : « She is twelve. »",
+      "verification": "How + adjectif (AFA CM2 A2, p. 3 et 21) ; l'âge avec be (A1, p. 14) ; erreur classique « has … years ».",
+      "chronoSecondes": 7,
+      "choix": [
+        "She is twelve.",
+        "She has twelve years.",
+        "She is fine.",
+        "She is tall."
+      ],
+      "reponse": "She is twelve.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-08",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 3 et 21",
+      "consigne": "C'est le chien de mes parents. Choisis le bon mot.",
+      "enonce": "Whose dog is it? It's ___ dog.",
+      "indice": "Les parents, ce sont « they ». Quel possessif va avec « they » ?",
+      "explication": "« Their » veut dire « leur ». Attention : « there » (là-bas) et « they're » se prononcent pareil mais ne veulent pas dire la même chose.",
+      "verification": "Whose? (AFA CM2 A2, p. 3 et 21) ; possessif de they = their (AFA CM2 p. 3, « my, your, his/her/its, etc. »).",
+      "choix": [
+        "their",
+        "there",
+        "they",
+        "them"
+      ],
+      "reponse": "their",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-B-011",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-AN-05",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 5 et 9",
+      "consigne": "Relie chaque mot anglais à sa traduction.",
+      "indice": "« grand » au début d'un mot de la famille veut dire « grand- ».",
+      "explication": "aunt = la tante, uncle = l'oncle, cousin = le cousin, grandparents = les grands-parents, neighbour = le voisin. « cousin » et « neighbour » servent aussi pour une fille : la cousine, la voisine.",
+      "verification": "Lexique des relations : « friends, neighbours » (AFA CM2 A1+, p. 5 et 9) ; famille (A1, p. 1 et 7).",
+      "paires": [
+        [
+          "aunt",
+          "la tante"
+        ],
+        [
+          "uncle",
+          "l'oncle"
+        ],
+        [
+          "cousin",
+          "le cousin"
+        ],
+        [
+          "grandparents",
+          "les grands-parents"
+        ],
+        [
+          "neighbour",
+          "le voisin"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-B-012",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-AN-08",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 3",
+      "consigne": "Relie chaque pronom à son possessif.",
+      "indice": "Exemple : I → my (je → mon, ma, mes).",
+      "explication": "I → my, he → his, she → her, we → our, they → their.",
+      "verification": "Pronoms sujets et adjectifs possessifs my, your, his/her/its, etc. (AFA CM2 p. 3).",
+      "paires": [
+        [
+          "I",
+          "my"
+        ],
+        [
+          "he",
+          "his"
+        ],
+        [
+          "she",
+          "her"
+        ],
+        [
+          "we",
+          "our"
+        ],
+        [
+          "they",
+          "their"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-08",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 3",
+      "consigne": "Vrai ou faux ? C'est bien écrit.",
+      "enonce": "My brother and his wife.",
+      "indice": "Qui possède : le frère ou la femme ?",
+      "explication": "C'est vrai : le possesseur est « my brother » (un homme), donc « his wife », même si « wife » est une femme.",
+      "verification": "Le possessif dépend du possesseur (AFA CM2 p. 3 ; erreur classique CM2-AN-08).",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-B-014",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 14, 19 et 32",
+      "consigne": "Vrai ou faux ? La phrase est juste.",
+      "enonce": "He have got a sister.",
+      "indice": "Que devient « have » avec « he » ?",
+      "explication": "C'est faux : avec he, on dit « He has got a sister. »",
+      "verification": "I have / he has (AFA CM2 p. 30) ; « I have got a sister » (p. 30) ; erreur classique CM2-AN-10.",
+      "chronoSecondes": 7,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-B-015",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 14, 19 et 32",
+      "consigne": "Complète : ils sont en train de le faire maintenant.",
+      "indice": "Mum = she ; my brothers = they. Quel verbe « be » va avec chacun ?",
+      "explication": "Look! Mum is cooking. My brothers are playing. Pour une action en cours : be (is, are) + verbe en -ing.",
+      "verification": "Présent en be + V-ing pour une action en cours (AFA CM2 A1+ et A2, p. 14 et 19) ; she is, they are.",
+      "texte": "Look! Mum ___ cooking. My brothers ___ playing.",
+      "etiquettes": [
+        "is",
+        "are",
+        "am",
+        "has"
+      ],
+      "reponses": [
+        "is",
+        "are"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-B-016",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CM2-AN-05",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 5 et 9",
+      "consigne": "Écoute. Que veut dire la phrase ?",
+      "indice": "« aunt » est une femme de la famille ; « tall » parle de la taille.",
+      "explication": "« My aunt is tall and very friendly. » = « Ma tante est grande et très sympathique. »",
+      "verification": "tall (AFA CM2 A1+, p. 9), friendly (A1, p. 9), very (A1, p. 19) ; aunt = tante.",
+      "texteOral": "My aunt is tall and very friendly.",
+      "langue": "en",
+      "choix": [
+        "Ma tante est grande et très sympathique.",
+        "Ma tante est petite et très drôle.",
+        "Mon oncle est grand et très sympathique.",
+        "Ma tante est grande et très sévère."
+      ],
+      "reponse": "Ma tante est grande et très sympathique.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-B-017",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-AN-11",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 3, 14 et 21",
+      "consigne": "Écris en anglais : « J'ai deux frères. » Utilise « got ».",
+      "indice": "Commence par « I ». Pense à « I have got a sister ».",
+      "explication": "« I have got two brothers. » (ou « I've got two brothers. »). « brother » prend un -s au pluriel. « I » s'écrit toujours avec une majuscule.",
+      "verification": "« I have got a sister » (AFA CM2 « Écrire », A1, p. 30) ; pluriel : brother → brothers.",
+      "clavier": "lettres",
+      "reponse": "I have got two brothers.",
+      "reponsesAcceptees": [
+        "I have got two brothers",
+        "I have got two brothers.",
+        "I have got two brothers!",
+        "I've got two brothers",
+        "I’ve got two brothers",
+        "I've got two brothers.",
+        "I’ve got two brothers.",
+        "I've got two brothers!",
+        "I’ve got two brothers!",
+        "i have got two brothers",
+        "i've got two brothers"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-B-018",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-AN-05",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 5 et 9",
+      "consigne": "Écris en anglais un seul mot : le père de ton père, c'est ton…",
+      "indice": "C'est le père du père : pense à « grand ».",
+      "explication": "Le père de ton père est ton grand-père : « grandfather » (on dit aussi « grandad » ou « grandpa »).",
+      "verification": "Lexique de la famille (AFA CM2 A1, p. 1 et 7) ; grandfather = grand-père.",
+      "clavier": "lettres",
+      "reponse": "grandfather",
+      "reponsesAcceptees": [
+        "grandfather",
+        "Grandfather",
+        "grandad",
+        "Grandad",
+        "granddad",
+        "Granddad",
+        "grandpa",
+        "Grandpa"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, A2, p. 17",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "Shh! My baby sister ___ now.",
+      "indice": "« now » : l'action se passe en ce moment.",
+      "explication": "Pour une action en train de se faire maintenant, on utilise be + -ing : « My baby sister is sleeping now. »",
+      "verification": "Choisir à bon escient entre présent simple et be + V-ing (AFA 6e, A2, p. 17).",
+      "choix": [
+        "is sleeping",
+        "sleeps",
+        "sleep",
+        "slept"
+      ],
+      "reponse": "is sleeping",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, A2, p. 17",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "My dad ___ every Sunday.",
+      "indice": "« every Sunday » : c'est une habitude, pas une action en cours.",
+      "explication": "Pour une habitude (every Sunday = tous les dimanches), on utilise le présent simple : « My dad cooks every Sunday. »",
+      "verification": "Présent simple pour une habitude, be + V-ing pour une action en cours (AFA 6e, A2, p. 17) ; dad = he → cooks.",
+      "choix": [
+        "cooks",
+        "is cooking",
+        "cook",
+        "cooking"
+      ],
+      "reponse": "cooks",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-F-003",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, A2, p. 17",
+      "notionSuperieure": "6e",
+      "consigne": "Complète : une habitude, puis ce qui se passe aujourd'hui.",
+      "indice": "« usually » = d'habitude ; « today » = aujourd'hui, en ce moment.",
+      "explication": "My grandma usually drinks tea (habitude : présent simple), but today she is drinking coffee (en ce moment : be + -ing).",
+      "verification": "Choix entre présent simple et be + V-ing (AFA 6e, A2, p. 17).",
+      "texte": "My grandma usually ___ tea, but today she ___ coffee.",
+      "etiquettes": [
+        "drinks",
+        "is drinking",
+        "drink",
+        "drinking"
+      ],
+      "reponses": [
+        "drinks",
+        "is drinking"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-F-004",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, A2, p. 17 ; « Lire », A1+, p. 10",
+      "notionSuperieure": "6e",
+      "consigne": "Relie chaque phrase anglaise à sa traduction.",
+      "indice": "« every day » = une habitude ; « is cooking » = en ce moment ; « sold », « read » = au passé.",
+      "explication": "cooks every day = une habitude ; is cooking = en ce moment ; sold (vendre → sold) et read (lire → read, dit « red ») = au passé.",
+      "verification": "Présent simple / be + V-ing (AFA 6e, A2, p. 17) ; sold, read (AFA 6e, A1+, p. 10).",
+      "paires": [
+        [
+          "My dad cooks every day.",
+          "Mon père cuisine tous les jours."
+        ],
+        [
+          "My dad is cooking now.",
+          "Mon père est en train de cuisiner."
+        ],
+        [
+          "My dad sold his car.",
+          "Mon père a vendu sa voiture."
+        ],
+        [
+          "My dad read a story.",
+          "Mon père a lu une histoire."
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, A2, p. 17",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le verbe « play » à la bonne forme (deux mots).",
+      "enonce": "Look! My brothers ___ football in the garden.",
+      "indice": "« Look! » : ça se passe maintenant. My brothers = they.",
+      "explication": "« Look! » montre une action en cours : be + -ing. Avec « they », be devient « are » : « My brothers are playing football. »",
+      "verification": "Choix entre présent simple et be + V-ing (AFA 6e, A2, p. 17) ; they are + playing.",
+      "clavier": "lettres",
+      "reponse": "are playing",
+      "reponsesAcceptees": [
+        "are playing",
+        "Are playing"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-F-006",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire », A1 et A1+, p. 10",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le verbe « see » au passé.",
+      "enonce": "Yesterday I ___ my cousins.",
+      "indice": "« see » est irrégulier ; son passé a 3 lettres.",
+      "explication": "Le passé de « see » est « saw » : « Yesterday I saw my cousins. »",
+      "verification": "saw (AFA 6e, A1+, p. 10).",
+      "clavier": "lettres",
+      "reponse": "saw",
+      "reponsesAcceptees": [
+        "saw",
+        "Saw"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-F-007",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire », A1 et A1+, p. 10",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le verbe « sell » au passé.",
+      "enonce": "My uncle ___ his old car last week.",
+      "indice": "« sell » est irrégulier ; son passé commence par « so ».",
+      "explication": "Le passé de « sell » (vendre) est « sold » : « My uncle sold his old car last week. »",
+      "verification": "sold (AFA 6e, A1+, p. 10).",
+      "clavier": "lettres",
+      "reponse": "sold",
+      "reponsesAcceptees": [
+        "sold",
+        "Sold"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-F-008",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire », A1 et A1+, p. 10",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ? La phrase est juste.",
+      "enonce": "Last week my uncle selled his bike.",
+      "indice": "« sell » est-il un verbe régulier ?",
+      "explication": "C'est faux : « sell » est irrégulier, son passé est « sold » : « Last week my uncle sold his bike. »",
+      "verification": "sold, passé irrégulier de sell (AFA 6e, A1+, p. 10).",
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire », A1 et A1+, p. 10",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« saw » est le passé de « see ».",
+      "indice": "Pense à « Yesterday I saw my cousins ».",
+      "explication": "C'est vrai : see → saw (voir → a vu).",
+      "verification": "saw (AFA 6e, A1+, p. 10).",
+      "chronoSecondes": 4,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, A2, p. 17",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "Where is Dad? He ___ in the garden.",
+      "indice": "On demande où est Papa en ce moment.",
+      "explication": "La question porte sur maintenant : be + -ing. « He is working in the garden. » (Il est en train de travailler dans le jardin.)",
+      "verification": "Choix entre présent simple et be + V-ing (AFA 6e, A2, p. 17) ; he is + working.",
+      "choix": [
+        "is working",
+        "works",
+        "work",
+        "worked"
+      ],
+      "reponse": "is working",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-F-011",
+      "intensite": "feu",
+      "type": "ecouter",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, A2, p. 17",
+      "notionSuperieure": "6e",
+      "consigne": "Écoute. Que veut dire la phrase ?",
+      "indice": "« Last Sunday » : quand cela s'est-il passé ?",
+      "explication": "« Last Sunday, we went to my grandparents' house and we saw my cousins. » : c'est au passé (went, saw), dimanche dernier.",
+      "verification": "Prétérit pour une succession de faits (AFA 6e, A2, p. 17) ; went, saw (p. 10).",
+      "texteOral": "Last Sunday, we went to my grandparents' house and we saw my cousins.",
+      "langue": "en",
+      "choix": [
+        "Dimanche dernier, nous sommes allés chez mes grands-parents et nous avons vu mes cousins.",
+        "Dimanche prochain, nous irons chez mes grands-parents et nous verrons mes cousins.",
+        "Tous les dimanches, nous allons chez mes grands-parents et nous voyons mes cousins.",
+        "Dimanche dernier, mes cousins sont venus chez nous."
+      ],
+      "reponse": "Dimanche dernier, nous sommes allés chez mes grands-parents et nous avons vu mes cousins.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-F-012",
+      "intensite": "feu",
+      "type": "ecouter",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, A2, p. 17",
+      "notionSuperieure": "6e",
+      "consigne": "Écoute. Que veut dire la phrase ?",
+      "indice": "Écoute bien le verbe : « is reading ».",
+      "explication": "« My mum is reading a book in the garden. » : be + -ing, l'action se passe en ce moment.",
+      "verification": "be + V-ing pour une action en cours, à distinguer du présent simple (AFA 6e, A2, p. 17).",
+      "texteOral": "My mum is reading a book in the garden.",
+      "langue": "en",
+      "choix": [
+        "Ma mère est en train de lire un livre dans le jardin.",
+        "Ma mère lit un livre tous les jours.",
+        "Ma mère a lu un livre dans le jardin.",
+        "Ma mère va lire un livre dans le jardin."
+      ],
+      "reponse": "Ma mère est en train de lire un livre dans le jardin.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-F-013",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, A2, p. 17",
+      "notionSuperieure": "6e",
+      "consigne": "Raconte au passé : complète avec les bonnes étiquettes.",
+      "indice": "« Yesterday » : les deux verbes sont au passé.",
+      "explication": "Yesterday my cousins came to our house and we saw a film. come → came, see → saw.",
+      "verification": "Prétérit pour raconter une succession de faits (AFA 6e, A2, p. 17) ; came, saw (p. 10).",
+      "texte": "Yesterday my cousins ___ to our house and we ___ a film.",
+      "etiquettes": [
+        "came",
+        "saw",
+        "come",
+        "see"
+      ],
+      "reponses": [
+        "came",
+        "saw"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire », A1+, p. 10",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "Last week my aunt ___ her old bike.",
+      "indice": "« Last week » = la semaine dernière : c'est au passé.",
+      "explication": "« Last week » demande le passé ; le passé de « sell » (vendre) est « sold » : « Last week my aunt sold her old bike. »",
+      "verification": "sold (AFA 6e, A1+, p. 10) ; last week → passé.",
+      "choix": [
+        "sold",
+        "sells",
+        "is selling",
+        "sell"
+      ],
+      "reponse": "sold",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-F-015",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, A2, p. 17",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans « Look! My dad is washing the car. », on utilise « is washing » parce que l'action se passe maintenant.",
+      "indice": "« Look! » : regarde, là, tout de suite.",
+      "explication": "C'est vrai : « Look! » montre que l'action se passe en ce moment, donc be + -ing.",
+      "verification": "be + V-ing pour une action en cours (AFA 6e, A2, p. 17).",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-HELLO-F-016",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire », A1 et A1+, p. 10",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le verbe « read » au passé.",
+      "enonce": "Last night my dad ___ me a story.",
+      "indice": "Piège : au passé, ce verbe s'écrit comme au présent.",
+      "explication": "Le passé de « read » s'écrit « read » mais se prononce comme « red ». « Last night my dad read me a story. »",
+      "verification": "read (AFA 6e, A1+, p. 10) ; read /riːd/ → read /red/.",
+      "clavier": "lettres",
+      "reponse": "read",
+      "reponsesAcceptees": [
+        "read",
+        "Read"
+      ],
+      "statut": "relu"
+    }
+  ]
+}
