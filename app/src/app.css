@@ -9,7 +9,7 @@
 :root:not([data-age="petit"]) .que-petit { display: none !important; }
 
 /* ---------- Mise en page ---------- */
-.ecran { min-height: 100vh; display: flex; flex-direction: column; position: relative; }
+.ecran { min-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom)); display: flex; flex-direction: column; position: relative; }
 .corps { width: min(1200px, 100% - clamp(2rem, 6vw, 5rem)); margin-inline: auto; padding-block: 1rem 4.5rem; flex: 1; display: flex; flex-direction: column; gap: 1.5rem; }
 .tete-ecran { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
 .tete-ecran .titre { font-size: calc(2.4rem * var(--echelle)); }

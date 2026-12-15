@@ -1,4 +1,26 @@
 /* E6 Morceau : compteur, barre de temps, Bacoti et question, case, aides, explication pas à pas. */
+
+/* L'écran occupe exactement la partie visible (clavier de l'appareil compris : variables posées par morceau.ts,
+   sinon 100dvh) ; seule la zone du milieu défile, la barre d'actions ne sort jamais de l'écran. */
+.morceau {
+  position: fixed; inset-inline: 0; top: var(--haut-visible, 0px); height: var(--hauteur-visible, 100dvh); min-height: 0;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left);
+  overflow: hidden; container: morceau / size;
+}
+.morceau > * { flex: none; }
+.morceau-defile { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+.morceau-barre {
+  display: flex; align-items: center; gap: .8rem;
+  width: min(1200px, 100% - clamp(2rem, 6vw, 5rem)); margin-inline: auto;
+  padding-block: .6rem max(.6rem, env(safe-area-inset-bottom));
+}
+.morceau-barre:not(:has(button)) { display: none; }
+/* En-tête sur une seule ligne : le titre se réduit plutôt que de pousser la question vers le bas. */
+.morceau > .concert-tete { flex-wrap: nowrap; padding-block: .5rem; }
+.morceau > .concert-tete > * { flex: none; }
+.morceau > .concert-tete .titre { flex: 0 1 auto; min-width: 0; }
+/* Une fois la case finie, les aides (inactives) laissent la place à « Continuer ». */
+.morceau-barre:has(.morceau-suite button) .morceau-aides { display: none; }
 .morceau.amb-bouillant { background: radial-gradient(70% 40% at 50% 0, rgb(255 106 61 / .25), transparent 70%); }
 .morceau.amb-feu { background: radial-gradient(70% 45% at 50% 110%, rgb(255 140 26 / .3), transparent 70%); }
 .morceau-num { font-size: calc(1.6rem * var(--echelle)); margin-right: auto; }
@@ -13,7 +35,7 @@
 .morceau-temps::-webkit-progress-value { background: linear-gradient(90deg, var(--accent-2), var(--accent)); }
 .morceau-temps::-moz-progress-bar { background: linear-gradient(90deg, var(--accent-2), var(--accent)); }
 
-.morceau-corps { gap: 1.2rem; }
+.morceau-corps { gap: 1.2rem; padding-block: 1rem; }
 .morceau-haut {
   display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; gap: .6rem 1.4rem; align-items: center;
 }
@@ -26,7 +48,7 @@
 }
 .morceau-bulle { justify-self: start; max-width: 40ch; }
 
-.morceau-aides { display: flex; gap: .8rem; flex-wrap: wrap; }
+.morceau-aides { flex: 1; display: flex; gap: .8rem; flex-wrap: wrap; }
 .aide {
   display: inline-flex; align-items: center; gap: .55rem; min-height: max(52px, calc(var(--cible) * .8));
   padding: .3rem .9rem .3rem .5rem; border: 0; border-radius: var(--rayon-petit); background: rgb(0 0 0 / .25);
@@ -35,7 +57,8 @@
 .aide:disabled { opacity: .45; cursor: not-allowed; }
 .aide .aide-ic { width: 2em; height: 2em; color: var(--accent-2); }
 .prix { display: inline-flex; align-items: center; gap: .2rem; padding: .1rem .5rem .1rem .2rem; border-radius: 99px; background: var(--surface-2); }
-.morceau-suite { display: flex; justify-content: flex-end; }
+.morceau-suite { flex: 1; display: flex; justify-content: flex-end; }
+.morceau-suite:empty { display: none; }
 
 /* Explication pas à pas (après 3 échecs) */
 .explication { display: flex; flex-direction: column; gap: 1rem; }
@@ -61,3 +84,30 @@
   .morceau-question { padding: 1rem; }
 }
 .morceau-notion { margin: 0; padding: .2em .7em; border-radius: 99px; background: var(--feu); color: #2a0f00; font-size: .9rem; font-weight: 700; }
+
+/* Écran étroit : les aides gardent icône et prix (leur nom reste lu par le lecteur d'écran). */
+@container morceau (max-width: 700px) {
+  .aide .aide-nom { display: none; }
+}
+/* Téléphone : aides en colonnes égales (icône au-dessus du prix) sur une seule ligne, titre plus petit. */
+@container morceau (max-width: 500px) {
+  .morceau-aides { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: .5rem; }
+  .aide { flex-direction: column; justify-content: center; gap: .2rem; padding: .3rem; }
+  .aide .aide-ic { width: 1.6em; height: 1.6em; }
+  .morceau > .concert-tete .titre { font-size: calc(1.4rem * var(--echelle)); }
+  .morceau-haut { column-gap: .6rem; }
+  .morceau-perso { width: 64px; }
+  .morceau-question { gap: .6rem; padding: .8rem; }
+}
+/* Peu de hauteur (téléphone couché, clavier de l'appareil ouvert) : marges et Bacoti réduits avant les cibles. */
+@container morceau (max-height: 620px) {
+  .morceau > .concert-tete { padding-block: .3rem; }
+  .morceau-corps { gap: .6rem; padding-block: .5rem; }
+  .morceau-haut { grid-template-columns: 1fr; }
+  .morceau-perso, .morceau-bulle:empty { display: none; }
+  .morceau-question { min-height: 0; padding: .5rem 1rem; gap: .8rem; }
+  .morceau-enonce { font-size: clamp(1.5rem, 3vw, 2.4rem); }
+  .morceau-barre { padding-block: .4rem max(.4rem, env(safe-area-inset-bottom)); }
+  /* Pendant la saisie, la place va à la question et au champ ; les aides reviennent dès que le clavier se ferme. */
+  .morceau:has(.morceau-case input:focus) .morceau-barre { display: none; }
+}

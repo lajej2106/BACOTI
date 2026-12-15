@@ -143,16 +143,42 @@ export function jouerMorceau(zone: HTMLElement, options: OptionsMorceau): () => 
   aides.setAttribute('aria-label', 'Aides');
   aides.hidden = !avecAides;
   const suite = el('div', 'morceau-suite');
+  // Question et case défilent au besoin ; la barre des aides et de « Continuer » reste en bas, toujours visible.
   const corps = el('div', 'concert-corps morceau-corps');
-  corps.append(haut, zoneCase, aides, suite);
-  section.append(tete, temps, corps);
+  corps.append(haut, zoneCase);
+  const defile = el('div', 'morceau-defile');
+  defile.append(corps);
+  const barre = el('div', 'morceau-barre');
+  barre.append(aides, suite);
+  section.append(tete, temps, defile, barre);
   zone.replaceChildren(section);
+
+  // L'écran suit la partie visible (clavier de l'appareil ouvert ou non) : variables lues par morceau.css.
+  const visible = window.visualViewport;
+  visible?.addEventListener('resize', suivreZoneVisible);
+  visible?.addEventListener('scroll', suivreZoneVisible);
+  suivreZoneVisible();
 
   caseSuivante();
   return nettoyer;
 
+  function suivreZoneVisible(e?: Event) {
+    if (!visible || visible.scale > 1.01) return; // zoom au doigt : la page reste telle quelle
+    section.style.setProperty('--hauteur-visible', `${visible.height}px`);
+    section.style.setProperty('--haut-visible', `${visible.offsetTop}px`);
+    if (e?.type === 'resize') garderChampVisible();
+  }
+
+  /** Le champ en cours de saisie et son bouton Valider restent dans la partie visible. */
+  function garderChampVisible() {
+    const actif = document.activeElement;
+    if (actif instanceof HTMLInputElement && defile.contains(actif)) (actif.closest('form') ?? actif).scrollIntoView({ block: 'nearest' });
+  }
+
   function nettoyer() {
     fini = true;
+    visible?.removeEventListener('resize', suivreZoneVisible);
+    visible?.removeEventListener('scroll', suivreZoneVisible);
     arreterChrono();
     clearTimeout(enchainement);
     arreter();
@@ -212,11 +238,13 @@ export function jouerMorceau(zone: HTMLElement, options: OptionsMorceau): () => 
     enonce.textContent = ex.enonce ?? ex.consigne;
     dire('', ATTENTE[intensite]);
     suite.replaceChildren();
+    defile.scrollTop = 0;
     monterCase(ex);
     demarrerChrono();
     majAides();
-    window.scrollTo(0, 0);
-    enonce.focus({ preventScroll: true }); // le lecteur d'écran annonce la nouvelle question
+    // Une case à champ le garde (clavier de l'appareil) ; sinon le lecteur d'écran annonce la nouvelle question.
+    if (zoneCase.contains(document.activeElement)) garderChampVisible();
+    else enonce.focus({ preventScroll: true });
     if (auCP) void parler(consigneOrale(ex), 'fr');
   }
 
@@ -303,6 +331,7 @@ export function jouerMorceau(zone: HTMLElement, options: OptionsMorceau): () => 
       lire.setAttribute('aria-label', 'Écouter cette étape');
       li.append(el('span', 'explication-num chiffre', String(montrees)), el('span', 'explication-texte', texte), lire);
       liste.append(li);
+      li.scrollIntoView({ block: 'nearest' });
       if (auCP) void parler(texte, 'fr');
       if (montrees < etapes.length) {
         const b = bouton('Étape suivante', 'btn btn-geant', etapeSuivante);

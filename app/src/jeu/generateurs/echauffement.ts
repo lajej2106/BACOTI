@@ -1,5 +1,5 @@
 // Maths de l'échauffement : QCM faciles, nombres entiers seulement (ni décimaux, ni fractions, ni problème à étapes).
-import type { Exercice, Niveau, Qcm } from '../banque';
+import type { Banque, Exercice, Niveau, Qcm } from '../banque';
 import { FAMILLE_DU_NIVEAU, genererQuestion, type Eviter } from './index';
 import { choisirChoix, groupes, melanger, MOINS, parmi, type Famille, type Hasard } from './commun';
 
@@ -39,9 +39,13 @@ export function enQcm(exercice: Exercice, hasard: Hasard): Qcm {
   return { ...reste, id: `${exercice.id}-QCM`, type: 'qcm', choix: melanger(hasard, choix).map(ecrire), reponse: ecrire(n) };
 }
 
-/** Une question de maths facile pour l'échauffement : un générateur de `CODES_ECHAUFFEMENT`, passé en QCM. */
+/** Décision du lead-tech 2026-12-15, échauffement facile : en 5e et 4e (fiche 3e), ni RAC ni POURC, notions de 3e. */
+const CODES_5E_4E = ['REL', 'PRIO', 'VALX'];
+const codesDe = (classe: Niveau) => (classe === '5e' || classe === '4e' ? CODES_5E_4E : CODES_ECHAUFFEMENT[FAMILLE_DU_NIVEAU[classe]]);
+
+/** Une question de maths facile pour l'échauffement : un générateur de la liste de la classe, passé en QCM. */
 export function questionEchauffementMaths(classe: Niveau, hasard: Hasard, eviter?: Eviter): Qcm {
-  const codes = CODES_ECHAUFFEMENT[FAMILLE_DU_NIVEAU[classe]];
+  const codes = codesDe(classe);
   const permis = codes.filter((c) => c !== eviter?.code);
   let question!: Qcm;
   for (let essai = 0; essai < ESSAIS_MAX; essai++) {
@@ -50,4 +54,22 @@ export function questionEchauffementMaths(classe: Niveau, hasard: Hasard, eviter
     if (!eviter?.ids?.has(question.id)) break;
   }
   return question;
+}
+
+/** QCM Normal relus des banques de la classe, hors maths : le réservoir des questions « autres matières ». */
+export function qcmAutresMatieres(banques: Banque[], classe: Niveau): Qcm[] {
+  return banques
+    .filter((b) => b.plateau.niveau === classe && b.plateau.matiere !== 'maths')
+    .flatMap((b) => b.exercices)
+    .filter((e): e is Qcm => e.type === 'qcm' && e.intensite === 'normal' && e.statut === 'relu');
+}
+
+/**
+ * La question de rang `rang` (0, 1, 2…) de la séance : maths aux rangs pairs, une autre matière aux rangs impairs.
+ * Sans question restante dans `autres` (hors `eviter.ids`), c'est une question de maths.
+ */
+export function questionEchauffement(classe: Niveau, autres: Qcm[], rang: number, eviter: Eviter, hasard: Hasard): Qcm {
+  const restantes = autres.filter((q) => !eviter.ids?.has(q.id));
+  if (rang % 2 === 1 && restantes.length > 0) return parmi(hasard, restantes);
+  return questionEchauffementMaths(classe, hasard, eviter);
 }

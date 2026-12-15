@@ -1,7 +1,7 @@
 import './dictee.css';
 import type { Dictee } from '../jeu/banque';
 import { arreter, parler, voixDisponible } from '../voix';
-import { monterClavier } from './clavier';
+import { monterChamp } from './clavier';
 
 export function afficher(zone: HTMLElement, exercice: Dictee, options: { onReponse(reponse: string): void }): () => void {
   const ecouter = document.createElement('button');
@@ -18,11 +18,11 @@ export function afficher(zone: HTMLElement, exercice: Dictee, options: { onRepon
     await parler(exercice.motDicte, 'fr', { obligatoire: true });
     etat.textContent = voixDisponible('fr') ? '' : "Pas de voix sur cet appareil : demande à un adulte de te lire le mot.";
   });
-  const nettoyerClavier = monterClavier(saisie, 'lettres', options.onReponse);
+  const nettoyerChamp = monterChamp(saisie, { mode: 'text', pointEnVirgule: false, focus: true }, options.onReponse);
 
   return () => {
     arreter();
-    nettoyerClavier();
+    nettoyerChamp();
     zone.replaceChildren();
   };
 }

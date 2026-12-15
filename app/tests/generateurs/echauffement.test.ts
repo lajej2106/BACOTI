@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import type { Exercice, Niveau, Qcm, Saisie } from '../../src/jeu/banque';
 import { corriger } from '../../src/jeu/correction';
 import { codeDe, codesGenerateurs, type Eviter } from '../../src/jeu/generateurs';
-import { CODES_ECHAUFFEMENT, enQcm, questionEchauffementMaths } from '../../src/jeu/generateurs/echauffement';
+import { CODES_ECHAUFFEMENT, enQcm, questionEchauffement, questionEchauffementMaths } from '../../src/jeu/generateurs/echauffement';
 import { graine } from './outils';
 
 const TIRAGES = 300;
@@ -12,6 +12,7 @@ type Fiche = 'cp' | 'cm2' | '3e';
 const CLASSES: { classe: Niveau; fiche: Fiche }[] = [
   { classe: 'cp', fiche: 'cp' }, { classe: 'cm2', fiche: 'cm2' }, { classe: '3e', fiche: '3e' },
   { classe: 'cm1', fiche: 'cm2' }, { classe: '6e', fiche: 'cm2' },
+  { classe: '5e', fiche: '3e' }, { classe: '4e', fiche: '3e' },
 ];
 
 const tout = (q: Qcm) => [q.enonce ?? '', q.consigne, q.reponse, ...q.choix];
@@ -55,6 +56,12 @@ describe.each(CLASSES)('questionEchauffementMaths : $classe', ({ classe, fiche }
       }
     }
   });
+
+  if (classe === '5e' || classe === '4e') {
+    it('codes limités à REL, PRIO et VALX', () => {
+      for (const q of questions) expect(['REL', 'PRIO', 'VALX'], q.id).toContain(codeDe(q));
+    });
+  }
 
   if (classe === 'cp' || classe === 'cm2') {
     it('aucun nombre négatif dans les choix', () => {
@@ -120,5 +127,44 @@ describe('enQcm', () => {
     const q = enQcm(origine, graine('enqcm-qcm'));
     expect(q.choix).toEqual(['10', '12', '14', '16']);
     expect(q.reponse).toBe('12');
+  });
+});
+
+describe('questionEchauffement : alternance maths / autres matières', () => {
+  const autres: Qcm[] = [1, 2, 3].map((n) => ({
+    id: `AUTRE-${n}`, type: 'qcm', intensite: 'normal', attendu: 'a', source: 's', consigne: `Question ${n}`,
+    indice: 'i', explication: 'e', verification: 'v', statut: 'relu', choix: ['a', 'b', 'c', 'd'], reponse: 'a',
+  }));
+  const ids = new Set(autres.map((a) => a.id));
+  const estAutre = (q: Qcm) => ids.has(q.id);
+
+  it('rangs pairs : maths ; rangs impairs : autres matières, jamais deux fois la même', () => {
+    const hasard = graine('alternance');
+    const vus = new Set<string>();
+    for (let rang = 0; rang < 6; rang++) {
+      const q = questionEchauffement('cm2', autres, rang, { ids: vus }, hasard);
+      if (rang % 2 === 0) {
+        expect(estAutre(q)).toBe(false);
+        expect(CODES_ECHAUFFEMENT.cm2).toContain(codeDe(q));
+      } else {
+        expect(estAutre(q), `rang ${rang}`).toBe(true);
+      }
+      vus.add(q.id);
+    }
+    expect([...vus].filter((i) => ids.has(i))).toHaveLength(3);
+  });
+
+  it('autres épuisé : retombe sur les maths', () => {
+    const q = questionEchauffement('cm2', autres, 7, { ids }, graine('epuise'));
+    expect(estAutre(q)).toBe(false);
+    expect(CODES_ECHAUFFEMENT.cm2).toContain(codeDe(q));
+  });
+
+  it('autres vide : maths à tous les rangs', () => {
+    const hasard = graine('vide');
+    for (let rang = 0; rang < 6; rang++) {
+      const q = questionEchauffement('3e', [], rang, {}, hasard);
+      expect(CODES_ECHAUFFEMENT['3e']).toContain(codeDe(q));
+    }
   });
 });

@@ -1,68 +1,30 @@
-.champ-reponse {
+/* Champ de réponse au clavier de l'appareil + bouton Valider, sur une ligne (ils passent l'un sous l'autre si l'écran est étroit). */
+.champ {
   display: flex;
-  align-items: center;
+  flex-wrap: wrap;
+  align-items: stretch;
   justify-content: center;
-  min-height: calc(var(--cible, 64px) * 1.2);
-  margin-bottom: 1rem;
-  padding: .4rem 1rem;
-  border-radius: var(--rayon, 18px);
-  background: var(--surface-2);
-  box-shadow: inset 0 0 0 3px var(--bord);
-  font-family: var(--police-titre);
-  font-weight: var(--titre-graisse, 700);
-  font-size: calc(2.4rem * var(--echelle, 1));
-  letter-spacing: .06em;
-  overflow-wrap: anywhere;
-}
-/* curseur clignotant remplacé par un trait fixe : pas de mouvement */
-.champ-reponse::after {
-  content: "";
-  width: .12em;
-  height: 1em;
-  margin-left: .1em;
-  background: var(--accent-2);
-}
-
-.clavier {
-  display: grid;
-  gap: .5rem;
+  gap: .8rem;
+  width: min(100%, 44rem);
   margin: 0 auto;
 }
-.clavier-chiffres, .clavier-calcul { max-width: 26rem; }
-.clavier-lettres { max-width: 56rem; }
-
-.clavier-rangee {
-  display: flex;
-  justify-content: center;
-  gap: .5rem;
-}
-.clavier-chiffres .clavier-rangee > .touche, .clavier-calcul .clavier-rangee > .touche { flex: 1; }
-.touche-espace { flex: 1; }
-.touche-maj[aria-pressed="true"] { background: var(--accent-2); color: var(--tuile-encre); }
-
-.touche {
-  min-width: max(44px, calc(var(--cible, 64px) * .8));
-  min-height: max(44px, calc(var(--cible, 64px) * .9));
-  padding: 0 .6rem;
+.champ-reponse {
+  flex: 1 1 5rem;
+  min-width: 0;
+  min-height: max(52px, var(--cible, 64px));
+  padding: .2rem .8rem;
   border: 0;
-  border-radius: var(--rayon-petit, 12px);
+  border-radius: var(--rayon, 18px);
   background: var(--surface-2);
   color: var(--encre);
-  font-size: calc(1.6rem * var(--echelle, 1));
-  font-weight: 700;
-  box-shadow: 0 0 0 2px var(--bord);
+  box-shadow: inset 0 0 0 3px var(--bord);
+  /* au moins 16 px, sinon Safari agrandit la page au focus */
+  font-family: var(--police-titre);
+  font-weight: var(--titre-graisse, 700);
+  font-size: max(16px, calc(2rem * var(--echelle, 1)));
+  letter-spacing: .06em;
+  text-align: center;
+  caret-color: var(--accent-2);
 }
-.touche:hover { background: var(--surface); box-shadow: 0 0 0 2px var(--accent-2); }
-.touche:active { transform: translateY(2px); }
-.touche-valider {
-  flex: 2;
-  background: var(--accent);
-  color: var(--accent-encre);
-  box-shadow: var(--lueur, 0 0 0 2px var(--accent));
-}
-.touche-valider:disabled { opacity: .5; box-shadow: none; cursor: default; }
-.touche-effacer { flex: 1; }
-
-@media (prefers-reduced-motion: reduce) {
-  .touche:active { transform: none; }
-}
+.champ-reponse:focus-visible { outline-offset: 0; box-shadow: inset 0 0 0 3px var(--accent-2); }
+.champ-valider { flex: none; padding-inline: 1em; }
