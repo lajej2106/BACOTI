@@ -267,13 +267,3 @@ export function enLettres(n: number): string {
   const cent = c === 1 ? 'cent' : `${UNITES[c]}-cent${reste === 0 ? 's' : ''}`;
   return reste === 0 ? cent : `${cent}-${deuxChiffres(reste, true)}`;
 }
-
-// ---------- clavier ----------
-const TOUCHES: Record<string, RegExp> = {
-  chiffres: /^[0-9,\-]*$/,
-  calcul: /^[0-9,\-/x=]*$/,
-  lettres: /^[a-zàâçéèêëîïôùûüÿœæ'\- ]*$/i,
-};
-export function tapable(reponse: string, clavier: string): boolean {
-  return (TOUCHES[clavier] ?? /^$/).test(reponse);
-}

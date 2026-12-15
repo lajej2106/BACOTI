@@ -16,6 +16,8 @@ export function corriger<E extends Exercice>(exercice: E, reponse: ReponsesParTy
     case 'vrai-faux':
       return reponse === ex.reponse;
     case 'saisie':
+      if (ex.clavier === 'calcul') return estAcceptee(enX(reponse as string), ex.reponsesAcceptees.map(enX));
+      return estAcceptee(reponse as string, ex.reponsesAcceptees);
     case 'dictee':
       return estAcceptee(reponse as string, ex.reponsesAcceptees);
     case 'trier': {
@@ -111,6 +113,11 @@ function oralJuste(dits: string[], acceptees: string[][], numerique: boolean): b
   }
   if (!trouve || !numerique) return trouve;
   return dits.every((mot, i) => pris[i] || !(/^\d+$/.test(mot) || MOTS_NOMBRES.has(mot)));
+}
+
+/** Clavier `calcul` : « × » et « * » tapés au clavier de l'appareil valent la touche « x » du jeu. */
+function enX(texte: string): string {
+  return texte.replace(/[×*]/g, 'x');
 }
 
 function estAcceptee(saisie: string, acceptees: string[]): boolean {

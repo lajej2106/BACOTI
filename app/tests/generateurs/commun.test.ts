@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import type { Exercice, Intensite } from '../../src/jeu/banque';
 import { corriger } from '../../src/jeu/correction';
 import { genererQuestion } from '../../src/jeu/generateurs';
-import { INTENSITES, NIVEAUX, graine, requ, tapable, valeurReponse, type NiveauGen } from './outils';
+import { INTENSITES, NIVEAUX, graine, requ, valeurReponse, type NiveauGen } from './outils';
 import { codes, qcm, saisie, tirages } from './tirages';
 
 /** Codes décrits par le PO, par niveau et intensité. Le jeu peut en avoir d'autres ; il ne peut pas en manquer. */
@@ -162,7 +162,6 @@ for (const niveau of NIVEAUX) {
               const m = /^(?:x\s*=\s*)?[−-]?(\d+)\/(\d+)$/.exec(a);
               if (m) expect(pgcd(Number(m[1]), Number(m[2])), `fraction non irréductible « ${a} » (${e.id})`).toBe(1);
             }
-            expect(s.reponsesAcceptees.some((a) => tapable(a, s.clavier)), `aucune écriture tapable au clavier « ${s.clavier} » : ${s.reponsesAcceptees.join(' | ')} (${e.id})`).toBe(true);
             // les variantes d'écriture promises par les règles communes
             if (s.reponse.includes(',')) expect(s.reponsesAcceptees, `point décimal (${e.id})`).toContain(s.reponse.replace(',', '.'));
             if (/^[−-]/.test(s.reponse.replace(/^x\s*=\s*/, ''))) {

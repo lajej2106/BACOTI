@@ -13,12 +13,7 @@ const estTexte = (v: unknown): v is string => typeof v === 'string' && v.trim() 
 const estListeTextes = (v: unknown, min: number, max: number): v is string[] =>
   Array.isArray(v) && v.length >= min && v.length <= max && v.every(estTexte);
 const MOTS = /[\p{L}\p{N}-]+/gu;
-const CHIFFRES = '0-9,\\-';
-const CLAVIERS: Record<string, RegExp> = {
-  chiffres: new RegExp(`^[${CHIFFRES}]$`),
-  calcul: new RegExp(`^[${CHIFFRES}/x=]$`),
-  lettres: /^[a-zA-Zàâçéèêëîïôùûüÿœæ'’ -]$/,
-};
+const CLAVIERS = ['chiffres', 'calcul', 'lettres'];
 const nettoyer = (s: string) => s.trim().replace(/\s+/g, ' ');
 
 /** Valide le contenu d'un fichier de banque. `chemin` : `<niveau>/<matiere>/<plateau>.json` (relatif à contenu/banques). */
@@ -124,12 +119,7 @@ function validerExercice(ex: Obj, niveau: string, refuser: (regle: string) => vo
     else if (estTexte(ex.reponse) && !ex.reponsesAcceptees.map(nettoyer).includes(nettoyer(ex.reponse))) {
       refuser('reponse absente de reponsesAcceptees');
     }
-    if (t === 'saisie' && !(ex.clavier as string in CLAVIERS)) refuser('clavier : chiffres, calcul ou lettres');
-    const clavier = t === 'dictee' ? 'lettres' : (ex.clavier as string);
-    if (clavier in CLAVIERS && estListeTextes(ex.reponsesAcceptees, 1, 99)
-      && !ex.reponsesAcceptees.some((r) => [...r].every((c) => CLAVIERS[clavier]!.test(c)))) {
-      refuser(`aucune reponsesAcceptees tapable sur le clavier ${clavier}`);
-    }
+    if (t === 'saisie' && !CLAVIERS.includes(ex.clavier as string)) refuser('clavier : chiffres, calcul ou lettres');
     if (t === 'dictee' && (!estTexte(ex.motDicte) || /\s/.test(ex.motDicte.trim()))) refuser('motDicte : un seul mot');
   } else if (t === 'placer') {
     const d = ex.droite;

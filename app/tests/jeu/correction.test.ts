@@ -98,6 +98,14 @@ describe('saisie', () => {
     expect(corriger(equation, '')).toBe(false);
     expect(corriger(equation, '   ')).toBe(false);
   });
+  it('clavier calcul : « × » et « * » tapés valent « x »', () => {
+    const enCalcul: Saisie = { ...equation, clavier: 'calcul' };
+    expect(corriger(enCalcul, '×=6')).toBe(true);
+    expect(corriger(enCalcul, '*=6')).toBe(true);
+  });
+  it('clavier chiffres : « × » n\'est pas converti', () => {
+    expect(corriger(equation, '×=6')).toBe(false);
+  });
 
   // 80 × 0,85 = 68 ; 68 × 1,15 = 78,2
   const prix: Saisie = {
