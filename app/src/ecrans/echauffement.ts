@@ -1,5 +1,5 @@
 // E2 La Balance : l'échauffement du jour. Trois temps : l'accueil (jouer ou passer contre des Cotis), 3 minutes de
-// calcul mental toujours en Normal, jouées par `jouerMorceau`, puis le petit bilan.
+// de questions (maths et autres matières) toujours en Normal, jouées par `jouerMorceau`, puis le petit bilan.
 import './echauffement.css';
 import { ageDe, type Age, type Ecran } from '../app';
 import { dessinerBacoti } from '../bacoti/bacoti';
@@ -22,7 +22,7 @@ const PHRASES: Record<Age, (prix: number) => string> = {
   moyen: () => 'La Balance, 3 minutes, et on lance le concert !',
   grand: (prix) => `Balance de 3 min. Sinon c’est ${prix} Cotis, à toi de voir.`,
 };
-const TITRE = '3 minutes de calcul mental et on lance le concert !';
+const TITRE = '3 minutes d’échauffement et on lance le concert !';
 
 function minutesSecondes(ms: number): string {
   const secondes = Math.ceil(Math.max(0, ms) / 1000);

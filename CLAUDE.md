@@ -88,4 +88,17 @@ projet est reporté dans `docs/produit/` ou `docs/archi/` ; le dossier du ticket
 
 ## Commandes
 
-À remplir quand la pile est choisie (installer, lancer, tester, linter) ; détail dans `docs/archi/`.
+Depuis `app/` (Node 26, version dans `.node-version`, installée par fnm). Détail et pile : `docs/archi/adr-001-pile.md`.
+
+| But | Commande |
+|---|---|
+| Installer | `npm ci` |
+| Lancer en local | `npm run dev` |
+| Tester (Vitest, valide aussi les banques) | `npm test` |
+| Vérifier les types | `npm run typecheck` |
+| Construire (`app/dist`) | `npm run build` |
+| Déployer | `git push` sur `main` : GitHub Actions (`.github/workflows/deploiement.yml`) vérifie, teste, construit et publie sur GitHub Pages |
+
+Dans les terminaux de Claude, `node` n'est pas dans le `PATH` :
+- bash : `export PATH="/c/Users/Jeremy/AppData/Roaming/fnm/node-versions/v26.13.1/installation:$PATH"`, puis `npm …`.
+- PowerShell : `fnm exec --using=26 npx.cmd <commande>` (ex. `fnm exec --using=26 npx.cmd vitest run`).
