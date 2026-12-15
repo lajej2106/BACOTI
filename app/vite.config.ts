@@ -28,7 +28,7 @@ export default defineConfig({
   },
   plugins: [
     VitePWA({
-      registerType: 'autoUpdate',
+      registerType: 'prompt', // la nouvelle version attend un moment sûr (voir src/mise-a-jour.ts)
       injectRegister: false, // enregistrement fait dans src/mise-a-jour.ts
       includeAssets: ['apple-touch-icon.png'],
       manifest: {

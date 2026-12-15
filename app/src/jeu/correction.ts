@@ -48,7 +48,7 @@ export function corriger<E extends Exercice>(exercice: E, reponse: ReponsesParTy
     case 'oral': {
       const r = reponse as ReponsesParType['oral'];
       if ('saisie' in r) return estAcceptee(r.saisie, ex.reponsesAcceptees);
-      return oralJuste(mots(r.transcription), ex.reponsesAcceptees.map(mots), /^-?\d+(,\d+)?$/.test(ex.reponse.trim()));
+      return oralJuste(mots(r.transcription), ex.reponsesAcceptees.map(mots), estNombre(ex.reponse));
     }
   }
 }
@@ -72,6 +72,11 @@ function partLue(texteALire: string, transcription: string): number {
     ligne = suivante;
   }
   return ligne[dits.length] / attendus.length;
+}
+
+/** Vrai pour « 12 », « -5 », « −5 » (moins typographique), « 3,5 », « 1 000 » (espaces des milliers, fines comprises). */
+function estNombre(reponse: string): boolean {
+  return /^-?\d+(,\d+)?$/.test(reponse.replaceAll('−', '-').replace(/\s/g, ''));
 }
 
 /**

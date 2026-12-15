@@ -81,6 +81,16 @@ describe('oral', () => {
     expect(corriger(douze, { transcription: "c'est douze" })).toBe(true);
     expect(corriger(douze, { transcription: '12' })).toBe(true);
   });
+  it('nombre négatif : « moins quatre moins cinq » faux, « moins cinq » juste', () => {
+    const moinsCinq = oral('−5', ['−5', '-5', 'moins cinq']);
+    expect(corriger(moinsCinq, { transcription: 'moins quatre moins cinq' })).toBe(false);
+    expect(corriger(moinsCinq, { transcription: 'moins cinq' })).toBe(true);
+  });
+  it('nombre avec espace des milliers : « 999 1000 » faux, « mille » juste', () => {
+    const mille = oral('1 000', ['1 000', '1000', 'mille']);
+    expect(corriger(mille, { transcription: '999 1000' })).toBe(false);
+    expect(corriger(mille, { transcription: 'mille' })).toBe(true);
+  });
   it('groupe de mots : « vingt et un » entier requis', () => {
     const vingtEtUn = oral('21', ['21', 'vingt et un']);
     expect(corriger(vingtEtUn, { transcription: "c'est vingt et un" })).toBe(true);

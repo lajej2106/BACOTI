@@ -7,6 +7,7 @@ import type { Niveau } from './jeu/banque';
 import { poserIcones } from './icones';
 import type { creerStockage } from './donnees/stockage';
 import type { Profil } from './donnees/modele';
+import { appliquerMiseAJourSiPrete } from './mise-a-jour';
 
 export type NomEcran = 'titre' | 'premier-lancement' | 'echauffement' | 'accueil' | 'festival' | 'ambiance'
   | 'morceau' | 'bilan' | 'reglages' | 'loge' | 'battle' | 'voix-bacoti';
@@ -106,6 +107,7 @@ export function demarrer(zone: HTMLElement, stockage: Contexte['stockage']): voi
   let numero = 0;
 
   async function afficher(nom: NomEcran, params: Record<string, unknown>): Promise<void> {
+    if (nom === 'titre' || nom === 'accueil') appliquerMiseAJourSiPrete(); // moment sûr : aucune partie en cours
     const mien = ++numero;
     nettoyer();
     nettoyer = () => {};
