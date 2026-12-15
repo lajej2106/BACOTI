@@ -20,3 +20,15 @@
 .xp::-moz-progress-bar { background: var(--c); border-radius: 99px; }
 .festival-prog { grid-column: 1 / -1; font-size: calc(.95rem * var(--echelle)); color: var(--encre-douce); font-weight: 600; }
 .accueil-bas { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: auto; }
+
+/* Loge, Battle, Réglages restent à portée quand la liste des festivals défile. */
+.accueil-bas {
+  position: sticky; bottom: env(safe-area-inset-bottom); z-index: 3;
+  padding-block: .6rem; background: linear-gradient(transparent, var(--fond) 30%);
+}
+@media (max-width: 600px) {
+  .accueil-bacoti { gap: .8rem; }
+  .accueil-bacoti .accueil-perso { width: calc(84px * var(--echelle)); }
+  .festivals { gap: .8rem; }
+  .festival { padding: .8rem 1rem; min-height: var(--cible); }
+}

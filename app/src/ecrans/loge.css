@@ -1,6 +1,13 @@
 /* E9 La Loge : Bacoti habillé, 10 tuiles de style. Repris de maquette/css/ecrans.css (§ E9). */
 
-.concert-corps.loge { display: grid; grid-template-columns: minmax(260px, 380px) minmax(0, 1fr); gap: clamp(1rem, 2.5vw, 2rem); align-items: start; }
+/* L'écran tient dans la hauteur visible : en-tête et Bacoti (avec « Acheter ») restent, seules les tuiles défilent. */
+.ecran-loge { height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom)); min-height: 0; }
+.concert-corps.loge {
+  flex: 1; min-height: 0; padding-bottom: 1rem;
+  display: grid; grid-template-columns: minmax(260px, 380px) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr);
+  gap: clamp(1rem, 2.5vw, 2rem); align-items: start;
+}
+.loge .styles { max-height: 100%; overflow-y: auto; overscroll-behavior: contain; padding: 6px; align-content: start; }
 .loge-scene { position: sticky; top: 1rem; display: flex; flex-direction: column; align-items: center; gap: .8rem; text-align: center; }
 .loge-perso { position: relative; width: min(260px, 100%); padding-top: 1rem; }
 .loge-perso::before {
@@ -61,8 +68,15 @@
 .moins-anim .style-tuile:hover, .moins-anim .style-tuile[aria-pressed="true"] { transform: none; }
 
 @media (max-width: 1000px) {
-  .concert-corps.loge { grid-template-columns: 1fr; }
+  .concert-corps.loge { grid-template-columns: 1fr; grid-template-rows: auto minmax(0, 1fr); gap: .8rem; }
+  .loge .styles { height: 100%; }
   .loge-scene { position: static; display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; text-align: left; justify-items: start; column-gap: 1.5rem; }
   .loge-perso { width: 180px; grid-row: 1 / span 2; }
   .loge-action { align-items: flex-start; min-height: 0; }
+}
+@media (max-width: 600px) {
+  .loge-scene { padding: .8rem; column-gap: .8rem; }
+  .loge-perso { width: calc(96px * var(--echelle)); padding-top: 0; }
+  .loge-nom { font-size: calc(1.6rem * var(--echelle)); }
+  .styles { grid-template-columns: repeat(auto-fill, minmax(calc(120px * var(--echelle)), 1fr)); gap: .6rem; }
 }

@@ -16,7 +16,7 @@
 }
 .morceau-barre:not(:has(button)) { display: none; }
 /* En-tête sur une seule ligne : le titre se réduit plutôt que de pousser la question vers le bas. */
-.morceau > .concert-tete { flex-wrap: nowrap; padding-block: .5rem; }
+.morceau > .concert-tete { position: static; background: none; flex-wrap: nowrap; padding-block: .5rem; }
 .morceau > .concert-tete > * { flex: none; }
 .morceau > .concert-tete .titre { flex: 0 1 auto; min-width: 0; }
 /* Une fois la case finie, les aides (inactives) laissent la place à « Continuer ». */
@@ -98,6 +98,7 @@
   .morceau-haut { column-gap: .6rem; }
   .morceau-perso { width: 64px; }
   .morceau-question { gap: .6rem; padding: .8rem; }
+  .morceau-suite > .btn { flex: 1; min-width: 0; padding-inline: .8em; } /* Continuer : toute la largeur, sans déborder */
 }
 /* Peu de hauteur (téléphone couché, clavier de l'appareil ouvert) : marges et Bacoti réduits avant les cibles. */
 @container morceau (max-height: 620px) {

@@ -27,4 +27,13 @@
 @media (max-width: 600px) {
   .classes { grid-template-columns: repeat(3, 1fr); }
   .classes-suite { grid-template-columns: repeat(2, 1fr); }
+  /* Téléphone : marges et Bacoti réduits pour que « Suivant » / « Continuer » tiennent dans l'écran. */
+  .ecran-lancement { padding: 1rem .6rem; }
+  .lancement-boite { gap: 1rem; padding: 1rem; }
+  .lancement-ligne, .lancement-salut { gap: 1rem; }
+  .lancement-perso, .lancement-perso.grand { width: min(calc(160px * var(--echelle)), 18dvh); }
+  .lancement-champ { width: 100%; min-width: 0; }
+  .lancement-question { gap: .6rem; }
+  .lancement-question .titre { min-width: 0; font-size: calc(1.8rem * var(--echelle)); }
+  .bulle-xl { font-size: calc(1.9rem * var(--echelle)); }
 }

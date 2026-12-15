@@ -27,3 +27,9 @@
 
 .reglages-version { display: flex; flex-direction: column; gap: .5rem; border-top: 2px solid color-mix(in srgb, var(--bord) 30%, transparent); padding-top: .6rem; }
 .reglages-version .reglages-message { margin: 0; }
+
+/* Le retour reste à portée quand la page défile. */
+.reglages-corps > .tete-ecran {
+  position: sticky; top: env(safe-area-inset-top); z-index: 4; flex-wrap: nowrap;
+  margin-top: -1rem; padding-block: 1rem .6rem; background: linear-gradient(var(--fond) 80%, transparent);
+}

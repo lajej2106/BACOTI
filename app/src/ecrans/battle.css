@@ -24,3 +24,12 @@
 @media (max-width: 700px) {
   .battle-joueurs { grid-template-columns: 1fr; }
 }
+
+/* L'action principale reste collée en bas quand la page défile (préparation, résultat). */
+.battle-corps > .btn-geant, .battle-actions {
+  position: sticky; bottom: calc(env(safe-area-inset-bottom) + .6rem); z-index: 2;
+}
+.battle-corps > .btn-geant { align-self: center; }
+@media (max-width: 600px) {
+  .battle-perso { width: min(140px, 18dvh); }
+}

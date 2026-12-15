@@ -1,11 +1,19 @@
 /* E4 Festival, et ce que partagent les écrans du concert (E4 à E7) : en-tête, corps. Bulle, pastille, btn-rond : app.css. */
 
 /* ---------- Commun au concert ---------- */
+/* En-tête collé en haut (le retour reste à portée quand la page défile), sur une seule ligne : le titre se réduit. */
 .concert-tete {
-  display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;
+  position: sticky; top: env(safe-area-inset-top); z-index: 4;
+  display: flex; align-items: center; gap: 1rem; flex-wrap: nowrap;
   padding: .8rem clamp(1rem, 3vw, 2rem);
+  background: linear-gradient(var(--fond) 75%, transparent);
 }
-.concert-tete .titre { font-size: calc(2rem * var(--echelle)); margin-right: auto; }
+.concert-tete > * { flex: none; }
+.concert-tete .titre { flex: 0 1 auto; min-width: 0; font-size: calc(2rem * var(--echelle)); margin-right: auto; }
+@media (max-width: 500px) {
+  .concert-tete { gap: .6rem; padding-block: .5rem; }
+  .concert-tete .titre { font-size: calc(1.4rem * var(--echelle)); }
+}
 .concert-corps {
   width: min(1200px, 100% - clamp(2rem, 6vw, 5rem)); margin-inline: auto; padding-block: 1rem 2.5rem;
   display: flex; flex-direction: column; gap: 1.5rem;

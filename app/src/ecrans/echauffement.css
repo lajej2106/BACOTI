@@ -39,7 +39,15 @@
 
 @media (max-width: 820px) {
   .echauf-grille { grid-template-columns: 1fr; justify-items: center; }
-  .echauf-perso { width: 220px; }
+  .echauf-perso { width: min(220px, 22dvh); padding: 0; }
   .echauf-texte { align-items: center; text-align: center; }
   .echauf-titre-ligne, .echauf-actions { justify-content: center; }
+}
+
+/* Pendant la séance, la pastille du compte à rebours (fixe, en haut à droite) ne recouvre pas l'en-tête de la question. */
+.echauf-chrono ~ * .morceau > .concert-tete { min-height: calc(1rem + 44px); padding-inline-end: calc(clamp(1rem, 3vw, 2rem) + 6.5em); }
+.echauf-chrono { top: calc(env(safe-area-inset-top) + .75rem); }
+@media (max-width: 600px) {
+  .echauf { padding: 1rem; }
+  .echauf-texte { gap: 1rem; }
 }
