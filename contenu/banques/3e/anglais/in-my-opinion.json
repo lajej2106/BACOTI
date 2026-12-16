@@ -1,0 +1,904 @@
+{
+  "plateau": {
+    "id": "3e-anglais-in-my-opinion",
+    "titre": "In my opinion : modaux, opinion, accord",
+    "niveau": "3e",
+    "matiere": "anglais",
+    "attendus": [
+      "3E-AN-18",
+      "3E-AN-23",
+      "3E-AN-07"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-AN-P06-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-23",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 22-23 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis le bon modal.",
+      "enonce": "You ___ be on time for school.",
+      "indice": "Après un modal, on met directement la base verbale.",
+      "explication": "Un modal est suivi de la base verbale, sans to et sans -s : You must be on time.",
+      "verification": "must + be (base verbale), sans to ni -s.",
+      "chronoSecondes": 15,
+      "choix": [
+        "must",
+        "musts",
+        "must to",
+        "to must"
+      ],
+      "reponse": "must",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-23",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 22-23 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la phrase correcte.",
+      "enonce": null,
+      "indice": "Un modal ne prend ni -s ni to, et le verbe qui suit reste à la base verbale.",
+      "explication": "Modal sans -s, suivi de la base verbale sans to : He can speak.",
+      "verification": "can : pas de -s à la 3e personne ; can + base verbale (speak), sans to.",
+      "chronoSecondes": 15,
+      "choix": [
+        "He can speak English.",
+        "He cans speak English.",
+        "He can to speak English.",
+        "He can speaks English."
+      ],
+      "reponse": "He can speak English.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-23",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 22-23 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la phrase qui exprime une interdiction.",
+      "enonce": "Panneau dans la classe : « No phones! »",
+      "indice": "Interdit veut dire qu'on ne doit pas le faire.",
+      "explication": "mustn't exprime l'interdiction ; must l'obligation ; can la permission ; should le conseil.",
+      "verification": "mustn't = interdit ; must = obligation ; can = permission ; should = conseil.",
+      "chronoSecondes": 15,
+      "choix": [
+        "You mustn't use your phone.",
+        "You must use your phone.",
+        "You can use your phone.",
+        "You should use your phone."
+      ],
+      "reponse": "You mustn't use your phone.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-23",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 22-23 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la phrase pour demander une permission poliment.",
+      "enonce": null,
+      "indice": "Pour une question avec un modal, le modal se place avant le sujet.",
+      "explication": "May I + base verbale : May I borrow your pen? (sans do, sans to).",
+      "verification": "Question avec un modal : modal + sujet + base verbale ; pas de do ni de to.",
+      "choix": [
+        "May I borrow your pen?",
+        "I borrow your pen may?",
+        "Do I may borrow your pen?",
+        "May I to borrow your pen?"
+      ],
+      "reponse": "May I borrow your pen?",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-23",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 22-23 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis le modal du conseil.",
+      "enonce": "I have a headache. You ___ go to the doctor.",
+      "indice": "Le conseil se dit avec un modal suivi directement de go.",
+      "explication": "should donne un conseil, sans -s ni to : You should go.",
+      "verification": "should + base verbale (go) = conseil.",
+      "chronoSecondes": 15,
+      "choix": [
+        "should",
+        "shoulds",
+        "should to",
+        "are should"
+      ],
+      "reponse": "should",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-23",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 22-23 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Complète avec la bonne forme.",
+      "enonce": "Students are ___ use their phones at break.",
+      "indice": "Le bloc a la forme be + participe passé + to.",
+      "explication": "be allowed to + base verbale exprime l'autorisation : Students are allowed to use…",
+      "verification": "be allowed to + base verbale = avoir le droit de.",
+      "choix": [
+        "allowed to",
+        "allow to",
+        "allowed",
+        "allowing to"
+      ],
+      "reponse": "allowed to",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-18",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 19 et p. 24 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Quelle phrase donne une opinion ?",
+      "enonce": null,
+      "indice": "Une opinion dit ce que quelqu'un pense, pas un fait que l'on peut mesurer.",
+      "explication": "In my opinion annonce ce que je pense ; les autres phrases donnent des faits.",
+      "verification": "In my opinion, I think, for me… introduisent une opinion.",
+      "choix": [
+        "In my opinion, this film is great.",
+        "This film is two hours long.",
+        "The film starts at eight.",
+        "I watched the film yesterday."
+      ],
+      "reponse": "In my opinion, this film is great.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-18",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 19 et p. 24 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Tu penses comme ton ami. Que réponds-tu ?",
+      "enonce": "Ton ami dit : « This game is really fun! »",
+      "indice": "En anglais, agree est un verbe : on ne met pas be devant.",
+      "explication": "On dit I agree (with you), sans be : l'erreur « I am agree » vient du français « je suis d'accord ».",
+      "verification": "agree est un verbe ; « I am agree » est un calque du français.",
+      "chronoSecondes": 15,
+      "choix": [
+        "I agree with you.",
+        "I am agree with you.",
+        "I agree to you.",
+        "I am agreed with you."
+      ],
+      "reponse": "I agree with you.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-18",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 19 et p. 24 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Comment dit-on « à mon avis » ?",
+      "enonce": null,
+      "indice": "C'est une expression toute faite : on ne change pas le petit mot.",
+      "explication": "On dit in my opinion.",
+      "verification": "Expression figée : in my opinion.",
+      "chronoSecondes": 15,
+      "choix": [
+        "In my opinion",
+        "On my opinion",
+        "At my opinion",
+        "To my opinion"
+      ],
+      "reponse": "In my opinion",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-18",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 19 et p. 24 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis le bon mot.",
+      "enonce": "___ me, this song is the best.",
+      "indice": "Pour moi, c'est le sens de l'expression.",
+      "explication": "For me = pour moi.",
+      "verification": "For me = pour moi (S1 p. 19).",
+      "chronoSecondes": 15,
+      "choix": [
+        "For",
+        "In",
+        "At",
+        "By"
+      ],
+      "reponse": "For",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-23",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 22-23 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la phrase vraie.",
+      "enonce": "Panneau : « No smoking »",
+      "indice": "No smoking veut dire qu'il est défendu de fumer.",
+      "explication": "No smoking : c'est interdit, donc mustn't.",
+      "verification": "mustn't = interdit.",
+      "choix": [
+        "You mustn't smoke here.",
+        "You must smoke here.",
+        "You can smoke here.",
+        "You should smoke here."
+      ],
+      "reponse": "You mustn't smoke here.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-N-012",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-AN-23",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 22-23 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Complète la règle de la bibliothèque.",
+      "indice": "Une règle qu'on doit respecter est une obligation.",
+      "explication": "must exprime l'obligation : you must be quiet.",
+      "verification": "must = obligation ; « mustn't be quiet » dirait le contraire.",
+      "texte": "In the library, you ___ be quiet: it's the rule.",
+      "etiquettes": [
+        "must",
+        "musts",
+        "to must",
+        "mustn't"
+      ],
+      "reponses": [
+        "must"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-N-013",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-AN-23",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 22-23 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Complète.",
+      "indice": "Le modal ne change pas à la 3e personne.",
+      "explication": "can exprime ce qu'on sait faire ; pas de -s : She can play.",
+      "verification": "can + base verbale ; pas de -s.",
+      "texte": "She ___ play the piano very well.",
+      "etiquettes": [
+        "can",
+        "cans",
+        "can to",
+        "mustn't"
+      ],
+      "reponses": [
+        "can"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-N-014",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-AN-23",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 22-23 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Complète avec le bon mot.",
+      "indice": "Le bloc est be + participe passé + to.",
+      "explication": "be allowed to : You are not allowed to use…",
+      "verification": "be allowed to = être autorisé à.",
+      "texte": "You are not ___ to use your phone in class.",
+      "etiquettes": [
+        "allowed",
+        "allow",
+        "allowing"
+      ],
+      "reponses": [
+        "allowed"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-N-015",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-AN-23",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 22-23 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Complète avec un conseil.",
+      "indice": "C'est mauvais pour les dents : le conseil est négatif.",
+      "explication": "shouldn't conseille de ne pas faire quelque chose.",
+      "verification": "should = conseil ; shouldn't = conseil négatif.",
+      "texte": "You ___ eat so many sweets: it's bad for your teeth.",
+      "etiquettes": [
+        "shouldn't",
+        "should",
+        "shoulds",
+        "can"
+      ],
+      "reponses": [
+        "shouldn't"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-N-016",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-AN-18",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 19 et p. 24 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Complète avec agree ou disagree.",
+      "indice": "Tu approuves : tu dis que tu es du même avis.",
+      "explication": "I agree = je suis d'accord.",
+      "verification": "agree = être d'accord ; « am agree » est faux.",
+      "texte": "I ___ with you. You are right!",
+      "etiquettes": [
+        "agree",
+        "disagree",
+        "agrees",
+        "am agree"
+      ],
+      "reponses": [
+        "agree"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-N-017",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-AN-18",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 19 et p. 24 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Complète avec agree ou disagree.",
+      "indice": "Tu n'es pas du même avis.",
+      "explication": "I disagree = je ne suis pas d'accord.",
+      "verification": "disagree = ne pas être d'accord.",
+      "texte": "I ___ with you. That is wrong!",
+      "etiquettes": [
+        "disagree",
+        "agree",
+        "disagrees",
+        "am not agree"
+      ],
+      "reponses": [
+        "disagree"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-N-018",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-AN-23",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 22-23 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Relie chaque phrase anglaise à son sens.",
+      "indice": "Pense à la force : obligation, interdiction, possibilité, conseil.",
+      "explication": "must = obligation ; mustn't = interdiction ; can = possibilité ; should = conseil.",
+      "verification": "must = dois ; mustn't = interdit ; can = peux ; should = devrais.",
+      "paires": [
+        [
+          "You must",
+          "Tu dois"
+        ],
+        [
+          "You mustn't",
+          "Tu n'as pas le droit"
+        ],
+        [
+          "You can",
+          "Tu peux"
+        ],
+        [
+          "You should",
+          "Tu devrais"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-N-019",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-AN-23",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 22-23 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Relie chaque question à la bonne réponse courte.",
+      "indice": "La réponse reprend le modal de la question.",
+      "explication": "Dans une réponse courte, on reprend le même modal que dans la question.",
+      "verification": "Réponse courte = Yes + sujet + modal.",
+      "paires": [
+        [
+          "May I leave early?",
+          "Yes, you may."
+        ],
+        [
+          "Can you swim?",
+          "Yes, I can."
+        ],
+        [
+          "Should I see a doctor?",
+          "Yes, you should."
+        ],
+        [
+          "Must I wear a helmet?",
+          "Yes, you must."
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-N-020",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-AN-07",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 22-27 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Relie chaque situation à la bonne réaction.",
+      "indice": "Pense à ce que tu veux faire dans la conversation.",
+      "explication": "I agree / I disagree donnent un accord ou un désaccord ; Sorry? demande de préciser ; See you soon! clôt.",
+      "verification": "Formules de S1 p. 22-27 : accord, désaccord, demande de précision, clôture, opinion.",
+      "paires": [
+        [
+          "You think the same as your friend.",
+          "I agree!"
+        ],
+        [
+          "You think the opposite.",
+          "I disagree."
+        ],
+        [
+          "You don't understand.",
+          "Sorry? What do you mean?"
+        ],
+        [
+          "You say goodbye.",
+          "See you soon!"
+        ],
+        [
+          "You want to give your opinion.",
+          "In my opinion…"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-02",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 2-3 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Quelle phrase montre que celui qui parle est presque sûr ?",
+      "enonce": null,
+      "indice": "Un seul de ces modaux exprime une quasi-certitude, les autres une possibilité.",
+      "explication": "must exprime la quasi-certitude ; might, may et could expriment une possibilité.",
+      "verification": "must = presque sûr ; might / may / could = possible.",
+      "chronoSecondes": 7,
+      "choix": [
+        "She must be at home.",
+        "She might be at home.",
+        "She may be at home.",
+        "She could be at home."
+      ],
+      "reponse": "She must be at home.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-02",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 2-3 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la phrase : tu n'es pas sûr, c'est seulement possible.",
+      "enonce": "Peut-être qu'elle est chez elle.",
+      "indice": "Un modal ne prend jamais de -s.",
+      "explication": "might exprime la possibilité ; il ne prend ni -s ni to.",
+      "verification": "might + base verbale (be) = possibilité.",
+      "choix": [
+        "She might be at home.",
+        "She must be at home.",
+        "She must to be at home.",
+        "She mights be at home."
+      ],
+      "reponse": "She might be at home.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-02",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 2-3 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la phrase qui veut dire « Elle pourrait être chez elle ».",
+      "enonce": null,
+      "indice": "Could est suivi directement du verbe, sans to ni -s.",
+      "explication": "could + base verbale exprime une possibilité.",
+      "verification": "could + be = pourrait être.",
+      "choix": [
+        "She could be at home.",
+        "She could to be at home.",
+        "She coulds be at home.",
+        "She can to be at home."
+      ],
+      "reponse": "She could be at home.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-02",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 2-3 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Complète : tu es presque sûr.",
+      "enonce": "Her coat is here, so she ___ be in the classroom.",
+      "indice": "Le manteau est là : c'est presque certain.",
+      "explication": "Avec un indice, on dit must be pour une quasi-certitude.",
+      "verification": "must be = il doit être (je le déduis).",
+      "choix": [
+        "must",
+        "mustn't",
+        "might not",
+        "can to"
+      ],
+      "reponse": "must",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-18",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 19, p. 21 et p. 24 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Que veut dire cette phrase ?",
+      "enonce": "I tend to think that the film is too long.",
+      "indice": "Tend to nuance l'opinion : ce n'est pas une certitude.",
+      "explication": "I tend to think que… exprime une opinion nuancée : « j'ai plutôt tendance à penser que… ».",
+      "verification": "I tend to think = j'ai tendance à penser (opinion nuancée).",
+      "choix": [
+        "Je pense plutôt que le film est trop long.",
+        "Je suis certain que le film est trop long.",
+        "Je ne pense pas que le film soit long.",
+        "Je me demande si le film est long."
+      ],
+      "reponse": "Je pense plutôt que le film est trop long.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-18",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 19, p. 21 et p. 24 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Que veut dire cette phrase ?",
+      "enonce": "I wonder whether this is a good idea.",
+      "indice": "Wonder est un verbe de questionnement.",
+      "explication": "I wonder whether… = je me demande si…",
+      "verification": "wonder whether = se demander si.",
+      "choix": [
+        "Je me demande si c'est une bonne idée.",
+        "Je suis sûr que c'est une bonne idée.",
+        "Je pense que c'est une mauvaise idée.",
+        "Je ne sais pas quelle idée il a."
+      ],
+      "reponse": "Je me demande si c'est une bonne idée.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-18",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 19, p. 21 et p. 24 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "My teacher made us ___ the text again.",
+      "indice": "Après make someone, on met la base verbale, sans to.",
+      "explication": "make + personne + base verbale : made us read.",
+      "verification": "make sb do sth : pas de to.",
+      "choix": [
+        "read",
+        "to read",
+        "reading",
+        "reads"
+      ],
+      "reponse": "read",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-18",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 19, p. 21 et p. 24 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "She had her brother ___ the bike.",
+      "indice": "have someone do something : le verbe reste à la base verbale.",
+      "explication": "have + personne + base verbale : She had her brother repair the bike.",
+      "verification": "have sb do sth = faire faire quelque chose à quelqu'un.",
+      "choix": [
+        "repair",
+        "to repair",
+        "repairing",
+        "repaired"
+      ],
+      "reponse": "repair",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-18",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 19, p. 21 et p. 24 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la phrase qui insiste (« elle adore vraiment ! »).",
+      "enonce": null,
+      "indice": "Avec le do d'insistance, regarde bien le sujet et la forme du verbe qui suit.",
+      "explication": "Emphase : does + base verbale (She does love dogs).",
+      "verification": "emphase avec do : does + love (sans -s).",
+      "choix": [
+        "She does love dogs.",
+        "She do love dogs.",
+        "She does loves dogs.",
+        "She is love dogs."
+      ],
+      "reponse": "She does love dogs.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-07",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 25 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne question tag.",
+      "enonce": "You like pizza, ___?",
+      "indice": "Phrase affirmative au présent : tag négatif avec le même auxiliaire.",
+      "explication": "Phrase affirmative → tag négatif ; présent simple → do.",
+      "verification": "like (présent simple) → don't you ?",
+      "chronoSecondes": 7,
+      "choix": [
+        "don't you",
+        "do you",
+        "aren't you",
+        "didn't you"
+      ],
+      "reponse": "don't you",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-07",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 25 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne question tag.",
+      "enonce": "She isn't ready, ___?",
+      "indice": "Phrase négative : le tag est affirmatif.",
+      "explication": "Phrase négative → tag affirmatif ; verbe be → is.",
+      "verification": "isn't → is she ?",
+      "chronoSecondes": 7,
+      "choix": [
+        "is she",
+        "isn't she",
+        "does she",
+        "doesn't she"
+      ],
+      "reponse": "is she",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-07",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 25 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne question tag.",
+      "enonce": "He can swim, ___?",
+      "indice": "Le tag reprend le modal de la phrase.",
+      "explication": "Phrase affirmative avec can → tag négatif avec can : can't he ?",
+      "verification": "can → can't he ?",
+      "chronoSecondes": 7,
+      "choix": [
+        "can't he",
+        "can he",
+        "doesn't he",
+        "isn't he"
+      ],
+      "reponse": "can't he",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-B-013",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-AN-18",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 19, p. 21 et p. 24 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Complète avec les bons verbes.",
+      "indice": "Le premier verbe se construit avec to ; le second est suivi de whether.",
+      "explication": "tend to think = avoir tendance à penser ; wonder whether = se demander si.",
+      "verification": "tend to + base verbale ; wonder whether + proposition.",
+      "texte": "I ___ to think that sport is important. But I ___ whether I'm right.",
+      "etiquettes": [
+        "tend",
+        "wonder",
+        "think",
+        "make"
+      ],
+      "reponses": [
+        "tend",
+        "wonder"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-B-014",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-AN-02",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 2-3 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Complète : tu n'es pas sûr.",
+      "indice": "I'm not sure : c'est seulement possible.",
+      "explication": "might exprime la possibilité (pas la quasi-certitude).",
+      "verification": "might = peut-être ; must = presque sûr.",
+      "texte": "He ___ be at the gym or at home: I'm not sure.",
+      "etiquettes": [
+        "might",
+        "must",
+        "can to",
+        "mights"
+      ],
+      "reponses": [
+        "might"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-B-015",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-AN-02",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 2-3 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Complète : tu es presque sûr.",
+      "indice": "Il y a des indices : c'est presque certain.",
+      "explication": "must be exprime une déduction presque certaine.",
+      "verification": "must be = elle doit être (déduction).",
+      "texte": "She always smiles: she ___ be very happy.",
+      "etiquettes": [
+        "must",
+        "might",
+        "musts",
+        "to must"
+      ],
+      "reponses": [
+        "must"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-B-016",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-AN-18",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 19, p. 21 et p. 24 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Complète avec la bonne forme.",
+      "indice": "make + personne : la base verbale suit directement.",
+      "explication": "made the players train : sans to.",
+      "verification": "make sb do sth.",
+      "texte": "The coach made the players ___ twice a day.",
+      "etiquettes": [
+        "train",
+        "to train",
+        "training",
+        "trains"
+      ],
+      "reponses": [
+        "train"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-B-017",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-AN-18",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 19, p. 21 et p. 24 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Complète avec la bonne forme.",
+      "indice": "have + personne : la base verbale suit directement.",
+      "explication": "had me clean my room : sans to.",
+      "verification": "have sb do sth.",
+      "texte": "My mother had me ___ my room.",
+      "etiquettes": [
+        "clean",
+        "to clean",
+        "cleaning",
+        "cleans"
+      ],
+      "reponses": [
+        "clean"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-B-018",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-AN-07",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 25 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Complète la question tag.",
+      "indice": "Phrase négative : le tag est affirmatif.",
+      "explication": "Phrase négative → tag affirmatif : do you ?",
+      "verification": "don't like → do you ?",
+      "texte": "You don't like fish, ___ you?",
+      "etiquettes": [
+        "do",
+        "don't",
+        "are",
+        "did"
+      ],
+      "reponses": [
+        "do"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-B-019",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-AN-18",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 19, p. 21 et p. 24 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Relie chaque expression à son sens.",
+      "indice": "Cherche le verbe de chaque phrase.",
+      "explication": "tend to = avoir tendance à ; wonder whether = se demander si ; made me laugh = m'a fait rire ; do love = adorer vraiment.",
+      "verification": "S1 p. 19, 21 et 24 : opinion nuancée, causatif, emphase.",
+      "paires": [
+        [
+          "I tend to think that…",
+          "Je pense plutôt que…"
+        ],
+        [
+          "I wonder whether…",
+          "Je me demande si…"
+        ],
+        [
+          "She made me laugh.",
+          "Elle m'a fait rire."
+        ],
+        [
+          "I do love it!",
+          "Je l'adore vraiment !"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P06-B-020",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-AN-07",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 25 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Relie chaque phrase à sa question tag.",
+      "indice": "Le tag reprend l'auxiliaire et change de forme (affirmatif / négatif).",
+      "explication": "Phrase affirmative → tag négatif ; phrase négative → tag affirmatif ; l'auxiliaire est repris.",
+      "verification": "are → aren't you ; like → don't you ; can → can't she ; didn't → did they.",
+      "paires": [
+        [
+          "You are tired,",
+          "aren't you?"
+        ],
+        [
+          "You like tea,",
+          "don't you?"
+        ],
+        [
+          "She can drive,",
+          "can't she?"
+        ],
+        [
+          "They didn't come,",
+          "did they?"
+        ]
+      ],
+      "statut": "relu"
+    }
+  ]
+}

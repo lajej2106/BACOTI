@@ -1,0 +1,1229 @@
+{
+  "plateau": {
+    "id": "cm2-sciences-techno-lumiere-ombres-lune",
+    "titre": "Lumière, ombres et Lune",
+    "niveau": "cm2",
+    "matiere": "sciences-techno",
+    "attendus": [
+      "CM2-ST-18",
+      "CM2-ST-19",
+      "CM2-ST-20",
+      "CM2-ST-21"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-ST-P04-N-001",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-18",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière »",
+      "consigne": "Range chaque objet : transparent, translucide ou opaque ?",
+      "indice": "Demande-toi : la lumière passe-t-elle ? Et vois-tu nettement ce qu'il y a derrière ?",
+      "explication": "À travers un objet transparent, on voit nettement. Un objet translucide laisse passer la lumière, mais on ne voit pas nettement à travers. Un objet opaque ne laisse pas passer la lumière.",
+      "verification": "Vitre propre et eau claire : transparents ; papier calque et papier sulfurisé : translucides (lumière diffusée) ; carton épais et planche de bois : opaques.",
+      "statut": "relu",
+      "bacs": [
+        "Transparent",
+        "Translucide",
+        "Opaque"
+      ],
+      "cartes": [
+        {
+          "texte": "la vitre d'une fenêtre propre",
+          "bac": "Transparent"
+        },
+        {
+          "texte": "de l'eau claire dans un verre",
+          "bac": "Transparent"
+        },
+        {
+          "texte": "du papier calque",
+          "bac": "Translucide"
+        },
+        {
+          "texte": "du papier sulfurisé de cuisine",
+          "bac": "Translucide"
+        },
+        {
+          "texte": "un carton épais",
+          "bac": "Opaque"
+        },
+        {
+          "texte": "une planche de bois",
+          "bac": "Opaque"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P04-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-18",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le papier calque est un matériau…",
+      "indice": "Tu vois de la lumière à travers, mais pas nettement les dessins de l'autre côté.",
+      "explication": "Le papier calque laisse passer la lumière, mais on ne voit pas nettement à travers : il est translucide.",
+      "verification": "Translucide = laisse passer la lumière sans permettre de voir nettement à travers ; c'est le cas du papier calque.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "transparent",
+        "translucide",
+        "opaque"
+      ],
+      "reponse": "translucide"
+    },
+    {
+      "id": "CM2-ST-P04-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-18",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un objet opaque laisse passer la lumière.",
+      "indice": "Pense à un mur : peut-on voir le jardin à travers ?",
+      "explication": "Faux : un objet opaque ne laisse pas passer la lumière.",
+      "verification": "Définition de « opaque » : ne laisse pas passer la lumière.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P04-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-18",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel objet est opaque ?",
+      "indice": "Un seul objet de la liste ne laisse passer aucune lumière.",
+      "explication": "Le mur en briques ne laisse pas passer la lumière : il est opaque. La vitre propre et l'air sont transparents ; le papier calque est translucide.",
+      "verification": "Vitre propre et air : transparents ; papier calque : translucide ; briques : opaques.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "une vitre propre",
+        "du papier calque",
+        "un mur en briques",
+        "de l'air"
+      ],
+      "reponse": "un mur en briques"
+    },
+    {
+      "id": "CM2-ST-P04-N-005",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-ST-18",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière »",
+      "consigne": "Relie chaque mot à ce qu'il veut dire.",
+      "indice": "Commence par « opaque » : c'est le plus facile à reconnaître.",
+      "explication": "Transparent : on voit nettement à travers. Translucide : la lumière passe, mais on voit flou. Opaque : la lumière ne passe pas.",
+      "verification": "Définitions des trois mots du programme (cycle 3, lumière).",
+      "statut": "relu",
+      "paires": [
+        [
+          "transparent",
+          "on voit nettement à travers"
+        ],
+        [
+          "translucide",
+          "la lumière passe, mais on ne voit pas nettement"
+        ],
+        [
+          "opaque",
+          "la lumière ne passe pas"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P04-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-19",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pour produire une ombre, il faut…",
+      "indice": "Il faut de la lumière, et quelque chose qui la bloque.",
+      "explication": "Une ombre apparaît quand un objet opaque arrête une partie de la lumière envoyée par une source.",
+      "verification": "Ombre = déficit de lumière associé à une source, produit par un objet opaque (programme).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "une source de lumière et un objet opaque sur le trajet de la lumière",
+        "un objet transparent et du bruit",
+        "un objet seul, sans lumière",
+        "une lampe seule, sans aucun objet"
+      ],
+      "reponse": "une source de lumière et un objet opaque sur le trajet de la lumière"
+    },
+    {
+      "id": "CM2-ST-P04-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-19",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une ombre est un endroit où la lumière de la source n'arrive pas.",
+      "indice": "Dans l'ombre d'un arbre, il fait moins clair.",
+      "explication": "Vrai : l'objet opaque arrête la lumière, donc il y a un manque de lumière derrière lui.",
+      "verification": "Le programme définit l'ombre comme un déficit de lumière associé à une source.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P04-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-19",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une vitre propre et bien transparente donne une ombre aussi sombre qu'un carton épais.",
+      "indice": "Une vitre laisse passer presque toute la lumière.",
+      "explication": "Faux : la vitre transparente laisse passer la lumière, elle ne fait presque pas d'ombre. Le carton opaque donne une ombre bien sombre.",
+      "verification": "Une ombre nette demande un objet opaque ; un objet transparent laisse passer la lumière.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P04-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-19",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La partie d'une balle qui n'est pas éclairée par la lampe s'appelle…",
+      "indice": "Cette ombre reste sur l'objet lui-même.",
+      "explication": "L'ombre propre est la partie non éclairée de l'objet lui-même.",
+      "verification": "Ombre propre : partie non éclairée de l'objet ; ombre portée : zone sombre sur le sol ou le mur.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "l'ombre propre",
+        "l'ombre portée",
+        "le reflet"
+      ],
+      "reponse": "l'ombre propre"
+    },
+    {
+      "id": "CM2-ST-P04-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-19",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La tache sombre d'une balle sur la table s'appelle…",
+      "indice": "Cette ombre est « portée » sur la table, loin de l'objet.",
+      "explication": "L'ombre portée est la zone sombre que l'objet projette sur le sol ou sur un mur.",
+      "verification": "Ombre portée : zone sombre sur le sol ou le mur.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "l'ombre propre",
+        "l'ombre portée",
+        "le reflet"
+      ],
+      "reponse": "l'ombre portée"
+    },
+    {
+      "id": "CM2-ST-P04-N-011",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-19",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière »",
+      "consigne": "Range chaque ombre : ombre propre ou ombre portée ?",
+      "indice": "L'ombre propre est sur l'objet ; l'ombre portée est sur autre chose (sol, mur).",
+      "explication": "L'ombre propre est la partie non éclairée de l'objet. L'ombre portée est la zone sombre sur le sol ou le mur.",
+      "verification": "Ombre propre : sur l'objet. Ombre portée : sur le sol ou le mur.",
+      "statut": "relu",
+      "bacs": [
+        "Ombre propre",
+        "Ombre portée"
+      ],
+      "cartes": [
+        {
+          "texte": "le côté non éclairé d'un ballon",
+          "bac": "Ombre propre"
+        },
+        {
+          "texte": "la face d'une tasse tournée loin de la lampe",
+          "bac": "Ombre propre"
+        },
+        {
+          "texte": "la tache sombre d'un arbre sur la route",
+          "bac": "Ombre portée"
+        },
+        {
+          "texte": "la silhouette sombre de ton corps sur le mur",
+          "bac": "Ombre portée"
+        },
+        {
+          "texte": "la tache sombre d'une chaise sur le sol",
+          "bac": "Ombre portée"
+        },
+        {
+          "texte": "la partie sombre d'une orange, du côté opposé à la lampe",
+          "bac": "Ombre propre"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P04-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une lampe est à gauche d'une balle posée sur la table. Où se forme l'ombre portée de la balle ?",
+      "indice": "Fais un dessin : la lumière va de la lampe vers la balle, puis continue.",
+      "explication": "La lumière va tout droit de la lampe vers la balle, et l'ombre se forme derrière la balle : du côté opposé à la lampe, donc à droite.",
+      "verification": "Lampe à gauche → lumière vers la droite → ombre à droite, côté opposé à la source.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "à droite de la balle",
+        "à gauche de la balle",
+        "au-dessus de la balle"
+      ],
+      "reponse": "à droite de la balle"
+    },
+    {
+      "id": "CM2-ST-P04-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Tu marches avec le Soleil devant toi. Où est ton ombre ?",
+      "indice": "Le Soleil et ton ombre sont de chaque côté de toi.",
+      "explication": "L'ombre est du côté opposé à la source de lumière : si le Soleil est devant toi, ton ombre est derrière toi.",
+      "verification": "Ombre et source de lumière sont de part et d'autre de l'objet.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "derrière toi",
+        "devant toi",
+        "sur ta tête"
+      ],
+      "reponse": "derrière toi"
+    },
+    {
+      "id": "CM2-ST-P04-N-014",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'ombre d'un objet est toujours du même côté que la lampe.",
+      "indice": "L'objet est entre la lampe et son ombre.",
+      "explication": "Faux : l'ombre se forme du côté opposé à la lampe.",
+      "verification": "Ombre portée : côté opposé à la source, l'objet étant entre les deux.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P04-N-015",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière »",
+      "consigne": "Complète la phrase avec les bons mots.",
+      "indice": "Pense au dessin lampe — objet — ombre.",
+      "explication": "L'ombre se forme du côté opposé à la source, derrière un objet opaque.",
+      "verification": "Ombre portée : côté opposé à la source ; il faut un objet opaque.",
+      "statut": "relu",
+      "texte": "L'ombre portée d'un objet se forme du côté ___ à la source de lumière. L'objet qui fait l'ombre est ___.",
+      "etiquettes": [
+        "opposé",
+        "même",
+        "opaque",
+        "transparent"
+      ],
+      "reponses": [
+        "opposé",
+        "opaque"
+      ]
+    },
+    {
+      "id": "CM2-ST-P04-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-20",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Les phases de la Lune sont…",
+      "indice": "La Lune change d'aspect au fil des jours.",
+      "explication": "Selon sa position par rapport à la Terre et au Soleil, on voit une partie plus ou moins grande de la face éclairée de la Lune : ce sont les phases.",
+      "verification": "Phases = aspects successifs de la partie éclairée de la Lune vue depuis la Terre.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "les formes différentes sous lesquelles on voit la partie éclairée de la Lune",
+        "l'ombre de la Terre sur la Lune",
+        "les nuages qui cachent la Lune"
+      ],
+      "reponse": "les formes différentes sous lesquelles on voit la partie éclairée de la Lune"
+    },
+    {
+      "id": "CM2-ST-P04-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-20",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La Lune brille dans le ciel parce qu'elle…",
+      "indice": "La Lune n'est pas une étoile.",
+      "explication": "La Lune ne produit pas de lumière : elle est éclairée par le Soleil et nous renvoie sa lumière.",
+      "verification": "Le Soleil est une étoile (source de lumière) ; la Lune est un objet éclairé.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "renvoie la lumière du Soleil",
+        "fabrique sa propre lumière",
+        "est chauffée par la Terre"
+      ],
+      "reponse": "renvoie la lumière du Soleil"
+    },
+    {
+      "id": "CM2-ST-P04-N-018",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-ST-20",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière »",
+      "consigne": "Range ces phases de la Lune dans l'ordre, en commençant par la nouvelle lune.",
+      "indice": "On voit d'abord de plus en plus de Lune, puis de moins en moins.",
+      "explication": "La Lune grossit : nouvelle lune, premier croissant, premier quartier, pleine lune. Puis elle maigrit : dernier quartier, dernier croissant.",
+      "verification": "Cycle : nouvelle lune → croissant → quartier → pleine lune → quartier → croissant → nouvelle lune.",
+      "statut": "relu",
+      "ordre": [
+        "nouvelle lune",
+        "premier croissant",
+        "premier quartier",
+        "pleine lune",
+        "dernier quartier",
+        "dernier croissant"
+      ]
+    },
+    {
+      "id": "CM2-ST-P04-N-019",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-20",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les phases de la Lune sont dues à l'ombre de la Terre sur la Lune.",
+      "indice": "Quand la Terre fait de l'ombre sur la Lune, c'est un phénomène rare.",
+      "explication": "Faux : l'ombre de la Terre sur la Lune est une éclipse de Lune. Les phases viennent de la partie éclairée de la Lune que l'on voit depuis la Terre.",
+      "verification": "Phases : partie éclairée vue depuis la Terre ; éclipse de Lune : Lune dans l'ombre de la Terre (rare).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P04-N-020",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-ST-20",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière »",
+      "consigne": "Relie chaque phase à ce qu'on voit.",
+      "indice": "Le mot « pleine » veut dire que la Lune est toute ronde.",
+      "explication": "À la nouvelle lune on ne voit pas la Lune ; à la pleine lune on voit tout le disque éclairé ; un croissant est un arc mince éclairé.",
+      "verification": "Phases principales de la Lune : nouvelle, croissant, pleine.",
+      "statut": "relu",
+      "paires": [
+        [
+          "nouvelle lune",
+          "on ne la voit pas"
+        ],
+        [
+          "pleine lune",
+          "un disque entier éclairé"
+        ],
+        [
+          "croissant",
+          "un arc mince éclairé"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P04-B-001",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-ST-20",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière » ; niveau au-delà du socle : proposition du PO",
+      "consigne": "Range les huit phases de la Lune dans l'ordre, en commençant par la nouvelle lune.",
+      "indice": "La Lune grossit jusqu'à la pleine lune, puis maigrit.",
+      "explication": "On voit d'abord de plus en plus de Lune (croissant, quartier, gibbeuse), jusqu'à la pleine lune, puis de moins en moins.",
+      "verification": "Ordre des huit phases : nouvelle lune, premier croissant, premier quartier, gibbeuse croissante, pleine lune, gibbeuse décroissante, dernier quartier, dernier croissant.",
+      "statut": "relu",
+      "ordre": [
+        "nouvelle lune",
+        "premier croissant",
+        "premier quartier",
+        "gibbeuse croissante",
+        "pleine lune",
+        "gibbeuse décroissante",
+        "dernier quartier",
+        "dernier croissant"
+      ]
+    },
+    {
+      "id": "CM2-ST-P04-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-20",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière » ; niveau au-delà du socle : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Entre le premier quartier et la pleine lune, la Lune est…",
+      "indice": "On voit plus de la moitié du disque, et il grossit.",
+      "explication": "Après le premier quartier, on voit plus de la moitié du disque éclairé, qui grossit : la Lune est gibbeuse croissante.",
+      "verification": "Ordre : premier quartier → gibbeuse croissante → pleine lune.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "gibbeuse croissante",
+        "gibbeuse décroissante",
+        "en premier croissant",
+        "en dernier quartier"
+      ],
+      "reponse": "gibbeuse croissante"
+    },
+    {
+      "id": "CM2-ST-P04-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-20",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière » ; niveau au-delà du socle : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À tout moment, quelle moitié de la Lune est éclairée par le Soleil ?",
+      "indice": "Le Soleil éclaire toujours le côté qui lui fait face.",
+      "explication": "La moitié de la Lune tournée vers le Soleil est éclairée. Selon notre position, nous en voyons une partie plus ou moins grande.",
+      "verification": "Une sphère éclairée par une source a toujours la moitié tournée vers la source éclairée.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "la moitié tournée vers le Soleil",
+        "la moitié tournée vers la Terre",
+        "la moitié de gauche"
+      ],
+      "reponse": "la moitié tournée vers le Soleil"
+    },
+    {
+      "id": "CM2-ST-P04-B-004",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-20",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière » ; niveau au-delà du socle : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "À tout moment, la moitié de la Lune est éclairée par le Soleil.",
+      "indice": "Pense à une balle éclairée par une lampe : une moitié est éclairée.",
+      "explication": "Vrai : une moitié de la Lune est toujours éclairée. Ce qui change, c'est la partie de cette moitié que l'on voit depuis la Terre.",
+      "verification": "La Lune est une sphère éclairée par le Soleil : la moitié tournée vers lui est éclairée.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P04-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-20",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière » ; niveau au-delà du socle : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À la nouvelle lune, pourquoi ne voit-on pas la Lune ?",
+      "indice": "Où est la Lune par rapport à la Terre et au Soleil ?",
+      "explication": "À la nouvelle lune, la Lune est à peu près entre la Terre et le Soleil. La face éclairée est de l'autre côté ; nous voyons la face non éclairée.",
+      "verification": "Nouvelle lune : Lune entre la Terre et le Soleil ; face tournée vers la Terre non éclairée.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "La moitié éclairée est tournée à l'opposé de la Terre : on voit la moitié non éclairée",
+        "La Terre cache le Soleil",
+        "La Lune est éteinte",
+        "Des nuages la cachent toujours"
+      ],
+      "reponse": "La moitié éclairée est tournée à l'opposé de la Terre : on voit la moitié non éclairée"
+    },
+    {
+      "id": "CM2-ST-P04-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-20",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière » ; niveau au-delà du socle : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À la pleine lune, dans quel ordre sont à peu près alignés le Soleil, la Terre et la Lune ?",
+      "indice": "On voit toute la face éclairée de la Lune.",
+      "explication": "À la pleine lune, la Terre est à peu près entre le Soleil et la Lune : la face éclairée de la Lune est tournée vers nous.",
+      "verification": "Pleine lune : alignement Soleil, Terre, Lune (approximatif) ; on voit toute la face éclairée. Soleil, Lune, Terre = nouvelle lune.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "Soleil, Terre, Lune",
+        "Soleil, Lune, Terre",
+        "Terre, Soleil, Lune"
+      ],
+      "reponse": "Soleil, Terre, Lune"
+    },
+    {
+      "id": "CM2-ST-P04-B-007",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-20",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière » ; niveau au-delà du socle : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "À la nouvelle lune, la Lune est à peu près entre la Terre et le Soleil.",
+      "indice": "La face éclairée est tournée vers le Soleil.",
+      "explication": "Vrai : la Lune est du côté du Soleil, on voit sa face non éclairée.",
+      "verification": "Nouvelle lune : ordre Terre, Lune, Soleil.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P04-B-008",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-ST-20",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière » ; niveau au-delà du socle : proposition du PO",
+      "consigne": "Range chaque phase : la Lune grossit ou elle maigrit ?",
+      "indice": "Les mots « premier » et « croissante » vont du côté de la nouvelle lune vers la pleine lune.",
+      "explication": "Entre la nouvelle lune et la pleine lune, la Lune grossit. Entre la pleine lune et la nouvelle lune, elle maigrit.",
+      "verification": "Ordre des phases : premier croissant, premier quartier, gibbeuse croissante, pleine lune, gibbeuse décroissante, dernier quartier, dernier croissant.",
+      "statut": "relu",
+      "bacs": [
+        "Elle grossit (vers la pleine lune)",
+        "Elle maigrit (vers la nouvelle lune)"
+      ],
+      "cartes": [
+        {
+          "texte": "premier croissant",
+          "bac": "Elle grossit (vers la pleine lune)"
+        },
+        {
+          "texte": "premier quartier",
+          "bac": "Elle grossit (vers la pleine lune)"
+        },
+        {
+          "texte": "gibbeuse croissante",
+          "bac": "Elle grossit (vers la pleine lune)"
+        },
+        {
+          "texte": "gibbeuse décroissante",
+          "bac": "Elle maigrit (vers la nouvelle lune)"
+        },
+        {
+          "texte": "dernier quartier",
+          "bac": "Elle maigrit (vers la nouvelle lune)"
+        },
+        {
+          "texte": "dernier croissant",
+          "bac": "Elle maigrit (vers la nouvelle lune)"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P04-B-009",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-ST-20",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière » ; niveau au-delà du socle : proposition du PO",
+      "consigne": "Relie chaque mot à ce qu'on voit de la Lune.",
+      "indice": "Compare avec la moitié du disque.",
+      "explication": "Croissant : moins de la moitié ; quartier : la moitié ; gibbeuse : plus de la moitié mais pas tout ; nouvelle lune : rien de visible.",
+      "verification": "Quartier = moitié du disque visible ; croissant = moins ; gibbeuse = plus.",
+      "statut": "relu",
+      "paires": [
+        [
+          "nouvelle lune",
+          "rien n'est visible"
+        ],
+        [
+          "croissant",
+          "moins de la moitié du disque"
+        ],
+        [
+          "quartier",
+          "la moitié du disque"
+        ],
+        [
+          "gibbeuse",
+          "plus de la moitié du disque, mais pas tout"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P04-B-010",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-20",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière » ; niveau au-delà du socle : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Si la Lune passait dans l'ombre de la Terre, ce serait une éclipse de Lune, pas une phase.",
+      "indice": "Les phases se voient toutes les semaines ; les éclipses de Lune sont rares.",
+      "explication": "Vrai : les phases viennent de la partie éclairée visible, l'éclipse de Lune vient de l'ombre de la Terre sur la Lune.",
+      "verification": "Éclipse de Lune : Lune dans l'ombre de la Terre ; phases : partie éclairée vue depuis la Terre.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P04-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-20",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière » ; niveau au-delà du socle : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Environ combien de temps sépare deux pleines lunes ?",
+      "indice": "Sur un calendrier, compte les jours entre deux pleines lunes.",
+      "explication": "Le cycle des phases dure environ 29 jours et demi : deux pleines lunes se suivent à environ un mois d'intervalle.",
+      "verification": "Mois lunaire (révolution synodique) : environ 29,5 jours.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "environ un jour",
+        "environ une semaine",
+        "environ un mois",
+        "environ un an"
+      ],
+      "reponse": "environ un mois"
+    },
+    {
+      "id": "CM2-ST-P04-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière » ; niveau au-delà du socle : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La lampe se rapproche de la balle. L'ombre de la balle sur le mur devient…",
+      "indice": "Fais un dessin avec des rayons de lumière.",
+      "explication": "Plus la lampe est près de l'objet, plus l'ombre est grande.",
+      "verification": "Ombre sur un écran : plus la source est proche de l'objet, plus l'ombre est grande.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "plus grande",
+        "plus petite",
+        "de la même taille"
+      ],
+      "reponse": "plus grande"
+    },
+    {
+      "id": "CM2-ST-P04-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière » ; niveau au-delà du socle : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La lampe s'éloigne de la balle. L'ombre de la balle sur le mur devient…",
+      "indice": "C'est l'inverse de quand la lampe se rapproche.",
+      "explication": "Plus la lampe s'éloigne de l'objet, plus l'ombre devient petite.",
+      "verification": "Source éloignée : rayons presque parallèles, ombre à la taille de l'objet (la plus petite possible).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "plus grande",
+        "plus petite",
+        "de la même taille"
+      ],
+      "reponse": "plus petite"
+    },
+    {
+      "id": "CM2-ST-P04-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière » ; niveau au-delà du socle : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une lampe monte au-dessus d'un bâton planté droit dans le sable. L'ombre du bâton sur le sol devient…",
+      "indice": "Quand la lampe est juste au-dessus, l'ombre est presque réduite à un point.",
+      "explication": "Plus la lampe est haute, plus l'ombre est courte.",
+      "verification": "Source haute : rayons presque verticaux, ombre courte.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "plus courte",
+        "plus longue",
+        "de la même longueur"
+      ],
+      "reponse": "plus courte"
+    },
+    {
+      "id": "CM2-ST-P04-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière » ; niveau au-delà du socle : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une lampe descend près du sol, à côté d'un bâton planté droit. L'ombre du bâton devient…",
+      "indice": "Pense à ton ombre le soir, quand le Soleil est bas.",
+      "explication": "Plus la lampe est basse, plus l'ombre est longue.",
+      "verification": "Source basse : rayons presque horizontaux, ombre longue.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "plus longue",
+        "plus courte",
+        "de la même longueur"
+      ],
+      "reponse": "plus longue"
+    },
+    {
+      "id": "CM2-ST-P04-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière » ; niveau au-delà du socle : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La lampe ne bouge pas. On rapproche la balle du mur. L'ombre de la balle sur le mur devient…",
+      "indice": "Quand la balle touche presque le mur, l'ombre a presque la taille de la balle.",
+      "explication": "Plus l'objet est près du mur (loin de la lampe), plus son ombre est petite.",
+      "verification": "Ombre sur un écran : plus l'objet est loin de la source, plus l'ombre est petite.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "plus petite",
+        "plus grande",
+        "de la même taille"
+      ],
+      "reponse": "plus petite"
+    },
+    {
+      "id": "CM2-ST-P04-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière » ; niveau au-delà du socle : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le matin, quand le Soleil est bas dans le ciel, l'ombre d'un poteau est plus longue que lorsque le Soleil est au plus haut.",
+      "indice": "Pense à la longueur de ton ombre le matin et à midi.",
+      "explication": "Vrai : plus le Soleil est bas, plus les ombres sont longues.",
+      "verification": "Source basse : ombre longue ; source haute : ombre courte.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P04-B-018",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière » ; niveau au-delà du socle : proposition du PO",
+      "consigne": "Complète la phrase avec les bons mots.",
+      "indice": "Fais un dessin avec la lampe, l'objet et le mur.",
+      "explication": "Lampe proche : ombre plus grande. Lampe éloignée : ombre plus petite.",
+      "verification": "Même règle que pour les ombres sur un mur.",
+      "statut": "relu",
+      "texte": "Quand on rapproche la lampe de l'objet, l'ombre devient ___ ; quand on l'éloigne, elle devient ___.",
+      "etiquettes": [
+        "plus grande",
+        "plus petite",
+        "plus claire"
+      ],
+      "reponses": [
+        "plus grande",
+        "plus petite"
+      ]
+    },
+    {
+      "id": "CM2-ST-P04-B-019",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière » ; niveau au-delà du socle : proposition du PO",
+      "consigne": "Range ces moments, de l'ombre la plus courte à l'ombre la plus longue.",
+      "indice": "Plus le Soleil est bas, plus l'ombre est longue.",
+      "explication": "Soleil au plus haut : ombre la plus courte. Soleil à mi-hauteur : ombre moyenne. Soleil près de l'horizon : ombre la plus longue.",
+      "verification": "Longueur de l'ombre décroît quand la hauteur de la source augmente.",
+      "statut": "relu",
+      "ordre": [
+        "le Soleil est au plus haut dans le ciel",
+        "le Soleil est à mi-hauteur",
+        "le Soleil est juste au-dessus de l'horizon"
+      ]
+    },
+    {
+      "id": "CM2-ST-P04-B-020",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Lumière » ; niveau au-delà du socle : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le matin en France, le Soleil se lève vers l'est et l'ombre d'un poteau pointe alors vers l'ouest.",
+      "indice": "Le poteau est entre le Soleil et son ombre.",
+      "explication": "Vrai : le Soleil est à l'est, l'ombre est du côté opposé, vers l'ouest.",
+      "verification": "Ombre du côté opposé à la source ; Soleil levant à l'est (point de vue de la cour).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P04-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Lumière »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le jour et la nuit se succèdent parce que…",
+      "indice": "Pense à un globe qui tourne devant une lampe.",
+      "explication": "La Terre tourne sur elle-même autour de l'axe des pôles. Les endroits tournent tour à tour du côté éclairé (jour) et du côté non éclairé (nuit).",
+      "verification": "Alternance jour-nuit due à la rotation de la Terre sur elle-même (programme, 6e).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "la Terre tourne sur elle-même",
+        "le Soleil tourne autour de la Terre",
+        "la Lune cache le Soleil la nuit",
+        "la Terre s'éloigne du Soleil la nuit"
+      ],
+      "reponse": "la Terre tourne sur elle-même"
+    },
+    {
+      "id": "CM2-ST-P04-F-002",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Lumière »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Il fait nuit quand l'endroit où l'on se trouve est tourné du côté de la Terre non éclairé par le Soleil.",
+      "indice": "Le Soleil n'éclaire qu'une moitié de la Terre.",
+      "explication": "Vrai : le Soleil éclaire la moitié de la Terre. Sur l'autre moitié, c'est la nuit.",
+      "verification": "Une sphère éclairée par une source a une moitié éclairée et une moitié dans l'ombre.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P04-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Mouvements » (jour = rotation de la Terre autour de l'axe des pôles)",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Combien de temps met la Terre pour faire un tour sur elle-même ?",
+      "indice": "Un tour complet, c'est un jour et une nuit.",
+      "explication": "Un tour de la Terre sur elle-même dure environ 24 heures : c'est la durée d'un jour.",
+      "verification": "Jour = rotation de la Terre sur elle-même ≈ 24 h ; année = tour autour du Soleil ≈ 365 jours.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "environ 12 heures",
+        "environ 24 heures",
+        "environ 7 jours",
+        "environ 365 jours"
+      ],
+      "reponse": "environ 24 heures"
+    },
+    {
+      "id": "CM2-ST-P04-F-004",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Lumière »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Quand il fait jour en France, il fait jour partout sur la Terre.",
+      "indice": "Le Soleil n'éclaire qu'une moitié de la Terre à la fois.",
+      "explication": "Faux : la moitié de la Terre seulement est éclairée. Quand il fait jour en France, il fait nuit de l'autre côté de la Terre.",
+      "verification": "À tout instant, une moitié de la Terre est éclairée et l'autre dans la nuit.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P04-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Lumière »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À midi en France, il est nuit dans un pays situé de l'autre côté de la Terre. Lequel ?",
+      "indice": "Cherche le pays qui est presque à l'opposé de la France sur le globe.",
+      "explication": "La Nouvelle-Zélande est presque à l'opposé de la France sur le globe : quand il est midi chez nous, c'est la nuit là-bas. Les autres pays sont voisins de la France.",
+      "verification": "À midi à Paris, il est environ 22 h à minuit en Nouvelle-Zélande (décalage de 10 à 12 h selon la saison).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "la Nouvelle-Zélande",
+        "l'Espagne",
+        "l'Allemagne",
+        "l'Italie"
+      ],
+      "reponse": "la Nouvelle-Zélande"
+    },
+    {
+      "id": "CM2-ST-P04-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Lumière »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Vu de la Terre, le Soleil semble se déplacer dans le ciel au cours de la journée. En réalité…",
+      "indice": "C'est comme dans un train : le paysage semble défiler.",
+      "explication": "Le Soleil paraît monter puis descendre parce que la Terre tourne sur elle-même.",
+      "verification": "Le mouvement apparent du Soleil est dû à la rotation de la Terre.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "c'est la Terre qui tourne sur elle-même",
+        "le Soleil tourne autour de la Terre en 24 heures",
+        "le Soleil avance et recule dans le ciel"
+      ],
+      "reponse": "c'est la Terre qui tourne sur elle-même"
+    },
+    {
+      "id": "CM2-ST-P04-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Lumière »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "En France, en été, par rapport à l'hiver, les jours sont…",
+      "indice": "En été, on mange souvent dehors le soir, à la lumière du jour.",
+      "explication": "En France, la durée du jour est plus grande en été qu'en hiver.",
+      "verification": "À Paris, jour d'environ 16 h vers le 21 juin et d'environ 8 h vers le 21 décembre.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "plus longs",
+        "plus courts",
+        "de la même durée"
+      ],
+      "reponse": "plus longs"
+    },
+    {
+      "id": "CM2-ST-P04-F-008",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Lumière »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En France, à midi en hiver, le Soleil est plus bas dans le ciel qu'en été.",
+      "indice": "Pense à la longueur des ombres à midi en hiver.",
+      "explication": "Vrai : en hiver le Soleil est plus bas, en été il est plus haut.",
+      "verification": "Hauteur du Soleil à midi : maximale en été, minimale en hiver (France hexagonale).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P04-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Lumière »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Les saisons sont liées…",
+      "indice": "Regarde ce qui change entre l'été et l'hiver pour le Soleil.",
+      "explication": "Selon la saison, le Soleil est plus ou moins haut et le jour plus ou moins long, ce qui change la chaleur reçue.",
+      "verification": "Programme (6e) : saisons liées à l'inclinaison du Soleil et à la durée du jour.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "à la hauteur du Soleil dans le ciel et à la durée du jour",
+        "à la distance entre la Terre et la Lune",
+        "aux nuages qui cachent le Soleil",
+        "à la rotation de la Terre sur elle-même en 24 heures"
+      ],
+      "reponse": "à la hauteur du Soleil dans le ciel et à la durée du jour"
+    },
+    {
+      "id": "CM2-ST-P04-F-010",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Lumière »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En France, il fait plus chaud en été parce que la Terre est plus près du Soleil qu'en hiver.",
+      "indice": "La Terre est à peu près à la même distance du Soleil toute l'année.",
+      "explication": "Faux : en janvier la Terre est même un peu plus proche du Soleil qu'en juillet. L'été est plus chaud parce que le Soleil est plus haut et les jours plus longs.",
+      "verification": "Distance Terre-Soleil : minimale début janvier, maximale début juillet ; l'écart est faible (environ 3 %).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P04-F-011",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Lumière »",
+      "notionSuperieure": "6e",
+      "consigne": "Range chaque phrase : elle décrit l'été ou l'hiver en France ?",
+      "indice": "Un Soleil bas fait de longues ombres.",
+      "explication": "En été : jours longs, Soleil haut, ombres courtes. En hiver : jours courts, Soleil bas, ombres longues.",
+      "verification": "Hauteur du Soleil et durée du jour varient avec la saison (France hexagonale).",
+      "statut": "relu",
+      "bacs": [
+        "Été",
+        "Hiver"
+      ],
+      "cartes": [
+        {
+          "texte": "les jours sont longs",
+          "bac": "Été"
+        },
+        {
+          "texte": "le Soleil est haut à midi",
+          "bac": "Été"
+        },
+        {
+          "texte": "les ombres sont courtes à midi",
+          "bac": "Été"
+        },
+        {
+          "texte": "les jours sont courts",
+          "bac": "Hiver"
+        },
+        {
+          "texte": "le Soleil est bas à midi",
+          "bac": "Hiver"
+        },
+        {
+          "texte": "les ombres sont longues à midi",
+          "bac": "Hiver"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P04-F-012",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Lumière »",
+      "notionSuperieure": "6e",
+      "consigne": "Relie chaque moment de l'année à ce qui se passe en France.",
+      "indice": "Le jour le plus long est au début de l'été.",
+      "explication": "Le jour le plus long a lieu vers le 21 juin, le plus court vers le 21 décembre. Vers le 21 mars, jour et nuit durent à peu près autant.",
+      "verification": "Solstices : 21 juin et 21 décembre environ ; équinoxe de mars : 20 ou 21 mars.",
+      "statut": "relu",
+      "paires": [
+        [
+          "le jour le plus long de l'année",
+          "vers le 21 juin"
+        ],
+        [
+          "le jour le plus court de l'année",
+          "vers le 21 décembre"
+        ],
+        [
+          "jour et nuit à peu près égaux (début du printemps)",
+          "vers le 21 mars"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P04-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Lumière »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À Paris, vers le 21 décembre, le jour dure environ…",
+      "indice": "C'est le jour le plus court de l'année.",
+      "explication": "À Paris, le jour le plus court de l'année dure un peu plus de 8 heures.",
+      "verification": "Paris, vers le 21 décembre : lever vers 8 h 45, coucher vers 16 h 55 (heure légale), soit environ 8 h 15.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "moins de 10 heures",
+        "environ 12 heures",
+        "environ 16 heures",
+        "plus de 20 heures"
+      ],
+      "reponse": "moins de 10 heures"
+    },
+    {
+      "id": "CM2-ST-P04-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Lumière »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "En France, à midi, l'ombre d'un arbre est plus courte…",
+      "indice": "Quand le Soleil est plus haut, l'ombre est plus courte.",
+      "explication": "En été, le Soleil est plus haut à midi, donc les ombres sont plus courtes qu'en hiver.",
+      "verification": "Soleil haut → ombre courte.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "en été",
+        "en hiver",
+        "elle est de la même longueur"
+      ],
+      "reponse": "en été"
+    },
+    {
+      "id": "CM2-ST-P04-F-015",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Lumière »",
+      "notionSuperieure": "6e",
+      "consigne": "Complète la phrase avec les bons mots.",
+      "indice": "Pense à la phrase « Soleil haut, ombre courte ».",
+      "explication": "En été, le Soleil est haut dans le ciel à midi, donc les ombres sont courtes.",
+      "verification": "Été : Soleil haut ; Soleil haut → ombre courte.",
+      "statut": "relu",
+      "texte": "En été, à midi en France, le Soleil est ___ dans le ciel et les ombres sont ___.",
+      "etiquettes": [
+        "haut",
+        "bas",
+        "courtes",
+        "longues"
+      ],
+      "reponses": [
+        "haut",
+        "courtes"
+      ]
+    },
+    {
+      "id": "CM2-ST-P04-F-016",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Lumière »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En France, vers le 21 décembre, la nuit est plus longue que le jour.",
+      "indice": "C'est le jour le plus court de l'année.",
+      "explication": "Vrai : à cette date le jour dure environ 8 heures à Paris et la nuit environ 16 heures.",
+      "verification": "Paris, vers le 21 décembre : jour ≈ 8 h 15, nuit ≈ 15 h 45.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P04-F-017",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CM2-ST-21",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Lumière »",
+      "notionSuperieure": "6e",
+      "consigne": "Range ces dates de la durée du jour la plus courte à la plus longue, en France.",
+      "indice": "Les jours rallongent après l'hiver.",
+      "explication": "Le jour est le plus court vers le 21 décembre, moyen vers le 21 mars (à peu près 12 heures), le plus long vers le 21 juin.",
+      "verification": "Paris : environ 8 h 15 le 21 décembre, 12 h le 21 mars, 16 h le 21 juin.",
+      "statut": "relu",
+      "ordre": [
+        "vers le 21 décembre",
+        "vers le 21 mars",
+        "vers le 21 juin"
+      ]
+    }
+  ]
+}

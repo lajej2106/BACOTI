@@ -1,0 +1,890 @@
+{
+  "plateau": {
+    "id": "cm2-emc-tous-egaux-en-droits",
+    "titre": "Tous égaux en droits",
+    "niveau": "cm2",
+    "matiere": "emc",
+    "attendus": [
+      "CM2-EMC-13",
+      "CM2-EMC-14"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-EMC-P08-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-13",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu'est-ce qu'un stéréotype ?",
+      "choix": [
+        "Une idée toute faite sur un groupe de personnes",
+        "Un fait prouvé par des chiffres",
+        "Une loi de la République"
+      ],
+      "reponse": "Une idée toute faite sur un groupe de personnes",
+      "indice": "Pense à quelque chose qu'on répète sans réfléchir, toujours pareil, sur tout un groupe.",
+      "explication": "Un stéréotype décrit tout un groupe comme si chacun était pareil. Ce n'est pas un savoir.",
+      "verification": "Programme CM2 : la lutte contre les discriminations suppose la déconstruction des stéréotypes ; un stéréotype est une idée toute faite sur un groupe.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-13",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Penser que toutes les personnes d'un groupe sont pareilles, c'est un stéréotype.",
+      "reponse": true,
+      "indice": "Pense à « tous pareils ».",
+      "explication": "Vrai : chaque personne est différente, même dans un groupe.",
+      "verification": "Un stéréotype est une idée toute faite qui met toutes les personnes d'un groupe dans la même case.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-13",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un préjugé, c'est…",
+      "choix": [
+        "un jugement qu'on porte sur quelqu'un avant de le connaître",
+        "une récompense donnée à l'école",
+        "un droit inscrit dans la loi"
+      ],
+      "reponse": "un jugement qu'on porte sur quelqu'un avant de le connaître",
+      "indice": "Découpe le mot : pré-jugé.",
+      "explication": "Un préjugé est un jugement fait à l'avance, sans connaître la personne.",
+      "verification": "Préjugé : jugement porté d'avance, sans connaissance de la personne (programme CM2 : déconstruire préjugés et stéréotypes).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-N-004",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-EMC-13",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27",
+      "consigne": "Place chaque phrase dans le bon bac.",
+      "bacs": [
+        "Idée toute faite",
+        "Fait qu'on peut vérifier"
+      ],
+      "cartes": [
+        {
+          "texte": "Tous les élèves d'un groupe aiment la même chose",
+          "bac": "Idée toute faite"
+        },
+        {
+          "texte": "Dans notre classe, 12 élèves sur 25 aiment le football",
+          "bac": "Fait qu'on peut vérifier"
+        },
+        {
+          "texte": "Les filles ne savent pas faire certains métiers",
+          "bac": "Idée toute faite"
+        },
+        {
+          "texte": "Les garçons doivent tous aimer les mêmes jeux",
+          "bac": "Idée toute faite"
+        },
+        {
+          "texte": "Ce matin, 3 élèves sont arrivés en retard",
+          "bac": "Fait qu'on peut vérifier"
+        },
+        {
+          "texte": "Dans l'école, il y a 8 classes",
+          "bac": "Fait qu'on peut vérifier"
+        }
+      ],
+      "indice": "Un fait se compte ou se mesure ; une idée toute faite s'applique à tout un groupe.",
+      "explication": "Une idée toute faite met tout un groupe dans la même case. Un fait se vérifie avec des chiffres ou en regardant.",
+      "verification": "Fait : vérifiable (nombre d'élèves). Idée toute faite sur « tous » les membres d'un groupe : stéréotype (programme CM2).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu'est-ce qu'une discrimination ?",
+      "choix": [
+        "Traiter moins bien quelqu'un à cause de ce qu'il est",
+        "Donner la même règle à tout le monde",
+        "Se disputer une fois avec un camarade"
+      ],
+      "reponse": "Traiter moins bien quelqu'un à cause de ce qu'il est",
+      "indice": "On traite quelqu'un moins bien que les autres.",
+      "explication": "Une discrimination, c'est traiter une personne moins bien à cause de son origine, de son sexe, de son handicap ou d'une autre caractéristique.",
+      "verification": "Programme CM2 : reconnaître les atteintes aux personnes ; l'expression des discriminations est sanctionnée par la loi.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La loi sanctionne les discriminations.",
+      "reponse": true,
+      "indice": "Que dit la loi quand on traite quelqu'un moins bien à cause de ce qu'il est ?",
+      "explication": "Vrai : discriminer est interdit et peut être puni par la loi.",
+      "verification": "Programme CM2 : « savoir que l'expression des discriminations est sanctionnée par la loi ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-N-007",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27",
+      "consigne": "Relie ce qui va ensemble.",
+      "enonce": "Relie chaque mot à son sens.",
+      "paires": [
+        [
+          "Racisme",
+          "Rejeter quelqu'un à cause de la couleur de sa peau, en croyant que certains groupes humains valent plus que d'autres"
+        ],
+        [
+          "Sexisme",
+          "Traiter quelqu'un moins bien parce que c'est une fille ou un garçon"
+        ],
+        [
+          "Xénophobie",
+          "Rejeter quelqu'un parce qu'il est étranger, qu'il vient d'un autre pays"
+        ],
+        [
+          "Homophobie",
+          "Rejeter quelqu'un parce qu'il aime une personne du même sexe"
+        ]
+      ],
+      "indice": "Le début de chaque mot donne un indice : sexe, étranger, ...",
+      "explication": "Ces mots désignent des atteintes aux personnes : on les reconnaît pour mieux les refuser.",
+      "verification": "Programme CM2 : reconnaître le racisme, le sexisme, la xénophobie, l'homophobie (liste du programme ; le livret donne le même sens).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Inès voudrait jouer au football avec les autres, mais on lui répond : « Non, tu es une fille. » Comment appelle-t-on cela ?",
+      "choix": [
+        "Une discrimination : on la traite moins bien parce qu'elle est une fille",
+        "Une règle normale du jeu",
+        "Une marque d'amitié"
+      ],
+      "reponse": "Une discrimination : on la traite moins bien parce qu'elle est une fille",
+      "indice": "Inès est écartée à cause de ce qu'elle est, pas de ce qu'elle fait.",
+      "explication": "Écarter quelqu'un parce que c'est une fille ou un garçon est du sexisme, une discrimination.",
+      "verification": "Programme CM2 : sexisme = atteinte aux personnes ; les filles et les garçons ont les mêmes droits.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu'est-ce que le harcèlement ?",
+      "choix": [
+        "Des moqueries ou des violences qui se répètent contre la même personne",
+        "Une seule dispute entre deux amis, vite oubliée",
+        "Un jeu où tout le monde rit"
+      ],
+      "reponse": "Des moqueries ou des violences qui se répètent contre la même personne",
+      "indice": "Un mot clé : « qui se répètent ».",
+      "explication": "Le harcèlement, ce sont des gestes ou des mots qui font du mal, et qui reviennent encore et encore contre la même personne.",
+      "verification": "Harcèlement : faits répétés (service-public.gouv.fr F32239 : « répétition des faits »).",
+      "chronoSecondes": 25,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-N-010",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le harcèlement, ce sont des paroles ou des gestes qui font du mal et qui se répètent.",
+      "reponse": true,
+      "indice": "Pense à la répétition.",
+      "explication": "Vrai : c'est la répétition, jour après jour, qui fait du mal.",
+      "verification": "Harcèlement : répétition des faits (service-public.gouv.fr F32239).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Tom voit chaque jour des élèves se moquer de Maya dans la cour. Que peut-il faire ?",
+      "choix": [
+        "En parler à un adulte de l'école",
+        "Rire avec les autres",
+        "Ne rien dire en espérant que ça passe"
+      ],
+      "reponse": "En parler à un adulte de l'école",
+      "indice": "Un adulte de l'école peut agir pour protéger Maya.",
+      "explication": "Un témoin peut agir : il prévient un adulte de l'école, qui pourra protéger Maya.",
+      "verification": "Programme CM2 : rôle du témoin et importance de signaler.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-N-012",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Quand on voit du harcèlement, ce n'est pas notre problème.",
+      "reponse": false,
+      "indice": "Un témoin n'est pas obligé de rester sans rien faire.",
+      "explication": "Faux : un témoin peut agir en prévenant un adulte de l'école.",
+      "verification": "Programme CM2 : rôle du témoin et importance de signaler.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pour signaler un camarade harcelé, on peut en parler à la maîtresse ou au maître.",
+      "reponse": true,
+      "indice": "Pense aux adultes de l'école.",
+      "explication": "Vrai : la maîtresse, le maître, le directeur, la directrice ou un autre adulte de l'école peuvent aider.",
+      "verification": "Programme CM2 : importance de signaler (programme pHARe).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-N-014",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27",
+      "consigne": "Place chaque réaction dans le bon bac.",
+      "bacs": [
+        "Je peux le faire",
+        "Je ne le fais pas"
+      ],
+      "cartes": [
+        {
+          "texte": "Prévenir la maîtresse ou le maître",
+          "bac": "Je peux le faire"
+        },
+        {
+          "texte": "Parler à un adulte de l'école en qui j'ai confiance",
+          "bac": "Je peux le faire"
+        },
+        {
+          "texte": "Prévenir le directeur ou la directrice",
+          "bac": "Je peux le faire"
+        },
+        {
+          "texte": "Rire avec ceux qui se moquent",
+          "bac": "Je ne le fais pas"
+        },
+        {
+          "texte": "Filmer la scène pour la partager",
+          "bac": "Je ne le fais pas"
+        },
+        {
+          "texte": "Me moquer à mon tour",
+          "bac": "Je ne le fais pas"
+        }
+      ],
+      "indice": "Je protège la personne et je ne participe pas.",
+      "explication": "On prévient un adulte et on ne participe jamais aux moqueries.",
+      "verification": "Programme CM2 : rôle du témoin et importance de signaler ; participer aux moqueries est une atteinte aux personnes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Prévenir un adulte pour aider un élève harcelé, c'est…",
+      "choix": [
+        "protéger quelqu'un qui souffre",
+        "trahir ses camarades",
+        "faire punir pour le plaisir"
+      ],
+      "reponse": "protéger quelqu'un qui souffre",
+      "indice": "Pense à celui qui va mal.",
+      "explication": "Signaler sert à protéger l'élève harcelé : ce n'est pas rapporter pour embêter.",
+      "verification": "Programme CM2 : importance de signaler les atteintes aux personnes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27 ; service-public.gouv.fr, fiche F32239 « Cyberharcèlement », lue le 2026-12-16 (Code pénal art. 222-33-2 à 222-33-2-3)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Aya reçoit chaque jour des messages méchants sur son téléphone, envoyés par des camarades. Est-ce du harcèlement ?",
+      "choix": [
+        "Oui, c'est aussi du harcèlement : il faut en parler à un adulte",
+        "Non, ce n'est pas grave car c'est sur Internet",
+        "Non, tant que personne ne la frappe"
+      ],
+      "reponse": "Oui, c'est aussi du harcèlement : il faut en parler à un adulte",
+      "indice": "Les messages se répètent chaque jour.",
+      "explication": "Le harcèlement peut avoir lieu en ligne. Il se répète et fait du mal : il faut en parler à un adulte.",
+      "verification": "Cyberharcèlement = harcèlement moral sur Internet, par répétition des faits (service-public.gouv.fr F32239).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-N-017",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-EMC-13",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27",
+      "consigne": "Complète chaque phrase avec le bon mot.",
+      "texte": "Un ___ est une idée toute faite sur un groupe de personnes. Traiter moins bien quelqu'un à cause de ce qu'il est, c'est une ___. La loi la ___.",
+      "etiquettes": [
+        "stéréotype",
+        "discrimination",
+        "sanctionne",
+        "autorise",
+        "amitié"
+      ],
+      "reponses": [
+        "stéréotype",
+        "discrimination",
+        "sanctionne"
+      ],
+      "indice": "Pense au mot pour « idée toute faite », puis au mot pour « traiter moins bien ».",
+      "explication": "Un stéréotype est une idée toute faite ; la discrimination est sanctionnée par la loi.",
+      "verification": "Programme CM2 : stéréotypes et discriminations ; l'expression des discriminations est sanctionnée par la loi.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-13",
+      "source": "Programme d'EMC, BO n° 24 du 13 juin 2024 (CM2, Attendus et objectifs : « l'égalité des droits ») ; DDHC de 1789 art. 1, conseil-constitutionnel.fr",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "L’article 1 de la Déclaration de 1789 dit que tous naissent « libres et égaux en droits ». Que veut dire « égaux en droits » ?",
+      "choix": [
+        "Chacun a les mêmes droits, quels que soient son sexe ou son origine",
+        "Chacun a exactement le même métier",
+        "Chacun pense la même chose"
+      ],
+      "reponse": "Chacun a les mêmes droits, quels que soient son sexe ou son origine",
+      "indice": "On parle de droits, pas de métiers ni d'opinions.",
+      "explication": "Égaux en droits : tout le monde a les mêmes droits. C'est pourquoi on ne doit pas traiter moins bien quelqu'un à cause de ce qu'il est.",
+      "verification": "DDHC 1789, art. 1 : « Les hommes naissent et demeurent libres et égaux en droits » ; programme CM2 : égalité des droits.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-N-019",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-13",
+      "source": "Programme d'EMC, BO n° 24 du 13 juin 2024 (CM2, Attendus et objectifs : « l'égalité des droits ») ; DDHC de 1789 art. 1, conseil-constitutionnel.fr",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les filles et les garçons ont les mêmes droits.",
+      "reponse": true,
+      "indice": "Pense à « égaux en droits ».",
+      "explication": "Vrai : l'égalité des droits vaut pour tous.",
+      "verification": "DDHC art. 1 ; Préambule de la Constitution de 1946, al. 3 : « La loi garantit à la femme, dans tous les domaines, des droits égaux à ceux de l'homme » ; programme CM2 : égalité des droits.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un groupe d'élèves refuse que Noah joue avec eux parce qu'il se déplace en fauteuil roulant. Comment appelle-t-on cela ?",
+      "choix": [
+        "Une discrimination : on le traite moins bien à cause de son handicap",
+        "Un jeu sans importance",
+        "Une règle de l'école"
+      ],
+      "reponse": "Une discrimination : on le traite moins bien à cause de son handicap",
+      "indice": "Noah est écarté à cause de ce qu'il est.",
+      "explication": "Écarter quelqu'un à cause de son handicap est une discrimination. Tous ont le droit de jouer.",
+      "verification": "Programme CM2 : atteintes aux personnes ; discrimination = traiter moins bien à cause d'une caractéristique de la personne.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-13",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27 ; niveau Bouillant : proposition du PO (la fiche n'a pas d'« au-delà » pour CM2-EMC-13 et 14)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pour déconstruire une idée toute faite sur un groupe, que peut-on faire ?",
+      "choix": [
+        "Chercher des faits et se rappeler que chacun est différent",
+        "La répéter pour qu'elle devienne vraie",
+        "Écouter seulement ceux qui pensent comme nous"
+      ],
+      "reponse": "Chercher des faits et se rappeler que chacun est différent",
+      "indice": "Une idée toute faite s'effondre avec des faits.",
+      "explication": "On vérifie avec des faits et on regarde chaque personne telle qu'elle est.",
+      "verification": "Programme CM2 : la lutte contre les discriminations suppose la déconstruction des préjugés et des stéréotypes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-B-002",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-EMC-13",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27 ; niveau Bouillant : proposition du PO (la fiche n'a pas d'« au-delà » pour CM2-EMC-13 et 14)",
+      "consigne": "Place chaque phrase dans le bon bac.",
+      "bacs": [
+        "Idée toute faite",
+        "Fait qu'on peut vérifier"
+      ],
+      "cartes": [
+        {
+          "texte": "Tous les enfants d'un même groupe se ressemblent",
+          "bac": "Idée toute faite"
+        },
+        {
+          "texte": "Dans cette classe, 9 élèves portent des lunettes",
+          "bac": "Fait qu'on peut vérifier"
+        },
+        {
+          "texte": "Un garçon qui pleure n'est pas courageux",
+          "bac": "Idée toute faite"
+        },
+        {
+          "texte": "Une fille ne peut pas aimer les sciences",
+          "bac": "Idée toute faite"
+        },
+        {
+          "texte": "Ce mardi, la cantine a servi 120 repas",
+          "bac": "Fait qu'on peut vérifier"
+        },
+        {
+          "texte": "La bibliothèque ouvre à 8 h 30",
+          "bac": "Fait qu'on peut vérifier"
+        }
+      ],
+      "indice": "Un fait peut se vérifier ; une idée toute faite s'applique à tout un groupe.",
+      "explication": "Les idées toutes faites enferment des personnes dans des cases ; les faits se vérifient.",
+      "verification": "Stéréotype = idée toute faite sur un groupe (programme CM2) ; fait = vérifiable.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-13",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27 ; niveau Bouillant : proposition du PO (la fiche n'a pas d'« au-delà » pour CM2-EMC-13 et 14)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi un stéréotype est-il injuste, même s'il a l'air gentil, comme « les filles sont toutes douces » ?",
+      "choix": [
+        "Parce qu'il enferme chaque personne dans une case",
+        "Parce qu'il est toujours vrai",
+        "Parce qu'il est interdit de parler des filles"
+      ],
+      "reponse": "Parce qu'il enferme chaque personne dans une case",
+      "indice": "Une personne a le droit d'être différente des autres.",
+      "explication": "Même « gentil », un stéréotype ne laisse pas chacun être lui-même.",
+      "verification": "Stéréotype : idée toute faite sur un groupe, qui nie les différences entre personnes (programme CM2).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-B-004",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-13",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27 ; niveau Bouillant : proposition du PO (la fiche n'a pas d'« au-delà » pour CM2-EMC-13 et 14)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un stéréotype peut conduire à une discrimination.",
+      "reponse": true,
+      "indice": "Quand on croit une idée toute faite, on peut traiter les gens différemment.",
+      "explication": "Vrai : si l'on croit une idée toute faite, on peut traiter moins bien quelqu'un.",
+      "verification": "Programme CM2 : lutter contre les discriminations suppose de déconstruire préjugés et stéréotypes.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-B-005",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27 ; niveau Bouillant : proposition du PO (la fiche n'a pas d'« au-delà » pour CM2-EMC-13 et 14)",
+      "consigne": "Place chaque situation dans le bon bac.",
+      "bacs": [
+        "Discrimination",
+        "Pas une discrimination"
+      ],
+      "cartes": [
+        {
+          "texte": "Refuser qu'une fille joue au football parce que c'est une fille",
+          "bac": "Discrimination"
+        },
+        {
+          "texte": "Refuser de jouer avec un élève à cause de son handicap",
+          "bac": "Discrimination"
+        },
+        {
+          "texte": "Donner la parole à chaque élève chacun son tour",
+          "bac": "Pas une discrimination"
+        },
+        {
+          "texte": "Appliquer la même règle de la cour à toute la classe",
+          "bac": "Pas une discrimination"
+        },
+        {
+          "texte": "Placer les élèves dans l'ordre alphabétique",
+          "bac": "Pas une discrimination"
+        },
+        {
+          "texte": "Refuser un élève parce qu'on le trouve « différent »",
+          "bac": "Discrimination"
+        }
+      ],
+      "indice": "Y a-t-il quelqu'un qu'on traite moins bien à cause de ce qu'il est ?",
+      "explication": "La discrimination traite moins bien quelqu'un à cause de ce qu'il est ; une règle égale pour tous n'en est pas une.",
+      "verification": "Programme CM2 : discriminations = atteintes aux personnes sanctionnées par la loi ; règle commune à tous = traitement égal.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-B-006",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27 ; niveau Bouillant : proposition du PO (la fiche n'a pas d'« au-delà » pour CM2-EMC-13 et 14)",
+      "consigne": "Relie ce qui va ensemble.",
+      "enonce": "Relie chaque situation à son nom.",
+      "paires": [
+        [
+          "On se moque d'une fille parce qu'elle veut jouer au rugby",
+          "Sexisme"
+        ],
+        [
+          "On repousse un nouvel élève parce qu'il vient d'un autre pays",
+          "Xénophobie"
+        ],
+        [
+          "On insulte un élève à cause de la couleur de sa peau",
+          "Racisme"
+        ],
+        [
+          "On insulte un garçon parce qu'on croit qu'il aime les garçons",
+          "Homophobie"
+        ]
+      ],
+      "indice": "Cherche pour chaque situation ce pour quoi la personne est rejetée.",
+      "explication": "Chaque mot nomme une atteinte aux personnes : on la reconnaît pour la refuser. Les insultes racistes, sexistes ou homophobes sont punies par la loi.",
+      "verification": "Programme CM2 : sexisme, xénophobie, racisme, homophobie, atteintes aux personnes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27 ; niveau Bouillant : proposition du PO (la fiche n'a pas d'« au-delà » pour CM2-EMC-13 et 14)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Laquelle de ces situations est du harcèlement ?",
+      "choix": [
+        "Chaque jour, plusieurs élèves se moquent d'Aya et l'excluent des jeux",
+        "Deux amis se disputent un après-midi puis se réconcilient",
+        "Un élève perd à un jeu et est déçu"
+      ],
+      "reponse": "Chaque jour, plusieurs élèves se moquent d'Aya et l'excluent des jeux",
+      "indice": "Cherche la situation qui se répète contre la même personne.",
+      "explication": "Le harcèlement est répété et vise la même personne. Une dispute isolée n'en est pas.",
+      "verification": "Harcèlement : répétition des faits (service-public.gouv.fr F32239).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-B-008",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27 ; service-public.gouv.fr, fiche F32239 « Cyberharcèlement », lue le 2026-12-16 (Code pénal art. 222-33-2 à 222-33-2-3) ; niveau Bouillant : proposition du PO (la fiche n'a pas d'« au-delà » pour CM2-EMC-13 et 14)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le harcèlement est puni par la loi, même quand il a lieu sur Internet.",
+      "reponse": true,
+      "indice": "La loi s'applique aussi en ligne.",
+      "explication": "Vrai : le harcèlement, y compris scolaire et sur Internet, est sanctionné par le Code pénal.",
+      "verification": "Code pénal art. 222-33-2 à 222-33-2-3 (service-public.gouv.fr F32239).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27 ; niveau Bouillant : proposition du PO (la fiche n'a pas d'« au-delà » pour CM2-EMC-13 et 14)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Léo voit trois élèves rire d'un camarade, Hugo, qui est moqué devant tout le monde. Que peut faire Léo ?",
+      "choix": [
+        "Ne pas rire et prévenir un adulte de l'école",
+        "Rire pour faire comme les autres",
+        "Filmer pour montrer à ses amis"
+      ],
+      "reponse": "Ne pas rire et prévenir un adulte de l'école",
+      "indice": "Léo peut protéger Hugo sans participer.",
+      "explication": "Un témoin peut refuser de participer et prévenir un adulte de l'école.",
+      "verification": "Programme CM2 : rôle du témoin et importance de signaler.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27 ; niveau Bouillant : proposition du PO (la fiche n'a pas d'« au-delà » pour CM2-EMC-13 et 14)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un camarade te raconte qu'on le harcèle et te demande de garder le secret. Que fais-tu ?",
+      "choix": [
+        "Je l'encourage à en parler à un adulte et, s'il n'ose pas, je préviens moi-même un adulte",
+        "Je promets de me taire pour toujours",
+        "J'en parle à tous les élèves de l'école"
+      ],
+      "reponse": "Je l'encourage à en parler à un adulte et, s'il n'ose pas, je préviens moi-même un adulte",
+      "indice": "Un adulte peut le protéger ; tout le monde n'a pas besoin de savoir.",
+      "explication": "Un secret ne protège pas un élève harcelé : il faut prévenir un adulte de l'école.",
+      "verification": "Programme CM2 : importance de signaler (programme pHARe).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-B-011",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27 ; niveau Bouillant : proposition du PO (la fiche n'a pas d'« au-delà » pour CM2-EMC-13 et 14)",
+      "consigne": "Place chaque réaction dans le bon bac.",
+      "bacs": [
+        "Bonne réaction de témoin",
+        "Mauvaise réaction"
+      ],
+      "cartes": [
+        {
+          "texte": "Rester près de l'élève moqué et lui parler gentiment",
+          "bac": "Bonne réaction de témoin"
+        },
+        {
+          "texte": "Prévenir un adulte de l'école",
+          "bac": "Bonne réaction de témoin"
+        },
+        {
+          "texte": "Ne pas participer aux moqueries",
+          "bac": "Bonne réaction de témoin"
+        },
+        {
+          "texte": "Ajouter un commentaire moqueur",
+          "bac": "Mauvaise réaction"
+        },
+        {
+          "texte": "Dire que ce n'est qu'un jeu",
+          "bac": "Mauvaise réaction"
+        },
+        {
+          "texte": "Détourner le regard sans rien dire",
+          "bac": "Mauvaise réaction"
+        }
+      ],
+      "indice": "Aide la personne et ne participe pas.",
+      "explication": "Un témoin peut soutenir l'élève et prévenir un adulte ; rire ou se taire aide le harcèlement à continuer.",
+      "verification": "Programme CM2 : rôle du témoin et importance de signaler.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-B-012",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27 ; niveau Bouillant : proposition du PO (la fiche n'a pas d'« au-delà » pour CM2-EMC-13 et 14)",
+      "consigne": "Mets les étapes dans le bon ordre.",
+      "enonce": "Que faire quand on voit un camarade moqué plusieurs fois ?",
+      "ordre": [
+        "Je remarque qu'un camarade est moqué plusieurs fois",
+        "Je choisis un adulte de l'école en qui j'ai confiance",
+        "Je lui raconte précisément ce que j'ai vu",
+        "L'adulte agit pour protéger l'élève"
+      ],
+      "indice": "On repère, on choisit à qui parler, on raconte, puis l'adulte agit.",
+      "explication": "On repère, on choisit un adulte de confiance, on raconte, puis l'adulte protège.",
+      "verification": "Programme CM2 : rôle du témoin et importance de signaler (programme pHARe).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27 ; service-public.gouv.fr, fiche F32239 « Cyberharcèlement », lue le 2026-12-16 (Code pénal art. 222-33-2 à 222-33-2-3) ; niveau Bouillant : proposition du PO (la fiche n'a pas d'« au-delà » pour CM2-EMC-13 et 14)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une photo gênante d'un camarade est partagée dans un groupe de messages. Que fais-tu ?",
+      "choix": [
+        "Je ne la partage pas et j'en parle à un adulte",
+        "Je la partage, tout le monde le fait",
+        "Je commente pour rire"
+      ],
+      "reponse": "Je ne la partage pas et j'en parle à un adulte",
+      "indice": "Partager peut aggraver le mal.",
+      "explication": "Partager une photo humiliante peut faire partie du cyberharcèlement. On ne participe pas et on prévient un adulte.",
+      "verification": "Cyberharcèlement = harcèlement moral sur Internet (service-public.gouv.fr F32239) ; rôle du témoin (programme CM2).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-B-014",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27 ; niveau Bouillant : proposition du PO (la fiche n'a pas d'« au-delà » pour CM2-EMC-13 et 14)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Si un élève moqué ne dit rien, il n'y a sûrement pas de harcèlement.",
+      "reponse": false,
+      "indice": "Un élève harcelé a parfois peur de parler.",
+      "explication": "Faux : il peut avoir peur ou honte. Il faut rester attentif et prévenir un adulte si l'on voit des moqueries répétées.",
+      "verification": "Programme CM2 : importance de signaler ; le harcèlement se reconnaît à la répétition des faits.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27 ; niveau Bouillant : proposition du PO (la fiche n'a pas d'« au-delà » pour CM2-EMC-13 et 14)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un élève dit : « Je me moque de lui tous les jours, c'est juste pour rire. » Pourquoi ce n'est pas une simple blague ?",
+      "choix": [
+        "Parce que ça se répète et que l'autre est blessé",
+        "Parce que les blagues sont interdites",
+        "Parce qu'il ne faut jamais rire à l'école"
+      ],
+      "reponse": "Parce que ça se répète et que l'autre est blessé",
+      "indice": "Regarde ce que ressent la personne visée.",
+      "explication": "Quand l'autre est blessé et que cela recommence, ce n'est plus un jeu : c'est du harcèlement.",
+      "verification": "Harcèlement : faits répétés qui portent atteinte à la personne (service-public.gouv.fr F32239).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-B-016",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27 ; niveau Bouillant : proposition du PO (la fiche n'a pas d'« au-delà » pour CM2-EMC-13 et 14)",
+      "consigne": "Complète chaque phrase avec le bon mot.",
+      "texte": "Le harcèlement, ce sont des moqueries ou des violences qui se ___ contre la même personne. Celui qui les voit est un ___ et peut prévenir un ___ de l'école.",
+      "etiquettes": [
+        "répètent",
+        "témoin",
+        "adulte",
+        "arrêtent",
+        "gagnant"
+      ],
+      "reponses": [
+        "répètent",
+        "témoin",
+        "adulte"
+      ],
+      "indice": "Cherche le mot pour « qui regarde la scène ».",
+      "explication": "Le harcèlement se répète ; le témoin peut prévenir un adulte de l'école.",
+      "verification": "Programme CM2 : rôle du témoin et importance de signaler ; harcèlement = faits répétés.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-13",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27 ; niveau Bouillant : proposition du PO (la fiche n'a pas d'« au-delà » pour CM2-EMC-13 et 14)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Laquelle de ces phrases est un stéréotype sur les métiers ?",
+      "choix": [
+        "« Seuls les hommes peuvent être pompiers »",
+        "« Il y a des pompières et des pompiers »",
+        "« Les pompiers éteignent les incendies »"
+      ],
+      "reponse": "« Seuls les hommes peuvent être pompiers »",
+      "indice": "Cherche la phrase qui dit « seuls » un groupe peut faire un métier.",
+      "explication": "Cette phrase met tout un groupe dans une case. En réalité, hommes et femmes peuvent exercer ce métier.",
+      "verification": "Stéréotype : idée toute faite sur un groupe (programme CM2) ; égalité des droits, DDHC art. 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-B-018",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27 ; niveau Bouillant : proposition du PO (la fiche n'a pas d'« au-delà » pour CM2-EMC-13 et 14)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Traiter moins bien quelqu'un à cause de son handicap est une discrimination sanctionnée par la loi.",
+      "reponse": true,
+      "indice": "Pense aux atteintes aux personnes.",
+      "explication": "Vrai : le handicap fait partie des raisons pour lesquelles la loi interdit de discriminer.",
+      "verification": "Programme CM2 : l'expression des discriminations est sanctionnée par la loi.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-13",
+      "source": "Programme d'EMC, BO n° 24 du 13 juin 2024 (CM2, Attendus et objectifs : « l'égalité des droits ») ; DDHC de 1789 art. 1, conseil-constitutionnel.fr ; niveau Bouillant : proposition du PO (la fiche n'a pas d'« au-delà » pour CM2-EMC-13 et 14)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Complète l'article 1 de la Déclaration de 1789 : « Les hommes naissent et demeurent libres et ___ en droits. »",
+      "choix": [
+        "égaux",
+        "riches",
+        "pareils"
+      ],
+      "reponse": "égaux",
+      "indice": "C'est un mot de la devise de la République.",
+      "explication": "L'article 1 dit « libres et égaux en droits » : tous ont les mêmes droits.",
+      "verification": "DDHC 1789, art. 1 : « Les hommes naissent et demeurent libres et égaux en droits » (conseil-constitutionnel.fr).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P08-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-14",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Respecter les droits de tous) ; livret eduscol EMC CM2, 2026, p. 27 ; niveau Bouillant : proposition du PO (la fiche n'a pas d'« au-delà » pour CM2-EMC-13 et 14)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À qui peut-on parler d'un harcèlement à l'école ?",
+      "choix": [
+        "À un adulte de l'école : la maîtresse, le maître, le directeur ou la directrice",
+        "À personne, il faut gérer seul",
+        "Seulement à un copain qui ne dira rien"
+      ],
+      "reponse": "À un adulte de l'école : la maîtresse, le maître, le directeur ou la directrice",
+      "indice": "Cherche ceux qui peuvent agir.",
+      "explication": "Un adulte de l'école peut protéger l'élève et agir. Se taire ne règle rien.",
+      "verification": "Programme CM2 : importance de signaler (programme pHARe).",
+      "statut": "relu"
+    }
+  ]
+}

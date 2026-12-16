@@ -1,0 +1,854 @@
+{
+  "plateau": {
+    "id": "cm2-histoire-geo-connecte-au-monde",
+    "titre": "Connecté au monde (Internet)",
+    "niveau": "cm2",
+    "matiere": "histoire-geo",
+    "attendus": [
+      "CM2-HG-25",
+      "CM2-HG-26",
+      "CM2-HG-27"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-HG-P10-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-25",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« les infrastructures matérielles nécessaires au fonctionnement et au développement de l'Internet »)",
+      "consigne": "Qu'est-ce qu'Internet ?",
+      "choix": [
+        "Un réseau qui relie des appareils et des réseaux partout dans le monde",
+        "Un seul gros ordinateur caché à Paris",
+        "Un satellite qui tourne autour de la Terre",
+        "Un logiciel installé dans chaque téléphone"
+      ],
+      "reponse": "Un réseau qui relie des appareils et des réseaux partout dans le monde",
+      "indice": "Le mot « réseau » veut dire des éléments reliés entre eux.",
+      "explication": "Internet est un grand réseau : des milliards d'appareils (ordinateurs, tablettes, téléphones, serveurs) y sont reliés par des câbles et des ondes.",
+      "verification": "Internet = « interconnected networks » : réseau de réseaux (définition usuelle ; programme : « infrastructures matérielles nécessaires au fonctionnement de l'Internet »).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-25",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« les infrastructures matérielles nécessaires au fonctionnement et au développement de l'Internet »)",
+      "consigne": "Par quoi passent la plupart des données d'Internet entre deux continents ?",
+      "choix": [
+        "Par des câbles posés au fond des océans",
+        "Par des satellites",
+        "Par des ballons dans le ciel",
+        "Par des camions de livraison"
+      ],
+      "reponse": "Par des câbles posés au fond des océans",
+      "indice": "Pense à ce qui relie la France à l'Amérique à travers l'océan Atlantique.",
+      "explication": "La très grande majorité des données qui voyagent d'un continent à l'autre passent par des câbles sous-marins, pas par des satellites.",
+      "verification": "Les câbles sous-marins transportent la très grande majorité du trafic international (estimations de l'UIT et du Comité international de protection des câbles : de plus de 95 % à environ 99 %) ; formulation sûre : « la très grande majorité ».",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-25",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« les infrastructures matérielles nécessaires au fonctionnement et au développement de l'Internet »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Internet passe surtout par des satellites.",
+      "reponse": false,
+      "indice": "Regarde au fond des océans.",
+      "explication": "Faux : la plus grande part passe par des câbles, dont des câbles sous-marins. Les satellites servent surtout dans les endroits isolés.",
+      "verification": "Fiche CM2-HG-25 (erreur classique) ; les câbles sous-marins transportent la très grande majorité du trafic international.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-N-004",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-HG-25",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« les infrastructures matérielles nécessaires au fonctionnement et au développement de l'Internet »)",
+      "consigne": "Trie : fait partie du matériel d'Internet ou non ?",
+      "bacs": [
+        "Matériel d'Internet",
+        "Pas du matériel d'Internet"
+      ],
+      "cartes": [
+        {
+          "texte": "Un câble de fibre optique",
+          "bac": "Matériel d'Internet"
+        },
+        {
+          "texte": "Un serveur",
+          "bac": "Matériel d'Internet"
+        },
+        {
+          "texte": "Une antenne-relais",
+          "bac": "Matériel d'Internet"
+        },
+        {
+          "texte": "Une box",
+          "bac": "Matériel d'Internet"
+        },
+        {
+          "texte": "Une boîte aux lettres",
+          "bac": "Pas du matériel d'Internet"
+        },
+        {
+          "texte": "Un livre",
+          "bac": "Pas du matériel d'Internet"
+        },
+        {
+          "texte": "Un facteur",
+          "bac": "Pas du matériel d'Internet"
+        }
+      ],
+      "indice": "Cherche ce qui transporte ou garde des données numériques.",
+      "explication": "La fibre, les serveurs, les antennes-relais et les box sont des éléments matériels d'Internet. La boîte aux lettres, le livre et le facteur servent au courrier sur papier.",
+      "verification": "Programme : « infrastructures matérielles nécessaires au fonctionnement de l'Internet » ; rôle de chaque élément : définitions usuelles (fibre : fil de verre ; serveur : ordinateur qui stocke et envoie ; antenne-relais : réseau mobile ; box : accès à la maison).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-N-005",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-HG-25",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« les infrastructures matérielles nécessaires au fonctionnement et au développement de l'Internet »)",
+      "consigne": "Relie chaque élément d'Internet à son rôle.",
+      "paires": [
+        [
+          "Un câble sous-marin",
+          "Relie des continents à travers l'océan"
+        ],
+        [
+          "Un serveur",
+          "Stocke un site et l'envoie quand on le demande"
+        ],
+        [
+          "Une antenne-relais",
+          "Relie les téléphones mobiles au réseau"
+        ],
+        [
+          "Une box",
+          "Relie la maison à Internet"
+        ]
+      ],
+      "indice": "Un seul élément se trouve dans ta maison.",
+      "explication": "Le câble sous-marin traverse les océans, le serveur garde les sites, l'antenne-relais capte les téléphones et la box relie la maison.",
+      "verification": "Définitions usuelles des éléments de réseau (programme CM2-HG-25).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-N-006",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-HG-25",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« les infrastructures matérielles nécessaires au fonctionnement et au développement de l'Internet »)",
+      "consigne": "Complète avec le bon mot.",
+      "texte": "Les ___ gardent les sites et les vidéos dans des centres de données. Les ___ posés sous la mer relient les continents.",
+      "etiquettes": [
+        "serveurs",
+        "câbles",
+        "crayons",
+        "ballons"
+      ],
+      "reponses": [
+        "serveurs",
+        "câbles"
+      ],
+      "indice": "Le premier mot est des ordinateurs puissants ; le second est un fil.",
+      "explication": "Les serveurs stockent les sites et vidéos ; les câbles sous-marins relient les continents.",
+      "verification": "Définitions usuelles : serveur = ordinateur qui stocke et envoie ; câble sous-marin = liaison entre continents.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-25",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« les infrastructures matérielles nécessaires au fonctionnement et au développement de l'Internet »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Internet peut fonctionner sans électricité.",
+      "reponse": false,
+      "indice": "Les serveurs, les box et les antennes sont allumés.",
+      "explication": "Faux : les serveurs, les box et les antennes ont besoin d'électricité. Sans courant, pas de connexion.",
+      "verification": "Tous les équipements actifs du réseau (serveurs, routeurs, antennes) sont alimentés électriquement.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-25",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« les infrastructures matérielles nécessaires au fonctionnement et au développement de l'Internet »)",
+      "consigne": "Où sont gardées les photos et les fichiers du « nuage » (le cloud) ?",
+      "choix": [
+        "Dans des centres de données, des bâtiments pleins de serveurs",
+        "Dans les nuages du ciel",
+        "Dans l'espace, sur la Lune",
+        "Nulle part"
+      ],
+      "reponse": "Dans des centres de données, des bâtiments pleins de serveurs",
+      "indice": "Le « nuage » n'est qu'un nom : ce sont de vrais bâtiments.",
+      "explication": "Le nuage est un nom imagé : les fichiers sont dans des serveurs, rangés dans des centres de données sur Terre.",
+      "verification": "Un service « cloud » = des serveurs dans des centres de données (définition usuelle).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-N-009",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-HG-25",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« les infrastructures matérielles nécessaires au fonctionnement et au développement de l'Internet »)",
+      "consigne": "Range le chemin d'un message, du départ jusqu'au site.",
+      "ordre": [
+        "Ta tablette",
+        "La box de la maison",
+        "Le câble de fibre dans la rue",
+        "Le serveur qui garde le site"
+      ],
+      "indice": "Le message part de chez toi et arrive chez le site.",
+      "explication": "Ta tablette envoie à la box, qui l'envoie par la fibre dans la rue jusqu'au serveur du site (schéma simplifié).",
+      "verification": "Chemin simplifié d'une requête : appareil, box, réseau de l'opérateur, serveur.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-26",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Un habitant connecté au monde » : « immédiateté », « proximité » ; les usages « questionnent la citoyenneté »)",
+      "consigne": "Combien de temps met un message pour aller de la France au Japon par Internet ?",
+      "choix": [
+        "Quelques secondes",
+        "Plusieurs jours",
+        "Plusieurs semaines",
+        "Un mois"
+      ],
+      "reponse": "Quelques secondes",
+      "indice": "Un message numérique voyage presque à la vitesse de la lumière dans les fibres.",
+      "explication": "Un message numérique arrive en quelques secondes, ou même moins : c'est l'immédiateté.",
+      "verification": "Programme : « immédiateté » ; données voyagent par fibre optique à grande vitesse (une fraction de seconde entre continents).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-N-011",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-HG-26",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Un habitant connecté au monde » : « immédiateté », « proximité » ; les usages « questionnent la citoyenneté »)",
+      "consigne": "Relie chaque mot à ce qu'il veut dire.",
+      "paires": [
+        [
+          "Immédiateté",
+          "Tout de suite, en quelques instants"
+        ],
+        [
+          "Proximité",
+          "Se sentir proche de quelqu'un même très loin"
+        ],
+        [
+          "Réseau",
+          "Ensemble d'éléments reliés entre eux"
+        ],
+        [
+          "Connecté",
+          "Relié à Internet"
+        ]
+      ],
+      "indice": "Pense à « instant » pour le premier mot.",
+      "explication": "Immédiateté : tout de suite. Proximité : proche malgré la distance. Réseau : éléments reliés. Connecté : relié à Internet.",
+      "verification": "Lexique du programme (CM2-HG-06, CM2-HG-26 : « immédiateté », « proximité »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-N-012",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-26",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Un habitant connecté au monde » : « immédiateté », « proximité » ; les usages « questionnent la citoyenneté »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Grâce à Internet, on peut voir et parler en direct avec un proche qui vit de l'autre côté de la Terre.",
+      "reponse": true,
+      "indice": "Pense à la visioconférence.",
+      "explication": "Vrai : par une visioconférence, on se voit et on se parle en direct, même très loin. C'est un nouveau rapport à l'espace et au temps.",
+      "verification": "Programme CM2-HG-26 (nouveau rapport à l'espace et au temps).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-26",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Un habitant connecté au monde » : « immédiateté », « proximité » ; les usages « questionnent la citoyenneté »)",
+      "consigne": "Que faut-il faire de son mot de passe ?",
+      "choix": [
+        "Le garder secret",
+        "Le donner à ses camarades",
+        "L'écrire sur son cartable",
+        "Le publier sur un site"
+      ],
+      "reponse": "Le garder secret",
+      "indice": "Un mot de passe sert à protéger quelque chose qui est à toi.",
+      "explication": "Un mot de passe protège ton compte : on ne le donne qu'à ses parents ou à un adulte de confiance.",
+      "verification": "Programme CM2-HG-26 : les usages « questionnent la citoyenneté » ; règle de sécurité usuelle (cybermalveillance.gouv.fr : ne pas partager son mot de passe).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-N-014",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-26",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Un habitant connecté au monde » : « immédiateté », « proximité » ; les usages « questionnent la citoyenneté »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "On peut publier la photo d'un camarade sans lui demander son accord.",
+      "reponse": false,
+      "indice": "Une photo montre quelqu'un : il a le droit d'être d'accord ou non.",
+      "explication": "Faux : on demande d'abord l'accord de la personne (et de ses parents si elle est enfant). C'est le droit à l'image.",
+      "verification": "Code civil, art. 9 (droit au respect de la vie privée, sur lequel s'appuie le droit à l'image) : l'accord de la personne est nécessaire.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-N-015",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-HG-26",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Un habitant connecté au monde » : « immédiateté », « proximité » ; les usages « questionnent la citoyenneté »)",
+      "consigne": "Trie les gestes : bon usage d'Internet ou à éviter ?",
+      "bacs": [
+        "Bon usage",
+        "À éviter"
+      ],
+      "cartes": [
+        {
+          "texte": "Garder son mot de passe secret",
+          "bac": "Bon usage"
+        },
+        {
+          "texte": "Demander l'accord avant de publier une photo",
+          "bac": "Bon usage"
+        },
+        {
+          "texte": "Répondre poliment",
+          "bac": "Bon usage"
+        },
+        {
+          "texte": "Insulter quelqu'un dans un message",
+          "bac": "À éviter"
+        },
+        {
+          "texte": "Donner son adresse à un inconnu",
+          "bac": "À éviter"
+        },
+        {
+          "texte": "Répandre une rumeur",
+          "bac": "À éviter"
+        }
+      ],
+      "indice": "Demande-toi si le geste respecte les autres et te protège.",
+      "explication": "Garder secret son mot de passe, demander l'accord et rester poli : bons usages. Insulter, donner son adresse à un inconnu, répandre des rumeurs : à éviter.",
+      "verification": "Programme CM2-HG-26 (citoyenneté) ; règles de sécurité et de respect en ligne enseignées en EMC.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-26",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Un habitant connecté au monde » : « immédiateté », « proximité » ; les usages « questionnent la citoyenneté »)",
+      "consigne": "Tu vois une information surprenante en ligne. Que fais-tu avant d'y croire ?",
+      "choix": [
+        "Je vérifie d'où elle vient",
+        "Je la crois tout de suite",
+        "Je la partage vite",
+        "Je la crois si elle a beaucoup de « j'aime »"
+      ],
+      "reponse": "Je vérifie d'où elle vient",
+      "indice": "Se demander qui a écrit et pourquoi.",
+      "explication": "On ne croit pas tout ce qu'on lit : on regarde la source (qui parle ? un site sérieux ?) avant de croire ou de partager.",
+      "verification": "Programme CM2-HG-05 (« savoir que le document exprime un point de vue ») et CM2-HG-26 (citoyenneté).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-27",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Des habitants inégalement connectés dans le monde » : « inégalités d'accès à l'Internet en France et dans le monde »)",
+      "consigne": "Comment appelle-t-on les inégalités d'accès à Internet ?",
+      "choix": [
+        "La fracture numérique",
+        "La frise numérique",
+        "Le réseau social",
+        "Le fuseau horaire"
+      ],
+      "reponse": "La fracture numérique",
+      "indice": "Une fracture sépare en deux parties.",
+      "explication": "La fracture numérique sépare ceux qui ont accès à Internet de ceux qui n'y ont pas accès ou mal.",
+      "verification": "Terme courant pour les inégalités d'accès au numérique (programme CM2-HG-27).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-N-018",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-27",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Des habitants inégalement connectés dans le monde » : « inégalités d'accès à l'Internet en France et dans le monde ») ; données : UIT (Union internationale des télécommunications), « Facts and Figures 2025 », itu.int, lu le 2026-12-16 (74 % de la population mondiale en ligne, environ 6 milliards en ligne et 2,2 milliards hors ligne, 36 % en Afrique)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans le monde, tous les habitants ont accès à Internet.",
+      "reponse": false,
+      "indice": "Pense aux endroits sans électricité ni réseau.",
+      "explication": "Faux : une partie de la population mondiale, d'environ un habitant sur quatre, n'utilise pas Internet.",
+      "verification": "UIT 2025 : environ 74 % de la population mondiale utilise Internet, soit environ 26 % qui ne l'utilise pas.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-N-019",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-27",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Des habitants inégalement connectés dans le monde » : « inégalités d'accès à l'Internet en France et dans le monde »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En France, la connexion est aussi bonne partout, même dans les villages isolés.",
+      "reponse": false,
+      "indice": "Le programme parle d'inégalités d'accès « en France et dans le monde ».",
+      "explication": "Faux : en France aussi, certains endroits (villages isolés, montagne) ont une connexion plus lente ou plus rare.",
+      "verification": "Programme CM2-HG-27 : « inégalités d'accès à l'Internet en France et dans le monde ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-N-020",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-HG-27",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Des habitants inégalement connectés dans le monde » : « inégalités d'accès à l'Internet en France et dans le monde »)",
+      "consigne": "Trie : ce qui aide à se connecter ou ce qui l'empêche.",
+      "bacs": [
+        "Aide à se connecter",
+        "Empêche de se connecter"
+      ],
+      "cartes": [
+        {
+          "texte": "Une antenne-relais proche",
+          "bac": "Aide à se connecter"
+        },
+        {
+          "texte": "Un abonnement abordable",
+          "bac": "Aide à se connecter"
+        },
+        {
+          "texte": "Un téléphone ou un ordinateur",
+          "bac": "Aide à se connecter"
+        },
+        {
+          "texte": "Pas d'électricité au village",
+          "bac": "Empêche de se connecter"
+        },
+        {
+          "texte": "Aucun réseau dans la vallée",
+          "bac": "Empêche de se connecter"
+        },
+        {
+          "texte": "Un abonnement trop cher",
+          "bac": "Empêche de se connecter"
+        }
+      ],
+      "indice": "Il faut un réseau, du courant et un appareil.",
+      "explication": "Pour se connecter, il faut un réseau, de l'électricité, un appareil et un abonnement abordable. Quand l'un manque, on est mal connecté.",
+      "verification": "Programme CM2-HG-27 ; causes usuelles des inégalités d'accès (réseau, électricité, appareil, coût).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-HG-27",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Des habitants inégalement connectés dans le monde » : « inégalités d'accès à l'Internet en France et dans le monde ») ; données : UIT (Union internationale des télécommunications), « Facts and Figures 2025 », itu.int, lu le 2026-12-16 (74 % de la population mondiale en ligne, environ 6 milliards en ligne et 2,2 milliards hors ligne, 36 % en Afrique)",
+      "consigne": "Écris le nombre.",
+      "enonce": "Dans le monde, 74 personnes sur 100 utilisent Internet. Combien de personnes sur 100 ne l'utilisent pas ?",
+      "reponse": "26",
+      "reponsesAcceptees": [
+        "26"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le total fait 100.",
+      "explication": "100 − 74 = 26 : environ 26 personnes sur 100 n'utilisent pas Internet, soit à peu près une sur quatre.",
+      "verification": "100 − 74 = 26 (UIT 2025 : 74 % de la population mondiale).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-HG-27",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Des habitants inégalement connectés dans le monde » : « inégalités d'accès à l'Internet en France et dans le monde ») ; données : UIT (Union internationale des télécommunications), « Facts and Figures 2025 », itu.int, lu le 2026-12-16 (74 % de la population mondiale en ligne, environ 6 milliards en ligne et 2,2 milliards hors ligne, 36 % en Afrique)",
+      "consigne": "Écris le nombre.",
+      "enonce": "En Afrique, 36 personnes sur 100 utilisent Internet. Combien sur 100 ne l'utilisent pas ?",
+      "reponse": "64",
+      "reponsesAcceptees": [
+        "64"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le total fait 100.",
+      "explication": "100 − 36 = 64 : en Afrique, près de deux personnes sur trois ne sont pas connectées.",
+      "verification": "100 − 36 = 64 (UIT 2025 : 36 % en Afrique).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-HG-27",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Des habitants inégalement connectés dans le monde » : « inégalités d'accès à l'Internet en France et dans le monde ») ; données : UIT (Union internationale des télécommunications), « Facts and Figures 2025 », itu.int, lu le 2026-12-16 (74 % de la population mondiale en ligne, environ 6 milliards en ligne et 2,2 milliards hors ligne, 36 % en Afrique)",
+      "consigne": "Écris le nombre.",
+      "enonce": "Dans le monde, environ 6 milliards de personnes utilisent Internet et 2,2 milliards ne l'utilisent pas. Combien d'habitants cela fait-il en tout, en milliards ?",
+      "reponse": "8,2",
+      "reponsesAcceptees": [
+        "8,2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne les deux nombres.",
+      "explication": "6 + 2,2 = 8,2 : on arrive à environ 8,2 milliards d'habitants.",
+      "verification": "6 + 2,2 = 8,2 (UIT 2025 : environ 6 milliards en ligne et 2,2 milliards hors ligne).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-HG-27",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Des habitants inégalement connectés dans le monde » : « inégalités d'accès à l'Internet en France et dans le monde ») ; données : UIT (Union internationale des télécommunications), « Facts and Figures 2025 », itu.int, lu le 2026-12-16 (74 % de la population mondiale en ligne, environ 6 milliards en ligne et 2,2 milliards hors ligne, 36 % en Afrique)",
+      "consigne": "Écris le nombre.",
+      "enonce": "La moyenne mondiale est de 74 personnes connectées sur 100. En Afrique, c'est 36 sur 100. De combien de points l'Afrique est-elle en dessous de la moyenne mondiale ?",
+      "reponse": "38",
+      "reponsesAcceptees": [
+        "38"
+      ],
+      "clavier": "chiffres",
+      "indice": "Fais une soustraction.",
+      "explication": "74 − 36 = 38 : l'Afrique est 38 points en dessous de la moyenne mondiale.",
+      "verification": "74 − 36 = 38 (UIT 2025).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-27",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Des habitants inégalement connectés dans le monde » : « inégalités d'accès à l'Internet en France et dans le monde ») ; données : UIT (Union internationale des télécommunications), « Facts and Figures 2025 », itu.int, lu le 2026-12-16 (74 % de la population mondiale en ligne, environ 6 milliards en ligne et 2,2 milliards hors ligne, 36 % en Afrique)",
+      "consigne": "Lis le document : « Utilisateurs d'Internet en 2025 : Monde 74 %, Afrique 36 % ». Que montre-t-il ?",
+      "enonce": "Document : tableau de l'UIT, « Part de la population qui utilise Internet, 2025 » : Monde 74 %, Afrique 36 %.",
+      "choix": [
+        "L'Afrique est moins connectée que la moyenne du monde",
+        "L'Afrique est plus connectée que la moyenne du monde",
+        "Tout le monde est connecté en Afrique",
+        "Internet n'existe pas en Afrique"
+      ],
+      "reponse": "L'Afrique est moins connectée que la moyenne du monde",
+      "indice": "Compare 36 et 74.",
+      "explication": "36 est plus petit que 74 : l'Afrique est en dessous de la moyenne mondiale.",
+      "verification": "36 < 74 (UIT 2025 : 74 % dans le monde, 36 % en Afrique).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-27",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Des habitants inégalement connectés dans le monde » : « inégalités d'accès à l'Internet en France et dans le monde ») ; énoncé au-delà : proposition du PO",
+      "consigne": "Un tableau donne la part de la population connectée. Quelle information faut-il d'abord relever pour comprendre le document ?",
+      "choix": [
+        "Qui l'a écrit, de quelle année il date et ce qu'il mesure",
+        "La couleur de la page",
+        "Le nombre de lignes",
+        "La taille de la police"
+      ],
+      "reponse": "Qui l'a écrit, de quelle année il date et ce qu'il mesure",
+      "indice": "Un document se présente avant de se lire.",
+      "explication": "Avant de lire les chiffres, on identifie le document : auteur, date et ce que mesure le tableau.",
+      "verification": "Programme CM2-HG-05 (identifier le document puis extraire les informations) ; au-delà : proposition du PO.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-25",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« les infrastructures matérielles nécessaires au fonctionnement et au développement de l'Internet »)",
+      "consigne": "Pourquoi utilise-t-on surtout des câbles plutôt que des satellites entre les continents ?",
+      "choix": [
+        "Les câbles transportent beaucoup plus de données",
+        "Les satellites n'existent pas",
+        "Les câbles ne coûtent rien",
+        "Les câbles se posent en un jour"
+      ],
+      "reponse": "Les câbles transportent beaucoup plus de données",
+      "indice": "Pense à la quantité de vidéos et de messages envoyés chaque seconde.",
+      "explication": "Les câbles de fibre optique acheminent d'énormes quantités de données, bien plus que les satellites : ils portent la très grande majorité du trafic entre continents.",
+      "verification": "Câbles sous-marins : très grande majorité du trafic international ; capacité de la fibre très supérieure à celle des satellites.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-B-009",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-25",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« les infrastructures matérielles nécessaires au fonctionnement et au développement de l'Internet ») ; causes de pannes : Comité international de protection des câbles (ICPC), la pêche et les ancres causent environ 70 à 80 % des pannes",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un câble sous-marin peut être abîmé par l'ancre d'un bateau ou par un filet de pêche.",
+      "reponse": true,
+      "indice": "Les bateaux travaillent à la surface, mais certains câbles sont posés près des côtes.",
+      "explication": "Vrai : les ancres et les filets de pêche font partie des causes les plus fréquentes de pannes de câbles sous-marins, surtout près des côtes.",
+      "verification": "ICPC : les activités humaines accidentelles, surtout la pêche et les ancres, causent la majorité (environ 70 à 80 %) des 150 à 200 pannes de câbles sous-marins par an, surtout près des côtes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-B-010",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-HG-25",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« les infrastructures matérielles nécessaires au fonctionnement et au développement de l'Internet ») ; énoncé au-delà : proposition du PO",
+      "consigne": "Range le chemin d'un message de la France vers un site situé dans un autre continent.",
+      "ordre": [
+        "Ton ordinateur",
+        "La box",
+        "Le réseau de ton opérateur",
+        "Un câble sous-marin",
+        "Le serveur du site à l'étranger"
+      ],
+      "indice": "Il part de chez toi et traverse l'océan avant d'arriver.",
+      "explication": "Le message part de l'ordinateur, passe par la box, le réseau de l'opérateur, traverse l'océan par un câble sous-marin et arrive au serveur du site (schéma simplifié).",
+      "verification": "Chemin simplifié d'une requête Internet intercontinentale.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-B-011",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-HG-25",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« les infrastructures matérielles nécessaires au fonctionnement et au développement de l'Internet ») ; énoncé au-delà : proposition du PO",
+      "consigne": "Relie chaque mot à sa définition.",
+      "paires": [
+        [
+          "Fibre optique",
+          "Fil de verre qui transporte les données sous forme de lumière"
+        ],
+        [
+          "Centre de données",
+          "Bâtiment qui abrite de nombreux serveurs"
+        ],
+        [
+          "Antenne-relais",
+          "Relie les téléphones mobiles au réseau"
+        ],
+        [
+          "Opérateur",
+          "Entreprise qui fournit l'accès à Internet"
+        ]
+      ],
+      "indice": "Un mot commence par « data » en anglais.",
+      "explication": "La fibre transporte la lumière, le centre de données abrite les serveurs, l'antenne-relais relie les mobiles, l'opérateur fournit l'accès.",
+      "verification": "Définitions usuelles de l'infrastructure d'Internet (programme CM2-HG-25).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-B-012",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-HG-25",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« les infrastructures matérielles nécessaires au fonctionnement et au développement de l'Internet ») ; énoncé au-delà : proposition du PO",
+      "consigne": "Complète avec le bon mot.",
+      "texte": "Un centre de données a besoin de beaucoup d'___ et doit être ___ car les serveurs chauffent.",
+      "etiquettes": [
+        "électricité",
+        "refroidi",
+        "chauffé",
+        "vide"
+      ],
+      "reponses": [
+        "électricité",
+        "refroidi"
+      ],
+      "indice": "Les serveurs chauffent : que faut-il faire ?",
+      "explication": "Les serveurs fonctionnent à l'électricité et chauffent : on les refroidit.",
+      "verification": "Fonctionnement d'un centre de données : alimentation électrique et refroidissement (définition usuelle).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-26",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Un habitant connecté au monde » : « immédiateté », « proximité » ; les usages « questionnent la citoyenneté ») ; énoncé au-delà : proposition du PO",
+      "consigne": "Une famille vit à Lyon, une autre à Tokyo. Quel usage permet de se voir et de se parler en direct ?",
+      "choix": [
+        "La visioconférence",
+        "La carte postale",
+        "Le journal papier",
+        "Le télégramme"
+      ],
+      "reponse": "La visioconférence",
+      "indice": "Il faut un écran, une caméra et Internet.",
+      "explication": "La visioconférence transmet l'image et la voix en direct par Internet : c'est un exemple de proximité malgré la distance.",
+      "verification": "Programme CM2-HG-26 (« immédiateté », « proximité »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-26",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Un habitant connecté au monde » : « immédiateté », « proximité » ; les usages « questionnent la citoyenneté ») ; énoncé au-delà : proposition du PO",
+      "consigne": "Tu reçois ce message : « Tu as gagné un téléphone ! Donne ton adresse et ta date de naissance. » Que fais-tu ?",
+      "choix": [
+        "Je ne réponds pas et j'en parle à un adulte",
+        "Je donne mes informations",
+        "Je transmets le message à tous mes amis",
+        "Je donne seulement mon adresse"
+      ],
+      "reponse": "Je ne réponds pas et j'en parle à un adulte",
+      "indice": "Un cadeau qui demande des informations personnelles est suspect.",
+      "explication": "On ne donne jamais ses informations personnelles à un inconnu : ce message est probablement une arnaque.",
+      "verification": "Programme CM2-HG-26 (citoyenneté) ; règles de prudence en ligne (cybermalveillance.gouv.fr).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-B-015",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-HG-26",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Un habitant connecté au monde » : « immédiateté », « proximité » ; les usages « questionnent la citoyenneté ») ; énoncé au-delà : proposition du PO",
+      "consigne": "Trie : information à protéger ou information publique ?",
+      "bacs": [
+        "À protéger",
+        "Publique"
+      ],
+      "cartes": [
+        {
+          "texte": "Mon mot de passe",
+          "bac": "À protéger"
+        },
+        {
+          "texte": "Mon adresse",
+          "bac": "À protéger"
+        },
+        {
+          "texte": "Ma date de naissance",
+          "bac": "À protéger"
+        },
+        {
+          "texte": "La capitale de la France",
+          "bac": "Publique"
+        },
+        {
+          "texte": "La météo de demain",
+          "bac": "Publique"
+        },
+        {
+          "texte": "Les horaires d'un musée",
+          "bac": "Publique"
+        }
+      ],
+      "indice": "Demande-toi si un inconnu pourrait s'en servir contre toi.",
+      "explication": "Mot de passe, adresse et date de naissance sont des données personnelles à protéger. Capitale, météo et horaires d'un musée sont publics.",
+      "verification": "RGPD, art. 4 : donnée à caractère personnel = information se rapportant à une personne identifiable (adresse, date de naissance) ; mot de passe : à garder secret (cybermalveillance.gouv.fr) ; programme CM2-HG-26.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-B-016",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-26",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Un habitant connecté au monde » : « immédiateté », « proximité » ; les usages « questionnent la citoyenneté ») ; énoncé au-delà : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Se moquer de quelqu'un en ligne n'est pas grave puisque ce n'est pas « pour de vrai ».",
+      "reponse": false,
+      "indice": "La personne lit le message pour de vrai.",
+      "explication": "Faux : une moquerie en ligne fait de la peine pour de vrai et le harcèlement en ligne peut être puni par la loi.",
+      "verification": "Code pénal, art. 222-33-2-2 (harcèlement moral, circonstance aggravante en ligne) ; programme CM2-HG-26.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-26",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Un habitant connecté au monde » : « immédiateté », « proximité » ; les usages « questionnent la citoyenneté ») ; énoncé au-delà : proposition du PO",
+      "consigne": "Une image vue en ligne est-elle toujours vraie ?",
+      "choix": [
+        "Non : on peut la modifier ou elle peut être mal expliquée",
+        "Oui, toujours",
+        "Oui, si elle est belle",
+        "Oui, si elle est partagée par un ami"
+      ],
+      "reponse": "Non : on peut la modifier ou elle peut être mal expliquée",
+      "indice": "Pense aux logiciels qui retouchent les images.",
+      "explication": "Une image peut être retouchée, créée par ordinateur ou sortie de son contexte : il faut vérifier la source.",
+      "verification": "Programme CM2-HG-05 (le document exprime un point de vue) et CM2-HG-26 (citoyenneté).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-27",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Des habitants inégalement connectés dans le monde » : « inégalités d'accès à l'Internet en France et dans le monde »)",
+      "consigne": "Lequel est une cause d'inégalité d'accès à Internet ?",
+      "choix": [
+        "Le manque d'électricité ou de réseau",
+        "La couleur du téléphone",
+        "La saison de l'année",
+        "Le prénom de l'utilisateur"
+      ],
+      "reponse": "Le manque d'électricité ou de réseau",
+      "indice": "Une cause importante concerne l'équipement du territoire.",
+      "explication": "Sans électricité ni réseau, on ne peut pas se connecter ; l'équipement inégal du territoire est une cause d'inégalité.",
+      "verification": "Programme CM2-HG-27 ; l'électricité, le réseau et le coût de l'équipement sont des causes usuelles de la fracture numérique.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P10-B-020",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-HG-27",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 2 « Communiquer d'un bout à l'autre du monde grâce à l'Internet », p. 75 (« Des habitants inégalement connectés dans le monde » : « inégalités d'accès à l'Internet en France et dans le monde ») ; énoncé au-delà : proposition du PO",
+      "consigne": "Relie chaque mot à sa définition.",
+      "paires": [
+        [
+          "Fracture numérique",
+          "Inégalités d'accès à Internet"
+        ],
+        [
+          "Zone blanche",
+          "Endroit sans réseau mobile"
+        ],
+        [
+          "Débit",
+          "Quantité de données transmises par seconde"
+        ],
+        [
+          "Couverture",
+          "Territoire où un réseau est disponible"
+        ]
+      ],
+      "indice": "Une zone blanche n'a pas de réseau.",
+      "explication": "La fracture numérique : inégalités d'accès. Zone blanche : sans réseau. Débit : quantité de données par seconde. Couverture : territoire où le réseau arrive.",
+      "verification": "Lexique usuel du numérique (programme CM2-HG-06, CM2-HG-27).",
+      "statut": "relu"
+    }
+  ]
+}

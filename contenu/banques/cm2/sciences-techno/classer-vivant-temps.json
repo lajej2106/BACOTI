@@ -1,0 +1,1099 @@
+{
+  "plateau": {
+    "id": "cm2-sciences-techno-classer-vivant-temps",
+    "titre": "Classer le vivant et remonter le temps",
+    "niveau": "cm2",
+    "matiere": "sciences-techno",
+    "attendus": [
+      "CM2-ST-24",
+      "CM2-ST-25",
+      "CM2-ST-26",
+      "CM2-ST-27",
+      "CM2-ST-28",
+      "CM2-ST-29"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-ST-P06-N-001",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-ST-24",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant »",
+      "consigne": "Relie chaque organe à l'appareil dont il fait partie.",
+      "indice": "Pense à la fonction : le cœur fait circuler le sang, l'estomac reçoit les aliments, les poumons font respirer.",
+      "explication": "Le cœur est un organe de l'appareil circulatoire, l'estomac de l'appareil digestif et les poumons de l'appareil respiratoire.",
+      "verification": "Cœur : circulation du sang ; estomac : digestion ; poumons : respiration. Un appareil est un ensemble d'organes.",
+      "paires": [
+        [
+          "le cœur",
+          "l'appareil circulatoire"
+        ],
+        [
+          "l'estomac",
+          "l'appareil digestif"
+        ],
+        [
+          "les poumons",
+          "l'appareil respiratoire"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-24",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le cœur est…",
+      "indice": "Il fait partie de l'appareil circulatoire : c'est une pièce de cet ensemble.",
+      "explication": "Le cœur est un organe. Il fait partie de l'appareil circulatoire, lui-même dans l'organisme.",
+      "verification": "Organe < appareil < organisme : le cœur est un organe de l'appareil circulatoire.",
+      "chronoSecondes": 15,
+      "choix": [
+        "un organe",
+        "un appareil",
+        "un organisme"
+      ],
+      "reponse": "un organe",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-N-003",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-ST-24",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant »",
+      "consigne": "Range du plus grand ensemble au plus petit.",
+      "indice": "L'organisme contient les appareils, qui contiennent les organes.",
+      "explication": "Un organisme (le chat entier) est formé d'appareils, et chaque appareil est formé d'organes.",
+      "verification": "Niveaux d'organisation : organisme, puis appareil, puis organe.",
+      "ordre": [
+        "un organisme (un chat entier)",
+        "un appareil (l'appareil digestif du chat)",
+        "un organe (l'estomac du chat)"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-N-004",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-24",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant »",
+      "consigne": "Range chaque élément : organe, appareil ou organisme ?",
+      "indice": "Un être vivant entier est un organisme. Un appareil groupe plusieurs organes.",
+      "explication": "Le poumon et la feuille sont des organes. Les appareils respiratoire et circulatoire sont des ensembles d'organes. Le lapin et le pissenlit entiers sont des organismes.",
+      "verification": "Plante à fleurs et animal : feuille = organe de la plante ; poumon = organe de l'animal ; être vivant entier = organisme.",
+      "bacs": [
+        "Organe",
+        "Appareil",
+        "Organisme"
+      ],
+      "cartes": [
+        {
+          "texte": "un poumon",
+          "bac": "Organe"
+        },
+        {
+          "texte": "une feuille de pissenlit",
+          "bac": "Organe"
+        },
+        {
+          "texte": "l'appareil respiratoire",
+          "bac": "Appareil"
+        },
+        {
+          "texte": "l'appareil circulatoire",
+          "bac": "Appareil"
+        },
+        {
+          "texte": "un lapin",
+          "bac": "Organisme"
+        },
+        {
+          "texte": "un pissenlit entier",
+          "bac": "Organisme"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-25",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le dauphin est…",
+      "indice": "Il respire avec des poumons et allaite ses petits.",
+      "explication": "Le dauphin vit dans l'eau comme un poisson, mais il respire avec des poumons et allaite ses petits : c'est un mammifère.",
+      "verification": "Poumons + allaitement des petits = mammifère (le dauphin n'est pas un poisson).",
+      "chronoSecondes": 15,
+      "choix": [
+        "un poisson",
+        "un mammifère",
+        "un oiseau"
+      ],
+      "reponse": "un mammifère",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-N-006",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-25",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant »",
+      "consigne": "Range chaque animal dans son groupe.",
+      "indice": "Mammifères : poils et mamelles. Oiseaux : plumes. Insectes : 6 pattes.",
+      "explication": "La chauve-souris a des poils et allaite ses petits : c'est un mammifère, même si elle vole. L'hirondelle et le pigeon ont des plumes. La fourmi et la coccinelle ont 6 pattes.",
+      "verification": "Chat et chauve-souris : poils, mamelles ; hirondelle et pigeon : plumes ; fourmi et coccinelle : 6 pattes (insectes).",
+      "bacs": [
+        "Mammifères",
+        "Oiseaux",
+        "Insectes"
+      ],
+      "cartes": [
+        {
+          "texte": "le chat",
+          "bac": "Mammifères"
+        },
+        {
+          "texte": "la chauve-souris",
+          "bac": "Mammifères"
+        },
+        {
+          "texte": "l'hirondelle",
+          "bac": "Oiseaux"
+        },
+        {
+          "texte": "le pigeon",
+          "bac": "Oiseaux"
+        },
+        {
+          "texte": "la fourmi",
+          "bac": "Insectes"
+        },
+        {
+          "texte": "la coccinelle",
+          "bac": "Insectes"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-25",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« Les animaux sans plumes » forment un bon groupe de classification.",
+      "indice": "Un groupe se définit par ce que ses membres ont en commun.",
+      "explication": "Faux : un groupe se construit avec des attributs que l'on possède (des plumes, des poils…), pas avec ce qu'on n'a pas. Un serpent, un chat et une fourmi n'ont pas de plumes, mais ils ne se ressemblent pas du tout.",
+      "verification": "Classification : groupes définis par des attributs présents partagés ; l'absence d'un attribut ne crée pas de lien de parenté.",
+      "chronoSecondes": 15,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-25",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Combien de pattes a un insecte ?",
+      "indice": "L'araignée n'est pas un insecte : elle en a plus.",
+      "explication": "Un insecte a 6 pattes. L'araignée en a 8 : ce n'est pas un insecte.",
+      "verification": "Insecte : 6 pattes ; araignée : 8 pattes.",
+      "chronoSecondes": 15,
+      "choix": [
+        "4",
+        "6",
+        "8"
+      ],
+      "reponse": "6",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-26",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Voici une clé. 1a : Il a des plumes → c'est un oiseau. 1b : Il n'a pas de plumes → va à la question 2. 2a : Il a 6 pattes → c'est un insecte. 2b : Il a 8 pattes → c'est une araignée. Un animal n'a pas de plumes et il a 8 pattes. C'est…",
+      "indice": "Suis les questions dans l'ordre, en commençant par 1.",
+      "explication": "Pas de plumes : on passe à la question 2 (1b). 8 pattes : réponse 2b, c'est une araignée.",
+      "verification": "Clé : 1b (pas de plumes) → 2b (8 pattes) → araignée.",
+      "choix": [
+        "un oiseau",
+        "un insecte",
+        "une araignée"
+      ],
+      "reponse": "une araignée",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-26",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Voici une clé. 1a : Il a des plumes → c'est un oiseau. 1b : Il n'a pas de plumes → va à la question 2. 2a : Il a des poils et allaite ses petits → c'est un mammifère. 2b : Il a des écailles → c'est un poisson ou un reptile. Un chat n'a pas de plumes, il a des poils. D'après la clé, c'est…",
+      "indice": "Pas de plumes : va à la question 2.",
+      "explication": "Le chat n'a pas de plumes (1b), puis il a des poils (2a) : c'est un mammifère.",
+      "verification": "Clé : 1b puis 2a → mammifère ; le chat est bien un mammifère.",
+      "choix": [
+        "un oiseau",
+        "un mammifère",
+        "un poisson ou un reptile"
+      ],
+      "reponse": "un mammifère",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-26",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À quoi sert une clé de détermination ?",
+      "indice": "On répond à des questions sur ce que l'on voit.",
+      "explication": "Une clé de détermination pose des questions sur des caractères observables (plumes, nombre de pattes…) : en suivant les réponses, on arrive au nom de l'espèce.",
+      "verification": "Définition : outil de détermination d'espèces par questions successives sur des caractères observables.",
+      "chronoSecondes": 15,
+      "choix": [
+        "à dessiner un animal",
+        "à trouver le nom d'un être vivant en observant ses caractères",
+        "à compter les animaux d'un jardin"
+      ],
+      "reponse": "à trouver le nom d'un être vivant en observant ses caractères",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-27",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu'est-ce qu'un fossile ?",
+      "indice": "Un fossile est un témoin du passé trouvé dans la roche.",
+      "explication": "Un fossile est le reste (coquille, os, dent…) ou l'empreinte d'un être vivant disparu, conservé dans une roche depuis très longtemps.",
+      "verification": "Définition : reste ou trace d'un être vivant ancien conservé dans une roche.",
+      "chronoSecondes": 15,
+      "choix": [
+        "un animal vivant très âgé",
+        "le reste ou l'empreinte d'un être vivant d'autrefois, conservé dans une roche",
+        "une pierre précieuse"
+      ],
+      "reponse": "le reste ou l'empreinte d'un être vivant d'autrefois, conservé dans une roche",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-27",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un coquillage marin fossile trouvé dans une montagne montre que cet endroit était recouvert par la mer il y a très longtemps.",
+      "indice": "Les coquillages marins vivaient dans la mer.",
+      "explication": "Vrai : le coquillage a vécu dans la mer. Ensuite sa coquille s'est retrouvée dans la roche, qui a été soulevée en montagne beaucoup plus tard.",
+      "verification": "Fossiles marins en montagne (par exemple dans les Alpes) = ancienne présence de la mer.",
+      "chronoSecondes": 15,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-27",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que montrent les fossiles sur la biodiversité au cours de l'histoire de la Terre ?",
+      "indice": "Compare les fossiles avec les êtres vivants d'aujourd'hui.",
+      "explication": "Beaucoup de fossiles sont des espèces qui n'existent plus (trilobites, dinosaures non aviens…) : la biodiversité a changé au cours du temps.",
+      "verification": "Programme : caractériser le changement de la biodiversité par l'exploitation de fossiles.",
+      "chronoSecondes": 15,
+      "choix": [
+        "des espèces d'autrefois n'existent plus aujourd'hui",
+        "toutes les espèces d'autrefois vivent encore",
+        "la biodiversité n'a jamais changé"
+      ],
+      "reponse": "des espèces d'autrefois n'existent plus aujourd'hui",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-28",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Les dinosaures non aviens ont disparu il y a environ…",
+      "indice": "C'est un temps géologique, très très long.",
+      "explication": "Les dinosaures non aviens ont disparu il y a environ 66 millions d'années, bien avant les premiers humains.",
+      "verification": "Extinction de la fin du Crétacé : environ 66 millions d'années.",
+      "chronoSecondes": 15,
+      "choix": [
+        "66 ans",
+        "66 000 ans",
+        "66 millions d'années"
+      ],
+      "reponse": "66 millions d'années",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-N-016",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-28",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant »",
+      "consigne": "Range chaque événement : temps géologique (temps très long) ou histoire de l'être humain ?",
+      "indice": "Les temps géologiques se comptent en millions d'années ; l'histoire humaine, en siècles ou en milliers d'années.",
+      "explication": "Dinosaures, vie dans les océans et formation des Alpes : des millions d'années. Écriture, pyramides et Révolution française : l'histoire de l'être humain.",
+      "verification": "Écriture : environ 3 000 ans avant notre ère ; pyramides : environ 2 500 ans avant notre ère ; Révolution : 1789 ; dinosaures : environ 66 millions d'années.",
+      "bacs": [
+        "Temps géologique",
+        "Histoire de l'être humain"
+      ],
+      "cartes": [
+        {
+          "texte": "la disparition des dinosaures non aviens",
+          "bac": "Temps géologique"
+        },
+        {
+          "texte": "l'apparition de la vie dans les océans",
+          "bac": "Temps géologique"
+        },
+        {
+          "texte": "la formation de la chaîne des Alpes",
+          "bac": "Temps géologique"
+        },
+        {
+          "texte": "l'invention de l'écriture",
+          "bac": "Histoire de l'être humain"
+        },
+        {
+          "texte": "la construction des pyramides",
+          "bac": "Histoire de l'être humain"
+        },
+        {
+          "texte": "la Révolution française",
+          "bac": "Histoire de l'être humain"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-28",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les dinosaures non aviens et les premiers humains ont vécu en même temps.",
+      "indice": "Compare 66 millions d'années avec quelques centaines de milliers d'années.",
+      "explication": "Faux : les dinosaures non aviens ont disparu il y a environ 66 millions d'années, bien avant les premiers humains.",
+      "verification": "Dinosaures non aviens : disparus il y a 66 millions d'années ; Homo sapiens : environ 300 000 ans.",
+      "chronoSecondes": 15,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-N-018",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-ST-29",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant »",
+      "consigne": "Range ces êtres vivants du premier apparu au dernier apparu.",
+      "indice": "Les trilobites sont les plus anciens ; les humains actuels sont les plus récents.",
+      "explication": "Les trilobites sont apparus il y a plus de 500 millions d'années, les dinosaures il y a environ 230 millions d'années, et les premiers humains actuels il y a environ 300 000 ans.",
+      "verification": "Trilobites : environ 520 millions d'années ; dinosaures : environ 230 millions d'années ; Homo sapiens : environ 300 000 ans.",
+      "ordre": [
+        "les trilobites",
+        "les dinosaures",
+        "les premiers humains actuels (Homo sapiens)"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-29",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel animal a vécu à la même époque que les premiers humains ?",
+      "indice": "Un seul de ces animaux a vécu en même temps que des humains.",
+      "explication": "Les mammouths laineux ont vécu en même temps que les premiers humains. Les trilobites et le diplodocus ont disparu bien plus tôt.",
+      "verification": "Trilobites : disparus il y a environ 252 millions d'années ; diplodocus : environ 150 millions d'années ; mammouth laineux : présent il y a 300 000 ans, derniers survivants sur l'île Wrangel il y a environ 4 000 ans.",
+      "chronoSecondes": 15,
+      "choix": [
+        "le trilobite",
+        "le diplodocus",
+        "le mammouth"
+      ],
+      "reponse": "le mammouth",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-N-020",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-29",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les trilobites vivaient bien avant les dinosaures.",
+      "indice": "Les trilobites sont de très anciens animaux marins.",
+      "explication": "Vrai : les trilobites sont apparus il y a plus de 500 millions d'années, les dinosaures environ 230 millions d'années.",
+      "verification": "Trilobites : début du Cambrien (environ 520 Ma) ; dinosaures : Trias supérieur (environ 230 Ma).",
+      "chronoSecondes": 15,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-B-001",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-ST-24",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant » ; au-delà du socle : proposition du PO",
+      "consigne": "Relie chaque organe à son appareil.",
+      "indice": "Pense à ce que fait chaque organe : filtrer le sang, digérer, transporter le sang, faire passer l'air.",
+      "explication": "Les reins appartiennent à l'appareil urinaire, l'intestin à l'appareil digestif, les vaisseaux sanguins à l'appareil circulatoire et la trachée à l'appareil respiratoire.",
+      "verification": "Reins : filtrent le sang et fabriquent l'urine ; intestin : digestion ; vaisseaux : circulation ; trachée : passage de l'air vers les poumons.",
+      "paires": [
+        [
+          "les reins",
+          "l'appareil urinaire"
+        ],
+        [
+          "l'intestin",
+          "l'appareil digestif"
+        ],
+        [
+          "les vaisseaux sanguins",
+          "l'appareil circulatoire"
+        ],
+        [
+          "la trachée",
+          "l'appareil respiratoire"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-24",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant » ; au-delà du socle : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Chez une plante à fleurs, quels éléments sont des organes ?",
+      "indice": "Un organe est une partie de l'organisme de la plante.",
+      "explication": "La racine, la tige, les feuilles et les fleurs sont les organes d'une plante à fleurs. La forêt, le champ et le jardin sont des milieux. Muscle, poumon et foie sont des organes d'animaux.",
+      "verification": "Plante à fleurs : organes racine, tige, feuille, fleur (programme : deux exemples, plante à fleurs et animal).",
+      "choix": [
+        "la racine, la tige, la feuille et la fleur",
+        "la forêt, le champ et le jardin",
+        "le muscle, le poumon et le foie"
+      ],
+      "reponse": "la racine, la tige, la feuille et la fleur",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-B-003",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-24",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant » ; au-delà du socle : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un appareil est un ensemble d'organes qui travaillent ensemble pour une même fonction.",
+      "indice": "Pense à l'appareil digestif : plusieurs organes pour digérer.",
+      "explication": "Vrai : par exemple l'appareil digestif réunit la bouche, l'estomac, l'intestin… qui travaillent ensemble pour digérer.",
+      "verification": "Définition de l'appareil : ensemble d'organes coopérant pour une fonction.",
+      "chronoSecondes": 15,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-25",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant » ; au-delà du socle : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Tableau : le chat a des poils, des mamelles et 4 pattes. La chauve-souris a des poils, des mamelles et des ailes. Le pigeon a des plumes, un bec et des ailes. Quel caractère rapproche le chat et la chauve-souris, et les éloigne du pigeon ?",
+      "indice": "Cherche ce que le chat et la chauve-souris ont tous les deux, et que le pigeon n'a pas.",
+      "explication": "Le chat et la chauve-souris ont des poils et des mamelles : ils sont dans le groupe des mammifères. Le pigeon n'a ni poils ni mamelles.",
+      "verification": "Attribut commun chat / chauve-souris absent chez le pigeon : poils et mamelles.",
+      "choix": [
+        "avoir un bec",
+        "avoir des poils et des mamelles",
+        "avoir des plumes"
+      ],
+      "reponse": "avoir des poils et des mamelles",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-B-005",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-ST-25",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant » ; au-delà du socle : proposition du PO",
+      "consigne": "Range ces groupes emboîtés du plus large au plus petit.",
+      "indice": "Chaque groupe est contenu dans le précédent : tous les chats sont des mammifères…",
+      "explication": "Tous les chats sont des mammifères, tous les mammifères sont des animaux, tous les animaux sont des êtres vivants.",
+      "verification": "Emboîtement : êtres vivants ⊃ animaux ⊃ mammifères ⊃ chats.",
+      "ordre": [
+        "les êtres vivants",
+        "les animaux",
+        "les mammifères",
+        "les chats"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-B-006",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-ST-25",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant » ; au-delà du socle : proposition du PO",
+      "consigne": "Range chaque animal d'après son nombre de pattes et ses caractères.",
+      "indice": "Compte les pattes : 6, 8 ou 2 avec des plumes.",
+      "explication": "L'abeille et la fourmi ont 6 pattes : ce sont des insectes. L'araignée et le scorpion ont 8 pattes. La mésange et le moineau ont des plumes : ce sont des oiseaux.",
+      "verification": "Insectes : 6 pattes ; araignées et scorpions : 8 pattes ; oiseaux : plumes.",
+      "bacs": [
+        "Insectes (6 pattes)",
+        "Araignées et scorpions (8 pattes)",
+        "Oiseaux"
+      ],
+      "cartes": [
+        {
+          "texte": "l'abeille",
+          "bac": "Insectes (6 pattes)"
+        },
+        {
+          "texte": "la fourmi",
+          "bac": "Insectes (6 pattes)"
+        },
+        {
+          "texte": "l'araignée",
+          "bac": "Araignées et scorpions (8 pattes)"
+        },
+        {
+          "texte": "le scorpion",
+          "bac": "Araignées et scorpions (8 pattes)"
+        },
+        {
+          "texte": "la mésange",
+          "bac": "Oiseaux"
+        },
+        {
+          "texte": "le moineau",
+          "bac": "Oiseaux"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-B-007",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-25",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant » ; au-delà du socle : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le scorpion est un insecte.",
+      "indice": "Compte ses pattes.",
+      "explication": "Faux : le scorpion a 8 pattes. Un insecte en a 6.",
+      "verification": "Scorpion : 8 pattes ; insecte : 6 pattes.",
+      "chronoSecondes": 15,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-25",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant » ; au-delà du socle : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi la chauve-souris n'est-elle pas classée avec les oiseaux, alors qu'elle vole ?",
+      "indice": "On classe selon ce que l'animal a, pas selon ce qu'il sait faire.",
+      "explication": "On classe d'après des attributs : la chauve-souris a des poils et allaite ses petits, comme les mammifères. Voler ne suffit pas pour la classer avec les oiseaux, qui ont des plumes.",
+      "verification": "Chauve-souris : mammifère (poils, mamelles), pas d'oiseau (pas de plumes).",
+      "choix": [
+        "parce qu'elle vole la nuit",
+        "parce qu'elle a des poils et allaite ses petits",
+        "parce qu'elle est plus petite"
+      ],
+      "reponse": "parce qu'elle a des poils et allaite ses petits",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-B-009",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-ST-25",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant » ; au-delà du socle : proposition du PO",
+      "consigne": "Complète avec les bons groupes.",
+      "indice": "Le premier trou parle des poils et des mamelles.",
+      "explication": "Les chats ont des poils et des mamelles : ce sont des mammifères. Les mammifères sont eux-mêmes des animaux.",
+      "verification": "Emboîtement : chats ⊂ mammifères ⊂ animaux.",
+      "texte": "Les chats forment un petit groupe : ils sont dans le groupe des ___ (animaux à poils et à mamelles), lui-même dans le groupe des ___.",
+      "etiquettes": [
+        "mammifères",
+        "animaux",
+        "oiseaux",
+        "insectes"
+      ],
+      "reponses": [
+        "mammifères",
+        "animaux"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-26",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant » ; au-delà du socle : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Voici une clé. 1a : Il a des plumes → c'est un oiseau. 1b : Il n'a pas de plumes → va à la question 2. 2a : Il a 8 pattes → c'est une araignée. 2b : Il a 6 pattes → va à la question 3. 3a : Il a 2 ailes → c'est une mouche. 3b : Il a 4 ailes → c'est une abeille. Un animal n'a pas de plumes, il a 6 pattes et 2 ailes. C'est…",
+      "indice": "Suis le chemin : 1b, puis 2b, puis 3.",
+      "explication": "Sans plumes (1b), 6 pattes (2b), 2 ailes (3a) : c'est une mouche.",
+      "verification": "Chemin de la clé : 1b → 2b → 3a → mouche.",
+      "choix": [
+        "une araignée",
+        "une abeille",
+        "une mouche"
+      ],
+      "reponse": "une mouche",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-B-011",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-ST-26",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant » ; au-delà du socle : proposition du PO",
+      "consigne": "Range les étapes d'utilisation d'une clé de détermination.",
+      "indice": "On observe d'abord, on nomme à la fin.",
+      "explication": "On observe l'être vivant, on lit la question, on choisit la réponse qui convient, on suit le renvoi, et on lit le nom quand la clé indique une espèce.",
+      "verification": "Démarche de détermination : observer, répondre aux questions dans l'ordre indiqué, arriver au nom.",
+      "ordre": [
+        "j'observe l'être vivant",
+        "je lis la première question",
+        "je choisis la réponse qui correspond à ce que je vois",
+        "je suis le renvoi vers la question suivante",
+        "je lis le nom de l'espèce"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-26",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant » ; au-delà du socle : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une clé de détermination peut poser la question « L'animal est-il joli ? ».",
+      "indice": "Deux personnes peuvent répondre différemment.",
+      "explication": "Faux : les questions d'une clé portent sur des caractères que tout le monde peut observer (plumes, nombre de pattes…), pas sur un avis.",
+      "verification": "Les critères d'une clé sont observables et sans ambiguïté, pas des opinions.",
+      "chronoSecondes": 15,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-27",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant » ; au-delà du socle : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle partie d'un animal a le plus de chances de devenir un fossile ?",
+      "indice": "Une partie molle disparaît vite après la mort.",
+      "explication": "Les parties dures se conservent mieux dans les roches que les parties molles : on trouve surtout des coquilles, des os et des dents fossiles.",
+      "verification": "Fossilisation : les parties dures (os, dents, coquilles) se conservent beaucoup mieux.",
+      "choix": [
+        "les poils",
+        "les parties dures (os, dents, coquille)",
+        "la peau"
+      ],
+      "reponse": "les parties dures (os, dents, coquille)",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-B-014",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-27",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant » ; au-delà du socle : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Tous les êtres vivants du passé sont devenus des fossiles.",
+      "indice": "Il faut des conditions très particulières pour se fossiliser.",
+      "explication": "Faux : la plupart des êtres vivants disparus ne laissent aucune trace. Un fossile est rare.",
+      "verification": "Fossilisation : phénomène rare, nécessite un enfouissement rapide.",
+      "chronoSecondes": 15,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-28",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant » ; au-delà du socle : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pour parler de la formation d'une chaîne de montagnes, on compte en…",
+      "indice": "C'est un temps géologique.",
+      "explication": "Les montagnes se forment très lentement, en millions d'années : c'est le temps long de la Terre.",
+      "verification": "Orogenèse alpine : de l'ordre de dizaines de millions d'années.",
+      "chronoSecondes": 15,
+      "choix": [
+        "jours",
+        "siècles",
+        "millions d'années"
+      ],
+      "reponse": "millions d'années",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-B-016",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-ST-28",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant » ; au-delà du socle : proposition du PO",
+      "consigne": "Range ces durées de la plus courte à la plus longue.",
+      "indice": "Un siècle = 100 ans.",
+      "explication": "Une année < un siècle (100 ans) < mille ans < un million d'années < 66 millions d'années.",
+      "verification": "1 an < 100 ans < 1 000 ans < 1 000 000 ans < 66 000 000 ans.",
+      "ordre": [
+        "une année",
+        "un siècle",
+        "mille ans",
+        "un million d'années",
+        "66 millions d'années"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-28",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant » ; au-delà du socle : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Les premiers humains modernes (Homo sapiens) sont apparus il y a environ…",
+      "indice": "Bien après les dinosaures, bien avant l'écriture.",
+      "explication": "Les premiers Homo sapiens sont apparus il y a environ 300 000 ans.",
+      "verification": "Fossiles de Jebel Irhoud (Maroc) : environ 300 000 ans (315 000 ± 34 000).",
+      "chronoSecondes": 15,
+      "choix": [
+        "3 000 ans",
+        "300 000 ans",
+        "300 millions d'années"
+      ],
+      "reponse": "300 000 ans",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-B-018",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-ST-29",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant » ; au-delà du socle : proposition du PO",
+      "consigne": "Range ces événements sur la frise du temps, du plus ancien au plus récent.",
+      "indice": "Les dinosaures apparaissent, puis disparaissent, avant les humains.",
+      "explication": "La vie apparaît dans les océans, puis les dinosaures apparaissent (environ 230 millions d'années), disparaissent (environ 66 millions d'années), et les premiers humains arrivent bien plus tard.",
+      "verification": "Vie : plus de 3 milliards d'années ; dinosaures : 230 puis 66 millions d'années ; humains : environ 300 000 ans.",
+      "ordre": [
+        "l'apparition de la vie dans les océans",
+        "l'apparition des dinosaures",
+        "la disparition des dinosaures non aviens",
+        "l'apparition des premiers humains"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-29",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant » ; au-delà du socle : proposition du PO",
+      "consigne": "Écris ta réponse avec des chiffres.",
+      "enonce": "Les dinosaures non aviens ont disparu il y a combien de millions d'années ? (environ)",
+      "indice": "Un nombre à deux chiffres.",
+      "explication": "Les dinosaures non aviens ont disparu il y a environ 66 millions d'années.",
+      "verification": "Extinction de la fin du Crétacé : environ 66 millions d'années.",
+      "reponse": "66",
+      "reponsesAcceptees": [
+        "66"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-B-020",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-29",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Le vivant, sa diversité et les fonctions qui le caractérisent — Panorama du monde vivant » ; au-delà du socle : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Si on représente toute l'histoire de la Terre sur une journée de 24 heures, les humains n'apparaissent que dans la toute dernière minute.",
+      "indice": "La Terre a 4,5 milliards d'années ; les humains, 300 000 ans.",
+      "explication": "Vrai : 300 000 ans sur 4,5 milliards d'années, c'est un tout petit morceau : environ 6 secondes sur les 24 heures.",
+      "verification": "300 000 / 4 540 000 000 × 86 400 s ≈ 5,7 s, donc moins d'une minute.",
+      "chronoSecondes": 15,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-24",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Le vivant… — Organisation des êtres vivants »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Tous les êtres vivants sont constitués…",
+      "indice": "La cellule est la plus petite unité du vivant.",
+      "explication": "La cellule est l'unité commune à tous les êtres vivants : certains n'en ont qu'une seule, d'autres en ont énormément.",
+      "verification": "Programme de 6e : la cellule, unité commune à tous les êtres vivants.",
+      "choix": [
+        "d'une ou de plusieurs cellules",
+        "toujours d'organes",
+        "uniquement de minéraux"
+      ],
+      "reponse": "d'une ou de plusieurs cellules",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-F-002",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-24",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Le vivant… — Organisation des êtres vivants »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une bactérie est formée d'une seule cellule.",
+      "indice": "Une bactérie est un être vivant microscopique.",
+      "explication": "Vrai : une bactérie est un être vivant formé d'une seule cellule.",
+      "verification": "Bactérie : être vivant unicellulaire.",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-F-003",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-24",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Le vivant… — Organisation des êtres vivants »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pour observer la plupart des cellules, il faut un microscope.",
+      "indice": "Les cellules sont minuscules.",
+      "explication": "Vrai : la plupart des cellules sont trop petites pour être vues à l'œil nu.",
+      "verification": "Taille courante d'une cellule : de l'ordre de quelques micromètres à quelques dizaines de micromètres.",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-24",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Le vivant… — Organisation des êtres vivants »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un chêne est formé de…",
+      "indice": "Les plantes sont des êtres vivants.",
+      "explication": "Un chêne est un être vivant : il est formé d'un très grand nombre de cellules.",
+      "verification": "Tous les êtres vivants, plantes comprises, sont constitués de cellules.",
+      "choix": [
+        "une seule cellule",
+        "un très grand nombre de cellules",
+        "aucune cellule, car c'est une plante"
+      ],
+      "reponse": "un très grand nombre de cellules",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-F-005",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CM2-ST-24",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Le vivant… — Organisation des êtres vivants »",
+      "notionSuperieure": "6e",
+      "consigne": "Range du plus petit au plus grand niveau d'organisation.",
+      "indice": "Les cellules forment les organes.",
+      "explication": "Les cellules forment les organes, les organes forment les appareils, et les appareils forment l'organisme.",
+      "verification": "Niveaux d'organisation : cellule, organe, appareil, organisme.",
+      "ordre": [
+        "une cellule",
+        "un organe",
+        "un appareil",
+        "un organisme"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-F-006",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-24",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Le vivant… — Organisation des êtres vivants »",
+      "notionSuperieure": "6e",
+      "consigne": "Cet être vivant est-il formé d'une seule cellule ou de plusieurs ?",
+      "indice": "Les êtres vivants microscopiques n'ont souvent qu'une cellule.",
+      "explication": "La bactérie et la levure sont formées d'une seule cellule. Le chat, la pâquerette et le ver de terre sont formés de très nombreuses cellules.",
+      "verification": "Bactérie et levure : unicellulaires ; animaux et plantes : pluricellulaires.",
+      "bacs": [
+        "Une seule cellule",
+        "Plusieurs cellules"
+      ],
+      "cartes": [
+        {
+          "texte": "une bactérie",
+          "bac": "Une seule cellule"
+        },
+        {
+          "texte": "une levure",
+          "bac": "Une seule cellule"
+        },
+        {
+          "texte": "un chat",
+          "bac": "Plusieurs cellules"
+        },
+        {
+          "texte": "une pâquerette",
+          "bac": "Plusieurs cellules"
+        },
+        {
+          "texte": "un ver de terre",
+          "bac": "Plusieurs cellules"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-25",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Le vivant… — Classification du vivant »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Voici un arbre de parenté en mots. Le chat et la chauve-souris sont dans un même petit groupe. Ce groupe et le lézard sont dans un groupe plus large. Ce groupe plus large et la truite sont dans un groupe encore plus large. Quel animal est le plus proche parent du chat ?",
+      "indice": "Cherche l'animal qui est dans le même petit groupe que le chat.",
+      "explication": "Le chat et la chauve-souris sont dans le plus petit groupe : ils partagent un ancêtre commun plus récent qu'avec le lézard ou la truite.",
+      "verification": "Lecture d'arbre : le plus petit groupe contenant le chat contient la chauve-souris.",
+      "choix": [
+        "le lézard",
+        "la chauve-souris",
+        "la truite"
+      ],
+      "reponse": "la chauve-souris",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-25",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Le vivant… — Classification du vivant »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Voici un arbre de parenté en mots. Le chat et la chauve-souris sont dans un même petit groupe. Ce groupe et le lézard sont dans un groupe plus large. Ce groupe plus large et la truite sont dans un groupe encore plus large. Quel animal est le moins proche du chat ?",
+      "indice": "Le moins proche est celui qui rejoint les autres en dernier.",
+      "explication": "La truite ne rejoint les autres que dans le groupe le plus large : c'est la moins proche du chat.",
+      "verification": "Lecture d'arbre : la truite est dans le groupe le plus large, donc la plus éloignée.",
+      "choix": [
+        "la chauve-souris",
+        "le lézard",
+        "la truite"
+      ],
+      "reponse": "la truite",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-25",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Le vivant… — Classification du vivant »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans un arbre de parenté, deux espèces qui partagent un ancêtre commun récent sont proches parentes.",
+      "indice": "Pense à des cousins qui ont les mêmes grands-parents.",
+      "explication": "Vrai : plus l'ancêtre commun est récent, plus les deux espèces sont proches parentes.",
+      "verification": "Principe de lecture d'un arbre de parenté : proximité = ancêtre commun récent.",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-F-010",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-ST-25",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Le vivant… — Classification du vivant »",
+      "notionSuperieure": "6e",
+      "consigne": "Complète la phrase.",
+      "indice": "On parle de famille.",
+      "explication": "Deux espèces qui ont un ancêtre commun récent sont proches parentes.",
+      "verification": "Lecture d'un arbre de parenté : ancêtre commun récent = parenté proche.",
+      "texte": "Sur un arbre de parenté, les espèces qui ont un ___ commun récent sont les plus ___.",
+      "etiquettes": [
+        "ancêtre",
+        "proches",
+        "éloignées",
+        "voisin"
+      ],
+      "reponses": [
+        "ancêtre",
+        "proches"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-F-011",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-25",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Le vivant… — Classification du vivant »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le dauphin est plus proche parent du chat que de la truite.",
+      "indice": "Le dauphin et le chat respirent avec des poumons et allaitent leurs petits.",
+      "explication": "Vrai : le dauphin est un mammifère comme le chat ; la truite est un poisson, d'un groupe plus éloigné.",
+      "verification": "Dauphin et chat : mammifères (ancêtre commun plus récent) ; truite : poisson.",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-ST-P06-F-012",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-25",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Le vivant… — Classification du vivant »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Sur un arbre de parenté, les espèces sont placées d'après leur taille.",
+      "indice": "Un arbre de parenté raconte une histoire de familles.",
+      "explication": "Faux : un arbre de parenté regroupe les espèces d'après leur ancêtre commun, pas d'après leur taille.",
+      "verification": "Critère : liens de parenté (ancêtre commun), pas la taille.",
+      "reponse": false,
+      "statut": "relu"
+    }
+  ]
+}

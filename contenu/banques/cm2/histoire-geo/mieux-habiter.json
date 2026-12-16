@@ -1,0 +1,1255 @@
+{
+  "plateau": {
+    "id": "cm2-histoire-geo-mieux-habiter",
+    "titre": "Mieux habiter",
+    "niveau": "cm2",
+    "matiere": "histoire-geo",
+    "attendus": [
+      "CM2-HG-28",
+      "CM2-HG-29",
+      "CM2-HG-30"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-HG-P11-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-28",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Favoriser la place de la \"nature\" en ville » : espaces verts, circulations douces, berges et corridors verts, biodiversité)",
+      "consigne": "Quel lieu est un espace vert en ville ?",
+      "choix": [
+        "Un parc",
+        "Un parking",
+        "Une autoroute",
+        "Un centre commercial"
+      ],
+      "reponse": "Un parc",
+      "indice": "Cherche l'endroit où poussent des arbres et de l'herbe.",
+      "explication": "Un espace vert est un lieu planté de végétaux : parc, jardin public, square. Un parking, une autoroute ou un centre commercial sont bétonnés ou goudronnés.",
+      "verification": "Définition : espace vert = espace planté de végétaux, ouvert aux habitants (parc, jardin, square). Les trois autres choix sont des espaces aménagés en béton ou en goudron.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-28",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Favoriser la place de la \"nature\" en ville » : espaces verts, circulations douces, berges et corridors verts, biodiversité)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un jardin public est un espace vert.",
+      "reponse": true,
+      "indice": "Pense aux arbres, aux pelouses et aux fleurs.",
+      "explication": "Un jardin public est planté de végétaux et ouvert à tous : c'est un espace vert.",
+      "verification": "Définition d'un espace vert : parcs, jardins publics, squares.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-28",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Favoriser la place de la \"nature\" en ville » : espaces verts, circulations douces, berges et corridors verts, biodiversité)",
+      "consigne": "Quel déplacement est une circulation douce ?",
+      "choix": [
+        "Le vélo",
+        "La voiture",
+        "Le camion",
+        "Le car"
+      ],
+      "reponse": "Le vélo",
+      "indice": "Une circulation douce n'utilise pas de moteur.",
+      "explication": "Les circulations douces sont les déplacements sans moteur, comme la marche ou le vélo : ils polluent très peu.",
+      "verification": "Circulations douces = déplacements non motorisés (marche, vélo, roller). Voiture, camion et car ont un moteur.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-N-004",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-HG-28",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Favoriser la place de la \"nature\" en ville » : espaces verts, circulations douces, berges et corridors verts, biodiversité)",
+      "consigne": "Range chaque déplacement dans le bon bac.",
+      "bacs": [
+        "Circulation douce",
+        "Circulation avec moteur"
+      ],
+      "cartes": [
+        {
+          "texte": "Marcher à pied",
+          "bac": "Circulation douce"
+        },
+        {
+          "texte": "Rouler à vélo",
+          "bac": "Circulation douce"
+        },
+        {
+          "texte": "Faire du roller",
+          "bac": "Circulation douce"
+        },
+        {
+          "texte": "Prendre la voiture",
+          "bac": "Circulation avec moteur"
+        },
+        {
+          "texte": "Conduire un camion",
+          "bac": "Circulation avec moteur"
+        },
+        {
+          "texte": "Prendre la moto",
+          "bac": "Circulation avec moteur"
+        }
+      ],
+      "indice": "Demande-toi si le déplacement utilise un moteur.",
+      "explication": "À pied, à vélo ou en roller, on se déplace avec la force de ses jambes : c'est une circulation douce. Voiture, camion et moto ont un moteur.",
+      "verification": "Circulations douces = déplacements sans moteur ; les trois autres véhicules sont motorisés.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-N-005",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-28",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Favoriser la place de la \"nature\" en ville » : espaces verts, circulations douces, berges et corridors verts, biodiversité)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une piste cyclable est faite pour les voitures.",
+      "reponse": false,
+      "indice": "Le mot « cyclable » contient « cycle », comme bicyclette.",
+      "explication": "Une piste cyclable est réservée aux vélos. Elle aide à se déplacer sans polluer.",
+      "verification": "Une piste cyclable est une voie réservée aux cycles (vélos).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-28",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Favoriser la place de la \"nature\" en ville » : espaces verts, circulations douces, berges et corridors verts, biodiversité)",
+      "consigne": "Que veut dire « biodiversité » ?",
+      "choix": [
+        "La variété des êtres vivants (animaux, plantes…)",
+        "La quantité de béton dans une ville",
+        "Le nombre d'habitants d'une ville",
+        "La variété des magasins"
+      ],
+      "reponse": "La variété des êtres vivants (animaux, plantes…)",
+      "indice": "« Bio » veut dire « la vie ».",
+      "explication": "La biodiversité, c'est la grande variété d'animaux, de plantes et d'autres êtres vivants qui vivent dans un même endroit.",
+      "verification": "Définition : biodiversité = diversité des êtres vivants d'un milieu.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-N-007",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-HG-28",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Favoriser la place de la \"nature\" en ville » : espaces verts, circulations douces, berges et corridors verts, biodiversité)",
+      "consigne": "Range chaque geste dans le bon bac.",
+      "bacs": [
+        "Aide la nature en ville",
+        "Gêne la nature en ville"
+      ],
+      "cartes": [
+        {
+          "texte": "Planter des arbres",
+          "bac": "Aide la nature en ville"
+        },
+        {
+          "texte": "Installer des nichoirs à oiseaux",
+          "bac": "Aide la nature en ville"
+        },
+        {
+          "texte": "Créer un jardin partagé",
+          "bac": "Aide la nature en ville"
+        },
+        {
+          "texte": "Bétonner tout un square",
+          "bac": "Gêne la nature en ville"
+        },
+        {
+          "texte": "Couper des arbres pour faire un parking",
+          "bac": "Gêne la nature en ville"
+        },
+        {
+          "texte": "Répandre des produits qui tuent les insectes",
+          "bac": "Gêne la nature en ville"
+        }
+      ],
+      "indice": "La nature a besoin de plantes, de sol vivant et d'abris pour les animaux.",
+      "explication": "Arbres, nichoirs et jardins accueillent plantes et animaux. Le béton, la coupe des arbres et les produits qui tuent les insectes les chassent.",
+      "verification": "Favoriser la nature en ville = plus de végétation et d'abris (BO 31/2020, p. 75) ; béton, abattage et insecticides réduisent la biodiversité.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-N-008",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-HG-28",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Favoriser la place de la \"nature\" en ville » : espaces verts, circulations douces, berges et corridors verts, biodiversité)",
+      "consigne": "Relie chaque mot à sa définition.",
+      "paires": [
+        [
+          "Espace vert",
+          "Parc ou jardin planté de végétaux"
+        ],
+        [
+          "Circulation douce",
+          "Déplacement à pied ou à vélo"
+        ],
+        [
+          "Biodiversité",
+          "Variété des êtres vivants"
+        ],
+        [
+          "Berge",
+          "Bord d'un cours d'eau"
+        ]
+      ],
+      "indice": "Lis bien chaque définition avant de relier.",
+      "explication": "Un espace vert est planté de végétaux, une circulation douce se fait sans moteur, la biodiversité est la variété du vivant et la berge est le bord d'un cours d'eau.",
+      "verification": "Définitions du vocabulaire du programme (BO 31/2020, p. 75).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-28",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Favoriser la place de la \"nature\" en ville » : espaces verts, circulations douces, berges et corridors verts, biodiversité)",
+      "consigne": "Que sont les berges d'un fleuve ?",
+      "choix": [
+        "Ses bords",
+        "Son fond",
+        "Ses ponts",
+        "Ses bateaux"
+      ],
+      "reponse": "Ses bords",
+      "indice": "Pense à la promenade au bord de l'eau.",
+      "explication": "Les berges sont les bords d'un fleuve ou d'une rivière. Dans beaucoup de villes, elles sont aménagées en promenades plantées.",
+      "verification": "Berge : bord d'un cours d'eau (dictionnaire).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-N-010",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-28",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Favoriser la place de la \"nature\" en ville » : espaces verts, circulations douces, berges et corridors verts, biodiversité)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les arbres d'une ville donnent de l'ombre aux habitants.",
+      "reponse": true,
+      "indice": "Pense à un jour de grand soleil sous un arbre.",
+      "explication": "Les arbres font de l'ombre et rendent la ville plus agréable en été.",
+      "verification": "Fait établi : l'ombre d'un arbre protège du soleil.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-N-011",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-HG-28",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Favoriser la place de la \"nature\" en ville » : espaces verts, circulations douces, berges et corridors verts, biodiversité)",
+      "consigne": "Complète la phrase avec les bons mots.",
+      "texte": "Les parcs et les jardins sont des espaces ___ . Marcher et pédaler sont des circulations ___ .",
+      "etiquettes": [
+        "verts",
+        "douces",
+        "bruyantes",
+        "grises"
+      ],
+      "reponses": [
+        "verts",
+        "douces"
+      ],
+      "indice": "Un espace vert est planté ; une circulation douce ne fait pas de bruit de moteur.",
+      "explication": "On dit « espaces verts » pour les parcs et jardins, et « circulations douces » pour la marche et le vélo.",
+      "verification": "Vocabulaire du programme : espaces verts, circulations douces (BO 31/2020, p. 75).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-29",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Recycler » : « le recyclage au-delà du tri des déchets »)",
+      "consigne": "Que veut dire « recycler » ?",
+      "choix": [
+        "Fabriquer de nouveaux objets avec la matière d'objets usagés",
+        "Jeter à la poubelle",
+        "Enterrer les déchets",
+        "Garder les objets dans un placard"
+      ],
+      "reponse": "Fabriquer de nouveaux objets avec la matière d'objets usagés",
+      "indice": "Le préfixe « re » veut dire « de nouveau ».",
+      "explication": "Recycler, c'est réutiliser la matière d'un objet usagé (verre, métal, papier, plastique) pour en fabriquer un nouveau.",
+      "verification": "Définition : recyclage = traitement qui permet de réutiliser la matière de déchets (ADEME).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-N-013",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-HG-29",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Recycler » : « le recyclage au-delà du tri des déchets »)",
+      "consigne": "Dépose chaque déchet dans le bon bac.",
+      "bacs": [
+        "Bac de tri des emballages",
+        "Conteneur à verre",
+        "Poubelle ordinaire"
+      ],
+      "cartes": [
+        {
+          "texte": "Bouteille d'eau en plastique",
+          "bac": "Bac de tri des emballages"
+        },
+        {
+          "texte": "Canette en aluminium",
+          "bac": "Bac de tri des emballages"
+        },
+        {
+          "texte": "Bouteille en verre",
+          "bac": "Conteneur à verre"
+        },
+        {
+          "texte": "Bocal en verre",
+          "bac": "Conteneur à verre"
+        },
+        {
+          "texte": "Assiette cassée",
+          "bac": "Poubelle ordinaire"
+        },
+        {
+          "texte": "Couche-culotte",
+          "bac": "Poubelle ordinaire"
+        }
+      ],
+      "indice": "Le verre des bouteilles et des bocaux a son propre conteneur ; les couches et la vaisselle cassée ne se recyclent pas.",
+      "explication": "Plastique et métal vont avec les emballages, les bouteilles et bocaux en verre dans leur conteneur. Une couche ou une assiette cassée ne sont pas des emballages : elles vont à la poubelle ordinaire.",
+      "verification": "Consignes nationales de tri des emballages ménagers (ministère de la Transition écologique, Citeo) : emballages plastique et métal au bac de tri, bouteilles et bocaux en verre au conteneur à verre ; couches et vaisselle (assiette, porcelaine, verre non d'emballage) en ordures ménagères.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-N-014",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-29",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Recycler » : « le recyclage au-delà du tri des déchets »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Trier ses déchets est la première étape du recyclage.",
+      "reponse": true,
+      "indice": "Sans tri, les matières sont mélangées.",
+      "explication": "Pour être recyclés, les déchets doivent d'abord être triés par matière : verre, métal, papier, plastique.",
+      "verification": "Le recyclage commence par le tri à la source (ADEME).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-29",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Recycler » : « le recyclage au-delà du tri des déchets »)",
+      "consigne": "Que devient une bouteille en verre recyclée ?",
+      "choix": [
+        "De nouvelles bouteilles et de nouveaux bocaux en verre",
+        "Du papier",
+        "Du plastique",
+        "De l'essence"
+      ],
+      "reponse": "De nouvelles bouteilles et de nouveaux bocaux en verre",
+      "indice": "Le verre est fondu, puis moulé.",
+      "explication": "Le verre trié est fondu à haute température dans une usine et sert à fabriquer de nouvelles bouteilles et de nouveaux bocaux.",
+      "verification": "Le verre d'emballage se recycle en verre d'emballage (Citeo).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-N-016",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-HG-29",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Recycler » : « le recyclage au-delà du tri des déchets »)",
+      "consigne": "Remets les étapes du recyclage dans l'ordre.",
+      "ordre": [
+        "On dépose l'emballage dans le bon bac",
+        "Le camion collecte les déchets",
+        "Le centre de tri sépare les matières",
+        "L'usine transforme la matière",
+        "On fabrique un nouvel objet"
+      ],
+      "indice": "Le tri commence chez toi et finit dans une usine.",
+      "explication": "L'emballage est trié par l'habitant, collecté, séparé par matière au centre de tri, transformé en usine, puis il devient un nouvel objet.",
+      "verification": "Chaîne du recyclage : tri, collecte, centre de tri, transformation, fabrication (ADEME).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-29",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Recycler » : « le recyclage au-delà du tri des déchets »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une pile usagée se jette dans la poubelle ordinaire.",
+      "reponse": false,
+      "indice": "Les piles contiennent des métaux qui polluent.",
+      "explication": "Une pile usagée se rapporte dans un point de collecte (magasin, déchèterie) pour être recyclée.",
+      "verification": "Les piles et batteries usagées se déposent dans un point de collecte dédié (ADEME).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-30",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Habiter un écoquartier » ; « réfléchir aux choix des acteurs dans les politiques de développement durable »)",
+      "consigne": "Qu'est-ce qu'un écoquartier ?",
+      "choix": [
+        "Un quartier pensé pour respecter l'environnement",
+        "Un quartier sans habitants",
+        "Un quartier réservé aux commerces",
+        "Un parc naturel"
+      ],
+      "reponse": "Un quartier pensé pour respecter l'environnement",
+      "indice": "« Éco » vient d'écologie.",
+      "explication": "Un écoquartier est un quartier où l'on construit et où l'on habite en limitant la pollution, l'énergie dépensée et les déchets.",
+      "verification": "Définition d'un écoquartier : quartier conçu selon les principes du développement durable (programme, p. 75).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-N-019",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-HG-30",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Habiter un écoquartier » ; « réfléchir aux choix des acteurs dans les politiques de développement durable »)",
+      "consigne": "Relie chaque équipement à son rôle.",
+      "paires": [
+        [
+          "Panneaux solaires",
+          "Produisent de l'électricité avec le soleil"
+        ],
+        [
+          "Isolation des murs",
+          "Garde la chaleur dans le bâtiment"
+        ],
+        [
+          "Jardin partagé",
+          "Permet de cultiver ensemble"
+        ],
+        [
+          "Récupérateur d'eau de pluie",
+          "Garde l'eau pour arroser"
+        ]
+      ],
+      "indice": "Pense à ce que fait chaque équipement.",
+      "explication": "Chaque équipement économise une ressource : électricité, chauffage ou eau.",
+      "verification": "Équipements courants d'un écoquartier, rôle de chacun vérifié (ADEME).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-N-020",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-30",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Habiter un écoquartier » ; « réfléchir aux choix des acteurs dans les politiques de développement durable »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans un écoquartier, on prévoit des pistes cyclables et des transports en commun.",
+      "reponse": true,
+      "indice": "Un écoquartier veut limiter la voiture.",
+      "explication": "Pour polluer moins, un écoquartier facilite les déplacements à vélo, à pied et en transports en commun.",
+      "verification": "Les écoquartiers favorisent les mobilités douces et les transports collectifs (programme, p. 75).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-28",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Favoriser la place de la \"nature\" en ville » : espaces verts, circulations douces, berges et corridors verts, biodiversité) ; formulation de l'exercice : proposition du PO",
+      "consigne": "À quoi sert un corridor vert ?",
+      "choix": [
+        "À relier des espaces de nature pour que animaux et plantes circulent",
+        "À faire passer les voitures plus vite",
+        "À stocker les déchets",
+        "À construire des immeubles"
+      ],
+      "reponse": "À relier des espaces de nature pour que animaux et plantes circulent",
+      "indice": "Un corridor relie deux endroits.",
+      "explication": "Un corridor vert est une bande de nature (haies, berges, rangées d'arbres) qui relie des parcs ou des bois : les animaux peuvent se déplacer d'un espace à l'autre.",
+      "verification": "Corridor écologique : continuité de milieux naturels permettant le déplacement des espèces (ministère de la Transition écologique).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-B-002",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-28",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Favoriser la place de la \"nature\" en ville » : espaces verts, circulations douces, berges et corridors verts, biodiversité) ; formulation de l'exercice : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une rangée d'arbres et de haies qui relie deux parcs peut être un corridor vert.",
+      "reponse": true,
+      "indice": "Un corridor n'a pas besoin d'être large.",
+      "explication": "Des haies, des arbres ou des berges plantées peuvent relier deux parcs : les petits animaux passent de l'un à l'autre.",
+      "verification": "Un corridor écologique peut être linéaire : haie, berge, alignement d'arbres.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-28",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Favoriser la place de la \"nature\" en ville » : espaces verts, circulations douces, berges et corridors verts, biodiversité) ; formulation de l'exercice : proposition du PO",
+      "consigne": "Quel est un avantage d'un toit végétalisé ?",
+      "choix": [
+        "Il garde la fraîcheur en été et retient l'eau de pluie",
+        "Il produit du pétrole",
+        "Il rend l'immeuble plus bruyant",
+        "Il attire plus de voitures"
+      ],
+      "reponse": "Il garde la fraîcheur en été et retient l'eau de pluie",
+      "indice": "Les plantes boivent l'eau et font de l'ombre au toit.",
+      "explication": "Un toit couvert de plantes isole l'immeuble, garde de la fraîcheur en été et retient une partie de l'eau de pluie.",
+      "verification": "Un toit végétalisé améliore l'isolation et retient l'eau de pluie (ADEME).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-B-004",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-HG-28",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Favoriser la place de la \"nature\" en ville » : espaces verts, circulations douces, berges et corridors verts, biodiversité) ; formulation de l'exercice : proposition du PO",
+      "consigne": "Complète la phrase avec les bons mots.",
+      "texte": "Les ___ d'un fleuve peuvent devenir des promenades. Un ___ vert relie deux espaces de nature.",
+      "etiquettes": [
+        "berges",
+        "corridor",
+        "parkings",
+        "déchets"
+      ],
+      "reponses": [
+        "berges",
+        "corridor"
+      ],
+      "indice": "Le premier mot désigne le bord de l'eau.",
+      "explication": "On aménage les berges en promenades, et le corridor vert relie les espaces de nature entre eux.",
+      "verification": "Vocabulaire du programme : berges et corridors verts (BO 31/2020, p. 75).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-HG-28",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Favoriser la place de la \"nature\" en ville » : espaces verts, circulations douces, berges et corridors verts, biodiversité) ; formulation de l'exercice : proposition du PO",
+      "consigne": "Quel mot désigne la grande variété d'êtres vivants d'un milieu ? Écris-le.",
+      "reponse": "biodiversité",
+      "reponsesAcceptees": [
+        "biodiversité",
+        "Biodiversité",
+        "la biodiversité",
+        "biodiversite",
+        "Biodiversite"
+      ],
+      "clavier": "lettres",
+      "indice": "Le mot commence par « bio » et finit par « diversité ».",
+      "explication": "La biodiversité est la variété des animaux, des plantes et des autres êtres vivants.",
+      "verification": "Biodiversité = diversité du vivant (BO 31/2020, p. 75, mot du programme).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-B-006",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-HG-28",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Favoriser la place de la \"nature\" en ville » : espaces verts, circulations douces, berges et corridors verts, biodiversité) ; formulation de l'exercice : proposition du PO",
+      "consigne": "Range chaque aménagement dans le bon bac.",
+      "bacs": [
+        "Favorise la biodiversité",
+        "Nuit à la biodiversité"
+      ],
+      "cartes": [
+        {
+          "texte": "Prairie fleurie qu'on tond peu",
+          "bac": "Favorise la biodiversité"
+        },
+        {
+          "texte": "Haie d'arbustes variés",
+          "bac": "Favorise la biodiversité"
+        },
+        {
+          "texte": "Mare dans un parc",
+          "bac": "Favorise la biodiversité"
+        },
+        {
+          "texte": "Tout le sol recouvert de béton",
+          "bac": "Nuit à la biodiversité"
+        },
+        {
+          "texte": "Arbres remplacés par des dalles",
+          "bac": "Nuit à la biodiversité"
+        },
+        {
+          "texte": "Produits qui tuent les « mauvaises herbes » partout",
+          "bac": "Nuit à la biodiversité"
+        }
+      ],
+      "indice": "Les animaux ont besoin d'abris, d'eau et de plantes variées.",
+      "explication": "Une prairie fleurie, une haie et une mare offrent des abris et de la nourriture. Béton partout, dalles à la place des arbres et produits toxiques éloignent le vivant.",
+      "verification": "Aménagements favorables : abris et milieux variés ; défavorables : sols imperméables et pesticides (Office français de la biodiversité).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-28",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Favoriser la place de la \"nature\" en ville » : espaces verts, circulations douces, berges et corridors verts, biodiversité) ; formulation de l'exercice : proposition du PO",
+      "consigne": "Pourquoi une ville développe-t-elle des pistes cyclables et des rues piétonnes ?",
+      "choix": [
+        "Pour réduire la pollution et le bruit",
+        "Pour avoir plus d'embouteillages",
+        "Pour supprimer les parcs",
+        "Pour faire rouler les camions plus vite"
+      ],
+      "reponse": "Pour réduire la pollution et le bruit",
+      "indice": "Un vélo n'a pas de pot d'échappement.",
+      "explication": "Marcher et pédaler ne polluent pas : plus de pistes cyclables et de rues piétonnes, c'est moins de pollution et de bruit.",
+      "verification": "Programme, p. 74-75 : lutte contre la pollution et moyens de transport ; circulations douces.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-B-008",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-28",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Favoriser la place de la \"nature\" en ville » : espaces verts, circulations douces, berges et corridors verts, biodiversité) ; formulation de l'exercice : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un arbre en ville peut abriter des oiseaux et des insectes.",
+      "reponse": true,
+      "indice": "Pense aux nids dans les branches.",
+      "explication": "Les arbres offrent des abris et de la nourriture à de nombreux animaux, même au milieu d'une ville.",
+      "verification": "Fait établi : les arbres urbains accueillent oiseaux et insectes (Office français de la biodiversité).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-28",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Favoriser la place de la \"nature\" en ville » : espaces verts, circulations douces, berges et corridors verts, biodiversité) ; formulation de l'exercice : proposition du PO",
+      "consigne": "Pourquoi fait-il souvent plus chaud en ville qu'à la campagne en été ?",
+      "choix": [
+        "Le béton et le goudron chauffent, et il y a peu de végétation",
+        "Il y a toujours plus de soleil en ville",
+        "Les arbres chauffent l'air",
+        "La campagne est plus près du soleil"
+      ],
+      "reponse": "Le béton et le goudron chauffent, et il y a peu de végétation",
+      "indice": "Un trottoir au soleil est brûlant.",
+      "explication": "Béton et goudron stockent la chaleur, et les plantes, qui rafraîchissent l'air, sont rares : c'est un « îlot de chaleur ».",
+      "verification": "Îlot de chaleur urbain : sols minéralisés et peu de végétation (Météo-France, ADEME).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-B-010",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-HG-29",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Recycler » : « le recyclage au-delà du tri des déchets ») ; formulation de l'exercice : proposition du PO",
+      "consigne": "Relie chaque objet usagé à ce qu'il peut devenir.",
+      "paires": [
+        [
+          "Bouteilles en plastique",
+          "Un vêtement en polaire"
+        ],
+        [
+          "Vieux papiers",
+          "Du papier neuf"
+        ],
+        [
+          "Canettes en aluminium",
+          "De nouveaux objets en aluminium"
+        ],
+        [
+          "Épluchures de légumes",
+          "Du compost (terreau)"
+        ]
+      ],
+      "indice": "La matière est réutilisée, pas jetée.",
+      "explication": "Plastique, papier et aluminium se recyclent en matière neuve ; les épluchures se transforment en compost.",
+      "verification": "Filières : PET recyclé en fibres textiles, papier recyclé, aluminium recyclé (Citeo), compostage (ADEME).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-29",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Recycler » : « le recyclage au-delà du tri des déchets ») ; formulation de l'exercice : proposition du PO",
+      "consigne": "Que fait-on dans une usine de recyclage ?",
+      "choix": [
+        "On transforme la matière triée (broyage, fonte) pour fabriquer de nouveaux objets",
+        "On trie les déchets chez les habitants",
+        "On enterre les déchets",
+        "On brûle tous les déchets pour s'en débarrasser"
+      ],
+      "reponse": "On transforme la matière triée (broyage, fonte) pour fabriquer de nouveaux objets",
+      "indice": "C'est l'étape après le centre de tri.",
+      "explication": "À l'usine, la matière triée est broyée ou fondue puis servira à fabriquer des objets neufs : c'est le recyclage « au-delà du tri ».",
+      "verification": "Le recyclage comprend tri, collecte, transformation et fabrication (BO 31/2020, p. 75 ; ADEME).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-29",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Recycler » : « le recyclage au-delà du tri des déchets ») ; formulation de l'exercice : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dès qu'un emballage est dans le bon bac, il est déjà recyclé.",
+      "reponse": false,
+      "indice": "Après le bac, il reste le camion, le centre de tri et l'usine.",
+      "explication": "Le tri n'est que le début : il faut encore collecter, séparer et transformer la matière avant d'obtenir un nouvel objet.",
+      "verification": "Le recyclage commence par le tri mais ne s'y limite pas (BO 31/2020, p. 75 : « au-delà du tri »).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-B-013",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-HG-29",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Recycler » : « le recyclage au-delà du tri des déchets ») ; formulation de l'exercice : proposition du PO",
+      "consigne": "Range chaque geste : réduire, réutiliser ou recycler.",
+      "bacs": [
+        "Réduire",
+        "Réutiliser",
+        "Recycler"
+      ],
+      "cartes": [
+        {
+          "texte": "Acheter moins d'emballages",
+          "bac": "Réduire"
+        },
+        {
+          "texte": "Boire avec une gourde plutôt qu'avec des bouteilles",
+          "bac": "Réduire"
+        },
+        {
+          "texte": "Donner ses vieux jouets",
+          "bac": "Réutiliser"
+        },
+        {
+          "texte": "Faire un pot à crayons avec un bocal",
+          "bac": "Réutiliser"
+        },
+        {
+          "texte": "Mettre une canette dans le bac de tri",
+          "bac": "Recycler"
+        },
+        {
+          "texte": "Déposer une bouteille au conteneur à verre",
+          "bac": "Recycler"
+        }
+      ],
+      "indice": "Réutiliser garde l'objet tel quel ; recycler change l'objet en matière.",
+      "explication": "Réduire, c'est produire moins de déchets ; réutiliser, c'est redonner une autre vie au même objet ; recycler, c'est transformer la matière.",
+      "verification": "Les « 3 R » : réduire, réutiliser, recycler (ADEME).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-29",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Recycler » : « le recyclage au-delà du tri des déchets ») ; formulation de l'exercice : proposition du PO",
+      "consigne": "Que devient une épluchure de légume mise au compost ?",
+      "choix": [
+        "Du terreau, bon pour les plantes",
+        "Du plastique",
+        "Du verre",
+        "Du papier"
+      ],
+      "reponse": "Du terreau, bon pour les plantes",
+      "indice": "Des petits êtres vivants la décomposent.",
+      "explication": "Au compost, les épluchures sont décomposées par des petits êtres vivants et deviennent du terreau.",
+      "verification": "Compostage : décomposition de matières organiques en terreau (ADEME).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-B-015",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-HG-29",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Recycler » : « le recyclage au-delà du tri des déchets ») ; formulation de l'exercice : proposition du PO",
+      "consigne": "Remets le voyage d'une bouteille en verre dans l'ordre.",
+      "ordre": [
+        "On vide la bouteille",
+        "On la dépose au conteneur à verre",
+        "Le camion collecte le verre",
+        "L'usine fond le verre",
+        "On fabrique de nouvelles bouteilles"
+      ],
+      "indice": "La fonte est la dernière transformation avant la fabrication.",
+      "explication": "Le verre est déposé, collecté, fondu en usine, puis moulé en bouteilles neuves.",
+      "verification": "Filière du verre d'emballage : collecte, fusion, moulage (Citeo).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-30",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Habiter un écoquartier » ; « réfléchir aux choix des acteurs dans les politiques de développement durable ») ; formulation de l'exercice : proposition du PO",
+      "consigne": "Qui décide, avec l'avis des habitants, de créer un parc dans une commune ?",
+      "choix": [
+        "La mairie",
+        "Le facteur",
+        "Le boulanger",
+        "L'école"
+      ],
+      "reponse": "La mairie",
+      "indice": "C'est l'équipe élue par les habitants de la commune.",
+      "explication": "La mairie (le conseil municipal, élu par les habitants) décide des aménagements de la commune et peut demander l'avis des habitants.",
+      "verification": "La commune décide de ses aménagements (programme, p. 75 : choix des acteurs).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-B-017",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-HG-30",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Habiter un écoquartier » ; « réfléchir aux choix des acteurs dans les politiques de développement durable ») ; formulation de l'exercice : proposition du PO",
+      "consigne": "Relie chaque acteur à son rôle dans un écoquartier.",
+      "paires": [
+        [
+          "La mairie",
+          "Décide des aménagements de la commune"
+        ],
+        [
+          "Les habitants",
+          "Donnent leur avis et vivent dans le quartier"
+        ],
+        [
+          "L'architecte",
+          "Dessine les bâtiments"
+        ],
+        [
+          "Une association",
+          "Défend une cause, par exemple la nature en ville"
+        ]
+      ],
+      "indice": "Chaque acteur a une place différente.",
+      "explication": "Plusieurs acteurs interviennent : la mairie décide, les habitants donnent leur avis, l'architecte dessine et l'association défend une cause.",
+      "verification": "Acteurs de l'aménagement (programme, p. 75 : « choix des acteurs »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-B-018",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-30",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Habiter un écoquartier » ; « réfléchir aux choix des acteurs dans les politiques de développement durable ») ; formulation de l'exercice : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans un écoquartier, des logements, des commerces et une école proches peuvent réduire les déplacements en voiture.",
+      "reponse": true,
+      "indice": "Quand tout est près, on peut marcher.",
+      "explication": "Avec les services à côté, on se déplace à pied ou à vélo : moins de voitures, moins de pollution.",
+      "verification": "Principe d'un quartier de courtes distances (ADEME).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-30",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Habiter un écoquartier » ; « réfléchir aux choix des acteurs dans les politiques de développement durable ») ; formulation de l'exercice : proposition du PO",
+      "consigne": "Quelle idée va dans le sens d'un écoquartier ?",
+      "choix": [
+        "Récupérer l'eau de pluie pour arroser",
+        "Supprimer tous les arbres",
+        "Chauffer des bâtiments mal isolés",
+        "Construire un grand parking à la place du parc"
+      ],
+      "reponse": "Récupérer l'eau de pluie pour arroser",
+      "indice": "Cherche ce qui économise une ressource.",
+      "explication": "Récupérer l'eau de pluie économise l'eau potable : c'est un choix d'écoquartier. Les autres idées gaspillent ou polluent.",
+      "verification": "Écoquartier : économies d'eau, d'énergie, place de la nature (programme, p. 75).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-B-020",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-HG-30",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 3 « Mieux habiter », p. 75 (« Habiter un écoquartier » ; « réfléchir aux choix des acteurs dans les politiques de développement durable ») ; formulation de l'exercice : proposition du PO",
+      "consigne": "Complète la phrase avec les bons mots.",
+      "texte": "Dans un écoquartier, les bâtiments sont bien ___ pour garder la chaleur et les panneaux ___ produisent de l'électricité.",
+      "etiquettes": [
+        "isolés",
+        "solaires",
+        "bruyants",
+        "goudronnés"
+      ],
+      "reponses": [
+        "isolés",
+        "solaires"
+      ],
+      "indice": "Un mur isolé laisse peu sortir la chaleur.",
+      "explication": "L'isolation garde la chaleur, et les panneaux solaires produisent de l'électricité avec la lumière du soleil.",
+      "verification": "Équipements usuels d'un écoquartier (ADEME).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-HG-28",
+      "source": "Programme de 6e, BO n° 22 du 28 mai 2026 (arrêté du 22 avril 2026), géographie, thème 2 « Habiter une métropole » (définition, fonctions)",
+      "notionSuperieure": "6e",
+      "consigne": "Qu'est-ce qu'une métropole ?",
+      "choix": [
+        "Une très grande ville qui rassemble beaucoup d'habitants, d'emplois et de services",
+        "Un petit village de campagne",
+        "Un quartier d'une ville",
+        "Un grand parc"
+      ],
+      "reponse": "Une très grande ville qui rassemble beaucoup d'habitants, d'emplois et de services",
+      "indice": "Le mot vient de deux mots grecs : « mère » et « ville ».",
+      "explication": "Une métropole est une grande ville qui concentre habitants, emplois, services et équipements, et dont l'influence dépasse la ville elle-même.",
+      "verification": "Définition d'une métropole : grande ville concentrant population, activités et fonctions de commandement ; 6e, géographie thème 2.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-F-002",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-28",
+      "source": "Programme de 6e, BO n° 22 du 28 mai 2026 (arrêté du 22 avril 2026), géographie, thème 2 « Habiter une métropole » (définition, fonctions)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une métropole attire des habitants des villes et villages voisins pour travailler, étudier ou se soigner.",
+      "reponse": true,
+      "indice": "Pense à ceux qui viennent chaque jour de loin.",
+      "explication": "Une métropole offre emplois, universités et hôpitaux : des personnes viennent de toute la région.",
+      "verification": "Rayonnement d'une métropole sur son territoire ; 6e, géographie thème 2.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-F-003",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-HG-28",
+      "source": "Programme de 6e, BO n° 22 du 28 mai 2026 (arrêté du 22 avril 2026), géographie, thème 2 « Habiter une métropole » (définition, fonctions)",
+      "notionSuperieure": "6e",
+      "consigne": "Relie chaque fonction d'une métropole à un exemple.",
+      "paires": [
+        [
+          "Fonction économique",
+          "Sièges d'entreprises et bureaux"
+        ],
+        [
+          "Fonction universitaire",
+          "Universités et grandes écoles"
+        ],
+        [
+          "Fonction culturelle",
+          "Musées, opéras et théâtres"
+        ],
+        [
+          "Fonction de transport",
+          "Gares et aéroports"
+        ]
+      ],
+      "indice": "Chaque fonction correspond à un type de lieu.",
+      "explication": "Une métropole réunit plusieurs fonctions : entreprises, universités, lieux culturels et grands transports.",
+      "verification": "Fonctions d'une métropole (économique, universitaire, culturelle, transport) ; 6e, géographie thème 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-HG-28",
+      "source": "Programme de 6e, BO n° 22 du 28 mai 2026 (arrêté du 22 avril 2026), géographie, thème 2 « Habiter une métropole » (définition, fonctions)",
+      "notionSuperieure": "6e",
+      "consigne": "Laquelle de ces villes est une métropole française ?",
+      "choix": [
+        "Lyon",
+        "Un hameau de quelques maisons",
+        "Un petit village de montagne",
+        "Une commune rurale de 200 habitants"
+      ],
+      "reponse": "Lyon",
+      "indice": "Elle a plus d'un million d'habitants dans son agglomération.",
+      "explication": "Lyon est une grande ville avec université, hôpitaux, entreprises et gares : c'est une métropole.",
+      "verification": "Lyon : métropole de Lyon (collectivité créée en 2015), plus d'un million d'habitants dans l'agglomération (Insee).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-F-005",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-28",
+      "source": "Programme de 6e, BO n° 22 du 28 mai 2026 (arrêté du 22 avril 2026), géographie, thème 2 « Habiter une métropole » (définition, fonctions)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans une métropole, le grand nombre d'habitants peut causer des embouteillages et de la pollution.",
+      "reponse": true,
+      "indice": "Beaucoup de monde sur peu d'espace.",
+      "explication": "Plus il y a d'habitants, plus il y a de déplacements : cela cause bouchons, bruit et pollution.",
+      "verification": "Difficultés des métropoles : transports saturés, pollution ; 6e, géographie thème 2.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-HG-28",
+      "source": "Programme de 6e, BO n° 22 du 28 mai 2026 (arrêté du 22 avril 2026), géographie, thème 2 « Habiter une métropole » (définition, fonctions)",
+      "notionSuperieure": "6e",
+      "consigne": "Que peut faire une métropole pour mieux accueillir ses habitants ?",
+      "choix": [
+        "Développer les transports en commun et les pistes cyclables",
+        "Supprimer tous les parcs",
+        "Interdire les piétons",
+        "Fermer les écoles"
+      ],
+      "reponse": "Développer les transports en commun et les pistes cyclables",
+      "indice": "Cherche ce qui réduit les voitures.",
+      "explication": "Plus de transports en commun et de pistes cyclables réduisent la pollution et les embouteillages.",
+      "verification": "Développement durable des villes : mobilités douces et transports collectifs (programme CM2, p. 74-75).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-F-007",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-HG-28",
+      "source": "Programme de 6e, BO n° 22 du 28 mai 2026 (arrêté du 22 avril 2026), géographie, thème 2 « Habiter une métropole » (définition, fonctions)",
+      "notionSuperieure": "6e",
+      "consigne": "Range chaque idée dans le bon bac.",
+      "bacs": [
+        "Avantage d'une métropole",
+        "Difficulté d'une métropole"
+      ],
+      "cartes": [
+        {
+          "texte": "Beaucoup d'emplois",
+          "bac": "Avantage d'une métropole"
+        },
+        {
+          "texte": "Nombreux transports en commun",
+          "bac": "Avantage d'une métropole"
+        },
+        {
+          "texte": "Beaucoup de lieux culturels",
+          "bac": "Avantage d'une métropole"
+        },
+        {
+          "texte": "Logements souvent chers",
+          "bac": "Difficulté d'une métropole"
+        },
+        {
+          "texte": "Embouteillages",
+          "bac": "Difficulté d'une métropole"
+        },
+        {
+          "texte": "Pollution de l'air",
+          "bac": "Difficulté d'une métropole"
+        }
+      ],
+      "indice": "Pense à ce qui attire, puis à ce qui complique la vie.",
+      "explication": "Une métropole offre emplois, transports et culture, mais loger beaucoup de monde pose des problèmes de prix, de bouchons et de pollution.",
+      "verification": "Atouts et difficultés des métropoles ; 6e, géographie thème 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-F-008",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CM2-HG-28",
+      "source": "Programme de 6e, BO n° 22 du 28 mai 2026 (arrêté du 22 avril 2026), géographie, thème 2 « Habiter une métropole » (définition, fonctions)",
+      "notionSuperieure": "6e",
+      "consigne": "Range ces lieux du plus petit au plus grand.",
+      "ordre": [
+        "Un hameau",
+        "Un village",
+        "Une ville",
+        "Une métropole"
+      ],
+      "indice": "Compte le nombre d'habitants, du plus petit au plus grand.",
+      "explication": "Un hameau a quelques maisons, un village quelques centaines d'habitants, une ville des milliers, une métropole des centaines de milliers.",
+      "verification": "Ordre de taille croissant : hameau, village, ville, métropole.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-F-009",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-HG-28",
+      "source": "Programme de 6e, BO n° 22 du 28 mai 2026 (arrêté du 22 avril 2026), géographie, thème 2 « Habiter une métropole » (définition, fonctions)",
+      "notionSuperieure": "6e",
+      "consigne": "Quel mot désigne une très grande ville qui influence tout son territoire ? Écris-le.",
+      "reponse": "métropole",
+      "reponsesAcceptees": [
+        "métropole",
+        "Métropole",
+        "la métropole",
+        "une métropole",
+        "metropole",
+        "Metropole"
+      ],
+      "clavier": "lettres",
+      "indice": "Le mot commence par « mé » et finit par « pole ».",
+      "explication": "On appelle métropole une très grande ville qui concentre habitants, emplois et services.",
+      "verification": "Définition d'une métropole ; 6e, géographie thème 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-HG-28",
+      "source": "Programme de 6e, BO n° 22 du 28 mai 2026 (arrêté du 22 avril 2026), géographie, thème 2 « Habiter une métropole » (définition, fonctions)",
+      "notionSuperieure": "6e",
+      "consigne": "Pourquoi dit-on qu'une métropole « rayonne » ?",
+      "choix": [
+        "Parce que son influence dépasse la ville : on vient de loin y travailler, étudier ou sortir",
+        "Parce qu'elle est toujours ensoleillée",
+        "Parce qu'elle est entourée de rayons de roue",
+        "Parce qu'elle est très petite"
+      ],
+      "reponse": "Parce que son influence dépasse la ville : on vient de loin y travailler, étudier ou sortir",
+      "indice": "Comme le soleil, elle envoie ses « rayons » au loin.",
+      "explication": "Le rayonnement d'une métropole est son influence sur les territoires voisins : emplois, études, culture, services.",
+      "verification": "Rayonnement : influence d'une ville sur son territoire ; 6e, géographie thème 2.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-F-011",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-28",
+      "source": "Programme de 6e, BO n° 22 du 28 mai 2026 (arrêté du 22 avril 2026), géographie, thème 2 « Habiter une métropole » (définition, fonctions)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une métropole est toujours la capitale du pays.",
+      "reponse": false,
+      "indice": "Il peut y avoir plusieurs métropoles dans un même pays.",
+      "explication": "En France, la capitale est Paris, mais d'autres villes comme Lyon sont aussi des métropoles.",
+      "verification": "Une métropole n'est pas forcément une capitale : Lyon, Lille, etc. ; 6e, géographie thème 2.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-HG-28",
+      "source": "Programme de 6e, BO n° 22 du 28 mai 2026 (arrêté du 22 avril 2026), géographie, thème 2 « Habiter une métropole » (définition, fonctions)",
+      "notionSuperieure": "6e",
+      "consigne": "Quelle fonction d'une métropole correspond aux universités et aux laboratoires ?",
+      "choix": [
+        "La fonction universitaire et de recherche",
+        "La fonction agricole",
+        "La fonction rurale",
+        "La fonction de pêche"
+      ],
+      "reponse": "La fonction universitaire et de recherche",
+      "indice": "Cherche le mot lié à l'université.",
+      "explication": "Les universités, les grandes écoles et les laboratoires forment la fonction universitaire et de recherche d'une métropole.",
+      "verification": "Fonctions d'une métropole ; 6e, géographie thème 2.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-F-013",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-HG-28",
+      "source": "Programme de 6e, BO n° 22 du 28 mai 2026 (arrêté du 22 avril 2026), géographie, thème 2 « Habiter une métropole » (définition, fonctions)",
+      "notionSuperieure": "6e",
+      "consigne": "Complète la phrase avec les bons mots.",
+      "texte": "Une ___ est une très grande ville qui concentre habitants, emplois et ___ .",
+      "etiquettes": [
+        "métropole",
+        "services",
+        "village",
+        "champs"
+      ],
+      "reponses": [
+        "métropole",
+        "services"
+      ],
+      "indice": "Le premier mot est la réponse à « très grande ville ».",
+      "explication": "Une métropole rassemble beaucoup d'habitants, d'emplois et de services.",
+      "verification": "Définition d'une métropole ; 6e, géographie thème 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-F-014",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-28",
+      "source": "Programme de 6e, BO n° 22 du 28 mai 2026 (arrêté du 22 avril 2026), géographie, thème 2 « Habiter une métropole » (définition, fonctions)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une métropole a besoin de gares et de grands réseaux de transport pour relier ses habitants au reste du pays.",
+      "reponse": true,
+      "indice": "Des milliers de personnes se déplacent chaque jour.",
+      "explication": "Les grandes infrastructures de transport relient la métropole à son territoire et à d'autres villes.",
+      "verification": "Fonction de transport d'une métropole ; 6e, géographie thème 2 ; BO 31/2020, p. 74 (infrastructures de communication).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P11-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-HG-28",
+      "source": "Programme de 6e, BO n° 22 du 28 mai 2026 (arrêté du 22 avril 2026), géographie, thème 2 « Habiter une métropole » (définition, fonctions)",
+      "notionSuperieure": "6e",
+      "consigne": "Pourquoi planter des arbres dans une métropole est-il utile ?",
+      "choix": [
+        "Ils font de l'ombre, rafraîchissent l'air et accueillent des animaux",
+        "Ils augmentent la pollution",
+        "Ils chauffent la ville",
+        "Ils bloquent tous les transports"
+      ],
+      "reponse": "Ils font de l'ombre, rafraîchissent l'air et accueillent des animaux",
+      "indice": "Pense à l'été en ville.",
+      "explication": "Les arbres rafraîchissent l'air, font de l'ombre et abritent des animaux : ils rendent la métropole plus agréable à habiter.",
+      "verification": "Nature en ville : ombre, fraîcheur, biodiversité (BO 31/2020, p. 75) ; habiter une métropole, 6e.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    }
+  ]
+}

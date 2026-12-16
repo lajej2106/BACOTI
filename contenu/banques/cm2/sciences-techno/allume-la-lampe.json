@@ -1,0 +1,1286 @@
+{
+  "plateau": {
+    "id": "cm2-sciences-techno-allume-la-lampe",
+    "titre": "Allume la lampe",
+    "niveau": "cm2",
+    "matiere": "sciences-techno",
+    "attendus": [
+      "CM2-ST-22",
+      "CM2-ST-23"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-ST-P05-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pour qu'une lampe brille avec une pile, le circuit doit être…",
+      "indice": "Le courant doit pouvoir faire le tour complet.",
+      "explication": "Le courant circule seulement si le circuit forme une boucle fermée : il part d'une borne de la pile et revient à l'autre borne.",
+      "verification": "Programme : « circuit électrique à une boucle » ; sans boucle fermée, pas de circulation du courant.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "relié à une seule borne de la pile",
+        "une boucle ouverte",
+        "une boucle fermée"
+      ],
+      "reponse": "une boucle fermée"
+    },
+    {
+      "id": "CM2-ST-P05-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une lampe est reliée à une seule borne de la pile par un fil. Rien n'est relié à l'autre borne. La lampe peut briller.",
+      "indice": "Combien de bornes a la pile ?",
+      "explication": "Faux : le courant ne peut pas revenir à l'autre borne de la pile. Il faut une boucle fermée, avec un fil à chaque borne.",
+      "verification": "Une borne de la pile non reliée : pas de boucle fermée, la lampe reste éteinte.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P05-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans un circuit, la pile est le…",
+      "indice": "Elle fournit l'énergie électrique.",
+      "explication": "La pile est le générateur : elle fournit l'énergie électrique au circuit.",
+      "verification": "Vocabulaire du programme : générateur (pile), récepteur (lampe), interrupteur.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "générateur",
+        "récepteur",
+        "interrupteur"
+      ],
+      "reponse": "générateur"
+    },
+    {
+      "id": "CM2-ST-P05-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans un circuit, la lampe est le…",
+      "indice": "Elle reçoit l'énergie électrique et la transforme en lumière.",
+      "explication": "La lampe est un récepteur : elle utilise l'énergie électrique pour produire de la lumière.",
+      "verification": "Programme : générateur (pile), récepteurs (lampes), interrupteur.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "générateur",
+        "interrupteur",
+        "récepteur"
+      ],
+      "reponse": "récepteur"
+    },
+    {
+      "id": "CM2-ST-P05-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans un circuit avec une pile et une lampe, l'interrupteur est ouvert. Que se passe-t-il ?",
+      "indice": "Un interrupteur ouvert coupe la boucle.",
+      "explication": "Un interrupteur ouvert coupe la boucle : le circuit est ouvert, le courant ne circule pas et la lampe reste éteinte.",
+      "verification": "Interrupteur ouvert = boucle coupée = pas de courant.",
+      "statut": "relu",
+      "choix": [
+        "La lampe brille normalement.",
+        "Le courant ne circule pas : la lampe est éteinte.",
+        "La lampe brille un peu."
+      ],
+      "reponse": "Le courant ne circule pas : la lampe est éteinte."
+    },
+    {
+      "id": "CM2-ST-P05-N-006",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité »",
+      "consigne": "Range chaque élément : générateur, récepteur ou interrupteur ?",
+      "indice": "Le générateur fournit, le récepteur utilise, l'interrupteur ouvre ou ferme.",
+      "explication": "Les piles fournissent l'énergie (générateurs), la lampe et l'ampoule l'utilisent (récepteurs), l'interrupteur ouvre ou ferme le circuit.",
+      "verification": "Programme : générateur (pile), récepteurs (lampes à incandescence), interrupteur.",
+      "statut": "relu",
+      "bacs": [
+        "Générateur",
+        "Récepteur",
+        "Interrupteur"
+      ],
+      "cartes": [
+        {
+          "texte": "la pile plate de 4,5 V",
+          "bac": "Générateur"
+        },
+        {
+          "texte": "la pile ronde",
+          "bac": "Générateur"
+        },
+        {
+          "texte": "la lampe",
+          "bac": "Récepteur"
+        },
+        {
+          "texte": "l'ampoule à incandescence",
+          "bac": "Récepteur"
+        },
+        {
+          "texte": "l'interrupteur",
+          "bac": "Interrupteur"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P05-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans une même boucle, deux lampes identiques brillent de la même façon.",
+      "indice": "Le courant ne s'use pas en passant dans la première lampe.",
+      "explication": "Vrai : le courant ne s'use pas. Deux lampes identiques sur la même boucle brillent pareil.",
+      "verification": "Programme (partie « Signal et information ») : le courant ne s'use pas ; deux lampes identiques sur une boucle brillent de la même façon.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P05-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans une boucle avec deux lampes identiques, la deuxième lampe brille moins parce qu'il reste moins de courant.",
+      "indice": "Le courant ne s'use pas.",
+      "explication": "Faux : le courant ne s'use pas en traversant la première lampe. Les deux lampes brillent pareil.",
+      "verification": "Conception erronée citée par le programme : « le courant s'use » ; deux lampes identiques sur une boucle brillent pareil.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P05-N-009",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité »",
+      "consigne": "La lampe brille-t-elle ? Range chaque circuit.",
+      "indice": "Cherche si le courant peut faire le tour complet.",
+      "explication": "La lampe brille seulement quand la boucle est fermée, sans fil débranché ni interrupteur ouvert.",
+      "verification": "Boucle fermée (pile en bon état) : la lampe brille ; boucle ouverte : elle reste éteinte.",
+      "statut": "relu",
+      "bacs": [
+        "La lampe brille",
+        "La lampe reste éteinte"
+      ],
+      "cartes": [
+        {
+          "texte": "une pile, deux fils, une lampe, en boucle fermée",
+          "bac": "La lampe brille"
+        },
+        {
+          "texte": "une pile, un seul fil, une lampe",
+          "bac": "La lampe reste éteinte"
+        },
+        {
+          "texte": "une pile, un interrupteur fermé, une lampe, en boucle fermée",
+          "bac": "La lampe brille"
+        },
+        {
+          "texte": "une pile, un interrupteur ouvert, une lampe",
+          "bac": "La lampe reste éteinte"
+        },
+        {
+          "texte": "une pile et une lampe, un des deux fils est débranché",
+          "bac": "La lampe reste éteinte"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P05-N-010",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité »",
+      "consigne": "Relie chaque élément du circuit à son rôle.",
+      "indice": "Pense à ce que fait chaque élément.",
+      "explication": "La pile fournit l'énergie, la lampe produit de la lumière, l'interrupteur ouvre ou ferme la boucle, le fil relie les éléments.",
+      "verification": "Rôles usuels dans un circuit à une boucle.",
+      "statut": "relu",
+      "paires": [
+        [
+          "la pile",
+          "fournit l'énergie électrique"
+        ],
+        [
+          "la lampe",
+          "produit de la lumière"
+        ],
+        [
+          "l'interrupteur",
+          "ouvre ou ferme le circuit"
+        ],
+        [
+          "le fil",
+          "relie les éléments du circuit"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P05-N-011",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité »",
+      "consigne": "Complète avec les bonnes étiquettes.",
+      "indice": "Une boucle fermée est l'inverse d'une boucle coupée.",
+      "explication": "Le circuit doit être une boucle fermée. Un interrupteur ouvert coupe la boucle.",
+      "verification": "Fermé = le courant circule ; ouvert = il est coupé.",
+      "statut": "relu",
+      "texte": "Pour que la lampe brille, le circuit doit former une boucle ___. Si l'interrupteur est ___, le courant ne circule pas.",
+      "etiquettes": [
+        "fermée",
+        "ouvert",
+        "grillée"
+      ],
+      "reponses": [
+        "fermée",
+        "ouvert"
+      ]
+    },
+    {
+      "id": "CM2-ST-P05-N-012",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité »",
+      "consigne": "Écris le nombre.",
+      "enonce": "Une pile et une lampe sont reliées seulement par des fils (la lampe ne touche pas la pile). Combien de fils faut-il au minimum pour que la lampe brille ?",
+      "indice": "Un fil pour chaque borne de la pile.",
+      "explication": "Il faut 2 fils : l'un relie une borne de la pile à la lampe, l'autre relie la lampe à l'autre borne de la pile.",
+      "verification": "Boucle : borne de la pile, fil 1, lampe, fil 2, autre borne de la pile : 2 fils.",
+      "statut": "relu",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P05-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu'est-ce qu'un circuit électrique à une boucle ?",
+      "indice": "« Une boucle » : on revient à son point de départ.",
+      "explication": "Dans un circuit à une boucle, le courant suit un seul chemin fermé : il part d'une borne de la pile et revient à l'autre.",
+      "verification": "Programme : circuit à une boucle associant pile, interrupteur et lampes.",
+      "statut": "relu",
+      "choix": [
+        "plusieurs chemins qui se séparent",
+        "un fil relié à une seule borne de la pile",
+        "un seul chemin fermé, qui part d'une borne de la pile et revient à l'autre"
+      ],
+      "reponse": "un seul chemin fermé, qui part d'une borne de la pile et revient à l'autre"
+    },
+    {
+      "id": "CM2-ST-P05-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une lampe reliée à une pile par deux fils reste éteinte. Quelle cause est possible ?",
+      "indice": "Regarde si le courant peut faire le tour.",
+      "explication": "Un fil mal branché ouvre la boucle : le courant ne circule plus et la lampe reste éteinte.",
+      "verification": "Boucle coupée = circuit ouvert = lampe éteinte.",
+      "statut": "relu",
+      "choix": [
+        "la pile est trop neuve",
+        "un fil est mal branché",
+        "la lampe est trop petite"
+      ],
+      "reponse": "un fil est mal branché"
+    },
+    {
+      "id": "CM2-ST-P05-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-23",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pour faire tes expériences sur l'électricité, quelle source utilises-tu ?",
+      "indice": "Une seule source est sans danger pour les enfants.",
+      "explication": "On utilise seulement des piles. La prise de courant est dangereuse : on ne fait jamais d'expérience avec elle.",
+      "verification": "Règle de sécurité : expériences uniquement avec des piles, jamais avec le courant du secteur.",
+      "statut": "relu",
+      "choix": [
+        "une pile de 4,5 V",
+        "une prise de courant de la maison",
+        "une rallonge branchée au secteur"
+      ],
+      "reponse": "une pile de 4,5 V"
+    },
+    {
+      "id": "CM2-ST-P05-N-016",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-23",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "On peut brancher une lampe directement sur une prise de courant pour l'expérience.",
+      "indice": "La prise de courant de la maison est très différente d'une pile.",
+      "explication": "Faux : le courant de la prise est dangereux. On utilise seulement des piles pour les expériences.",
+      "verification": "Sécurité électrique : jamais d'expérience avec la prise.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P05-N-017",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-23",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité »",
+      "consigne": "Range chaque situation : sans danger ou dangereuse ?",
+      "indice": "L'eau et la prise de courant sont à éviter.",
+      "explication": "Les piles de quelques volts ne présentent pas de danger. La prise, et l'eau près d'un appareil branché, sont dangereuses.",
+      "verification": "Règles de sécurité électrique : pas de prise, pas d'eau près des appareils.",
+      "statut": "relu",
+      "bacs": [
+        "Sans danger",
+        "Dangereuse"
+      ],
+      "cartes": [
+        {
+          "texte": "faire briller une lampe avec une pile de 4,5 V",
+          "bac": "Sans danger"
+        },
+        {
+          "texte": "enfoncer une pointe dans une prise",
+          "bac": "Dangereuse"
+        },
+        {
+          "texte": "toucher un appareil branché avec les mains mouillées",
+          "bac": "Dangereuse"
+        },
+        {
+          "texte": "brancher un sèche-cheveux au bord de la baignoire",
+          "bac": "Dangereuse"
+        },
+        {
+          "texte": "relier une pile et une ampoule avec deux fils",
+          "bac": "Sans danger"
+        },
+        {
+          "texte": "tester un circuit avec une pile ronde",
+          "bac": "Sans danger"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P05-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-23",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi fait-on les expériences avec une pile et jamais avec la prise ?",
+      "indice": "Pense à la sécurité.",
+      "explication": "Le courant de la prise peut blesser gravement. Une pile de 4,5 V ne présente pas de danger.",
+      "verification": "Sécurité électrique : prise = danger ; pile de quelques volts = sans danger.",
+      "statut": "relu",
+      "choix": [
+        "La prise de la maison est dangereuse, pas la pile de 4,5 V.",
+        "La prise ne fait pas briller les lampes.",
+        "La pile est plus jolie."
+      ],
+      "reponse": "La prise de la maison est dangereuse, pas la pile de 4,5 V."
+    },
+    {
+      "id": "CM2-ST-P05-N-019",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité »",
+      "consigne": "Relie chaque situation à sa conclusion.",
+      "indice": "Compte les fils et regarde l'interrupteur.",
+      "explication": "Un seul fil ne ferme pas la boucle ; deux fils branchés aux deux bornes la ferment ; un interrupteur ouvert coupe le courant.",
+      "verification": "Boucle fermée = courant ; boucle ouverte = pas de courant.",
+      "statut": "relu",
+      "paires": [
+        [
+          "Un seul fil relie la pile à la lampe",
+          "La boucle n'est pas fermée : la lampe reste éteinte"
+        ],
+        [
+          "Deux fils relient la lampe aux deux bornes de la pile",
+          "La boucle est fermée : la lampe brille"
+        ],
+        [
+          "L'interrupteur est ouvert",
+          "Le courant est coupé"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P05-N-020",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Quand l'interrupteur est fermé, le courant peut circuler dans la boucle.",
+      "indice": "Fermé veut dire que le chemin est complet.",
+      "explication": "Vrai : un interrupteur fermé laisse passer le courant, à condition que le reste de la boucle soit fermé aussi.",
+      "verification": "Interrupteur fermé = boucle non coupée à cet endroit.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P05-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité » ; situation au-delà du socle (proposition du PO)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une lampe reste éteinte avec une pile. Avec une pile neuve, elle brille. Quelle était la cause ?",
+      "indice": "Seule la pile a changé.",
+      "explication": "La pile usée ne fournit plus assez d'énergie. Avec une pile neuve et le même circuit, la lampe brille.",
+      "verification": "Seul le générateur change et le problème disparaît : la pile était usée.",
+      "statut": "relu",
+      "choix": [
+        "le circuit était ouvert",
+        "la lampe était court-circuitée",
+        "la pile était usée"
+      ],
+      "reponse": "la pile était usée"
+    },
+    {
+      "id": "CM2-ST-P05-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité » ; situation au-delà du socle (proposition du PO)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La lampe est dévissée de sa douille. Que devient le circuit ?",
+      "indice": "Le courant doit passer par la lampe.",
+      "explication": "Sans la lampe en place, la boucle est coupée : le circuit est ouvert.",
+      "verification": "Un élément retiré de la boucle ouvre le circuit.",
+      "statut": "relu",
+      "choix": [
+        "il est court-circuité",
+        "il est ouvert : le courant ne circule pas",
+        "il est fermé : le courant circule"
+      ],
+      "reponse": "il est ouvert : le courant ne circule pas"
+    },
+    {
+      "id": "CM2-ST-P05-B-003",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité » ; situation au-delà du socle (proposition du PO)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Si un fil relie directement les deux bornes de la lampe, la lampe est court-circuitée et ne brille pas.",
+      "indice": "Le courant prend le chemin le plus facile.",
+      "explication": "Vrai : le courant passe par le fil et non par la lampe. La lampe est court-circuitée et reste éteinte.",
+      "verification": "Court-circuit d'une lampe : un fil relie ses deux bornes, le courant ne la traverse plus.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P05-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité » ; situation au-delà du socle (proposition du PO)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que veut dire « lampe court-circuitée » ?",
+      "indice": "Le courant évite la lampe.",
+      "explication": "Une lampe est court-circuitée quand un fil lui offre un chemin direct : le courant ne la traverse plus.",
+      "verification": "Définition d'une lampe court-circuitée : un fil relie ses deux bornes.",
+      "statut": "relu",
+      "choix": [
+        "la lampe est cassée",
+        "la pile est usée",
+        "le courant passe par un fil sans traverser la lampe"
+      ],
+      "reponse": "le courant passe par un fil sans traverser la lampe"
+    },
+    {
+      "id": "CM2-ST-P05-B-005",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité » ; situation au-delà du socle (proposition du PO)",
+      "consigne": "Pourquoi la lampe ne brille-t-elle pas ? Range chaque observation.",
+      "indice": "Un chemin coupé, un chemin raccourci, ou une pile sans énergie.",
+      "explication": "Fil débranché, interrupteur ouvert, lampe dévissée : la boucle est coupée. Fil sur les bornes de la lampe : court-circuit. Pile neuve qui rétablit la lumière : pile usée.",
+      "verification": "Trois causes classiques d'une lampe éteinte : circuit ouvert, lampe court-circuitée, pile usée.",
+      "statut": "relu",
+      "bacs": [
+        "Circuit ouvert",
+        "Lampe court-circuitée",
+        "Pile usée"
+      ],
+      "cartes": [
+        {
+          "texte": "un fil est débranché",
+          "bac": "Circuit ouvert"
+        },
+        {
+          "texte": "l'interrupteur est ouvert",
+          "bac": "Circuit ouvert"
+        },
+        {
+          "texte": "un fil relie directement les deux bornes de la lampe",
+          "bac": "Lampe court-circuitée"
+        },
+        {
+          "texte": "avec une autre pile neuve, la lampe brille",
+          "bac": "Pile usée"
+        },
+        {
+          "texte": "la lampe est dévissée de sa douille",
+          "bac": "Circuit ouvert"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P05-B-006",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité » ; situation au-delà du socle (proposition du PO)",
+      "consigne": "Relie chaque problème à la bonne réparation.",
+      "indice": "Répare la cause, pas l'effet.",
+      "explication": "Il faut refermer la boucle, remplacer la pile usée ou supprimer le court-circuit.",
+      "verification": "Réparation = supprimer la cause de l'absence de lumière.",
+      "statut": "relu",
+      "paires": [
+        [
+          "Un fil est débranché",
+          "On le rebranche"
+        ],
+        [
+          "La pile est usée",
+          "On la remplace par une pile neuve"
+        ],
+        [
+          "Un fil relie les deux bornes de la lampe",
+          "On enlève ce fil"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P05-B-007",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité » ; situation au-delà du socle (proposition du PO)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans une boucle avec deux lampes identiques, si on dévisse l'une, l'autre s'éteint aussi.",
+      "indice": "Que devient la boucle ?",
+      "explication": "Vrai : dévisser une lampe coupe l'unique boucle, le courant ne circule plus et l'autre lampe s'éteint.",
+      "verification": "Une seule boucle : en la coupant, le courant s'arrête partout.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P05-B-008",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité » ; situation au-delà du socle (proposition du PO)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans une boucle avec deux lampes identiques, la lampe la plus proche de la pile brille plus fort.",
+      "indice": "Le courant ne s'use pas.",
+      "explication": "Faux : le courant ne s'use pas. Les deux lampes identiques brillent pareil.",
+      "verification": "Programme : deux lampes identiques sur une même boucle brillent de la même façon.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P05-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité » ; situation au-delà du socle (proposition du PO)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Deux lampes identiques sont sur la même boucle, tout est bien branché. Que constate-t-on ?",
+      "indice": "Le courant ne s'use pas.",
+      "explication": "Le courant ne s'use pas en traversant la première lampe : elles brillent pareil.",
+      "verification": "Programme (partie « Signal et information ») sur le courant qui s'use.",
+      "statut": "relu",
+      "choix": [
+        "les deux lampes brillent de la même façon",
+        "la première brille, la seconde moins",
+        "la seconde brille, la première moins"
+      ],
+      "reponse": "les deux lampes brillent de la même façon"
+    },
+    {
+      "id": "CM2-ST-P05-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité » ; situation au-delà du socle (proposition du PO)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une lampe grillée a son petit filament coupé. Dans un circuit, que se passe-t-il ?",
+      "indice": "Le courant doit traverser le filament.",
+      "explication": "Le filament coupé interrompt la boucle à l'intérieur de la lampe : le courant ne circule plus.",
+      "verification": "Filament coupé = boucle coupée = pas de courant.",
+      "statut": "relu",
+      "choix": [
+        "la lampe brille plus fort",
+        "la lampe est court-circuitée",
+        "le circuit est ouvert dans la lampe : elle ne brille pas"
+      ],
+      "reponse": "le circuit est ouvert dans la lampe : elle ne brille pas"
+    },
+    {
+      "id": "CM2-ST-P05-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité » ; situation au-delà du socle (proposition du PO)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Deux fils partent de la même borne de la pile et vont aux deux bornes de la lampe. La lampe…",
+      "indice": "Une borne de la pile n'est reliée à rien.",
+      "explication": "Il manque le fil vers l'autre borne de la pile : la boucle n'est pas fermée, la lampe ne brille pas.",
+      "verification": "Les deux fils sur la même borne ne forment pas de boucle avec l'autre borne.",
+      "statut": "relu",
+      "choix": [
+        "brille plus fort",
+        "ne brille pas",
+        "brille normalement"
+      ],
+      "reponse": "ne brille pas"
+    },
+    {
+      "id": "CM2-ST-P05-B-012",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité » ; situation au-delà du socle (proposition du PO)",
+      "consigne": "Écris le nombre.",
+      "enonce": "Une pile neuve, un interrupteur fermé et deux lampes identiques en bon état sont reliés en une seule boucle. Combien de lampes brillent ?",
+      "indice": "Les deux lampes sont sur la même boucle.",
+      "explication": "Les deux lampes brillent, de la même façon : elles sont toutes deux traversées par le courant.",
+      "verification": "Boucle fermée : toutes les lampes sont traversées par le même courant.",
+      "statut": "relu",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P05-B-013",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité » ; situation au-delà du socle (proposition du PO)",
+      "consigne": "Complète avec les bonnes étiquettes.",
+      "indice": "Le courant évite la lampe.",
+      "explication": "Le fil offre un chemin direct au courant : c'est un court-circuit de la lampe, qui reste éteinte.",
+      "verification": "Fil sur les deux bornes de la lampe = lampe court-circuitée = éteinte.",
+      "statut": "relu",
+      "texte": "Un fil relie les deux bornes de la lampe : c'est un ___. Le courant ne traverse pas la lampe, qui reste ___.",
+      "etiquettes": [
+        "court-circuit",
+        "éteinte",
+        "allumée",
+        "dévissée"
+      ],
+      "reponses": [
+        "court-circuit",
+        "éteinte"
+      ]
+    },
+    {
+      "id": "CM2-ST-P05-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-23",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité » ; situation au-delà du socle (proposition du PO)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un fil électrique abîmé, dont le cuivre est visible, pend d'un appareil branché. Que fais-tu ?",
+      "indice": "On ne répare pas seul un appareil branché.",
+      "explication": "Un fil dénudé sur un appareil branché est dangereux : on ne le touche pas et on prévient un adulte.",
+      "verification": "Règle de sécurité : ne jamais toucher un fil dénudé, prévenir un adulte.",
+      "statut": "relu",
+      "choix": [
+        "je le recouvre avec du papier d'aluminium",
+        "je ne le touche pas et je préviens un adulte",
+        "je le touche pour vérifier"
+      ],
+      "reponse": "je ne le touche pas et je préviens un adulte"
+    },
+    {
+      "id": "CM2-ST-P05-B-015",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité » ; situation au-delà du socle (proposition du PO)",
+      "consigne": "Les lampes brillent-elles ? Range chaque circuit à deux lampes.",
+      "indice": "Une seule boucle : si elle est coupée, rien ne brille.",
+      "explication": "Les lampes brillent seulement si la boucle est fermée, sans interrupteur ouvert, fil débranché ni lampe dévissée.",
+      "verification": "Une boucle unique : tout élément coupé arrête le courant partout.",
+      "statut": "relu",
+      "bacs": [
+        "Les lampes brillent",
+        "Les lampes restent éteintes"
+      ],
+      "cartes": [
+        {
+          "texte": "une pile, un interrupteur fermé, deux lampes, trois fils en boucle",
+          "bac": "Les lampes brillent"
+        },
+        {
+          "texte": "une pile, un interrupteur ouvert, deux lampes",
+          "bac": "Les lampes restent éteintes"
+        },
+        {
+          "texte": "une pile, deux lampes en boucle, l'une est dévissée",
+          "bac": "Les lampes restent éteintes"
+        },
+        {
+          "texte": "une pile neuve, deux lampes en bon état, boucle fermée",
+          "bac": "Les lampes brillent"
+        },
+        {
+          "texte": "une pile, deux lampes, un fil est débranché",
+          "bac": "Les lampes restent éteintes"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P05-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité » ; situation au-delà du socle (proposition du PO)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Comment vérifier qu'une pile fonctionne encore ?",
+      "indice": "Utilise un circuit simple.",
+      "explication": "On relie la pile à une lampe en bon état par deux fils : si la lampe brille, la pile fonctionne.",
+      "verification": "Test classique d'une pile : circuit simple avec lampe en bon état.",
+      "statut": "relu",
+      "choix": [
+        "la secouer",
+        "regarder sa couleur",
+        "la brancher à une lampe en bon état et voir si elle brille"
+      ],
+      "reponse": "la brancher à une lampe en bon état et voir si elle brille"
+    },
+    {
+      "id": "CM2-ST-P05-B-017",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité » ; situation au-delà du socle (proposition du PO)",
+      "consigne": "Dans une lampe de poche, relie chaque élément à son rôle.",
+      "indice": "Pense au vocabulaire du circuit.",
+      "explication": "La pile fournit l'énergie (générateur), l'ampoule la reçoit (récepteur), le bouton ouvre ou ferme le circuit (interrupteur).",
+      "verification": "Une lampe de poche est un circuit à une boucle.",
+      "statut": "relu",
+      "paires": [
+        [
+          "la pile",
+          "générateur"
+        ],
+        [
+          "l'ampoule",
+          "récepteur"
+        ],
+        [
+          "le bouton marche / arrêt",
+          "interrupteur"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P05-B-018",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité » ; situation au-delà du socle (proposition du PO)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Si l'interrupteur est fermé et tous les fils sont bien branchés, la lampe brille forcément.",
+      "indice": "Pense à la pile et à la lampe elles-mêmes.",
+      "explication": "Faux : la pile peut être usée ou la lampe grillée. Un circuit fermé ne suffit pas toujours.",
+      "verification": "Circuit fermé nécessaire mais pas suffisant (pile usée, filament coupé).",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P05-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité » ; situation au-delà du socle (proposition du PO)",
+      "consigne": "Écris le nombre.",
+      "enonce": "Une pile, un interrupteur et une lampe forment une boucle, reliés seulement par des fils. Combien de fils faut-il au minimum ?",
+      "indice": "Chaque élément a deux bornes : relie-les à la suite.",
+      "explication": "Il faut 3 fils : pile vers interrupteur, interrupteur vers lampe, lampe vers pile.",
+      "verification": "Boucle de 3 éléments : 3 liaisons.",
+      "statut": "relu",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P05-B-020",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Signal et information — Électricité » ; situation au-delà du socle (proposition du PO)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une pile usée peut empêcher une lampe de briller même si le circuit est bien fermé.",
+      "indice": "Une pile ne dure pas toujours.",
+      "explication": "Vrai : une pile usée ne fournit plus assez d'énergie, la lampe ne brille pas.",
+      "verification": "Pile usée : circuit fermé mais lampe éteinte.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P05-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Électricité »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Sur un schéma normalisé, quel symbole représente un moteur ?",
+      "indice": "Ce n'est ni la lampe ni la pile.",
+      "explication": "Le moteur se dessine par un cercle contenant la lettre M. Le cercle traversé d'une croix représente la lampe.",
+      "verification": "Schéma normalisé : moteur = cercle avec M ; lampe = cercle avec croix.",
+      "statut": "relu",
+      "choix": [
+        "un cercle traversé d'une croix",
+        "deux traits parallèles",
+        "un cercle avec la lettre M"
+      ],
+      "reponse": "un cercle avec la lettre M"
+    },
+    {
+      "id": "CM2-ST-P05-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Électricité »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Sur un schéma normalisé, quel symbole représente une lampe ?",
+      "indice": "C'est un rond avec deux traits qui se croisent.",
+      "explication": "La lampe se dessine par un cercle traversé d'une croix.",
+      "verification": "Schéma normalisé : lampe = cercle avec croix.",
+      "statut": "relu",
+      "choix": [
+        "deux traits parallèles, un long et un court",
+        "un cercle traversé d'une croix",
+        "un cercle avec la lettre M"
+      ],
+      "reponse": "un cercle traversé d'une croix"
+    },
+    {
+      "id": "CM2-ST-P05-F-003",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Électricité »",
+      "notionSuperieure": "6e",
+      "consigne": "Relie chaque élément à son symbole.",
+      "indice": "Un seul symbole contient une lettre.",
+      "explication": "Lampe : cercle avec croix ; moteur : cercle avec M ; pile : un trait long et un trait court parallèles.",
+      "verification": "Symboles normalisés usuels d'un schéma de circuit.",
+      "statut": "relu",
+      "paires": [
+        [
+          "la lampe",
+          "un cercle traversé d'une croix"
+        ],
+        [
+          "le moteur",
+          "un cercle contenant la lettre M"
+        ],
+        [
+          "la pile",
+          "deux traits parallèles, un long et un court"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P05-F-004",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Électricité »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un schéma normalisé utilise les mêmes symboles partout, pour que tout le monde le comprenne.",
+      "indice": "Pense à l'intérêt d'un langage commun.",
+      "explication": "Vrai : les symboles sont communs, chacun peut lire le schéma sans explication.",
+      "verification": "Rôle du schéma normalisé : langage commun.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P05-F-005",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Électricité »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Sur un schéma, les fils sont tracés par des traits droits qui font des angles droits.",
+      "indice": "Regarde un schéma de circuit de manuel.",
+      "explication": "Vrai : les fils se dessinent par des traits droits, avec des angles droits, à la règle.",
+      "verification": "Convention de représentation du schéma d'un circuit.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P05-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Électricité »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une pile, un interrupteur et un moteur forment une boucle fermée. Que se passe-t-il ?",
+      "indice": "Comme pour la lampe : boucle fermée.",
+      "explication": "Le circuit est fermé : le courant circule et le moteur tourne.",
+      "verification": "Boucle fermée avec générateur et récepteur : le récepteur fonctionne.",
+      "statut": "relu",
+      "choix": [
+        "le moteur tourne",
+        "le moteur ne tourne pas",
+        "le moteur tourne seulement si l'interrupteur est ouvert"
+      ],
+      "reponse": "le moteur tourne"
+    },
+    {
+      "id": "CM2-ST-P05-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Électricité »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans une boucle pile, interrupteur, lampe, on intervertit la place de l'interrupteur et de la lampe. La lampe…",
+      "indice": "La boucle est toujours la même.",
+      "explication": "L'ordre des éléments dans la boucle ne change rien : tant que la boucle est fermée, la lampe brille.",
+      "verification": "Intervertir les composants d'une boucle unique ne change pas son fonctionnement.",
+      "statut": "relu",
+      "choix": [
+        "ne brille plus",
+        "brille plus fort",
+        "brille toujours quand l'interrupteur est fermé"
+      ],
+      "reponse": "brille toujours quand l'interrupteur est fermé"
+    },
+    {
+      "id": "CM2-ST-P05-F-008",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Électricité »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans une boucle unique, changer l'ordre des éléments change si la lampe brille.",
+      "indice": "La boucle reste fermée.",
+      "explication": "Faux : dans une seule boucle, l'ordre n'a pas d'importance.",
+      "verification": "Intervertir les composants : pas d'effet dans une boucle unique.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P05-F-009",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Range chaque matériau : conducteur ou isolant électrique ?",
+      "indice": "Les métaux ne se comportent pas comme le plastique.",
+      "explication": "Le cuivre, l'aluminium et la mine de crayon (graphite) laissent passer le courant. Le plastique, le verre et le caoutchouc ne le laissent pas passer.",
+      "verification": "Conducteurs : métaux, graphite ; isolants : plastique, verre, caoutchouc.",
+      "statut": "relu",
+      "bacs": [
+        "Conducteur",
+        "Isolant"
+      ],
+      "cartes": [
+        {
+          "texte": "le cuivre",
+          "bac": "Conducteur"
+        },
+        {
+          "texte": "l'aluminium",
+          "bac": "Conducteur"
+        },
+        {
+          "texte": "la mine de crayon",
+          "bac": "Conducteur"
+        },
+        {
+          "texte": "le plastique",
+          "bac": "Isolant"
+        },
+        {
+          "texte": "le verre",
+          "bac": "Isolant"
+        },
+        {
+          "texte": "le caoutchouc",
+          "bac": "Isolant"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P05-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Comment tester si un objet conduit le courant ?",
+      "indice": "On utilise un circuit avec pile et lampe.",
+      "explication": "On intègre l'objet dans une boucle avec pile et lampe : si la lampe brille, l'objet est conducteur.",
+      "verification": "Test d'un conducteur par un circuit à une boucle.",
+      "statut": "relu",
+      "choix": [
+        "le toucher avec les doigts mouillés",
+        "le brancher sur la prise",
+        "le placer dans la boucle à la place d'un fil : si la lampe brille, il conduit"
+      ],
+      "reponse": "le placer dans la boucle à la place d'un fil : si la lampe brille, il conduit"
+    },
+    {
+      "id": "CM2-ST-P05-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Électricité »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans un circuit, que fait le moteur ?",
+      "indice": "C'est un récepteur.",
+      "explication": "Le moteur est un récepteur : il utilise l'énergie électrique pour tourner.",
+      "verification": "Moteur = récepteur.",
+      "statut": "relu",
+      "choix": [
+        "il ouvre ou ferme le circuit",
+        "il transforme l'énergie électrique en mouvement",
+        "il fournit l'énergie électrique"
+      ],
+      "reponse": "il transforme l'énergie électrique en mouvement"
+    },
+    {
+      "id": "CM2-ST-P05-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Électricité »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Lequel de ces éléments est un capteur ?",
+      "indice": "Un capteur détecte quelque chose.",
+      "explication": "Un détecteur de présence est un capteur : il repère quelqu'un et commande le circuit.",
+      "verification": "Capteur : élément qui détecte une information (présence, lumière…).",
+      "statut": "relu",
+      "choix": [
+        "un détecteur de présence",
+        "une pile",
+        "un fil de cuivre"
+      ],
+      "reponse": "un détecteur de présence"
+    },
+    {
+      "id": "CM2-ST-P05-F-013",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un fil de cuivre est recouvert de plastique parce que le plastique est isolant.",
+      "indice": "Pense à ce qui protège de l'électricité.",
+      "explication": "Vrai : le plastique ne laisse pas passer le courant et protège la personne qui touche le fil.",
+      "verification": "Plastique = isolant ; cuivre = conducteur.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P05-F-014",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Électricité »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans une boucle unique avec un moteur et une lampe, l'interrupteur est ouvert : ni le moteur ni la lampe ne fonctionnent.",
+      "indice": "Une seule boucle.",
+      "explication": "Vrai : une seule boucle alimente les deux récepteurs ; ouverte, elle coupe le courant partout.",
+      "verification": "Boucle unique ouverte : aucun récepteur ne fonctionne.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P05-F-015",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Électricité »",
+      "notionSuperieure": "6e",
+      "consigne": "Range chaque élément : générateur ou récepteur ?",
+      "indice": "Fournit ou utilise l'énergie ?",
+      "explication": "Les piles fournissent l'énergie ; la lampe et le moteur l'utilisent.",
+      "verification": "Générateurs : piles ; récepteurs : lampe, moteur.",
+      "statut": "relu",
+      "bacs": [
+        "Générateur",
+        "Récepteur"
+      ],
+      "cartes": [
+        {
+          "texte": "la pile ronde",
+          "bac": "Générateur"
+        },
+        {
+          "texte": "la pile plate",
+          "bac": "Générateur"
+        },
+        {
+          "texte": "la lampe",
+          "bac": "Récepteur"
+        },
+        {
+          "texte": "le moteur",
+          "bac": "Récepteur"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P05-F-016",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Électricité »",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le nombre.",
+      "enonce": "Un schéma contient : une pile, un interrupteur, une lampe et un moteur. Combien de récepteurs contient-il ?",
+      "indice": "Compte lampe et moteur, pas la pile.",
+      "explication": "Les récepteurs sont la lampe et le moteur : 2.",
+      "verification": "Générateur : pile ; interrupteur ; récepteurs : lampe et moteur.",
+      "statut": "relu",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P05-F-017",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Électricité »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans une boucle, on ouvre l'interrupteur : le moteur s'arrête et la lampe s'éteint. Pourquoi ?",
+      "indice": "Compte les boucles.",
+      "explication": "Une seule boucle alimente la lampe et le moteur : en l'ouvrant, on coupe le courant partout.",
+      "verification": "Boucle unique : un interrupteur ouvert coupe tous les récepteurs.",
+      "statut": "relu",
+      "choix": [
+        "la pile est usée",
+        "il n'y a qu'une boucle, elle est coupée pour les deux",
+        "la lampe commande le moteur"
+      ],
+      "reponse": "il n'y a qu'une boucle, elle est coupée pour les deux"
+    },
+    {
+      "id": "CM2-ST-P05-F-018",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le verre laisse passer le courant électrique.",
+      "indice": "Le verre est un matériau, comme le plastique ou le métal.",
+      "explication": "Faux : le verre est un isolant.",
+      "verification": "Verre = isolant électrique.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P05-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Signal et information — Électricité »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À quoi sert un schéma normalisé ?",
+      "indice": "Un schéma est un dessin simplifié.",
+      "explication": "Le schéma normalisé représente un circuit avec des symboles communs.",
+      "verification": "Fonction du schéma normalisé.",
+      "statut": "relu",
+      "choix": [
+        "à fabriquer la pile",
+        "à augmenter la lumière",
+        "à représenter un circuit avec des symboles que tout le monde comprend"
+      ],
+      "reponse": "à représenter un circuit avec des symboles que tout le monde comprend"
+    },
+    {
+      "id": "CM2-ST-P05-F-020",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-ST-22",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Complète avec les bonnes étiquettes.",
+      "indice": "Deux mots opposés.",
+      "explication": "Conducteur : laisse passer le courant ; isolant : ne le laisse pas passer.",
+      "verification": "Définitions de conducteur et d'isolant.",
+      "statut": "relu",
+      "texte": "Un matériau qui laisse passer le courant est un ___ ; celui qui ne le laisse pas passer est un ___.",
+      "etiquettes": [
+        "conducteur",
+        "isolant",
+        "générateur"
+      ],
+      "reponses": [
+        "conducteur",
+        "isolant"
+      ]
+    }
+  ]
+}
