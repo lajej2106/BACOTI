@@ -1,0 +1,1319 @@
+{
+  "plateau": {
+    "id": "3e-maths-transformations-solides",
+    "titre": "Transformations, homothéties, solides et sphère",
+    "niveau": "3e",
+    "matiere": "maths",
+    "attendus": [
+      "3E-MA-25",
+      "3E-MA-27",
+      "3E-MA-28",
+      "3E-MA-29",
+      "3E-MA-30",
+      "3E-MA-34",
+      "3E-MA-35"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-MA-P09-N-001",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-25",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "Le volume d’une boule de rayon 9 cm s’écrit k × π cm³ (valeur exacte). Quel est le nombre k ?",
+      "indice": "Utilise V = 4/3 × π × r³, avec r = 9.",
+      "explication": "V = 4/3 × π × 9³ = 4/3 × π × 729 = 972π. Donc k = 972.",
+      "verification": "9³ = 729 ; 729 ÷ 3 = 243 ; 243 × 4 = 972. (4π × 81 = 324π serait l’aire de la sphère.)",
+      "reponse": "972",
+      "reponsesAcceptees": [
+        "972"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-25",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne valeur.",
+      "enonce": "Quel est le volume exact d’une boule de rayon 6 cm ?",
+      "indice": "La formule du volume contient r au cube, avec le facteur 4/3.",
+      "explication": "V = 4/3 × π × 6³ = 4/3 × π × 216 = 288π cm³. 144π serait l’aire de la sphère (4πr²), en cm².",
+      "verification": "6³ = 216 ; 216 ÷ 3 × 4 = 288 ; 4 × 36 = 144 (aire).",
+      "choix": [
+        "144π cm³",
+        "288π cm³",
+        "864π cm³",
+        "48π cm³"
+      ],
+      "reponse": "288π cm³",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-25",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le volume d’une boule de rayon r est donné par la formule 4/3 × π × r³.",
+      "indice": "Regarde l’exposant de r : un volume se mesure en unités cubes.",
+      "explication": "C’est bien la formule du volume d’une boule. L’aire de la sphère est 4 × π × r².",
+      "verification": "Formule du programme de cycle 4 : V = 4/3 π r³.",
+      "reponse": true,
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-N-004",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-27",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "Un segment de 4 cm est agrandi par une homothétie de rapport 3. Quelle est sa nouvelle longueur, en cm ?",
+      "indice": "Les longueurs sont multipliées par le rapport.",
+      "explication": "4 × 3 = 12 cm.",
+      "verification": "4 × 3 = 12.",
+      "reponse": "12",
+      "reponsesAcceptees": [
+        "12"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-27",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne valeur.",
+      "enonce": "Une figure a une aire de 5 cm². On l’agrandit par une homothétie de rapport 2. Quelle est la nouvelle aire ?",
+      "indice": "Les aires sont multipliées par le carré du rapport.",
+      "explication": "Aire × k² = 5 × 2² = 5 × 4 = 20 cm².",
+      "verification": "2² = 4 ; 5 × 4 = 20. 10 = 5 × 2 (erreur : aire × k) ; 40 = 5 × 2³.",
+      "choix": [
+        "10 cm²",
+        "20 cm²",
+        "25 cm²",
+        "40 cm²"
+      ],
+      "reponse": "20 cm²",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-N-006",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-28",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "Dans un agrandissement, un côté de 4 cm devient un côté de 10 cm. Quel est le rapport d’agrandissement ?",
+      "indice": "Divise la longueur obtenue par la longueur de départ.",
+      "explication": "Rapport = 10 ÷ 4 = 2,5.",
+      "verification": "4 × 2,5 = 10.",
+      "reponse": "2,5",
+      "reponsesAcceptees": [
+        "2,5"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-N-007",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-28",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "Un rectangle de 8 cm sur 6 cm est réduit avec un rapport de 0,5. Quel est le périmètre, en cm, du rectangle réduit ?",
+      "indice": "Tu peux réduire les côtés d’abord, ou le périmètre directement.",
+      "explication": "Côtés : 8 × 0,5 = 4 et 6 × 0,5 = 3. Périmètre = 2 × (4 + 3) = 14 cm.",
+      "verification": "2 × (8 + 6) = 28 ; 28 × 0,5 = 14.",
+      "reponse": "14",
+      "reponsesAcceptees": [
+        "14"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-29",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Sur le globe terrestre, quel cercle correspond à la latitude 0° ?",
+      "indice": "C’est le grand cercle qui sépare l’hémisphère Nord de l’hémisphère Sud.",
+      "explication": "La latitude 0° est l’équateur. Le méridien de Greenwich est la longitude 0°.",
+      "verification": "Définition : latitude 0° = équateur ; longitude 0° = méridien de Greenwich.",
+      "choix": [
+        "L’équateur",
+        "Le méridien de Greenwich",
+        "Le pôle Nord",
+        "Un tropique"
+      ],
+      "reponse": "L’équateur",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-N-009",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-29",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La latitude d’un point de la Terre va de 0° à 90° vers le nord et de 0° à 90° vers le sud.",
+      "indice": "Pense à l’angle mesuré depuis l’équateur jusqu’au pôle.",
+      "explication": "Le pôle Nord est à 90° N, le pôle Sud à 90° S, l’équateur à 0°.",
+      "verification": "Équateur 0° ; pôles 90° N et 90° S.",
+      "reponse": true,
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-N-010",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-MA-29",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Relie chaque mot à sa description.",
+      "enonce": "Repérage sur la sphère terrestre.",
+      "indice": "Un méridien relie les deux pôles ; un parallèle est parallèle à l’équateur.",
+      "explication": "L’équateur est à la latitude 0° ; Greenwich à la longitude 0° ; le pôle Nord à 90° N ; un parallèle est un cercle parallèle à l’équateur.",
+      "verification": "Définitions du repérage par latitude et longitude.",
+      "paires": [
+        [
+          "Équateur",
+          "latitude 0°"
+        ],
+        [
+          "Méridien de Greenwich",
+          "longitude 0°"
+        ],
+        [
+          "Pôle Nord",
+          "latitude 90° N"
+        ],
+        [
+          "Un parallèle",
+          "cercle parallèle à l’équateur"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-30",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On coupe un cube par un plan parallèle à l’une de ses faces. Quelle est la section obtenue ?",
+      "indice": "Elle est identique à la face.",
+      "explication": "La section d’un cube par un plan parallèle à une face est un carré de même côté que la face.",
+      "verification": "Section d’un pavé par un plan parallèle à une face : rectangle égal à la face (ici un carré).",
+      "choix": [
+        "Un carré",
+        "Un triangle",
+        "Un cercle",
+        "Un hexagone"
+      ],
+      "reponse": "Un carré",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-N-012",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-MA-30",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Classe chaque solide.",
+      "enonce": "Faces planes ou surface courbe ?",
+      "indice": "Un cylindre a une face qui s’arrondit.",
+      "explication": "Cube, pavé droit, pyramide et prisme droit n’ont que des faces planes. Cylindre, cône et boule ont une surface courbe.",
+      "verification": "Définitions des solides usuels.",
+      "bacs": [
+        "Que des faces planes",
+        "Une surface courbe"
+      ],
+      "cartes": [
+        {
+          "texte": "Cube",
+          "bac": "Que des faces planes"
+        },
+        {
+          "texte": "Pavé droit",
+          "bac": "Que des faces planes"
+        },
+        {
+          "texte": "Pyramide",
+          "bac": "Que des faces planes"
+        },
+        {
+          "texte": "Prisme droit",
+          "bac": "Que des faces planes"
+        },
+        {
+          "texte": "Cylindre",
+          "bac": "Une surface courbe"
+        },
+        {
+          "texte": "Cône",
+          "bac": "Une surface courbe"
+        },
+        {
+          "texte": "Boule",
+          "bac": "Une surface courbe"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-30",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On coupe une boule par un plan. Quelle est la section obtenue ?",
+      "indice": "Imagine une orange coupée avec un couteau bien plat.",
+      "explication": "La section d’une boule par un plan est toujours un disque (son bord est un cercle).",
+      "verification": "Section d’une sphère par un plan = cercle ; d’une boule = disque.",
+      "choix": [
+        "Un disque",
+        "Un carré",
+        "Un triangle",
+        "Un segment"
+      ],
+      "reponse": "Un disque",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-34",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis les coordonnées.",
+      "enonce": "Le point A a pour coordonnées (3 ; 0). Sa rotation de centre O (0 ; 0) et d’angle 90° dans le sens contraire des aiguilles d’une montre l’envoie en A′. Quelles sont les coordonnées de A′ ?",
+      "indice": "Fais un quart de tour autour de l’origine ; OA′ = OA.",
+      "explication": "A est sur l’axe horizontal à 3 de O. Un quart de tour dans le sens contraire des aiguilles l’envoie sur l’axe vertical, vers le haut : A′ (0 ; 3).",
+      "verification": "OA′ = OA = 3 ; angle AOA′ = 90° ; A′ au-dessus de O.",
+      "choix": [
+        "(0 ; 3)",
+        "(0 ; −3)",
+        "(−3 ; 0)",
+        "(3 ; 3)"
+      ],
+      "reponse": "(0 ; 3)",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-N-015",
+      "intensite": "normal",
+      "type": "geometrie",
+      "attendu": "3E-MA-34",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Trace l’image du segment.",
+      "enonce": "Trace [A′B′], image de [AB] par l’homothétie de centre O et de rapport 2.",
+      "indice": "Place A′ sur la demi-droite [OA) avec OA′ = 2 × OA.",
+      "explication": "OA = 1 carreau donc OA′ = 2 carreaux : A′ (4 ; 2). B est à (1 ; 1) de O, donc B′ = O + (2 ; 2) = (4 ; 4).",
+      "verification": "A′ = (2 + 2×1 ; 2 + 2×0) = (4 ; 2) ; B′ = (2 + 2×1 ; 2 + 2×1) = (4 ; 4).",
+      "figure": {
+        "largeur": 8,
+        "hauteur": 8,
+        "quadrillage": true,
+        "points": [
+          {
+            "nom": "O",
+            "x": 2,
+            "y": 2
+          },
+          {
+            "nom": "A",
+            "x": 3,
+            "y": 2
+          },
+          {
+            "nom": "B",
+            "x": 3,
+            "y": 3
+          }
+        ],
+        "segments": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      },
+      "tache": {
+        "sorte": "tracer",
+        "segments": [
+          [
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              4
+            ]
+          ]
+        ]
+      },
+      "outils": [
+        "crayon",
+        "regle"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-35",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le carré ABCD de côté 4 cm a pour image A′B′C′D′ par une rotation. Que peut-on dire de A′B′C′D′ ?",
+      "indice": "Que conserve une rotation ?",
+      "explication": "Une rotation conserve les longueurs et les angles : A′B′C′D′ est un carré de côté 4 cm.",
+      "verification": "Propriété : la rotation conserve longueurs, angles, aires.",
+      "choix": [
+        "C’est un carré de côté 4 cm",
+        "C’est un carré de côté 8 cm",
+        "C’est un losange sans angle droit",
+        "C’est un rectangle de 4 cm sur 2 cm"
+      ],
+      "reponse": "C’est un carré de côté 4 cm",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-34",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une homothétie de rapport 3 conserve les longueurs.",
+      "indice": "Compare la longueur avant et après.",
+      "explication": "Elle les multiplie par 3 (elle conserve les angles, pas les longueurs).",
+      "verification": "Homothétie de rapport k : longueurs × |k|.",
+      "reponse": false,
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-N-018",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-MA-27",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Complète la phrase.",
+      "enonce": "Homothétie de rapport k positif.",
+      "indice": "Longueur : une dimension ; aire : deux ; volume : trois.",
+      "explication": "Longueurs × k, aires × k², volumes × k³.",
+      "verification": "Effet d’une homothétie sur longueurs, aires, volumes (programme de cycle 4).",
+      "texte": "Dans une homothétie de rapport k (k > 0), les longueurs sont multipliées par ___, les aires par ___ et les volumes par ___.",
+      "etiquettes": [
+        "k",
+        "k²",
+        "k³",
+        "2k"
+      ],
+      "reponses": [
+        "k",
+        "k²",
+        "k³"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-N-019",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-MA-25",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Range ces solides du plus petit volume au plus grand.",
+      "enonce": "Compare les volumes (calcule-les).",
+      "indice": "Calcule chaque volume arrondi.",
+      "explication": "Boule r = 1 : 4π/3 ≈ 4,2 ; cube : 2³ = 8 ; cylindre : π × 1² × 3 ≈ 9,4 ; boule r = 2 : 32π/3 ≈ 33,5 (cm³).",
+      "verification": "4π/3 ≈ 4,19 ; 8 ; 3π ≈ 9,42 ; 32π/3 ≈ 33,51.",
+      "ordre": [
+        "Boule de rayon 1 cm",
+        "Cube d’arête 2 cm",
+        "Cylindre de rayon 1 cm et de hauteur 3 cm",
+        "Boule de rayon 2 cm"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-25",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "Un cube d’arête 2 cm est posé sur un pavé droit de 4 cm sur 3 cm sur 2 cm. Quel est le volume total, en cm³, de cet assemblage ?",
+      "indice": "Additionne les deux volumes.",
+      "explication": "Pavé : 4 × 3 × 2 = 24 cm³ ; cube : 2 × 2 × 2 = 8 cm³ ; total 32 cm³.",
+      "verification": "24 + 8 = 32.",
+      "reponse": "32",
+      "reponsesAcceptees": [
+        "32"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-27",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "Une homothétie de rapport −2 transforme [AB], avec AB = 3 cm, en [A′B′]. Quelle est la longueur A′B′, en cm ?",
+      "indice": "Une longueur n’est jamais négative : utilise la valeur absolue du rapport.",
+      "explication": "Les longueurs sont multipliées par |−2| = 2 : A′B′ = 3 × 2 = 6 cm.",
+      "verification": "|−2| = 2 ; 3 × 2 = 6.",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-27",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "Un solide de volume 4 cm³ est agrandi par une homothétie de rapport 3. Quel est le volume obtenu, en cm³ ?",
+      "indice": "Les volumes sont multipliés par k au cube.",
+      "explication": "4 × 3³ = 4 × 27 = 108 cm³.",
+      "verification": "3³ = 27 ; 4 × 27 = 108.",
+      "reponse": "108",
+      "reponsesAcceptees": [
+        "108"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-27",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "Une figure d’aire 8 cm² est agrandie par une homothétie de rapport 1,5. Quelle est la nouvelle aire, en cm² ?",
+      "indice": "Calcule 1,5².",
+      "explication": "1,5² = 2,25 ; 8 × 2,25 = 18 cm².",
+      "verification": "2,25 × 8 = 18.",
+      "reponse": "18",
+      "reponsesAcceptees": [
+        "18"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-28",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "Un objet de volume 2 000 cm³ est réduit avec un rapport 0,1. Quel est son nouveau volume, en cm³ ?",
+      "indice": "Les volumes sont multipliés par k³ ; calcule 0,1³.",
+      "explication": "0,1³ = 0,001 ; 2 000 × 0,001 = 2 cm³.",
+      "verification": "2 000 ÷ 1 000 = 2.",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-28",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "Dans un agrandissement, une aire passe de 12 cm² à 108 cm². Quel est le rapport d’agrandissement ?",
+      "indice": "Divise les aires, puis cherche le nombre dont le carré est ce quotient.",
+      "explication": "108 ÷ 12 = 9 = k² donc k = 3 (k positif).",
+      "verification": "12 × 3² = 12 × 9 = 108.",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-27",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "L’homothétie de centre O et de rapport −2 transforme A en A′, avec OA = 4 cm. Où est A′ ?",
+      "indice": "Un rapport négatif met l’image de l’autre côté du centre.",
+      "explication": "OA′ = |−2| × OA = 8 cm, et A′ est de l’autre côté de O par rapport à A.",
+      "verification": "OA′ = 2 × 4 = 8 ; k < 0 : O entre A et A′.",
+      "choix": [
+        "À 8 cm de O, de l’autre côté de O",
+        "À 8 cm de O, du même côté que A",
+        "À 2 cm de O, de l’autre côté de O",
+        "À 4 cm de O, de l’autre côté de O"
+      ],
+      "reponse": "À 8 cm de O, de l’autre côté de O",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-B-007",
+      "intensite": "bouillant",
+      "type": "geometrie",
+      "attendu": "3E-MA-34",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Trace l’image du segment.",
+      "enonce": "Trace [A′B′], image de [AB] par l’homothétie de centre O et de rapport −2.",
+      "indice": "Avec un rapport négatif, l’image est de l’autre côté de O.",
+      "explication": "OA = (1 ; 0) devient (−2 ; 0) : A′ = (3 ; 5). OB = (1 ; 1) devient (−2 ; −2) : B′ = (3 ; 3).",
+      "verification": "A′ = (5 − 2 ; 5 + 0) = (3 ; 5) ; B′ = (5 − 2 ; 5 − 2) = (3 ; 3).",
+      "figure": {
+        "largeur": 10,
+        "hauteur": 10,
+        "quadrillage": true,
+        "points": [
+          {
+            "nom": "O",
+            "x": 5,
+            "y": 5
+          },
+          {
+            "nom": "A",
+            "x": 6,
+            "y": 5
+          },
+          {
+            "nom": "B",
+            "x": 6,
+            "y": 6
+          }
+        ],
+        "segments": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      },
+      "tache": {
+        "sorte": "tracer",
+        "segments": [
+          [
+            [
+              3,
+              5
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        ]
+      },
+      "outils": [
+        "crayon",
+        "regle"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-B-008",
+      "intensite": "bouillant",
+      "type": "geometrie",
+      "attendu": "3E-MA-34",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Trace l’image du segment.",
+      "enonce": "Trace [A′B′], image de [AB] par la rotation de centre O et d’angle 90° dans le sens contraire des aiguilles d’une montre.",
+      "indice": "Un quart de tour : OA′ = OA et OB′ = OB.",
+      "explication": "OA = (2 ; 0) devient (0 ; 2) : A′ = (3 ; 5). OB = (2 ; 1) devient (−1 ; 2) : B′ = (2 ; 5).",
+      "verification": "Rotation de 90° contraire aux aiguilles : (x ; y) devient (−y ; x) autour de O (3 ; 3).",
+      "figure": {
+        "largeur": 8,
+        "hauteur": 8,
+        "quadrillage": true,
+        "points": [
+          {
+            "nom": "O",
+            "x": 3,
+            "y": 3
+          },
+          {
+            "nom": "A",
+            "x": 5,
+            "y": 3
+          },
+          {
+            "nom": "B",
+            "x": 5,
+            "y": 4
+          }
+        ],
+        "segments": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      },
+      "tache": {
+        "sorte": "tracer",
+        "segments": [
+          [
+            [
+              3,
+              5
+            ],
+            [
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      "outils": [
+        "crayon",
+        "regle"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-25",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "Quel est le volume d’une boule de rayon 4 cm, arrondi à l’unité, en cm³ ?",
+      "indice": "Calcule d’abord la valeur exacte 256π/3.",
+      "explication": "V = 4/3 × π × 4³ = 4/3 × π × 64 = 256π/3 ≈ 268,08 ; arrondi à l’unité : 268 cm³.",
+      "verification": "256 × 3,14159 ÷ 3 ≈ 268,08.",
+      "reponse": "268",
+      "reponsesAcceptees": [
+        "268"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-B-010",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-25",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "Une boule a un diamètre de 10 cm. Quel est son volume arrondi à l’unité, en cm³ ?",
+      "indice": "Attention : le rayon est la moitié du diamètre.",
+      "explication": "r = 5 ; V = 4/3 × π × 125 = 500π/3 ≈ 523,6 ; arrondi à l’unité : 524 cm³.",
+      "verification": "500 × 3,14159 ÷ 3 ≈ 523,599.",
+      "reponse": "524",
+      "reponsesAcceptees": [
+        "524"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-B-011",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-25",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "Un cylindre de rayon 6 cm et de hauteur 2 cm est surmonté d’une demi-boule de même rayon. Le volume total s’écrit k × π cm³ (valeur exacte). Quel est k ?",
+      "indice": "Additionne le volume du cylindre et la moitié de celui de la boule.",
+      "explication": "Cylindre : π × 6² × 2 = 72π. Demi-boule : (4/3 × π × 216) ÷ 2 = 288π ÷ 2 = 144π. Total : 216π.",
+      "verification": "72 + 144 = 216.",
+      "reponse": "216",
+      "reponsesAcceptees": [
+        "216"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-B-012",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-25",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "Une boule a pour volume 288π cm³. Quel est son rayon, en cm ?",
+      "indice": "Cherche r tel que 4/3 × r³ = 288.",
+      "explication": "4/3 × r³ = 288 donc r³ = 216 = 6³ ; r = 6 cm.",
+      "verification": "4/3 × 216 = 288.",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-25",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une boule de rayon 6 cm a un volume de 144π cm³.",
+      "indice": "Compare avec 4/3 × π × 6³.",
+      "explication": "Faux : 144π (4π × 6²) est l’aire de la sphère en cm². Le volume est 288π cm³.",
+      "verification": "4π × 36 = 144π (aire) ; 4/3 × π × 216 = 288π (volume).",
+      "reponse": false,
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-29",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Paris est à environ 49° N et 2° E. Quelle est sa latitude ?",
+      "indice": "La latitude se lit par rapport à l’équateur, avec N ou S.",
+      "explication": "La latitude est mesurée depuis l’équateur vers le nord ou le sud : 49° N. La longitude est 2° E.",
+      "verification": "Latitude = N ou S ; longitude = E ou O.",
+      "choix": [
+        "49° N",
+        "2° E",
+        "49° E",
+        "2° N"
+      ],
+      "reponse": "49° N",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-B-015",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-29",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Tous les points d’un même méridien ont la même longitude.",
+      "indice": "Un méridien relie les deux pôles.",
+      "explication": "Un méridien est un demi-cercle d’un pôle à l’autre : tous ses points ont la même longitude.",
+      "verification": "Définition : méridien = ligne de même longitude.",
+      "reponse": true,
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-29",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle position se trouve dans l’hémisphère Sud et à l’ouest du méridien de Greenwich ?",
+      "indice": "Sud : latitude S ; ouest : longitude O.",
+      "explication": "Il faut une latitude S et une longitude O : 20° S, 30° O.",
+      "verification": "S = sud de l’équateur ; O = ouest de Greenwich.",
+      "choix": [
+        "20° S, 30° O",
+        "20° N, 30° O",
+        "20° S, 30° E",
+        "20° N, 30° E"
+      ],
+      "reponse": "20° S, 30° O",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-B-017",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-MA-30",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Classe chaque section.",
+      "enonce": "Quelle est la section obtenue ?",
+      "indice": "Imagine le plan de coupe et la forme découpée.",
+      "explication": "Boule : disque ; cylindre coupé perpendiculairement à l’axe : disque ; pavé coupé parallèlement à une face : rectangle ; cylindre coupé parallèlement à l’axe : rectangle ; cône coupé par un plan contenant son axe : triangle ; pyramide à base carrée coupée par un plan contenant le sommet et une diagonale de la base : triangle.",
+      "verification": "Sections usuelles vues au cycle 4.",
+      "bacs": [
+        "Disque",
+        "Rectangle",
+        "Triangle"
+      ],
+      "cartes": [
+        {
+          "texte": "Boule coupée par un plan",
+          "bac": "Disque"
+        },
+        {
+          "texte": "Cylindre coupé perpendiculairement à son axe",
+          "bac": "Disque"
+        },
+        {
+          "texte": "Pavé droit coupé parallèlement à une face",
+          "bac": "Rectangle"
+        },
+        {
+          "texte": "Cylindre coupé parallèlement à son axe",
+          "bac": "Rectangle"
+        },
+        {
+          "texte": "Cône coupé par un plan contenant son axe",
+          "bac": "Triangle"
+        },
+        {
+          "texte": "Pyramide à base carrée coupée par un plan passant par le sommet et une diagonale de la base",
+          "bac": "Triangle"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-35",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La rotation de centre O et d’angle 90° transforme A en A′. Quelle est la nature du triangle OAA′ ?",
+      "indice": "Compare OA et OA′, puis regarde l’angle en O.",
+      "explication": "OA′ = OA (rotation) et l’angle AOA′ mesure 90° : triangle rectangle isocèle en O.",
+      "verification": "Rotation : OA′ = OA ; angle AOA′ = 90°.",
+      "choix": [
+        "Rectangle isocèle en O",
+        "Équilatéral",
+        "Rectangle non isocèle",
+        "Isocèle sans angle droit"
+      ],
+      "reponse": "Rectangle isocèle en O",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-35",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "L’homothétie de centre O et de rapport 2 transforme A en A′ et B en B′. Que peut-on affirmer ?",
+      "indice": "Que dit une homothétie sur les droites et les longueurs ?",
+      "explication": "L’image d’une droite est une droite parallèle, et les longueurs sont multipliées par 2 : (A′B′) ∥ (AB) et A′B′ = 2 AB.",
+      "verification": "Homothétie de rapport k : (A′B′) ∥ (AB), A′B′ = |k| × AB.",
+      "choix": [
+        "(A′B′) ∥ (AB) et A′B′ = 2 × AB",
+        "(A′B′) ⟂ (AB) et A′B′ = 2 × AB",
+        "(A′B′) ∥ (AB) et A′B′ = AB + 2",
+        "(A′B′) ∥ (AB) et A′B′ = AB ÷ 2"
+      ],
+      "reponse": "(A′B′) ∥ (AB) et A′B′ = 2 × AB",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-B-020",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-28",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "Une maison réelle de 6 m de haut est reproduite par une maquette à l’échelle 1/50. Quelle est la hauteur de la maquette, en cm ?",
+      "indice": "Convertis d’abord 6 m en cm.",
+      "explication": "6 m = 600 cm ; 600 ÷ 50 = 12 cm.",
+      "verification": "12 × 50 = 600 cm = 6 m.",
+      "reponse": "12",
+      "reponsesAcceptees": [
+        "12"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-F-001",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-34",
+      "source": "Programme de mathématiques de la classe de seconde générale et technologique (BO n° 14 du 2 avril 2026), § Vecteurs et problèmes de géométrie",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule.",
+      "enonce": "Dans un repère, A (2 ; 1) et B (6 ; 5). Quelle est l’abscisse du vecteur AB ?",
+      "indice": "On soustrait les coordonnées de départ à celles d’arrivée.",
+      "explication": "xB − xA = 6 − 2 = 4.",
+      "verification": "6 − 2 = 4.",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-34",
+      "source": "Programme de mathématiques de la classe de seconde générale et technologique (BO n° 14 du 2 avril 2026), § Vecteurs et problèmes de géométrie",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule.",
+      "enonce": "A (3 ; −2) et B (7 ; 4). Quelle est l’ordonnée du vecteur AB ?",
+      "indice": "yB − yA ; attention au signe moins.",
+      "explication": "4 − (−2) = 4 + 2 = 6.",
+      "verification": "4 + 2 = 6.",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-35",
+      "source": "Programme de mathématiques de la classe de seconde générale et technologique (BO n° 14 du 2 avril 2026), § Vecteurs et problèmes de géométrie",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule.",
+      "enonce": "A (−2 ; 5) et B (8 ; 1). Quelle est l’abscisse du milieu de [AB] ?",
+      "indice": "Fais la moyenne des deux abscisses.",
+      "explication": "(−2 + 8) ÷ 2 = 6 ÷ 2 = 3.",
+      "verification": "−2 + 8 = 6 ; 6 ÷ 2 = 3.",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "calcul",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-35",
+      "source": "Programme de mathématiques de la classe de seconde générale et technologique (BO n° 14 du 2 avril 2026), § Vecteurs et problèmes de géométrie",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule.",
+      "enonce": "A (1 ; 2) et B (6 ; 9). Quelle est l’ordonnée du milieu de [AB] ? (écris-la avec une virgule)",
+      "indice": "Fais la moyenne des deux ordonnées.",
+      "explication": "(2 + 9) ÷ 2 = 11 ÷ 2 = 5,5.",
+      "verification": "2 + 9 = 11 ; 11 ÷ 2 = 5,5.",
+      "reponse": "5,5",
+      "reponsesAcceptees": [
+        "5,5"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-35",
+      "source": "Programme de mathématiques de la classe de seconde générale et technologique (BO n° 14 du 2 avril 2026), § Vecteurs et problèmes de géométrie",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule.",
+      "enonce": "M (2 ; 3) est le milieu de [AB] et A (−1 ; 5). Quelle est l’abscisse de B ?",
+      "indice": "L’abscisse de M est la moyenne de celles de A et B.",
+      "explication": "(−1 + xB) ÷ 2 = 2 donc −1 + xB = 4 et xB = 5.",
+      "verification": "(−1 + 5) ÷ 2 = 2.",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "calcul",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-F-006",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-35",
+      "source": "Programme de mathématiques de la classe de seconde générale et technologique (BO n° 14 du 2 avril 2026), § Vecteurs et problèmes de géométrie",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule.",
+      "enonce": "Dans un repère orthonormé, un vecteur u a pour coordonnées (3 ; 4). Quelle est sa norme ?",
+      "indice": "Norme = √(x² + y²).",
+      "explication": "√(3² + 4²) = √(9 + 16) = √25 = 5.",
+      "verification": "9 + 16 = 25 ; √25 = 5.",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-F-007",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-35",
+      "source": "Programme de mathématiques de la classe de seconde générale et technologique (BO n° 14 du 2 avril 2026), § Vecteurs et problèmes de géométrie",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule.",
+      "enonce": "Dans un repère orthonormé, A (1 ; 1) et B (7 ; 9). Quelle est la distance AB ?",
+      "indice": "AB = √((xB − xA)² + (yB − yA)²).",
+      "explication": "(7 − 1)² + (9 − 1)² = 36 + 64 = 100 ; AB = √100 = 10.",
+      "verification": "36 + 64 = 100 ; √100 = 10.",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-35",
+      "source": "Programme de mathématiques de la classe de seconde générale et technologique (BO n° 14 du 2 avril 2026), § Vecteurs et problèmes de géométrie",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne valeur.",
+      "enonce": "Dans un repère orthonormé, A (1 ; 2) et B (4 ; 6). Quelle est la distance AB ?",
+      "indice": "Calcule (4 − 1)² + (6 − 2)².",
+      "explication": "AB² = 3² + 4² = 25 donc AB = 5.",
+      "verification": "9 + 16 = 25 ; √25 = 5. (3 + 4 = 7 : on n’additionne pas les écarts.)",
+      "choix": [
+        "5",
+        "7",
+        "√7",
+        "25"
+      ],
+      "reponse": "5",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-F-009",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-34",
+      "source": "Programme de mathématiques de la classe de seconde générale et technologique (BO n° 14 du 2 avril 2026), § Vecteurs et problèmes de géométrie",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule.",
+      "enonce": "Les vecteurs u (2 ; −1) et v (−5 ; 4). Quelle est l’abscisse de u + v ?",
+      "indice": "On additionne les abscisses.",
+      "explication": "2 + (−5) = −3.",
+      "verification": "2 − 5 = −3.",
+      "reponse": "−3",
+      "reponsesAcceptees": [
+        "−3",
+        "-3"
+      ],
+      "clavier": "calcul",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-F-010",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-34",
+      "source": "Programme de mathématiques de la classe de seconde générale et technologique (BO n° 14 du 2 avril 2026), § Vecteurs et problèmes de géométrie",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule.",
+      "enonce": "Le vecteur u a pour coordonnées (2 ; −3). Quelle est l’ordonnée de 4u ?",
+      "indice": "On multiplie chaque coordonnée par 4.",
+      "explication": "4 × (−3) = −12.",
+      "verification": "4 × 3 = 12 ; signe moins.",
+      "reponse": "−12",
+      "reponsesAcceptees": [
+        "−12",
+        "-12"
+      ],
+      "clavier": "calcul",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-F-011",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-35",
+      "source": "Programme de mathématiques de la classe de seconde générale et technologique (BO n° 14 du 2 avril 2026), § Vecteurs et problèmes de géométrie",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les vecteurs u (2 ; 3) et v (4 ; 6) sont colinéaires.",
+      "indice": "Calcule 2 × 6 − 3 × 4.",
+      "explication": "Déterminant : 2 × 6 − 3 × 4 = 12 − 12 = 0, donc u et v sont colinéaires (v = 2u).",
+      "verification": "2 × 6 = 12 ; 3 × 4 = 12 ; différence 0.",
+      "reponse": true,
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-F-012",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-35",
+      "source": "Programme de mathématiques de la classe de seconde générale et technologique (BO n° 14 du 2 avril 2026), § Vecteurs et problèmes de géométrie",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule.",
+      "enonce": "Les vecteurs u (1 ; 2) et v (3 ; k) sont colinéaires. Quelle est la valeur de k ?",
+      "indice": "Les coordonnées de v sont proportionnelles à celles de u.",
+      "explication": "v = 3u car 3 = 3 × 1, donc k = 3 × 2 = 6.",
+      "verification": "1 × 6 − 2 × 3 = 0.",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-F-013",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-35",
+      "source": "Programme de mathématiques de la classe de seconde générale et technologique (BO n° 14 du 2 avril 2026), § Vecteurs et problèmes de géométrie",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "A (1 ; 1), B (3 ; 2) et C (7 ; 4) sont alignés.",
+      "indice": "Compare les vecteurs AB et AC.",
+      "explication": "AB (2 ; 1) et AC (6 ; 3) : 2 × 3 − 1 × 6 = 0, donc colinéaires : A, B, C sont alignés.",
+      "verification": "AB (2 ; 1) ; AC (6 ; 3) = 3 × AB.",
+      "reponse": true,
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-35",
+      "source": "Programme de mathématiques de la classe de seconde générale et technologique (BO n° 14 du 2 avril 2026), § Vecteurs et problèmes de géométrie",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis les coordonnées.",
+      "enonce": "A (0 ; 0), B (4 ; 1), C (5 ; 4). Quelles sont les coordonnées de D pour que ABCD soit un parallélogramme ?",
+      "indice": "ABCD parallélogramme : le vecteur AB est égal au vecteur DC.",
+      "explication": "AB (4 ; 1) et DC (5 − xD ; 4 − yD) : 5 − xD = 4 et 4 − yD = 1, donc D (1 ; 3).",
+      "verification": "AB = DC : (4 ; 1) = (5 − 1 ; 4 − 3).",
+      "choix": [
+        "(1 ; 3)",
+        "(9 ; 5)",
+        "(1 ; −3)",
+        "(4 ; 5)"
+      ],
+      "reponse": "(1 ; 3)",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-35",
+      "source": "Programme de mathématiques de la classe de seconde générale et technologique (BO n° 14 du 2 avril 2026), § Vecteurs et problèmes de géométrie",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle égalité caractérise « M est le milieu de [AB] » ?",
+      "indice": "M est à la même distance de A et de B, sur le segment.",
+      "explication": "M est le milieu de [AB] si et seulement si le vecteur AM est égal au vecteur MB.",
+      "verification": "Caractérisation vectorielle du milieu d’un segment.",
+      "choix": [
+        "AM→ = MB→",
+        "AM→ = −MB→",
+        "AB→ = 2 BM→",
+        "AM→ = 2 MB→"
+      ],
+      "reponse": "AM→ = MB→",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-F-018",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-35",
+      "source": "Programme de mathématiques de la classe de seconde générale et technologique (BO n° 14 du 2 avril 2026), § Vecteurs et problèmes de géométrie",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le projeté orthogonal H d’un point M sur une droite (d) est le point de (d) le plus proche de M.",
+      "indice": "Le plus court chemin de M à la droite est perpendiculaire à celle-ci.",
+      "explication": "C’est une propriété du programme de seconde : MH est la plus courte distance de M à la droite.",
+      "verification": "Programme de 2de : le projeté orthogonal est le point de la droite le plus proche de M.",
+      "reponse": true,
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-F-019",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-MA-35",
+      "source": "Programme de mathématiques de la classe de seconde générale et technologique (BO n° 14 du 2 avril 2026), § Vecteurs et problèmes de géométrie",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque notion à sa formule.",
+      "enonce": "Géométrie repérée en repère orthonormé.",
+      "indice": "Pense aux écarts de coordonnées.",
+      "explication": "Coordonnées de AB : (xB − xA ; yB − yA) ; norme : √(x² + y²) ; milieu : moyennes des coordonnées ; colinéarité : déterminant nul.",
+      "verification": "Programme de 2de : coordonnées d’un vecteur, norme, milieu, colinéarité.",
+      "paires": [
+        [
+          "Coordonnées du vecteur AB",
+          "(xB − xA ; yB − yA)"
+        ],
+        [
+          "Norme du vecteur u (x ; y)",
+          "√(x² + y²)"
+        ],
+        [
+          "Milieu de [AB]",
+          "((xA + xB) ÷ 2 ; (yA + yB) ÷ 2)"
+        ],
+        [
+          "Vecteurs colinéaires",
+          "déterminant nul"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P09-F-020",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-35",
+      "source": "Programme de mathématiques de la classe de seconde générale et technologique (BO n° 14 du 2 avril 2026), § Vecteurs et problèmes de géométrie",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule.",
+      "enonce": "Dans un repère orthonormé, A (1 ; 2) et B (7 ; 10) sont les extrémités d’un diamètre d’un cercle. Quel est son rayon ?",
+      "indice": "Le rayon est la moitié du diamètre AB.",
+      "explication": "AB = √(6² + 8²) = √100 = 10 ; rayon = 5.",
+      "verification": "36 + 64 = 100 ; √100 = 10 ; 10 ÷ 2 = 5.",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    }
+  ]
+}
