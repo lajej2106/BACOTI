@@ -861,6 +861,326 @@
    "explication": "0,0012 < 0,9 < 1,0 < 7,9 : air, huile, eau, fer.",
    "verification": "Air ≈ 1,2 kg/m³ = 0,0012 g/cm³ ; comparaison des quatre nombres : 0,0012 < 0,9 < 1,0 < 7,9.",
    "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-F-001",
+   "intensite": "feu",
+   "type": "saisie",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019 (thème « Comprendre : organisation et transformation de la matière » : capacité « Connaître les échelles de température : Celsius et Kelvin. »)",
+   "notionSuperieure": "2de pro",
+   "consigne": "Convertis en kelvins.",
+   "enonce": "La glace d'eau pure fond à 0 °C. Quelle est cette température en kelvins (K) ? (Relation donnée : T (en K) = θ (en °C) + 273,15.)",
+   "reponse": "273,15",
+   "reponsesAcceptees": [
+    "273,15"
+   ],
+   "clavier": "chiffres",
+   "indice": "Ajoute 273,15 au nombre de degrés Celsius.",
+   "explication": [
+    "T = θ + 273,15",
+    "T = 0 + 273,15 = 273,15 K"
+   ],
+   "verification": "0 + 273,15 = 273,15 K.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-F-002",
+   "intensite": "feu",
+   "type": "saisie",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019 (thème « Comprendre : organisation et transformation de la matière » : capacité « Connaître les échelles de température : Celsius et Kelvin. »)",
+   "notionSuperieure": "2de pro",
+   "consigne": "Convertis en kelvins.",
+   "enonce": "L'eau pure bout à 100 °C sous la pression atmosphérique normale. Quelle est cette température en kelvins (K) ? (Relation donnée : T (en K) = θ (en °C) + 273,15.)",
+   "reponse": "373,15",
+   "reponsesAcceptees": [
+    "373,15"
+   ],
+   "clavier": "chiffres",
+   "indice": "Ajoute 273,15 au nombre de degrés Celsius.",
+   "explication": [
+    "T = θ + 273,15",
+    "T = 100 + 273,15 = 373,15 K"
+   ],
+   "verification": "100 + 273,15 = 373,15 K.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-F-003",
+   "intensite": "feu",
+   "type": "saisie",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019 (thème « Comprendre : organisation et transformation de la matière » : capacité « Connaître les échelles de température : Celsius et Kelvin. »)",
+   "notionSuperieure": "2de pro",
+   "consigne": "Convertis en kelvins.",
+   "enonce": "La température d'une pièce est de 25 °C. Quelle est cette température en kelvins (K) ? (Relation donnée : T (en K) = θ (en °C) + 273,15.)",
+   "reponse": "298,15",
+   "reponsesAcceptees": [
+    "298,15"
+   ],
+   "clavier": "chiffres",
+   "indice": "Ajoute 273,15 au nombre de degrés Celsius.",
+   "explication": [
+    "T = θ + 273,15",
+    "T = 25 + 273,15 = 298,15 K"
+   ],
+   "verification": "25 + 273,15 = 298,15 K.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-F-004",
+   "intensite": "feu",
+   "type": "saisie",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019 (thème « Comprendre : organisation et transformation de la matière » : capacité « Connaître les échelles de température : Celsius et Kelvin. »)",
+   "notionSuperieure": "2de pro",
+   "consigne": "Convertis en degrés Celsius.",
+   "enonce": "L'eau pure bout à 373,15 K. Quelle est cette température en degrés Celsius (°C) ? (Relation donnée : T (en K) = θ (en °C) + 273,15.) Pour retrouver θ, retranche 273,15.",
+   "reponse": "100",
+   "reponsesAcceptees": [
+    "100"
+   ],
+   "clavier": "chiffres",
+   "indice": "Retranche 273,15 au nombre de kelvins.",
+   "explication": [
+    "θ = T − 273,15",
+    "θ = 373,15 − 273,15 = 100 °C"
+   ],
+   "verification": "373,15 − 273,15 = 100 ; contrôle : 100 + 273,15 = 373,15.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-F-005",
+   "intensite": "feu",
+   "type": "saisie",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019 (thème « Comprendre : organisation et transformation de la matière » : capacité « Connaître les échelles de température : Celsius et Kelvin. »)",
+   "notionSuperieure": "2de pro",
+   "consigne": "Convertis en degrés Celsius.",
+   "enonce": "Un laboratoire est à 293,15 K. Quelle est cette température en degrés Celsius (°C) ? (Relation donnée : T (en K) = θ (en °C) + 273,15.) Pour retrouver θ, retranche 273,15.",
+   "reponse": "20",
+   "reponsesAcceptees": [
+    "20"
+   ],
+   "clavier": "chiffres",
+   "indice": "Retranche 273,15 au nombre de kelvins.",
+   "explication": [
+    "θ = T − 273,15",
+    "θ = 293,15 − 273,15 = 20 °C"
+   ],
+   "verification": "293,15 − 273,15 = 20 ; contrôle : 20 + 273,15 = 293,15.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-F-006",
+   "intensite": "feu",
+   "type": "qcm",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019 (thème « Comprendre : organisation et transformation de la matière » : capacité « Connaître les échelles de température : Celsius et Kelvin. »)",
+   "notionSuperieure": "2de pro",
+   "consigne": "Choisis la bonne température.",
+   "enonce": "La glace d'eau pure fond à 0 °C. Quelle est sa température de fusion dans l'échelle Kelvin ? (T en K = θ en °C + 273,15)",
+   "choix": [
+    "273,15 K",
+    "0 K",
+    "100 K",
+    "−273,15 K"
+   ],
+   "reponse": "273,15 K",
+   "indice": "Le kelvin ne se confond pas avec le degré Celsius : il y a un décalage de 273,15.",
+   "explication": "T = 0 + 273,15 = 273,15 K. Le zéro Kelvin (0 K) est bien plus froid : il vaut −273,15 °C.",
+   "verification": "0 + 273,15 = 273,15 ; 0 K correspond à −273,15 °C, pas à 0 °C.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-F-007",
+   "intensite": "feu",
+   "type": "saisie",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019 (thème « Comprendre : organisation et transformation de la matière » : capacité « Calculer l'énergie nécessaire pour effectuer un changement d'état d'un corps pur de masse donnée. »)",
+   "notionSuperieure": "2de pro",
+   "consigne": "Calcule l'énergie, en kilojoules.",
+   "enonce": "Pour faire fondre 1 kg de glace à 0 °C, il faut 334 kJ (valeur arrondie : L = 334 kJ/kg). Quelle énergie faut-il pour faire fondre 0,5 kg de glace ? (Relation donnée : Q = m × L.) Écris Q en kJ.",
+   "reponse": "167",
+   "reponsesAcceptees": [
+    "167"
+   ],
+   "clavier": "chiffres",
+   "indice": "Q = m × L : multiplie la masse (en kg) par 334 kJ/kg.",
+   "explication": [
+    "Q = m × L",
+    "Q = 0,5 kg × 334 kJ/kg",
+    "Q = 167 kJ"
+   ],
+   "verification": "0,5 × 334 = 167 (moitié de 334).",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-F-008",
+   "intensite": "feu",
+   "type": "saisie",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019 (thème « Comprendre : organisation et transformation de la matière » : capacité « Calculer l'énergie nécessaire pour effectuer un changement d'état d'un corps pur de masse donnée. »)",
+   "notionSuperieure": "2de pro",
+   "consigne": "Calcule l'énergie, en kilojoules.",
+   "enonce": "Pour faire fondre 1 kg de glace à 0 °C, il faut 334 kJ (valeur arrondie : L = 334 kJ/kg). Quelle énergie faut-il pour faire fondre 2 kg de glace ? (Relation donnée : Q = m × L.) Écris Q en kJ.",
+   "reponse": "668",
+   "reponsesAcceptees": [
+    "668"
+   ],
+   "clavier": "chiffres",
+   "indice": "Q = m × L.",
+   "explication": [
+    "Q = m × L",
+    "Q = 2 kg × 334 kJ/kg",
+    "Q = 668 kJ"
+   ],
+   "verification": "2 × 334 = 668.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-F-009",
+   "intensite": "feu",
+   "type": "saisie",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019 (thème « Comprendre : organisation et transformation de la matière » : capacité « Calculer l'énergie nécessaire pour effectuer un changement d'état d'un corps pur de masse donnée. »)",
+   "notionSuperieure": "2de pro",
+   "consigne": "Calcule l'énergie, en kilojoules.",
+   "enonce": "Pour fondre, 250 g de glace reçoivent de l'énergie : L = 334 kJ/kg (valeur arrondie). Quelle énergie faut-il, en kJ ? (Relation donnée : Q = m × L, avec m en kg. Rappel : 250 g = 0,25 kg.)",
+   "reponse": "83,5",
+   "reponsesAcceptees": [
+    "83,5"
+   ],
+   "clavier": "chiffres",
+   "indice": "Q = m × L, avec la masse en kg.",
+   "explication": [
+    "Q = m × L",
+    "Q = 0,25 kg × 334 kJ/kg",
+    "Q = 83,5 kJ"
+   ],
+   "verification": "0,25 × 334 = 334 ÷ 4 = 83,5.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-F-010",
+   "intensite": "feu",
+   "type": "saisie",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019 (thème « Comprendre : organisation et transformation de la matière » : capacité « Calculer l'énergie nécessaire pour effectuer un changement d'état d'un corps pur de masse donnée. »)",
+   "notionSuperieure": "2de pro",
+   "consigne": "Calcule l'énergie, en kilojoules.",
+   "enonce": "Pour vaporiser 1 kg d'eau à 100 °C, il faut 2 256 kJ (valeur arrondie : L = 2 256 kJ/kg). Quelle énergie faut-il pour vaporiser 0,1 kg d'eau ? (Relation donnée : Q = m × L.) Écris Q en kJ.",
+   "reponse": "225,6",
+   "reponsesAcceptees": [
+    "225,6"
+   ],
+   "clavier": "chiffres",
+   "indice": "Q = m × L.",
+   "explication": [
+    "Q = m × L",
+    "Q = 0,1 kg × 2 256 kJ/kg",
+    "Q = 225,6 kJ"
+   ],
+   "verification": "0,1 × 2256 = 2256 ÷ 10 = 225,6.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-F-011",
+   "intensite": "feu",
+   "type": "saisie",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019 (thème « Comprendre : organisation et transformation de la matière » : capacité « Calculer l'énergie nécessaire pour effectuer un changement d'état d'un corps pur de masse donnée. »)",
+   "notionSuperieure": "2de pro",
+   "consigne": "Calcule l'énergie, en kilojoules.",
+   "enonce": "Pour vaporiser 1 kg d'eau à 100 °C, il faut 2 256 kJ (valeur arrondie : L = 2 256 kJ/kg). Quelle énergie faut-il pour vaporiser 2 kg d'eau ? (Relation donnée : Q = m × L.) Écris Q en kJ.",
+   "reponse": "4512",
+   "reponsesAcceptees": [
+    "4512"
+   ],
+   "clavier": "chiffres",
+   "indice": "Q = m × L.",
+   "explication": [
+    "Q = m × L",
+    "Q = 2 kg × 2 256 kJ/kg",
+    "Q = 4 512 kJ"
+   ],
+   "verification": "2 × 2256 = 4512.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-F-012",
+   "intensite": "feu",
+   "type": "saisie",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019 (thème « Comprendre : organisation et transformation de la matière » : capacité « Calculer l'énergie nécessaire pour effectuer un changement d'état d'un corps pur de masse donnée. »)",
+   "notionSuperieure": "2de pro",
+   "consigne": "Calcule la masse, en kilogrammes.",
+   "enonce": "Pour faire fondre 1 kg de glace, il faut 334 kJ (L = 334 kJ/kg, valeur arrondie). Une quantité de glace reçoit 1 002 kJ pour fondre entièrement. Quelle est sa masse, en kg ? (Relation donnée : Q = m × L, donc m = Q ÷ L.)",
+   "reponse": "3",
+   "reponsesAcceptees": [
+    "3"
+   ],
+   "clavier": "chiffres",
+   "indice": "m = Q ÷ L.",
+   "explication": [
+    "m = Q ÷ L",
+    "m = 1 002 kJ ÷ 334 kJ/kg",
+    "m = 3 kg"
+   ],
+   "verification": "1002 ÷ 334 = 3 ; contrôle : 3 × 334 = 1002.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-F-013",
+   "intensite": "feu",
+   "type": "vrai-faux",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019 (thème « Comprendre : organisation et transformation de la matière » : capacité « Savoir qu'un changement d'état nécessite un transfert thermique »)",
+   "notionSuperieure": "2de pro",
+   "consigne": "Vrai ou faux ?",
+   "enonce": "Pour faire fondre un glaçon à 0 °C, il faut lui fournir de l'énergie sous forme de transfert thermique.",
+   "reponse": true,
+   "indice": "Pense à la chaleur qui fait fondre le glaçon.",
+   "explication": "Vrai : un changement d'état nécessite un transfert thermique. Le glaçon reçoit de l'énergie de l'air ou de la boisson qui l'entoure.",
+   "verification": "Capacité du programme de 2de pro citée : un changement d'état nécessite un transfert thermique ; la fusion absorbe de l'énergie.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-F-014",
+   "intensite": "feu",
+   "type": "vrai-faux",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019 (thème « Comprendre : organisation et transformation de la matière » : capacité « Savoir qu'un changement d'état nécessite un transfert thermique »)",
+   "notionSuperieure": "2de pro",
+   "consigne": "Vrai ou faux ?",
+   "enonce": "Pendant que l'eau pure bout à 100 °C, sa température ne change pas : l'eau ne reçoit donc aucune énergie.",
+   "reponse": false,
+   "indice": "La température reste constante, mais la casserole est toujours sur le feu.",
+   "explication": "Faux : l'eau continue à recevoir de l'énergie par transfert thermique. Cette énergie sert à changer l'état de l'eau (liquide → gaz), pas à augmenter sa température.",
+   "verification": "Palier de température d'un corps pur pendant le changement d'état (cycle 4) et transfert thermique nécessaire au changement d'état (2de pro) : la température constante n'implique pas une énergie nulle.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-F-015",
+   "intensite": "feu",
+   "type": "qcm",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019 (thème « Comprendre : organisation et transformation de la matière » : capacité « Savoir que l'énergie échangée sous forme thermique s'exprime en joule. »)",
+   "notionSuperieure": "2de pro",
+   "consigne": "Choisis l'unité.",
+   "enonce": "Dans quelle unité s'exprime l'énergie échangée sous forme de transfert thermique lors d'un changement d'état ?",
+   "choix": [
+    "Le joule (J)",
+    "Le newton (N)",
+    "Le degré Celsius (°C)",
+    "Le watt (W)"
+   ],
+   "reponse": "Le joule (J)",
+   "indice": "Le kilojoule en est un multiple.",
+   "explication": "L'énergie échangée sous forme thermique s'exprime en joule (J), ou en kilojoule (kJ = 1 000 J).",
+   "verification": "Capacité citée : l'énergie échangée sous forme thermique s'exprime en joule. Le newton mesure une force, le °C une température, le watt une puissance.",
+   "statut": "relu"
   }
  ]
 }
