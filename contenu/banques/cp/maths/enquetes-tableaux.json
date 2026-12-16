@@ -1,0 +1,1254 @@
+{
+  "plateau": {
+    "id": "cp-maths-enquetes-tableaux",
+    "titre": "Enquêtes et tableaux",
+    "niveau": "cp",
+    "matiere": "maths",
+    "attendus": [
+      "CP-MA-28"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CP-MA-P11-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Il y en a le plus de quoi ?",
+      "consigneOrale": "Dans le diagramme, il y a trois pommes, cinq bananes et deux fraises. Il y en a le plus de quoi ? Les choix : banane, pomme ou fraise.",
+      "enonce": "🍎 : ■■■\n🍌 : ■■■■■\n🍓 : ■■",
+      "choix": [
+        "🍌 banane",
+        "🍎 pomme",
+        "🍓 fraise"
+      ],
+      "reponse": "🍌 banane",
+      "indice": "Cherche la ligne la plus longue, ou le plus grand nombre.",
+      "explication": "5 est le plus grand nombre : il y a le plus de bananes.",
+      "verification": "Valeurs : pomme 3, banane 5, fraise 2 ; maximum 5, unique, pour banane.",
+      "chronoSecondes": 30,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Il y en a le moins de quoi ?",
+      "consigneOrale": "Dans le diagramme, il y a quatre chats, six chiens et trois poissons. Il y en a le moins de quoi ? Les choix : chat, chien ou poisson.",
+      "enonce": "🐱 : ■■■■\n🐶 : ■■■■■ ■\n🐟 : ■■■",
+      "choix": [
+        "🐱 chat",
+        "🐶 chien",
+        "🐟 poisson"
+      ],
+      "reponse": "🐟 poisson",
+      "indice": "Cherche la ligne la plus courte, ou le plus petit nombre.",
+      "explication": "3 est le plus petit nombre : il y a le moins de poissons.",
+      "verification": "Valeurs : chat 4, chien 6, poisson 3 ; minimum 3, unique, pour poisson.",
+      "chronoSecondes": 30,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-N-003",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Combien y a-t-il de voitures ?",
+      "consigneOrale": "Dans le diagramme, il y a quatre ballons, sept voitures et deux étoiles. Combien y a-t-il de voitures ? Écris le nombre.",
+      "enonce": "⚽ : ■■■■\n🚗 : ■■■■■ ■■\n⭐ : ■■",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les carrés de la bonne ligne, un par un.",
+      "explication": "Il y a 7 voitures.",
+      "verification": "Ligne voiture : 7.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-N-004",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans le diagramme, il y a six pommes, quatre poires et trois cerises. Il y a plus de pommes que de poires. Vrai ou faux ?",
+      "enonce": "🍎 : ■■■■■ ■\n🍐 : ■■■■\n🍒 : ■■■\nIl y a plus de 🍎 que de 🍐.",
+      "reponse": true,
+      "indice": "Lis le nombre de 🍎 et le nombre de 🍐, puis compare.",
+      "explication": "pomme : 6 ; poire : 4. Vrai : il y a plus de pommes que de poires.",
+      "verification": "6 > 4 ; l'affirmation « plus » est vraie.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-N-005",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Combien y en a-t-il en tout ?",
+      "consigneOrale": "Dans le diagramme, il y a trois lapins et cinq oiseaux. Combien y en a-t-il en tout ? Écris le nombre.",
+      "enonce": "🐰 : ■■■\n🐦 : ■■■■■",
+      "reponse": "8",
+      "reponsesAcceptees": [
+        "8"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne le nombre de chaque ligne.",
+      "explication": "3 + 5 = 8. Il y en a 8 en tout.",
+      "verification": "3 + 5 = 8.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Il y a autant de quoi que d'oranges ?",
+      "consigneOrale": "Dans le diagramme, il y a quatre oranges, six bananes et quatre poires. Il y a autant de quoi que d'oranges ? Les choix : poire ou banane.",
+      "enonce": "🍊 : ■■■■\n🍌 : ■■■■■ ■\n🍐 : ■■■■",
+      "choix": [
+        "🍐 poire",
+        "🍌 banane"
+      ],
+      "reponse": "🍐 poire",
+      "indice": "Cherche une ligne qui a la même longueur.",
+      "explication": "quatre oranges : 4. Il y a aussi 4 poires.",
+      "verification": "orange 4 ; poire 4 ; les autres lignes sont différentes de 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Il y en a le plus de quoi ?",
+      "consigneOrale": "Dans le diagramme, il y a cinq chats, huit chiens, trois lapins et six oiseaux. Il y en a le plus de quoi ? Les choix : lapin, oiseau, chien ou chat.",
+      "enonce": "🐱 : ■■■■■\n🐶 : ■■■■■ ■■■\n🐰 : ■■■\n🐦 : ■■■■■ ■",
+      "choix": [
+        "🐰 lapin",
+        "🐦 oiseau",
+        "🐶 chien",
+        "🐱 chat"
+      ],
+      "reponse": "🐶 chien",
+      "indice": "Cherche la ligne la plus longue, ou le plus grand nombre.",
+      "explication": "8 est le plus grand nombre : il y a le plus de chiens.",
+      "verification": "Valeurs : chat 5, chien 8, lapin 3, oiseau 6 ; maximum 8, unique, pour chien.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans le diagramme, il y a cinq vélos, trois maisons et six étoiles. Il y a moins d'étoiles que de vélos. Vrai ou faux ?",
+      "enonce": "🚲 : ■■■■■\n🏠 : ■■■\n⭐ : ■■■■■ ■\nIl y a moins de ⭐ que de 🚲.",
+      "reponse": false,
+      "indice": "Lis le nombre de ⭐ et le nombre de 🚲, puis compare.",
+      "explication": "étoile : 6 ; vélo : 5. Faux : il y a plus d'étoiles que de vélos.",
+      "verification": "6 > 5 ; l'affirmation « moins » est fausse.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-N-009",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Relie chaque ligne à son nombre.",
+      "consigneOrale": "Dans le diagramme, il y a trois pommes, cinq bananes, deux fraises et quatre cerises. Relie chaque ligne à son nombre.",
+      "enonce": "🍎 : ■■■\n🍌 : ■■■■■\n🍓 : ■■\n🍒 : ■■■■",
+      "paires": [
+        [
+          "🍎 pomme",
+          "3"
+        ],
+        [
+          "🍌 banane",
+          "5"
+        ],
+        [
+          "🍓 fraise",
+          "2"
+        ],
+        [
+          "🍒 cerise",
+          "4"
+        ]
+      ],
+      "indice": "Prends une ligne, compte-la ou lis son nombre, puis cherche ce nombre.",
+      "explication": "pommes : 3 ; bananes : 5 ; fraises : 2 ; cerises : 4.",
+      "verification": "pomme 3 ; banane 5 ; fraise 2 ; cerise 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-N-010",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Complète avec les bons nombres.",
+      "consigneOrale": "Dans le diagramme, il y a cinq oranges et trois poires. Complète avec les bons nombres, dans l'ordre : orange et poire. Les nombres proposés : trois, quatre, six et cinq.",
+      "enonce": "🍊 : ■■■■■\n🍐 : ■■■",
+      "texte": "Il y a ___ 🍊 et ___ 🍐.",
+      "etiquettes": [
+        "3",
+        "4",
+        "6",
+        "5"
+      ],
+      "reponses": [
+        "5",
+        "3"
+      ],
+      "indice": "Un trou par ligne, dans l'ordre du dessin.",
+      "explication": "5 oranges, 3 poires.",
+      "verification": "Valeurs lues : 5, 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-N-011",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Combien de votes pour 🍎 ?",
+      "consigneOrale": "Les enfants ont voté, un vote chacun : pomme, banane, pomme, fraise, pomme, banane et pomme. Combien de votes pour pomme ? Écris le nombre.",
+      "enonce": "Votes : 🍎 🍌 🍎 🍓 🍎 🍌 🍎",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Barre chaque vote de la bonne image dans ta tête, une à une.",
+      "explication": "Il y a 4 votes pour pomme.",
+      "verification": "Recompte : 1:pomme 2:banane 3:pomme 4:fraise 5:pomme 6:banane 7:pomme ; pomme = 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-N-012",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Combien de ronds bleus ?",
+      "consigneOrale": "Voici un tableau. Les carrés : rouges deux, bleus trois. Les ronds : rouges quatre, bleus deux. Combien y a-t-il de ronds bleus ? Écris le nombre.",
+      "enonce": "🔴 rouge, 🔵 bleu\nCarrés : 🔴 2 | 🔵 3\nRonds : 🔴 4 | 🔵 2",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Trouve la ligne, puis la colonne : la case est au croisement.",
+      "explication": "À la ligne « Les ronds » et la colonne « bleus » : 2.",
+      "verification": "Case lue : 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Il y a plus de quoi ?",
+      "consigneOrale": "Voici un tableau. Les carrés : rouges deux, bleus trois. Les ronds : rouges quatre, bleus deux. Il y a plus de carrés ou plus de ronds ? Les choix : Carrés ou Ronds.",
+      "enonce": "🔴 rouge, 🔵 bleu\nCarrés : 🔴 2 | 🔵 3\nRonds : 🔴 4 | 🔵 2",
+      "choix": [
+        "Carrés",
+        "Ronds"
+      ],
+      "reponse": "Ronds",
+      "indice": "Additionne chaque ligne, puis compare les deux totaux.",
+      "explication": "Carrés : 5 ; Ronds : 6.",
+      "verification": "2 + 3 = 5 ; 4 + 2 = 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-N-014",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Plus de 4 ou moins de 4 ?",
+      "consigneOrale": "Dans le diagramme, il y a deux pommes, six bananes, cinq fraises, trois cerises et une poire. Pour chaque ligne, dis s'il y en a plus de quatre ou moins de quatre. Les lignes : pomme, banane, fraise, cerise et poire.",
+      "enonce": "🍎 : ■■\n🍌 : ■■■■■ ■\n🍓 : ■■■■■\n🍒 : ■■■\n🍐 : ■",
+      "bacs": [
+        "Plus de 4",
+        "Moins de 4"
+      ],
+      "cartes": [
+        {
+          "texte": "🍎 pomme",
+          "bac": "Moins de 4"
+        },
+        {
+          "texte": "🍌 banane",
+          "bac": "Plus de 4"
+        },
+        {
+          "texte": "🍓 fraise",
+          "bac": "Plus de 4"
+        },
+        {
+          "texte": "🍒 cerise",
+          "bac": "Moins de 4"
+        },
+        {
+          "texte": "🍐 poire",
+          "bac": "Moins de 4"
+        }
+      ],
+      "indice": "Compare chaque nombre à 4.",
+      "explication": "pomme : 2 < 4 ; banane : 6 > 4 ; fraise : 5 > 4 ; cerise : 3 < 4 ; poire : 1 < 4.",
+      "verification": "2 < 4 ; 6 > 4 ; 5 > 4 ; 3 < 4 ; 1 < 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Il y en a le moins de quoi ?",
+      "consigneOrale": "Dans le diagramme, il y a sept étoiles, trois ballons, cinq voitures, neuf vélos et quatre maisons. Il y en a le moins de quoi ? Les choix : voiture, vélo, ballon ou étoile.",
+      "enonce": "⭐ : ■■■■■ ■■\n⚽ : ■■■\n🚗 : ■■■■■\n🚲 : ■■■■■ ■■■■\n🏠 : ■■■■",
+      "choix": [
+        "🚗 voiture",
+        "🚲 vélo",
+        "⚽ ballon",
+        "⭐ étoile"
+      ],
+      "reponse": "⚽ ballon",
+      "indice": "Cherche la ligne la plus courte, ou le plus petit nombre.",
+      "explication": "3 est le plus petit nombre : il y a le moins de ballons.",
+      "verification": "Valeurs : étoile 7, ballon 3, voiture 5, vélo 9, maison 4 ; minimum 3, unique, pour ballon.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-N-016",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Combien y a-t-il de chats ?",
+      "consigneOrale": "Dans le diagramme, il y a neuf chats, six chiens et quatre lapins. Combien y a-t-il de chats ? Écris le nombre.",
+      "enonce": "🐱 : ■■■■■ ■■■■\n🐶 : ■■■■■ ■\n🐰 : ■■■■",
+      "reponse": "9",
+      "reponsesAcceptees": [
+        "9"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les carrés de la bonne ligne, un par un.",
+      "explication": "Il y a 9 chats.",
+      "verification": "Ligne chat : 9.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans le diagramme, il y a cinq fraises, cinq cerises et trois poires. Il y a autant de fraises que de cerises. Vrai ou faux ?",
+      "enonce": "🍓 : ■■■■■\n🍒 : ■■■■■\n🍐 : ■■■\nIl y a autant de 🍓 que de 🍒.",
+      "reponse": true,
+      "indice": "Lis le nombre de 🍓 et le nombre de 🍒, puis compare.",
+      "explication": "fraise : 5 ; cerise : 5. Vrai : il y a autant de fraises que de cerises.",
+      "verification": "5 = 5 ; l'affirmation « autant » est vraie.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-N-018",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Combien y en a-t-il en tout ?",
+      "consigneOrale": "Dans le diagramme, il y a quatre pommes, cinq bananes, trois fraises et deux cerises. Combien y en a-t-il en tout ? Écris le nombre.",
+      "enonce": "🍎 : ■■■■\n🍌 : ■■■■■\n🍓 : ■■■\n🍒 : ■■",
+      "reponse": "14",
+      "reponsesAcceptees": [
+        "14"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne le nombre de chaque ligne.",
+      "explication": "4 + 5 + 3 + 2 = 14. Il y en a 14 en tout.",
+      "verification": "4 + 5 + 3 + 2 = 14.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Il y en a le plus de quoi ?",
+      "consigneOrale": "Dans le tableau, il y a six chats, quatre chiens et sept lapins. Il y en a le plus de quoi ? Les choix : lapin, chat ou chien.",
+      "enonce": "🐱 chats : 6\n🐶 chiens : 4\n🐰 lapins : 7",
+      "choix": [
+        "🐰 lapin",
+        "🐱 chat",
+        "🐶 chien"
+      ],
+      "reponse": "🐰 lapin",
+      "indice": "Cherche la ligne la plus longue, ou le plus grand nombre.",
+      "explication": "7 est le plus grand nombre : il y a le plus de lapins.",
+      "verification": "Valeurs : chat 6, chien 4, lapin 7 ; maximum 7, unique, pour lapin.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-N-020",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans le tableau, il y a huit oranges, cinq poires, trois bananes et six pommes. Il y a moins de poires que de bananes. Vrai ou faux ?",
+      "enonce": "🍊 oranges : 8\n🍐 poires : 5\n🍌 bananes : 3\n🍎 pommes : 6\nIl y a moins de 🍐 que de 🍌.",
+      "reponse": false,
+      "indice": "Lis le nombre de 🍐 et le nombre de 🍌, puis compare.",
+      "explication": "poire : 5 ; banane : 3. Faux : il y a plus de poires que de bananes.",
+      "verification": "5 > 3 ; l'affirmation « moins » est fausse.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-B-001",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Range du plus nombreux au moins nombreux.",
+      "consigneOrale": "Dans le diagramme, il y a sept pommes, quatre bananes, neuf fraises et deux cerises. Range du plus nombreux au moins nombreux. Les lignes : pomme, banane, fraise et cerise.",
+      "enonce": "🍎 : ■■■■■ ■■\n🍌 : ■■■■\n🍓 : ■■■■■ ■■■■\n🍒 : ■■",
+      "ordre": [
+        "🍓 fraise",
+        "🍎 pomme",
+        "🍌 banane",
+        "🍒 cerise"
+      ],
+      "indice": "Commence par la ligne la plus longue.",
+      "explication": "fraise (9) > pomme (7) > banane (4) > cerise (2).",
+      "verification": "Valeurs toutes différentes, ordre décroissant : 9, 7, 4, 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-B-002",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Range du moins nombreux au plus nombreux.",
+      "consigneOrale": "Dans le diagramme, il y a six chats, onze chiens, trois lapins, huit oiseaux et cinq poissons. Range du moins nombreux au plus nombreux. Les lignes : chat, chien, lapin, oiseau et poisson.",
+      "enonce": "🐱 : ■■■■■ ■\n🐶 : ■■■■■ ■■■■■ ■\n🐰 : ■■■\n🐦 : ■■■■■ ■■■\n🐟 : ■■■■■",
+      "ordre": [
+        "🐰 lapin",
+        "🐟 poisson",
+        "🐱 chat",
+        "🐦 oiseau",
+        "🐶 chien"
+      ],
+      "indice": "Commence par la ligne la plus courte.",
+      "explication": "lapin (3) < poisson (5) < chat (6) < oiseau (8) < chien (11).",
+      "verification": "Valeurs toutes différentes, ordre croissant : 3, 5, 6, 8, 11.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Combien y en a-t-il en tout ?",
+      "consigneOrale": "Dans le diagramme, il y a douze pommes, neuf bananes, sept fraises et cinq poires. Combien y en a-t-il en tout ? Écris le nombre.",
+      "enonce": "🍎 : ■■■■■ ■■■■■ ■■\n🍌 : ■■■■■ ■■■■\n🍓 : ■■■■■ ■■\n🍐 : ■■■■■",
+      "reponse": "33",
+      "reponsesAcceptees": [
+        "33"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne le nombre de chaque ligne.",
+      "explication": "12 + 9 + 7 + 5 = 33. Il y en a 33 en tout.",
+      "verification": "12 + 9 + 7 + 5 = 33.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Quelles lignes sont égales ?",
+      "consigneOrale": "Dans le diagramme, il y a six pommes, neuf bananes, six fraises et quatre cerises. Quelles deux lignes ont autant l'une que l'autre ? Les choix : pomme et banane ; banane et cerise ; pomme et fraise.",
+      "enonce": "🍎 : ■■■■■ ■\n🍌 : ■■■■■ ■■■■\n🍓 : ■■■■■ ■\n🍒 : ■■■■",
+      "choix": [
+        "🍎 et 🍌",
+        "🍌 et 🍒",
+        "🍎 et 🍓"
+      ],
+      "reponse": "🍎 et 🍓",
+      "indice": "Cherche deux lignes de même longueur.",
+      "explication": "Pommes : 6 ; fraises : 6. Les deux lignes sont égales.",
+      "verification": "Valeurs 6, 9, 6, 4 : seules les pommes et les fraises sont égales (6 = 6).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-B-005",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans le diagramme, il y a huit voitures, neuf vélos et huit ballons. Il y a autant de voitures que de vélos. Vrai ou faux ?",
+      "enonce": "🚗 : ■■■■■ ■■■\n🚲 : ■■■■■ ■■■■\n⚽ : ■■■■■ ■■■\nIl y a autant de 🚗 que de 🚲.",
+      "reponse": false,
+      "indice": "Lis le nombre de 🚗 et le nombre de 🚲, puis compare.",
+      "explication": "voiture : 8 ; vélo : 9. Faux : il y a moins de voitures que de vélos.",
+      "verification": "8 < 9 ; l'affirmation « autant » est fausse.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Combien y en a-t-il en tout ?",
+      "consigneOrale": "Dans le diagramme, il y a dix chats, huit chiens, six lapins, onze oiseaux et quatre poissons. Combien y en a-t-il en tout ? Écris le nombre.",
+      "enonce": "🐱 : ■■■■■ ■■■■■\n🐶 : ■■■■■ ■■■\n🐰 : ■■■■■ ■\n🐦 : ■■■■■ ■■■■■ ■\n🐟 : ■■■■",
+      "reponse": "39",
+      "reponsesAcceptees": [
+        "39"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne le nombre de chaque ligne.",
+      "explication": "10 + 8 + 6 + 11 + 4 = 39. Il y en a 39 en tout.",
+      "verification": "10 + 8 + 6 + 11 + 4 = 39.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Il y en a le plus de quoi ?",
+      "consigneOrale": "Dans le diagramme, il y a treize étoiles, onze ballons, douze maisons et neuf voitures. Il y en a le plus de quoi ? Les choix : maison, voiture, étoile ou ballon.",
+      "enonce": "⭐ : ■■■■■ ■■■■■ ■■■\n⚽ : ■■■■■ ■■■■■ ■\n🏠 : ■■■■■ ■■■■■ ■■\n🚗 : ■■■■■ ■■■■",
+      "choix": [
+        "🏠 maison",
+        "🚗 voiture",
+        "⭐ étoile",
+        "⚽ ballon"
+      ],
+      "reponse": "⭐ étoile",
+      "indice": "Cherche la ligne la plus longue, ou le plus grand nombre.",
+      "explication": "13 est le plus grand nombre : il y a le plus d'étoiles.",
+      "verification": "Valeurs : étoile 13, ballon 11, maison 12, voiture 9 ; maximum 13, unique, pour étoile.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Combien de pommes et de bananes ensemble ?",
+      "consigneOrale": "Dans le diagramme, il y a sept pommes, cinq bananes et huit fraises. Combien de pommes et de bananes y a-t-il ensemble ? Écris le nombre.",
+      "enonce": "🍎 : ■■■■■ ■■\n🍌 : ■■■■■\n🍓 : ■■■■■ ■■■",
+      "reponse": "12",
+      "reponsesAcceptees": [
+        "12"
+      ],
+      "clavier": "chiffres",
+      "indice": "Ne regarde que les lignes 🍎 et 🍌.",
+      "explication": "7 + 5 = 12.",
+      "verification": "7 + 5 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-B-009",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Complète avec les bons nombres.",
+      "consigneOrale": "Dans le diagramme, il y a huit pommes, cinq bananes et six fraises. Complète avec les bons nombres, dans l'ordre : pomme, banane et fraise. Les nombres proposés : cinq, six, sept et huit.",
+      "enonce": "🍎 : ■■■■■ ■■■\n🍌 : ■■■■■\n🍓 : ■■■■■ ■",
+      "texte": "Il y a ___ 🍎, ___ 🍌 et ___ 🍓.",
+      "etiquettes": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "reponses": [
+        "8",
+        "5",
+        "6"
+      ],
+      "indice": "Un trou par ligne, dans l'ordre du dessin.",
+      "explication": "8 pommes, 5 bananes, 6 fraises.",
+      "verification": "Valeurs lues : 8, 5, 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-B-010",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Range du plus nombreux au moins nombreux.",
+      "consigneOrale": "Dans le tableau, il y a douze voitures, sept vélos, dix ballons et trois étoiles. Range du plus nombreux au moins nombreux. Les lignes : voiture, vélo, ballon et étoile.",
+      "enonce": "🚗 voitures : 12\n🚲 vélos : 7\n⚽ ballons : 10\n⭐ étoiles : 3",
+      "ordre": [
+        "🚗 voiture",
+        "⚽ ballon",
+        "🚲 vélo",
+        "⭐ étoile"
+      ],
+      "indice": "Commence par la ligne la plus longue.",
+      "explication": "voiture (12) > ballon (10) > vélo (7) > étoile (3).",
+      "verification": "Valeurs toutes différentes, ordre décroissant : 12, 10, 7, 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Quelles lignes sont égales ?",
+      "consigneOrale": "Dans le tableau, il y a cinq oranges, huit poires, cinq bananes et sept pommes. Quelles deux lignes ont le même nombre ? Les choix : orange et poire ; orange et banane ; poire et pomme.",
+      "enonce": "🍊 oranges : 5\n🍐 poires : 8\n🍌 bananes : 5\n🍎 pommes : 7",
+      "choix": [
+        "🍊 et 🍐",
+        "🍊 et 🍌",
+        "🍐 et 🍎"
+      ],
+      "reponse": "🍊 et 🍌",
+      "indice": "Cherche deux lignes qui ont le même nombre écrit.",
+      "explication": "Oranges : 5 ; bananes : 5. Même nombre.",
+      "verification": "Valeurs 5, 8, 5, 7 : seules les oranges et les bananes sont égales (5 = 5).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans le diagramme, il y a neuf lapins, douze oiseaux et neuf chiens. Il y a moins de lapins que d'oiseaux. Vrai ou faux ?",
+      "enonce": "🐰 : ■■■■■ ■■■■\n🐦 : ■■■■■ ■■■■■ ■■\n🐶 : ■■■■■ ■■■■\nIl y a moins de 🐰 que de 🐦.",
+      "reponse": true,
+      "indice": "Lis le nombre de 🐰 et le nombre de 🐦, puis compare.",
+      "explication": "lapin : 9 ; oiseau : 12. Vrai : il y a moins de lapins que d'oiseaux.",
+      "verification": "9 < 12 ; l'affirmation « moins » est vraie.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Quelle image a gagné ?",
+      "consigneOrale": "Les enfants ont voté, un vote chacun : fraise, pomme, fraise, banane, fraise, pomme, fraise, banane, fraise et pomme. Quelle image a le plus de votes ? Les choix : fraise, pomme ou banane.",
+      "enonce": "Votes : 🍓 🍎 🍓 🍌 🍓 🍎 🍓 🍌 🍓 🍎",
+      "choix": [
+        "🍓 fraise",
+        "🍎 pomme",
+        "🍌 banane"
+      ],
+      "reponse": "🍓 fraise",
+      "indice": "Compte les votes de chaque image, puis compare.",
+      "explication": "fraise : 5, pomme : 3, banane : 2. La fraise a le plus de votes.",
+      "verification": "Total 10 votes = 5 + 3 + 2 ; maximum 5, unique.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-B-014",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Combien de bleus en tout ?",
+      "consigneOrale": "Voici un tableau. Les carrés : rouges cinq, bleus trois. Les ronds : rouges deux, bleus six. Combien y a-t-il de pièces bleues en tout ? Écris le nombre.",
+      "enonce": "🔴 rouge, 🔵 bleu\nCarrés : 🔴 5 | 🔵 3\nRonds : 🔴 2 | 🔵 6",
+      "reponse": "9",
+      "reponsesAcceptees": [
+        "9"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne les nombres de toute la colonne.",
+      "explication": "3 + 6 = 9.",
+      "verification": "3 + 6 = 9.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-B-015",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Combien y en a-t-il en tout ?",
+      "consigneOrale": "Voici un tableau. Les carrés : rouges cinq, bleus trois. Les ronds : rouges deux, bleus six. Combien y en a-t-il en tout ? Écris le nombre.",
+      "enonce": "🔴 rouge, 🔵 bleu\nCarrés : 🔴 5 | 🔵 3\nRonds : 🔴 2 | 🔵 6",
+      "reponse": "16",
+      "reponsesAcceptees": [
+        "16"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne toutes les cases du tableau.",
+      "explication": "5 + 3 + 2 + 6 = 16.",
+      "verification": "5 + 3 + 2 + 6 = 16.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-B-016",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans le diagramme, il y a neuf pommes, huit bananes, six fraises et trois cerises. Il y a plus de pommes que de bananes. Vrai ou faux ?",
+      "enonce": "🍎 : ■■■■■ ■■■■\n🍌 : ■■■■■ ■■■\n🍓 : ■■■■■ ■\n🍒 : ■■■\nIl y a plus de 🍎 que de 🍌.",
+      "reponse": true,
+      "indice": "Lis le nombre de 🍎 et le nombre de 🍌, puis compare.",
+      "explication": "pomme : 9 ; banane : 8. Vrai : il y a plus de pommes que de bananes.",
+      "verification": "9 > 8 ; l'affirmation « plus » est vraie.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-B-017",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Complète : les deux nombres, puis le total.",
+      "consigneOrale": "Dans le diagramme, il y a neuf pommes et six bananes. Complète : le nombre de pommes, le nombre de bananes, puis le total des deux. Les nombres proposés : six, quinze, trois et neuf.",
+      "enonce": "🍎 : ■■■■■ ■■■■\n🍌 : ■■■■■ ■",
+      "texte": "Il y a ___ 🍎 et ___ 🍌. Ensemble : ___.",
+      "etiquettes": [
+        "6",
+        "15",
+        "3",
+        "9"
+      ],
+      "reponses": [
+        "9",
+        "6",
+        "15"
+      ],
+      "indice": "Le dernier trou est la somme des deux premiers.",
+      "explication": "9 + 6 = 15.",
+      "verification": "9 + 6 = 15.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Il y en a le moins de quoi ?",
+      "consigneOrale": "Dans le tableau, il y a quatorze chats, neuf chiens, douze lapins et cinq oiseaux. Il y en a le moins de quoi ? Les choix : chat, chien, lapin ou oiseau.",
+      "enonce": "🐱 chats : 14\n🐶 chiens : 9\n🐰 lapins : 12\n🐦 oiseaux : 5",
+      "choix": [
+        "🐱 chat",
+        "🐶 chien",
+        "🐰 lapin",
+        "🐦 oiseau"
+      ],
+      "reponse": "🐦 oiseau",
+      "indice": "Cherche la ligne la plus courte, ou le plus petit nombre.",
+      "explication": "5 est le plus petit nombre : il y a le moins d'oiseaux.",
+      "verification": "Valeurs : chat 14, chien 9, lapin 12, oiseau 5 ; minimum 5, unique, pour oiseau.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-B-019",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Range du plus de votes au moins de votes.",
+      "consigneOrale": "Les enfants ont voté, un vote chacun : chat, chien, chat, lapin, chien, chat, chat, lapin et chien. Range les images, de celle qui a le plus de votes à celle qui en a le moins. Les images : chat, chien et lapin.",
+      "enonce": "Votes : 🐱 🐶 🐱 🐰 🐶 🐱 🐱 🐰 🐶",
+      "ordre": [
+        "🐱 chat",
+        "🐶 chien",
+        "🐰 lapin"
+      ],
+      "indice": "Compte d'abord les votes de chaque image.",
+      "explication": "chat (4) > chien (3) > lapin (2).",
+      "verification": "Totaux : chat 4, chien 3, lapin 2 ; somme 9.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-B-020",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Organisation et gestion de données (recueillir des réponses, moins de quarante personnes, deux à cinq valeurs ; les ranger dans un tableau et un diagramme en barres ; lire avec « le plus, le moins, autant que, plus que, moins que » ; compléter un tableau à double entrée)",
+      "consigne": "Combien d'enfants ont voté ?",
+      "consigneOrale": "Les enfants ont voté, un vote chacun : pomme, banane, pomme, fraise, banane, pomme, fraise, pomme, banane, cerise et pomme. Combien d'enfants ont voté ? Un vote par enfant. Écris le nombre.",
+      "enonce": "Votes : 🍎 🍌 🍎 🍓 🍌 🍎 🍓 🍎 🍌 🍒 🍎",
+      "reponse": "11",
+      "reponsesAcceptees": [
+        "11"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un vote = un enfant. Compte toutes les images.",
+      "explication": "Il y a 11 votes, donc 11 enfants.",
+      "verification": "Recompte des images : 11.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Organisation et gestion de données (lire un diagramme en barres ou un tableau à double entrée qu'on n'a pas construit, population inférieure à cent)",
+      "notionSuperieure": "CE1",
+      "consigne": "Il y en a le plus de quoi ?",
+      "consigneOrale": "Dans le tableau, il y a dix-huit chats, vingt-cinq chiens, douze lapins et vingt-et-un oiseaux. Il y en a le plus de quoi ? Les choix : chien, chat, lapin ou oiseau.",
+      "enonce": "🐱 chats : 18\n🐶 chiens : 25\n🐰 lapins : 12\n🐦 oiseaux : 21",
+      "choix": [
+        "🐶 chien",
+        "🐱 chat",
+        "🐰 lapin",
+        "🐦 oiseau"
+      ],
+      "reponse": "🐶 chien",
+      "indice": "Cherche la ligne la plus longue, ou le plus grand nombre.",
+      "explication": "25 est le plus grand nombre : il y a le plus de chiens.",
+      "verification": "Valeurs : chat 18, chien 25, lapin 12, oiseau 21 ; maximum 25, unique, pour chien.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Organisation et gestion de données (lire un diagramme en barres ou un tableau à double entrée qu'on n'a pas construit, population inférieure à cent)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien y en a-t-il en tout ?",
+      "consigneOrale": "Dans le tableau, il y a quatorze pommes, vingt-deux bananes, dix-huit fraises et neuf cerises. Combien y en a-t-il en tout ? Écris le nombre.",
+      "enonce": "🍎 pommes : 14\n🍌 bananes : 22\n🍓 fraises : 18\n🍒 cerises : 9",
+      "reponse": "63",
+      "reponsesAcceptees": [
+        "63"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne le nombre de chaque ligne.",
+      "explication": "14 + 22 + 18 + 9 = 63. Il y en a 63 en tout.",
+      "verification": "14 + 22 + 18 + 9 = 63.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Organisation et gestion de données et La résolution de problèmes (problèmes de comparaison « de plus, de moins » ; lire un diagramme en barres ou un tableau à double entrée qu'on n'a pas construit, population inférieure à cent)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien de chats de plus que de chiens ?",
+      "consigneOrale": "Dans le tableau, il y a vingt-cinq chats et dix-sept chiens. Combien y a-t-il de chats de plus que de chiens ? Écris le nombre.",
+      "enonce": "🐱 chats : 25\n🐶 chiens : 17",
+      "reponse": "8",
+      "reponsesAcceptees": [
+        "8"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pour savoir de combien un nombre est plus grand, on enlève le plus petit.",
+      "explication": "25 − 17 = 8. Il y a 8 chats de plus.",
+      "verification": "25 − 17 = 8 ; contrôle 17 + 8 = 25.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Organisation et gestion de données et La résolution de problèmes (problèmes de comparaison « de plus, de moins » ; lire un diagramme en barres ou un tableau à double entrée qu'on n'a pas construit, population inférieure à cent)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien de vélos de plus que de voitures ?",
+      "consigneOrale": "Dans le tableau, il y a trente-deux vélos et dix-neuf voitures. Combien y a-t-il de vélos de plus que de voitures ? Écris le nombre.",
+      "enonce": "🚲 vélos : 32\n🚗 voitures : 19",
+      "reponse": "13",
+      "reponsesAcceptees": [
+        "13"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pour savoir de combien un nombre est plus grand, on enlève le plus petit.",
+      "explication": "32 − 19 = 13. Il y a 13 vélos de plus.",
+      "verification": "32 − 19 = 13 ; contrôle 19 + 13 = 32.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-F-005",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Organisation et gestion de données (lire un diagramme en barres ou un tableau à double entrée qu'on n'a pas construit, population inférieure à cent)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans le tableau, il y a vingt-quatre étoiles, dix-neuf ballons et trente-et-une maisons. Il y a plus de vingt ballons. Vrai ou faux ?",
+      "enonce": "⭐ étoiles : 24\n⚽ ballons : 19\n🏠 maisons : 31\nIl y a plus de 20 ballons.",
+      "reponse": false,
+      "indice": "Compare le nombre de ballons à vingt.",
+      "explication": "19 est plus petit que 20. Faux.",
+      "verification": "19 < 20, donc « plus de 20 ballons » est faux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-F-006",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Organisation et gestion de données (lire un diagramme en barres ou un tableau à double entrée qu'on n'a pas construit, population inférieure à cent)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien de filles en tout ?",
+      "consigneOrale": "Voici un tableau. Football : garçons quatorze, filles neuf. Natation : garçons six, filles quinze. Combien y a-t-il de filles en tout ? Écris le nombre.",
+      "enonce": "👦 garçons, 👧 filles\n⚽ football : 👦 14 | 👧 9\n🏊 natation : 👦 6 | 👧 15",
+      "reponse": "24",
+      "reponsesAcceptees": [
+        "24"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne les nombres de toute la colonne.",
+      "explication": "9 + 15 = 24.",
+      "verification": "9 + 15 = 24.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-F-007",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Organisation et gestion de données (lire un diagramme en barres ou un tableau à double entrée qu'on n'a pas construit, population inférieure à cent)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien y en a-t-il en tout ?",
+      "consigneOrale": "Voici un tableau. Football : garçons quatorze, filles neuf. Natation : garçons six, filles quinze. Combien y en a-t-il en tout ? Écris le nombre.",
+      "enonce": "👦 garçons, 👧 filles\n⚽ football : 👦 14 | 👧 9\n🏊 natation : 👦 6 | 👧 15",
+      "reponse": "44",
+      "reponsesAcceptees": [
+        "44"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne toutes les cases du tableau.",
+      "explication": "14 + 9 + 6 + 15 = 44.",
+      "verification": "14 + 9 + 6 + 15 = 44.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Organisation et gestion de données (lire un diagramme en barres ou un tableau à double entrée qu'on n'a pas construit, population inférieure à cent)",
+      "notionSuperieure": "CE1",
+      "consigne": "Quelle activité a le plus d'enfants ?",
+      "consigneOrale": "Voici un tableau. Football : garçons quatorze, filles neuf. Natation : garçons six, filles quinze. Quelle activité a le plus d'enfants ? Les choix : football ou natation.",
+      "enonce": "👦 garçons, 👧 filles\n⚽ football : 👦 14 | 👧 9\n🏊 natation : 👦 6 | 👧 15",
+      "choix": [
+        "🏊 natation",
+        "⚽ football"
+      ],
+      "reponse": "⚽ football",
+      "indice": "Additionne chaque ligne, puis compare les deux totaux.",
+      "explication": "⚽ football : 23 ; 🏊 natation : 21.",
+      "verification": "14 + 9 = 23 ; 6 + 15 = 21.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-F-009",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Organisation et gestion de données (lire un diagramme en barres ou un tableau à double entrée qu'on n'a pas construit, population inférieure à cent)",
+      "notionSuperieure": "CE1",
+      "consigne": "Range du plus nombreux au moins nombreux.",
+      "consigneOrale": "Dans le tableau, il y a quinze pommes, vingt-huit bananes, vingt-et-une fraises et neuf cerises. Range du plus nombreux au moins nombreux. Les lignes : pomme, banane, fraise et cerise.",
+      "enonce": "🍎 pommes : 15\n🍌 bananes : 28\n🍓 fraises : 21\n🍒 cerises : 9",
+      "ordre": [
+        "🍌 banane",
+        "🍓 fraise",
+        "🍎 pomme",
+        "🍒 cerise"
+      ],
+      "indice": "Commence par la ligne la plus longue.",
+      "explication": "banane (28) > fraise (21) > pomme (15) > cerise (9).",
+      "verification": "Valeurs toutes différentes, ordre décroissant : 28, 21, 15, 9.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Organisation et gestion de données et La résolution de problèmes (problèmes de comparaison « de plus, de moins » ; lire un diagramme en barres ou un tableau à double entrée qu'on n'a pas construit, population inférieure à cent)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien de chiens de moins que de chats ?",
+      "consigneOrale": "Dans le tableau, il y a seize chats et neuf chiens. Combien y a-t-il de chiens de moins que de chats ? Les choix : sept, cinq ou vingt-cinq.",
+      "enonce": "🐱 chats : 16\n🐶 chiens : 9",
+      "choix": [
+        "7",
+        "5",
+        "25"
+      ],
+      "reponse": "7",
+      "indice": "Cherche l'écart entre les deux nombres : on enlève le plus petit du plus grand.",
+      "explication": "16 − 9 = 7.",
+      "verification": "16 − 9 = 7 ; contrôle 9 + 7 = 16.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-F-011",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Organisation et gestion de données (lire un diagramme en barres ou un tableau à double entrée qu'on n'a pas construit, population inférieure à cent)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans le tableau, il y a dix-sept pommes et huit bananes. Il y a plus de pommes que de bananes. Vrai ou faux ?",
+      "enonce": "🍎 pommes : 17\n🍌 bananes : 8\nIl y a plus de 🍎 que de 🍌.",
+      "reponse": true,
+      "indice": "Lis le nombre de 🍎 et le nombre de 🍌, puis compare.",
+      "explication": "pomme : 17 ; banane : 8. Vrai : il y a plus de pommes que de bananes.",
+      "verification": "17 > 8 ; l'affirmation « plus » est vraie.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-F-012",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Organisation et gestion de données (lire un diagramme en barres ou un tableau à double entrée qu'on n'a pas construit, population inférieure à cent)",
+      "notionSuperieure": "CE1",
+      "consigne": "Relie chaque ligne à son nombre.",
+      "consigneOrale": "Dans le tableau, il y a treize chats, vingt-sept chiens, huit lapins et trente-cinq oiseaux. Relie chaque ligne à son nombre.",
+      "enonce": "🐱 chats : 13\n🐶 chiens : 27\n🐰 lapins : 8\n🐦 oiseaux : 35",
+      "paires": [
+        [
+          "🐱 chat",
+          "13"
+        ],
+        [
+          "🐶 chien",
+          "27"
+        ],
+        [
+          "🐰 lapin",
+          "8"
+        ],
+        [
+          "🐦 oiseau",
+          "35"
+        ]
+      ],
+      "indice": "Prends une ligne, compte-la ou lis son nombre, puis cherche ce nombre.",
+      "explication": "chats : 13 ; chiens : 27 ; lapins : 8 ; oiseaux : 35.",
+      "verification": "chat 13 ; chien 27 ; lapin 8 ; oiseau 35.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-F-013",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Organisation et gestion de données (lire un diagramme en barres ou un tableau à double entrée qu'on n'a pas construit, population inférieure à cent)",
+      "notionSuperieure": "CE1",
+      "consigne": "Complète : les deux nombres, puis le total.",
+      "consigneOrale": "Dans le diagramme, il y a vingt-trois chats et trente-quatre chiens. Complète : le nombre de chats, le nombre de chiens, puis le total des deux. Les nombres proposés : trente-quatre, cinquante-sept, onze et vingt-trois.",
+      "enonce": "🐱 : ■■■■■ ■■■■■ ■■■■■ ■■■■■ ■■■\n🐶 : ■■■■■ ■■■■■ ■■■■■ ■■■■■ ■■■■■ ■■■■■ ■■■■",
+      "texte": "Il y a ___ 🐱 et ___ 🐶. Ensemble : ___.",
+      "etiquettes": [
+        "34",
+        "57",
+        "11",
+        "23"
+      ],
+      "reponses": [
+        "23",
+        "34",
+        "57"
+      ],
+      "indice": "Le dernier trou est la somme des deux premiers.",
+      "explication": "23 + 34 = 57.",
+      "verification": "23 + 34 = 57.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-F-014",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Organisation et gestion de données et La résolution de problèmes (problèmes de comparaison « de plus, de moins » ; lire un diagramme en barres ou un tableau à double entrée qu'on n'a pas construit, population inférieure à cent)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien de pommes de plus que de bananes ?",
+      "consigneOrale": "Dans le tableau, il y a dix-neuf pommes et douze bananes. Combien y a-t-il de pommes de plus que de bananes ? Écris le nombre.",
+      "enonce": "🍎 pommes : 19\n🍌 bananes : 12",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pour savoir de combien un nombre est plus grand, on enlève le plus petit.",
+      "explication": "19 − 12 = 7. Il y a 7 pommes de plus.",
+      "verification": "19 − 12 = 7 ; contrôle 12 + 7 = 19.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Organisation et gestion de données et La résolution de problèmes (problèmes de comparaison « de plus, de moins » ; lire un diagramme en barres ou un tableau à double entrée qu'on n'a pas construit, population inférieure à cent)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien de cerises de moins que de fraises ?",
+      "consigneOrale": "Dans le tableau, il y a vingt-six fraises et dix-huit cerises. Combien y a-t-il de cerises de moins que de fraises ? Les choix : quarante-quatre, huit ou six.",
+      "enonce": "🍓 fraises : 26\n🍒 cerises : 18",
+      "choix": [
+        "44",
+        "8",
+        "6"
+      ],
+      "reponse": "8",
+      "indice": "Cherche l'écart entre les deux nombres : on enlève le plus petit du plus grand.",
+      "explication": "26 − 18 = 8.",
+      "verification": "26 − 18 = 8 ; contrôle 18 + 8 = 26.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-F-016",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Organisation et gestion de données (lire un diagramme en barres ou un tableau à double entrée qu'on n'a pas construit, population inférieure à cent)",
+      "notionSuperieure": "CE1",
+      "consigne": "Plus de 20 ou moins de 20 ?",
+      "consigneOrale": "Dans le tableau, il y a trente-deux chats, quatorze chiens, vingt-six lapins, neuf oiseaux et dix-huit poissons. Pour chaque ligne, dis s'il y en a plus de vingt ou moins de vingt. Les lignes : chat, chien, lapin, oiseau et poisson.",
+      "enonce": "🐱 chats : 32\n🐶 chiens : 14\n🐰 lapins : 26\n🐦 oiseaux : 9\n🐟 poissons : 18",
+      "bacs": [
+        "Plus de 20",
+        "Moins de 20"
+      ],
+      "cartes": [
+        {
+          "texte": "🐱 chat",
+          "bac": "Plus de 20"
+        },
+        {
+          "texte": "🐶 chien",
+          "bac": "Moins de 20"
+        },
+        {
+          "texte": "🐰 lapin",
+          "bac": "Plus de 20"
+        },
+        {
+          "texte": "🐦 oiseau",
+          "bac": "Moins de 20"
+        },
+        {
+          "texte": "🐟 poisson",
+          "bac": "Moins de 20"
+        }
+      ],
+      "indice": "Compare chaque nombre à 20.",
+      "explication": "chat : 32 > 20 ; chien : 14 < 20 ; lapin : 26 > 20 ; oiseau : 9 < 20 ; poisson : 18 < 20.",
+      "verification": "32 > 20 ; 14 < 20 ; 26 > 20 ; 9 < 20 ; 18 < 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-F-017",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Organisation et gestion de données (lire un diagramme en barres ou un tableau à double entrée qu'on n'a pas construit, population inférieure à cent)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans le tableau, il y a trente-cinq vélos et vingt-cinq ballons. Il y a plus de vélos que de ballons. Vrai ou faux ?",
+      "enonce": "🚲 vélos : 35\n⚽ ballons : 25\nIl y a plus de 🚲 que de ⚽.",
+      "reponse": true,
+      "indice": "Lis le nombre de 🚲 et le nombre de ⚽, puis compare.",
+      "explication": "vélo : 35 ; ballon : 25. Vrai : il y a plus de vélos que de ballons.",
+      "verification": "35 > 25 ; l'affirmation « plus » est vraie.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-F-018",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Organisation et gestion de données (lire un diagramme en barres ou un tableau à double entrée qu'on n'a pas construit, population inférieure à cent)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien y en a-t-il en tout ?",
+      "consigneOrale": "Dans le tableau, il y a vingt-quatre livres, trente-et-une étoiles et vingt-huit ballons. Combien y en a-t-il en tout ? Écris le nombre.",
+      "enonce": "📖 livres : 24\n⭐ étoiles : 31\n⚽ ballons : 28",
+      "reponse": "83",
+      "reponsesAcceptees": [
+        "83"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne le nombre de chaque ligne.",
+      "explication": "24 + 31 + 28 = 83. Il y en a 83 en tout.",
+      "verification": "24 + 31 + 28 = 83.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Organisation et gestion de données (lire un diagramme en barres ou un tableau à double entrée qu'on n'a pas construit, population inférieure à cent)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien de garçons en tout ?",
+      "consigneOrale": "Voici un tableau. En bus : garçons douze, filles dix-sept. À pied : garçons quinze, filles huit. Combien y a-t-il de garçons en tout ? Les choix : vingt-sept, vingt-neuf ou vingt.",
+      "enonce": "👦 garçons, 👧 filles\n🚌 bus : 👦 12 | 👧 17\n🚶 à pied : 👦 15 | 👧 8",
+      "choix": [
+        "27",
+        "29",
+        "20"
+      ],
+      "reponse": "27",
+      "indice": "Additionne les nombres de toute la colonne.",
+      "explication": "12 + 15 = 27.",
+      "verification": "12 + 15 = 27.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P11-F-020",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-28",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Organisation et gestion de données (lire un diagramme en barres ou un tableau à double entrée qu'on n'a pas construit, population inférieure à cent)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien d'enfants viennent en bus ?",
+      "consigneOrale": "Voici un tableau. En bus : garçons douze, filles dix-sept. À pied : garçons quinze, filles huit. Combien d'enfants viennent en bus ? Écris le nombre.",
+      "enonce": "👦 garçons, 👧 filles\n🚌 bus : 👦 12 | 👧 17\n🚶 à pied : 👦 15 | 👧 8",
+      "reponse": "29",
+      "reponsesAcceptees": [
+        "29"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne les nombres de toute la ligne.",
+      "explication": "12 + 17 = 29.",
+      "verification": "12 + 17 = 29.",
+      "statut": "relu"
+    }
+  ]
+}
