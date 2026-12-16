@@ -1,0 +1,1177 @@
+{
+  "plateau": {
+    "id": "cm2-anglais-letters-numbers",
+    "titre": "Letters and numbers",
+    "niveau": "cm2",
+    "matiere": "anglais",
+    "attendus": [
+      "CM2-AN-03",
+      "CM2-AN-04",
+      "CM2-AN-07",
+      "CM2-AN-17"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-AN-P02-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7 (« Repérer les chiffres et les nombres simples et les distinguer clairement entre eux (five, fifteen, fifty, etc.) »)",
+      "consigne": "Quel nombre s'écrit « fifteen » ?",
+      "indice": "Écoute la fin du mot : « -teen ».",
+      "explication": "« fifteen » = 15. Les nombres de 13 à 19 finissent par « -teen » ; 50 se dit « fifty ».",
+      "verification": "five = 5, fifteen = 15 (5 + 10), fifty = 50 ; AFA CM2 p. 7 ; erreur classique -teen / -ty (fiche § 4).",
+      "chronoSecondes": 15,
+      "choix": [
+        "15",
+        "5",
+        "50",
+        "14"
+      ],
+      "reponse": "15",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7 (« Repérer les chiffres et les nombres simples et les distinguer clairement entre eux (five, fifteen, fifty, etc.) »)",
+      "consigne": "Quel nombre s'écrit « fifty » ?",
+      "indice": "Ce mot finit par « -ty », pas par « -teen ».",
+      "explication": "« fifty » = 50. Les dizaines (20, 30, 40, 50…) finissent par « -ty » ; « fifteen » = 15.",
+      "verification": "fifty = 50 ; fifteen = 15 ; five hundred = 500 (AFA CM2 p. 7).",
+      "chronoSecondes": 15,
+      "choix": [
+        "50",
+        "15",
+        "5",
+        "500"
+      ],
+      "reponse": "50",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7 (« Repérer les chiffres et les nombres simples et les distinguer clairement entre eux (five, fifteen, fifty, etc.) »)",
+      "consigne": "Comment écrit-on le nombre 30 en anglais ?",
+      "indice": "Une dizaine finit par « -ty ».",
+      "explication": "30 se dit « thirty » (finit par -ty) ; « thirteen » = 13 ; « three » = 3 ; « third » = troisième.",
+      "verification": "thirty = 30, thirteen = 13 (AFA CM2 p. 7 ; erreur classique -teen / -ty).",
+      "chronoSecondes": 15,
+      "choix": [
+        "thirty",
+        "thirteen",
+        "third",
+        "three"
+      ],
+      "reponse": "thirty",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-03",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 2 (« Repérer les lettres de l'alphabet et les chiffres ») ; repères annuels de progression du cycle 3, « Clarifier », A1 (« épeler des mots familiers »)",
+      "consigne": "Quelle lettre se dit comme le mot anglais « eye » (un œil) ?",
+      "indice": "En anglais, cette lettre ne se dit pas comme en français.",
+      "explication": "En anglais, la lettre I se dit comme le mot « eye » (en français « aïe »). La lettre E se dit comme « i ».",
+      "verification": "Fiche § 4 : « i » se dit comme eye, « e » se dit comme « i » ; alphabet A1 (AFA CM2 p. 2).",
+      "chronoSecondes": 15,
+      "choix": [
+        "I",
+        "E",
+        "A",
+        "Y"
+      ],
+      "reponse": "I",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-005",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7 (« Repérer les chiffres et les nombres simples et les distinguer clairement entre eux (five, fifteen, fifty, etc.) »)",
+      "consigne": "Écoute. Quel âge a la sœur ?",
+      "indice": "Écoute bien la fin du dernier mot : « -teen » ou « -ty » ?",
+      "explication": "La phrase dit « my sister is fifteen » : elle a 15 ans.",
+      "verification": "fifteen = 15 (AFA CM2 p. 7) ; distracteurs : five = 5, fifty = 50, fourteen = 14.",
+      "texteOral": "I am eleven years old and my sister is fifteen.",
+      "langue": "en",
+      "choix": [
+        "15 ans",
+        "5 ans",
+        "50 ans",
+        "14 ans"
+      ],
+      "reponse": "15 ans",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-006",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7 (« Repérer les chiffres et les nombres simples et les distinguer clairement entre eux (five, fifteen, fifty, etc.) »)",
+      "consigne": "Écoute. Combien y a-t-il d'élèves ?",
+      "indice": "Écoute si le mot finit par « -teen » ou par « -ty ».",
+      "explication": "« fourteen » = 14 ; « forty » = 40 s'écrit sans « u ».",
+      "verification": "fourteen = 14 (four + teen), forty = 40, four = 4 (AFA CM2 p. 7).",
+      "texteOral": "There are fourteen pupils in my class.",
+      "langue": "en",
+      "choix": [
+        "14",
+        "40",
+        "4",
+        "41"
+      ],
+      "reponse": "14",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-007",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7 (« Repérer les chiffres et les nombres simples et les distinguer clairement entre eux (five, fifteen, fifty, etc.) »)",
+      "consigne": "Écoute. Combien y a-t-il de livres ?",
+      "indice": "Dizaine d'abord, puis unité : « twenty », puis le dernier mot.",
+      "explication": "« twenty-one » = 20 + 1 = 21.",
+      "verification": "twenty = 20, one = 1, donc 21 ; twelve = 12 (AFA CM2 p. 7).",
+      "texteOral": "There are twenty-one books on the table.",
+      "langue": "en",
+      "choix": [
+        "21",
+        "12",
+        "22",
+        "31"
+      ],
+      "reponse": "21",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-008",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CM2-AN-03",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 2 (« Repérer les lettres de l'alphabet et les chiffres ») ; repères annuels de progression du cycle 3, « Clarifier », A1 (« épeler des mots familiers »)",
+      "consigne": "Écoute le mot épelé. Quel est ce mot ?",
+      "indice": "Écris les trois lettres au fur et à mesure que tu les entends.",
+      "explication": "Les lettres sont D, O, G : le mot est « dog » (un chien).",
+      "verification": "D-O-G = dog ; I se dit « eye », O se dit « oh » : dig (D-I-G) et dot (D-O-T) ne correspondent pas (AFA CM2 p. 2).",
+      "texteOral": "The word is spelt: dee, oh, gee.",
+      "langue": "en",
+      "choix": [
+        "dog",
+        "dig",
+        "dot",
+        "bag"
+      ],
+      "reponse": "dog",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-009",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CM2-AN-03",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 2 (« Repérer les lettres de l'alphabet et les chiffres ») ; repères annuels de progression du cycle 3, « Clarifier », A1 (« épeler des mots familiers »)",
+      "consigne": "Écoute le mot épelé. Quel est ce mot ?",
+      "indice": "Le « E » anglais se dit « i » ; le « A » se dit comme « é-i ».",
+      "explication": "Les lettres sont P, E, N : le mot est « pen » (un stylo).",
+      "verification": "P-E-N = pen ; pan = P-A-N, pin = P-I-N, pet = P-E-T (AFA CM2 p. 2).",
+      "texteOral": "It's spelt: pee, ee, en.",
+      "langue": "en",
+      "choix": [
+        "pen",
+        "pan",
+        "pin",
+        "pet"
+      ],
+      "reponse": "pen",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-010",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7 (« Repérer les chiffres et les nombres simples et les distinguer clairement entre eux (five, fifteen, fifty, etc.) »)",
+      "consigne": "Relie chaque nombre à son écriture en anglais.",
+      "indice": "Les nombres de 13 à 19 finissent par « -teen », les dizaines par « -ty ».",
+      "explication": "13 = thirteen, 30 = thirty, 15 = fifteen, 50 = fifty, 40 = forty (sans « u »).",
+      "verification": "thirteen/thirty, fifteen/fifty (AFA CM2 p. 7) ; forty = 40, jamais « fourty ».",
+      "paires": [
+        [
+          "13",
+          "thirteen"
+        ],
+        [
+          "30",
+          "thirty"
+        ],
+        [
+          "15",
+          "fifteen"
+        ],
+        [
+          "50",
+          "fifty"
+        ],
+        [
+          "40",
+          "forty"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-011",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-AN-03",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 2 (« Repérer les lettres de l'alphabet et les chiffres ») ; repères annuels de progression du cycle 3, « Clarifier », A1 (« épeler des mots familiers »)",
+      "consigne": "Relie chaque lettre anglaise à sa prononciation, écrite à la française.",
+      "indice": "Aucune de ces lettres ne se dit comme en français.",
+      "explication": "I = « aïe », E = « i », G = « dji », J = « djé », U = « iou ». Attention : G et J sont faciles à confondre.",
+      "verification": "Fiche § 4 : i = eye, e = « i », g = « dji », j = « djé » ; alphabet (AFA CM2 p. 2).",
+      "paires": [
+        [
+          "I",
+          "« aïe »"
+        ],
+        [
+          "E",
+          "« i »"
+        ],
+        [
+          "G",
+          "« dji »"
+        ],
+        [
+          "J",
+          "« djé »"
+        ],
+        [
+          "U",
+          "« iou »"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-012",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7 (« Repérer les chiffres et les nombres simples et les distinguer clairement entre eux (five, fifteen, fifty, etc.) »)",
+      "consigne": "Relie chaque nombre à son écriture en anglais.",
+      "indice": "100 se dit avec deux mots.",
+      "explication": "0 = zero, 10 = ten, 12 = twelve, 20 = twenty, 100 = one hundred (ou « a hundred »).",
+      "verification": "Nombres simples (AFA CM2 p. 7) ; « one hundred / a hundred » (fiche § 6, point 1).",
+      "paires": [
+        [
+          "0",
+          "zero"
+        ],
+        [
+          "10",
+          "ten"
+        ],
+        [
+          "12",
+          "twelve"
+        ],
+        [
+          "20",
+          "twenty"
+        ],
+        [
+          "100",
+          "one hundred"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-013",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7 (« Repérer les chiffres et les nombres simples et les distinguer clairement entre eux (five, fifteen, fifty, etc.) »)",
+      "consigne": "Trie les nombres : de 13 à 19, ou dizaines en -ty.",
+      "indice": "Regarde comment le mot se termine.",
+      "explication": "thirteen, fifteen, seventeen, nineteen finissent par « -teen » (13 à 19) ; thirty, fifty, seventy, ninety finissent par « -ty » (30, 50, 70, 90).",
+      "verification": "thirteen = 13, fifteen = 15, seventeen = 17, nineteen = 19 ; thirty = 30, fifty = 50, seventy = 70, ninety = 90 (AFA CM2 p. 7 ; erreur classique -teen / -ty).",
+      "bacs": [
+        "De 13 à 19 (-teen)",
+        "Dizaines (-ty)"
+      ],
+      "cartes": [
+        {
+          "texte": "thirteen",
+          "bac": "De 13 à 19 (-teen)"
+        },
+        {
+          "texte": "fifteen",
+          "bac": "De 13 à 19 (-teen)"
+        },
+        {
+          "texte": "seventeen",
+          "bac": "De 13 à 19 (-teen)"
+        },
+        {
+          "texte": "nineteen",
+          "bac": "De 13 à 19 (-teen)"
+        },
+        {
+          "texte": "thirty",
+          "bac": "Dizaines (-ty)"
+        },
+        {
+          "texte": "fifty",
+          "bac": "Dizaines (-ty)"
+        },
+        {
+          "texte": "seventy",
+          "bac": "Dizaines (-ty)"
+        },
+        {
+          "texte": "ninety",
+          "bac": "Dizaines (-ty)"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-014",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7 (« Repérer les chiffres et les nombres simples et les distinguer clairement entre eux (five, fifteen, fifty, etc.) »)",
+      "consigne": "Range ces nombres du plus petit au plus grand.",
+      "indice": "Pense aux chiffres : 5, 12, 15, 50, 100.",
+      "explication": "five (5) < twelve (12) < fifteen (15) < fifty (50) < one hundred (100).",
+      "verification": "5 < 12 < 15 < 50 < 100 (AFA CM2 p. 7).",
+      "ordre": [
+        "five",
+        "twelve",
+        "fifteen",
+        "fifty",
+        "one hundred"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-015",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7 (« Repérer les chiffres et les nombres simples et les distinguer clairement entre eux (five, fifteen, fifty, etc.) »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le nombre 40 s'écrit « fourty » en anglais.",
+      "indice": "Compare avec « four » : que se passe-t-il pour 40 ?",
+      "explication": "C'est faux : 40 s'écrit « forty », sans « u » (mais 4 s'écrit « four » et 14 « fourteen »).",
+      "verification": "forty = 40 ; fourty n'existe pas en anglais (orthographe de forty).",
+      "chronoSecondes": 15,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-016",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-03",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 2 (« Repérer les lettres de l'alphabet et les chiffres ») ; repères annuels de progression du cycle 3, « Clarifier », A1 (« épeler des mots familiers »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En anglais, la lettre « I » se dit comme le mot « eye » (un œil).",
+      "indice": "En français, on dit « i ». En anglais ?",
+      "explication": "C'est vrai : la lettre I se dit « aïe », comme « eye ».",
+      "verification": "Fiche § 4 (confusion E / I) ; alphabet (AFA CM2 p. 2).",
+      "chronoSecondes": 15,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-017",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7 (« Repérer les chiffres et les nombres simples et les distinguer clairement entre eux (five, fifteen, fifty, etc.) »)",
+      "consigne": "Écris le nombre 45 en lettres, en anglais.",
+      "indice": "40 + 5. Attention à l'orthographe de 40.",
+      "explication": "45 = forty-five (forty = 40, five = 5, avec un trait d'union).",
+      "verification": "forty = 40 (pas « fourty »), five = 5 ; AFA CM2 p. 7 ; trait d'union ou espace acceptés.",
+      "clavier": "lettres",
+      "reponse": "forty-five",
+      "reponsesAcceptees": [
+        "forty-five",
+        "Forty-five",
+        "forty five",
+        "Forty five"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-018",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7 (« Repérer les chiffres et les nombres simples et les distinguer clairement entre eux (five, fifteen, fifty, etc.) »)",
+      "consigne": "Écris le nombre 100 en lettres, en anglais (deux mots).",
+      "indice": "Deux mots : d'abord le chiffre 1, puis le mot pour cent.",
+      "explication": "100 = one hundred (ou « a hundred »).",
+      "verification": "one hundred = 100 (AFA CM2 p. 7 ; fiche § 6, point 1).",
+      "clavier": "lettres",
+      "reponse": "one hundred",
+      "reponsesAcceptees": [
+        "one hundred",
+        "One hundred",
+        "a hundred",
+        "A hundred"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-019",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-AN-03",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 2 (« Repérer les lettres de l'alphabet et les chiffres ») ; repères annuels de progression du cycle 3, « Clarifier », A1 (« épeler des mots familiers »)",
+      "consigne": "Un enfant épelle un mot : B-O-O-K. Écris le mot, en minuscules.",
+      "indice": "Il y a deux fois la même lettre.",
+      "explication": "Les lettres B, O, O, K forment « book » (un livre).",
+      "verification": "B-O-O-K = book ; épeler un mot familier (RAP « Clarifier », A1).",
+      "clavier": "lettres",
+      "reponse": "book",
+      "reponsesAcceptees": [
+        "book",
+        "Book"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-020",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7 (« Repérer les chiffres et les nombres simples et les distinguer clairement entre eux (five, fifteen, fifty, etc.) »)",
+      "consigne": "Complète avec les bonnes étiquettes.",
+      "indice": "13 finit par « -teen », 30 par « -ty ».",
+      "explication": "13 = thirteen et 30 = thirty ; fourteen = 14 et forty = 40 sont des intrus.",
+      "verification": "thirteen = 13, thirty = 30, fourteen = 14, forty = 40 (AFA CM2 p. 7).",
+      "texte": "13 = ___ ; 30 = ___",
+      "etiquettes": [
+        "thirteen",
+        "thirty",
+        "fourteen",
+        "forty"
+      ],
+      "reponses": [
+        "thirteen",
+        "thirty"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-021",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7 (« Repérer les chiffres et les nombres simples et les distinguer clairement entre eux (five, fifteen, fifty, etc.) »)",
+      "consigne": "Écoute. Combien y a-t-il d'enfants ?",
+      "indice": "Écoute quelle partie du mot est la plus forte.",
+      "explication": "« thirty » = 30 ; « thirteen » = 13.",
+      "verification": "thirty = 30, thirteen = 13 (AFA CM2 p. 7).",
+      "texteOral": "There are thirty children in the park.",
+      "langue": "en",
+      "choix": [
+        "30",
+        "13",
+        "3",
+        "33"
+      ],
+      "reponse": "30",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-022",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7 (« Repérer les chiffres et les nombres simples et les distinguer clairement entre eux (five, fifteen, fifty, etc.) »)",
+      "consigne": "Écoute. Combien y a-t-il de personnes au cinéma ?",
+      "indice": "« eighteen » ou « eighty » : écoute la fin du mot.",
+      "explication": "« eighty » = 80 ; « eighteen » = 18.",
+      "verification": "eighty = 80 (8 × 10), eighteen = 18, eight = 8 (AFA CM2 p. 7).",
+      "texteOral": "There are eighty people at the cinema.",
+      "langue": "en",
+      "choix": [
+        "80",
+        "18",
+        "8",
+        "88"
+      ],
+      "reponse": "80",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-023",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7 (« Repérer les chiffres et les nombres simples et les distinguer clairement entre eux (five, fifteen, fifty, etc.) »)",
+      "consigne": "Relie chaque nombre en anglais à son écriture en chiffres.",
+      "indice": "Fais attention à « -teen » et « -ty ».",
+      "explication": "twelve = 12, forty = 40, fifty-five = 55, seventy = 70, ninety = 90.",
+      "verification": "twelve 12, forty 40, fifty-five 55, seventy 70, ninety 90 (AFA CM2 p. 7).",
+      "paires": [
+        [
+          "twelve",
+          "12"
+        ],
+        [
+          "forty",
+          "40"
+        ],
+        [
+          "fifty-five",
+          "55"
+        ],
+        [
+          "seventy",
+          "70"
+        ],
+        [
+          "ninety",
+          "90"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-024",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-AN-03",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 2 (« Repérer les lettres de l'alphabet et les chiffres ») ; repères annuels de progression du cycle 3, « Clarifier », A1 (« épeler des mots familiers »)",
+      "consigne": "Spelling Bee : écris le mot épelé A-P-P-L-E.",
+      "indice": "C'est un fruit.",
+      "explication": "Les lettres A-P-P-L-E forment « apple » (une pomme).",
+      "verification": "Apple, A-P-P-L-E (AFA CM2, A1, p. 2 : épeler des mots familiers).",
+      "clavier": "lettres",
+      "reponse": "apple",
+      "reponsesAcceptees": [
+        "apple",
+        "Apple"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-025",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-AN-03",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 2 (« Repérer les lettres de l'alphabet et les chiffres ») ; repères annuels de progression du cycle 3, « Clarifier », A1 (« épeler des mots familiers »)",
+      "consigne": "Spelling Bee : écris le mot épelé U-M-B-R-E-L-L-A.",
+      "indice": "Le mot est un objet qui protège de la pluie.",
+      "explication": "Les lettres U-M-B-R-E-L-L-A forment « umbrella » (un parapluie).",
+      "verification": "Umbrella, U-M-B-R-E-L-L-A (AFA CM2, A1, p. 2 : épeler des mots familiers).",
+      "clavier": "lettres",
+      "reponse": "umbrella",
+      "reponsesAcceptees": [
+        "umbrella",
+        "Umbrella"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-N-026",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CM2-AN-03",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 2 (« Repérer les lettres de l'alphabet et les chiffres ») ; repères annuels de progression du cycle 3, « Clarifier », A1 (« épeler des mots familiers »)",
+      "consigne": "Spelling Bee : écoute et choisis le bon mot.",
+      "indice": "Compte les lettres entendues : il y en a huit.",
+      "explication": "« umbrella » : U-M-B-R-E-L-L-A, avec deux « l ».",
+      "verification": "Umbrella, U-M-B-R-E-L-L-A (AFA CM2, A1, p. 2 : épeler des mots familiers).",
+      "texteOral": "Spelling Bee! The word is spelt: you, em, bee, are, ee, ell, ell, ay.",
+      "langue": "en",
+      "choix": [
+        "umbrella",
+        "umbrela",
+        "umbrelle",
+        "umbrellla"
+      ],
+      "reponse": "umbrella",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 7 (nombres ordinaux et dates : « the 2nd of June, the first »)",
+      "consigne": "Que veut dire « the fifth » ?",
+      "indice": "Ce n'est ni 15 ni 50 : pense à « five ».",
+      "explication": "« fifth » est l'ordinal de 5 : le cinquième (5th). « fifteenth » = quinzième, « fiftieth » = cinquantième.",
+      "verification": "five → fifth (ve devient f) ; 5th = cinquième (AFA CM2 A1+, p. 7).",
+      "chronoSecondes": 7,
+      "choix": [
+        "le cinquième",
+        "le quinzième",
+        "le cinquantième",
+        "le quatrième"
+      ],
+      "reponse": "le cinquième",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 7 (nombres ordinaux et dates : « the 2nd of June, the first »)",
+      "consigne": "Comment dit-on « troisième » (3rd) ?",
+      "indice": "C'est un ordinal : il ne ressemble pas tout à fait à « three ».",
+      "explication": "3rd se dit « third » ; « three » = 3, « thirty » = 30, « thirteen » = 13.",
+      "verification": "first, second, third : ordinaux irréguliers (AFA CM2 A1+, p. 7).",
+      "chronoSecondes": 7,
+      "choix": [
+        "third",
+        "three",
+        "thirty",
+        "thirteen"
+      ],
+      "reponse": "third",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 7 (nombres ordinaux et dates : « the 2nd of June, the first »)",
+      "consigne": "Comment s'écrit 12th (douzième) ?",
+      "indice": "Le « v » de twelve change.",
+      "explication": "12th = « twelfth » : le « ve » de twelve devient « f », puis on ajoute « th ».",
+      "verification": "twelve → twelfth ; twelveth, twelvth et twelfeth n'existent pas (AFA CM2 A1+, p. 7).",
+      "chronoSecondes": 10,
+      "choix": [
+        "twelfth",
+        "twelveth",
+        "twelvth",
+        "twelfeth"
+      ],
+      "reponse": "twelfth",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 7 (nombres ordinaux et dates : « the 2nd of June, the first »)",
+      "consigne": "Comment s'écrit 9th (neuvième) ?",
+      "indice": "Le « e » de nine disparaît.",
+      "explication": "9th = « ninth » : on enlève le « e » de nine et on ajoute « th ». « ninetieth » = 90e.",
+      "verification": "nine → ninth ; ninety → ninetieth = 90e (AFA CM2 A1+, p. 7).",
+      "chronoSecondes": 10,
+      "choix": [
+        "ninth",
+        "nineth",
+        "nint",
+        "ninetieth"
+      ],
+      "reponse": "ninth",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 7 (nombres ordinaux et dates : « the 2nd of June, the first »)",
+      "consigne": "Comment s'écrit 20th (vingtième) ?",
+      "indice": "Le « y » de twenty change.",
+      "explication": "20th = « twentieth » : le « y » de twenty devient « ie », puis « th ».",
+      "verification": "twenty → twentieth (AFA CM2 A1+, p. 7).",
+      "chronoSecondes": 10,
+      "choix": [
+        "twentieth",
+        "twentyth",
+        "twentith",
+        "twenteeth"
+      ],
+      "reponse": "twentieth",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-006",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 7 (nombres ordinaux et dates : « the 2nd of June, the first »)",
+      "consigne": "Écoute. Quelle est la date de son anniversaire ?",
+      "indice": "« second » et « twelfth » ne se disent pas pareil.",
+      "explication": "« the second of June » = le 2 juin.",
+      "verification": "the 2nd of June (AFA CM2 A1+, p. 7) ; June = juin, July = juillet.",
+      "texteOral": "My birthday is on the second of June.",
+      "langue": "en",
+      "choix": [
+        "le 2 juin",
+        "le 12 juin",
+        "le 2 juillet",
+        "le 3 juin"
+      ],
+      "reponse": "le 2 juin",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-007",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 7 (nombres ordinaux et dates : « the 2nd of June, the first »)",
+      "consigne": "Écoute. Quelle est la date du jour ?",
+      "indice": "Écoute le jour, puis l'ordinal, puis le mois.",
+      "explication": "« Monday, the fifth of December » = lundi 5 décembre.",
+      "verification": "fifth = 5e ; fifteenth = 15e ; Monday = lundi (AFA CM2 A1+, p. 7).",
+      "texteOral": "Today is Monday, the fifth of December.",
+      "langue": "en",
+      "choix": [
+        "lundi 5 décembre",
+        "lundi 15 décembre",
+        "mardi 5 décembre",
+        "lundi 5 novembre"
+      ],
+      "reponse": "lundi 5 décembre",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-008",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 7 (nombres ordinaux et dates : « the 2nd of June, the first »)",
+      "consigne": "Écoute. À quel étage habite-t-elle ?",
+      "indice": "C'est un ordinal : « première », « deuxième », « troisième »…",
+      "explication": "« the third floor » = le troisième étage.",
+      "verification": "third = troisième ; thirteenth = treizième (AFA CM2 A1+, p. 7).",
+      "texteOral": "She lives on the third floor.",
+      "langue": "en",
+      "choix": [
+        "au troisième étage",
+        "au premier étage",
+        "au treizième étage",
+        "au deuxième étage"
+      ],
+      "reponse": "au troisième étage",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-009",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CM2-AN-03",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 2 (« Repérer les lettres de l'alphabet et les chiffres ») ; repères annuels de progression du cycle 3, « Clarifier », A1 (« épeler des mots familiers »)",
+      "consigne": "Écoute le mois épelé. Quel est ce mois ?",
+      "indice": "Écoute bien la troisième lettre.",
+      "explication": "J-U-N-E donne « June » (juin).",
+      "verification": "J-U-N-E = June ; July = J-U-L-Y, January = J-A-N-U-A-R-Y, May = M-A-Y (AFA CM2 p. 2 : épeler des mots familiers).",
+      "texteOral": "The month is spelt: jay, you, en, ee.",
+      "langue": "en",
+      "choix": [
+        "June",
+        "July",
+        "January",
+        "May"
+      ],
+      "reponse": "June",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-010",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CM2-AN-03",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 2 (« Repérer les lettres de l'alphabet et les chiffres ») ; repères annuels de progression du cycle 3, « Clarifier », A1 (« épeler des mots familiers »)",
+      "consigne": "Écoute le jour épelé. Quel est ce jour ?",
+      "indice": "Écoute la toute première lettre.",
+      "explication": "W-E-D-N-E-S-D-A-Y donne « Wednesday » (mercredi).",
+      "verification": "Wednesday = W-E-D-N-E-S-D-A-Y ; Tuesday commence par T-U, Thursday par T-H, Saturday par S (AFA CM2 p. 2 : épeler des mots familiers).",
+      "texteOral": "The day is spelt: double you, ee, dee, en, ee, ess, dee, ay, why.",
+      "langue": "en",
+      "choix": [
+        "Wednesday",
+        "Tuesday",
+        "Thursday",
+        "Saturday"
+      ],
+      "reponse": "Wednesday",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-011",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 7 (nombres ordinaux et dates : « the 2nd of June, the first »)",
+      "consigne": "Relie chaque ordinal à son écriture en chiffres.",
+      "indice": "Les trois premiers sont irréguliers.",
+      "explication": "first = 1st, second = 2nd, third = 3rd, fourth = 4th, fifth = 5th.",
+      "verification": "Ordinaux (AFA CM2 A1+, p. 7).",
+      "paires": [
+        [
+          "first",
+          "1st"
+        ],
+        [
+          "second",
+          "2nd"
+        ],
+        [
+          "third",
+          "3rd"
+        ],
+        [
+          "fourth",
+          "4th"
+        ],
+        [
+          "fifth",
+          "5th"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-012",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 7 (nombres ordinaux et dates : « the 2nd of June, the first »)",
+      "consigne": "Relie chaque ordinal à son écriture en chiffres.",
+      "indice": "Regarde comment le nombre de départ se transforme.",
+      "explication": "eighth = 8th, ninth = 9th, twelfth = 12th, twentieth = 20th, thirtieth = 30th.",
+      "verification": "eight → eighth (un seul t), nine → ninth, twelve → twelfth, twenty → twentieth, thirty → thirtieth (AFA CM2 A1+, p. 7).",
+      "paires": [
+        [
+          "eighth",
+          "8th"
+        ],
+        [
+          "ninth",
+          "9th"
+        ],
+        [
+          "twelfth",
+          "12th"
+        ],
+        [
+          "twentieth",
+          "20th"
+        ],
+        [
+          "thirtieth",
+          "30th"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-013",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-AN-17",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 12 (« Repères phonologiques » : lettres muettes, « autumn, scissors, hour, Wednesday ») ; colonne A1, p. 2 (épeler des mots)",
+      "consigne": "Relie chaque mot à sa lettre muette (qu'on ne prononce pas).",
+      "indice": "Dis le mot à voix haute : quelle lettre n'entends-tu pas ?",
+      "explication": "autumn : le n final est muet ; scissors : le c est muet ; hour : le h est muet ; Wednesday : le premier d est muet.",
+      "verification": "Lettres muettes « autumn, scissors, hour, Wednesday » (AFA CM2 A1+ et A2, p. 12).",
+      "paires": [
+        [
+          "autumn",
+          "la lettre n"
+        ],
+        [
+          "scissors",
+          "la lettre c"
+        ],
+        [
+          "hour",
+          "la lettre h"
+        ],
+        [
+          "Wednesday",
+          "le premier d"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-014",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 7 (nombres ordinaux et dates : « the 2nd of June, the first »)",
+      "consigne": "Trie ces ordinaux : finissent-ils par « -th » ?",
+      "indice": "Regarde bien la fin de chaque mot.",
+      "explication": "first, second, third ne finissent pas par « -th » ; fourth, sixth, seventh, tenth finissent par « -th ».",
+      "verification": "first, second, third : formes irrégulières ; fourth, sixth, seventh, tenth = nombre + th (AFA CM2 A1+, p. 7).",
+      "bacs": [
+        "Finit par -th",
+        "Ne finit pas par -th"
+      ],
+      "cartes": [
+        {
+          "texte": "first",
+          "bac": "Ne finit pas par -th"
+        },
+        {
+          "texte": "second",
+          "bac": "Ne finit pas par -th"
+        },
+        {
+          "texte": "third",
+          "bac": "Ne finit pas par -th"
+        },
+        {
+          "texte": "fourth",
+          "bac": "Finit par -th"
+        },
+        {
+          "texte": "sixth",
+          "bac": "Finit par -th"
+        },
+        {
+          "texte": "seventh",
+          "bac": "Finit par -th"
+        },
+        {
+          "texte": "tenth",
+          "bac": "Finit par -th"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-015",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 7 (nombres ordinaux et dates : « the 2nd of June, the first »)",
+      "consigne": "Range ces ordinaux du plus petit au plus grand.",
+      "indice": "Retrouve le nombre caché dans chaque mot.",
+      "explication": "second (2e), fourth (4e), fifth (5e), ninth (9e), twelfth (12e).",
+      "verification": "2 < 4 < 5 < 9 < 12 (AFA CM2 A1+, p. 7).",
+      "ordre": [
+        "second",
+        "fourth",
+        "fifth",
+        "ninth",
+        "twelfth"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-016",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 7 (nombres ordinaux et dates : « the 2nd of June, the first »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« nineth » est la bonne façon d'écrire 9th en anglais.",
+      "indice": "Que devient le « e » de « nine » ?",
+      "explication": "C'est faux : on écrit « ninth », sans le « e ».",
+      "verification": "nine → ninth (le « e » disparaît).",
+      "chronoSecondes": 7,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-07",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 30 (« Écrire » : la date du jour, « Monday, December 5th ») et colonne A1+, p. 17 (« Parler en continu » : « in June »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En anglais, on écrit les jours et les mois avec une majuscule : « Wednesday », « June ».",
+      "indice": "Ce n'est pas comme en français.",
+      "explication": "C'est vrai : en anglais, les jours de la semaine et les mois prennent une majuscule.",
+      "verification": "Fiche § 4 (majuscule aux jours et aux mois) ; AFA CM2 p. 30 : « Monday, December 5th ».",
+      "chronoSecondes": 7,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-018",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-AN-04",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 7 (nombres ordinaux et dates : « the 2nd of June, the first »)",
+      "consigne": "Écris 5th en lettres, en anglais.",
+      "indice": "Pars de « five » : une lettre change.",
+      "explication": "5th = « fifth » : le « ve » de five devient « f », puis « th ».",
+      "verification": "five → fifth (AFA CM2 A1+, p. 7).",
+      "clavier": "lettres",
+      "reponse": "fifth",
+      "reponsesAcceptees": [
+        "fifth",
+        "Fifth"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-AN-07",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 30 (« Écrire » : la date du jour, « Monday, December 5th ») et colonne A1+, p. 17 (« Parler en continu » : « in June »)",
+      "consigne": "Écris le mois « février » en anglais.",
+      "indice": "Le mois commence par F ; il a 8 lettres.",
+      "explication": "février = February (F-E-B-R-U-A-R-Y).",
+      "verification": "February = F-E-B-R-U-A-R-Y (mois : AFA CM2 p. 30 ; épeler, p. 2).",
+      "clavier": "lettres",
+      "reponse": "february",
+      "reponsesAcceptees": [
+        "february",
+        "February"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-020",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-AN-17",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 12 (« Repères phonologiques » : lettres muettes, « autumn, scissors, hour, Wednesday ») ; colonne A1, p. 2 (épeler des mots)",
+      "consigne": "Écris le jour « mercredi » en anglais.",
+      "indice": "Il s'écrit avec un « d » qu'on n'entend pas.",
+      "explication": "mercredi = Wednesday (W-E-D-N-E-S-D-A-Y) ; le premier « d » ne se prononce pas.",
+      "verification": "Wednesday cité parmi les lettres muettes (AFA CM2 A1+, p. 12).",
+      "clavier": "lettres",
+      "reponse": "wednesday",
+      "reponsesAcceptees": [
+        "wednesday",
+        "Wednesday"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-B-021",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-07",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 7 (nombres ordinaux et dates : « the 2nd of June, the first ») et p. 17 (date avec le mois et l'année : « in June, in 1945 »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« On the 6th of May 2023 » veut dire « le 6 mai 2023 ».",
+      "indice": "Lis les trois parties : le jour, le mois, l'année.",
+      "explication": "C'est vrai : « the 6th of May 2023 » = le 6 mai 2023.",
+      "verification": "sixth = 6e ; May = mai ; 2023 = année (AFA CM2 A1+, p. 7 et p. 17).",
+      "chronoSecondes": 5,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-AN-04",
+      "notionSuperieure": "6e",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 7 (« Repérer les nombres cardinaux et ordinaux (the 21st century, the fifth, etc.) »)",
+      "consigne": "Que veut dire « the twenty-first century » ?",
+      "indice": "C'est un nombre ordinal, comme « the fifth ».",
+      "explication": "« the twenty-first century » = le XXIe siècle (21e siècle), celui des années 2001 à 2100.",
+      "verification": "the 21st century (AFA 6e, A1+, p. 7) ; 21 = XXI, 12 = XII.",
+      "choix": [
+        "le XXIe siècle",
+        "le XIIe siècle",
+        "les 21 siècles",
+        "le premier siècle"
+      ],
+      "reponse": "le XXIe siècle",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-AN-04",
+      "notionSuperieure": "6e",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 7 (« Repérer les nombres cardinaux et ordinaux (the 21st century, the fifth, etc.) »)",
+      "consigne": "L'année 2025 est dans le siècle…",
+      "enonce": "The year 2025 is in the ___ century.",
+      "indice": "Le 21e siècle commence en 2001.",
+      "explication": "Le 21e siècle va de 2001 à 2100 : 2025 est dans « the twenty-first century ».",
+      "verification": "Le 21e siècle va de 2001 à 2100 ; 2025 en fait partie (AFA 6e, A1+, p. 7).",
+      "choix": [
+        "twenty-first",
+        "twentieth",
+        "nineteenth",
+        "twenty-second"
+      ],
+      "reponse": "twenty-first",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-AN-04",
+      "notionSuperieure": "6e",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 7 (« Repérer les nombres cardinaux et ordinaux (the 21st century, the fifth, etc.) »)",
+      "consigne": "L'année 1913 est dans le siècle…",
+      "enonce": "The year 1913 is in the ___ century.",
+      "indice": "Le 20e siècle commence en 1901.",
+      "explication": "Le 20e siècle va de 1901 à 2000 : 1913 est dans « the twentieth century ».",
+      "verification": "Le 20e siècle va de 1901 à 2000 (AFA 6e, A1+, p. 7).",
+      "choix": [
+        "twentieth",
+        "nineteenth",
+        "twenty-first",
+        "eighteenth"
+      ],
+      "reponse": "twentieth",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-F-004",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-04",
+      "notionSuperieure": "6e",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 7 (« Repérer les nombres cardinaux et ordinaux (the 21st century, the fifth, etc.) »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« the 21st century » se lit « the twenty-first century ».",
+      "indice": "21 se dit « twenty-one » ; l'ordinal change la fin.",
+      "explication": "C'est vrai : 21st = twenty-first.",
+      "verification": "21 = twenty + first (AFA 6e, A1+, p. 7).",
+      "chronoSecondes": 5,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P02-F-005",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-04",
+      "notionSuperieure": "6e",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 7 (« Repérer les nombres cardinaux et ordinaux (the 21st century, the fifth, etc.) »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'année 1913 appartient au 19e siècle (« the nineteenth century »).",
+      "indice": "Le 20e siècle commence en 1901.",
+      "explication": "C'est faux : 1913 est dans le 20e siècle (« the twentieth century »).",
+      "verification": "19e siècle : 1801 à 1900 ; 20e siècle : 1901 à 2000 (AFA 6e, A1+, p. 7).",
+      "chronoSecondes": 5,
+      "reponse": false,
+      "statut": "relu"
+    }
+  ]
+}
