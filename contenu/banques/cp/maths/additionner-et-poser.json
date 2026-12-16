@@ -1,0 +1,1217 @@
+{
+  "plateau": {
+    "id": "cp-maths-additionner-et-poser",
+    "titre": "Additionner et poser",
+    "niveau": "cp",
+    "matiere": "maths",
+    "attendus": [
+      "CP-MA-10",
+      "CP-MA-11",
+      "CP-MA-12"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CP-MA-P06-N-001",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées)",
+      "consigne": "Pose l'addition. Écris le résultat.",
+      "consigneOrale": "Pose l'addition quarante-cinq plus trente-sept et écris le résultat.",
+      "enonce": "45 + 37 = …",
+      "reponse": "82",
+      "reponsesAcceptees": [
+        "82"
+      ],
+      "clavier": "chiffres",
+      "indice": "Commence par les unités : si tu dépasses dix, retiens une dizaine.",
+      "explication": "Unités : 5 + 7 = 12, j'écris 2 et je retiens 1 dizaine. Dizaines : 4 + 3 + 1 = 8. Le résultat est 82.",
+      "verification": "45 + 37 = 82.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées)",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Quel est le résultat de vingt-huit plus huit plus cinquante-six ? Les choix : soixante-douze, quatre-vingt-douze ou cent soixante-quatre.",
+      "enonce": "28 + 8 + 56",
+      "choix": [
+        "72",
+        "92",
+        "164"
+      ],
+      "reponse": "92",
+      "indice": "Les unités : 8 + 8 + 6. Qu'est-ce qui dépasse dix ?",
+      "explication": "Unités : 8 + 8 + 6 = 22, j'écris 2 et je retiens 2 dizaines. Dizaines : 2 + 5 + 2 = 9. Le résultat est 92.",
+      "verification": "28 + 8 = 36 ; 36 + 56 = 92.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-N-003",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées)",
+      "consigne": "Pose l'addition. Écris le résultat.",
+      "consigneOrale": "Pose l'addition vingt-cinq plus trente-deux plus dix-huit et écris le résultat.",
+      "enonce": "25 + 32 + 18 = …",
+      "reponse": "75",
+      "reponsesAcceptees": [
+        "75"
+      ],
+      "clavier": "chiffres",
+      "indice": "Commence par les unités : si tu dépasses dix, retiens une dizaine.",
+      "explication": "Unités : 5 + 2 + 8 = 15, j'écris 5 et je retiens 1. Dizaines : 2 + 3 + 1 + 1 = 7. Le résultat est 75.",
+      "verification": "25 + 32 = 57 ; 57 + 18 = 75.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées)",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Quel est le résultat de trente-six plus vingt-sept ? Les choix : cinquante-trois, soixante-trois ou cinq cent treize.",
+      "enonce": "36 + 27",
+      "choix": [
+        "53",
+        "63",
+        "513"
+      ],
+      "reponse": "63",
+      "indice": "Les unités font plus de dix : pense à la retenue.",
+      "explication": "Unités : 6 + 7 = 13, j'écris 3 et je retiens 1. Dizaines : 3 + 2 + 1 = 6. Le résultat est 63.",
+      "verification": "36 + 27 = 63.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-N-005",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées)",
+      "consigne": "Complète l'addition posée.",
+      "consigneOrale": "Mets les nombres qui manquent dans les trous.",
+      "texte": "36 + 27 : les unités 6 + 7 = ___ ; j'écris ___ et je retiens 1 dizaine ; les dizaines 3 + 2 + 1 = ___.",
+      "etiquettes": [
+        "13",
+        "3",
+        "6",
+        "5"
+      ],
+      "reponses": [
+        "13",
+        "3",
+        "6"
+      ],
+      "indice": "Dans 13, il y a une dizaine et des unités : la dizaine est retenue.",
+      "explication": "6 + 7 = 13 : j'écris 3 et je retiens 1. 3 + 2 + 1 = 6. Le résultat est 63.",
+      "verification": "6 + 7 = 13 ; 3 + 2 + 1 = 6 ; 36 + 27 = 63.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-10",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "On sait que trente-deux plus quinze égale quarante-sept. Alors quarante-sept moins trente-deux égale quinze. Vrai ou faux ?",
+      "enonce": "32 + 15 = 47, donc 47 − 32 = 15.",
+      "reponse": true,
+      "indice": "Si on enlève une des deux parties au tout, que reste-t-il ?",
+      "explication": "Vrai : on enlève 32 au tout 47, il reste l'autre partie, 15.",
+      "verification": "47 − 32 = 15 car 32 + 15 = 47.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-N-021",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-10",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Douze égale sept plus cinq. Vrai ou faux ?",
+      "enonce": "12 = 7 + 5",
+      "reponse": true,
+      "indice": "Calcule 7 + 5. Est-ce que ça fait bien 12 ?",
+      "explication": "Vrai : 7 + 5 = 12. Le signe = veut dire que les deux côtés valent la même chose.",
+      "verification": "7 + 5 = 12.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-N-022",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-10",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dix-huit plus vingt égale quarante moins trois. Vrai ou faux ?",
+      "enonce": "18 + 20 = 40 − 3",
+      "reponse": false,
+      "indice": "Calcule chaque côté, puis compare les deux résultats.",
+      "explication": "Faux : 18 + 20 = 38 et 40 − 3 = 37. Les deux côtés ne valent pas la même chose.",
+      "verification": "18 + 20 = 38 ; 40 − 3 = 37 ; 38 ≠ 37.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-10",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées)",
+      "consigne": "Choisis la bonne soustraction.",
+      "consigneOrale": "On sait que vingt plus quinze égale trente-cinq. Quelle soustraction est juste ? Les choix : trente-cinq moins vingt égale quinze, trente-cinq moins quinze égale cinquante ou vingt moins quinze égale trente-cinq.",
+      "enonce": "20 + 15 = 35",
+      "choix": [
+        "35 − 20 = 15",
+        "35 − 15 = 50",
+        "20 − 15 = 35"
+      ],
+      "reponse": "35 − 20 = 15",
+      "indice": "On enlève une des deux parties au tout.",
+      "explication": "Le tout est 35. Si on enlève la partie 20, il reste 15 : 35 − 20 = 15.",
+      "verification": "20 + 15 = 35 ; 35 − 20 = 15 ; 35 − 15 = 20 ≠ 50.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-N-010",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-10",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées)",
+      "consigne": "Écris le nombre qui manque.",
+      "consigneOrale": "On sait que dix-huit plus vingt-quatre égale quarante-deux. Écris quarante-deux moins dix-huit.",
+      "enonce": "18 + 24 = 42, donc 42 − 18 = …",
+      "reponse": "24",
+      "reponsesAcceptees": [
+        "24"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pense à l'opération inverse.",
+      "explication": "Si 18 + 24 = 42, alors 42 − 18 = 24.",
+      "verification": "18 + 24 = 42 ; 42 − 18 = 24.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-12",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées)",
+      "consigne": "Choisis la bonne addition.",
+      "consigneOrale": "Trois fois vingt, c'est quelle addition ? Les choix : vingt plus vingt plus vingt, trois plus vingt ou vingt plus trois.",
+      "enonce": "trois fois 20",
+      "choix": [
+        "20 + 20 + 20",
+        "3 + 20",
+        "20 + 3"
+      ],
+      "reponse": "20 + 20 + 20",
+      "indice": "« Trois fois » veut dire qu'on prend vingt trois fois.",
+      "explication": "Trois fois vingt, c'est 20 + 20 + 20 = 60.",
+      "verification": "20 + 20 + 20 = 60.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-N-012",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-12",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées)",
+      "consigne": "Écris le résultat.",
+      "consigneOrale": "Quatre fois vingt, c'est vingt plus vingt plus vingt plus vingt. Écris le résultat.",
+      "enonce": "20 + 20 + 20 + 20 = …",
+      "reponse": "80",
+      "reponsesAcceptees": [
+        "80"
+      ],
+      "clavier": "chiffres",
+      "indice": "Ajoute les dizaines : deux dizaines, quatre fois.",
+      "explication": "Quatre fois deux dizaines font huit dizaines : 80.",
+      "verification": "20 + 20 = 40 ; 40 + 20 = 60 ; 60 + 20 = 80.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-N-013",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-MA-12",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées)",
+      "consigne": "Complète le calcul.",
+      "consigneOrale": "Mets les nombres qui manquent dans les trous.",
+      "texte": "Deux fois trente = 30 + ___ = ___",
+      "etiquettes": [
+        "30",
+        "60",
+        "2",
+        "32"
+      ],
+      "reponses": [
+        "30",
+        "60"
+      ],
+      "indice": "Deux fois, c'est le même nombre ajouté deux fois.",
+      "explication": "Deux fois trente, c'est 30 + 30 = 60.",
+      "verification": "30 + 30 = 60.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-N-014",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-12",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Quatre fois dix, c'est dix plus dix plus dix plus dix, et ça fait quarante. Vrai ou faux ?",
+      "enonce": "Quatre fois dix : 10 + 10 + 10 + 10 = 40",
+      "reponse": true,
+      "indice": "Compte les dizaines : une, deux, trois, quatre.",
+      "explication": "Vrai : quatre dizaines font 40.",
+      "verification": "10 + 10 + 10 + 10 = 40.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-N-015",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées)",
+      "consigne": "Pose l'addition. Écris le résultat.",
+      "consigneOrale": "Pose l'addition quatorze plus vingt-trois plus neuf et écris le résultat.",
+      "enonce": "14 + 23 + 9 = …",
+      "reponse": "46",
+      "reponsesAcceptees": [
+        "46"
+      ],
+      "clavier": "chiffres",
+      "indice": "Commence par les unités : si tu dépasses dix, retiens une dizaine.",
+      "explication": "Unités : 4 + 3 + 9 = 16, j'écris 6 et je retiens 1. Dizaines : 1 + 2 + 1 = 4. Le résultat est 46.",
+      "verification": "14 + 23 = 37 ; 37 + 9 = 46.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-N-016",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées)",
+      "consigne": "Pose l'addition. Écris le résultat.",
+      "consigneOrale": "Pose l'addition cinquante-trois plus dix-neuf et écris le résultat.",
+      "enonce": "53 + 19 = …",
+      "reponse": "72",
+      "reponsesAcceptees": [
+        "72"
+      ],
+      "clavier": "chiffres",
+      "indice": "Commence par les unités : si tu dépasses dix, retiens une dizaine.",
+      "explication": "Unités : 3 + 9 = 12, j'écris 2 et je retiens 1. Dizaines : 5 + 1 + 1 = 7. Le résultat est 72.",
+      "verification": "53 + 19 = 72.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées)",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Quel est le résultat de vingt-quatre plus quarante-huit ? Les choix : soixante-deux, soixante-douze ou six cent douze.",
+      "enonce": "24 + 48",
+      "choix": [
+        "62",
+        "72",
+        "612"
+      ],
+      "reponse": "72",
+      "indice": "Les unités font plus de dix : où va la retenue ?",
+      "explication": "Unités : 4 + 8 = 12, j'écris 2 et je retiens 1. Dizaines : 2 + 4 + 1 = 7. Le résultat est 72.",
+      "verification": "24 + 48 = 72.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-N-018",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées)",
+      "consigne": "Relie chaque addition à son résultat.",
+      "consigneOrale": "Relie chaque addition à son résultat.",
+      "paires": [
+        [
+          "15 + 27",
+          "42"
+        ],
+        [
+          "38 + 24",
+          "62"
+        ],
+        [
+          "56 + 19",
+          "75"
+        ],
+        [
+          "29 + 29",
+          "58"
+        ]
+      ],
+      "indice": "Calcule les unités d'abord, puis les dizaines.",
+      "explication": "15 + 27 = 42 ; 38 + 24 = 62 ; 56 + 19 = 75 ; 29 + 29 = 58.",
+      "verification": "15 + 27 = 42 ; 38 + 24 = 62 ; 56 + 19 = 75 ; 29 + 29 = 58.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-N-019",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées)",
+      "consigne": "Range les additions du plus petit au plus grand résultat.",
+      "consigneOrale": "Range les additions du plus petit au plus grand résultat.",
+      "ordre": [
+        "25 + 14",
+        "26 + 28",
+        "37 + 38",
+        "45 + 47"
+      ],
+      "indice": "Calcule chaque résultat, puis compare.",
+      "explication": "25 + 14 = 39 ; 26 + 28 = 54 ; 37 + 38 = 75 ; 45 + 47 = 92.",
+      "verification": "39 < 54 < 75 < 92.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées)",
+      "consigne": "Pose l'addition. Écris le résultat.",
+      "consigneOrale": "Pose l'addition trente et un plus sept plus quarante-cinq et écris le résultat.",
+      "enonce": "31 + 7 + 45 = …",
+      "reponse": "83",
+      "reponsesAcceptees": [
+        "83"
+      ],
+      "clavier": "chiffres",
+      "indice": "Commence par les unités : si tu dépasses dix, retiens une dizaine.",
+      "explication": "Unités : 1 + 7 + 5 = 13, j'écris 3 et je retiens 1. Dizaines : 3 + 4 + 1 = 8. Le résultat est 83.",
+      "verification": "31 + 7 = 38 ; 38 + 45 = 83.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 6), au-delà du texte du programme",
+      "consigne": "Pose l'addition. Écris le résultat.",
+      "consigneOrale": "Pose l'addition vingt-neuf plus trente-huit plus dix-sept et écris le résultat.",
+      "enonce": "29 + 38 + 17 = …",
+      "reponse": "84",
+      "reponsesAcceptees": [
+        "84"
+      ],
+      "clavier": "chiffres",
+      "indice": "Commence par les unités : si tu dépasses dix, retiens une dizaine.",
+      "explication": "Unités : 9 + 8 + 7 = 24, j'écris 4 et je retiens 2. Dizaines : 2 + 3 + 1 + 2 = 8. Le résultat est 84.",
+      "verification": "29 + 38 = 67 ; 67 + 17 = 84.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 6), au-delà du texte du programme",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Quel est le résultat de vingt-sept plus trente-six plus dix-huit ? Les choix : soixante et onze, quatre-vingt-un ou six cent vingt et un.",
+      "enonce": "27 + 36 + 18",
+      "choix": [
+        "71",
+        "81",
+        "621"
+      ],
+      "reponse": "81",
+      "indice": "Additionne bien les unités : 7 + 6 + 8. Combien de dizaines retiens-tu ?",
+      "explication": "Unités : 7 + 6 + 8 = 21, j'écris 1 et je retiens 2. Dizaines : 2 + 3 + 1 + 2 = 8. Le résultat est 81.",
+      "verification": "27 + 36 = 63 ; 63 + 18 = 81.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 6), au-delà du texte du programme",
+      "consigne": "Pose l'addition. Écris le résultat.",
+      "consigneOrale": "Pose l'addition trente-huit plus vingt-cinq plus dix-neuf et écris le résultat.",
+      "enonce": "38 + 25 + 19 = …",
+      "reponse": "82",
+      "reponsesAcceptees": [
+        "82"
+      ],
+      "clavier": "chiffres",
+      "indice": "Commence par les unités : si tu dépasses dix, retiens une dizaine.",
+      "explication": "Unités : 8 + 5 + 9 = 22, j'écris 2 et je retiens 2. Dizaines : 3 + 2 + 1 + 2 = 8. Le résultat est 82.",
+      "verification": "38 + 25 = 63 ; 63 + 19 = 82.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-B-004",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 6), au-delà du texte du programme",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Quarante-six plus trente-huit plus neuf égale quatre-vingt-treize. Vrai ou faux ?",
+      "enonce": "46 + 38 + 9 = 93",
+      "reponse": true,
+      "indice": "Additionne deux nombres, puis ajoute le troisième.",
+      "explication": "Vrai : 46 + 38 = 84, puis 84 + 9 = 93.",
+      "verification": "46 + 38 = 84 ; 84 + 9 = 93.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-B-005",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 6), au-delà du texte du programme",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans une addition posée, on trouve quarante-cinq plus trente-sept égale soixante-douze. Vrai ou faux ?",
+      "enonce": "45 + 37 = 72",
+      "reponse": false,
+      "indice": "Regarde les unités : 5 + 7 dépasse dix. A-t-on gardé la retenue ?",
+      "explication": "Faux : on a oublié la retenue. 5 + 7 = 12, j'écris 2 et je retiens 1 ; 4 + 3 + 1 = 8. Le bon résultat est 82.",
+      "verification": "45 + 37 = 82 ≠ 72.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 6), au-delà du texte du programme",
+      "consigne": "Trouve l'erreur.",
+      "consigneOrale": "Dans une addition posée, on a trouvé vingt-huit plus huit plus cinquante-six égale cent soixante-quatre. Quelle est l'erreur ? Les choix : Le huit est mal placé sous les dizaines, La retenue est oubliée ou Le résultat est juste.",
+      "enonce": "28 + 8 + 56 = 164",
+      "choix": [
+        "Le 8 est mal placé sous les dizaines",
+        "La retenue est oubliée",
+        "Le résultat est juste"
+      ],
+      "reponse": "Le 8 est mal placé sous les dizaines",
+      "indice": "Un chiffre seul se place dans la colonne des unités.",
+      "explication": "Le 8 doit être sous les unités. Placé sous les dizaines, il vaut 80 : 28 + 80 + 56 = 164. Le bon résultat est 92.",
+      "verification": "28 + 8 + 56 = 92 ; 28 + 80 + 56 = 164.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 6), au-delà du texte du programme",
+      "consigne": "Trouve l'erreur.",
+      "consigneOrale": "Dans une addition posée, on a trouvé trente-six plus quarante-sept égale soixante-treize. Quelle est l'erreur ? Les choix : La retenue est oubliée, Le résultat est juste ou On a fait une soustraction.",
+      "enonce": "36 + 47 = 73",
+      "choix": [
+        "La retenue est oubliée",
+        "Le résultat est juste",
+        "On a fait une soustraction"
+      ],
+      "reponse": "La retenue est oubliée",
+      "indice": "Regarde les unités : 6 + 7.",
+      "explication": "6 + 7 = 13 : il faut retenir 1 dizaine. 3 + 4 + 1 = 8. Le bon résultat est 83.",
+      "verification": "36 + 47 = 83 ≠ 73.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 6), au-delà du texte du programme",
+      "consigne": "Un élève a trouvé 58 + 26 = 74. Pose l'addition et écris le bon résultat.",
+      "consigneOrale": "Pose l'addition cinquante-huit plus vingt-six et écris le résultat.",
+      "enonce": "58 + 26 = …",
+      "reponse": "84",
+      "reponsesAcceptees": [
+        "84"
+      ],
+      "clavier": "chiffres",
+      "indice": "Commence par les unités : si tu dépasses dix, retiens une dizaine.",
+      "explication": "Unités : 8 + 6 = 14, j'écris 4 et je retiens 1. Dizaines : 5 + 2 + 1 = 8. Le bon résultat est 84.",
+      "verification": "58 + 26 = 84.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-B-009",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 6), au-delà du texte du programme",
+      "consigne": "Complète l'addition posée.",
+      "consigneOrale": "Mets les nombres qui manquent dans les trous.",
+      "texte": "39 + 28 + 17 : les unités 9 + 8 + 7 = ___ ; j'écris ___ et je retiens 2 dizaines ; le résultat est ___.",
+      "etiquettes": [
+        "24",
+        "4",
+        "84",
+        "42"
+      ],
+      "reponses": [
+        "24",
+        "4",
+        "84"
+      ],
+      "indice": "Dans 24, il y a des dizaines à retenir et des unités à écrire.",
+      "explication": "9 + 8 + 7 = 24 : j'écris 4 et je retiens 2. 3 + 2 + 1 + 2 = 8. Le résultat est 84.",
+      "verification": "9 + 8 + 7 = 24 ; 3 + 2 + 1 + 2 = 8 ; 39 + 28 + 17 = 84.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 6), au-delà du texte du programme",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Quel est le résultat de dix-neuf plus dix-neuf plus dix-neuf ? Les choix : trente-sept, cinquante-sept ou trois cent vingt-sept.",
+      "enonce": "19 + 19 + 19",
+      "choix": [
+        "37",
+        "57",
+        "327"
+      ],
+      "reponse": "57",
+      "indice": "Les unités : 9 + 9 + 9. Combien de dizaines retiens-tu ?",
+      "explication": "Unités : 9 + 9 + 9 = 27, j'écris 7 et je retiens 2. Dizaines : 1 + 1 + 1 + 2 = 5. Le résultat est 57.",
+      "verification": "19 + 19 = 38 ; 38 + 19 = 57.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-B-011",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 6), au-delà du texte du programme",
+      "consigne": "Pose l'addition. Écris le résultat.",
+      "consigneOrale": "Pose l'addition vingt-six plus trente-sept plus vingt-neuf et écris le résultat.",
+      "enonce": "26 + 37 + 29 = …",
+      "reponse": "92",
+      "reponsesAcceptees": [
+        "92"
+      ],
+      "clavier": "chiffres",
+      "indice": "Commence par les unités : si tu dépasses dix, retiens une dizaine.",
+      "explication": "Unités : 6 + 7 + 9 = 22, j'écris 2 et je retiens 2. Dizaines : 2 + 3 + 2 + 2 = 9. Le résultat est 92.",
+      "verification": "26 + 37 = 63 ; 63 + 29 = 92.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 6), au-delà du texte du programme",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Six plus sept plus huit égale vingt et un. Vrai ou faux ?",
+      "enonce": "6 + 7 + 8 = 21",
+      "reponse": true,
+      "indice": "Additionne deux nombres, puis ajoute le troisième.",
+      "explication": "Vrai : 6 + 7 = 13, puis 13 + 8 = 21.",
+      "verification": "6 + 7 = 13 ; 13 + 8 = 21.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-B-013",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-10",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 6), au-delà du texte du programme",
+      "consigne": "Écris le nombre qui manque.",
+      "consigneOrale": "Quarante-sept plus combien égale soixante-quinze ?",
+      "enonce": "47 + … = 75",
+      "reponse": "28",
+      "reponsesAcceptees": [
+        "28"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pense à l'opération inverse : enlève 47 à 75.",
+      "explication": "75 − 47 = 28, donc 47 + 28 = 75.",
+      "verification": "47 + 28 = 75.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-10",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 6), au-delà du texte du programme",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "On sait que trente-six plus vingt-neuf égale soixante-cinq. Que vaut soixante-cinq moins vingt-neuf ? Les choix : trente-six, vingt-neuf ou quatre-vingt-quatorze.",
+      "enonce": "36 + 29 = 65, donc 65 − 29 = …",
+      "choix": [
+        "36",
+        "29",
+        "94"
+      ],
+      "reponse": "36",
+      "indice": "Si on enlève une partie au tout, il reste l'autre partie.",
+      "explication": "Le tout est 65. On enlève la partie 29, il reste 36.",
+      "verification": "36 + 29 = 65 ; 65 − 29 = 36.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-B-015",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-12",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 6), au-delà du texte du programme",
+      "consigne": "Écris le résultat.",
+      "consigneOrale": "Trois fois vingt-quatre, c'est vingt-quatre plus vingt-quatre plus vingt-quatre. Écris le résultat.",
+      "enonce": "24 + 24 + 24 = …",
+      "reponse": "72",
+      "reponsesAcceptees": [
+        "72"
+      ],
+      "clavier": "chiffres",
+      "indice": "Ajoute 24 deux fois, un résultat après l'autre.",
+      "explication": "24 + 24 = 48 ; 48 + 24 = 72.",
+      "verification": "24 + 24 = 48 ; 48 + 24 = 72.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 6), au-delà du texte du programme",
+      "consigne": "Trouve l'erreur.",
+      "consigneOrale": "Dans une addition posée, on a trouvé dix-sept plus quarante-cinq égale cinq cent douze. Quelle est l'erreur ? Les choix : On a écrit douze sans retenir la dizaine, Le résultat est juste ou On a oublié les dizaines.",
+      "enonce": "17 + 45 = 512",
+      "choix": [
+        "On a écrit 12 sans retenir la dizaine",
+        "Le résultat est juste",
+        "On a oublié les dizaines"
+      ],
+      "reponse": "On a écrit 12 sans retenir la dizaine",
+      "indice": "7 + 5 donne un nombre à deux chiffres. Peut-on tout écrire dans la colonne des unités ?",
+      "explication": "7 + 5 = 12 : on écrit 2 et on retient 1. 1 + 4 + 1 = 6. Le bon résultat est 62.",
+      "verification": "17 + 45 = 62 ≠ 512.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 6), au-delà du texte du programme",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Trente-huit plus six plus vingt-neuf égale soixante-trois. Vrai ou faux ?",
+      "enonce": "38 + 6 + 29 = 63",
+      "reponse": false,
+      "indice": "Regarde les unités : 8 + 6 + 9.",
+      "explication": "Faux : 8 + 6 + 9 = 23, j'écris 3 et je retiens 2 ; 3 + 2 + 2 = 7. Le bon résultat est 73.",
+      "verification": "38 + 6 = 44 ; 44 + 29 = 73 ≠ 63.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-B-018",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 6), au-delà du texte du programme",
+      "consigne": "Range les additions du plus petit au plus grand résultat.",
+      "consigneOrale": "Range les additions du plus petit au plus grand résultat.",
+      "ordre": [
+        "19 + 19 + 19",
+        "28 + 28 + 9",
+        "33 + 29 + 14",
+        "45 + 38 + 12"
+      ],
+      "indice": "Calcule chaque résultat, puis compare.",
+      "explication": "19 + 19 + 19 = 57 ; 28 + 28 + 9 = 65 ; 33 + 29 + 14 = 76 ; 45 + 38 + 12 = 95.",
+      "verification": "57 < 65 < 76 < 95.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-B-019",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 6), au-delà du texte du programme",
+      "consigne": "Relie chaque addition à son résultat.",
+      "consigneOrale": "Relie chaque addition à son résultat.",
+      "paires": [
+        [
+          "45 + 37 + 8",
+          "90"
+        ],
+        [
+          "29 + 29 + 29",
+          "87"
+        ],
+        [
+          "18 + 36 + 27",
+          "81"
+        ],
+        [
+          "44 + 38 + 9",
+          "91"
+        ]
+      ],
+      "indice": "Additionne deux nombres, puis ajoute le troisième.",
+      "explication": "45 + 37 + 8 = 90 ; 29 + 29 + 29 = 87 ; 18 + 36 + 27 = 81 ; 44 + 38 + 9 = 91.",
+      "verification": "45 + 37 = 82 ; 82 + 8 = 90. 29 + 29 = 58 ; 58 + 29 = 87. 18 + 36 = 54 ; 54 + 27 = 81. 44 + 38 = 82 ; 82 + 9 = 91.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-B-020",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les quatre opérations (sens de l'addition et de la soustraction, opération inverse, signe « = » ; addition posée de deux ou trois nombres à un ou deux chiffres ; sens de la multiplication, « fois » pour des additions itérées) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 6), au-delà du texte du programme",
+      "consigne": "Un élève a mis le 8 sous les dizaines. Pose bien l'addition et écris le bon résultat.",
+      "consigneOrale": "Pose l'addition vingt-huit plus huit plus cinquante-six et écris le résultat.",
+      "enonce": "28 + 8 + 56 = …",
+      "reponse": "92",
+      "reponsesAcceptees": [
+        "92"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le 8 est un chiffre seul : dans quelle colonne le places-tu ?",
+      "explication": "Le 8 va dans la colonne des unités. Unités : 8 + 8 + 6 = 22, j'écris 2 et je retiens 2. Dizaines : 2 + 5 + 2 = 9. Le résultat est 92.",
+      "verification": "28 + 8 = 36 ; 36 + 56 = 92.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-F-001",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les quatre opérations (addition posée à trois chiffres, soustraction posée, symbole « × », tables de multiplication)",
+      "notionSuperieure": "CE1",
+      "consigne": "Pose l'addition. Écris le résultat.",
+      "consigneOrale": "Pose l'addition deux cent quarante-cinq plus quatre cent trente-sept et écris le résultat.",
+      "enonce": "245 + 437 = …",
+      "reponse": "682",
+      "reponsesAcceptees": [
+        "682"
+      ],
+      "clavier": "chiffres",
+      "indice": "Commence par les unités, puis les dizaines, puis les centaines. N'oublie pas les retenues.",
+      "explication": "Unités : 5 + 7 = 12, j'écris 2 et je retiens 1. Dizaines : 4 + 3 + 1 = 8. Centaines : 2 + 4 = 6. Le résultat est 682.",
+      "verification": "245 + 437 = 682.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les quatre opérations (addition posée à trois chiffres, soustraction posée, symbole « × », tables de multiplication)",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Quel est le résultat de trois cent dix-huit plus deux cent cinquante-six ? Les choix : cinq cent soixante-quatre, cinq cent soixante-quatorze ou six cent soixante-quatorze.",
+      "enonce": "318 + 256",
+      "choix": [
+        "564",
+        "574",
+        "674"
+      ],
+      "reponse": "574",
+      "indice": "Les unités font plus de dix : retiens une dizaine.",
+      "explication": "Unités : 8 + 6 = 14, j'écris 4 et je retiens 1. Dizaines : 1 + 5 + 1 = 7. Centaines : 3 + 2 = 5. Le résultat est 574.",
+      "verification": "318 + 256 = 574.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les quatre opérations (addition posée à trois chiffres, soustraction posée, symbole « × », tables de multiplication)",
+      "notionSuperieure": "CE1",
+      "consigne": "Pose l'addition. Écris le résultat.",
+      "consigneOrale": "Pose l'addition trois cent vingt-six plus cent cinquante-huit et écris le résultat.",
+      "enonce": "326 + 158 = …",
+      "reponse": "484",
+      "reponsesAcceptees": [
+        "484"
+      ],
+      "clavier": "chiffres",
+      "indice": "Commence par les unités, puis les dizaines, puis les centaines.",
+      "explication": "Unités : 6 + 8 = 14, j'écris 4 et je retiens 1. Dizaines : 2 + 5 + 1 = 8. Centaines : 3 + 1 = 4. Le résultat est 484.",
+      "verification": "326 + 158 = 484.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les quatre opérations (addition posée à trois chiffres, soustraction posée, symbole « × », tables de multiplication)",
+      "notionSuperieure": "CE1",
+      "consigne": "Pose l'addition. Écris le résultat.",
+      "consigneOrale": "Pose l'addition quatre cent sept plus deux cent quatre-vingt-cinq et écris le résultat.",
+      "enonce": "407 + 285 = …",
+      "reponse": "692",
+      "reponsesAcceptees": [
+        "692"
+      ],
+      "clavier": "chiffres",
+      "indice": "Attention : il y a un zéro dans les dizaines du premier nombre.",
+      "explication": "Unités : 7 + 5 = 12, j'écris 2 et je retiens 1. Dizaines : 0 + 8 + 1 = 9. Centaines : 4 + 2 = 6. Le résultat est 692.",
+      "verification": "407 + 285 = 692.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les quatre opérations (addition posée à trois chiffres, soustraction posée, symbole « × », tables de multiplication)",
+      "notionSuperieure": "CE1",
+      "consigne": "Pose la soustraction. Écris le résultat.",
+      "consigneOrale": "Pose la soustraction quatre cent cinquante-deux moins cent vingt-sept. Écris le résultat.",
+      "enonce": "452 − 127 = …",
+      "reponse": "325",
+      "reponsesAcceptees": [
+        "325"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pour les unités, 2 est plus petit que 7 : il faut casser une dizaine.",
+      "explication": "452 − 127 = 325. On vérifie : 325 + 127 = 452.",
+      "verification": "452 − 127 = 325 ; 325 + 127 = 452.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les quatre opérations (addition posée à trois chiffres, soustraction posée, symbole « × », tables de multiplication)",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Quel est le résultat de cinq cent trente-quatre moins deux cent dix-huit ? Les choix : trois cent seize, trois cent vingt-quatre ou sept cent cinquante-deux.",
+      "enonce": "534 − 218",
+      "choix": [
+        "316",
+        "324",
+        "752"
+      ],
+      "reponse": "316",
+      "indice": "On ne peut pas faire 4 − 8 : on casse une dizaine.",
+      "explication": "534 − 218 = 316. On vérifie : 316 + 218 = 534.",
+      "verification": "316 + 218 = 534.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-F-007",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les quatre opérations (addition posée à trois chiffres, soustraction posée, symbole « × », tables de multiplication)",
+      "notionSuperieure": "CE1",
+      "consigne": "Écris le résultat.",
+      "consigneOrale": "Soustraction : sept cents moins deux cent cinquante-six.",
+      "enonce": "700 − 256 = …",
+      "reponse": "444",
+      "reponsesAcceptees": [
+        "444"
+      ],
+      "clavier": "chiffres",
+      "indice": "Il y a des zéros : casse une centaine puis une dizaine.",
+      "explication": "700 − 256 = 444. On vérifie : 444 + 256 = 700.",
+      "verification": "444 + 256 = 700.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-12",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les quatre opérations (addition posée à trois chiffres, soustraction posée, symbole « × », tables de multiplication)",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis la bonne addition.",
+      "consigneOrale": "Que veut dire quatre fois cinq ? Les choix : quatre plus cinq, quatre plus quatre plus quatre plus quatre plus quatre ou quatre plus quatre plus quatre.",
+      "enonce": "4 × 5",
+      "choix": [
+        "4 + 5",
+        "4 + 4 + 4 + 4 + 4",
+        "4 + 4 + 4"
+      ],
+      "reponse": "4 + 4 + 4 + 4 + 4",
+      "indice": "Le signe × se lit « fois ».",
+      "explication": "4 × 5 se lit « quatre fois cinq » : on peut ajouter 4 cinq fois, 4 + 4 + 4 + 4 + 4 = 20.",
+      "verification": "4 + 4 + 4 + 4 + 4 = 20 = 4 × 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-F-009",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-12",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les quatre opérations (addition posée à trois chiffres, soustraction posée, symbole « × », tables de multiplication)",
+      "notionSuperieure": "CE1",
+      "consigne": "Écris le résultat.",
+      "consigneOrale": "Huit fois cinq.",
+      "enonce": "8 × 5 = …",
+      "reponse": "40",
+      "reponsesAcceptees": [
+        "40"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte de cinq en cinq, huit fois.",
+      "explication": "8 × 5 = 40.",
+      "verification": "5 × 8 = 40 ; 8 × 5 = 40.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-12",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les quatre opérations (addition posée à trois chiffres, soustraction posée, symbole « × », tables de multiplication)",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Combien font trois fois huit ? Les choix : onze, vingt-quatre ou trente-huit.",
+      "enonce": "3 × 8",
+      "choix": [
+        "11",
+        "24",
+        "38"
+      ],
+      "reponse": "24",
+      "indice": "Trois fois huit : 8 + 8 + 8.",
+      "explication": "3 × 8 = 8 + 8 + 8 = 24.",
+      "verification": "8 + 8 + 8 = 24.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-F-011",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-12",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les quatre opérations (addition posée à trois chiffres, soustraction posée, symbole « × », tables de multiplication)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Cinq fois six égale six fois cinq. Vrai ou faux ?",
+      "enonce": "5 × 6 = 6 × 5",
+      "reponse": true,
+      "indice": "Calcule les deux côtés.",
+      "explication": "Vrai : 5 × 6 = 30 et 6 × 5 = 30. On peut changer l'ordre dans une multiplication.",
+      "verification": "5 × 6 = 30 ; 6 × 5 = 30.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-F-012",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-12",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les quatre opérations (addition posée à trois chiffres, soustraction posée, symbole « × », tables de multiplication)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Quatre fois sept égale vingt-quatre. Vrai ou faux ?",
+      "enonce": "4 × 7 = 24",
+      "reponse": false,
+      "indice": "Compte de sept en sept : 7, 14, …",
+      "explication": "Faux : 4 × 7 = 28, car 7 + 7 + 7 + 7 = 28.",
+      "verification": "7 + 7 = 14 ; 14 + 7 = 21 ; 21 + 7 = 28.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-F-013",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CP-MA-12",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les quatre opérations (addition posée à trois chiffres, soustraction posée, symbole « × », tables de multiplication)",
+      "notionSuperieure": "CE1",
+      "consigne": "Range les calculs du plus petit au plus grand résultat.",
+      "consigneOrale": "Range les calculs du plus petit au plus grand résultat.",
+      "ordre": [
+        "3 × 4",
+        "2 × 7",
+        "5 × 3",
+        "4 × 5",
+        "6 × 4"
+      ],
+      "indice": "Calcule chaque résultat, puis compare.",
+      "explication": "3 × 4 = 12 ; 2 × 7 = 14 ; 5 × 3 = 15 ; 4 × 5 = 20 ; 6 × 4 = 24.",
+      "verification": "12 < 14 < 15 < 20 < 24.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-F-014",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CP-MA-12",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les quatre opérations (addition posée à trois chiffres, soustraction posée, symbole « × », tables de multiplication)",
+      "notionSuperieure": "CE1",
+      "consigne": "Relie chaque multiplication à son résultat.",
+      "consigneOrale": "Relie chaque multiplication à son résultat.",
+      "paires": [
+        [
+          "7 × 4",
+          "28"
+        ],
+        [
+          "9 × 5",
+          "45"
+        ],
+        [
+          "8 × 3",
+          "24"
+        ],
+        [
+          "6 × 6",
+          "36"
+        ]
+      ],
+      "indice": "Pense à la table de chaque nombre.",
+      "explication": "7 × 4 = 28 ; 9 × 5 = 45 ; 8 × 3 = 24 ; 6 × 6 = 36.",
+      "verification": "7 × 4 = 28 ; 9 × 5 = 45 ; 8 × 3 = 24 ; 6 × 6 = 36.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-12",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les quatre opérations (addition posée à trois chiffres, soustraction posée, symbole « × », tables de multiplication)",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis le bon calcul.",
+      "consigneOrale": "Il y a quatre paquets de six biscuits. Quel calcul donne tous les biscuits ? Les choix : quatre fois six, quatre plus six ou six moins quatre.",
+      "enonce": "4 paquets de 6 biscuits",
+      "choix": [
+        "4 × 6",
+        "4 + 6",
+        "6 − 4"
+      ],
+      "reponse": "4 × 6",
+      "indice": "Quatre paquets pareils : on ajoute six quatre fois.",
+      "explication": "4 paquets de 6 biscuits : 6 + 6 + 6 + 6 = 24, c'est 4 × 6.",
+      "verification": "6 + 6 + 6 + 6 = 24 = 4 × 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-F-016",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les quatre opérations (addition posée à trois chiffres, soustraction posée, symbole « × », tables de multiplication)",
+      "notionSuperieure": "CE1",
+      "consigne": "Pose l'addition. Écris le résultat.",
+      "consigneOrale": "Pose l'addition cent vingt-huit plus deux cent quarante-cinq plus trois cent dix-sept et écris le résultat.",
+      "enonce": "128 + 245 + 317 = …",
+      "reponse": "690",
+      "reponsesAcceptees": [
+        "690"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne deux nombres, puis ajoute le troisième. Pense aux retenues.",
+      "explication": "Unités : 8 + 5 + 7 = 20, j'écris 0 et je retiens 2. Dizaines : 2 + 4 + 1 + 2 = 9. Centaines : 1 + 2 + 3 = 6. Le résultat est 690.",
+      "verification": "128 + 245 = 373 ; 373 + 317 = 690.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-F-017",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les quatre opérations (addition posée à trois chiffres, soustraction posée, symbole « × », tables de multiplication)",
+      "notionSuperieure": "CE1",
+      "consigne": "Pose la soustraction. Écris le résultat.",
+      "consigneOrale": "Pose la soustraction quatre-vingt-trois moins quarante-sept. Écris le résultat.",
+      "enonce": "83 − 47 = …",
+      "reponse": "36",
+      "reponsesAcceptees": [
+        "36"
+      ],
+      "clavier": "chiffres",
+      "indice": "3 est plus petit que 7 : il faut casser une dizaine.",
+      "explication": "83 − 47 = 36. On vérifie : 36 + 47 = 83.",
+      "verification": "36 + 47 = 83.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-F-018",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les quatre opérations (addition posée à trois chiffres, soustraction posée, symbole « × », tables de multiplication)",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Quel est le résultat de deux cent cinq plus cent quatre-vingt-dix-huit ? Les choix : deux cent quatre-vingt-treize, quatre cent trois ou trois cent quatre-vingt-treize.",
+      "enonce": "205 + 198",
+      "choix": [
+        "293",
+        "403",
+        "393"
+      ],
+      "reponse": "403",
+      "indice": "Les unités et les dizaines donnent chacune une retenue.",
+      "explication": "Unités : 5 + 8 = 13, j'écris 3 et je retiens 1. Dizaines : 0 + 9 + 1 = 10, j'écris 0 et je retiens 1. Centaines : 2 + 1 + 1 = 4. Le résultat est 403.",
+      "verification": "205 + 198 = 403.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-F-019",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-10",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les quatre opérations (addition posée à trois chiffres, soustraction posée, symbole « × », tables de multiplication)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Cinq cent douze moins deux cent trente-sept égale deux cent soixante-quinze, car deux cent soixante-quinze plus deux cent trente-sept égale cinq cent douze. Vrai ou faux ?",
+      "enonce": "512 − 237 = 275, car 275 + 237 = 512",
+      "reponse": true,
+      "indice": "Fais l'addition pour vérifier la soustraction.",
+      "explication": "Vrai : 275 + 237 = 512, donc 512 − 237 = 275.",
+      "verification": "275 + 237 = 512 ; 512 − 237 = 275.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P06-F-020",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-MA-11",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les quatre opérations (addition posée à trois chiffres, soustraction posée, symbole « × », tables de multiplication)",
+      "notionSuperieure": "CE1",
+      "consigne": "Complète l'addition posée.",
+      "consigneOrale": "Mets les nombres qui manquent dans les trous.",
+      "texte": "245 + 437 : les unités 5 + 7 = ___ ; j'écris ___ et je retiens 1 dizaine ; les dizaines 4 + 3 + 1 = ___.",
+      "etiquettes": [
+        "12",
+        "2",
+        "8",
+        "7"
+      ],
+      "reponses": [
+        "12",
+        "2",
+        "8"
+      ],
+      "indice": "Dans 12, il y a une dizaine à retenir et des unités à écrire.",
+      "explication": "5 + 7 = 12 : j'écris 2 et je retiens 1. 4 + 3 + 1 = 8. Avec 2 + 4 = 6 centaines, le résultat est 682.",
+      "verification": "5 + 7 = 12 ; 4 + 3 + 1 = 8 ; 245 + 437 = 682.",
+      "statut": "relu"
+    }
+  ]
+}
