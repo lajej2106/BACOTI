@@ -1,0 +1,1354 @@
+{
+  "plateau": {
+    "id": "cm2-francais-les-mots",
+    "titre": "Les mots : familles, préfixes, suffixes, synonymes, polysémie",
+    "niveau": "cm2",
+    "matiere": "francais",
+    "attendus": [
+      "CM2-FR-09",
+      "CM2-FR-10",
+      "CM2-FR-11"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-FR-P08-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Quel est le radical commun à ces mots ?",
+      "enonce": "jardin, jardinier, jardiner",
+      "choix": [
+        "jardin",
+        "ier",
+        "jard",
+        "er"
+      ],
+      "reponse": "jardin",
+      "indice": "Cherche la partie qui se trouve dans tous les mots.",
+      "explication": "Le radical est la partie commune qui porte le sens : « jardin ». « -ier » et « -er » sont des terminaisons ajoutées.",
+      "verification": "jardin + ier = jardinier ; jardin + er = jardiner : la partie commune est « jardin ».",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Quel mot est de la même famille que « terre » ?",
+      "choix": [
+        "enterrer",
+        "terrible",
+        "terminer",
+        "tarte"
+      ],
+      "reponse": "enterrer",
+      "indice": "Cherche le mot qui parle de la terre, pas seulement un mot qui lui ressemble.",
+      "explication": "« Enterrer », c’est mettre en terre : il contient le radical « terr- » et le sens de « terre ». « Terrible » et « terminer » ressemblent à « terre » mais n’ont pas de lien de sens avec elle.",
+      "verification": "enterrer = en + terre + -er (mettre en terre). terrible vient du latin terribilis (qui effraie, de terrere « effrayer »), terminer du latin terminare (de terminus, « limite ») : pas de parenté avec terre (CNRTL).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Quel mot n’est pas de la famille de « fleur » ?",
+      "choix": [
+        "fleurir",
+        "fleuriste",
+        "fleuve",
+        "fleuri"
+      ],
+      "reponse": "fleuve",
+      "indice": "Un mot de la famille de « fleur » parle de fleurs.",
+      "explication": "Un fleuve est un grand cours d’eau : il n’a aucun lien de sens avec les fleurs, même s’il commence par les mêmes lettres.",
+      "verification": "fleurir, fleuriste, fleuri : tous dérivés de fleur ; fleuve vient du latin fluvius (cours d’eau) (CNRTL).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Quel est le préfixe du mot « refaire » ?",
+      "choix": [
+        "re",
+        "faire",
+        "fai",
+        "ire"
+      ],
+      "reponse": "re",
+      "indice": "Le préfixe est placé au début du mot.",
+      "explication": "Le préfixe est la partie ajoutée au début d’un mot : re- + faire.",
+      "verification": "refaire = re- (préfixe) + faire (radical).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Quel est le suffixe du mot « jardinier » ?",
+      "choix": [
+        "ier",
+        "jardin",
+        "jar",
+        "din"
+      ],
+      "reponse": "ier",
+      "indice": "Le suffixe est placé à la fin du mot, après le radical.",
+      "explication": "Le suffixe est la partie ajoutée à la fin d’un mot : jardin + -ier.",
+      "verification": "jardinier = jardin (radical) + -ier (suffixe, celui qui s’occupe de).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Que veut dire le préfixe « im- » dans « impossible » ?",
+      "choix": [
+        "le contraire",
+        "de nouveau",
+        "avant",
+        "avec"
+      ],
+      "reponse": "le contraire",
+      "indice": "Impossible, c’est ce qui n’est pas possible.",
+      "explication": "Le préfixe « im- » (comme « in- », « il- », « ir- ») donne le sens contraire : impossible = qui n’est pas possible.",
+      "verification": "im- + possible = contraire de possible (le préfixe in- devient im- devant p, b, m).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Quel mot est un synonyme de « content » dans cette phrase ?",
+      "enonce": "Le chat est content de revoir son maître.",
+      "choix": [
+        "heureux",
+        "fâché",
+        "fatigué"
+      ],
+      "reponse": "heureux",
+      "indice": "Cherche un mot qui peut remplacer « content » sans changer le sens de la phrase.",
+      "explication": "« Le chat est heureux de revoir son maître » garde le même sens : « heureux » est un synonyme de « content ».",
+      "verification": "Remplacement : content → heureux (adjectif → adjectif), sens identique ; fâché et fatigué changent le sens.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Quel est le contraire de « lent » ?",
+      "enonce": "Cet escargot est lent.",
+      "choix": [
+        "rapide",
+        "vite",
+        "rapidement",
+        "lentement"
+      ],
+      "reponse": "rapide",
+      "indice": "« Lent » est un adjectif : le contraire est de la même classe.",
+      "explication": "Un contraire (antonyme) est de la même classe grammaticale que le mot. « Lent » est un adjectif : son contraire est l’adjectif « rapide ».",
+      "verification": "« lent » (adjectif) ↔ « rapide » (adjectif). « Vite », « rapidement » et « lentement » sont des adverbes.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-11",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : réemployer à bon escient le vocabulaire appris et les mots polysémiques selon la discipline)",
+      "consigne": "Dans quelle phrase « manche » désigne-t-il une partie du vêtement ?",
+      "choix": [
+        "Le manche de la casserole est chaud.",
+        "Ma manche est trouée.",
+        "Il a gagné la première manche."
+      ],
+      "reponse": "Ma manche est trouée.",
+      "indice": "Un vêtement a des manches pour passer les bras.",
+      "explication": "Le mot « manche » a plusieurs sens (polysémie) : une partie d’un vêtement, la poignée d’un outil (le manche), une partie d’un jeu.",
+      "verification": "Dictionnaire : manche (n. f.) = partie du vêtement ; manche (n. m.) = poignée ; manche (n. f.) = partie d’un jeu.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-010",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "« Dentiste » est de la famille du mot « dent ».",
+      "reponse": true,
+      "indice": "Que fait un dentiste ?",
+      "explication": "Le dentiste soigne les dents : le radical « dent » et le sens sont communs.",
+      "verification": "dent + -iste (celui qui s’occupe de) = dentiste.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-011",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "« Mer » et « mère » sont de la même famille.",
+      "reponse": false,
+      "indice": "Ces deux mots se prononcent pareil, mais ont-ils un lien de sens ?",
+      "explication": "Ces mots se prononcent de la même façon mais n’ont aucun lien de sens : ils ne sont pas de la même famille.",
+      "verification": "Une famille de mots rassemble des mots qui ont le même radical et un lien de sens ; mer (étendue d’eau) et mère (femme qui a un enfant) n’en ont pas.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-012",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Le préfixe « dé- » dans « défaire » donne le sens contraire de « faire ».",
+      "reponse": true,
+      "indice": "Défaire, c’est l’inverse de faire.",
+      "explication": "Le préfixe « dé- » ou « dés- » indique souvent le contraire : défaire, déboutonner, désobéir.",
+      "verification": "dé- + faire = faire à l’envers, annuler ce qui est fait.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-09",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : se servir du contexte et de la morphologie pour comprendre les mots inconnus ; utiliser des dictionnaires)",
+      "consigne": "Dans un dictionnaire, quand un mot a plusieurs sens, on les trouve numérotés dans le même article.",
+      "reponse": true,
+      "indice": "Cherche le mot « manche » dans un dictionnaire : il y a plusieurs définitions.",
+      "explication": "Le dictionnaire donne tous les sens d’un mot polysémique, numérotés, avec des exemples : on choisit celui qui convient à la phrase.",
+      "verification": "Usage du dictionnaire (cycle 3) : article d’un mot polysémique = plusieurs acceptions numérotées.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-014",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-11",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : réemployer à bon escient le vocabulaire appris et les mots polysémiques selon la discipline)",
+      "consigne": "Un mot polysémique a plusieurs sens.",
+      "reponse": true,
+      "indice": "« Poly- » veut dire « plusieurs ».",
+      "explication": "Un mot polysémique a plusieurs sens, selon la phrase : « pied » d’une personne, « pied » d’une table.",
+      "verification": "polysémie : propriété d’un mot qui a plusieurs sens (cycle 3).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-015",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Relie chaque mot à son contraire formé avec un préfixe.",
+      "paires": [
+        [
+          "heureux",
+          "malheureux"
+        ],
+        [
+          "possible",
+          "impossible"
+        ],
+        [
+          "faire",
+          "défaire"
+        ],
+        [
+          "lisible",
+          "illisible"
+        ]
+      ],
+      "indice": "Regarde le début de chaque mot de droite.",
+      "explication": "Les préfixes mal-, im-, dé- et il- donnent le sens contraire du radical.",
+      "verification": "heureux/malheureux ; possible/impossible ; faire/défaire ; lisible/illisible.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-016",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Relie chaque sens au mot formé avec le suffixe.",
+      "paires": [
+        [
+          "celui qui chante",
+          "chanteur"
+        ],
+        [
+          "une petite maison",
+          "maisonnette"
+        ],
+        [
+          "qui peut être mangé",
+          "mangeable"
+        ],
+        [
+          "action de décorer",
+          "décoration"
+        ]
+      ],
+      "indice": "Cherche le suffixe qui change le sens du mot de base.",
+      "explication": "-eur : celui qui fait ; -ette : petit ; -able : qui peut être ; -ation : action de.",
+      "verification": "chanter + -eur ; maison + -ette ; manger + -able ; décorer + -ation.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-017",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Classe les mots : famille de « terre » ou autre ?",
+      "bacs": [
+        "de la famille de « terre »",
+        "pas de la famille de « terre »"
+      ],
+      "cartes": [
+        {
+          "texte": "enterrer",
+          "bac": "de la famille de « terre »"
+        },
+        {
+          "texte": "terrain",
+          "bac": "de la famille de « terre »"
+        },
+        {
+          "texte": "terrasse",
+          "bac": "de la famille de « terre »"
+        },
+        {
+          "texte": "atterrir",
+          "bac": "de la famille de « terre »"
+        },
+        {
+          "texte": "terrible",
+          "bac": "pas de la famille de « terre »"
+        },
+        {
+          "texte": "terminer",
+          "bac": "pas de la famille de « terre »"
+        },
+        {
+          "texte": "tarte",
+          "bac": "pas de la famille de « terre »"
+        },
+        {
+          "texte": "tendre",
+          "bac": "pas de la famille de « terre »"
+        }
+      ],
+      "indice": "Demande-toi si le mot parle de la terre, du sol.",
+      "explication": "Terrain, terrasse, enterrer et atterrir ont le sens de « terre ». Les autres ressemblent à « terre » ou lui sont proches par les lettres, sans lien de sens.",
+      "verification": "terrain, terrasse, enterrer, atterrir : même radical « terr- » et lien de sens avec terre (atterrir : dérivé de terre, CNRTL). terrible (latin terribilis), terminer (latin terminare), tarte et tendre : pas de parenté.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-018",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Classe chaque élément : préfixe ou suffixe ?",
+      "bacs": [
+        "préfixe",
+        "suffixe"
+      ],
+      "cartes": [
+        {
+          "texte": "re-",
+          "bac": "préfixe"
+        },
+        {
+          "texte": "dé-",
+          "bac": "préfixe"
+        },
+        {
+          "texte": "pré-",
+          "bac": "préfixe"
+        },
+        {
+          "texte": "-eur",
+          "bac": "suffixe"
+        },
+        {
+          "texte": "-tion",
+          "bac": "suffixe"
+        },
+        {
+          "texte": "-able",
+          "bac": "suffixe"
+        }
+      ],
+      "indice": "Un préfixe est placé avant le radical, un suffixe après.",
+      "explication": "Re-, dé- et pré- se mettent devant le radical (préfixes) ; -eur, -tion et -able se mettent derrière (suffixes).",
+      "verification": "refaire, défaire, prévoir : préfixes ; chanteur, décoration, mangeable : suffixes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-019",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Complète l’analyse du mot « refaire ».",
+      "texte": "Le mot « refaire » est formé du préfixe ___ et du radical ___.",
+      "etiquettes": [
+        "re",
+        "faire",
+        "ire",
+        "dé"
+      ],
+      "reponses": [
+        "re",
+        "faire"
+      ],
+      "indice": "Le préfixe est au début du mot, le radical est ce qui reste.",
+      "explication": "refaire = re- (préfixe) + faire (radical).",
+      "verification": "re + faire = refaire.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Écris le préfixe du mot « inutile ».",
+      "enonce": "inutile = ___ + utile",
+      "reponse": "in",
+      "reponsesAcceptees": [
+        "in",
+        "in-",
+        "In"
+      ],
+      "clavier": "lettres",
+      "indice": "Quelles lettres ajoute-t-on devant « utile » pour dire le contraire ?",
+      "explication": "Inutile = in- + utile : le préfixe « in- » donne le sens contraire.",
+      "verification": "in- + utile = inutile (qui n’est pas utile).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-021",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-09",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : utiliser des dictionnaires)",
+      "consigne": "Dans un dictionnaire, quel mot est placé en premier ?",
+      "choix": [
+        "tablier",
+        "tapis",
+        "tarte",
+        "tasse"
+      ],
+      "reponse": "tablier",
+      "indice": "Les mots commencent tous par « ta » : regarde la troisième lettre.",
+      "explication": "Les mots sont rangés dans l’ordre alphabétique. Troisième lettre : b, p, r, s. Comme b vient avant p, r et s, « tablier » est le premier.",
+      "verification": "Ordre alphabétique : ta-b < ta-p < ta-r < ta-s, donc tablier, tapis, tarte, tasse.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-022",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-09",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : se servir du contexte pour comprendre les mots inconnus)",
+      "consigne": "Grâce à la phrase, que veut dire « épuisé » ?",
+      "enonce": "Après la longue marche, le randonneur était épuisé : il s’est assis pour reprendre son souffle.",
+      "choix": [
+        "très fatigué",
+        "très content",
+        "très affamé",
+        "très pressé"
+      ],
+      "reponse": "très fatigué",
+      "indice": "Pourquoi s’assoit-on pour reprendre son souffle après une longue marche ?",
+      "explication": "Le contexte aide à comprendre : après une longue marche, on s’assoit et on reprend son souffle quand on est très fatigué.",
+      "verification": "« épuisé » = qui n’a plus de forces, très fatigué ; le reste de la phrase ne parle ni de joie, ni de faim, ni de hâte.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-N-023",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-09",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : se servir de la morphologie pour comprendre les mots inconnus)",
+      "consigne": "« Déboiser » veut dire « enlever les arbres d’un terrain ». Que veut dire « reboiser » ?",
+      "choix": [
+        "planter de nouveaux arbres",
+        "couper encore des arbres",
+        "peindre le bois",
+        "brûler le bois"
+      ],
+      "reponse": "planter de nouveaux arbres",
+      "indice": "Que veut dire le préfixe « re- » ?",
+      "explication": "Le préfixe « re- » indique que l’action recommence ou se refait : reboiser, c’est remettre des arbres là où on les avait enlevés.",
+      "verification": "re- (de nouveau) + boiser (garnir d’arbres) = planter de nouveaux arbres sur un terrain.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Que veut dire le mot « insectivore » ?",
+      "choix": [
+        "qui mange des insectes",
+        "qui tue les insectes",
+        "qui élève des insectes",
+        "qui craint les insectes"
+      ],
+      "reponse": "qui mange des insectes",
+      "indice": "Pense à « carnivore » : qui mange de la viande.",
+      "explication": "L’élément « -vore » signifie « qui mange ». Un insectivore mange des insectes (comme le hérisson).",
+      "verification": "insecti- (insecte) + -vore (qui mange) ; comparer carnivore (carni- = viande).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Que veut dire le mot « insecticide » ?",
+      "choix": [
+        "produit qui tue les insectes",
+        "animal qui mange des insectes",
+        "collection d’insectes",
+        "peur des insectes"
+      ],
+      "reponse": "produit qui tue les insectes",
+      "indice": "L’élément « -cide » vient d’un mot qui veut dire « tuer ».",
+      "explication": "L’élément « -cide » signifie « qui tue » : un insecticide tue les insectes.",
+      "verification": "insecti- (insecte) + -cide (qui tue).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Un animal qui mange de l’herbe est un…",
+      "choix": [
+        "herbivore",
+        "herbicide",
+        "herbier",
+        "herboriste"
+      ],
+      "reponse": "herbivore",
+      "indice": "Quel élément veut dire « qui mange » ?",
+      "explication": "« -vore » veut dire « qui mange » : herbi- + -vore = herbivore. Un herbicide tue les mauvaises herbes.",
+      "verification": "herbivore = qui mange de l’herbe ; herbicide = qui tue l’herbe ; herbier = collection de plantes séchées ; herboriste = marchand de plantes.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Quel est le préfixe du mot « irréel » ?",
+      "choix": [
+        "ir",
+        "i",
+        "irr",
+        "réel"
+      ],
+      "reponse": "ir",
+      "indice": "Le préfixe donne le sens contraire de « réel ».",
+      "explication": "Irréel = ir- + réel (qui n’est pas réel) ; le « r » de « réel » est conservé, d’où « irr ».",
+      "verification": "ir- (contraire, devant r) + réel = irréel.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Quel mot est le contraire de « lisible » ?",
+      "choix": [
+        "illisible",
+        "inlisible",
+        "délisible",
+        "malisible"
+      ],
+      "reponse": "illisible",
+      "indice": "Devant « l », le préfixe « in- » devient « il- ».",
+      "explication": "Le contraire de « lisible » (qu’on peut lire) est « illisible » : il- + lisible.",
+      "verification": "il- + lisible = illisible (CNRTL).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Quel mot est correctement écrit ?",
+      "enonce": "Un adversaire…",
+      "choix": [
+        "imbattable",
+        "inbattable",
+        "inpatient",
+        "inmangeable"
+      ],
+      "reponse": "imbattable",
+      "indice": "Devant b, m, p, le préfixe « in- » s’écrit autrement.",
+      "explication": "Devant b, m ou p, le préfixe « in- » devient « im- » : imbattable. Les autres écritures n’existent pas.",
+      "verification": "in- (im- devant b) + battre + -able = imbattable ; « inbattable » n’existe pas.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-11",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : réemployer à bon escient le vocabulaire appris et les mots polysémiques selon la discipline)",
+      "consigne": "Dans quelle phrase « prendre » veut-il dire « attraper une maladie » ?",
+      "choix": [
+        "Il a pris froid.",
+        "Il a pris un livre.",
+        "Il a pris le train.",
+        "Il a pris une photo."
+      ],
+      "reponse": "Il a pris froid.",
+      "indice": "Quelle phrase parle de tomber malade ?",
+      "explication": "Selon la phrase, « prendre » a des sens différents : saisir (un livre), emprunter (un train), faire (une photo), attraper (le froid).",
+      "verification": "prendre froid = attraper un refroidissement ; les autres phrases n’ont pas ce sens.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-11",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : réemployer à bon escient le vocabulaire appris et les mots polysémiques selon la discipline)",
+      "consigne": "Dans quelle phrase « voler » veut-il dire « se déplacer dans l’air » ?",
+      "choix": [
+        "L’oiseau vole au-dessus du lac.",
+        "Le voleur vole un sac.",
+        "Ils volent le trésor."
+      ],
+      "reponse": "L’oiseau vole au-dessus du lac.",
+      "indice": "Cherche l’action d’un oiseau.",
+      "explication": "« Voler » a deux sens : se déplacer dans l’air, ou prendre ce qui appartient à quelqu’un.",
+      "verification": "voler (verbe) : se déplacer dans l’air ; voler : dérober. Seule la première phrase a le premier sens.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Quel est le contraire du verbe « avancer » ?",
+      "choix": [
+        "reculer",
+        "recul",
+        "arrière",
+        "en arrière"
+      ],
+      "reponse": "reculer",
+      "indice": "« Avancer » est un verbe : cherche aussi un verbe.",
+      "explication": "Le contraire d’un verbe est un verbe : avancer ↔ reculer.",
+      "verification": "avancer (verbe) ↔ reculer (verbe) ; recul (nom), arrière (nom ou adjectif).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-B-010",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "« Insectivore » et « carnivore » ont le même élément « -vore ».",
+      "reponse": true,
+      "indice": "Regarde la fin des deux mots.",
+      "explication": "Les deux mots finissent par « -vore » (qui mange) : insectivore mange des insectes, carnivore mange de la viande.",
+      "verification": "insecti-vore ; carni-vore : même élément final.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-B-011",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Dans « surcharger », le préfixe « sur- » veut dire « en trop ».",
+      "reponse": true,
+      "indice": "Surcharger, c’est charger plus que la limite.",
+      "explication": "Le préfixe « sur- » peut signifier « au-dessus » ou « en excès » : surcharger, c’est charger trop.",
+      "verification": "sur- (excès) + charger = charger trop.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Dans « malheureux », « mal- » est un suffixe.",
+      "reponse": false,
+      "indice": "Où se trouve « mal- » dans le mot ?",
+      "explication": "« Mal- » est au début du mot : c’est un préfixe, pas un suffixe.",
+      "verification": "mal- (préfixe) + heureux.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Deux synonymes ont toujours exactement le même sens dans toutes les phrases.",
+      "reponse": false,
+      "indice": "Essaie de remplacer « grand » par « haut » dans « un grand homme ».",
+      "explication": "Les synonymes ont un sens proche, mais le contexte compte : « un grand homme » n’est pas « un haut homme ».",
+      "verification": "Un synonyme se vérifie par remplacement dans la phrase donnée.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-B-014",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-11",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : réemployer à bon escient le vocabulaire appris et les mots polysémiques selon la discipline)",
+      "consigne": "Le mot « glace » peut désigner de l’eau gelée, un miroir ou un dessert.",
+      "reponse": true,
+      "indice": "Pense à ce que tu manges en été.",
+      "explication": "Le mot « glace » est polysémique : eau gelée, miroir (une glace), crème glacée.",
+      "verification": "Dictionnaire : glace = eau gelée ; glace = miroir ; glace = dessert.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-B-015",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Relie chaque élément à son sens.",
+      "paires": [
+        [
+          "-cide",
+          "qui tue"
+        ],
+        [
+          "-vore",
+          "qui mange"
+        ],
+        [
+          "anti-",
+          "contre"
+        ],
+        [
+          "inter-",
+          "entre"
+        ]
+      ],
+      "indice": "Pense à insecticide, carnivore, antivol, international.",
+      "explication": "Ces éléments donnent leur sens à beaucoup de mots : insecticide, herbivore, antibrouillard, international.",
+      "verification": "cide : qui tue ; vore : qui mange ; anti- : contre ; inter- : entre.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-B-016",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-FR-11",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : réemployer à bon escient le vocabulaire appris et les mots polysémiques selon la discipline)",
+      "consigne": "Relie chaque phrase au sens du mot « pied ».",
+      "paires": [
+        [
+          "Le pied du lit",
+          "ce qui le soutient"
+        ],
+        [
+          "Elle a mal au pied",
+          "partie du corps"
+        ],
+        [
+          "Au pied de la montagne",
+          "en bas"
+        ]
+      ],
+      "indice": "Remplace « pied » par un autre mot qui convient dans chaque phrase.",
+      "explication": "Le mot « pied » est polysémique : partie du corps, support d’un meuble, bas d’une montagne.",
+      "verification": "pied = partie du corps ; pied d’un meuble = support ; pied d’une montagne = base.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-B-017",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Classe les mots selon le sens que donne leur préfixe.",
+      "bacs": [
+        "sens contraire",
+        "de nouveau"
+      ],
+      "cartes": [
+        {
+          "texte": "défaire",
+          "bac": "sens contraire"
+        },
+        {
+          "texte": "impossible",
+          "bac": "sens contraire"
+        },
+        {
+          "texte": "illisible",
+          "bac": "sens contraire"
+        },
+        {
+          "texte": "désobéir",
+          "bac": "sens contraire"
+        },
+        {
+          "texte": "refaire",
+          "bac": "de nouveau"
+        },
+        {
+          "texte": "relire",
+          "bac": "de nouveau"
+        },
+        {
+          "texte": "redire",
+          "bac": "de nouveau"
+        },
+        {
+          "texte": "recommencer",
+          "bac": "de nouveau"
+        }
+      ],
+      "indice": "Défaire, est-ce faire encore ou annuler ?",
+      "explication": "Dé-, im-, il- et dés- donnent le sens contraire ; re- indique que l’action recommence.",
+      "verification": "défaire = annuler ; impossible = pas possible ; illisible = pas lisible ; désobéir = ne pas obéir ; refaire, relire, redire, recommencer = faire à nouveau.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-B-018",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Complète avec le bon mot.",
+      "texte": "Un animal qui mange de la viande est un ___ ; celui qui mange des plantes est un ___.",
+      "etiquettes": [
+        "carnivore",
+        "herbivore",
+        "insecticide",
+        "herbicide"
+      ],
+      "reponses": [
+        "carnivore",
+        "herbivore"
+      ],
+      "indice": "« -vore » : qui mange. Quelle est la première partie du mot ?",
+      "explication": "Carni- (viande) + -vore : carnivore ; herbi- (herbe) + -vore : herbivore. Les mots en « -cide » tuent.",
+      "verification": "carnivore = qui mange de la viande ; herbivore = qui mange de l’herbe.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Complète le mot par l’élément qui veut dire « qui tue ».",
+      "enonce": "insecti___ (produit qui tue les insectes)",
+      "reponse": "cide",
+      "reponsesAcceptees": [
+        "cide",
+        "-cide"
+      ],
+      "clavier": "lettres",
+      "indice": "Cet élément s’écrit avec quatre lettres.",
+      "explication": "Insecticide = insecti- + -cide (qui tue).",
+      "verification": "insecti- + -cide = insecticide.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-B-020",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (vocabulaire : relations entre les mots — polysémie, relations morphologiques : radical, préfixe, suffixe, éléments comme -cide, -vore, et relations sémantiques : synonymes et antonymes de même classe grammaticale)",
+      "consigne": "Écris le contraire de « heureux » avec le préfixe « mal- ».",
+      "enonce": "mal- + heureux = ___",
+      "reponse": "malheureux",
+      "reponsesAcceptees": [
+        "malheureux"
+      ],
+      "clavier": "lettres",
+      "indice": "Colle le préfixe devant le mot, sans rien changer.",
+      "explication": "Mal- + heureux = malheureux (qui n’est pas heureux).",
+      "verification": "mal- (contraire) + heureux = malheureux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (vocabulaire : mots simples, dérivés, composés ; étymologie et évolution du sens)",
+      "notionSuperieure": "6e",
+      "consigne": "Qu’est-ce qu’un mot composé ?",
+      "choix": [
+        "un mot formé de plusieurs mots ou éléments réunis",
+        "un mot formé d’un radical et d’un suffixe",
+        "un mot qui a plusieurs sens",
+        "un mot qui n’a pas de radical"
+      ],
+      "reponse": "un mot formé de plusieurs mots ou éléments réunis",
+      "indice": "Pense à « chou-fleur » : deux mots réunis.",
+      "explication": "Un mot composé réunit plusieurs mots : chou + fleur = chou-fleur. Un mot dérivé, lui, est formé d’un radical et d’un préfixe ou suffixe.",
+      "verification": "Programme de 6e : mots simples, dérivés, composés.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (vocabulaire : mots simples, dérivés, composés ; étymologie et évolution du sens)",
+      "notionSuperieure": "6e",
+      "consigne": "Quel mot est un mot composé ?",
+      "choix": [
+        "porte-monnaie",
+        "rangement",
+        "refaire",
+        "jardinier"
+      ],
+      "reponse": "porte-monnaie",
+      "indice": "Cherche le mot formé de deux mots.",
+      "explication": "« Porte-monnaie » est formé du verbe « porter » et du nom « monnaie ». Les autres sont dérivés (radical + préfixe ou suffixe).",
+      "verification": "rangement = ranger + -ment ; refaire = re- + faire ; jardinier = jardin + -ier (dérivés).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (vocabulaire : mots simples, dérivés, composés ; étymologie et évolution du sens)",
+      "notionSuperieure": "6e",
+      "consigne": "Quel mot est un mot simple (ni dérivé, ni composé) ?",
+      "choix": [
+        "table",
+        "refaire",
+        "chanteur",
+        "tire-bouchon"
+      ],
+      "reponse": "table",
+      "indice": "Un mot simple ne peut pas être découpé en parties qui ont un sens.",
+      "explication": "« Table » ne contient ni préfixe, ni suffixe, ni deuxième mot : c’est un mot simple.",
+      "verification": "refaire (dérivé), chanteur (dérivé), tire-bouchon (composé).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (vocabulaire : mots simples, dérivés, composés ; étymologie et évolution du sens)",
+      "notionSuperieure": "6e",
+      "consigne": "Quel mot est un mot dérivé ?",
+      "choix": [
+        "chanteur",
+        "chaise",
+        "arc-en-ciel",
+        "pont"
+      ],
+      "reponse": "chanteur",
+      "indice": "Cherche un mot formé d’un radical et d’un suffixe.",
+      "explication": "« Chanteur » = chant(er) + -eur : un radical et un suffixe, donc un mot dérivé.",
+      "verification": "chaise et pont : mots simples ; arc-en-ciel : mot composé ; chanteur = chanter + -eur.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (vocabulaire : mots simples, dérivés, composés ; étymologie et évolution du sens)",
+      "notionSuperieure": "6e",
+      "consigne": "Dans « téléphone », l’élément « télé » vient du grec. Que veut-il dire ?",
+      "choix": [
+        "loin",
+        "image",
+        "eau",
+        "petit"
+      ],
+      "reponse": "loin",
+      "indice": "Un téléphone permet de parler à quelqu’un qui est… ?",
+      "explication": "« Télé » signifie « loin » : téléphone (son qui va loin), télévision (voir de loin), télécommande.",
+      "verification": "grec têle : au loin (CNRTL).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (vocabulaire : mots simples, dérivés, composés ; étymologie et évolution du sens)",
+      "notionSuperieure": "6e",
+      "consigne": "Dans « aquarium » et « aquatique », l’élément « aqua » vient du latin. Que veut-il dire ?",
+      "choix": [
+        "eau",
+        "terre",
+        "air",
+        "feu"
+      ],
+      "reponse": "eau",
+      "indice": "Un aquarium contient des poissons.",
+      "explication": "« Aqua » signifie « eau » en latin : aquarium, aquatique, aqueduc.",
+      "verification": "latin aqua : eau (CNRTL).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (vocabulaire : mots simples, dérivés, composés ; étymologie et évolution du sens)",
+      "notionSuperieure": "6e",
+      "consigne": "Dans « microscope », l’élément « micro » vient du grec. Que veut-il dire ?",
+      "choix": [
+        "petit",
+        "grand",
+        "loin",
+        "rapide"
+      ],
+      "reponse": "petit",
+      "indice": "Un microscope sert à voir des choses minuscules.",
+      "explication": "« Micro » signifie « petit » (grec mikros) : microscope, microbe, microscopique.",
+      "verification": "grec mikros : petit (CNRTL).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (vocabulaire : mots simples, dérivés, composés ; étymologie et évolution du sens)",
+      "notionSuperieure": "6e",
+      "consigne": "Le mot « pétrole » vient de deux mots latins : « petra » et « oleum ». Que veulent-ils dire ?",
+      "choix": [
+        "pierre et huile",
+        "eau et feu",
+        "terre et gaz",
+        "noir et liquide"
+      ],
+      "reponse": "pierre et huile",
+      "indice": "Le pétrole sort de la roche et il est gras comme une huile.",
+      "explication": "« Petra » veut dire « pierre » (comme dans « pétrifier ») et « oleum » veut dire « huile » : le pétrole est une « huile de pierre ».",
+      "verification": "latin médiéval petroleum < petra (pierre) + oleum (huile) (CNRTL).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (vocabulaire : mots simples, dérivés, composés ; étymologie et évolution du sens)",
+      "notionSuperieure": "6e",
+      "consigne": "Quel mot composé est formé d’un verbe et d’un nom ?",
+      "choix": [
+        "tire-bouchon",
+        "chou-fleur",
+        "rouge-gorge",
+        "arc-en-ciel"
+      ],
+      "reponse": "tire-bouchon",
+      "indice": "Cherche un mot dont la première partie est une action.",
+      "explication": "« Tire-bouchon » = verbe « tirer » + nom « bouchon ». Chou-fleur = nom + nom ; rouge-gorge = adjectif + nom ; arc-en-ciel = nom + préposition + nom.",
+      "verification": "tire (verbe) + bouchon (nom).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-F-011",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (vocabulaire : mots simples, dérivés, composés ; étymologie et évolution du sens)",
+      "notionSuperieure": "6e",
+      "consigne": "« Aquarium » et « aquatique » ont un élément qui vient du latin « aqua ».",
+      "reponse": true,
+      "indice": "Regarde le début des deux mots.",
+      "explication": "Les deux mots commencent par « aqua- » (eau, en latin).",
+      "verification": "latin aqua : eau.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-F-012",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (vocabulaire : mots simples, dérivés, composés ; étymologie et évolution du sens)",
+      "notionSuperieure": "6e",
+      "consigne": "Dans « photographie », « photo » veut dire « lumière » et « graph » vient d’un verbe grec qui veut dire « écrire ».",
+      "reponse": true,
+      "indice": "Photographier, c’est écrire avec… ?",
+      "explication": "« Photo » vient du grec phôs (lumière) et « graph » du grec graphein (écrire) : photographie = écrire avec la lumière.",
+      "verification": "grec phôs, phôtos : lumière ; graphein : écrire (CNRTL).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-F-013",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (vocabulaire : mots simples, dérivés, composés ; étymologie et évolution du sens)",
+      "notionSuperieure": "6e",
+      "consigne": "Un mot dérivé est formé de deux mots simples réunis.",
+      "reponse": false,
+      "indice": "Quelle sorte de mot réunit deux mots ?",
+      "explication": "C’est un mot composé qui est formé de plusieurs mots. Un mot dérivé est formé d’un radical et d’un préfixe ou suffixe.",
+      "verification": "chou-fleur : composé ; jardinier : dérivé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-F-014",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (vocabulaire : mots simples, dérivés, composés ; étymologie et évolution du sens)",
+      "notionSuperieure": "6e",
+      "consigne": "« Portefeuille » est un mot composé, même sans trait d’union.",
+      "reponse": true,
+      "indice": "Cherche deux mots dans « portefeuille ».",
+      "explication": "Porte + feuille : deux mots réunis en un seul. Un mot composé peut s’écrire avec un trait d’union ou être soudé.",
+      "verification": "portefeuille = porter + feuille ; mot composé soudé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-F-015",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-11",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (vocabulaire : mots simples, dérivés, composés ; étymologie et évolution du sens)",
+      "notionSuperieure": "6e",
+      "consigne": "Le sens d’un mot peut changer au cours du temps.",
+      "reponse": true,
+      "indice": "Pense au mot « souris » et à l’ordinateur.",
+      "explication": "Les mots évoluent : un mot peut prendre un nouveau sens, comme « souris » pour l’objet d’ordinateur.",
+      "verification": "Programme de 6e : étymologie et évolution du sens.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-F-016",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (vocabulaire : mots simples, dérivés, composés ; étymologie et évolution du sens)",
+      "notionSuperieure": "6e",
+      "consigne": "Relie chaque élément savant à son sens.",
+      "paires": [
+        [
+          "télé",
+          "loin"
+        ],
+        [
+          "micro",
+          "petit"
+        ],
+        [
+          "photo",
+          "lumière"
+        ],
+        [
+          "thermo",
+          "chaleur"
+        ],
+        [
+          "graph",
+          "écrire"
+        ]
+      ],
+      "indice": "Pense à télévision, microscope, photographie, thermomètre, graphique.",
+      "explication": "Beaucoup de mots scientifiques sont formés d’éléments grecs : télé (loin), micro (petit), photo (lumière), thermo (chaleur), graph (écrire).",
+      "verification": "grec têle (loin), mikros (petit), phôs (lumière), thermos (chaud ; élément thermo- : chaleur, Académie), graphein (écrire).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-F-017",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (vocabulaire : mots simples, dérivés, composés ; étymologie et évolution du sens)",
+      "notionSuperieure": "6e",
+      "consigne": "Relie chaque mot composé à sa composition.",
+      "paires": [
+        [
+          "tire-bouchon",
+          "verbe + nom"
+        ],
+        [
+          "chou-fleur",
+          "nom + nom"
+        ],
+        [
+          "rouge-gorge",
+          "adjectif + nom"
+        ],
+        [
+          "arc-en-ciel",
+          "nom + préposition + nom"
+        ]
+      ],
+      "indice": "Cherche la classe de chaque partie du mot.",
+      "explication": "Tire (verbe) + bouchon (nom) ; chou + fleur (deux noms) ; rouge (adjectif) + gorge (nom) ; arc + en + ciel.",
+      "verification": "Analyse de chaque mot composé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-F-018",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (vocabulaire : mots simples, dérivés, composés ; étymologie et évolution du sens)",
+      "notionSuperieure": "6e",
+      "consigne": "Classe chaque mot : simple, dérivé ou composé ?",
+      "bacs": [
+        "mot simple",
+        "mot dérivé",
+        "mot composé"
+      ],
+      "cartes": [
+        {
+          "texte": "lune",
+          "bac": "mot simple"
+        },
+        {
+          "texte": "table",
+          "bac": "mot simple"
+        },
+        {
+          "texte": "pont",
+          "bac": "mot simple"
+        },
+        {
+          "texte": "chanteur",
+          "bac": "mot dérivé"
+        },
+        {
+          "texte": "refaire",
+          "bac": "mot dérivé"
+        },
+        {
+          "texte": "rangement",
+          "bac": "mot dérivé"
+        },
+        {
+          "texte": "chou-fleur",
+          "bac": "mot composé"
+        },
+        {
+          "texte": "porte-monnaie",
+          "bac": "mot composé"
+        },
+        {
+          "texte": "sous-sol",
+          "bac": "mot composé"
+        }
+      ],
+      "indice": "Un mot dérivé a un préfixe ou un suffixe ; un mot composé réunit deux mots.",
+      "explication": "Lune, table et pont sont simples ; chanteur (-eur), refaire (re-) et rangement (-ment) sont dérivés ; chou-fleur, porte-monnaie et sous-sol réunissent deux mots.",
+      "verification": "chanteur = chant(er) + -eur ; refaire = re- + faire ; rangement = ranger + -ment ; sous-sol = sous + sol.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-F-019",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (vocabulaire : mots simples, dérivés, composés ; étymologie et évolution du sens)",
+      "notionSuperieure": "6e",
+      "consigne": "Complète avec le bon terme.",
+      "texte": "Le mot « chanteur » est un mot ___ ; le mot « tire-bouchon » est un mot ___.",
+      "etiquettes": [
+        "dérivé",
+        "composé",
+        "simple"
+      ],
+      "reponses": [
+        "dérivé",
+        "composé"
+      ],
+      "indice": "L’un a un suffixe, l’autre réunit deux mots.",
+      "explication": "Chanteur = radical + suffixe -eur (dérivé) ; tire-bouchon = tire + bouchon (composé).",
+      "verification": "chanteur = chanter + -eur ; tire-bouchon = tirer + bouchon.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P08-F-020",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-FR-10",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, partie Sixième (vocabulaire : mots simples, dérivés, composés ; étymologie et évolution du sens)",
+      "notionSuperieure": "6e",
+      "consigne": "Écris l’élément grec qui veut dire « loin ».",
+      "enonce": "télévision, téléphone, télécommande : ___",
+      "reponse": "télé",
+      "reponsesAcceptees": [
+        "télé",
+        "télé-",
+        "tele"
+      ],
+      "clavier": "lettres",
+      "indice": "Il commence par la lettre « t » et a quatre lettres.",
+      "explication": "Télé- vient du grec têle : au loin.",
+      "verification": "grec têle : au loin (CNRTL).",
+      "statut": "relu"
+    }
+  ]
+}

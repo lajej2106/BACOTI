@@ -1,0 +1,1515 @@
+{
+  "plateau": {
+    "id": "cp-maths-formes-solides-reperage",
+    "titre": "Formes, solides, repérage",
+    "niveau": "cp",
+    "matiere": "maths",
+    "attendus": [
+      "CP-MA-24",
+      "CP-MA-25",
+      "CP-MA-26",
+      "CP-MA-27"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CP-MA-P10-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-24",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Comment s'appelle le solide d'un dé 🎲 ?",
+      "consigneOrale": "Comment s'appelle le solide d'un dé ? Les choix : le cube, la boule ou le cylindre.",
+      "choix": [
+        "le cube",
+        "la boule",
+        "le cylindre"
+      ],
+      "reponse": "le cube",
+      "indice": "Un dé a des faces plates et des coins.",
+      "explication": "Un dé a la forme d'un cube : six faces carrées.",
+      "verification": "Dé = cube (programme du CP : nommer cube, pavé, boule).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-24",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Un ballon ⚽ a la forme de quel solide ?",
+      "consigneOrale": "Un ballon a la forme de quel solide ? Les choix : le cube, la boule ou le pavé.",
+      "choix": [
+        "le cube",
+        "la boule",
+        "le pavé"
+      ],
+      "reponse": "la boule",
+      "indice": "Il roule dans tous les sens et il n'a aucune face plate.",
+      "explication": "Un ballon a la forme d'une boule.",
+      "verification": "Ballon = boule (programme du CP : nommer cube, pavé, boule).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-24",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Une boîte de conserve 🥫 a la forme de quel solide ?",
+      "consigneOrale": "Une boîte de conserve a la forme de quel solide ? Les choix : la boule, le cylindre ou le cube.",
+      "choix": [
+        "la boule",
+        "le cylindre",
+        "le cube"
+      ],
+      "reponse": "le cylindre",
+      "indice": "Elle a deux faces plates et rondes, une en haut et une en bas.",
+      "explication": "Une boîte de conserve a la forme d'un cylindre.",
+      "verification": "Boîte de conserve = cylindre (le programme du CP demande de reconnaître le cylindre).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-N-004",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-MA-24",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Range chaque objet dans le bon solide.",
+      "consigneOrale": "Range chaque objet dans le bon solide : le cube, la boule ou le pavé.",
+      "bacs": [
+        "cube",
+        "boule",
+        "pavé"
+      ],
+      "cartes": [
+        {
+          "texte": "un dé 🎲",
+          "bac": "cube"
+        },
+        {
+          "texte": "un ballon ⚽",
+          "bac": "boule"
+        },
+        {
+          "texte": "une boîte de céréales",
+          "bac": "pavé"
+        },
+        {
+          "texte": "une bille",
+          "bac": "boule"
+        },
+        {
+          "texte": "une boîte à chaussures",
+          "bac": "pavé"
+        },
+        {
+          "texte": "un dé de jeu de société",
+          "bac": "cube"
+        }
+      ],
+      "indice": "Regarde les faces : toutes pareilles, longues, ou pas de face plate ?",
+      "explication": "Le dé a des faces carrées (cube). Le ballon et la bille sont des boules. Les boîtes de céréales et de chaussures ont des faces rectangles (pavé).",
+      "verification": "Dé = cube ; ballon, bille = boule ; boîte de céréales, boîte à chaussures = pavé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-N-005",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-24",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Un cube a six faces. Chaque face est un carré.",
+      "enonce": "Un cube a 6 faces. Chaque face est un carré.",
+      "reponse": true,
+      "indice": "Pense à un dé : compte ses faces.",
+      "explication": "Un cube a six faces, toutes carrées.",
+      "verification": "Cube : 6 faces carrées (programme du CP : décrire cube et pavé par leurs faces).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-N-006",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-24",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Combien de faces a un cube ?",
+      "consigneOrale": "Combien de faces a un cube, comme un dé ? Écris le nombre.",
+      "enonce": "Un cube a … faces.",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Regarde un dé : compte ses faces.",
+      "explication": "Un cube a six faces : dessus, dessous, devant, derrière, gauche, droite.",
+      "verification": "Cube : 6 faces.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-N-007",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CP-MA-24",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Relie chaque solide à un objet.",
+      "consigneOrale": "Relie chaque solide à un objet : le cube, la boule, le cylindre et le pavé.",
+      "paires": [
+        [
+          "le cube",
+          "un dé 🎲"
+        ],
+        [
+          "la boule",
+          "un ballon ⚽"
+        ],
+        [
+          "le cylindre",
+          "une boîte de conserve 🥫"
+        ],
+        [
+          "le pavé",
+          "une boîte de céréales"
+        ]
+      ],
+      "indice": "Pense aux faces de chaque objet.",
+      "explication": "Le dé est un cube, le ballon une boule, la boîte de conserve un cylindre, la boîte de céréales un pavé.",
+      "verification": "Cube = dé ; boule = ballon ; cylindre = boîte de conserve ; pavé = boîte de céréales.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Quelle est cette forme : 🔺 ?",
+      "consigneOrale": "Quelle est cette forme rouge ? Les choix : le carré, le triangle ou le disque.",
+      "choix": [
+        "le carré",
+        "le triangle",
+        "le disque"
+      ],
+      "reponse": "le triangle",
+      "indice": "Compte les pointes.",
+      "explication": "Cette forme a trois côtés et trois sommets : c’est un triangle.",
+      "verification": "Triangle : 3 côtés, 3 sommets.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Quelle est cette forme : 🟦 ?",
+      "consigneOrale": "Quelle est cette forme bleue ? Les choix : le triangle, le disque ou le carré.",
+      "choix": [
+        "le triangle",
+        "le disque",
+        "le carré"
+      ],
+      "reponse": "le carré",
+      "indice": "Compte les côtés et regarde s'ils sont tous pareils.",
+      "explication": "Cette forme a quatre côtés égaux et quatre sommets : c’est un carré.",
+      "verification": "Carré : 4 côtés égaux, 4 sommets.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Combien de côtés a un triangle ?",
+      "consigneOrale": "Combien de côtés a un triangle ? Les choix : deux, trois ou quatre.",
+      "choix": [
+        "2",
+        "3",
+        "4"
+      ],
+      "reponse": "3",
+      "indice": "Dessine un triangle et compte ses traits.",
+      "explication": "Un triangle a trois côtés.",
+      "verification": "Triangle : 3 côtés.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-N-011",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Combien de sommets a un carré ?",
+      "consigneOrale": "Combien de sommets a un carré ? Un sommet, c’est un coin. Écris le nombre.",
+      "enonce": "Un carré a … sommets.",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un sommet est un coin : compte les coins du carré.",
+      "explication": "Un carré a quatre coins, donc quatre sommets.",
+      "verification": "Carré : 4 sommets.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-N-012",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Range chaque forme dans le bon bac.",
+      "consigneOrale": "Range chaque forme dans le bon bac : le triangle, le carré ou le disque.",
+      "bacs": [
+        "triangle",
+        "carré",
+        "disque"
+      ],
+      "cartes": [
+        {
+          "texte": "🔺",
+          "bac": "triangle"
+        },
+        {
+          "texte": "🟦",
+          "bac": "carré"
+        },
+        {
+          "texte": "🟢",
+          "bac": "disque"
+        },
+        {
+          "texte": "🟥",
+          "bac": "carré"
+        },
+        {
+          "texte": "🔴",
+          "bac": "disque"
+        },
+        {
+          "texte": "🟩",
+          "bac": "carré"
+        }
+      ],
+      "indice": "Triangle : trois pointes. Carré : quatre coins. Disque : tout rond.",
+      "explication": "Les formes rondes sont des disques, 🔺 est un triangle, les formes carrées sont des carrés.",
+      "verification": "🔺 triangle ; 🟦 🟥 🟩 carrés ; 🟢 🔴 disques.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Un rectangle a quatre côtés et quatre sommets.",
+      "enonce": "Un rectangle a 4 côtés et 4 sommets.",
+      "reponse": true,
+      "indice": "Dessine un rectangle et compte.",
+      "explication": "Un rectangle a quatre côtés et quatre sommets.",
+      "verification": "Rectangle : 4 côtés, 4 sommets.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-26",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Quel outil sert à tracer un trait droit ?",
+      "consigneOrale": "Quel outil sert à tracer un trait droit ? Les choix : la règle, la gomme ou les ciseaux.",
+      "choix": [
+        "la règle",
+        "la gomme",
+        "les ciseaux"
+      ],
+      "reponse": "la règle",
+      "indice": "Tu poses cet outil sur la feuille et tu suis son bord avec le crayon.",
+      "explication": "On trace un trait droit avec le crayon le long de la règle.",
+      "verification": "Programme du CP : vérifier un alignement à la règle, tracer une droite par deux points.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-N-015",
+      "intensite": "normal",
+      "type": "geometrie",
+      "attendu": "CP-MA-26",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Relie A et B avec la règle.",
+      "consigneOrale": "Relie le point A et le point B avec un trait droit, avec la règle.",
+      "figure": {
+        "largeur": 10,
+        "hauteur": 6,
+        "points": [
+          {
+            "nom": "A",
+            "x": 2,
+            "y": 3
+          },
+          {
+            "nom": "B",
+            "x": 8,
+            "y": 3
+          }
+        ]
+      },
+      "tache": {
+        "sorte": "tracer",
+        "segments": [
+          [
+            [
+              2,
+              3
+            ],
+            [
+              8,
+              3
+            ]
+          ]
+        ]
+      },
+      "outils": [
+        "regle"
+      ],
+      "indice": "Pose la règle sur les deux points et suis son bord.",
+      "explication": "On trace un trait droit de A à B.",
+      "verification": "Segment AB : (2 ; 3) à (8 ; 3).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-N-016",
+      "intensite": "normal",
+      "type": "geometrie",
+      "attendu": "CP-MA-26",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Complète le rectangle : trace les deux côtés qui manquent.",
+      "consigneOrale": "Complète le rectangle : trace avec la règle les deux côtés qui manquent.",
+      "figure": {
+        "largeur": 10,
+        "hauteur": 8,
+        "points": [
+          {
+            "nom": "A",
+            "x": 2,
+            "y": 2
+          },
+          {
+            "nom": "B",
+            "x": 7,
+            "y": 2
+          },
+          {
+            "nom": "D",
+            "x": 2,
+            "y": 5
+          }
+        ],
+        "segments": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "A",
+            "D"
+          ]
+        ]
+      },
+      "tache": {
+        "sorte": "tracer",
+        "segments": [
+          [
+            [
+              2,
+              5
+            ],
+            [
+              7,
+              5
+            ]
+          ],
+          [
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              5
+            ]
+          ]
+        ]
+      },
+      "outils": [
+        "regle"
+      ],
+      "indice": "Le quatrième coin est en face de A. Compte les carreaux des côtés déjà tracés.",
+      "explication": "Le quatrième coin est à 5 carreaux de D et à 3 carreaux de B : on le relie à D et à B.",
+      "verification": "Rectangle ABCD : A (2 ; 2), B (7 ; 2), D (2 ; 5), donc C (7 ; 5).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Quelle forme a 4 côtés : deux longs et deux courts ?",
+      "consigneOrale": "Quelle forme a quatre côtés : deux côtés longs et deux côtés courts ? Les choix : le carré, le rectangle ou le triangle.",
+      "choix": [
+        "le carré",
+        "le rectangle",
+        "le triangle"
+      ],
+      "reponse": "le rectangle",
+      "indice": "Dans un carré, tous les côtés sont pareils.",
+      "explication": "Un rectangle a deux côtés longs et deux côtés courts.",
+      "verification": "Rectangle : 4 côtés, opposés égaux deux à deux ; le carré a 4 côtés égaux, le triangle 3 côtés.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-27",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Un livre 📕 est posé sur une table. Où est le livre ?",
+      "consigneOrale": "Un livre est posé sur une table. Où est le livre ? Les choix : sur la table ou sous la table.",
+      "choix": [
+        "sur la table",
+        "sous la table"
+      ],
+      "reponse": "sur la table",
+      "indice": "Le livre est posé dessus.",
+      "explication": "Le livre est posé sur la table, au-dessus d’elle.",
+      "verification": "Vocabulaire de repérage du CP : sur, sous.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-27",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Je suis debout face au tableau. La porte est du côté de ma main droite. Où est la porte ?",
+      "consigneOrale": "Je suis debout face au tableau. La porte est du côté de ma main droite. Où est la porte ? Les choix : à ma gauche, à ma droite ou derrière moi.",
+      "choix": [
+        "à ma gauche",
+        "à ma droite",
+        "derrière moi"
+      ],
+      "reponse": "à ma droite",
+      "indice": "Quelle main est du côté de la porte ?",
+      "explication": "La porte est du côté de ma main droite : elle est à ma droite.",
+      "verification": "Droite = côté de la main droite (programme du CP : gauche, droite).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-27",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Compte les instructions.",
+      "consigneOrale": "Bacoti avance de deux pas, tourne à droite, puis avance d’un pas. Combien d’instructions ? Écris le nombre.",
+      "enonce": "Avancer de 2 pas, tourner à droite, avancer de 1 pas. Combien d’instructions ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Une instruction = une action : avancer, tourner…",
+      "explication": "Il y a trois instructions : avancer, tourner, avancer.",
+      "verification": "3 actions : avancer, tourner à droite, avancer.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-24",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Je suis un solide avec six faces, toutes carrées. Qui suis-je ?",
+      "consigneOrale": "Je suis un solide avec six faces, toutes carrées. Qui suis-je ? Les choix : le cube, la boule ou le cylindre.",
+      "choix": [
+        "le cube",
+        "la boule",
+        "le cylindre"
+      ],
+      "reponse": "le cube",
+      "indice": "Pense à un dé.",
+      "explication": "Six faces carrées : c’est un cube.",
+      "verification": "Cube : 6 faces carrées.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-24",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Quel solide roule dans tous les sens, sans aucune face plate ?",
+      "consigneOrale": "Quel solide roule dans tous les sens, sans aucune face plate ? Les choix : la boule, le cylindre ou le cube.",
+      "choix": [
+        "la boule",
+        "le cylindre",
+        "le cube"
+      ],
+      "reponse": "la boule",
+      "indice": "Un ballon roule comme ça.",
+      "explication": "La boule est ronde de partout : elle n’a aucune face plate.",
+      "verification": "Boule : aucune face plate.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-24",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Je suis un solide avec six faces en forme de rectangle. Qui suis-je ?",
+      "consigneOrale": "Je suis un solide avec six faces en forme de rectangle. Qui suis-je ? Les choix : la boule, le cylindre ou le pavé.",
+      "choix": [
+        "la boule",
+        "le cylindre",
+        "le pavé"
+      ],
+      "reponse": "le pavé",
+      "indice": "Pense à une boîte de céréales.",
+      "explication": "Six faces rectangles : c’est un pavé.",
+      "verification": "Pavé : 6 faces rectangles.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-B-004",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CP-MA-24",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Relie chaque solide à sa description.",
+      "consigneOrale": "Relie chaque solide à sa description : le cube, le pavé et la boule.",
+      "paires": [
+        [
+          "le cube",
+          "6 faces carrées"
+        ],
+        [
+          "le pavé",
+          "6 faces rectangles"
+        ],
+        [
+          "la boule",
+          "aucune face plate"
+        ]
+      ],
+      "indice": "Compte les faces et regarde leur forme.",
+      "explication": "Le cube a six faces carrées, le pavé six faces rectangles, la boule aucune face plate.",
+      "verification": "Cube : 6 carrés ; pavé : 6 rectangles ; boule : 0 face plate.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-B-005",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-24",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Une boule a des faces plates.",
+      "enonce": "Une boule a des faces plates.",
+      "reponse": false,
+      "indice": "Pense à un ballon : peux-tu le poser bien à plat ?",
+      "explication": "Une boule est ronde de partout : elle n’a aucune face plate.",
+      "verification": "Boule : 0 face plate.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-24",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Combien de faces plates a une boule ?",
+      "consigneOrale": "Combien de faces plates a une boule ? Écris le nombre.",
+      "enonce": "Une boule a … faces plates.",
+      "reponse": "0",
+      "reponsesAcceptees": [
+        "0"
+      ],
+      "clavier": "chiffres",
+      "indice": "Regarde un ballon.",
+      "explication": "Une boule n’a aucune face plate : zéro.",
+      "verification": "Boule : 0 face plate.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Combien de triangles vois-tu ?",
+      "consigneOrale": "Un carré est coupé en deux par un trait de coin à coin. Combien de triangles vois-tu ? Écris le nombre.",
+      "enonce": "Un carré est coupé en deux par un trait qui va d’un coin au coin d’en face. Combien de triangles ?",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Dessine le carré et le trait, puis regarde les deux morceaux.",
+      "explication": "Chaque morceau a trois côtés : il y a deux triangles.",
+      "verification": "Un carré coupé par une diagonale : 2 triangles.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Combien de triangles vois-tu en tout ?",
+      "consigneOrale": "Un grand triangle est coupé par un trait qui part d’un sommet et va jusqu’au côté d’en face. Combien de triangles vois-tu en tout, avec le grand ? Écris le nombre.",
+      "enonce": "Un grand triangle est coupé par un trait qui part d’un sommet jusqu’au côté d’en face. Combien de triangles en tout (le grand compris) ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les deux petits morceaux, puis n’oublie pas le grand.",
+      "explication": "Il y a deux petits triangles et le grand : trois en tout.",
+      "verification": "2 petits + 1 grand = 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Quelle forme n’a aucun sommet ?",
+      "consigneOrale": "Quelle forme n’a aucun sommet ? Les choix : le carré, le disque ou le triangle.",
+      "choix": [
+        "le carré",
+        "le disque",
+        "le triangle"
+      ],
+      "reponse": "le disque",
+      "indice": "Un sommet est un coin : cherche la forme sans coin.",
+      "explication": "Le disque est tout rond : il n’a ni coin ni sommet.",
+      "verification": "Disque : 0 sommet ; carré : 4 ; triangle : 3.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-B-010",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Combien de sommets en tout ?",
+      "consigneOrale": "Un rectangle et un triangle sont posés côte à côte. Combien de sommets en tout ? Écris le nombre.",
+      "enonce": "Un rectangle et un triangle. Combien de sommets en tout ?",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les sommets de chaque forme, puis ajoute.",
+      "explication": "Le rectangle a 4 sommets et le triangle 3 : 4 + 3 = 7.",
+      "verification": "4 + 3 = 7.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-B-011",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Combien de côtés en tout ?",
+      "consigneOrale": "Deux triangles sont posés côte à côte. Combien de côtés en tout ? Écris le nombre.",
+      "enonce": "Deux triangles. Combien de côtés en tout ?",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un triangle a trois côtés.",
+      "explication": "Chaque triangle a trois côtés : 3 + 3 = 6.",
+      "verification": "3 + 3 = 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-B-012",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Range chaque forme selon son nombre de côtés.",
+      "consigneOrale": "Range chaque forme selon son nombre de côtés : trois côtés ou quatre côtés.",
+      "bacs": [
+        "3 côtés",
+        "4 côtés"
+      ],
+      "cartes": [
+        {
+          "texte": "🔺",
+          "bac": "3 côtés"
+        },
+        {
+          "texte": "🟦",
+          "bac": "4 côtés"
+        },
+        {
+          "texte": "un rectangle",
+          "bac": "4 côtés"
+        },
+        {
+          "texte": "un triangle",
+          "bac": "3 côtés"
+        },
+        {
+          "texte": "🟩",
+          "bac": "4 côtés"
+        },
+        {
+          "texte": "un carré",
+          "bac": "4 côtés"
+        }
+      ],
+      "indice": "Compte les côtés de chaque forme.",
+      "explication": "Le triangle a trois côtés ; le carré et le rectangle en ont quatre.",
+      "verification": "Triangle 3 côtés ; carré, rectangle 4 côtés.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Un triangle a autant de sommets que de côtés.",
+      "enonce": "Un triangle a autant de sommets que de côtés.",
+      "reponse": true,
+      "indice": "Compte les coins, puis compte les côtés.",
+      "explication": "Un triangle a trois sommets et trois côtés.",
+      "verification": "Triangle : 3 sommets, 3 côtés.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-B-014",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-26",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Trois points alignés sont sur un même trait droit.",
+      "enonce": "Trois points alignés sont sur un même trait droit.",
+      "reponse": true,
+      "indice": "Aligné veut dire : rangé en ligne droite.",
+      "explication": "Des points alignés sont tous sur une même ligne droite : on les vérifie avec la règle.",
+      "verification": "Programme du CP : repérer des points alignés et le vérifier à la règle.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-B-015",
+      "intensite": "bouillant",
+      "type": "geometrie",
+      "attendu": "CP-MA-26",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Complète le carré : trace les deux côtés qui manquent.",
+      "consigneOrale": "Complète le carré : trace avec la règle les deux côtés qui manquent.",
+      "figure": {
+        "largeur": 10,
+        "hauteur": 8,
+        "points": [
+          {
+            "nom": "A",
+            "x": 3,
+            "y": 2
+          },
+          {
+            "nom": "B",
+            "x": 7,
+            "y": 2
+          },
+          {
+            "nom": "D",
+            "x": 3,
+            "y": 6
+          }
+        ],
+        "segments": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "A",
+            "D"
+          ]
+        ]
+      },
+      "tache": {
+        "sorte": "tracer",
+        "segments": [
+          [
+            [
+              3,
+              6
+            ],
+            [
+              7,
+              6
+            ]
+          ],
+          [
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              6
+            ]
+          ]
+        ]
+      },
+      "outils": [
+        "regle"
+      ],
+      "indice": "Un carré a quatre côtés égaux : compte les carreaux du côté déjà tracé.",
+      "explication": "Le quatrième coin est à 4 carreaux de D et à 4 carreaux de B : on le relie à D et à B.",
+      "verification": "Carré ABCD de côté 4 : A (3 ; 2), B (7 ; 2), D (3 ; 6), donc C (7 ; 6).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-B-016",
+      "intensite": "bouillant",
+      "type": "geometrie",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Relie les trois points pour tracer un triangle.",
+      "consigneOrale": "Relie les trois points avec la règle pour tracer un triangle.",
+      "figure": {
+        "largeur": 10,
+        "hauteur": 8,
+        "points": [
+          {
+            "nom": "A",
+            "x": 2,
+            "y": 2
+          },
+          {
+            "nom": "B",
+            "x": 8,
+            "y": 2
+          },
+          {
+            "nom": "C",
+            "x": 5,
+            "y": 7
+          }
+        ]
+      },
+      "tache": {
+        "sorte": "tracer",
+        "segments": [
+          [
+            [
+              2,
+              2
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          [
+            [
+              8,
+              2
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          [
+            [
+              5,
+              7
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        ]
+      },
+      "outils": [
+        "regle"
+      ],
+      "indice": "Il faut trois traits : un entre chaque paire de points.",
+      "explication": "On relie A à B, B à C et C à A : cela donne un triangle.",
+      "verification": "Triangle ABC : 3 côtés AB, BC, CA.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-26",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Trois points sont alignés. Où est le troisième quand je pose la règle sur les deux premiers ?",
+      "consigneOrale": "Trois points sont alignés. Je pose la règle sur les deux premiers. Où est le troisième ? Les choix : contre le bord de la règle ou loin du bord de la règle.",
+      "choix": [
+        "contre le bord de la règle",
+        "loin du bord de la règle"
+      ],
+      "reponse": "contre le bord de la règle",
+      "indice": "Aligné veut dire : sur la même ligne droite.",
+      "explication": "Un point aligné se trouve contre le bord de la règle, sur le même trait.",
+      "verification": "Vérification d’un alignement à la règle (programme du CP).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-27",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Je suis face à toi. Ton ballon est à ta gauche. Pour moi, où est-il ?",
+      "consigneOrale": "Je suis face à toi. Ton ballon est à ta gauche. Pour moi, où est-il ? Les choix : à ma gauche, à ma droite ou derrière moi.",
+      "choix": [
+        "à ma gauche",
+        "à ma droite",
+        "derrière moi"
+      ],
+      "reponse": "à ma droite",
+      "indice": "Face à face, la gauche de l’un est la droite de l’autre.",
+      "explication": "Quand on est face à face, ce qui est à ta gauche est à ma droite.",
+      "verification": "Face à face : gauche et droite sont inversées (erreur classique du repérage au CP).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-27",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Une instruction est fausse. Laquelle ?",
+      "consigneOrale": "Bacoti veut monter trois marches. Il fait : monter, monter, descendre. Quelle instruction est fausse ? Les choix : la première, la deuxième ou la troisième.",
+      "enonce": "Monter 3 marches : monter, monter, descendre.",
+      "choix": [
+        "la première",
+        "la deuxième",
+        "la troisième"
+      ],
+      "reponse": "la troisième",
+      "indice": "Pour monter trois marches, il faut monter chaque fois.",
+      "explication": "Descendre fait redescendre : la troisième instruction doit être « monter ».",
+      "verification": "Monter, monter, monter = 3 marches ; la troisième était « descendre ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-B-020",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-27",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Espace et géométrie (solides, géométrie plane, repérage dans l'espace)",
+      "consigne": "Combien de virages ?",
+      "consigneOrale": "Un déplacement : avancer, tourner à droite, avancer, avancer, tourner à gauche, avancer. Combien de virages ? Écris le nombre.",
+      "enonce": "Avancer, tourner à droite, avancer, avancer, tourner à gauche, avancer. Combien de virages ?",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un virage, c’est « tourner ».",
+      "explication": "Il y a un virage à droite et un virage à gauche : deux virages.",
+      "verification": "2 instructions « tourner » (une à droite, une à gauche).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-24",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Espace et géométrie (solides : pyramide ; triangle rectangle, angle droit ; relevé partiel)",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel solide a une base carrée et quatre faces triangulaires qui se rejoignent en pointe ?",
+      "consigneOrale": "Quel solide a une base carrée et quatre faces triangulaires qui se rejoignent en pointe ? Les choix : la pyramide, le cube ou le cylindre.",
+      "choix": [
+        "la pyramide",
+        "le cube",
+        "le cylindre"
+      ],
+      "reponse": "la pyramide",
+      "indice": "Pense aux grandes pyramides d’Égypte.",
+      "explication": "Une pyramide à base carrée a une base carrée et des faces triangulaires qui se rejoignent en pointe.",
+      "verification": "Pyramide à base carrée : 1 carré + 4 triangles.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-24",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Espace et géométrie (solides : pyramide ; triangle rectangle, angle droit ; relevé partiel)",
+      "notionSuperieure": "CE1",
+      "consigne": "Quelle forme ont les faces qui forment la pointe d’une pyramide à base carrée ?",
+      "consigneOrale": "Quelle forme ont les faces qui forment la pointe d’une pyramide à base carrée ? Les choix : des carrés, des triangles ou des disques.",
+      "choix": [
+        "des carrés",
+        "des triangles",
+        "des disques"
+      ],
+      "reponse": "des triangles",
+      "indice": "Ces faces finissent en pointe en haut.",
+      "explication": "Les faces de la pointe sont quatre triangles.",
+      "verification": "Pyramide à base carrée : 4 faces triangulaires.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-24",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Espace et géométrie (solides : pyramide ; triangle rectangle, angle droit ; relevé partiel)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien de faces a une pyramide à base carrée ?",
+      "consigneOrale": "Combien de faces a une pyramide à base carrée, avec la base ? Écris le nombre.",
+      "enonce": "Une pyramide à base carrée a … faces (base comprise).",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte la base, puis les faces triangulaires.",
+      "explication": "Une base carrée et quatre triangles : 1 + 4 = 5.",
+      "verification": "1 + 4 = 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-24",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Espace et géométrie (solides : pyramide ; triangle rectangle, angle droit ; relevé partiel)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien de sommets a une pyramide à base carrée ?",
+      "consigneOrale": "Combien de sommets a une pyramide à base carrée ? Un sommet est un coin ou une pointe. Écris le nombre.",
+      "enonce": "Une pyramide à base carrée a … sommets.",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les coins de la base, puis la pointe.",
+      "explication": "Quatre coins à la base et une pointe : 4 + 1 = 5.",
+      "verification": "4 + 1 = 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-F-007",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CP-MA-24",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Espace et géométrie (solides : pyramide ; triangle rectangle, angle droit ; relevé partiel)",
+      "notionSuperieure": "CE1",
+      "consigne": "Relie chaque solide à sa description.",
+      "consigneOrale": "Relie chaque solide à sa description : la pyramide à base carrée, le cube, le pavé et la boule.",
+      "paires": [
+        [
+          "la pyramide à base carrée",
+          "un carré et quatre triangles"
+        ],
+        [
+          "le cube",
+          "six faces carrées"
+        ],
+        [
+          "le pavé",
+          "six faces rectangles"
+        ],
+        [
+          "la boule",
+          "aucune face plate"
+        ]
+      ],
+      "indice": "Regarde le nombre et la forme des faces.",
+      "explication": "La pyramide a un carré et quatre triangles, le cube six carrés, le pavé six rectangles, la boule aucune face plate.",
+      "verification": "Pyramide : 1 carré + 4 triangles ; cube : 6 carrés ; pavé : 6 rectangles ; boule : 0.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-24",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Espace et géométrie (solides : pyramide ; triangle rectangle, angle droit ; relevé partiel)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien de faces triangulaires a une pyramide à base carrée ?",
+      "consigneOrale": "Combien de faces triangulaires a une pyramide à base carrée ? Les choix : une, quatre ou cinq.",
+      "choix": [
+        "1",
+        "4",
+        "5"
+      ],
+      "reponse": "4",
+      "indice": "Il y a une face triangulaire sur chaque côté de la base.",
+      "explication": "La base a quatre côtés, donc quatre faces triangulaires.",
+      "verification": "4 côtés à la base = 4 triangles.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-F-010",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-24",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Espace et géométrie (solides : pyramide ; triangle rectangle, angle droit ; relevé partiel)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Une pyramide à base carrée a six faces.",
+      "enonce": "Une pyramide à base carrée a 6 faces.",
+      "reponse": false,
+      "indice": "Compte la base, puis les triangles.",
+      "explication": "Elle a cinq faces : 1 carré et 4 triangles.",
+      "verification": "1 + 4 = 5, pas 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Espace et géométrie (solides : pyramide ; triangle rectangle, angle droit ; relevé partiel)",
+      "notionSuperieure": "CE1",
+      "consigne": "Le coin d’une feuille de papier est un angle…",
+      "consigneOrale": "Le coin d’une feuille de papier est un angle… Les choix : droit, rond ou plat.",
+      "choix": [
+        "rond",
+        "droit",
+        "plat"
+      ],
+      "reponse": "droit",
+      "indice": "On vérifie ce coin avec une équerre.",
+      "explication": "Le coin d’une feuille est un angle droit.",
+      "verification": "Coin de feuille = angle droit (programme du CE1).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-F-012",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Espace et géométrie (solides : pyramide ; triangle rectangle, angle droit ; relevé partiel)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Un carré a quatre angles droits.",
+      "enonce": "Un carré a 4 angles droits.",
+      "reponse": true,
+      "indice": "Pense au coin d’une feuille.",
+      "explication": "Chaque coin d’un carré est un angle droit : il y en a quatre.",
+      "verification": "Carré : 4 angles droits.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-F-013",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Espace et géométrie (solides : pyramide ; triangle rectangle, angle droit ; relevé partiel)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Un triangle a toujours un angle droit.",
+      "enonce": "Un triangle a toujours un angle droit.",
+      "reponse": false,
+      "indice": "Un triangle avec trois côtés égaux a-t-il un coin carré ?",
+      "explication": "Seul un triangle rectangle a un angle droit : les autres triangles n’en ont pas.",
+      "verification": "Triangle rectangle : 1 angle droit ; triangle à trois côtés égaux : aucun.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-F-014",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Espace et géométrie (solides : pyramide ; triangle rectangle, angle droit ; relevé partiel)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien d’angles droits a un rectangle ?",
+      "consigneOrale": "Combien d’angles droits a un rectangle ? Écris le nombre.",
+      "enonce": "Un rectangle a … angles droits.",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Regarde ses quatre coins.",
+      "explication": "Chaque coin d’un rectangle est un angle droit : quatre.",
+      "verification": "Rectangle : 4 angles droits.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-F-015",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Espace et géométrie (solides : pyramide ; triangle rectangle, angle droit ; relevé partiel)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien d’angles droits a un triangle rectangle ?",
+      "consigneOrale": "Combien d’angles droits a un triangle rectangle ? Écris le nombre.",
+      "enonce": "Un triangle rectangle a … angle(s) droit(s).",
+      "reponse": "1",
+      "reponsesAcceptees": [
+        "1"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le mot « rectangle » te dit qu’il a un coin comme celui d’une feuille.",
+      "explication": "Un triangle rectangle a exactement un angle droit.",
+      "verification": "Triangle rectangle : 1 angle droit.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-F-016",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Espace et géométrie (solides : pyramide ; triangle rectangle, angle droit ; relevé partiel)",
+      "notionSuperieure": "CE1",
+      "consigne": "Range chaque forme dans le bon bac.",
+      "consigneOrale": "Range chaque forme dans le bon bac : a un angle droit, ou n’a pas d’angle droit.",
+      "bacs": [
+        "a un angle droit",
+        "n’a pas d’angle droit"
+      ],
+      "cartes": [
+        {
+          "texte": "un carré",
+          "bac": "a un angle droit"
+        },
+        {
+          "texte": "un rectangle",
+          "bac": "a un angle droit"
+        },
+        {
+          "texte": "un triangle rectangle",
+          "bac": "a un angle droit"
+        },
+        {
+          "texte": "un disque",
+          "bac": "n’a pas d’angle droit"
+        },
+        {
+          "texte": "un triangle avec trois côtés égaux",
+          "bac": "n’a pas d’angle droit"
+        }
+      ],
+      "indice": "Cherche les formes qui ont un coin comme celui d’une feuille.",
+      "explication": "Carré, rectangle et triangle rectangle ont un angle droit ; le disque est rond et le triangle à trois côtés égaux n’en a pas.",
+      "verification": "Un triangle à trois côtés égaux a trois angles de 60° : aucun droit.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-F-017",
+      "intensite": "feu",
+      "type": "geometrie",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Espace et géométrie (solides : pyramide ; triangle rectangle, angle droit ; relevé partiel)",
+      "notionSuperieure": "CE1",
+      "consigne": "Touche l’angle droit du triangle.",
+      "consigneOrale": "Touche le coin du triangle qui est un angle droit, comme le coin d’une feuille.",
+      "figure": {
+        "largeur": 10,
+        "hauteur": 8,
+        "points": [
+          {
+            "nom": "A",
+            "x": 2,
+            "y": 2
+          },
+          {
+            "nom": "B",
+            "x": 7,
+            "y": 2
+          },
+          {
+            "nom": "C",
+            "x": 2,
+            "y": 6
+          }
+        ],
+        "segments": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "A",
+            "C"
+          ],
+          [
+            "B",
+            "C"
+          ]
+        ]
+      },
+      "tache": {
+        "sorte": "selectionner",
+        "bonne": {
+          "angle": [
+            "B",
+            "A",
+            "C"
+          ]
+        }
+      },
+      "indice": "Cherche le coin qui ressemble au coin d’une feuille.",
+      "explication": "L’angle en A est formé par un côté horizontal et un côté vertical : c’est un angle droit.",
+      "verification": "AB horizontal, AC vertical : angle BAC = 90°.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-F-018",
+      "intensite": "feu",
+      "type": "geometrie",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Espace et géométrie (solides : pyramide ; triangle rectangle, angle droit ; relevé partiel)",
+      "notionSuperieure": "CE1",
+      "consigne": "Marque les angles droits du rectangle.",
+      "consigneOrale": "Marque tous les angles droits du rectangle.",
+      "figure": {
+        "largeur": 10,
+        "hauteur": 8,
+        "points": [
+          {
+            "nom": "A",
+            "x": 2,
+            "y": 2
+          },
+          {
+            "nom": "B",
+            "x": 8,
+            "y": 2
+          },
+          {
+            "nom": "C",
+            "x": 8,
+            "y": 5
+          },
+          {
+            "nom": "D",
+            "x": 2,
+            "y": 5
+          }
+        ],
+        "segments": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "C",
+            "D"
+          ],
+          [
+            "D",
+            "A"
+          ]
+        ]
+      },
+      "tache": {
+        "sorte": "angles-droits",
+        "bons": [
+          [
+            "B",
+            "A",
+            "D"
+          ],
+          [
+            "A",
+            "B",
+            "C"
+          ],
+          [
+            "B",
+            "C",
+            "D"
+          ],
+          [
+            "C",
+            "D",
+            "A"
+          ]
+        ]
+      },
+      "indice": "Un rectangle a le même coin aux quatre sommets.",
+      "explication": "Les quatre coins du rectangle sont des angles droits.",
+      "verification": "Rectangle : côtés horizontaux et verticaux, 4 angles de 90°.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Espace et géométrie (solides : pyramide ; triangle rectangle, angle droit ; relevé partiel)",
+      "notionSuperieure": "CE1",
+      "consigne": "Quelle forme n’a aucun angle droit ?",
+      "consigneOrale": "Quelle forme n’a aucun angle droit ? Les choix : le carré, le rectangle ou le disque.",
+      "choix": [
+        "le carré",
+        "le rectangle",
+        "le disque"
+      ],
+      "reponse": "le disque",
+      "indice": "Cherche la forme qui n’a pas de coin.",
+      "explication": "Le disque est rond : il n’a pas de coin, donc pas d’angle droit.",
+      "verification": "Carré et rectangle : 4 angles droits ; disque : 0.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P10-F-020",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-25",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Espace et géométrie (solides : pyramide ; triangle rectangle, angle droit ; relevé partiel)",
+      "notionSuperieure": "CE1",
+      "consigne": "Un triangle a un coin comme celui de l’équerre. C’est un triangle…",
+      "consigneOrale": "Un triangle a un coin comme celui de l’équerre. C’est un triangle… Les choix : carré, rond ou rectangle.",
+      "choix": [
+        "carré",
+        "rond",
+        "rectangle"
+      ],
+      "reponse": "rectangle",
+      "indice": "Un coin d’équerre est un angle droit.",
+      "explication": "Un triangle qui a un angle droit s’appelle un triangle rectangle.",
+      "verification": "Triangle avec un angle droit = triangle rectangle (CE1).",
+      "statut": "relu"
+    }
+  ]
+}
