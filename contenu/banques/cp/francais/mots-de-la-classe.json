@@ -1,0 +1,1484 @@
+{
+  "plateau": {
+    "id": "cp-francais-mots-de-la-classe",
+    "titre": "Les mots de la classe",
+    "niveau": "cp",
+    "matiere": "francais",
+    "attendus": [
+      "CP-FR-18",
+      "CP-FR-19",
+      "CP-FR-20",
+      "CP-FR-21",
+      "CP-FR-34",
+      "CP-FR-35"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CP-FR-P10-N-001",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Mets chaque mot dans le bon groupe.",
+      "consigneOrale": "Mets chaque mot dans le bon groupe : les animaux ou les fruits.",
+      "bacs": [
+        "les animaux",
+        "les fruits"
+      ],
+      "cartes": [
+        {
+          "texte": "🐱 chat",
+          "bac": "les animaux"
+        },
+        {
+          "texte": "🐶 chien",
+          "bac": "les animaux"
+        },
+        {
+          "texte": "🐰 lapin",
+          "bac": "les animaux"
+        },
+        {
+          "texte": "🍎 pomme",
+          "bac": "les fruits"
+        },
+        {
+          "texte": "🍌 banane",
+          "bac": "les fruits"
+        },
+        {
+          "texte": "🍓 fraise",
+          "bac": "les fruits"
+        }
+      ],
+      "indice": "Demande-toi : est-ce un animal qui vit, ou un fruit qui pousse sur un arbre ou une plante ?",
+      "explication": "Le chat, le chien et le lapin sont des animaux. La pomme, la banane et la fraise sont des fruits.",
+      "verification": "Classement par thème : animaux (chat, chien, lapin) ; fruits (pomme, banane, fraise).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-N-002",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Mets chaque mot dans le bon groupe.",
+      "consigneOrale": "Mets chaque mot dans le bon groupe : les transports ou les animaux.",
+      "bacs": [
+        "les transports",
+        "les animaux"
+      ],
+      "cartes": [
+        {
+          "texte": "🚗 voiture",
+          "bac": "les transports"
+        },
+        {
+          "texte": "🚲 vélo",
+          "bac": "les transports"
+        },
+        {
+          "texte": "🚌 bus",
+          "bac": "les transports"
+        },
+        {
+          "texte": "🐴 cheval",
+          "bac": "les animaux"
+        },
+        {
+          "texte": "🐟 poisson",
+          "bac": "les animaux"
+        },
+        {
+          "texte": "🐸 grenouille",
+          "bac": "les animaux"
+        }
+      ],
+      "indice": "Cherche ce qui sert à se déplacer et ce qui est vivant.",
+      "explication": "La voiture, le vélo et le bus servent à se déplacer : ce sont des transports. Le cheval, le poisson et la grenouille sont des animaux.",
+      "verification": "Thèmes : transports (voiture, vélo, bus) ; animaux (cheval, poisson, grenouille).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-N-003",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Mets chaque mot dans le bon groupe.",
+      "consigneOrale": "Mets chaque mot dans le bon groupe : les vêtements ou l'école.",
+      "bacs": [
+        "les vêtements",
+        "l'école"
+      ],
+      "cartes": [
+        {
+          "texte": "robe",
+          "bac": "les vêtements"
+        },
+        {
+          "texte": "pull",
+          "bac": "les vêtements"
+        },
+        {
+          "texte": "chapeau",
+          "bac": "les vêtements"
+        },
+        {
+          "texte": "cahier",
+          "bac": "l'école"
+        },
+        {
+          "texte": "crayon",
+          "bac": "l'école"
+        },
+        {
+          "texte": "gomme",
+          "bac": "l'école"
+        }
+      ],
+      "indice": "Ce qu'on met sur soi, et ce qu'on met dans la trousse ou le cartable.",
+      "explication": "La robe, le pull et le chapeau s'habillent : ce sont des vêtements. Le cahier, le crayon et la gomme servent à l'école.",
+      "verification": "Thèmes : vêtements (robe, pull, chapeau) ; matériel d'école (cahier, crayon, gomme).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-N-004",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Mets chaque mot dans le bon groupe.",
+      "consigneOrale": "Mets chaque mot dans le bon groupe : le corps ou la maison.",
+      "bacs": [
+        "le corps",
+        "la maison"
+      ],
+      "cartes": [
+        {
+          "texte": "main",
+          "bac": "le corps"
+        },
+        {
+          "texte": "pied",
+          "bac": "le corps"
+        },
+        {
+          "texte": "nez",
+          "bac": "le corps"
+        },
+        {
+          "texte": "lit",
+          "bac": "la maison"
+        },
+        {
+          "texte": "douche",
+          "bac": "la maison"
+        },
+        {
+          "texte": "canapé",
+          "bac": "la maison"
+        }
+      ],
+      "indice": "Ce que tu as sur toi, et ce que tu trouves chez toi.",
+      "explication": "La main, le pied et le nez sont des parties du corps. Le lit, la douche et le canapé sont dans la maison.",
+      "verification": "Thèmes : corps (main, pied, nez) ; maison (lit, douche, canapé).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-N-005",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CP-FR-19",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Range les mots dans l'ordre de l'alphabet.",
+      "consigneOrale": "Range ces mots dans l'ordre de l'alphabet, comme dans un dictionnaire : lune, arbre, ballon. Regarde seulement la première lettre de chaque mot.",
+      "ordre": [
+        "arbre",
+        "ballon",
+        "lune"
+      ],
+      "indice": "Regarde la première lettre de chaque mot et dis l'alphabet : a, b, c, d…",
+      "explication": "Dans l'alphabet, les premières lettres se suivent ainsi : A, B, L. Les mots sont donc : arbre, ballon, lune.",
+      "verification": "Premières lettres : a < b < l (ordre alphabétique).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-N-006",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CP-FR-19",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Range les mots dans l'ordre de l'alphabet.",
+      "consigneOrale": "Range ces mots dans l'ordre de l'alphabet, comme dans un dictionnaire : mer, dos, jupe, fée. Regarde seulement la première lettre de chaque mot.",
+      "ordre": [
+        "dos",
+        "fée",
+        "jupe",
+        "mer"
+      ],
+      "indice": "Regarde la première lettre de chaque mot et dis l'alphabet : a, b, c, d…",
+      "explication": "Dans l'alphabet, les premières lettres se suivent ainsi : D, F, J, M. Les mots sont donc : dos, fée, jupe, mer.",
+      "verification": "Premières lettres : d < f < j < m (ordre alphabétique).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-N-007",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CP-FR-19",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Range les mots dans l'ordre de l'alphabet.",
+      "consigneOrale": "Range ces mots dans l'ordre de l'alphabet, comme dans un dictionnaire : sac, gâteau, pomme. Regarde seulement la première lettre de chaque mot.",
+      "ordre": [
+        "gâteau",
+        "pomme",
+        "sac"
+      ],
+      "indice": "Regarde la première lettre de chaque mot et dis l'alphabet : a, b, c, d…",
+      "explication": "Dans l'alphabet, les premières lettres se suivent ainsi : G, P, S. Les mots sont donc : gâteau, pomme, sac.",
+      "verification": "Premières lettres : g < p < s (ordre alphabétique).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-N-008",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CP-FR-19",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Range les mots dans l'ordre de l'alphabet.",
+      "consigneOrale": "Range ces mots dans l'ordre de l'alphabet, comme dans un dictionnaire : vélo, nez, avion, tapis. Regarde seulement la première lettre de chaque mot.",
+      "ordre": [
+        "avion",
+        "nez",
+        "tapis",
+        "vélo"
+      ],
+      "indice": "Regarde la première lettre de chaque mot et dis l'alphabet : a, b, c, d…",
+      "explication": "Dans l'alphabet, les premières lettres se suivent ainsi : A, N, T, V. Les mots sont donc : avion, nez, tapis, vélo.",
+      "verification": "Premières lettres : a < n < t < v (ordre alphabétique).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-N-009",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CP-FR-34",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Relie les mots de sens contraire.",
+      "consigneOrale": "Relie les mots de sens contraire. Les mots sont : grand, lourd, chaud, petit, léger et froid.",
+      "paires": [
+        [
+          "grand",
+          "petit"
+        ],
+        [
+          "lourd",
+          "léger"
+        ],
+        [
+          "chaud",
+          "froid"
+        ]
+      ],
+      "indice": "Un mot contraire dit tout le contraire : pense à ce qui est opposé.",
+      "explication": "Contraires : grand / petit, lourd / léger, chaud / froid.",
+      "verification": "Contraires : grand / petit, lourd / léger, chaud / froid.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-N-010",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CP-FR-34",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Relie les mots de sens contraire.",
+      "consigneOrale": "Relie les mots de sens contraire. Les mots sont : haut, jour, ouvert, bas, nuit et fermé.",
+      "paires": [
+        [
+          "haut",
+          "bas"
+        ],
+        [
+          "jour",
+          "nuit"
+        ],
+        [
+          "ouvert",
+          "fermé"
+        ]
+      ],
+      "indice": "Un mot contraire dit tout le contraire : pense à ce qui est opposé.",
+      "explication": "Contraires : haut / bas, jour / nuit, ouvert / fermé.",
+      "verification": "Contraires : haut / bas, jour / nuit, ouvert / fermé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-N-011",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CP-FR-34",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Relie les mots de sens contraire.",
+      "consigneOrale": "Relie les mots de sens contraire. Les mots sont : content, long, plein, triste, court et vide.",
+      "paires": [
+        [
+          "content",
+          "triste"
+        ],
+        [
+          "long",
+          "court"
+        ],
+        [
+          "plein",
+          "vide"
+        ]
+      ],
+      "indice": "Un mot contraire dit tout le contraire : pense à ce qui est opposé.",
+      "explication": "Contraires : content / triste, long / court, plein / vide.",
+      "verification": "Contraires : content / triste, long / court, plein / vide.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-34",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Quel est le contraire de « devant » ?",
+      "consigneOrale": "Quel est le contraire de « devant » ? derrière, petit ou lourd ?",
+      "choix": [
+        "derrière",
+        "petit",
+        "lourd"
+      ],
+      "reponse": "derrière",
+      "indice": "Si je suis devant la porte, où sont ceux qui sont de l'autre côté ?",
+      "explication": "« Devant » et « derrière » sont des mots de sens contraire.",
+      "verification": "Contraire de devant : derrière.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-34",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Quel est le contraire de « rire » ?",
+      "consigneOrale": "Quel est le contraire de « rire » ? chanter, pleurer ou dormir ?",
+      "choix": [
+        "chanter",
+        "pleurer",
+        "dormir"
+      ],
+      "reponse": "pleurer",
+      "indice": "Quand on est très triste, que fait-on avec ses yeux ?",
+      "explication": "« Rire » et « pleurer » sont des mots de sens contraire.",
+      "verification": "Contraire de rire : pleurer.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-N-014",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-FR-34",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? « Visible » et « invisible » sont des mots de sens contraire.",
+      "enonce": "« Visible » et « invisible » sont des mots de sens contraire.",
+      "reponse": true,
+      "indice": "Ce qu'on voit, et ce qu'on ne voit pas.",
+      "explication": "« Invisible » veut dire que l'on ne voit pas : c'est le contraire de « visible ».",
+      "verification": "Exemple de réussite du programme : visible / invisible, mots de sens contraire.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-N-015",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-FR-18",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Le mot « souris » peut être un animal ou un objet pour l'ordinateur.",
+      "enonce": "Le mot « souris » peut être un animal ou un objet pour l'ordinateur.",
+      "reponse": true,
+      "indice": "Pense à ce que tu tiens dans la main devant un écran.",
+      "explication": "Un même mot peut avoir plusieurs sens : la souris est un petit animal, et aussi l'objet que l'on déplace pour l'ordinateur.",
+      "verification": "Polysémie : « souris » = animal ; = objet d'ordinateur.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-N-016",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-FR-18",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Le mot « pied » ne sert que pour le corps.",
+      "enonce": "Le mot « pied » ne sert que pour le corps.",
+      "reponse": false,
+      "indice": "Pense aux pieds de la table.",
+      "explication": "Un pied peut être celui du corps, mais aussi celui d'une table ou d'une chaise : le mot a plusieurs sens.",
+      "verification": "Polysémie : « pied » = partie du corps ; = pied de table, de chaise.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-35",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Quel mot est le plus soigné, pour parler à la maîtresse ?",
+      "consigneOrale": "Quel mot est le plus soigné, pour parler à la maîtresse ? rigoler ou rire ?",
+      "choix": [
+        "rigoler",
+        "rire"
+      ],
+      "reponse": "rire",
+      "indice": "On ne parle pas avec la maîtresse comme avec les copains.",
+      "explication": "« Rigoler » se dit entre copains ; « rire » est un mot plus soigné.",
+      "verification": "Exemple de réussite du programme : rigoler (familier) / rire (soigné).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-35",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Quel mot est le plus soigné, pour parler à la maîtresse ?",
+      "consigneOrale": "Quel mot est le plus soigné, pour parler à la maîtresse ? bouquin ou livre ?",
+      "choix": [
+        "bouquin",
+        "livre"
+      ],
+      "reponse": "livre",
+      "indice": "Un des deux mots se dit surtout entre copains.",
+      "explication": "« Bouquin » est un mot familier ; « livre » est un mot plus soigné.",
+      "verification": "Niveaux de langue : bouquin (familier) / livre (courant).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-N-019",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-FR-21",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Complète la phrase avec les bons mots.",
+      "consigneOrale": "Complète avec les bons mots. Le jour, il fait... La nuit, il fait... Les mots proposés sont : clair, noir ou rond.",
+      "texte": "Le jour, il fait ___. La nuit, il fait ___.",
+      "etiquettes": [
+        "clair",
+        "noir",
+        "rond"
+      ],
+      "reponses": [
+        "clair",
+        "noir"
+      ],
+      "indice": "Pense à la lumière du soleil, puis à celle de la nuit.",
+      "explication": "Le jour, il fait clair. La nuit, il fait noir.",
+      "verification": "Jour / nuit : clair / noir ; « rond » ne convient pas.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-N-020",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-FR-21",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Complète la phrase avec les bons mots.",
+      "consigneOrale": "Complète avec les bons mots. Le caillou est lourd. Le papier est... Les mots proposés sont : léger ou chante.",
+      "texte": "Le caillou est lourd. Le papier est ___.",
+      "etiquettes": [
+        "léger",
+        "chante"
+      ],
+      "reponses": [
+        "léger"
+      ],
+      "indice": "Le papier se soulève du bout des doigts.",
+      "explication": "Le caillou est lourd, le papier est léger : ce sont des mots de sens contraire.",
+      "verification": "Contraire de lourd : léger.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-B-001",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-FR-19",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Range les mots dans l'ordre de l'alphabet.",
+      "consigneOrale": "Range ces mots dans l'ordre de l'alphabet, comme dans un dictionnaire : tapis, lune, ballon, domino, arbre. Regarde seulement la première lettre de chaque mot.",
+      "ordre": [
+        "arbre",
+        "ballon",
+        "domino",
+        "lune",
+        "tapis"
+      ],
+      "indice": "Regarde la première lettre de chaque mot et dis l'alphabet : a, b, c, d…",
+      "explication": "Dans l'alphabet, les premières lettres se suivent ainsi : A, B, D, L, T. Les mots sont donc : arbre, ballon, domino, lune, tapis.",
+      "verification": "Premières lettres : a < b < d < l < t (ordre alphabétique).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-B-002",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-FR-19",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Range les mots dans l'ordre de l'alphabet.",
+      "consigneOrale": "Range ces mots dans l'ordre de l'alphabet, comme dans un dictionnaire : soleil, cheval, nuage, girafe, fusée. Regarde seulement la première lettre de chaque mot.",
+      "ordre": [
+        "cheval",
+        "fusée",
+        "girafe",
+        "nuage",
+        "soleil"
+      ],
+      "indice": "Regarde la première lettre de chaque mot et dis l'alphabet : a, b, c, d…",
+      "explication": "Dans l'alphabet, les premières lettres se suivent ainsi : C, F, G, N, S. Les mots sont donc : cheval, fusée, girafe, nuage, soleil.",
+      "verification": "Premières lettres : c < f < g < n < s (ordre alphabétique).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-B-003",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-FR-19",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Range les mots dans l'ordre de l'alphabet.",
+      "consigneOrale": "Range ces mots dans l'ordre de l'alphabet, comme dans un dictionnaire : rat, mouton, bateau, jardin, citron. Regarde seulement la première lettre de chaque mot.",
+      "ordre": [
+        "bateau",
+        "citron",
+        "jardin",
+        "mouton",
+        "rat"
+      ],
+      "indice": "Regarde la première lettre de chaque mot et dis l'alphabet : a, b, c, d…",
+      "explication": "Dans l'alphabet, les premières lettres se suivent ainsi : B, C, J, M, R. Les mots sont donc : bateau, citron, jardin, mouton, rat.",
+      "verification": "Premières lettres : b < c < j < m < r (ordre alphabétique).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-B-004",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-FR-19",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Range les mots dans l'ordre de l'alphabet.",
+      "consigneOrale": "Range ces mots dans l'ordre de l'alphabet, comme dans un dictionnaire : vélo, pirate, avion, lapin, escargot. Regarde seulement la première lettre de chaque mot.",
+      "ordre": [
+        "avion",
+        "escargot",
+        "lapin",
+        "pirate",
+        "vélo"
+      ],
+      "indice": "Regarde la première lettre de chaque mot et dis l'alphabet : a, b, c, d…",
+      "explication": "Dans l'alphabet, les premières lettres se suivent ainsi : A, E, L, P, V. Les mots sont donc : avion, escargot, lapin, pirate, vélo.",
+      "verification": "Premières lettres : a < e < l < p < v (ordre alphabétique).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-B-005",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-FR-19",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Range les mots dans l'ordre de l'alphabet.",
+      "consigneOrale": "Range ces mots dans l'ordre de l'alphabet, comme dans un dictionnaire : zèbre, fleur, orange, hibou, gomme. Regarde seulement la première lettre de chaque mot.",
+      "ordre": [
+        "fleur",
+        "gomme",
+        "hibou",
+        "orange",
+        "zèbre"
+      ],
+      "indice": "Regarde la première lettre de chaque mot et dis l'alphabet : a, b, c, d…",
+      "explication": "Dans l'alphabet, les premières lettres se suivent ainsi : F, G, H, O, Z. Les mots sont donc : fleur, gomme, hibou, orange, zèbre.",
+      "verification": "Premières lettres : f < g < h < o < z (ordre alphabétique).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-B-006",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Mets chaque mot dans le bon groupe.",
+      "consigneOrale": "Mets chaque mot dans le bon groupe : les animaux, les fruits ou les légumes.",
+      "bacs": [
+        "les animaux",
+        "les fruits",
+        "les légumes"
+      ],
+      "cartes": [
+        {
+          "texte": "chat",
+          "bac": "les animaux"
+        },
+        {
+          "texte": "cheval",
+          "bac": "les animaux"
+        },
+        {
+          "texte": "poire",
+          "bac": "les fruits"
+        },
+        {
+          "texte": "cerise",
+          "bac": "les fruits"
+        },
+        {
+          "texte": "carotte",
+          "bac": "les légumes"
+        },
+        {
+          "texte": "radis",
+          "bac": "les légumes"
+        },
+        {
+          "texte": "chou",
+          "bac": "les légumes"
+        }
+      ],
+      "indice": "Les fruits sucrés se mangent souvent en dessert ; les légumes se mangent plutôt dans le plat.",
+      "explication": "Chat et cheval : animaux. Poire et cerise : fruits. Carotte, radis et chou : légumes.",
+      "verification": "Thèmes : animaux (chat, cheval) ; fruits (poire, cerise) ; légumes (carotte, radis, chou).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-B-007",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Mets chaque mot dans le bon groupe.",
+      "consigneOrale": "Mets chaque mot dans le bon groupe : les vêtements, les transports ou les meubles.",
+      "bacs": [
+        "les vêtements",
+        "les transports",
+        "les meubles"
+      ],
+      "cartes": [
+        {
+          "texte": "robe",
+          "bac": "les vêtements"
+        },
+        {
+          "texte": "manteau",
+          "bac": "les vêtements"
+        },
+        {
+          "texte": "train",
+          "bac": "les transports"
+        },
+        {
+          "texte": "avion",
+          "bac": "les transports"
+        },
+        {
+          "texte": "bus",
+          "bac": "les transports"
+        },
+        {
+          "texte": "lit",
+          "bac": "les meubles"
+        },
+        {
+          "texte": "armoire",
+          "bac": "les meubles"
+        }
+      ],
+      "indice": "On s'habille avec les uns, on voyage avec les autres, on trouve les derniers dans une chambre ou un salon.",
+      "explication": "Robe et manteau : vêtements. Train, avion et bus : transports. Lit et armoire : meubles.",
+      "verification": "Thèmes : vêtements (robe, manteau) ; transports (train, avion, bus) ; meubles (lit, armoire).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-B-008",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Mets chaque mot dans le bon groupe.",
+      "consigneOrale": "Mets chaque mot dans le bon groupe : les couleurs, les animaux ou les jouets.",
+      "bacs": [
+        "les couleurs",
+        "les animaux",
+        "les jouets"
+      ],
+      "cartes": [
+        {
+          "texte": "rouge",
+          "bac": "les couleurs"
+        },
+        {
+          "texte": "vert",
+          "bac": "les couleurs"
+        },
+        {
+          "texte": "bleu",
+          "bac": "les couleurs"
+        },
+        {
+          "texte": "loup",
+          "bac": "les animaux"
+        },
+        {
+          "texte": "singe",
+          "bac": "les animaux"
+        },
+        {
+          "texte": "canard",
+          "bac": "les animaux"
+        },
+        {
+          "texte": "ballon",
+          "bac": "les jouets"
+        },
+        {
+          "texte": "poupée",
+          "bac": "les jouets"
+        },
+        {
+          "texte": "puzzle",
+          "bac": "les jouets"
+        }
+      ],
+      "indice": "Une couleur se voit, un animal vit, un jouet sert à jouer.",
+      "explication": "Rouge, vert et bleu : couleurs. Loup, singe et canard : animaux. Ballon, poupée et puzzle : jouets.",
+      "verification": "Thèmes : couleurs (rouge, vert, bleu) ; animaux (loup, singe, canard) ; jouets (ballon, poupée, puzzle).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-B-009",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Mets chaque mot dans le bon groupe.",
+      "consigneOrale": "Mets chaque mot dans le bon groupe : le corps, les habits ou les aliments.",
+      "bacs": [
+        "le corps",
+        "les habits",
+        "les aliments"
+      ],
+      "cartes": [
+        {
+          "texte": "bras",
+          "bac": "le corps"
+        },
+        {
+          "texte": "jambe",
+          "bac": "le corps"
+        },
+        {
+          "texte": "tête",
+          "bac": "le corps"
+        },
+        {
+          "texte": "chaussette",
+          "bac": "les habits"
+        },
+        {
+          "texte": "manteau",
+          "bac": "les habits"
+        },
+        {
+          "texte": "écharpe",
+          "bac": "les habits"
+        },
+        {
+          "texte": "pain",
+          "bac": "les aliments"
+        },
+        {
+          "texte": "gâteau",
+          "bac": "les aliments"
+        },
+        {
+          "texte": "fromage",
+          "bac": "les aliments"
+        }
+      ],
+      "indice": "On a ces mots sur soi, on les met sur soi, ou on les mange.",
+      "explication": "Bras, jambe et tête : le corps. Chaussette, manteau et écharpe : les habits. Pain, gâteau et fromage : les aliments.",
+      "verification": "Thèmes : corps (bras, jambe, tête) ; habits (chaussette, manteau, écharpe) ; aliments (pain, gâteau, fromage).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-B-010",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CP-FR-34",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Relie les mots de sens contraire.",
+      "consigneOrale": "Relie les mots de sens contraire. Les mots sont : monter, ouvrir, acheter, arriver, gagner, descendre, fermer, vendre, partir et perdre.",
+      "paires": [
+        [
+          "monter",
+          "descendre"
+        ],
+        [
+          "ouvrir",
+          "fermer"
+        ],
+        [
+          "acheter",
+          "vendre"
+        ],
+        [
+          "arriver",
+          "partir"
+        ],
+        [
+          "gagner",
+          "perdre"
+        ]
+      ],
+      "indice": "Un mot contraire dit tout le contraire : pense à ce qui est opposé.",
+      "explication": "Contraires : monter / descendre, ouvrir / fermer, acheter / vendre, arriver / partir, gagner / perdre.",
+      "verification": "Contraires : monter / descendre, ouvrir / fermer, acheter / vendre, arriver / partir, gagner / perdre.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-B-011",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CP-FR-34",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Relie les mots de sens contraire.",
+      "consigneOrale": "Relie les mots de sens contraire. Les mots sont : lent, mouillé, entrer, propre, rapide, sec, sortir et sale.",
+      "paires": [
+        [
+          "lent",
+          "rapide"
+        ],
+        [
+          "mouillé",
+          "sec"
+        ],
+        [
+          "entrer",
+          "sortir"
+        ],
+        [
+          "propre",
+          "sale"
+        ]
+      ],
+      "indice": "Un mot contraire dit tout le contraire : pense à ce qui est opposé.",
+      "explication": "Contraires : lent / rapide, mouillé / sec, entrer / sortir, propre / sale.",
+      "verification": "Contraires : lent / rapide, mouillé / sec, entrer / sortir, propre / sale.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-B-012",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CP-FR-34",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Relie les mots qui veulent dire presque pareil.",
+      "consigneOrale": "Relie les mots qui veulent dire presque la même chose. Les mots sont : docteur, joli, auto, content, médecin, beau, voiture et heureux.",
+      "paires": [
+        [
+          "docteur",
+          "médecin"
+        ],
+        [
+          "joli",
+          "beau"
+        ],
+        [
+          "auto",
+          "voiture"
+        ],
+        [
+          "content",
+          "heureux"
+        ]
+      ],
+      "indice": "Ces mots se remplacent l'un par l'autre dans une phrase.",
+      "explication": "Presque pareil : docteur / médecin, joli / beau, auto / voiture, content / heureux.",
+      "verification": "Synonymes : docteur / médecin, joli / beau, auto / voiture, content / heureux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-FR-34",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Quel est le contraire de « commencer » ?",
+      "consigneOrale": "Quel est le contraire de « commencer » ? partir, finir ou jouer ?",
+      "choix": [
+        "partir",
+        "finir",
+        "jouer"
+      ],
+      "reponse": "finir",
+      "indice": "Quand le film a commencé, que fait-il à la fin ?",
+      "explication": "« Commencer » et « finir » sont des mots de sens contraire.",
+      "verification": "Contraire de commencer : finir.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-FR-34",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Quel est le contraire de « avancer » ?",
+      "consigneOrale": "Quel est le contraire de « avancer » ? reculer, courir ou sauter ?",
+      "choix": [
+        "reculer",
+        "courir",
+        "sauter"
+      ],
+      "reponse": "reculer",
+      "indice": "Avancer, c'est aller vers l'avant : et l'autre sens ?",
+      "explication": "« Avancer » et « reculer » sont des mots de sens contraire.",
+      "verification": "Contraire de avancer : reculer.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-FR-34",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Quel mot veut dire presque la même chose que « triste » ?",
+      "consigneOrale": "Quel mot veut dire presque la même chose que « triste » ? content, malheureux ou lent ?",
+      "choix": [
+        "content",
+        "malheureux",
+        "lent"
+      ],
+      "reponse": "malheureux",
+      "indice": "Cherche un mot qui dit que quelqu'un a du chagrin.",
+      "explication": "« Triste » et « malheureux » veulent dire presque la même chose.",
+      "verification": "Synonymes : triste / malheureux ; « content » est le contraire.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-FR-34",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Quel mot veut dire presque la même chose que « maman » ?",
+      "consigneOrale": "Quel mot veut dire presque la même chose que « maman » ? mère, sœur ou ami ?",
+      "choix": [
+        "mère",
+        "sœur",
+        "ami"
+      ],
+      "reponse": "mère",
+      "indice": "C'est la femme qui a eu un enfant.",
+      "explication": "« Maman » et « mère » désignent la même personne.",
+      "verification": "Synonymes : maman / mère.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-B-019",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-FR-18",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Le mot « feuille » peut être celle d'un arbre ou celle d'un cahier.",
+      "enonce": "Le mot « feuille » peut être celle d'un arbre ou celle d'un cahier.",
+      "reponse": true,
+      "indice": "Pense à ce qui tombe à l'automne, et à ce qu'on écrit dessus.",
+      "explication": "Un même mot peut avoir plusieurs sens : une feuille d'arbre, une feuille de papier.",
+      "verification": "Polysémie : feuille d'arbre ; feuille de papier.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-B-020",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-FR-34",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? « Joli » et « beau » sont des mots de sens contraire.",
+      "enonce": "« Joli » et « beau » sont des mots de sens contraire.",
+      "reponse": false,
+      "indice": "Ces deux mots disent-ils la même chose ?",
+      "explication": "« Joli » et « beau » veulent dire presque la même chose : ils ne sont pas contraires. Le contraire de « joli » est « laid ».",
+      "verification": "Joli / beau : synonymes ; contraire de joli : laid.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-F-001",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "notionSuperieure": "CE1",
+      "consigne": "Range du mot le plus général au mot le plus précis.",
+      "consigneOrale": "Range les mots du plus général au plus précis : caniche, animal, chien.",
+      "ordre": [
+        "animal",
+        "chien",
+        "caniche"
+      ],
+      "indice": "Le premier mot contient tous les autres ; le dernier est le plus précis.",
+      "explication": "Du plus général au plus précis : animal > chien > caniche.",
+      "verification": "Hiérarchie : animal > chien > caniche.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-F-002",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "notionSuperieure": "CE1",
+      "consigne": "Range du mot le plus général au mot le plus précis.",
+      "consigneOrale": "Range les mots du plus général au plus précis : gruyère, aliment, fromage, laitage.",
+      "ordre": [
+        "aliment",
+        "laitage",
+        "fromage",
+        "gruyère"
+      ],
+      "indice": "Le premier mot contient tous les autres ; le dernier est le plus précis.",
+      "explication": "Du plus général au plus précis : aliment > laitage > fromage > gruyère.",
+      "verification": "Hiérarchie : aliment > laitage > fromage > gruyère.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-F-003",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "notionSuperieure": "CE1",
+      "consigne": "Range du mot le plus général au mot le plus précis.",
+      "consigneOrale": "Range les mots du plus général au plus précis : rose, plante, fleur.",
+      "ordre": [
+        "plante",
+        "fleur",
+        "rose"
+      ],
+      "indice": "Le premier mot contient tous les autres ; le dernier est le plus précis.",
+      "explication": "Du plus général au plus précis : plante > fleur > rose.",
+      "verification": "Hiérarchie : plante > fleur > rose.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-F-004",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "notionSuperieure": "CE1",
+      "consigne": "Range du mot le plus général au mot le plus précis.",
+      "consigneOrale": "Range les mots du plus général au plus précis : botte, vêtement, chaussure.",
+      "ordre": [
+        "vêtement",
+        "chaussure",
+        "botte"
+      ],
+      "indice": "Le premier mot contient tous les autres ; le dernier est le plus précis.",
+      "explication": "Du plus général au plus précis : vêtement > chaussure > botte.",
+      "verification": "Hiérarchie : vêtement > chaussure > botte.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel mot est le plus général, celui qui contient les autres ?",
+      "consigneOrale": "Quel mot est le plus général, celui qui contient les autres ? pomme, fruit ou poire ?",
+      "choix": [
+        "pomme",
+        "fruit",
+        "poire"
+      ],
+      "reponse": "fruit",
+      "indice": "Une pomme et une poire sont deux sortes de la même chose.",
+      "explication": "La pomme et la poire sont des fruits : « fruit » est le mot le plus général.",
+      "verification": "Générique : fruit ; spécifiques : pomme, poire.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel mot est le plus général, celui qui contient les autres ?",
+      "consigneOrale": "Quel mot est le plus général, celui qui contient les autres ? lapin, animal ou chat ?",
+      "choix": [
+        "lapin",
+        "animal",
+        "chat"
+      ],
+      "reponse": "animal",
+      "indice": "Le lapin et le chat sont deux sortes de la même chose.",
+      "explication": "Le lapin et le chat sont des animaux : « animal » est le mot le plus général.",
+      "verification": "Générique : animal ; spécifiques : lapin, chat.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel mot est le plus général, celui qui contient les autres ?",
+      "consigneOrale": "Quel mot est le plus général, celui qui contient les autres ? robe, pull ou vêtement ?",
+      "choix": [
+        "robe",
+        "pull",
+        "vêtement"
+      ],
+      "reponse": "vêtement",
+      "indice": "La robe et le pull sont deux sortes de la même chose.",
+      "explication": "La robe et le pull sont des vêtements : « vêtement » est le mot le plus général.",
+      "verification": "Générique : vêtement ; spécifiques : robe, pull.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel mot est de la famille de « lait » ?",
+      "consigneOrale": "Quel mot est de la famille de « lait » ? laitier, laid ou lit ?",
+      "choix": [
+        "laitier",
+        "laid",
+        "lit"
+      ],
+      "reponse": "laitier",
+      "indice": "Le mot de la même famille contient « lait » en entier.",
+      "explication": "« Laitier » contient « lait » : ils sont de la même famille.",
+      "verification": "Famille de lait : laitier, laitage.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel mot est de la famille de « dent » ?",
+      "consigneOrale": "Quel mot est de la famille de « dent » ? danse, dentiste ou dans ?",
+      "choix": [
+        "danse",
+        "dentiste",
+        "dans"
+      ],
+      "reponse": "dentiste",
+      "indice": "Le mot de la même famille contient « dent » en entier.",
+      "explication": "« Dentiste » contient « dent » : ils sont de la même famille.",
+      "verification": "Famille de dent : dentiste, dentier.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel mot est de la famille de « jardin » ?",
+      "consigneOrale": "Quel mot est de la famille de « jardin » ? garder, jardinier ou jaune ?",
+      "choix": [
+        "garder",
+        "jardinier",
+        "jaune"
+      ],
+      "reponse": "jardinier",
+      "indice": "Le mot de la même famille contient « jardin » en entier.",
+      "explication": "« Jardinier » contient « jardin » : ils sont de la même famille.",
+      "verification": "Famille de jardin : jardinier, jardiner.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel mot veut dire « lire encore une fois » ?",
+      "consigneOrale": "Quel mot veut dire « lire encore une fois » ? relire, délire ou lire ?",
+      "choix": [
+        "relire",
+        "délire",
+        "lire"
+      ],
+      "reponse": "relire",
+      "indice": "Le petit début de mot « re- » dit qu'on le fait encore.",
+      "explication": "Avec « re- » devant « lire », on fait « relire » : lire de nouveau.",
+      "verification": "Préfixe re- = de nouveau : relire.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel mot veut dire le contraire de « possible » ?",
+      "consigneOrale": "Quel mot veut dire le contraire de « possible » ? impossible, possible ou poisson ?",
+      "choix": [
+        "impossible",
+        "possible",
+        "poisson"
+      ],
+      "reponse": "impossible",
+      "indice": "Le petit début de mot « im- » met le mot à l'envers.",
+      "explication": "Avec « im- » devant « possible », on fait « impossible » : le contraire.",
+      "verification": "Préfixe im- (devant p) : possible / impossible.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-F-013",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "notionSuperieure": "CE1",
+      "consigne": "Relie chaque mot au mot de sens contraire qui commence par « dé- ».",
+      "consigneOrale": "Relie chaque mot au mot de sens contraire qui commence par dé. Les mots sont : faire, coller, plier, boucher, défaire, décoller, déplier et déboucher.",
+      "paires": [
+        [
+          "faire",
+          "défaire"
+        ],
+        [
+          "coller",
+          "décoller"
+        ],
+        [
+          "plier",
+          "déplier"
+        ],
+        [
+          "boucher",
+          "déboucher"
+        ]
+      ],
+      "indice": "Le petit début « dé- » dit le contraire.",
+      "explication": "Avec « dé- » devant le mot, on fait le contraire : faire / défaire, coller / décoller, plier / déplier, boucher / déboucher.",
+      "verification": "Préfixe dé- : faire / défaire, coller / décoller, plier / déplier, boucher / déboucher.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-F-014",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "notionSuperieure": "CE1",
+      "consigne": "Relie chaque mot à un mot de sa famille.",
+      "consigneOrale": "Relie chaque mot à un mot de sa famille. Les mots sont : jardin, lait, danser, chanter, jardinier, laitier, danseur et chanteur.",
+      "paires": [
+        [
+          "jardin",
+          "jardinier"
+        ],
+        [
+          "lait",
+          "laitier"
+        ],
+        [
+          "danser",
+          "danseur"
+        ],
+        [
+          "chanter",
+          "chanteur"
+        ]
+      ],
+      "indice": "Le mot de la même famille commence comme l'autre.",
+      "explication": "Chaque mot est relié à celui qui le contient : jardin / jardinier, lait / laitier, danser / danseur, chanter / chanteur.",
+      "verification": "Familles de mots : jardin / jardinier, lait / laitier, danser / danseur, chanter / chanteur.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-F-015",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "notionSuperieure": "CE1",
+      "consigne": "Relie chaque mot à un mot de sa famille.",
+      "consigneOrale": "Relie chaque mot à un mot de sa famille. Les mots sont : dent, fleur, fruit, dentiste, fleuriste et fruitier.",
+      "paires": [
+        [
+          "dent",
+          "dentiste"
+        ],
+        [
+          "fleur",
+          "fleuriste"
+        ],
+        [
+          "fruit",
+          "fruitier"
+        ]
+      ],
+      "indice": "Le mot de la même famille commence comme l'autre.",
+      "explication": "Chaque mot est relié à celui qui le contient : dent / dentiste, fleur / fleuriste, fruit / fruitier.",
+      "verification": "Familles de mots : dent / dentiste, fleur / fleuriste, fruit / fruitier.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-F-016",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "notionSuperieure": "CE1",
+      "consigne": "Mets chaque mot dans le bon groupe.",
+      "consigneOrale": "Mets chaque mot dans le bon groupe : les mots qui commencent comme refaire, ou les mots qui commencent comme défaire.",
+      "bacs": [
+        "re-",
+        "dé-"
+      ],
+      "cartes": [
+        {
+          "texte": "refaire",
+          "bac": "re-"
+        },
+        {
+          "texte": "relire",
+          "bac": "re-"
+        },
+        {
+          "texte": "revoir",
+          "bac": "re-"
+        },
+        {
+          "texte": "défaire",
+          "bac": "dé-"
+        },
+        {
+          "texte": "décoller",
+          "bac": "dé-"
+        },
+        {
+          "texte": "déplacer",
+          "bac": "dé-"
+        }
+      ],
+      "indice": "Regarde le début de chaque mot.",
+      "explication": "Refaire, relire, revoir commencent par « re- ». Défaire, décoller, déplacer commencent par « dé- ».",
+      "verification": "Préfixes : re- (refaire, relire, revoir) ; dé- (défaire, décoller, déplacer).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-F-017",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "notionSuperieure": "CE1",
+      "consigne": "Mets chaque mot dans le bon groupe.",
+      "consigneOrale": "Mets chaque mot dans le bon groupe : les mots qui finissent comme chanteur, ou les mots qui finissent comme jardinier.",
+      "bacs": [
+        "-eur",
+        "-ier"
+      ],
+      "cartes": [
+        {
+          "texte": "chanteur",
+          "bac": "-eur"
+        },
+        {
+          "texte": "danseur",
+          "bac": "-eur"
+        },
+        {
+          "texte": "coureur",
+          "bac": "-eur"
+        },
+        {
+          "texte": "jardinier",
+          "bac": "-ier"
+        },
+        {
+          "texte": "laitier",
+          "bac": "-ier"
+        },
+        {
+          "texte": "pommier",
+          "bac": "-ier"
+        }
+      ],
+      "indice": "Regarde la fin de chaque mot.",
+      "explication": "Chanteur, danseur, coureur finissent par « -eur ». Jardinier, laitier, pommier finissent par « -ier ».",
+      "verification": "Suffixes : -eur (chanteur, danseur, coureur) ; -ier (jardinier, laitier, pommier).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-F-018",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? « Jardinier » est un mot de la famille de « jardin ».",
+      "enonce": "« Jardinier » est un mot de la famille de « jardin ».",
+      "reponse": true,
+      "indice": "Regarde le début de chaque mot.",
+      "explication": "« Jardinier » vient de « jardin » : ils sont de la même famille.",
+      "verification": "Famille de jardin : jardinier.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-F-019",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? « Danseur » est un mot de la famille de « dent ».",
+      "enonce": "« Danseur » est un mot de la famille de « dent ».",
+      "reponse": false,
+      "indice": "Regarde bien les lettres du début de « danseur ».",
+      "explication": "« Danseur » est de la famille de « danser », pas de « dent ».",
+      "verification": "Danseur : famille de danser ; dent : famille de dentiste.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P10-F-020",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-FR-20",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Vocabulaire »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Le mot « fruit » est plus général que le mot « pomme ».",
+      "enonce": "Le mot « fruit » est plus général que le mot « pomme ».",
+      "reponse": true,
+      "indice": "Une pomme est une sorte de fruit.",
+      "explication": "Une pomme est un fruit : « fruit » contient « pomme ».",
+      "verification": "Générique : fruit ; spécifique : pomme.",
+      "statut": "relu"
+    }
+  ]
+}

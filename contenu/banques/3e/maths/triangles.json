@@ -1,0 +1,1302 @@
+{
+  "plateau": {
+    "id": "3e-maths-triangles",
+    "titre": "Triangles : Pythagore, Thalès, trigonométrie, triangles semblables",
+    "niveau": "3e",
+    "matiere": "maths",
+    "attendus": [
+      "3E-MA-31",
+      "3E-MA-32",
+      "3E-MA-33",
+      "3E-MA-38",
+      "3E-MA-39",
+      "3E-MA-34"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-MA-P08-N-001",
+      "intensite": "normal",
+      "type": "geometrie",
+      "attendu": "3E-MA-38",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Touche le bon côté.",
+      "enonce": "Le triangle ABC est rectangle en B. Touche son hypoténuse.",
+      "figure": {
+        "largeur": 10,
+        "hauteur": 7,
+        "quadrillage": false,
+        "points": [
+          {
+            "nom": "A",
+            "x": 1,
+            "y": 1
+          },
+          {
+            "nom": "B",
+            "x": 8,
+            "y": 1
+          },
+          {
+            "nom": "C",
+            "x": 8,
+            "y": 5
+          }
+        ],
+        "segments": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "A",
+            "C"
+          ]
+        ],
+        "anglesDroits": [
+          [
+            "A",
+            "B",
+            "C"
+          ]
+        ]
+      },
+      "tache": {
+        "sorte": "selectionner",
+        "bonne": {
+          "segment": [
+            "A",
+            "C"
+          ]
+        }
+      },
+      "indice": "L’hypoténuse est en face de l’angle droit.",
+      "explication": "L’angle droit est en B. Le côté qui lui fait face est [AC] : c’est l’hypoténuse, le plus long côté.",
+      "verification": "Hypoténuse = côté opposé à l’angle droit ; angle droit en B → [AC].",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-N-002",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-38",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Calcule la longueur.",
+      "enonce": "ABC est rectangle en A, avec AB = 6 cm et AC = 8 cm. Calcule BC en cm.",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "indice": "BC est l’hypoténuse : additionne les carrés des deux autres côtés.",
+      "explication": "BC² = AB² + AC² = 36 + 64 = 100, donc BC = 10 cm.",
+      "verification": "6² = 36 ; 8² = 64 ; 36 + 64 = 100 ; √100 = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-N-003",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-38",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Calcule la longueur.",
+      "enonce": "ABC est rectangle en B, avec AC = 13 cm et AB = 5 cm. Calcule BC en cm.",
+      "reponse": "12",
+      "reponsesAcceptees": [
+        "12"
+      ],
+      "clavier": "chiffres",
+      "indice": "Ici l’hypoténuse est connue : il faut soustraire.",
+      "explication": "AC² = AB² + BC², donc BC² = 169 − 25 = 144 et BC = 12 cm.",
+      "verification": "13² = 169 ; 5² = 25 ; 169 − 25 = 144 ; √144 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-38",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Choisis l’égalité juste.",
+      "enonce": "Le triangle ABC est rectangle en A. Quelle égalité donne le théorème de Pythagore ?",
+      "choix": [
+        "BC² = AB² + AC²",
+        "AB² = BC² + AC²",
+        "BC = AB + AC",
+        "AC² = AB² − BC²"
+      ],
+      "reponse": "BC² = AB² + AC²",
+      "indice": "Le carré de l’hypoténuse est seul d’un côté de l’égalité. Où est l’angle droit ?",
+      "explication": "L’angle droit est en A : l’hypoténuse est [BC]. Donc BC² = AB² + AC².",
+      "verification": "Angle droit en A → hypoténuse BC → BC² = AB² + AC².",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-N-005",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-38",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un triangle dont les côtés mesurent 7 cm, 24 cm et 25 cm est rectangle.",
+      "reponse": true,
+      "indice": "Compare le carré du plus grand côté à la somme des carrés des deux autres.",
+      "explication": "7² + 24² = 49 + 576 = 625 = 25². D’après la réciproque du théorème de Pythagore, le triangle est rectangle.",
+      "verification": "49 + 576 = 625 ; 25² = 625.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-38",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un triangle dont les côtés mesurent 5 cm, 6 cm et 8 cm est rectangle.",
+      "reponse": false,
+      "indice": "Calcule 5² + 6², puis compare à 8².",
+      "explication": "5² + 6² = 25 + 36 = 61 alors que 8² = 64. Les deux sont différents : le triangle n’est pas rectangle.",
+      "verification": "25 + 36 = 61 ≠ 64.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-N-007",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-32",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la longueur.",
+      "enonce": "Le triangle ABC a pour côtés 3 cm, 4 cm et 5 cm. Le triangle DEF lui est semblable ; son plus petit côté mesure 6 cm. Quelle est la longueur de son plus grand côté, en cm ?",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche par combien on multiplie le plus petit côté pour passer de ABC à DEF.",
+      "explication": "On passe de 3 à 6 en multipliant par 2 : tous les côtés sont multipliés par 2. Le plus grand côté mesure 5 × 2 = 10 cm.",
+      "verification": "6 ÷ 3 = 2 ; 5 × 2 = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-38",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Choisis la valeur exacte.",
+      "enonce": "Dans un triangle rectangle, les côtés de l’angle droit mesurent 3 cm et 5 cm. Quelle est la valeur exacte de l’hypoténuse ?",
+      "choix": [
+        "√34 cm",
+        "8 cm",
+        "34 cm",
+        "4 cm"
+      ],
+      "reponse": "√34 cm",
+      "indice": "Calcule la somme des carrés, puis prends la racine carrée.",
+      "explication": "Hypoténuse² = 3² + 5² = 9 + 25 = 34. L’hypoténuse vaut √34 cm (environ 5,83 cm).",
+      "verification": "9 + 25 = 34 ; √34 n’est pas un entier (5² = 25 < 34 < 36 = 6²).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-39",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Calcule la longueur.",
+      "enonce": "Dans le triangle ABC, M est sur [AB] et N sur [AC], avec (MN) parallèle à (BC). AM = 3 cm, AB = 9 cm et BC = 12 cm. Calcule MN en cm.",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Écris AM/AB = MN/BC.",
+      "explication": "D’après le théorème de Thalès, AM/AB = MN/BC, donc 3/9 = MN/12. MN = 12 × 3 ÷ 9 = 4 cm.",
+      "verification": "3/9 = 1/3 ; 12 ÷ 3 = 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-N-010",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-39",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Calcule la longueur.",
+      "enonce": "Dans le triangle ABC, M est sur [AB] et N sur [AC], avec (MN) parallèle à (BC). AM = 4 cm, AB = 10 cm et AN = 6 cm. Calcule AC en cm.",
+      "reponse": "15",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres",
+      "indice": "Écris AM/AB = AN/AC.",
+      "explication": "D’après le théorème de Thalès, AM/AB = AN/AC, donc 4/10 = 6/AC. AC = 6 × 10 ÷ 4 = 15 cm.",
+      "verification": "4/10 = 6/15 car 4 × 15 = 60 = 6 × 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-39",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Choisis les bons rapports.",
+      "enonce": "Dans le triangle ABC, M est sur [AB], N sur [AC] et (MN) est parallèle à (BC). Quelle égalité est vraie ?",
+      "choix": [
+        "AM/AB = AN/AC = MN/BC",
+        "AM/MB = AN/NC = MN/BC",
+        "AM/AB = AN/NC = BC/MN",
+        "AM/BC = AN/AC = MN/AB"
+      ],
+      "reponse": "AM/AB = AN/AC = MN/BC",
+      "indice": "Les rapports comparent chaque petit côté au côté correspondant du grand triangle.",
+      "explication": "Les triangles AMN et ABC ont leurs côtés proportionnels : AM/AB = AN/AC = MN/BC (petit côté sur grand côté, dans le même ordre).",
+      "verification": "Exemple AM = 3, AB = 9, MN = 4, BC = 12 : 3/9 = 4/12 = 1/3.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-N-012",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-39",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans le triangle ABC, M est sur [AB], N sur [AC] et (MN) est parallèle à (BC). On a toujours AM/MB = MN/BC.",
+      "reponse": false,
+      "indice": "Au dénominateur, il faut la longueur du côté entier AB, pas celle d’un morceau.",
+      "explication": "Le bon rapport est AM/AB = MN/BC. Avec AM = 3, MB = 6 et BC = 12, on a MN = 4 : AM/MB = 1/2 mais MN/BC = 1/3.",
+      "verification": "3/9 = 4/12 = 1/3 (Thalès) ; 3/6 = 1/2 ≠ 1/3.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-N-013",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-31",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la longueur.",
+      "enonce": "Les droites (AB) et (CD) se coupent en O ; (AC) est parallèle à (BD). A, O, B sont alignés, C, O, D aussi. OA = 4 cm, OB = 6 cm et AC = 10 cm. Calcule BD en cm.",
+      "reponse": "15",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres",
+      "indice": "Configuration « papillon » : OA/OB = AC/BD.",
+      "explication": "D’après le théorème de Thalès, OA/OB = AC/BD, donc 4/6 = 10/BD. BD = 10 × 6 ÷ 4 = 15 cm.",
+      "verification": "4/6 = 10/15 car 4 × 15 = 60 = 6 × 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-N-014",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-MA-38",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Pour chaque situation, choisis l’outil qui convient.",
+      "bacs": [
+        "Pythagore",
+        "Thalès",
+        "Trigonométrie"
+      ],
+      "cartes": [
+        {
+          "texte": "Triangle rectangle, deux côtés connus, troisième côté cherché",
+          "bac": "Pythagore"
+        },
+        {
+          "texte": "Montrer qu’un triangle de côtés 6, 8 et 10 est rectangle",
+          "bac": "Pythagore"
+        },
+        {
+          "texte": "Deux droites parallèles coupent deux côtés d’un triangle, calculer MN",
+          "bac": "Thalès"
+        },
+        {
+          "texte": "Triangle rectangle, un angle de 40° et un côté connus, autre côté cherché",
+          "bac": "Trigonométrie"
+        },
+        {
+          "texte": "Triangle rectangle, deux côtés connus, angle cherché",
+          "bac": "Trigonométrie"
+        }
+      ],
+      "indice": "Cherche d’abord s’il y a des droites parallèles, un angle donné ou seulement des longueurs.",
+      "explication": "Longueurs seules dans un triangle rectangle : Pythagore. Parallèles : Thalès. Angle aigu donné ou cherché : trigonométrie.",
+      "verification": "Pythagore : relation entre les trois côtés (et sa réciproque) ; Thalès : droites parallèles ; cosinus, sinus, tangente : un angle aigu et deux côtés.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-33",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis le bon rapport.",
+      "enonce": "ABC est rectangle en B. Quel rapport est égal au cosinus de l’angle en A ?",
+      "choix": [
+        "AB/AC",
+        "BC/AC",
+        "BC/AB",
+        "AC/AB"
+      ],
+      "reponse": "AB/AC",
+      "indice": "Cosinus = côté adjacent ÷ hypoténuse. L’hypoténuse est en face de l’angle droit.",
+      "explication": "L’hypoténuse est [AC]. Le côté adjacent à l’angle en A est [AB]. Donc cos A = AB/AC.",
+      "verification": "cos = adjacent / hypoténuse ; adjacent = AB ; hypoténuse = AC.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-N-016",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-MA-33",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Relie chaque ligne trigonométrique à son rapport.",
+      "paires": [
+        [
+          "cosinus",
+          "côté adjacent ÷ hypoténuse"
+        ],
+        [
+          "sinus",
+          "côté opposé ÷ hypoténuse"
+        ],
+        [
+          "tangente",
+          "côté opposé ÷ côté adjacent"
+        ]
+      ],
+      "indice": "Moyen pour retenir : CAH SOH TOA.",
+      "explication": "Dans un triangle rectangle : cosinus = adjacent/hypoténuse, sinus = opposé/hypoténuse, tangente = opposé/adjacent.",
+      "verification": "Définitions du cosinus, du sinus et de la tangente d’un angle aigu d’un triangle rectangle (programme du cycle 4).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-N-017",
+      "intensite": "normal",
+      "type": "geometrie",
+      "attendu": "3E-MA-33",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Touche le bon côté.",
+      "enonce": "Le triangle ABC est rectangle en B. Touche le côté opposé à l’angle en A.",
+      "figure": {
+        "largeur": 10,
+        "hauteur": 7,
+        "quadrillage": false,
+        "points": [
+          {
+            "nom": "A",
+            "x": 1,
+            "y": 1
+          },
+          {
+            "nom": "B",
+            "x": 8,
+            "y": 1
+          },
+          {
+            "nom": "C",
+            "x": 8,
+            "y": 5
+          }
+        ],
+        "segments": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "A",
+            "C"
+          ]
+        ],
+        "anglesDroits": [
+          [
+            "A",
+            "B",
+            "C"
+          ]
+        ]
+      },
+      "tache": {
+        "sorte": "selectionner",
+        "bonne": {
+          "segment": [
+            "B",
+            "C"
+          ]
+        }
+      },
+      "indice": "Le côté opposé à un angle est celui qui ne touche pas son sommet.",
+      "explication": "Le sommet de l’angle est A. Les côtés [AB] et [AC] touchent A. Le côté opposé est donc [BC].",
+      "verification": "Côtés du triangle : AB, BC, AC ; ceux qui contiennent A : AB et AC ; reste BC.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-N-018",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-33",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la longueur.",
+      "enonce": "ABC est rectangle en B, avec AC = 10 cm et l’angle en A de 30°. Sachant que sin 30° = 0,5, calcule BC en cm.",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "BC est le côté opposé à l’angle en A, AC est l’hypoténuse : quel rapport relie les deux ?",
+      "explication": "sin A = BC/AC, donc BC = AC × sin 30° = 10 × 0,5 = 5 cm.",
+      "verification": "10 × 0,5 = 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-N-019",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-33",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule le cosinus.",
+      "enonce": "ABC est rectangle en B, avec AB = 3 cm, BC = 4 cm et AC = 5 cm. Donne cos A, sous forme de fraction ou de nombre décimal.",
+      "reponse": "3/5",
+      "reponsesAcceptees": [
+        "3/5",
+        "0,6"
+      ],
+      "clavier": "calcul",
+      "indice": "Cosinus = côté adjacent ÷ hypoténuse.",
+      "explication": "Pour l’angle en A, le côté adjacent est [AB] et l’hypoténuse [AC] : cos A = 3/5 = 0,6.",
+      "verification": "3 ÷ 5 = 0,6.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-N-020",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-32",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Deux triangles qui ont deux angles égaux deux à deux sont semblables.",
+      "reponse": true,
+      "indice": "Le troisième angle se déduit des deux premiers.",
+      "explication": "Les deux triangles ont alors aussi leur troisième angle égal (la somme des angles vaut 180°). Ils ont les mêmes angles : ils sont semblables.",
+      "verification": "Propriété caractéristique : deux triangles sont semblables s’ils ont leurs angles égaux deux à deux ; 180° − (a + b) est le même pour les deux.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-38",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Calcule et arrondis au dixième.",
+      "enonce": "ABC est rectangle en A, avec AB = 5 cm et AC = 7 cm. Calcule BC, arrondi au dixième de cm.",
+      "reponse": "8,6",
+      "reponsesAcceptees": [
+        "8,6"
+      ],
+      "clavier": "chiffres",
+      "indice": "BC² = AB² + AC². Utilise la touche racine carrée.",
+      "explication": "BC² = 25 + 49 = 74, donc BC = √74 ≈ 8,602. Arrondi au dixième : 8,6 cm.",
+      "verification": "25 + 49 = 74 ; 8,6² = 73,96 et 8,7² = 75,69, donc 8,6 est le dixième le plus proche (√74 ≈ 8,602).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-38",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Calcule et arrondis au dixième.",
+      "enonce": "ABC est rectangle en B, avec AC = 9 cm et AB = 6 cm. Calcule BC, arrondi au dixième de cm.",
+      "reponse": "6,7",
+      "reponsesAcceptees": [
+        "6,7"
+      ],
+      "clavier": "chiffres",
+      "indice": "AC est l’hypoténuse : soustrais les carrés.",
+      "explication": "BC² = AC² − AB² = 81 − 36 = 45, donc BC = √45 ≈ 6,708. Arrondi au dixième : 6,7 cm.",
+      "verification": "81 − 36 = 45 ; 6,7² = 44,89 ; 6,8² = 46,24 ; √45 ≈ 6,708.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-B-003",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-38",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un triangle dont les côtés mesurent 1,5 cm, 2 cm et 2,5 cm est rectangle.",
+      "reponse": true,
+      "indice": "Compare 2,5² à 1,5² + 2².",
+      "explication": "1,5² + 2² = 2,25 + 4 = 6,25 = 2,5². D’après la réciproque du théorème de Pythagore, le triangle est rectangle.",
+      "verification": "1,5 × 1,5 = 2,25 ; 2 × 2 = 4 ; 2,25 + 4 = 6,25 ; 2,5 × 2,5 = 6,25.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-B-004",
+      "intensite": "bouillant",
+      "type": "geometrie",
+      "attendu": "3E-MA-33",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Touche l’angle qui convient.",
+      "enonce": "Le triangle ABC est rectangle en B. Touche l’angle dont le sinus est égal à BC/AC.",
+      "figure": {
+        "largeur": 10,
+        "hauteur": 7,
+        "quadrillage": false,
+        "points": [
+          {
+            "nom": "A",
+            "x": 1,
+            "y": 1
+          },
+          {
+            "nom": "B",
+            "x": 8,
+            "y": 1
+          },
+          {
+            "nom": "C",
+            "x": 8,
+            "y": 5
+          }
+        ],
+        "segments": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "A",
+            "C"
+          ]
+        ],
+        "anglesDroits": [
+          [
+            "A",
+            "B",
+            "C"
+          ]
+        ]
+      },
+      "tache": {
+        "sorte": "selectionner",
+        "bonne": {
+          "angle": [
+            "B",
+            "A",
+            "C"
+          ]
+        }
+      },
+      "indice": "Sinus = côté opposé ÷ hypoténuse. Quel angle a [BC] pour côté opposé ?",
+      "explication": "L’hypoténuse est [AC]. Le côté [BC] est opposé à l’angle en A. Donc sin A = BC/AC.",
+      "verification": "Pour l’angle en C, le côté opposé est [AB] : sin C = AB/AC. Seul l’angle en A convient.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-39",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Calcule la longueur.",
+      "enonce": "Dans le triangle ABC, M est sur [AB], N sur [AC], (MN) est parallèle à (BC). AM = 3 cm, AB = 8 cm et BC = 12 cm. Calcule MN en cm.",
+      "reponse": "4,5",
+      "reponsesAcceptees": [
+        "4,5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Écris AM/AB = MN/BC.",
+      "explication": "D’après le théorème de Thalès, 3/8 = MN/12. MN = 3 × 12 ÷ 8 = 4,5 cm.",
+      "verification": "3 × 12 = 36 ; 36 ÷ 8 = 4,5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-39",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Calcule la longueur.",
+      "enonce": "Dans le triangle ABC, M est sur [AB], N sur [AC], (MN) est parallèle à (BC). AM = 3 cm, MB = 2 cm et MN = 6 cm. Calcule BC en cm.",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "indice": "Attention : AB = AM + MB, ce n’est pas MB.",
+      "explication": "AB = 3 + 2 = 5 cm. Thalès : AM/AB = MN/BC, donc 3/5 = 6/BC. BC = 6 × 5 ÷ 3 = 10 cm.",
+      "verification": "3/5 = 6/10 car 3 × 10 = 30 = 5 × 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-B-007",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-39",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "M est sur [AB] et N sur [AC] avec AM = 2 cm, AB = 6 cm, AN = 3 cm et AC = 10 cm. Les droites (MN) et (BC) sont parallèles.",
+      "reponse": false,
+      "indice": "Compare AM/AB et AN/AC : sont-ils égaux ?",
+      "explication": "AM/AB = 2/6 = 1/3 et AN/AC = 3/10. Comme 1/3 ≠ 3/10 (10 ≠ 9), les droites ne sont pas parallèles (contraposée de Thalès).",
+      "verification": "2 × 10 = 20 ; 6 × 3 = 18 ; 20 ≠ 18 donc les rapports sont différents.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-33",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule et arrondis au dixième.",
+      "enonce": "ABC est rectangle en B, avec AC = 12 cm et l’angle en A de 40°. Calcule BC, arrondi au dixième de cm (calculatrice en degrés ; sin 40° ≈ 0,6428).",
+      "reponse": "7,7",
+      "reponsesAcceptees": [
+        "7,7"
+      ],
+      "clavier": "chiffres",
+      "indice": "BC est opposé à l’angle en A et AC est l’hypoténuse : quel rapport utiliser ?",
+      "explication": "sin A = BC/AC, donc BC = 12 × sin 40° ≈ 12 × 0,6428 ≈ 7,71. Arrondi au dixième : 7,7 cm.",
+      "verification": "12 × 0,6428 = 7,7136.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-33",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule et arrondis au degré.",
+      "enonce": "ABC est rectangle en B, avec AB = 6 cm et AC = 10 cm. Calcule la mesure de l’angle en A, arrondie au degré (en degrés, sans le symbole).",
+      "reponse": "53",
+      "reponsesAcceptees": [
+        "53"
+      ],
+      "clavier": "chiffres",
+      "indice": "AB est adjacent à l’angle en A, AC est l’hypoténuse : utilise le cosinus, puis sa fonction réciproque.",
+      "explication": "cos A = 6/10 = 0,6, donc A = arccos(0,6) ≈ 53,13°. Arrondi au degré : 53°.",
+      "verification": "cos 53° ≈ 0,6018 ; cos 54° ≈ 0,5878 ; 0,6 est plus proche de cos 53°. arccos 0,6 ≈ 53,13°.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-B-010",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-33",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule et arrondis au degré.",
+      "enonce": "ABC est rectangle en B, avec AB = 12 cm et BC = 5 cm. Calcule la mesure de l’angle en A, arrondie au degré (en degrés, sans le symbole).",
+      "reponse": "23",
+      "reponsesAcceptees": [
+        "23"
+      ],
+      "clavier": "chiffres",
+      "indice": "BC est opposé et AB adjacent à l’angle en A : utilise la tangente.",
+      "explication": "tan A = 5/12 ≈ 0,4167, donc A = arctan(5/12) ≈ 22,6°. Arrondi au degré : 23°.",
+      "verification": "tan 22° ≈ 0,4040 ; tan 23° ≈ 0,4245 ; 0,4167 est plus proche de 0,4245. arctan(5/12) ≈ 22,62°.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-B-011",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-33",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule et arrondis au dixième.",
+      "enonce": "ABC est rectangle en B, avec AB = 8 cm et l’angle en A de 35°. Calcule BC, arrondi au dixième de cm (tan 35° ≈ 0,7002).",
+      "reponse": "5,6",
+      "reponsesAcceptees": [
+        "5,6"
+      ],
+      "clavier": "chiffres",
+      "indice": "BC est opposé et AB adjacent à l’angle en A : utilise la tangente.",
+      "explication": "tan A = BC/AB, donc BC = 8 × tan 35° ≈ 8 × 0,7002 ≈ 5,60. Arrondi au dixième : 5,6 cm.",
+      "verification": "8 × 0,7002 = 5,6016.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-B-012",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-33",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule et arrondis au dixième.",
+      "enonce": "ABC est rectangle en B, avec AB = 7 cm et l’angle en A de 50°. Calcule l’hypoténuse AC, arrondie au dixième de cm (cos 50° ≈ 0,6428).",
+      "reponse": "10,9",
+      "reponsesAcceptees": [
+        "10,9"
+      ],
+      "clavier": "chiffres",
+      "indice": "AB est adjacent à l’angle en A ; l’inconnue est au dénominateur.",
+      "explication": "cos A = AB/AC, donc AC = AB ÷ cos 50° ≈ 7 ÷ 0,6428 ≈ 10,89. Arrondi au dixième : 10,9 cm.",
+      "verification": "0,6428 × 10,9 = 7,006 ; 0,6428 × 10,8 = 6,942 ; 7 est plus proche de 7,006. 7 ÷ 0,6428 ≈ 10,89.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-33",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Trouve l’explication.",
+      "enonce": "Ta calculatrice affiche sin(30) ≈ −0,988 alors que tu attends 0,5 pour sin 30°. Quelle est la cause la plus probable ?",
+      "choix": [
+        "Elle est en mode radian au lieu du mode degré",
+        "Elle est déjà en mode degré",
+        "Le sinus de 30° vaut vraiment −0,988",
+        "Un sinus ne se calcule pas à la calculatrice"
+      ],
+      "reponse": "Elle est en mode radian au lieu du mode degré",
+      "indice": "Un sinus d’angle aigu est toujours positif. Regarde le mode d’angle de la calculatrice.",
+      "explication": "sin 30° = 0,5 en mode degré. En mode radian, la calculatrice calcule le sinus de 30 radians, qui vaut environ −0,988.",
+      "verification": "sin(30 rad) ≈ −0,98803 ; sin(30°) = 0,5 ; un angle aigu a un sinus positif.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-32",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la justification.",
+      "enonce": "Dans les triangles ABC et DEF, l’angle en A et l’angle en D mesurent 50°, l’angle en B et l’angle en E mesurent 60°. Pourquoi les triangles sont-ils semblables ?",
+      "choix": [
+        "Ils ont deux angles égaux deux à deux",
+        "Ils ont un seul angle égal",
+        "Ils ont le même périmètre",
+        "Ils ont un côté en commun"
+      ],
+      "reponse": "Ils ont deux angles égaux deux à deux",
+      "indice": "Pense à la propriété caractéristique sur les angles.",
+      "explication": "Deux angles égaux deux à deux entraînent l’égalité du troisième (180° − 110° = 70°) : les triangles ont les mêmes angles, donc ils sont semblables.",
+      "verification": "180 − (50 + 60) = 70 pour les deux triangles.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-B-015",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-32",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le triangle ABC a pour côtés 4 cm, 6 cm et 8 cm ; le triangle DEF a pour côtés 6 cm, 9 cm et 12 cm. Ces deux triangles sont semblables.",
+      "reponse": true,
+      "indice": "Divise chaque côté de DEF par le côté correspondant de ABC, du plus petit au plus grand.",
+      "explication": "6/4 = 1,5 ; 9/6 = 1,5 ; 12/8 = 1,5. Les côtés sont proportionnels : les triangles sont semblables.",
+      "verification": "4 × 1,5 = 6 ; 6 × 1,5 = 9 ; 8 × 1,5 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-B-016",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-MA-38",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Remets les étapes dans l’ordre pour savoir si un triangle est rectangle.",
+      "ordre": [
+        "Je repère le plus grand côté",
+        "Je calcule son carré, puis la somme des carrés des deux autres côtés",
+        "Je compare les deux résultats",
+        "Je conclus avec la réciproque ou la contraposée du théorème de Pythagore"
+      ],
+      "indice": "Commence par le plus grand côté, qui serait l’hypoténuse.",
+      "explication": "On repère le plus grand côté (l’hypoténuse possible), on calcule les deux quantités, on les compare, puis on conclut : égales, le triangle est rectangle (réciproque) ; différentes, il ne l’est pas (contraposée).",
+      "verification": "Démarche de la réciproque du théorème de Pythagore.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-B-017",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-MA-38",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Complète la rédaction.",
+      "texte": "Dans le triangle ABC rectangle en A, l’hypoténuse est le côté [___]. D’après le théorème de ___, BC² = AB² + ___².",
+      "etiquettes": [
+        "BC",
+        "AB",
+        "Pythagore",
+        "Thalès",
+        "AC"
+      ],
+      "reponses": [
+        "BC",
+        "Pythagore",
+        "AC"
+      ],
+      "indice": "L’hypoténuse est en face de l’angle droit.",
+      "explication": "L’angle droit est en A, l’hypoténuse est [BC]. Le théorème de Pythagore donne BC² = AB² + AC².",
+      "verification": "Angle droit en A → hypoténuse BC ; AB² est déjà dans la somme, il reste AC².",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-B-018",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-MA-33",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Relie chaque situation à l’outil le plus direct.",
+      "paires": [
+        [
+          "Hypoténuse et angle connus, côté opposé cherché",
+          "sinus"
+        ],
+        [
+          "Hypoténuse et angle connus, côté adjacent cherché",
+          "cosinus"
+        ],
+        [
+          "Côté adjacent et angle connus, côté opposé cherché",
+          "tangente"
+        ],
+        [
+          "Deux côtés de l’angle droit connus, hypoténuse cherchée",
+          "Pythagore"
+        ]
+      ],
+      "indice": "Nomme les côtés (opposé, adjacent, hypoténuse) qui interviennent.",
+      "explication": "Opposé et hypoténuse : sinus. Adjacent et hypoténuse : cosinus. Opposé et adjacent : tangente. Trois longueurs sans angle : Pythagore.",
+      "verification": "sin = opp/hyp ; cos = adj/hyp ; tan = opp/adj ; Pythagore relie les trois côtés.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-39",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Calcule la longueur.",
+      "enonce": "ABC est rectangle en A, avec AB = 9 cm et AC = 12 cm. M est sur [AB] avec AM = 3 cm, N est sur [AC] et (MN) est parallèle à (BC). Calcule MN en cm.",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule d’abord BC avec Pythagore, puis applique Thalès.",
+      "explication": "BC² = 81 + 144 = 225, donc BC = 15 cm. Thalès : AM/AB = MN/BC, donc 3/9 = MN/15 et MN = 15 ÷ 3 = 5 cm.",
+      "verification": "9² + 12² = 225 = 15² ; 3/9 = 1/3 ; 15 ÷ 3 = 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-B-020",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-39",
+      "source": "Repères annuels de progression cycle 4, mathématiques (eduscol, BO n° 22 du 29 mai 2019), colonne 4e ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019)",
+      "consigne": "Calcule le périmètre.",
+      "enonce": "ABC est rectangle en A, avec AB = 15 cm et AC = 20 cm. M est sur [AB] avec AM = 6 cm, N est sur [AC] et (MN) est parallèle à (BC). Calcule le périmètre du triangle AMN, en cm.",
+      "reponse": "24",
+      "reponsesAcceptees": [
+        "24"
+      ],
+      "clavier": "chiffres",
+      "indice": "Il faut AN et MN : Pythagore donne BC, Thalès donne le reste.",
+      "explication": "BC² = 225 + 400 = 625, BC = 25. Rapport AM/AB = 6/15 = 2/5, donc AN = 20 × 2/5 = 8 et MN = 25 × 2/5 = 10. Périmètre : 6 + 8 + 10 = 24 cm.",
+      "verification": "15² + 20² = 625 = 25² ; 20 × 2 ÷ 5 = 8 ; 25 × 2 ÷ 5 = 10 ; 6 + 8 + 10 = 24.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-F-001",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-38",
+      "source": "Programme de mathématiques de seconde générale et technologique, § « Vecteurs et problèmes de géométrie » (arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la distance.",
+      "enonce": "Dans un repère orthonormé, A(1 ; 2) et B(4 ; 6). Calcule la distance AB.",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Fais un triangle rectangle avec les écarts des abscisses et des ordonnées.",
+      "explication": "AB² = (4 − 1)² + (6 − 2)² = 9 + 16 = 25, donc AB = 5.",
+      "verification": "4 − 1 = 3 ; 6 − 2 = 4 ; 9 + 16 = 25 ; √25 = 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-38",
+      "source": "Programme de mathématiques de seconde générale et technologique, § « Vecteurs et problèmes de géométrie » (arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la distance.",
+      "enonce": "Dans un repère orthonormé, A(−2 ; 1) et B(4 ; 9). Calcule la distance AB.",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "indice": "Attention au signe : 4 − (−2).",
+      "explication": "AB² = (4 − (−2))² + (9 − 1)² = 36 + 64 = 100, donc AB = 10.",
+      "verification": "4 + 2 = 6 ; 9 − 1 = 8 ; 36 + 64 = 100 ; √100 = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-38",
+      "source": "Programme de mathématiques de seconde générale et technologique, § « Vecteurs et problèmes de géométrie » (arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la distance.",
+      "enonce": "Dans un repère orthonormé, A(3 ; −1) et B(8 ; 11). Calcule la distance AB.",
+      "reponse": "13",
+      "reponsesAcceptees": [
+        "13"
+      ],
+      "clavier": "chiffres",
+      "indice": "Écarts : 8 − 3 pour les abscisses, 11 − (−1) pour les ordonnées.",
+      "explication": "AB² = 5² + 12² = 25 + 144 = 169, donc AB = 13.",
+      "verification": "8 − 3 = 5 ; 11 + 1 = 12 ; 25 + 144 = 169 ; 13² = 169.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-34",
+      "source": "Programme de mathématiques de seconde générale et technologique, § « Vecteurs et problèmes de géométrie » (arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule.",
+      "enonce": "Dans un repère orthonormé, A(2 ; 3) et B(8 ; 7). Quelle est l’abscisse du milieu de [AB] ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "C’est la moyenne des deux abscisses.",
+      "explication": "L’abscisse du milieu est (2 + 8) ÷ 2 = 5.",
+      "verification": "2 + 8 = 10 ; 10 ÷ 2 = 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-34",
+      "source": "Programme de mathématiques de seconde générale et technologique, § « Vecteurs et problèmes de géométrie » (arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule.",
+      "enonce": "Dans un repère orthonormé, A(−4 ; 2) et B(6 ; −8). Quelle est l’ordonnée du milieu de [AB] ?",
+      "reponse": "−3",
+      "reponsesAcceptees": [
+        "−3",
+        "-3"
+      ],
+      "clavier": "calcul",
+      "indice": "C’est la moyenne des deux ordonnées.",
+      "explication": "L’ordonnée du milieu est (2 + (−8)) ÷ 2 = −6 ÷ 2 = −3.",
+      "verification": "2 − 8 = −6 ; −6 ÷ 2 = −3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-F-006",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-34",
+      "source": "Programme de mathématiques de seconde générale et technologique, § « Vecteurs et problèmes de géométrie » (arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule.",
+      "enonce": "Dans un repère orthonormé, A(1 ; 5) et B(7 ; 2). Quelle est l’ordonnée du vecteur AB ?",
+      "reponse": "−3",
+      "reponsesAcceptees": [
+        "−3",
+        "-3"
+      ],
+      "clavier": "calcul",
+      "indice": "On soustrait les coordonnées de l’origine A à celles de l’extrémité B.",
+      "explication": "Les coordonnées de AB sont (xB − xA ; yB − yA) = (6 ; −3). L’ordonnée est −3.",
+      "verification": "7 − 1 = 6 ; 2 − 5 = −3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-38",
+      "source": "Programme de mathématiques de seconde générale et technologique, § « Vecteurs et problèmes de géométrie » (arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la norme.",
+      "enonce": "Dans un repère orthonormé, le vecteur u a pour coordonnées (3 ; 4). Quelle est sa norme ?",
+      "choix": [
+        "5",
+        "7",
+        "25",
+        "1"
+      ],
+      "reponse": "5",
+      "indice": "La norme est la longueur du vecteur : pense à Pythagore.",
+      "explication": "La norme de u est √(3² + 4²) = √25 = 5.",
+      "verification": "9 + 16 = 25 ; √25 = 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-38",
+      "source": "Programme de mathématiques de seconde générale et technologique, § « Vecteurs et problèmes de géométrie » (arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la norme.",
+      "enonce": "Dans un repère orthonormé, le vecteur v a pour coordonnées (−5 ; 12). Quelle est sa norme ?",
+      "choix": [
+        "13",
+        "7",
+        "17",
+        "169"
+      ],
+      "reponse": "13",
+      "indice": "Le signe négatif disparaît quand on met au carré.",
+      "explication": "La norme de v est √((−5)² + 12²) = √(25 + 144) = √169 = 13.",
+      "verification": "(−5)² = 25 ; 12² = 144 ; 25 + 144 = 169 ; 13² = 169.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-31",
+      "source": "Programme de mathématiques de seconde générale et technologique, § « Vecteurs et problèmes de géométrie » (arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans un repère orthonormé, A(0 ; 0), B(3 ; 4) et C(6 ; 8) sont alignés.",
+      "reponse": true,
+      "indice": "Compare les vecteurs AB et AC : l’un est-il un multiple de l’autre ?",
+      "explication": "AB a pour coordonnées (3 ; 4) et AC (6 ; 8) : AC = 2 × AB. Les vecteurs sont colinéaires, donc A, B et C sont alignés.",
+      "verification": "Déterminant : 3 × 8 − 4 × 6 = 24 − 24 = 0.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-F-010",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-31",
+      "source": "Programme de mathématiques de seconde générale et technologique, § « Vecteurs et problèmes de géométrie » (arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule le déterminant.",
+      "enonce": "Dans un repère orthonormé, u a pour coordonnées (3 ; 5) et v (2 ; 7). Calcule le déterminant de u et v : 3 × 7 − 5 × 2.",
+      "reponse": "11",
+      "reponsesAcceptees": [
+        "11"
+      ],
+      "clavier": "chiffres",
+      "indice": "Effectue les deux produits, puis soustrais-les.",
+      "explication": "3 × 7 − 5 × 2 = 21 − 10 = 11. Il n’est pas nul : les vecteurs ne sont pas colinéaires.",
+      "verification": "21 − 10 = 11.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-31",
+      "source": "Programme de mathématiques de seconde générale et technologique, § « Vecteurs et problèmes de géométrie » (arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la valeur de k.",
+      "enonce": "Dans un repère orthonormé, u a pour coordonnées (2 ; 3) et v (k ; 6). Pour quelle valeur de k sont-ils colinéaires ?",
+      "choix": [
+        "4",
+        "3",
+        "9",
+        "12"
+      ],
+      "reponse": "4",
+      "indice": "Le déterminant doit être nul : 2 × 6 − 3 × k = 0.",
+      "explication": "On résout 12 − 3k = 0, donc k = 4. Alors v = 2u : (4 ; 6) = 2 × (2 ; 3).",
+      "verification": "12 − 3 × 4 = 0.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-F-012",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-31",
+      "source": "Programme de mathématiques de seconde générale et technologique, § « Vecteurs et problèmes de géométrie » (arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans un repère orthonormé, les vecteurs u (1 ; 2) et v (3 ; 5) sont colinéaires.",
+      "reponse": false,
+      "indice": "Calcule le déterminant 1 × 5 − 2 × 3.",
+      "explication": "Le déterminant vaut 5 − 6 = −1, qui n’est pas nul : les vecteurs ne sont pas colinéaires.",
+      "verification": "1 × 5 = 5 ; 2 × 3 = 6 ; 5 − 6 = −1 ≠ 0. (Si v = k × u, k = 3 pour l’abscisse mais 2,5 pour l’ordonnée.)",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-F-013",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-38",
+      "source": "Programme de mathématiques de seconde générale et technologique, § « Vecteurs et problèmes de géométrie » (arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la distance.",
+      "enonce": "Dans un repère orthonormé, B(9 ; 0) et C(0 ; 12). Calcule la distance BC.",
+      "reponse": "15",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres",
+      "indice": "Écarts : 9 − 0 = 9 pour les abscisses, 0 − 12 pour les ordonnées.",
+      "explication": "BC² = (0 − 9)² + (12 − 0)² = 81 + 144 = 225, donc BC = 15.",
+      "verification": "81 + 144 = 225 ; 15² = 225.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-F-014",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "3E-MA-38",
+      "source": "Programme de mathématiques de seconde générale et technologique, § « Vecteurs et problèmes de géométrie » (arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Remets dans l’ordre le calcul de la distance AB dans un repère orthonormé.",
+      "ordre": [
+        "Je calcule xB − xA et yB − yA",
+        "Je mets chacun de ces écarts au carré",
+        "J’additionne les deux carrés",
+        "Je prends la racine carrée de la somme"
+      ],
+      "indice": "La racine carrée se prend en dernier.",
+      "explication": "AB = √((xB − xA)² + (yB − yA)²) : écarts, carrés, somme, puis racine carrée.",
+      "verification": "Formule de la distance de deux points dans un repère orthonormé ; exemple A(1 ; 2), B(4 ; 6) : 3 ; 4 → 9 ; 16 → 25 → 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-F-015",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-38",
+      "source": "Programme de mathématiques de seconde générale et technologique, § « Vecteurs et problèmes de géométrie » (arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans un repère orthonormé, A(1 ; 1), B(5 ; 1) et C(1 ; 4). Le triangle ABC est rectangle en A.",
+      "reponse": true,
+      "indice": "Calcule les trois longueurs, puis utilise la réciproque de Pythagore.",
+      "explication": "AB = 4, AC = 3 et BC² = 16 + 9 = 25, donc BC = 5. Comme 3² + 4² = 5², le triangle est rectangle en A.",
+      "verification": "AB = 5 − 1 = 4 ; AC = 4 − 1 = 3 ; BC² = 4² + 3² = 25 ; 9 + 16 = 25.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-F-016",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-38",
+      "source": "Programme de mathématiques de seconde générale et technologique, § « Vecteurs et problèmes de géométrie » (arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le projeté orthogonal H d’un point M sur une droite (d) est le point de (d) le plus proche de M.",
+      "reponse": true,
+      "indice": "Dans le triangle MHP, avec P un autre point de (d), compare MH et MP.",
+      "explication": "Pour tout autre point P de (d), le triangle MHP est rectangle en H : MP est l’hypoténuse, donc MP > MH. H est le point le plus proche.",
+      "verification": "MP² = MH² + HP² > MH² si P ≠ H (Pythagore).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-F-017",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-38",
+      "source": "Programme de mathématiques de seconde générale et technologique, § « Vecteurs et problèmes de géométrie » (arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la distance.",
+      "enonce": "Dans un repère orthonormé, M(3 ; 5). Son projeté orthogonal sur l’axe des abscisses est H(3 ; 0). Calcule la distance MH.",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "M et H ont la même abscisse.",
+      "explication": "MH² = (3 − 3)² + (0 − 5)² = 0 + 25 = 25, donc MH = 5.",
+      "verification": "0 + 25 = 25 ; √25 = 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-F-018",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-MA-38",
+      "source": "Programme de mathématiques de seconde générale et technologique, § « Vecteurs et problèmes de géométrie » (arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque notion à sa formule.",
+      "paires": [
+        [
+          "Distance AB",
+          "√((xB − xA)² + (yB − yA)²)"
+        ],
+        [
+          "Abscisse du milieu de [AB]",
+          "(xA + xB) ÷ 2"
+        ],
+        [
+          "Coordonnées du vecteur AB",
+          "(xB − xA ; yB − yA)"
+        ],
+        [
+          "Norme du vecteur de coordonnées (x ; y)",
+          "√(x² + y²)"
+        ]
+      ],
+      "indice": "Une distance et une norme contiennent une racine carrée.",
+      "explication": "Distance AB = norme du vecteur AB ; le milieu est la moyenne des coordonnées ; le vecteur AB s’obtient par soustraction.",
+      "verification": "Exemple A(1 ; 2), B(4 ; 6) : AB(3 ; 4) ; norme 5 ; abscisse du milieu 2,5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-F-019",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-34",
+      "source": "Programme de mathématiques de seconde générale et technologique, § « Vecteurs et problèmes de géométrie » (arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule.",
+      "enonce": "Dans un repère orthonormé, A(1 ; 1), B(5 ; 2) et C(6 ; 5). ABCD est un parallélogramme, donc le vecteur AB est égal au vecteur DC. Quelle est l’abscisse de D ?",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "AB a pour coordonnées (4 ; 1) ; DC a pour coordonnées (6 − xD ; 5 − yD).",
+      "explication": "AB (4 ; 1) = DC (6 − xD ; 5 − yD). Donc 6 − xD = 4, soit xD = 2 (et yD = 4).",
+      "verification": "5 − 1 = 4 ; 2 − 1 = 1 ; 6 − 2 = 4 ; 5 − 4 = 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P08-F-020",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-38",
+      "source": "Programme de mathématiques de seconde générale et technologique, § « Vecteurs et problèmes de géométrie » (arrêté du 26 févr. 2026, BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule et arrondis au dixième.",
+      "enonce": "Dans un repère orthonormé, A(0 ; 0) et B(3 ; 5). Calcule la distance AB, arrondie au dixième.",
+      "reponse": "5,8",
+      "reponsesAcceptees": [
+        "5,8"
+      ],
+      "clavier": "chiffres",
+      "indice": "AB² = 3² + 5².",
+      "explication": "AB² = 9 + 25 = 34, donc AB = √34 ≈ 5,83. Arrondi au dixième : 5,8.",
+      "verification": "5,8² = 33,64 ; 5,9² = 34,81 ; 34 est plus proche de 33,64, √34 ≈ 5,831.",
+      "statut": "relu"
+    }
+  ]
+}
