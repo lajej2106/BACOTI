@@ -1,0 +1,1225 @@
+{
+  "plateau": {
+    "id": "cp-maths-la-monnaie",
+    "titre": "La monnaie",
+    "niveau": "cp",
+    "matiere": "maths",
+    "attendus": [
+      "CP-MA-22"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CP-MA-P08-N-001",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Combien d'euros ?",
+      "consigneOrale": "Dans ma tirelire, il y a deux billets de dix euros et trois pièces d'un euro. Combien d'euros en tout ?",
+      "enonce": "Dans ma tirelire, il y a 2 billets de 10 € et 3 pièces de 1 €. Combien d'euros en tout ?",
+      "reponse": "23",
+      "reponsesAcceptees": [
+        "23"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte d'abord les billets, puis ajoute les pièces.",
+      "explication": "2 billets de 10 € font 20 €, 3 pièces de 1 € font 3 € : 20 + 3 = 23.",
+      "verification": "2 × 10 = 20 ; 3 × 1 = 3 ; 20 + 3 = 23",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-N-002",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Combien d'euros ?",
+      "consigneOrale": "Dans mon porte-monnaie, il y a un billet de vingt euros, un billet de cinq euros et deux pièces de deux euros. Combien d'euros en tout ?",
+      "enonce": "Dans mon porte-monnaie, il y a 1 billet de 20 €, 1 billet de 5 € et 2 pièces de 2 €. Combien d'euros en tout ?",
+      "reponse": "29",
+      "reponsesAcceptees": [
+        "29"
+      ],
+      "clavier": "chiffres",
+      "indice": "Chaque pièce de 2 € vaut deux euros : compte-les deux par deux.",
+      "explication": "1 billet de 20 € fait 20 €, 1 billet de 5 € fait 5 €, 2 pièces de 2 € font 4 € : 20 + 5 + 4 = 29.",
+      "verification": "1 × 20 = 20 ; 1 × 5 = 5 ; 2 × 2 = 4 ; 20 + 5 + 4 = 29",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-N-003",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Combien d'euros ?",
+      "consigneOrale": "Sur la table, il y a trois billets de cinq euros et une pièce de deux euros. Combien d'euros en tout ?",
+      "enonce": "Sur la table, il y a 3 billets de 5 € et 1 pièce de 2 €. Combien d'euros en tout ?",
+      "reponse": "17",
+      "reponsesAcceptees": [
+        "17"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte de 5 en 5 pour les billets, puis ajoute la pièce.",
+      "explication": "3 billets de 5 € font 15 €, 1 pièce de 2 € fait 2 € : 15 + 2 = 17.",
+      "verification": "3 × 5 = 15 ; 1 × 2 = 2 ; 15 + 2 = 17",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-N-004",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Combien d'euros ?",
+      "consigneOrale": "Dans la caisse, il y a un billet de cinquante euros et deux billets de dix euros. Combien d'euros en tout ?",
+      "enonce": "Dans la caisse, il y a 1 billet de 50 € et 2 billets de 10 €. Combien d'euros en tout ?",
+      "reponse": "70",
+      "reponsesAcceptees": [
+        "70"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le billet de 50 € vaut cinquante euros. Ajoute ensuite les billets de 10 €.",
+      "explication": "1 billet de 50 € fait 50 €, 2 billets de 10 € font 20 € : 50 + 20 = 70.",
+      "verification": "1 × 50 = 50 ; 2 × 10 = 20 ; 50 + 20 = 70",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-N-005",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Rends la monnaie.",
+      "consigneOrale": "Je veux acheter un livre à sept euros. Je donne un billet de dix euros. Combien d'euros me rend-on ?",
+      "enonce": "Je veux acheter un livre à 7 €. Je donne un billet de 10 €. Combien d'euros me rend-on ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Combien manque-t-il à 7 pour arriver à 10 ?",
+      "explication": "On rend la monnaie : 10 − 7 = 3, car 7 + 3 = 10.",
+      "verification": "10 − 7 = 3 ; 7 + 3 = 10",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-N-006",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Rends la monnaie.",
+      "consigneOrale": "Un jouet coûte douze euros. Je donne un billet de vingt euros. Combien d'euros me rend-on ?",
+      "enonce": "Un jouet coûte 12 €. Je donne un billet de 20 €. Combien d'euros me rend-on ?",
+      "reponse": "8",
+      "reponsesAcceptees": [
+        "8"
+      ],
+      "clavier": "chiffres",
+      "indice": "Va de 12 jusqu'à 20 : combien d'euros faut-il ajouter ?",
+      "explication": "On rend 20 − 12 = 8, car 12 + 8 = 20.",
+      "verification": "20 − 12 = 8 ; 12 + 8 = 20",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-N-007",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Compte les pièces et les billets.",
+      "consigneOrale": "Je veux payer huit euros avec le moins de pièces et de billets possible. Combien de pièces et de billets faut-il ?",
+      "enonce": "Je veux payer 8 € avec le moins de pièces et de billets possible. Combien de pièces et de billets faut-il ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Prends d'abord le plus gros billet ou la plus grosse pièce possible.",
+      "explication": "8 € = un billet de 5 €, une pièce de 2 € et une pièce de 1 € : 5 + 2 + 1 = 8, soit 3 en tout. Avec moins, on n'y arrive pas.",
+      "verification": "5 + 2 + 1 = 8 (3 en tout) ; avec 2 seulement : 5 + 5 = 10, 5 + 2 = 7, 2 + 2 = 4, 5 + 1 = 6, aucun total ne fait 8",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-N-008",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Compte les pièces et les billets.",
+      "consigneOrale": "Je veux payer quarante-huit euros avec le moins de pièces et de billets possible. Combien de pièces et de billets faut-il ?",
+      "enonce": "Je veux payer 48 € avec le moins de pièces et de billets possible. Combien de pièces et de billets faut-il ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Commence par les gros billets : combien de billets de 20 € peux-tu mettre ?",
+      "explication": "48 € = 20 + 20 + 5 + 2 + 1 : deux billets de 20 €, un billet de 5 €, une pièce de 2 € et une pièce de 1 €, soit 5 en tout.",
+      "verification": "20 + 20 + 5 + 2 + 1 = 48 (5 en tout) ; avec 4 : sans billet de 20 € on fait 40 au plus (4 × 10), avec un billet de 20 € il reste 28 à faire avec 3 (aucune façon), avec deux il reste 8 à faire avec 2 (aucune façon) ; le billet de 50 € dépasse 48",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Choisis la bonne réponse.",
+      "consigneOrale": "Qui vaut le plus d'argent ? Est-ce cinq pièces de un euro, ou trois billets de dix euros ?",
+      "enonce": "Qui vaut le plus d'argent ?",
+      "choix": [
+        "5 pièces de 1 €",
+        "3 billets de 10 €"
+      ],
+      "reponse": "3 billets de 10 €",
+      "indice": "Ne compte pas les pièces : cherche l'argent que chaque groupe vaut.",
+      "explication": "5 pièces de 1 € valent 5 €, et 3 billets de 10 € valent 30 €. On compare la valeur, pas le nombre de pièces ou de billets.",
+      "verification": "5 × 1 = 5 ; 3 × 10 = 30 ; 30 > 5",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Choisis la bonne réponse.",
+      "consigneOrale": "Le cahier coûte quatre euros. Le stylo coûte six euros. Qu'est-ce qui est plus cher ? Est-ce le cahier, ou le stylo ?",
+      "enonce": "Le cahier coûte 4 €. Le stylo coûte 6 €. Qu'est-ce qui est plus cher ?",
+      "choix": [
+        "Le cahier",
+        "Le stylo"
+      ],
+      "reponse": "Le stylo",
+      "indice": "Plus cher veut dire : il faut plus d'euros pour l'acheter.",
+      "explication": "Le stylo coûte 6 €, le cahier 4 €. Comme 6 est plus grand que 4, le stylo est plus cher.",
+      "verification": "6 > 4",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Choisis la bonne réponse.",
+      "consigneOrale": "Quel groupe de pièces et de billets vaut douze euros ? Est-ce un billet de dix euros et une pièce de deux euros ; un billet de cinq euros et une pièce de deux euros ; ou un billet de dix euros et une pièce d'un euro ?",
+      "enonce": "Quel groupe de pièces et de billets vaut 12 € ?",
+      "choix": [
+        "1 billet de 10 € et 1 pièce de 2 €",
+        "1 billet de 5 € et 1 pièce de 2 €",
+        "1 billet de 10 € et 1 pièce de 1 €"
+      ],
+      "reponse": "1 billet de 10 € et 1 pièce de 2 €",
+      "indice": "Additionne la valeur de chaque pièce et de chaque billet, groupe après groupe.",
+      "explication": "10 + 2 = 12. Les autres groupes valent 5 + 2 = 7 et 10 + 1 = 11.",
+      "verification": "10 + 2 = 12 ; 5 + 2 = 7 ; 10 + 1 = 11",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Choisis la bonne réponse.",
+      "consigneOrale": "Pour payer quinze euros, quelle façon utilise le moins de billets et de pièces ? Est-ce un billet de dix euros et un billet de cinq euros ; trois billets de cinq euros ; ou un billet de dix euros et cinq pièces d'un euro ?",
+      "enonce": "Pour payer 15 €, quelle façon utilise le moins de billets et de pièces ?",
+      "choix": [
+        "1 billet de 10 € et 1 billet de 5 €",
+        "3 billets de 5 €",
+        "1 billet de 10 € et 5 pièces de 1 €"
+      ],
+      "reponse": "1 billet de 10 € et 1 billet de 5 €",
+      "indice": "Les trois façons font 15 €. Cherche celle où il y a le moins de choses à compter.",
+      "explication": "Un billet de 10 € et un billet de 5 € : 2 en tout. Trois billets de 5 € : 3 en tout. Un billet de 10 € et 5 pièces de 1 € : 6 en tout.",
+      "verification": "10 + 5 = 15 ; 5 + 5 + 5 = 15 ; 10 + 1 + 1 + 1 + 1 + 1 = 15 ; nombre de pièces et billets : 2, 3, 6",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dix pièces d'un euro valent un billet de dix euros. Vrai ou faux ?",
+      "enonce": "Dix pièces de 1 € valent un billet de 10 €.",
+      "reponse": true,
+      "indice": "Compte de 1 en 1 jusqu'à dix pièces.",
+      "explication": "C'est vrai : 10 pièces de 1 € font 10 €, comme un billet de 10 €.",
+      "verification": "10 × 1 = 10",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-N-014",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Trois pièces de deux euros valent cinq euros. Vrai ou faux ?",
+      "enonce": "Trois pièces de 2 € valent 5 €.",
+      "reponse": false,
+      "indice": "Compte de 2 en 2 : deux, quatre...",
+      "explication": "C'est faux : 2 + 2 + 2 = 6, donc trois pièces de 2 € valent 6 €.",
+      "verification": "3 × 2 = 6 ≠ 5",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-N-015",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Un billet de cinq euros vaut plus que quatre pièces d'un euro. Vrai ou faux ?",
+      "enonce": "Un billet de 5 € vaut plus que 4 pièces de 1 €.",
+      "reponse": true,
+      "indice": "Combien valent 4 pièces de 1 € ?",
+      "explication": "C'est vrai : 4 pièces de 1 € valent 4 €, et 5 est plus grand que 4.",
+      "verification": "4 × 1 = 4 ; 5 > 4",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-N-016",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Pièce ou billet ?",
+      "consigneOrale": "Range chaque carte dans le bon bac : pièce ou billet. Les cartes sont : un euro, deux euros, cinq euros, dix euros et vingt euros.",
+      "enonce": "Range chaque valeur : est-ce une pièce ou un billet ?",
+      "bacs": [
+        "Pièce",
+        "Billet"
+      ],
+      "cartes": [
+        {
+          "texte": "1 €",
+          "bac": "Pièce"
+        },
+        {
+          "texte": "2 €",
+          "bac": "Pièce"
+        },
+        {
+          "texte": "5 €",
+          "bac": "Billet"
+        },
+        {
+          "texte": "10 €",
+          "bac": "Billet"
+        },
+        {
+          "texte": "20 €",
+          "bac": "Billet"
+        }
+      ],
+      "indice": "Les petites sommes sont des pièces, les plus grosses sont des billets.",
+      "explication": "Les valeurs de 1 € et de 2 € sont des pièces. Les valeurs de 5 €, 10 € et 20 € sont des billets.",
+      "verification": "Pièces en euros : 1 € et 2 € ; billets : 5 €, 10 €, 20 €, 50 €, 100 €, 200 €, 500 €",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-N-017",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Range du moins d'argent au plus d'argent.",
+      "consigneOrale": "Range du moins d'argent au plus d'argent : un billet de cinq euros, six pièces d'un euro, un billet de dix euros et deux billets de dix euros.",
+      "enonce": "Range du moins d'argent au plus d'argent.",
+      "ordre": [
+        "1 billet de 5 €",
+        "6 pièces de 1 €",
+        "1 billet de 10 €",
+        "2 billets de 10 €"
+      ],
+      "indice": "Trouve d'abord combien d'euros vaut chaque groupe, puis range les nombres.",
+      "explication": "5 €, puis 6 €, puis 10 €, puis 20 €. Six pièces de 1 € valent plus qu'un billet de 5 €.",
+      "verification": "5 < 6 < 10 < 20",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-N-018",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Relie chaque groupe à sa valeur.",
+      "consigneOrale": "Relie chaque groupe à sa valeur. Les groupes : deux pièces de deux euros ; un billet de cinq euros et une pièce d'un euro ; un billet de dix euros et une pièce de deux euros ; deux billets de cinq euros. Les valeurs : quatre euros, six euros, douze euros et dix euros.",
+      "enonce": "Relie chaque groupe à sa valeur.",
+      "paires": [
+        [
+          "2 pièces de 2 €",
+          "4 €"
+        ],
+        [
+          "1 billet de 5 € et 1 pièce de 1 €",
+          "6 €"
+        ],
+        [
+          "1 billet de 10 € et 1 pièce de 2 €",
+          "12 €"
+        ],
+        [
+          "2 billets de 5 €",
+          "10 €"
+        ]
+      ],
+      "indice": "Calcule la valeur de chaque groupe l'un après l'autre.",
+      "explication": "2 + 2 = 4 ; 5 + 1 = 6 ; 10 + 2 = 12 ; 5 + 5 = 10.",
+      "verification": "2 × 2 = 4 ; 5 + 1 = 6 ; 10 + 2 = 12 ; 2 × 5 = 10",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-N-019",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Complète avec les bonnes étiquettes.",
+      "consigneOrale": "Complète. Un billet de dix euros vaut combien de pièces d'un euro ? Un billet de dix euros vaut combien de pièces de deux euros ? Les étiquettes sont : dix, cinq, deux et vingt.",
+      "texte": "Un billet de 10 € vaut ___ pièces de 1 €. Un billet de 10 € vaut ___ pièces de 2 €.",
+      "etiquettes": [
+        "10",
+        "5",
+        "2",
+        "20"
+      ],
+      "reponses": [
+        "10",
+        "5"
+      ],
+      "indice": "Pour la deuxième phrase, compte de 2 en 2 jusqu'à 10.",
+      "explication": "10 pièces de 1 € valent 10 €. 5 pièces de 2 € valent 2 + 2 + 2 + 2 + 2 = 10 €.",
+      "verification": "10 × 1 = 10 ; 5 × 2 = 10",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Écris ce qui reste.",
+      "consigneOrale": "J'ai quinze euros. J'achète un livre à neuf euros. Combien d'euros me reste-t-il ?",
+      "enonce": "J'ai 15 €. J'achète un livre à 9 €. Combien d'euros me reste-t-il ?",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Tu enlèves ce que tu dépenses à ce que tu avais.",
+      "explication": "Il reste 15 − 9 = 6 €, car 9 + 6 = 15.",
+      "verification": "15 − 9 = 6 ; 9 + 6 = 15",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Rends la monnaie.",
+      "consigneOrale": "J'achète un pull à trente-cinq euros et un pantalon à quarante euros. Je paye avec deux billets de cinquante euros. Combien d'euros me rend-on ?",
+      "enonce": "J'achète un pull à 35 € et un pantalon à 40 €. Je paye avec 2 billets de 50 €. Combien d'euros me rend-on ?",
+      "reponse": "25",
+      "reponsesAcceptees": [
+        "25"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne d'abord le prix des deux achats.",
+      "explication": "Les deux achats coûtent 35 + 40 = 75 €. On rend 100 − 75 = 25 €, car 75 + 25 = 100.",
+      "verification": "35 + 40 = 75 ; 100 − 75 = 25 ; 75 + 25 = 100",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Rends la monnaie.",
+      "consigneOrale": "J'achète un livre à dix-huit euros et un jeu à vingt-sept euros. Je paye avec un billet de cinquante euros. Combien d'euros me rend-on ?",
+      "enonce": "J'achète un livre à 18 € et un jeu à 27 €. Je paye avec un billet de 50 €. Combien d'euros me rend-on ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne d'abord les deux prix, puis cherche ce qui manque pour arriver à 50.",
+      "explication": "Les deux achats coûtent 18 + 27 = 45 €. On rend 50 − 45 = 5 €, car 45 + 5 = 50.",
+      "verification": "18 + 27 = 45 ; 50 − 45 = 5 ; 45 + 5 = 50",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Rends la monnaie.",
+      "consigneOrale": "J'achète un sac à quarante-six euros et un chapeau à trente-huit euros. Je paye avec deux billets de cinquante euros. Combien d'euros me rend-on ?",
+      "enonce": "J'achète un sac à 46 € et un chapeau à 38 €. Je paye avec 2 billets de 50 €. Combien d'euros me rend-on ?",
+      "reponse": "16",
+      "reponsesAcceptees": [
+        "16"
+      ],
+      "clavier": "chiffres",
+      "indice": "Les deux achats se payent ensemble : additionne les prix avant de rendre la monnaie.",
+      "explication": "Les deux achats coûtent 46 + 38 = 84 €. On rend 100 − 84 = 16 €, car 84 + 16 = 100.",
+      "verification": "46 + 38 = 84 ; 100 − 84 = 16 ; 84 + 16 = 100",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Rends la monnaie.",
+      "consigneOrale": "J'achète un vélo à soixante-deux euros et un casque à vingt-quatre euros. Je paye avec deux billets de cinquante euros. Combien d'euros me rend-on ?",
+      "enonce": "J'achète un vélo à 62 € et un casque à 24 €. Je paye avec 2 billets de 50 €. Combien d'euros me rend-on ?",
+      "reponse": "14",
+      "reponsesAcceptees": [
+        "14"
+      ],
+      "clavier": "chiffres",
+      "indice": "Combien coûtent les deux achats ensemble ? Ensuite, va jusqu'à 100.",
+      "explication": "Les deux achats coûtent 62 + 24 = 86 €. On rend 100 − 86 = 14 €, car 86 + 14 = 100.",
+      "verification": "62 + 24 = 86 ; 100 − 86 = 14 ; 86 + 14 = 100",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Rends la monnaie.",
+      "consigneOrale": "J'achète des chaussures à cinquante-cinq euros et des chaussettes à huit euros. Je paye avec deux billets de cinquante euros. Combien d'euros me rend-on ?",
+      "enonce": "J'achète des chaussures à 55 € et des chaussettes à 8 €. Je paye avec 2 billets de 50 €. Combien d'euros me rend-on ?",
+      "reponse": "37",
+      "reponsesAcceptees": [
+        "37"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne les deux prix, puis cherche ce qui manque pour arriver à 100.",
+      "explication": "Les deux achats coûtent 55 + 8 = 63 €. On rend 100 − 63 = 37 €, car 63 + 37 = 100.",
+      "verification": "55 + 8 = 63 ; 100 − 63 = 37 ; 63 + 37 = 100",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Calcule le total.",
+      "consigneOrale": "Je veux acheter un jouet à quarante-huit euros et une peluche à trente-neuf euros. Combien d'euros faut-il en tout ?",
+      "enonce": "Je veux acheter un jouet à 48 € et une peluche à 39 €. Combien d'euros faut-il en tout ?",
+      "reponse": "87",
+      "reponsesAcceptees": [
+        "87"
+      ],
+      "clavier": "chiffres",
+      "indice": "Les deux achats se payent ensemble : fais une addition.",
+      "explication": "Les deux achats coûtent 48 + 39 = 87 €. Astuce : 48 + 40 = 88, puis on enlève 1.",
+      "verification": "48 + 39 = 87 ; 48 + 40 = 88 ; 88 − 1 = 87",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Calcule le total.",
+      "consigneOrale": "Un sac coûte cinquante-neuf euros et un tee-shirt coûte trente-six euros. Combien d'euros faut-il pour acheter les deux ?",
+      "enonce": "Un sac coûte 59 € et un tee-shirt coûte 36 €. Combien d'euros faut-il pour acheter les deux ?",
+      "reponse": "95",
+      "reponsesAcceptees": [
+        "95"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne les dizaines, puis les unités, puis rassemble.",
+      "explication": "59 + 36 = 95 : 50 + 30 = 80, 9 + 6 = 15, et 80 + 15 = 95.",
+      "verification": "59 + 36 = 95 ; 50 + 30 + 9 + 6 = 95",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Choisis la bonne réponse.",
+      "consigneOrale": "Un gâteau coûte quarante-quatre euros et une tarte coûte cinquante-trois euros. Combien d'euros coûtent les deux ? Est-ce quatre-vingt-dix-sept ; quatre-vingt-seize ; ou quatre-vingt-sept ?",
+      "enonce": "Un gâteau coûte 44 € et une tarte coûte 53 €. Combien d'euros coûtent les deux ?",
+      "choix": [
+        "97",
+        "96",
+        "87"
+      ],
+      "reponse": "97",
+      "indice": "Additionne les dizaines, puis les unités.",
+      "explication": "44 + 53 = 97 : 40 + 50 = 90 et 4 + 3 = 7.",
+      "verification": "44 + 53 = 97 ; 96 = 97 − 1 ; 87 = 97 − 10",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Choisis la bonne réponse.",
+      "consigneOrale": "J'ai deux billets de cinquante euros. Je veux acheter un manteau à soixante-huit euros et des gants à vingt-cinq euros. Que se passe-t-il ? Est-ce : je peux payer et on me rend sept euros ; je peux payer et on me rend dix-sept euros ; ou je ne peux pas payer, il me manque de l'argent ?",
+      "enonce": "J'ai 2 billets de 50 €. Je veux acheter un manteau à 68 € et des gants à 25 €. Que se passe-t-il ?",
+      "choix": [
+        "Je peux payer et on me rend 7 €",
+        "Je peux payer et on me rend 17 €",
+        "Je ne peux pas payer, il me manque de l'argent"
+      ],
+      "reponse": "Je peux payer et on me rend 7 €",
+      "indice": "Calcule d'abord le prix des deux achats, puis compare avec 100 €.",
+      "explication": "68 + 25 = 93 €. Comme 93 est plus petit que 100, je peux payer, et on me rend 100 − 93 = 7 €.",
+      "verification": "68 + 25 = 93 ; 100 − 93 = 7 ; 93 < 100",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Choisis la bonne réponse.",
+      "consigneOrale": "J'ai deux billets de vingt euros et un billet de dix euros. Je veux acheter un livre à vingt-huit euros et un cahier à dix-neuf euros. Que se passe-t-il ? Est-ce : je peux payer et on me rend trois euros ; je peux payer et on me rend treize euros ; ou je ne peux pas payer, il me manque trois euros ?",
+      "enonce": "J'ai 2 billets de 20 € et 1 billet de 10 €. Je veux acheter un livre à 28 € et un cahier à 19 €. Que se passe-t-il ?",
+      "choix": [
+        "Je peux payer et on me rend 3 €",
+        "Je peux payer et on me rend 13 €",
+        "Je ne peux pas payer, il me manque 3 €"
+      ],
+      "reponse": "Je peux payer et on me rend 3 €",
+      "indice": "Trouve d'abord combien d'argent j'ai, puis combien coûtent les deux achats.",
+      "explication": "J'ai 20 + 20 + 10 = 50 €. Les achats coûtent 28 + 19 = 47 €. Comme 47 est plus petit que 50, on me rend 50 − 47 = 3 €.",
+      "verification": "20 + 20 + 10 = 50 ; 28 + 19 = 47 ; 50 − 47 = 3",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-B-011",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "J'ai cent euros. J'achète un jeu à soixante-quatre euros et un livre à vingt-neuf euros. On me rend sept euros. Vrai ou faux ?",
+      "enonce": "J'ai 100 €. J'achète un jeu à 64 € et un livre à 29 €. On me rend 7 €.",
+      "reponse": true,
+      "indice": "Additionne les deux prix, puis va jusqu'à 100.",
+      "explication": "C'est vrai : 64 + 29 = 93 €, et 93 + 7 = 100 €. On rend donc 7 €.",
+      "verification": "64 + 29 = 93 ; 100 − 93 = 7",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "J'ai deux billets de cinquante euros. Je peux acheter un vélo à soixante-dix-huit euros et un casque à vingt-cinq euros. Vrai ou faux ?",
+      "enonce": "J'ai 2 billets de 50 €. Je peux acheter un vélo à 78 € et un casque à 25 €.",
+      "reponse": false,
+      "indice": "Additionne les deux prix, puis compare avec 100 €.",
+      "explication": "C'est faux : 78 + 25 = 103 €, et 103 est plus grand que 100 €. Il manque 3 €.",
+      "verification": "78 + 25 = 103 > 100",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Un billet de cinquante euros, deux billets de vingt euros et un billet de cinq euros valent cent euros. Vrai ou faux ?",
+      "enonce": "Un billet de 50 €, 2 billets de 20 € et un billet de 5 € valent 100 €.",
+      "reponse": false,
+      "indice": "Additionne les billets un par un.",
+      "explication": "C'est faux : 50 + 20 + 20 + 5 = 95 €. Il manque 5 € pour faire 100 €.",
+      "verification": "50 + 20 + 20 + 5 = 95 ≠ 100",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-B-014",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Complète avec les bonnes étiquettes.",
+      "consigneOrale": "Complète. Je paye vingt-neuf euros et quarante-sept euros, cela fait combien d'euros. Avec deux billets de cinquante euros, on me rend combien d'euros. Les étiquettes sont : soixante-seize, vingt-quatre, quatre-vingt-six et quatorze.",
+      "texte": "Je paye 29 € et 47 €, cela fait ___ €. Avec 2 billets de 50 €, on me rend ___ €.",
+      "etiquettes": [
+        "76",
+        "24",
+        "86",
+        "14"
+      ],
+      "reponses": [
+        "76",
+        "24"
+      ],
+      "indice": "Pour le premier blanc, additionne. Pour le deuxième, va de ton total jusqu'à 100.",
+      "explication": "29 + 47 = 76 €. Puis 76 + 24 = 100 : on rend 24 €.",
+      "verification": "29 + 47 = 76 ; 100 − 76 = 24",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-B-015",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Range du moins cher au plus cher.",
+      "consigneOrale": "Range du moins cher au plus cher, en additionnant les deux achats : vingt euros et cinquante-neuf euros ; quarante-cinq euros et trente-huit euros ; cinquante-deux euros et quarante euros ; trente euros et soixante-six euros.",
+      "enonce": "Range les paires d'achats du moins cher au plus cher.",
+      "ordre": [
+        "20 € + 59 €",
+        "45 € + 38 €",
+        "52 € + 40 €",
+        "30 € + 66 €"
+      ],
+      "indice": "Calcule le total de chaque paire d'achats avant de ranger.",
+      "explication": "20 + 59 = 79 ; 45 + 38 = 83 ; 52 + 40 = 92 ; 30 + 66 = 96. On range 79, 83, 92, puis 96.",
+      "verification": "20 + 59 = 79 ; 45 + 38 = 83 ; 52 + 40 = 92 ; 30 + 66 = 96 ; 79 < 83 < 92 < 96",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-B-016",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Relie chaque total à la monnaie rendue.",
+      "consigneOrale": "Je paye avec deux billets de cinquante euros. Relie chaque total à la monnaie rendue. Les totaux : quatre-vingt-dix euros, soixante-quinze euros, quatre-vingt-seize euros et soixante-deux euros. La monnaie rendue : dix euros, vingt-cinq euros, quatre euros et trente-huit euros.",
+      "enonce": "Je paye avec 2 billets de 50 € (100 €). Relie chaque total à la monnaie rendue.",
+      "paires": [
+        [
+          "Total 90 €",
+          "On rend 10 €"
+        ],
+        [
+          "Total 75 €",
+          "On rend 25 €"
+        ],
+        [
+          "Total 96 €",
+          "On rend 4 €"
+        ],
+        [
+          "Total 62 €",
+          "On rend 38 €"
+        ]
+      ],
+      "indice": "Cherche ce qu'il faut ajouter au total pour arriver à 100.",
+      "explication": "90 + 10 = 100 ; 75 + 25 = 100 ; 96 + 4 = 100 ; 62 + 38 = 100.",
+      "verification": "100 − 90 = 10 ; 100 − 75 = 25 ; 100 − 96 = 4 ; 100 − 62 = 38",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-B-017",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Compte les pièces et les billets.",
+      "consigneOrale": "Je veux payer quatre-vingt-dix-sept euros avec le moins de pièces et de billets possible. Combien de pièces et de billets faut-il ?",
+      "enonce": "Je veux payer 97 € avec le moins de pièces et de billets possible. Combien de pièces et de billets faut-il ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Prends le plus gros billet qui rentre dans 97, puis recommence avec ce qui reste.",
+      "explication": "97 € = 50 + 20 + 20 + 5 + 2 : un billet de 50 €, deux billets de 20 €, un billet de 5 € et une pièce de 2 €, soit 5 en tout.",
+      "verification": "50 + 20 + 20 + 5 + 2 = 97 (5 en tout) ; avec 4 : sans billet de 50 € on fait 80 au plus (4 × 20) ; avec un billet de 50 €, il reste 47 à faire en 3 : 47 = 20 + 20 + 7 et 7 n'est pas une valeur, sans deux billets de 20 € on fait 40 au plus ; deux billets de 50 € dépassent 97",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-B-018",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Rends la monnaie.",
+      "consigneOrale": "Une robe coûte soixante-dix-sept euros. Je paye avec deux billets de cinquante euros. Combien d'euros me rend-on ?",
+      "enonce": "Une robe coûte 77 €. Je paye avec 2 billets de 50 €. Combien d'euros me rend-on ?",
+      "reponse": "23",
+      "reponsesAcceptees": [
+        "23"
+      ],
+      "clavier": "chiffres",
+      "indice": "Va de 77 jusqu'à 80, puis jusqu'à 100.",
+      "explication": "On rend 100 − 77 = 23 €, car 77 + 3 = 80 et 80 + 20 = 100, soit 3 + 20 = 23.",
+      "verification": "100 − 77 = 23 ; 77 + 23 = 100",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Choisis la bonne réponse.",
+      "consigneOrale": "J'ai cent euros. J'achète un jeu à quarante-sept euros et un livre à trente-six euros. Combien d'euros me rend-on ? Est-ce dix-sept euros ; vingt-sept euros ; ou vingt-trois euros ?",
+      "enonce": "J'ai 100 €. J'achète un jeu à 47 € et un livre à 36 €. Combien d'euros me rend-on ?",
+      "choix": [
+        "17",
+        "27",
+        "23"
+      ],
+      "reponse": "17",
+      "indice": "Additionne d'abord les deux prix.",
+      "explication": "47 + 36 = 83 €. On rend 100 − 83 = 17 €, car 83 + 17 = 100.",
+      "verification": "47 + 36 = 83 ; 100 − 83 = 17",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « La monnaie »",
+      "consigne": "Choisis la bonne réponse.",
+      "consigneOrale": "Qui vaut le plus d'argent ? Est-ce trois billets de vingt euros et deux pièces de deux euros, ou un billet de cinquante euros, un billet de dix euros et trois pièces d'un euro ?",
+      "enonce": "Qui vaut le plus d'argent ?",
+      "choix": [
+        "3 billets de 20 € et 2 pièces de 2 €",
+        "1 billet de 50 €, 1 billet de 10 € et 3 pièces de 1 €"
+      ],
+      "reponse": "3 billets de 20 € et 2 pièces de 2 €",
+      "indice": "Calcule la valeur de chaque groupe avant de comparer.",
+      "explication": "Le premier groupe vaut 20 + 20 + 20 + 2 + 2 = 64 €. Le second vaut 50 + 10 + 1 + 1 + 1 = 63 €. 64 est plus grand que 63.",
+      "verification": "3 × 20 + 2 × 2 = 64 ; 50 + 10 + 3 × 1 = 63 ; 64 > 63",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-F-001",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « La monnaie »",
+      "notionSuperieure": "CE1",
+      "consigne": "Écris le nombre de pièces.",
+      "consigneOrale": "Combien de pièces de vingt centimes faut-il pour faire un euro ? (un euro = cent centimes)",
+      "enonce": "Combien de pièces de 20 centimes faut-il pour faire 1 € ? (1 € = 100 centimes)",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "1 € = 100 centimes. Compte de 20 en 20 jusqu'à 100.",
+      "explication": "20 + 20 + 20 + 20 + 20 = 100 centimes = 1 €. Il faut 5 pièces.",
+      "verification": "5 × 20 = 100",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « La monnaie »",
+      "notionSuperieure": "CE1",
+      "consigne": "Écris le nombre de centimes.",
+      "consigneOrale": "Combien de centimes valent quatre euros ? (un euro = cent centimes)",
+      "enonce": "Combien de centimes valent 4 € ? (1 € = 100 centimes)",
+      "reponse": "400",
+      "reponsesAcceptees": [
+        "400"
+      ],
+      "clavier": "chiffres",
+      "indice": "Chaque euro vaut cent centimes.",
+      "explication": "1 € = 100 centimes, donc 4 € = 100 + 100 + 100 + 100 = 400 centimes.",
+      "verification": "4 × 100 = 400",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « La monnaie »",
+      "notionSuperieure": "CE1",
+      "consigne": "Écris le nombre d'euros.",
+      "consigneOrale": "Une pièce de cinquante centimes et une autre pièce de cinquante centimes valent combien d'euros ?",
+      "enonce": "Une pièce de 50 centimes et une autre pièce de 50 centimes valent combien d'euros ?",
+      "reponse": "1",
+      "reponsesAcceptees": [
+        "1"
+      ],
+      "clavier": "chiffres",
+      "indice": "50 centimes + 50 centimes : combien de centimes en tout ?",
+      "explication": "50 + 50 = 100 centimes, et 100 centimes font 1 €.",
+      "verification": "50 + 50 = 100 centimes = 1 €",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « La monnaie »",
+      "notionSuperieure": "CE1",
+      "consigne": "Écris le nombre de pièces.",
+      "consigneOrale": "Combien de pièces de dix centimes faut-il pour faire un euro ?",
+      "enonce": "Combien de pièces de 10 centimes faut-il pour faire 1 € ?",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "indice": "1 € = 100 centimes. Compte de 10 en 10 jusqu'à 100.",
+      "explication": "10 × 10 = 100 centimes = 1 €. Il faut 10 pièces.",
+      "verification": "10 × 10 = 100",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « La monnaie »",
+      "notionSuperieure": "CE1",
+      "consigne": "Écris le nombre de pièces.",
+      "consigneOrale": "Combien de pièces de cinquante centimes faut-il pour faire deux euros ?",
+      "enonce": "Combien de pièces de 50 centimes faut-il pour faire 2 € ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Deux pièces de 50 centimes font un euro.",
+      "explication": "2 pièces de 50 centimes font 1 €, donc 4 pièces font 2 €.",
+      "verification": "4 × 50 = 200 centimes = 2 €",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-F-006",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « La monnaie »",
+      "notionSuperieure": "CE1",
+      "consigne": "Écris la somme avec une virgule.",
+      "consigneOrale": "Écris avec une virgule : quatre euros et vingt centimes.",
+      "enonce": "Écris avec une virgule : 4 euros et 20 centimes.",
+      "reponse": "4,20",
+      "reponsesAcceptees": [
+        "4,20",
+        "4,2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Les euros sont avant la virgule, les centimes après.",
+      "explication": "4 euros et 20 centimes s'écrit 4,20 €.",
+      "verification": "4 € + 20 centimes = 4,20 €",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-F-007",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « La monnaie »",
+      "notionSuperieure": "CE1",
+      "consigne": "Écris le nombre de centimes.",
+      "consigneOrale": "Combien de centimes y a-t-il dans deux euros et cinq centimes ?",
+      "enonce": "Combien de centimes y a-t-il dans 2,05 € ?",
+      "reponse": "205",
+      "reponsesAcceptees": [
+        "205"
+      ],
+      "clavier": "chiffres",
+      "indice": "2 € valent 200 centimes. Ajoute les 5 centimes.",
+      "explication": "2,05 € = 2 € et 5 centimes = 200 centimes + 5 centimes = 205 centimes.",
+      "verification": "200 + 5 = 205",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-F-008",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « La monnaie »",
+      "notionSuperieure": "CE1",
+      "consigne": "Écris le nombre de centimes.",
+      "consigneOrale": "Un bonbon coûte quarante-cinq centimes. J'en achète deux. Combien de centimes dois-je payer ?",
+      "enonce": "Un bonbon coûte 45 centimes. J'en achète 2. Combien de centimes dois-je payer ?",
+      "reponse": "90",
+      "reponsesAcceptees": [
+        "90"
+      ],
+      "clavier": "chiffres",
+      "indice": "Il y a 2 bonbons à 45 centimes : fais une addition.",
+      "explication": "45 + 45 = 90 centimes.",
+      "verification": "45 + 45 = 90",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-F-009",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « La monnaie »",
+      "notionSuperieure": "CE1",
+      "consigne": "Rends la monnaie.",
+      "consigneOrale": "Un bonbon coûte trente centimes. Je donne une pièce de cinquante centimes. Combien de centimes me rend-on ?",
+      "enonce": "Un bonbon coûte 30 centimes. Je donne une pièce de 50 centimes. Combien de centimes me rend-on ?",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "indice": "Va de 30 jusqu'à 50 : combien faut-il ajouter ?",
+      "explication": "50 − 30 = 20 centimes, car 30 + 20 = 50.",
+      "verification": "50 − 30 = 20",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « La monnaie »",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis la bonne réponse.",
+      "consigneOrale": "Quelle écriture veut dire deux euros et cinq centimes ? Est-ce deux euros zéro cinq ; deux euros cinquante ; ou vingt-cinq euros ?",
+      "enonce": "Quelle écriture veut dire 2 euros et 5 centimes ?",
+      "choix": [
+        "2,05 €",
+        "2,50 €",
+        "25 €"
+      ],
+      "reponse": "2,05 €",
+      "indice": "Après la virgule, on écrit les centimes avec deux chiffres.",
+      "explication": "2 euros et 5 centimes s'écrit 2,05 €. 2,50 € veut dire 2 euros et 50 centimes.",
+      "verification": "2,05 € = 2 € + 5 centimes ; 2,50 € = 2 € + 50 centimes",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « La monnaie »",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis la bonne réponse.",
+      "consigneOrale": "Quelle somme est la plus grande ? Est-ce trois euros vingt centimes, ou trois euros deux centimes ?",
+      "enonce": "Quelle somme est la plus grande ?",
+      "choix": [
+        "3,20 €",
+        "3,02 €"
+      ],
+      "reponse": "3,20 €",
+      "indice": "Les deux sommes ont 3 euros. Compare les centimes.",
+      "explication": "3,20 € = 3 € et 20 centimes. 3,02 € = 3 € et 2 centimes. 20 centimes valent plus que 2 centimes.",
+      "verification": "20 > 2 (centimes)",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « La monnaie »",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis la bonne réponse.",
+      "consigneOrale": "Combien de centimes valent trois euros ? Est-ce trente ; trois cents ; ou trois ?",
+      "enonce": "Combien de centimes valent 3 € ?",
+      "choix": [
+        "30",
+        "300",
+        "3"
+      ],
+      "reponse": "300",
+      "indice": "1 € = 100 centimes.",
+      "explication": "1 € = 100 centimes, donc 3 € = 100 + 100 + 100 = 300 centimes.",
+      "verification": "3 × 100 = 300",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « La monnaie »",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis la bonne réponse.",
+      "consigneOrale": "Dans mon porte-monnaie, il y a deux pièces de vingt centimes et une pièce de dix centimes. Combien de centimes en tout ? Est-ce cinquante ; quarante ; ou trente ?",
+      "enonce": "Dans mon porte-monnaie, il y a 2 pièces de 20 centimes et 1 pièce de 10 centimes. Combien de centimes en tout ?",
+      "choix": [
+        "50",
+        "40",
+        "30"
+      ],
+      "reponse": "50",
+      "indice": "Additionne les pièces une par une.",
+      "explication": "20 + 20 + 10 = 50 centimes.",
+      "verification": "20 + 20 + 10 = 50 ; 40 = 20 + 20 ; 30 = 20 + 10",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-F-014",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « La monnaie »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Deux euros et cinq centimes, et deux euros et cinquante centimes, c'est la même somme. Vrai ou faux ?",
+      "enonce": "2,05 € et 2,50 €, c'est la même somme.",
+      "reponse": false,
+      "indice": "Regarde ce qu'il y a après la virgule : cinq centimes ou cinquante centimes ?",
+      "explication": "C'est faux : 2,05 € = 2 euros et 5 centimes, 2,50 € = 2 euros et 50 centimes. 50 centimes valent plus que 5 centimes.",
+      "verification": "5 ≠ 50 (centimes)",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-F-015",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « La monnaie »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Un euro vaut cent centimes. Vrai ou faux ?",
+      "enonce": "1 € vaut 100 centimes.",
+      "reponse": true,
+      "indice": "Pense à une pièce de 1 € qu'on change contre de petites pièces.",
+      "explication": "C'est vrai : 1 € = 100 centimes.",
+      "verification": "1 € = 100 centimes (définition de l'euro et du centime)",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-F-016",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « La monnaie »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Trois pièces de vingt centimes valent soixante centimes. Vrai ou faux ?",
+      "enonce": "Trois pièces de 20 centimes valent 60 centimes.",
+      "reponse": true,
+      "indice": "Compte de 20 en 20.",
+      "explication": "C'est vrai : 20 + 20 + 20 = 60 centimes.",
+      "verification": "3 × 20 = 60",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-F-017",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « La monnaie »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dix pièces de dix centimes valent dix euros. Vrai ou faux ?",
+      "enonce": "10 pièces de 10 centimes valent 10 €.",
+      "reponse": false,
+      "indice": "Calcule combien de centimes font 10 pièces de 10 centimes.",
+      "explication": "C'est faux : 10 × 10 = 100 centimes, et 100 centimes font 1 €, pas 10 €.",
+      "verification": "10 × 10 = 100 centimes = 1 €",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-F-018",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « La monnaie »",
+      "notionSuperieure": "CE1",
+      "consigne": "Range du plus petit au plus grand.",
+      "consigneOrale": "Range du plus petit au plus grand : un euro et cinq centimes ; deux euros et un centime ; quatre-vingt-quinze centimes ; un euro et cinquante centimes.",
+      "enonce": "Range les sommes de la plus petite à la plus grande.",
+      "ordre": [
+        "0,95 €",
+        "1,05 €",
+        "1,50 €",
+        "2,01 €"
+      ],
+      "indice": "Regarde d'abord les euros avant la virgule, puis les centimes.",
+      "explication": "0,95 € est moins de 1 €. 1,05 € a 5 centimes de plus qu'un euro, 1,50 € a 50 centimes de plus. 2,01 € a 2 euros.",
+      "verification": "95 < 105 < 150 < 201 (en centimes)",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-F-019",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « La monnaie »",
+      "notionSuperieure": "CE1",
+      "consigne": "Relie chaque somme à son écriture.",
+      "consigneOrale": "Relie chaque somme à son écriture. Les sommes : cent centimes ; cinquante centimes ; deux euros et cinq centimes ; deux euros et cinquante centimes. Les écritures : un euro ; zéro euro cinquante ; deux euros zéro cinq ; deux euros cinquante.",
+      "enonce": "Relie chaque somme à son écriture.",
+      "paires": [
+        [
+          "100 centimes",
+          "1 €"
+        ],
+        [
+          "50 centimes",
+          "0,50 €"
+        ],
+        [
+          "2 euros et 5 centimes",
+          "2,05 €"
+        ],
+        [
+          "2 euros et 50 centimes",
+          "2,50 €"
+        ]
+      ],
+      "indice": "Après la virgule, on écrit toujours deux chiffres de centimes.",
+      "explication": "100 centimes = 1 €. 50 centimes = 0,50 €. 5 centimes s'écrit 05, 50 centimes s'écrit 50.",
+      "verification": "100 c = 1 € ; 50 c = 0,50 € ; 2 € + 5 c = 2,05 € ; 2 € + 50 c = 2,50 €",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P08-F-020",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-MA-22",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « La monnaie »",
+      "notionSuperieure": "CE1",
+      "consigne": "Complète avec les bonnes étiquettes.",
+      "consigneOrale": "Complète. Un euro égale combien de centimes ? Deux euros égalent combien de centimes ? Les étiquettes sont : cent, deux cents, dix et vingt.",
+      "texte": "1 € = ___ centimes. 2 € = ___ centimes.",
+      "etiquettes": [
+        "100",
+        "200",
+        "10",
+        "20"
+      ],
+      "reponses": [
+        "100",
+        "200"
+      ],
+      "indice": "2 € font deux fois 1 €.",
+      "explication": "1 € = 100 centimes. 2 € = 100 + 100 = 200 centimes.",
+      "verification": "1 € = 100 c ; 2 × 100 = 200",
+      "statut": "relu"
+    }
+  ]
+}
