@@ -1,0 +1,1241 @@
+{
+  "plateau": {
+    "id": "cp-maths-heures-mesures",
+    "titre": "Heures et mesures",
+    "niveau": "cp",
+    "matiere": "maths",
+    "attendus": [
+      "CP-MA-20",
+      "CP-MA-21",
+      "CP-MA-23"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CP-MA-P09-N-001",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Le repérage dans le temps »",
+      "consigne": "Quelle heure est-il ?",
+      "consigneOrale": "La petite aiguille est sur le trois et la grande aiguille est sur le douze. Quelle heure est-il ?",
+      "enonce": "🕒 La petite aiguille est sur le 3, la grande aiguille est sur le 12. Il est … heures.",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "La petite aiguille montre l'heure. Sur quel nombre est-elle ?",
+      "explication": "La petite aiguille est sur le 3 et la grande sur le 12 : il est 3 heures.",
+      "verification": "Heure entière : grande aiguille sur 12, la petite donne l'heure = 3",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Le repérage dans le temps »",
+      "consigne": "Quelle heure montre l'horloge ?",
+      "consigneOrale": "Regarde l'horloge. Quelle heure est-il ? Est-ce sept heures, douze heures ou six heures ?",
+      "enonce": "🕖",
+      "choix": [
+        "7 heures",
+        "12 heures",
+        "6 heures"
+      ],
+      "reponse": "7 heures",
+      "indice": "Regarde la petite aiguille : c'est elle qui donne l'heure.",
+      "explication": "L'horloge 🕖 montre 7 heures : la petite aiguille est sur le 7, la grande sur le 12.",
+      "verification": "Emoji 🕖 = sept heures (petite aiguille sur 7) ; 12 = erreur de lire la grande aiguille ; 6 = voisin",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Le repérage dans le temps »",
+      "consigne": "Quelle heure est-il ?",
+      "consigneOrale": "La petite aiguille est sur le neuf, la grande aiguille est sur le douze. Est-ce neuf heures, douze heures ou trois heures ?",
+      "enonce": "La petite aiguille est sur le 9, la grande aiguille est sur le 12.",
+      "choix": [
+        "9 heures",
+        "12 heures",
+        "3 heures"
+      ],
+      "reponse": "9 heures",
+      "indice": "Quelle aiguille donne l'heure : la petite ou la grande ?",
+      "explication": "La petite aiguille est sur le 9 : il est 9 heures. La grande aiguille sur le 12 dit seulement « pile ».",
+      "verification": "Petite aiguille sur 9, grande sur 12 = 9 heures (12 = grande aiguille lue à tort ; 3 = sens contraire)",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-N-004",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Le repérage dans le temps »",
+      "consigne": "Écoute, puis choisis l'horloge.",
+      "consigneOrale": "Écoute bien la phrase. Puis choisis parmi trois horloges : celle qui montre une heure, celle qui montre cinq heures ou celle qui montre six heures.",
+      "texteOral": "Il est cinq heures.",
+      "langue": "fr",
+      "choix": [
+        "🕔",
+        "🕐",
+        "🕕"
+      ],
+      "reponse": "🕔",
+      "indice": "Retiens le nombre que tu entends, puis regarde où est la petite aiguille sur chaque horloge.",
+      "explication": "🕔 montre 5 heures : la petite aiguille est sur le 5.",
+      "verification": "🕔 = cinq heures ; 🕐 = une heure ; 🕕 = six heures",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-N-005",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Le repérage dans le temps »",
+      "consigne": "Relie chaque horloge à son heure.",
+      "consigneOrale": "Relie chaque horloge à l'heure qui lui correspond : trois heures, neuf heures, douze heures, six heures.",
+      "paires": [
+        [
+          "🕒",
+          "3 heures"
+        ],
+        [
+          "🕘",
+          "9 heures"
+        ],
+        [
+          "🕛",
+          "12 heures"
+        ],
+        [
+          "🕕",
+          "6 heures"
+        ]
+      ],
+      "indice": "Regarde la petite aiguille de chaque horloge.",
+      "explication": "🕒 = 3 heures, 🕘 = 9 heures, 🕛 = 12 heures, 🕕 = 6 heures.",
+      "verification": "🕒 trois, 🕘 neuf, 🕛 douze, 🕕 six (emoji d'horloge, heures entières)",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Le repérage dans le temps »",
+      "consigne": "Choisis le bon moment.",
+      "consigneOrale": "Je prends mon petit-déjeuner. À quelle heure ? Est-ce sept heures du matin, sept heures du soir ou midi ?",
+      "enonce": "Je prends mon petit-déjeuner à …",
+      "choix": [
+        "7 heures du matin",
+        "7 heures du soir",
+        "midi"
+      ],
+      "reponse": "7 heures du matin",
+      "indice": "Le petit-déjeuner est le premier repas de la journée.",
+      "explication": "Le petit-déjeuner se prend le matin : 7 heures du matin.",
+      "verification": "Petit-déjeuner = repas du matin ; le soir et midi correspondent au dîner et au déjeuner",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Le repérage dans le temps »",
+      "consigne": "Choisis le bon moment.",
+      "consigneOrale": "Je me couche pour dormir. À quelle heure ? Est-ce neuf heures du soir, neuf heures du matin ou midi ?",
+      "enonce": "Je me couche à …",
+      "choix": [
+        "9 heures du soir",
+        "9 heures du matin",
+        "midi"
+      ],
+      "reponse": "9 heures du soir",
+      "indice": "On dort la nuit, quand il fait noir.",
+      "explication": "On se couche le soir : 9 heures du soir.",
+      "verification": "Coucher = soir ; le matin et midi sont des moments où l'on est réveillé",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Le repérage dans le temps »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "La petite aiguille est sur le cinq et la grande aiguille est sur le douze. Il est cinq heures. Vrai ou faux ?",
+      "enonce": "Petite aiguille sur le 5, grande aiguille sur le 12 : il est 5 heures.",
+      "reponse": true,
+      "indice": "La petite aiguille donne l'heure.",
+      "explication": "C'est vrai : la petite aiguille est sur le 5, il est 5 heures.",
+      "verification": "Petite aiguille sur 5, grande sur 12 = 5 heures",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-N-009",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Le repérage dans le temps »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "La petite aiguille est sur le quatre et la grande aiguille est sur le douze. Il est douze heures. Vrai ou faux ?",
+      "enonce": "Petite aiguille sur le 4, grande aiguille sur le 12 : il est 12 heures.",
+      "reponse": false,
+      "indice": "Quelle aiguille faut-il regarder pour lire l'heure ?",
+      "explication": "C'est faux : la petite aiguille est sur le 4, il est 4 heures. La grande aiguille sur le 12 ne donne pas l'heure.",
+      "verification": "Petite aiguille sur 4 = 4 heures, et non 12",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les longueurs »",
+      "consigne": "Choisis la bonne longueur.",
+      "consigneOrale": "Une trousse mesure combien ? Est-ce vingt centimètres, deux centimètres ou un mètre ?",
+      "enonce": "Une trousse mesure environ …",
+      "choix": [
+        "20 cm",
+        "2 cm",
+        "1 m"
+      ],
+      "reponse": "20 cm",
+      "indice": "Un mètre, c'est presque la taille d'un enfant de ton âge qui serait couché. Une trousse est bien plus courte.",
+      "explication": "Une trousse est longue comme 20 cm : 2 cm serait trop petit, 1 m trop grand.",
+      "verification": "Longueur de référence du programme : trousse = 20 cm (une trousse d'écolier fait 20 cm environ)",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les longueurs »",
+      "consigne": "Choisis la bonne longueur.",
+      "consigneOrale": "Une gomme mesure combien ? Est-ce trois centimètres, trente centimètres ou trois mètres ?",
+      "enonce": "Une gomme mesure environ …",
+      "choix": [
+        "3 cm",
+        "30 cm",
+        "3 m"
+      ],
+      "reponse": "3 cm",
+      "indice": "Une gomme tient dans la main d'un enfant.",
+      "explication": "Une gomme mesure environ 3 cm.",
+      "verification": "Gomme d'écolier ≈ 3 cm ; 30 cm = une règle, 3 m = plus long qu'une table",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-N-012",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les longueurs »",
+      "consigne": "Complète.",
+      "consigneOrale": "Un mètre, c'est combien de centimètres ?",
+      "enonce": "1 m = … cm",
+      "reponse": "100",
+      "reponsesAcceptees": [
+        "100"
+      ],
+      "clavier": "chiffres",
+      "indice": "C'est un nombre rond, le plus grand que tu apprends au CP.",
+      "explication": "1 m = 100 cm.",
+      "verification": "1 m = 100 cm (programme CP : unités m et cm, 1 m = 100 cm)",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les longueurs »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Un mètre, c'est dix centimètres. Vrai ou faux ?",
+      "enonce": "1 m = 10 cm",
+      "reponse": false,
+      "indice": "Un mètre est bien plus grand qu'une règle de vingt centimètres.",
+      "explication": "C'est faux : 1 m = 100 cm, pas 10 cm.",
+      "verification": "1 m = 100 cm, et non 10 cm",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-N-014",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les longueurs »",
+      "consigne": "Lis la règle.",
+      "consigneOrale": "Un trait commence au zéro de la règle et finit au six. Combien mesure-t-il en centimètres ?",
+      "enonce": "Un trait va du 0 au 6 sur la règle. Il mesure … cm.",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pose bien le début du trait sur le 0.",
+      "explication": "Le trait va de 0 à 6 : il mesure 6 cm.",
+      "verification": "6 − 0 = 6 cm",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-N-015",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les longueurs »",
+      "consigne": "Range les bandes de la plus courte à la plus longue.",
+      "consigneOrale": "Range les bandes de la plus courte à la plus longue : trois centimètres, cinq centimètres, sept centimètres, neuf centimètres, douze centimètres.",
+      "ordre": [
+        "3 cm",
+        "5 cm",
+        "7 cm",
+        "9 cm",
+        "12 cm"
+      ],
+      "indice": "Commence par la bande la plus petite.",
+      "explication": "Du plus court au plus long : 3 cm, 5 cm, 7 cm, 9 cm, 12 cm.",
+      "verification": "3 < 5 < 7 < 9 < 12",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-N-016",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les longueurs »",
+      "consigne": "Relie chaque objet à sa longueur.",
+      "consigneOrale": "Relie chaque objet à sa longueur : une gomme, une trousse, une porte. Trois centimètres, vingt centimètres, deux mètres.",
+      "paires": [
+        [
+          "une gomme",
+          "3 cm"
+        ],
+        [
+          "une trousse",
+          "20 cm"
+        ],
+        [
+          "une porte",
+          "2 m"
+        ]
+      ],
+      "indice": "Le plus petit objet va avec la plus petite longueur.",
+      "explication": "Une gomme fait 3 cm, une trousse 20 cm, une porte 2 m.",
+      "verification": "Gomme ≈ 3 cm ; trousse ≈ 20 cm ; porte ≈ 2 m (2 m = 200 cm)",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les longueurs »",
+      "consigne": "Choisis la bonne longueur.",
+      "consigneOrale": "Une porte est haute comme combien ? Est-ce deux mètres, deux centimètres ou vingt centimètres ?",
+      "enonce": "Une porte est haute d'environ …",
+      "choix": [
+        "2 m",
+        "2 cm",
+        "20 cm"
+      ],
+      "reponse": "2 m",
+      "indice": "Un adulte passe sous la porte sans se baisser.",
+      "explication": "Une porte mesure environ 2 m de haut.",
+      "verification": "Porte ≈ 2 m (200 cm) ; 2 cm = une gomme minuscule, 20 cm = une trousse : absurdes pour une porte",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-21",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les masses »",
+      "consigne": "Choisis le plus lourd.",
+      "consigneOrale": "Qu'est-ce qui est le plus lourd ? Est-ce la pierre ou la plume ?",
+      "enonce": "Une pierre ou une plume : qu'est-ce qui est le plus lourd ?",
+      "choix": [
+        "la pierre",
+        "la plume"
+      ],
+      "reponse": "la pierre",
+      "indice": "Imagine que tu les soupèses, une dans chaque main.",
+      "explication": "La pierre est plus lourde que la plume.",
+      "verification": "Pierre (plusieurs dizaines de grammes) > plume (moins d'un gramme)",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-N-019",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-21",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les masses »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Sur une balance, le plateau qui descend porte l'objet le plus lourd. Vrai ou faux ?",
+      "enonce": "Sur une balance, le plateau qui descend porte l'objet le plus lourd.",
+      "reponse": true,
+      "indice": "Le plus lourd pousse son plateau vers le bas.",
+      "explication": "C'est vrai : l'objet le plus lourd fait descendre son plateau.",
+      "verification": "Balance Roberval : plateau le plus bas = masse la plus grande",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-N-020",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CP-MA-21",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les masses »",
+      "consigne": "Range du plus léger au plus lourd.",
+      "consigneOrale": "Range du plus léger au plus lourd : une plume, une pomme, un seau plein de sable.",
+      "ordre": [
+        "une plume",
+        "une pomme",
+        "un seau plein de sable"
+      ],
+      "indice": "Commence par ce qui est presque sans poids.",
+      "explication": "Du plus léger au plus lourd : une plume, une pomme, un seau plein de sable.",
+      "verification": "Plume < 1 g < pomme ≈ 150 g < seau de sable (plusieurs kilogrammes) ; trois objets, comme l'attendu CP-MA-21",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-B-001",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Le repérage dans le temps »",
+      "consigne": "Range dans l'ordre de la journée.",
+      "consigneOrale": "Range ces moments dans l'ordre de la journée : je me lève, je mange à midi, je goûte, je me couche.",
+      "ordre": [
+        "Je me lève à 🕖",
+        "Je mange à midi 🕛",
+        "Je goûte à 🕓",
+        "Je me couche à 🕘"
+      ],
+      "indice": "Commence par le matin, finis par le soir.",
+      "explication": "Dans la journée : le lever (7 heures), le repas de midi (12 heures), le goûter (4 heures de l'après-midi), le coucher (9 heures du soir).",
+      "verification": "Lever 7 h du matin < repas de midi 12 h < goûter 16 h < coucher 21 h",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les longueurs »",
+      "consigne": "Choisis le plus long.",
+      "consigneOrale": "Qu'est-ce qui est le plus long : un mètre ou quatre-vingt-dix centimètres ? Ou sont-ils pareils ?",
+      "enonce": "Un mètre ou 90 cm : qu'est-ce qui est le plus long ?",
+      "choix": [
+        "1 m",
+        "90 cm",
+        "Les deux sont pareils"
+      ],
+      "reponse": "1 m",
+      "indice": "Un mètre, c'est combien de centimètres ?",
+      "explication": "1 m = 100 cm, et 100 est plus grand que 90 : 1 m est plus long.",
+      "verification": "1 m = 100 cm > 90 cm",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-B-003",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les longueurs »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Un mètre est plus court que quatre-vingt-dix centimètres. Vrai ou faux ?",
+      "enonce": "1 m est plus court que 90 cm.",
+      "reponse": false,
+      "indice": "Change le mètre en centimètres.",
+      "explication": "C'est faux : 1 m = 100 cm, c'est plus long que 90 cm.",
+      "verification": "100 cm > 90 cm",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les longueurs »",
+      "consigne": "Choisis la bonne réponse.",
+      "consigneOrale": "Une ficelle mesure un mètre. Une autre mesure cent centimètres. Que dire ? Elles ont la même longueur, la ficelle d'un mètre est plus longue, ou la ficelle de cent centimètres est plus longue ?",
+      "enonce": "Une ficelle mesure 1 m et une autre mesure 100 cm.",
+      "choix": [
+        "Elles ont la même longueur",
+        "La ficelle de 1 m est plus longue",
+        "La ficelle de 100 cm est plus longue"
+      ],
+      "reponse": "Elles ont la même longueur",
+      "indice": "Un mètre, c'est combien de centimètres ?",
+      "explication": "1 m = 100 cm : les deux ficelles ont la même longueur.",
+      "verification": "1 m = 100 cm",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les longueurs »",
+      "consigne": "Lis la règle.",
+      "consigneOrale": "Un trait commence au un de la règle et finit au sept. Combien mesure-t-il en centimètres ?",
+      "enonce": "Un trait va du 1 au 7 sur la règle. Il mesure … cm.",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les bonds de 1 cm entre le début et la fin, pas les traits.",
+      "explication": "Du 1 au 7, il y a 6 bonds de 1 cm : le trait mesure 6 cm, et non 7.",
+      "verification": "7 − 1 = 6 cm",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les longueurs »",
+      "consigne": "Lis la règle.",
+      "consigneOrale": "Un trait commence au deux de la règle et finit au neuf. Combien mesure-t-il ? Est-ce sept centimètres, neuf centimètres ou deux centimètres ?",
+      "enonce": "Un trait va du 2 au 9 sur la règle.",
+      "choix": [
+        "7 cm",
+        "9 cm",
+        "2 cm"
+      ],
+      "reponse": "7 cm",
+      "indice": "Compte les bonds entre le 2 et le 9.",
+      "explication": "Du 2 au 9, il y a 7 bonds : le trait mesure 7 cm.",
+      "verification": "9 − 2 = 7 cm",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les longueurs »",
+      "consigne": "Calcule la longueur.",
+      "consigneOrale": "On met deux bandes bout à bout : une bande de huit centimètres et une bande de sept centimètres. Quelle est la longueur en centimètres ?",
+      "enonce": "Deux bandes bout à bout : 8 cm et 7 cm. Longueur : … cm.",
+      "reponse": "15",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres",
+      "indice": "Bout à bout, on additionne les deux longueurs.",
+      "explication": "8 cm + 7 cm = 15 cm.",
+      "verification": "8 + 7 = 15",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-B-008",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les longueurs »",
+      "consigne": "Range du plus court au plus long.",
+      "consigneOrale": "Range du plus court au plus long : neuf centimètres, vingt centimètres, cinquante centimètres, quatre-vingts centimètres, un mètre.",
+      "ordre": [
+        "9 cm",
+        "20 cm",
+        "50 cm",
+        "80 cm",
+        "1 m"
+      ],
+      "indice": "Un mètre, c'est cent centimètres.",
+      "explication": "1 m = 100 cm, le plus long. Dans l'ordre : 9 cm, 20 cm, 50 cm, 80 cm, 1 m.",
+      "verification": "9 < 20 < 50 < 80 < 100 (= 1 m)",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-B-009",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Le repérage dans le temps »",
+      "consigne": "Relie chaque heure à son horloge.",
+      "consigneOrale": "Relie chaque heure à son horloge : deux heures, huit heures, dix heures, onze heures.",
+      "paires": [
+        [
+          "2 heures",
+          "🕑"
+        ],
+        [
+          "8 heures",
+          "🕗"
+        ],
+        [
+          "10 heures",
+          "🕙"
+        ],
+        [
+          "11 heures",
+          "🕚"
+        ]
+      ],
+      "indice": "Cherche où la petite aiguille est posée.",
+      "explication": "🕑 = 2 heures, 🕗 = 8 heures, 🕙 = 10 heures, 🕚 = 11 heures.",
+      "verification": "🕑 deux, 🕗 huit, 🕙 dix, 🕚 onze (emoji d'horloge)",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Le repérage dans le temps »",
+      "consigne": "Choisis la bonne réponse.",
+      "consigneOrale": "Il est quatre heures pile. Où est la grande aiguille ? Est-ce sur le douze, sur le quatre ou sur le six ?",
+      "enonce": "Il est 4 heures pile. La grande aiguille est …",
+      "choix": [
+        "sur le 12",
+        "sur le 4",
+        "sur le 6"
+      ],
+      "reponse": "sur le 12",
+      "indice": "Pour une heure pile, la grande aiguille est tout en haut.",
+      "explication": "Pour une heure pile, la grande aiguille est sur le 12.",
+      "verification": "Heure entière : grande aiguille sur 12, petite sur 4",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-B-011",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Le repérage dans le temps »",
+      "consigne": "Écoute, puis choisis l'horloge.",
+      "consigneOrale": "Écoute bien la phrase. Puis choisis parmi trois horloges : celle qui montre deux heures, celle qui montre dix heures ou celle qui montre onze heures.",
+      "texteOral": "Il est dix heures.",
+      "langue": "fr",
+      "choix": [
+        "🕙",
+        "🕑",
+        "🕚"
+      ],
+      "reponse": "🕙",
+      "indice": "Retiens le nombre que tu entends, puis regarde où est la petite aiguille sur chaque horloge.",
+      "explication": "🕙 montre 10 heures.",
+      "verification": "🕙 = dix heures ; 🕑 = deux heures (confusion 10 / 2) ; 🕚 = onze heures",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Le repérage dans le temps »",
+      "consigne": "Choisis la bonne réponse.",
+      "consigneOrale": "Il est midi, c'est-à-dire douze heures. Où est la petite aiguille ? Est-ce sur le douze, sur le un ou sur le six ?",
+      "enonce": "Il est midi (12 heures). La petite aiguille est …",
+      "choix": [
+        "sur le 12",
+        "sur le 1",
+        "sur le 6"
+      ],
+      "reponse": "sur le 12",
+      "indice": "La petite aiguille montre le nombre de l'heure.",
+      "explication": "À 12 heures, la petite aiguille est sur le 12, comme la grande.",
+      "verification": "Midi = 12 h : petite aiguille sur 12",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-B-013",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Le repérage dans le temps »",
+      "consigne": "Le matin ou le soir ?",
+      "consigneOrale": "Range chaque moment dans le bon bac : le matin ou le soir.",
+      "bacs": [
+        "Le matin",
+        "Le soir"
+      ],
+      "cartes": [
+        {
+          "texte": "Je me lève",
+          "bac": "Le matin"
+        },
+        {
+          "texte": "Je prends mon petit-déjeuner",
+          "bac": "Le matin"
+        },
+        {
+          "texte": "Je mange mon dîner",
+          "bac": "Le soir"
+        },
+        {
+          "texte": "Je mets mon pyjama",
+          "bac": "Le soir"
+        }
+      ],
+      "indice": "Pense à ce que tu fais quand tu te réveilles, et avant de dormir.",
+      "explication": "Le matin : se lever, prendre le petit-déjeuner. Le soir : dîner, mettre son pyjama.",
+      "verification": "Lever et petit-déjeuner = matin ; dîner et pyjama = soir",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-21",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les masses »",
+      "consigne": "Lis la balance.",
+      "consigneOrale": "Sur une balance, le plateau de la pomme est plus bas que le plateau de l'orange. Quel fruit est le plus léger ? Est-ce l'orange, la pomme, ou elles pèsent pareil ?",
+      "enonce": "Sur la balance, le plateau de la pomme est plus bas que celui de l'orange.",
+      "choix": [
+        "l'orange",
+        "la pomme",
+        "Elles pèsent pareil"
+      ],
+      "reponse": "l'orange",
+      "indice": "Le plateau le plus bas porte le plus lourd.",
+      "explication": "Le plateau de la pomme descend : la pomme est plus lourde. L'orange est plus légère.",
+      "verification": "Plateau bas = objet lourd : pomme plus lourde, donc orange plus légère",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-B-015",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-MA-21",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les masses »",
+      "consigne": "Range du plus léger au plus lourd.",
+      "consigneOrale": "Range du plus léger au plus lourd : un grain de riz, une feuille de papier, une pomme, un cartable plein, une voiture.",
+      "ordre": [
+        "un grain de riz",
+        "une feuille de papier",
+        "une pomme",
+        "un cartable plein",
+        "une voiture"
+      ],
+      "indice": "Pense à ce que tu peux porter d'une seule main.",
+      "explication": "Du plus léger au plus lourd : un grain de riz, une feuille de papier, une pomme, un cartable plein, une voiture.",
+      "verification": "Riz ≈ 0,03 g < feuille ≈ 5 g < pomme ≈ 150 g < cartable ≈ quelques kg < voiture ≈ 1 000 kg",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-B-016",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-21",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les masses »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Un objet grand est toujours plus lourd qu'un objet petit. Vrai ou faux ?",
+      "enonce": "Un objet grand est toujours plus lourd qu'un petit objet.",
+      "reponse": false,
+      "indice": "Pense à un gros ballon gonflé et à une petite bille en métal.",
+      "explication": "C'est faux : un gros ballon est léger, une petite bille en métal est plus lourde.",
+      "verification": "Contre-exemple : ballon gonflé (léger) / bille en métal (plus lourde)",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les longueurs »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Six centimètres, c'est plus long qu'un mètre. Vrai ou faux ?",
+      "enonce": "6 cm est plus long que 1 m.",
+      "reponse": false,
+      "indice": "Un mètre, c'est cent centimètres.",
+      "explication": "C'est faux : 1 m = 100 cm, c'est beaucoup plus long que 6 cm.",
+      "verification": "6 cm < 100 cm = 1 m",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-B-018",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les longueurs »",
+      "consigne": "Complète avec la bonne unité.",
+      "consigneOrale": "Complète avec la bonne unité : une règle plate d'écolier mesure trente… et une porte mesure deux… Tu as le choix entre centimètres, mètres et heures.",
+      "texte": "Une règle plate d'écolier mesure 30 ___ et une porte mesure 2 ___.",
+      "etiquettes": [
+        "cm",
+        "m",
+        "heures"
+      ],
+      "reponses": [
+        "cm",
+        "m"
+      ],
+      "indice": "Une règle est courte, une porte est haute.",
+      "explication": "Une règle fait 30 cm et une porte 2 m.",
+      "verification": "Règle d'écolier = 30 cm ; porte = 2 m (2 cm trop court, 30 m trop long, heures = durée)",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-B-019",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Le repérage dans le temps »",
+      "consigne": "Complète les aiguilles.",
+      "consigneOrale": "Quand il est huit heures pile, la petite aiguille est sur quel nombre ? Et la grande aiguille ? Tu as le choix entre huit, douze et quatre.",
+      "texte": "Quand il est 8 heures pile, la petite aiguille est sur le ___ et la grande aiguille est sur le ___.",
+      "etiquettes": [
+        "8",
+        "12",
+        "4"
+      ],
+      "reponses": [
+        "8",
+        "12"
+      ],
+      "indice": "La petite aiguille montre l'heure, la grande est tout en haut.",
+      "explication": "À 8 heures pile, la petite aiguille est sur le 8 et la grande sur le 12.",
+      "verification": "Heure entière : petite sur le nombre de l'heure (8), grande sur 12",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-B-020",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Le repérage dans le temps »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Il est dix heures pile. La petite aiguille est sur le deux. Vrai ou faux ?",
+      "enonce": "Il est 10 heures pile. La petite aiguille est sur le 2.",
+      "reponse": false,
+      "indice": "À 10 heures, la petite aiguille est sur le nombre de l'heure.",
+      "explication": "C'est faux : à 10 heures, la petite aiguille est sur le 10, et la grande sur le 12.",
+      "verification": "Heure entière : petite aiguille sur le nombre de l'heure (10), grande sur 12",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Le repérage dans le temps et les durées »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quelle heure est-il ?",
+      "consigneOrale": "La grande aiguille est sur le six. La petite aiguille est entre le trois et le quatre. Est-ce trois heures et demie, quatre heures et demie ou six heures ?",
+      "enonce": "Grande aiguille sur le 6, petite aiguille entre le 3 et le 4.",
+      "choix": [
+        "3 heures et demie",
+        "4 heures et demie",
+        "6 heures"
+      ],
+      "reponse": "3 heures et demie",
+      "indice": "Une demi-heure après 3 heures, la petite aiguille a fait la moitié du chemin vers le 4.",
+      "explication": "Il est 3 heures et demie : la grande aiguille est sur le 6 et la petite entre le 3 et le 4.",
+      "verification": "Grande aiguille sur 6 = 30 minutes ; petite entre 3 et 4 = 3 h 30",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Le repérage dans le temps et les durées »",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis la bonne durée.",
+      "consigneOrale": "Une demi-heure, c'est combien de minutes ? Est-ce trente minutes, quinze minutes ou soixante minutes ?",
+      "enonce": "Une demi-heure dure …",
+      "choix": [
+        "30 minutes",
+        "15 minutes",
+        "60 minutes"
+      ],
+      "reponse": "30 minutes",
+      "indice": "Une demi-heure, c'est la moitié d'une heure.",
+      "explication": "1 heure = 60 minutes, la moitié fait 30 minutes.",
+      "verification": "60 ÷ 2 = 30",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Le repérage dans le temps et les durées »",
+      "notionSuperieure": "CE1",
+      "consigne": "Complète.",
+      "consigneOrale": "Une heure, c'est combien de minutes ?",
+      "enonce": "1 h = … minutes",
+      "reponse": "60",
+      "reponsesAcceptees": [
+        "60"
+      ],
+      "clavier": "chiffres",
+      "indice": "C'est le nombre de minutes d'un tour complet de la grande aiguille.",
+      "explication": "1 heure = 60 minutes.",
+      "verification": "1 h = 60 min",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Le repérage dans le temps et les durées »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quelle heure est-il ?",
+      "consigneOrale": "La grande aiguille est sur le trois. La petite aiguille est juste après le trois. Est-ce trois heures et quart, trois heures et demie ou quatre heures ?",
+      "enonce": "Grande aiguille sur le 3, petite aiguille juste après le 3.",
+      "choix": [
+        "3 heures et quart",
+        "3 heures et demie",
+        "4 heures"
+      ],
+      "reponse": "3 heures et quart",
+      "indice": "Un quart d'heure, c'est quinze minutes : la grande aiguille est sur le 3.",
+      "explication": "Grande aiguille sur le 3 = 15 minutes : il est 3 heures et quart.",
+      "verification": "Grande aiguille sur 3 = 15 min ; petite juste après 3 = 3 h 15",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Le repérage dans le temps et les durées »",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis la bonne réponse.",
+      "consigneOrale": "Quatorze heures, c'est quelle heure de l'après-midi ? Est-ce deux heures, quatre heures ou douze heures ?",
+      "enonce": "14 h, c'est …",
+      "choix": [
+        "2 heures de l'après-midi",
+        "4 heures de l'après-midi",
+        "12 heures"
+      ],
+      "reponse": "2 heures de l'après-midi",
+      "indice": "Après 12 heures, enlève 12.",
+      "explication": "14 − 12 = 2 : 14 h, c'est 2 heures de l'après-midi.",
+      "verification": "14 − 12 = 2",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-F-006",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Le repérage dans le temps et les durées »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Treize heures, c'est une heure de l'après-midi. Vrai ou faux ?",
+      "enonce": "13 h, c'est 1 heure de l'après-midi.",
+      "reponse": true,
+      "indice": "Enlève 12 à treize.",
+      "explication": "C'est vrai : 13 − 12 = 1.",
+      "verification": "13 − 12 = 1",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-F-007",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Le repérage dans le temps et les durées »",
+      "notionSuperieure": "CE1",
+      "consigne": "Relie les deux écritures de la même heure.",
+      "consigneOrale": "Relie les deux façons de dire la même heure : quatorze heures, quinze heures, dix-huit heures, vingt heures.",
+      "paires": [
+        [
+          "14 h",
+          "2 heures de l'après-midi"
+        ],
+        [
+          "15 h",
+          "3 heures de l'après-midi"
+        ],
+        [
+          "18 h",
+          "6 heures du soir"
+        ],
+        [
+          "20 h",
+          "8 heures du soir"
+        ]
+      ],
+      "indice": "Enlève 12 au nombre.",
+      "explication": "14 − 12 = 2 ; 15 − 12 = 3 ; 18 − 12 = 6 ; 20 − 12 = 8.",
+      "verification": "14−12=2 ; 15−12=3 ; 18−12=6 ; 20−12=8",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-F-008",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les longueurs et les masses »",
+      "notionSuperieure": "CE1",
+      "consigne": "Complète.",
+      "consigneOrale": "Un kilomètre, c'est combien de mètres ?",
+      "enonce": "1 km = … m",
+      "reponse": "1000",
+      "reponsesAcceptees": [
+        "1000"
+      ],
+      "clavier": "chiffres",
+      "indice": "Kilo veut dire « mille ».",
+      "explication": "1 km = 1 000 m.",
+      "verification": "1 km = 1 000 m",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les longueurs et les masses »",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis la bonne unité.",
+      "consigneOrale": "Pour mesurer la distance entre deux villes, on utilise quelle unité ? Les kilomètres, les mètres ou les centimètres ?",
+      "enonce": "La distance entre deux villes se mesure en …",
+      "choix": [
+        "km",
+        "m",
+        "cm"
+      ],
+      "reponse": "km",
+      "indice": "C'est une très grande distance.",
+      "explication": "Pour de grandes distances, on utilise le kilomètre (km).",
+      "verification": "Grandes distances routières : km",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-F-010",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-21",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les longueurs et les masses »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Un kilogramme, c'est mille grammes. Vrai ou faux ?",
+      "enonce": "1 kg = 1 000 g",
+      "reponse": true,
+      "indice": "Kilo veut dire « mille ».",
+      "explication": "C'est vrai : 1 kg = 1 000 g.",
+      "verification": "1 kg = 1 000 g",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-21",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les longueurs et les masses »",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis la bonne masse.",
+      "consigneOrale": "Un paquet de sucre pèse combien ? Est-ce un kilogramme, un gramme ou dix kilogrammes ?",
+      "enonce": "Un paquet de sucre pèse …",
+      "choix": [
+        "1 kg",
+        "1 g",
+        "10 kg"
+      ],
+      "reponse": "1 kg",
+      "indice": "Un gramme, c'est très léger ; dix kilos, tu ne le porterais pas d'une main.",
+      "explication": "Un paquet de sucre pèse 1 kg.",
+      "verification": "Paquet de sucre standard = 1 kg",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-F-012",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les longueurs et les masses »",
+      "notionSuperieure": "CE1",
+      "consigne": "Calcule en centimètres.",
+      "consigneOrale": "Un mètre plus quarante-six centimètres, ça fait combien de centimètres ?",
+      "enonce": "1 m + 46 cm = … cm",
+      "reponse": "146",
+      "reponsesAcceptees": [
+        "146"
+      ],
+      "clavier": "chiffres",
+      "indice": "Change d'abord 1 m en centimètres.",
+      "explication": "1 m = 100 cm, et 100 cm + 46 cm = 146 cm.",
+      "verification": "100 + 46 = 146",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-F-013",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-20",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les longueurs et les masses »",
+      "notionSuperieure": "CE1",
+      "consigne": "Complète.",
+      "consigneOrale": "Deux mètres, c'est combien de centimètres ?",
+      "enonce": "2 m = … cm",
+      "reponse": "200",
+      "reponsesAcceptees": [
+        "200"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un mètre fait cent centimètres.",
+      "explication": "1 m = 100 cm, donc 2 m = 100 + 100 = 200 cm.",
+      "verification": "2 × 100 = 200",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-21",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les longueurs et les masses »",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis la bonne masse.",
+      "consigneOrale": "Une pomme pèse environ combien ? Est-ce cent cinquante grammes, cent cinquante kilogrammes ou quinze kilogrammes ?",
+      "enonce": "Une pomme pèse environ …",
+      "choix": [
+        "150 g",
+        "150 kg",
+        "15 kg"
+      ],
+      "reponse": "150 g",
+      "indice": "Une pomme tient dans une main.",
+      "explication": "Une pomme pèse environ 150 g.",
+      "verification": "Pomme moyenne ≈ 150 g ; 15 kg et 150 kg = plus lourds qu'un enfant",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-F-015",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Le repérage dans le temps et les durées »",
+      "notionSuperieure": "CE1",
+      "consigne": "Complète.",
+      "consigneOrale": "Seize heures, c'est quelle heure de l'après-midi ?",
+      "enonce": "16 h = … heures de l'après-midi",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Enlève 12 à seize.",
+      "explication": "16 − 12 = 4 : 16 h, c'est 4 heures de l'après-midi.",
+      "verification": "16 − 12 = 4",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-F-016",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Le repérage dans le temps et les durées »",
+      "notionSuperieure": "CE1",
+      "consigne": "Range du plus court au plus long.",
+      "consigneOrale": "Range du plus court au plus long : une minute, un quart d'heure, une demi-heure, une heure.",
+      "ordre": [
+        "1 minute",
+        "un quart d'heure",
+        "une demi-heure",
+        "une heure"
+      ],
+      "indice": "Un quart d'heure, c'est quinze minutes.",
+      "explication": "1 minute, puis 15 minutes, puis 30 minutes, puis 60 minutes.",
+      "verification": "1 < 15 < 30 < 60 minutes",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-F-017",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Le repérage dans le temps et les durées »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Un quart d'heure dure quinze minutes. Vrai ou faux ?",
+      "enonce": "Un quart d'heure dure 15 minutes.",
+      "reponse": true,
+      "indice": "Quatre quarts d'heure font une heure.",
+      "explication": "C'est vrai : 60 ÷ 4 = 15.",
+      "verification": "60 ÷ 4 = 15",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-F-018",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CP-MA-21",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les longueurs et les masses »",
+      "notionSuperieure": "CE1",
+      "consigne": "Relie les égalités.",
+      "consigneOrale": "Relie chaque mesure à ce qu'elle vaut : un kilomètre, un kilogramme, un mètre, une heure.",
+      "paires": [
+        [
+          "1 km",
+          "1 000 m"
+        ],
+        [
+          "1 kg",
+          "1 000 g"
+        ],
+        [
+          "1 m",
+          "100 cm"
+        ],
+        [
+          "1 h",
+          "60 min"
+        ]
+      ],
+      "indice": "Kilo veut dire « mille ».",
+      "explication": "1 km = 1 000 m ; 1 kg = 1 000 g ; 1 m = 100 cm ; 1 h = 60 min.",
+      "verification": "Égalités usuelles du programme CE1",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-F-019",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-23",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Le repérage dans le temps et les durées »",
+      "notionSuperieure": "CE1",
+      "consigne": "Calcule en minutes.",
+      "consigneOrale": "Une demi-heure plus une demi-heure, ça fait combien de minutes ?",
+      "enonce": "Une demi-heure + une demi-heure = … minutes",
+      "reponse": "60",
+      "reponsesAcceptees": [
+        "60"
+      ],
+      "clavier": "chiffres",
+      "indice": "Une demi-heure, c'est trente minutes.",
+      "explication": "30 + 30 = 60 minutes, soit une heure.",
+      "verification": "30 + 30 = 60",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P09-F-020",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-MA-21",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les longueurs et les masses »",
+      "notionSuperieure": "CE1",
+      "consigne": "Complète les égalités.",
+      "consigneOrale": "Complète : un kilogramme égale combien de grammes ? Un mètre égale combien de centimètres ? Tu as le choix entre mille, cent et dix.",
+      "texte": "1 kg = ___ g et 1 m = ___ cm.",
+      "etiquettes": [
+        "1000",
+        "100",
+        "10"
+      ],
+      "reponses": [
+        "1000",
+        "100"
+      ],
+      "indice": "Le kilo est la plus grosse unité des deux.",
+      "explication": "1 kg = 1 000 g et 1 m = 100 cm.",
+      "verification": "1 kg = 1 000 g ; 1 m = 100 cm",
+      "statut": "relu"
+    }
+  ]
+}
