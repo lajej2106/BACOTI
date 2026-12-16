@@ -850,6 +850,428 @@
         "il n'a plus besoin de dormir"
       ],
       "reponse": "à effort égal, sa fréquence cardiaque monte moins"
+    },
+    {
+      "id": "3E-SVT-P08-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-17",
+      "source": "Programme de PSE de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019, module A3 « L'activité physique »",
+      "notionSuperieure": "2de pro",
+      "consigne": "Notion de 2de pro. Choisis la bonne réponse.",
+      "enonce": "Quelle propriété du muscle lui permet de se raccourcir ?",
+      "indice": "Pense au verbe « se contracter ».",
+      "explication": "La contractilité est la capacité du muscle à se raccourcir. L'excitabilité est la capacité à réagir à une stimulation, l'élasticité à reprendre sa longueur après un étirement, la tonicité à rester légèrement contracté au repos.",
+      "verification": "PSE 2de pro A3 : « Excitabilité, Contractilité, Élasticité, Tonicité » ; définitions usuelles de physiologie musculaire.",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "choix": [
+        "la contractilité",
+        "l'élasticité",
+        "l'excitabilité",
+        "la tonicité"
+      ],
+      "reponse": "la contractilité"
+    },
+    {
+      "id": "3E-SVT-P08-F-002",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-SVT-17",
+      "source": "Programme de PSE de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019, module A3 « L'activité physique »",
+      "notionSuperieure": "2de pro",
+      "consigne": "Notion de 2de pro. Relie chaque propriété du muscle à sa définition.",
+      "indice": "Une propriété parle de réagir, une de se raccourcir, une de reprendre sa forme, une de rester prêt au repos.",
+      "explication": "Excitabilité : réagir à une stimulation nerveuse. Contractilité : se raccourcir. Élasticité : reprendre sa longueur après un étirement. Tonicité : légère contraction permanente, même au repos.",
+      "verification": "PSE 2de pro A3 : propriétés du muscle strié squelettique ; définitions usuelles de physiologie musculaire.",
+      "statut": "relu",
+      "paires": [
+        [
+          "Excitabilité",
+          "réagir à une stimulation nerveuse"
+        ],
+        [
+          "Contractilité",
+          "se raccourcir"
+        ],
+        [
+          "Élasticité",
+          "reprendre sa longueur après un étirement"
+        ],
+        [
+          "Tonicité",
+          "rester légèrement contracté au repos"
+        ]
+      ]
+    },
+    {
+      "id": "3E-SVT-P08-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-17",
+      "source": "Programme de PSE de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019, module A3 « L'activité physique »",
+      "notionSuperieure": "2de pro",
+      "consigne": "Notion de 2de pro. Choisis la bonne réponse.",
+      "enonce": "Un muscle qui travaille consomme du dioxygène et du glucose. Que produit-il en plus du mouvement ?",
+      "indice": "Pense à ce que tu rejettes en respirant et à ce que tu ressens sur la peau après l'effort.",
+      "explication": "Un muscle qui travaille rejette du dioxyde de carbone, évacué par le sang puis les poumons, et produit de la chaleur : c'est pour cela qu'on a chaud à l'effort.",
+      "verification": "PSE 2de pro A3 : « Consommation d'énergie, Production de déchets » ; cohérent avec le programme de cycle 4 (dioxyde de carbone rejeté, p. 113).",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "choix": [
+        "du dioxyde de carbone et de la chaleur",
+        "du dioxygène et du glucose",
+        "de l'eau pure uniquement",
+        "de l'hémoglobine"
+      ],
+      "reponse": "du dioxyde de carbone et de la chaleur"
+    },
+    {
+      "id": "3E-SVT-P08-F-004",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-17",
+      "source": "Programme de PSE de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019, module A3 « L'activité physique »",
+      "notionSuperieure": "2de pro",
+      "consigne": "Notion de 2de pro. Vrai ou faux ?",
+      "enonce": "Dans un muscle qui travaille, la plus grande partie de l'énergie consommée est libérée sous forme de chaleur.",
+      "indice": "Le corps se réchauffe pendant l'effort.",
+      "explication": "Vrai : le rendement du muscle est faible (environ un quart de l'énergie devient du travail mécanique), le reste est de la chaleur. C'est pourquoi on a chaud à l'effort.",
+      "verification": "PSE 2de pro A3 (énergie, déchets, thermorégulation) ; rendement brut du muscle d'environ 25 % (Andersen et Saltin, 1985 ; cours de physiologie : 25 à 30 % en travail, 70 à 75 % en chaleur), donc environ les trois quarts en chaleur.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P08-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-17",
+      "source": "Programme de PSE de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019, module A3 « L'activité physique »",
+      "notionSuperieure": "2de pro",
+      "consigne": "Notion de 2de pro. Choisis la bonne réponse.",
+      "enonce": "Que désigne la thermorégulation ?",
+      "indice": "Le préfixe « thermo » parle de chaleur.",
+      "explication": "La thermorégulation est l'ensemble des mécanismes qui maintiennent la température interne du corps proche de 37 °C malgré les variations de chaleur produite ou du milieu.",
+      "verification": "PSE 2de pro A3 : « Thermorégulation » ; température interne humaine voisine de 37 °C (fait établi).",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "choix": [
+        "le maintien de la température interne du corps autour de 37 °C",
+        "la production de chaleur uniquement",
+        "la mesure de la fréquence cardiaque",
+        "la baisse de la température au repos"
+      ],
+      "reponse": "le maintien de la température interne du corps autour de 37 °C"
+    },
+    {
+      "id": "3E-SVT-P08-F-006",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "3E-SVT-17",
+      "source": "Programme de PSE de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019, module A3 « L'activité physique »",
+      "notionSuperieure": "2de pro",
+      "consigne": "Notion de 2de pro. Remets dans l'ordre ce qui se passe quand tu cours et que ton corps garde sa température.",
+      "indice": "Commence par le muscle qui travaille et finis par la température qui reste stable.",
+      "explication": "Le muscle produit de la chaleur, la température tend à monter, le corps transpire, l'évaporation de la sueur refroidit la peau et la température reste proche de 37 °C.",
+      "verification": "PSE 2de pro A3 : « Thermorégulation » ; la sueur qui s'évapore consomme de la chaleur (fait établi).",
+      "statut": "relu",
+      "ordre": [
+        "Les muscles qui travaillent produisent de la chaleur",
+        "La température du corps tend à monter",
+        "La peau transpire et les vaisseaux de la peau se dilatent",
+        "La sueur s'évapore et refroidit le corps",
+        "La température reste proche de 37 °C"
+      ]
+    },
+    {
+      "id": "3E-SVT-P08-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-19",
+      "source": "Programme de PSE de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019, module A3 « L'activité physique »",
+      "notionSuperieure": "2de pro",
+      "consigne": "Notion de 2de pro. Choisis la bonne réponse.",
+      "enonce": "Qu'est-ce que la sédentarité ?",
+      "indice": "Elle ne se réduit pas à « ne pas faire de sport ».",
+      "explication": "La sédentarité est le fait de passer beaucoup de temps éveillé en position assise ou allongée, avec une très faible dépense d'énergie.",
+      "verification": "PSE 2de pro A3 : « Activité physique, Sédentarité » ; OMS, Lignes directrices sur l'activité physique et la sédentarité (2020) : comportement en éveil, assis ou allongé, dépense d'énergie très faible (1,5 MET au plus).",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "choix": [
+        "rester longtemps éveillé, assis ou allongé, avec très peu de dépense d'énergie",
+        "ne jamais faire de sport",
+        "dormir plus de dix heures par nuit",
+        "faire des efforts très courts et très intenses"
+      ],
+      "reponse": "rester longtemps éveillé, assis ou allongé, avec très peu de dépense d'énergie"
+    },
+    {
+      "id": "3E-SVT-P08-F-008",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-19",
+      "source": "Programme de PSE de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019, module A3 « L'activité physique »",
+      "notionSuperieure": "2de pro",
+      "consigne": "Notion de 2de pro. Vrai ou faux ?",
+      "enonce": "Selon l'OMS, pratiquer une activité physique ne suffit pas : il faut aussi limiter le temps passé assis, surtout devant les écrans de loisirs.",
+      "indice": "Les recommandations portent sur deux choses.",
+      "explication": "Vrai : l'OMS recommande, pour les 5 à 17 ans, au moins 60 minutes par jour d'activité physique et de limiter le temps de sédentarité, notamment le temps de loisirs devant un écran.",
+      "verification": "PSE 2de pro A3 (repérage des bienfaits et risques de la sédentarité, guide OMS) ; OMS, Lignes directrices sur l'activité physique et la sédentarité, 2020.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P08-F-009",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "3E-SVT-19",
+      "source": "Programme de PSE de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019, module A2 « Rythmes biologiques, sommeil »",
+      "notionSuperieure": "2de pro",
+      "consigne": "Notion de 2de pro. Remets dans l'ordre les phases d'un cycle de sommeil.",
+      "indice": "On s'endort doucement, on passe par le sommeil le plus profond, puis vient la phase des rêves.",
+      "explication": "Un cycle commence par l'endormissement, puis le sommeil lent léger, le sommeil lent profond (récupération physique) et le sommeil paradoxal (rêves). Une nuit compte plusieurs cycles.",
+      "verification": "PSE 2de pro A2 : « Phases du sommeil, Récupération physique, Récupération mentale » ; enchaînement classique d'un cycle de sommeil (fait établi).",
+      "statut": "relu",
+      "ordre": [
+        "Endormissement",
+        "Sommeil lent léger",
+        "Sommeil lent profond",
+        "Sommeil paradoxal"
+      ]
+    },
+    {
+      "id": "3E-SVT-P08-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-19",
+      "source": "Programme de PSE de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019, module A2 « Rythmes biologiques, sommeil »",
+      "notionSuperieure": "2de pro",
+      "consigne": "Notion de 2de pro. Choisis la bonne réponse.",
+      "enonce": "Quelle hormone, sécrétée surtout la nuit, aide à synchroniser l'horloge biologique avec l'alternance jour-nuit ?",
+      "indice": "Sa sécrétion est freinée par la lumière.",
+      "explication": "La mélatonine est sécrétée surtout la nuit, quand il fait sombre ; elle signale au corps que c'est la nuit et favorise l'endormissement.",
+      "verification": "PSE 2de pro A2 : « Rythmes biologiques, Horloge biologique, mélatonine ».",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "choix": [
+        "la mélatonine",
+        "l'insuline",
+        "la testostérone",
+        "l'adrénaline"
+      ],
+      "reponse": "la mélatonine"
+    },
+    {
+      "id": "3E-SVT-P08-F-011",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-19",
+      "source": "Programme de PSE de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019, module A2 « Rythmes biologiques, sommeil »",
+      "notionSuperieure": "2de pro",
+      "consigne": "Notion de 2de pro. Vrai ou faux ?",
+      "enonce": "La lumière des écrans le soir peut retarder la sécrétion de mélatonine et donc l'endormissement.",
+      "indice": "La lumière indique au corps que ce n'est pas encore la nuit.",
+      "explication": "Vrai : la lumière, notamment la lumière bleue des écrans, retarde la sécrétion de mélatonine ; c'est pourquoi on conseille d'éviter les écrans avant le coucher.",
+      "verification": "PSE 2de pro A2 : « Hygiène du sommeil » (stimulants, alcool, écrans) ; EHESP, fiche EnCLASS 2018 « Sommeil » : la lumière bleue des écrans retarde la sécrétion de mélatonine ; Académie nationale de médecine, communiqué du 8 février 2023.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P08-F-012",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "3E-SVT-18",
+      "source": "Programme de PSE de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019, module A4 « Les addictions »",
+      "notionSuperieure": "2de pro",
+      "consigne": "Notion de 2de pro. Complète la phrase avec les bons mots.",
+      "indice": "Le premier neurone « envoie » une petite molécule à son voisin.",
+      "explication": "Entre deux neurones, la zone de contact est la synapse. Le message nerveux y passe sous forme chimique : le premier neurone libère un neurotransmetteur qui se fixe sur le neurone suivant.",
+      "verification": "PSE 2de pro A4 : « Synapse, Neurotransmetteur, Message nerveux » ; notion de neurobiologie de base (fait établi).",
+      "statut": "relu",
+      "texte": "Entre deux neurones, la zone de contact est la ___ : le premier neurone y libère un ___ qui se fixe sur le neurone suivant.",
+      "etiquettes": [
+        "synapse",
+        "neurotransmetteur",
+        "nerf",
+        "anticorps"
+      ],
+      "reponses": [
+        "synapse",
+        "neurotransmetteur"
+      ]
+    },
+    {
+      "id": "3E-SVT-P08-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-18",
+      "source": "Programme de PSE de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019, module A4 « Les addictions »",
+      "notionSuperieure": "2de pro",
+      "consigne": "Notion de 2de pro. Choisis la bonne réponse.",
+      "enonce": "Quel neurotransmetteur est particulièrement impliqué dans le circuit de la récompense du cerveau ?",
+      "indice": "C'est la molécule du « plaisir » et de la motivation.",
+      "explication": "Le circuit de la récompense fait intervenir la dopamine, libérée notamment dans le noyau accumbens lors d'une expérience agréable ou attendue.",
+      "verification": "PSE 2de pro A4 : « Circuit de la récompense » ; Inserm et sante.fr (« Addictions : du plaisir à la dépendance »).",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "choix": [
+        "la dopamine",
+        "l'insuline",
+        "l'hémoglobine",
+        "la kératine"
+      ],
+      "reponse": "la dopamine"
+    },
+    {
+      "id": "3E-SVT-P08-F-014",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-18",
+      "source": "Programme de PSE de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019, module A4 « Les addictions »",
+      "notionSuperieure": "2de pro",
+      "consigne": "Notion de 2de pro. Vrai ou faux ?",
+      "enonce": "Les substances psychoactives agissent en modifiant la communication entre les neurones.",
+      "indice": "Pense à la synapse et aux neurotransmetteurs.",
+      "explication": "Vrai : une substance psychoactive modifie le fonctionnement des synapses, par exemple en amplifiant l'activité des neurones du circuit de la récompense.",
+      "verification": "PSE 2de pro A4 : « Substances psychoactives, Synapse, Neurotransmetteur » ; Sorbonne Université, « Les addictions, comment ça marche ? ».",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P08-F-015",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "3E-SVT-19",
+      "source": "Programme de PSE de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019, module A4 « Les addictions »",
+      "notionSuperieure": "2de pro",
+      "consigne": "Notion de 2de pro. Remets dans l'ordre comment une dépendance peut s'installer.",
+      "indice": "Cela commence par une première consommation et finit par une perte de contrôle.",
+      "explication": "Une substance active le circuit de la récompense ; la consommation se répète ; le cerveau s'adapte et il faut plus de substance pour le même effet ; la dépendance s'installe.",
+      "verification": "PSE 2de pro A4 : « Circuit de la récompense, Dépendance » ; Inserm (sante.fr, « Addictions : du plaisir à la dépendance ») : stades de l'addiction, tolérance par baisse de la dopamine libérée.",
+      "statut": "relu",
+      "ordre": [
+        "Une substance active le circuit de la récompense",
+        "La consommation se répète",
+        "Le cerveau s'adapte : il faut plus de substance pour le même effet",
+        "La dépendance s'installe : l'envie devient difficile à contrôler"
+      ]
+    },
+    {
+      "id": "3E-SVT-P08-F-016",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-SVT-19",
+      "source": "Programme de PSE de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019, module A4 « Les addictions »",
+      "notionSuperieure": "2de pro",
+      "consigne": "Notion de 2de pro. Range chaque facteur de risque d'addiction : lié à la personne, à son environnement ou au produit ?",
+      "indice": "Trois catégories : la personne, ce qui l'entoure, la substance elle-même.",
+      "explication": "Les facteurs de risque se classent en trois catégories : liés à l'individu, à l'environnement et au produit. Ce sont des risques, pas une fatalité.",
+      "verification": "PSE 2de pro A4 : « Facteurs de risque addictif » (individu, environnement, produit) ; classement usuel en addictologie.",
+      "statut": "relu",
+      "bacs": [
+        "Individu",
+        "Environnement",
+        "Produit"
+      ],
+      "cartes": [
+        {
+          "texte": "Mal-être ou anxiété importante",
+          "bac": "Individu"
+        },
+        {
+          "texte": "Entourage qui consomme",
+          "bac": "Environnement"
+        },
+        {
+          "texte": "Pression du groupe d'amis",
+          "bac": "Environnement"
+        },
+        {
+          "texte": "Produit au fort pouvoir addictif",
+          "bac": "Produit"
+        },
+        {
+          "texte": "Effet très rapide du produit",
+          "bac": "Produit"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P08-F-017",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-SVT-19",
+      "source": "Programme de PSE de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019, module A4 « Les addictions »",
+      "notionSuperieure": "2de pro",
+      "consigne": "Notion de 2de pro. Range chaque effet : immédiat ou à long terme ?",
+      "indice": "L'effet immédiat se voit pendant ou juste après la consommation.",
+      "explication": "L'alcool ralentit les réactions et le cannabis perturbe la mémoire à court terme et la concentration tout de suite. À long terme, l'alcool peut abîmer le foie et le cannabis augmente le risque de troubles psychiques.",
+      "verification": "PSE 2de pro A4 : « Effets immédiats, Effets à long terme » (alcool, cannabis) ; Drogues info service et Santé publique France (cannabis : concentration, mémoire à court terme, troubles psychiatriques) ; alcool : atteintes du foie (Santé publique France).",
+      "statut": "relu",
+      "bacs": [
+        "Effet immédiat",
+        "Effet à long terme"
+      ],
+      "cartes": [
+        {
+          "texte": "Réactions ralenties (alcool)",
+          "bac": "Effet immédiat"
+        },
+        {
+          "texte": "Mémoire à court terme perturbée (cannabis)",
+          "bac": "Effet immédiat"
+        },
+        {
+          "texte": "Atteinte du foie (alcool)",
+          "bac": "Effet à long terme"
+        },
+        {
+          "texte": "Risque accru de troubles psychiques (cannabis)",
+          "bac": "Effet à long terme"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P08-F-018",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-19",
+      "source": "Programme de PSE de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019, module A4 « Les addictions »",
+      "notionSuperieure": "2de pro",
+      "consigne": "Notion de 2de pro. Choisis la bonne réponse.",
+      "enonce": "Qu'est-ce que la polyconsommation ?",
+      "indice": "Le préfixe « poly » veut dire « plusieurs ».",
+      "explication": "La polyconsommation est la consommation de plusieurs substances psychoactives, en même temps ou successivement ; elle cumule les risques de chaque produit.",
+      "verification": "PSE 2de pro A4 : « Polyconsommation ».",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "choix": [
+        "consommer plusieurs substances psychoactives",
+        "consommer une seule substance de façon régulière",
+        "arrêter plusieurs substances à la fois",
+        "consommer une substance interdite uniquement"
+      ],
+      "reponse": "consommer plusieurs substances psychoactives"
+    },
+    {
+      "id": "3E-SVT-P08-F-019",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-19",
+      "source": "Programme de PSE de 2de professionnelle, arrêté du 3 avril 2019, BO spécial n° 5 du 11 avril 2019, module A4 « Les addictions »",
+      "notionSuperieure": "2de pro",
+      "consigne": "Notion de 2de pro. Vrai ou faux ?",
+      "enonce": "Une addiction peut exister sans substance, par exemple avec un usage excessif des jeux vidéo.",
+      "indice": "Le mot « addiction » ne désigne pas que des produits.",
+      "explication": "Vrai : on parle d'addiction comportementale. L'OMS a reconnu le trouble du jeu vidéo dans sa classification des maladies (CIM-11).",
+      "verification": "PSE 2de pro A4 : « Addiction » (types d'addiction) ; OMS, CIM-11, code 6C51 « trouble du jeu vidéo », classé dans les troubles dus à des comportements addictifs ; CIM-11 en vigueur depuis le 1er janvier 2022.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": true
     }
   ]
 }
