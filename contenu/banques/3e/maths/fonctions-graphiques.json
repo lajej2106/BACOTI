@@ -1,0 +1,1175 @@
+{
+  "plateau": {
+    "id": "3e-maths-fonctions-graphiques",
+    "titre": "Fonctions et graphiques",
+    "niveau": "3e",
+    "matiere": "maths",
+    "attendus": [
+      "3E-MA-19",
+      "3E-MA-21",
+      "3E-MA-22",
+      "3E-MA-23",
+      "3E-MA-24"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-MA-P05-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-21",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne valeur.",
+      "enonce": "f(x) = 3x − 2. Quelle est l’image de 4 par f ?",
+      "choix": [
+        "10",
+        "12",
+        "14",
+        "6"
+      ],
+      "reponse": "10",
+      "indice": "Remplace x par 4 dans la formule.",
+      "explication": "f(4) = 3 × 4 − 2 = 12 − 2 = 10.",
+      "verification": "3 × 4 = 12 ; 12 − 2 = 10.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-N-002",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-21",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "g(x) = −2x + 5. Calcule g(3).",
+      "reponse": "−1",
+      "reponsesAcceptees": [
+        "−1",
+        "-1"
+      ],
+      "clavier": "calcul",
+      "indice": "Remplace x par 3 ; attention au signe du produit.",
+      "explication": "g(3) = −2 × 3 + 5 = −6 + 5 = −1.",
+      "verification": "−2 × 3 = −6 ; −6 + 5 = −1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-21",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Si f(2) = 7, alors 2 est l’image de 7 par f.",
+      "reponse": false,
+      "indice": "Dans f(2) = 7, quel nombre est de départ, lequel est d’arrivée ?",
+      "explication": "f(2) = 7 veut dire : 7 est l’image de 2, et 2 est un antécédent de 7. L’énoncé inverse les rôles.",
+      "verification": "f(a) = b : b est l’image de a ; a est un antécédent de b.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-21",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la phrase juste.",
+      "enonce": "On sait que h(5) = 12.",
+      "choix": [
+        "5 est l’image de 12",
+        "12 est un antécédent de 5",
+        "5 est l’image de 5",
+        "12 est l’image de 5"
+      ],
+      "reponse": "12 est l’image de 5",
+      "indice": "Le nombre écrit entre parenthèses est le nombre de départ.",
+      "explication": "h(5) = 12 : on part de 5 et on arrive à 12. 12 est donc l’image de 5.",
+      "verification": "h(a) = b : b est l’image de a.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-N-005",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-21",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Lis le tableau.",
+      "enonce": "Tableau de valeurs de f : x = 0, 1, 2, 3 donne f(x) = 4, 7, 10, 13. Quelle est l’image de 2 ?",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche la colonne où x vaut 2.",
+      "explication": "Quand x = 2, le tableau donne f(2) = 10.",
+      "verification": "Colonne x = 2 : f(2) = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-N-006",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-21",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Lis le tableau.",
+      "enonce": "Tableau de valeurs de f : x = 0, 1, 2, 3 donne f(x) = 4, 7, 10, 13. Quel est l’antécédent de 13 ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche la colonne où f(x) vaut 13, puis lis x.",
+      "explication": "f(3) = 13 : l’antécédent de 13 est 3.",
+      "verification": "Colonne f(x) = 13 : x = 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-19",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne fonction.",
+      "enonce": "Le prix est proportionnel à la masse : 3 kg coûtent 12 €. Quelle fonction donne le prix p(x) de x kg ?",
+      "choix": [
+        "p(x) = x + 9",
+        "p(x) = 12x",
+        "p(x) = 4x",
+        "p(x) = x/4"
+      ],
+      "reponse": "p(x) = 4x",
+      "indice": "Combien coûte 1 kg ?",
+      "explication": "1 kg coûte 12 ÷ 3 = 4 €, donc p(x) = 4x. C’est une fonction linéaire.",
+      "verification": "4 × 3 = 12 : p(3) = 12 € est bien le prix donné.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-N-008",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-19",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "f est une fonction linéaire : f(x) = ax. On sait que f(5) = 20. Quelle est la valeur de a ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "a × 5 = 20.",
+      "explication": "f(5) = a × 5 = 20, donc a = 20 ÷ 5 = 4.",
+      "verification": "4 × 5 = 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-N-009",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-19",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La fonction x ↦ 5x + 2 est une fonction linéaire.",
+      "reponse": false,
+      "indice": "Une fonction linéaire s’écrit ax, sans nombre ajouté.",
+      "explication": "x ↦ 5x + 2 est une fonction affine. Elle n’est linéaire que si le nombre ajouté vaut 0 (ici 2).",
+      "verification": "f(0) = 2 ≠ 0 alors qu’une fonction linéaire donne f(0) = 0.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-N-010",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-23",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La représentation graphique d’une fonction linéaire est une droite qui passe par l’origine du repère.",
+      "reponse": true,
+      "indice": "Quelle est l’image de 0 par une fonction linéaire ?",
+      "explication": "f(x) = ax donne f(0) = 0 : le point (0 ; 0) est sur la droite.",
+      "verification": "a × 0 = 0.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-23",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne valeur. (Le coefficient directeur est le nombre devant x.)",
+      "enonce": "f(x) = −4x + 1. Quel est le coefficient directeur de f ?",
+      "choix": [
+        "1",
+        "4",
+        "−4",
+        "−1"
+      ],
+      "reponse": "−4",
+      "indice": "C’est le nombre qui multiplie x, avec son signe.",
+      "explication": "Dans f(x) = ax + b, a est le coefficient directeur : ici a = −4.",
+      "verification": "f(x) = −4x + 1 : a = −4, b = 1.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-23",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne valeur. (L’ordonnée à l’origine est l’ordonnée du point où la droite coupe l’axe vertical.)",
+      "enonce": "f(x) = 5x − 7. Quelle est l’ordonnée à l’origine de la droite ?",
+      "choix": [
+        "5",
+        "7",
+        "−5",
+        "−7"
+      ],
+      "reponse": "−7",
+      "indice": "C’est f(0) : remplace x par 0.",
+      "explication": "f(0) = 5 × 0 − 7 = −7. La droite coupe l’axe vertical au point (0 ; −7).",
+      "verification": "f(0) = −7.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-N-013",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-MA-23",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Relie chaque fonction au point où sa droite coupe l’axe vertical.",
+      "paires": [
+        [
+          "f(x) = 2x + 1",
+          "(0 ; 1)"
+        ],
+        [
+          "g(x) = −x + 4",
+          "(0 ; 4)"
+        ],
+        [
+          "h(x) = 3x − 5",
+          "(0 ; −5)"
+        ],
+        [
+          "k(x) = 7x",
+          "(0 ; 0)"
+        ]
+      ],
+      "indice": "Le point d’abscisse 0 : calcule f(0).",
+      "explication": "Pour chaque fonction, l’ordonnée à l’origine est f(0) : 1, 4, −5 et 0.",
+      "verification": "f(0) = 1 ; g(0) = 4 ; h(0) = −5 ; k(0) = 0.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-N-014",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-22",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Résous.",
+      "enonce": "f(x) = 2x + 5. Quel est l’antécédent de 11 par f ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Résous 2x + 5 = 11.",
+      "explication": "2x + 5 = 11 donc 2x = 6 et x = 3.",
+      "verification": "f(3) = 2 × 3 + 5 = 11.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-N-015",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-22",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Résous.",
+      "enonce": "g(x) = 3x − 4. Quel est l’antécédent de 8 par g ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Résous 3x − 4 = 8.",
+      "explication": "3x − 4 = 8 donc 3x = 12 et x = 4.",
+      "verification": "g(4) = 3 × 4 − 4 = 8.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-N-016",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-22",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Résous.",
+      "enonce": "h(x) = −2x + 6. Quel est l’antécédent de 2 par h ?",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Résous −2x + 6 = 2.",
+      "explication": "−2x + 6 = 2 donc −2x = −4 et x = 2.",
+      "verification": "h(2) = −2 × 2 + 6 = 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-22",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne valeur.",
+      "enonce": "f(x) = 5x − 1. Quel est l’antécédent de 14 par f ?",
+      "choix": [
+        "3",
+        "69",
+        "15",
+        "2,6"
+      ],
+      "reponse": "3",
+      "indice": "Tu cherches x tel que f(x) = 14, pas f(14).",
+      "explication": "5x − 1 = 14 donc 5x = 15 et x = 3.",
+      "verification": "f(3) = 5 × 3 − 1 = 14 ; et f(14) = 69 est l’image de 14, pas son antécédent.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-24",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne fonction.",
+      "enonce": "Un forfait coûte 5 € d’abonnement plus 2 € par séance. Quelle fonction donne le coût f(x) pour x séances ?",
+      "choix": [
+        "f(x) = 5x + 2",
+        "f(x) = 2x + 5",
+        "f(x) = 7x",
+        "f(x) = 2x"
+      ],
+      "reponse": "f(x) = 2x + 5",
+      "indice": "Quelle partie dépend du nombre de séances, quelle partie est fixe ?",
+      "explication": "2 € par séance : 2x. 5 € d’abonnement, payés une fois : + 5. Donc f(x) = 2x + 5.",
+      "verification": "Pour 3 séances : 2 × 3 + 5 = 11 € = 5 + 3 × 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-N-019",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-MA-24",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Complète la formule avec les bonnes étiquettes.",
+      "enonce": "Une piscine coûte 3 € par entrée plus 10 € d’abonnement. Le coût de x entrées est f(x).",
+      "texte": "f(x) = ___ x + ___",
+      "etiquettes": [
+        "3",
+        "10",
+        "13",
+        "30"
+      ],
+      "reponses": [
+        "3",
+        "10"
+      ],
+      "indice": "Le prix d’une entrée multiplie x ; l’abonnement s’ajoute.",
+      "explication": "Chaque entrée coûte 3 € : 3x. L’abonnement de 10 € s’ajoute une seule fois : f(x) = 3x + 10.",
+      "verification": "Pour 2 entrées : 3 × 2 + 10 = 16 = 10 + 3 + 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-24",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "Le coût de x entrées est f(x) = 3x + 10 (en euros). Combien coûtent 6 entrées ?",
+      "reponse": "28",
+      "reponsesAcceptees": [
+        "28"
+      ],
+      "clavier": "chiffres",
+      "indice": "Remplace x par 6.",
+      "explication": "f(6) = 3 × 6 + 10 = 18 + 10 = 28 €.",
+      "verification": "3 × 6 = 18 ; 18 + 10 = 28.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-21",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "f(x) = −0,5x + 3. Calcule f(4).",
+      "reponse": "1",
+      "reponsesAcceptees": [
+        "1"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule d’abord −0,5 × 4.",
+      "explication": "f(4) = −0,5 × 4 + 3 = −2 + 3 = 1.",
+      "verification": "0,5 × 4 = 2 ; −2 + 3 = 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-21",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "f(x) = 1,5x − 2. Calcule f(−2).",
+      "reponse": "−5",
+      "reponsesAcceptees": [
+        "−5",
+        "-5"
+      ],
+      "clavier": "calcul",
+      "indice": "Attention au signe du produit 1,5 × (−2).",
+      "explication": "f(−2) = 1,5 × (−2) − 2 = −3 − 2 = −5.",
+      "verification": "1,5 × 2 = 3 donc 1,5 × (−2) = −3 ; −3 − 2 = −5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-22",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Résous.",
+      "enonce": "f(x) = −3x + 1. Quel est l’antécédent de 7 par f ?",
+      "reponse": "−2",
+      "reponsesAcceptees": [
+        "−2",
+        "-2"
+      ],
+      "clavier": "calcul",
+      "indice": "Résous −3x + 1 = 7 ; divise par un nombre négatif à la fin.",
+      "explication": "−3x + 1 = 7 donc −3x = 6 et x = 6 ÷ (−3) = −2.",
+      "verification": "f(−2) = −3 × (−2) + 1 = 6 + 1 = 7.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-22",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Résous. Écris une fraction.",
+      "enonce": "f(x) = −3x − 4. Quel est l’antécédent de 10 par f ?",
+      "reponse": "−14/3",
+      "reponsesAcceptees": [
+        "−14/3",
+        "-14/3"
+      ],
+      "clavier": "calcul",
+      "indice": "Résous −3x − 4 = 10 ; le résultat n’est pas entier.",
+      "explication": "−3x − 4 = 10 donc −3x = 14 et x = −14/3.",
+      "verification": "f(−14/3) = −3 × (−14/3) − 4 = 14 − 4 = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-22",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Résous.",
+      "enonce": "f(x) = 2,5x + 1. Quel est l’antécédent de 0 par f ? (Donne le résultat sous forme décimale.)",
+      "reponse": "−0,4",
+      "reponsesAcceptees": [
+        "−0,4",
+        "-0,4",
+        "−2/5",
+        "-2/5"
+      ],
+      "clavier": "calcul",
+      "indice": "Résous 2,5x + 1 = 0.",
+      "explication": "2,5x + 1 = 0 donc 2,5x = −1 et x = −1 ÷ 2,5 = −0,4.",
+      "verification": "f(−0,4) = 2,5 × (−0,4) + 1 = −1 + 1 = 0.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-24",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne valeur.",
+      "enonce": "f(x) = 4x − 3 et g(x) = x + 6. Pour quelle valeur de x a-t-on f(x) = g(x) ?",
+      "choix": [
+        "9",
+        "3",
+        "1",
+        "2"
+      ],
+      "reponse": "3",
+      "indice": "Écris l’équation 4x − 3 = x + 6.",
+      "explication": "4x − 3 = x + 6 donc 3x = 9 et x = 3.",
+      "verification": "f(3) = 12 − 3 = 9 et g(3) = 3 + 6 = 9.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-23",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "La droite de f passe par A(0 ; 2) et B(1 ; 5). Quel est son coefficient directeur ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Combien monte la droite quand x augmente de 1 ?",
+      "explication": "De A à B, x augmente de 1 et y passe de 2 à 5, donc de 3 : a = (5 − 2)/(1 − 0) = 3.",
+      "verification": "f(x) = 3x + 2 : f(0) = 2 et f(1) = 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-23",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "La droite de f passe par A(1 ; 3) et B(3 ; 7). Quelle est son ordonnée à l’origine ?",
+      "reponse": "1",
+      "reponsesAcceptees": [
+        "1"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche d’abord le coefficient directeur, puis utilise un des points.",
+      "explication": "a = (7 − 3)/(3 − 1) = 2. Avec A : 3 = 2 × 1 + b donc b = 1.",
+      "verification": "f(x) = 2x + 1 : f(1) = 3 et f(3) = 7.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-23",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne fonction.",
+      "enonce": "La droite de f passe par A(0 ; 5) et B(2 ; 1).",
+      "choix": [
+        "f(x) = −2x + 5",
+        "f(x) = 2x + 5",
+        "f(x) = −2x + 1",
+        "f(x) = −4x + 5"
+      ],
+      "reponse": "f(x) = −2x + 5",
+      "indice": "L’ordonnée de A donne b. Pour a, compare le déplacement vertical et horizontal.",
+      "explication": "b = 5 (A est sur l’axe vertical). a = (1 − 5)/(2 − 0) = −2. Donc f(x) = −2x + 5.",
+      "verification": "f(2) = −4 + 5 = 1 ; f(0) = 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-B-010",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-MA-23",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Relie chaque fonction à son coefficient directeur a et à son ordonnée à l’origine b.",
+      "paires": [
+        [
+          "f(x) = 2x − 3",
+          "a = 2 ; b = −3"
+        ],
+        [
+          "g(x) = −x + 2",
+          "a = −1 ; b = 2"
+        ],
+        [
+          "h(x) = 3 − 2x",
+          "a = −2 ; b = 3"
+        ],
+        [
+          "k(x) = 4x",
+          "a = 4 ; b = 0"
+        ]
+      ],
+      "indice": "Lis le nombre devant x, puis le nombre ajouté. Pense à 3 − 2x = −2x + 3.",
+      "explication": "On range chaque formule sous la forme ax + b.",
+      "verification": "2x − 3 : a = 2, b = −3 ; −x + 2 : a = −1, b = 2 ; 3 − 2x = −2x + 3 : a = −2, b = 3 ; 4x : a = 4, b = 0.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-B-011",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-23",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le point C(2 ; 9) est sur la droite qui représente f(x) = 4x + 1.",
+      "reponse": true,
+      "indice": "Calcule f(2) et compare à 9.",
+      "explication": "f(2) = 4 × 2 + 1 = 9 : le point de la droite d’abscisse 2 a pour ordonnée 9, c’est bien C.",
+      "verification": "4 × 2 + 1 = 9.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-23",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le point E(−1 ; 4) est sur la droite qui représente h(x) = 3x + 1.",
+      "reponse": false,
+      "indice": "Calcule h(−1) et compare à 4.",
+      "explication": "h(−1) = 3 × (−1) + 1 = −2, et non 4 : E n’est pas sur la droite.",
+      "verification": "3 × (−1) + 1 = −3 + 1 = −2 ≠ 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-24",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne expression.",
+      "enonce": "Un rectangle a un périmètre de 30 cm. Un de ses côtés mesure x cm. Quelle fonction donne son aire A(x) ?",
+      "choix": [
+        "A(x) = x(15 − x)",
+        "A(x) = x(30 − x)",
+        "A(x) = 15x",
+        "A(x) = x(15 + x)"
+      ],
+      "reponse": "A(x) = x(15 − x)",
+      "indice": "Le périmètre contient deux longueurs et deux largeurs : combien vaut la somme longueur + largeur ?",
+      "explication": "Longueur + largeur = 30 ÷ 2 = 15, donc l’autre côté mesure 15 − x et A(x) = x(15 − x).",
+      "verification": "Pour x = 5 : autre côté 10, périmètre 2 × (5 + 10) = 30 ; aire 50 = 5 × (15 − 5).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-B-014",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-24",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "L’aire d’un rectangle de périmètre 30 cm est A(x) = x(15 − x), en cm². Calcule l’aire pour x = 6.",
+      "reponse": "54",
+      "reponsesAcceptees": [
+        "54"
+      ],
+      "clavier": "chiffres",
+      "indice": "Remplace x par 6, dans les deux facteurs.",
+      "explication": "A(6) = 6 × (15 − 6) = 6 × 9 = 54 cm².",
+      "verification": "Côtés 6 et 9 : périmètre 2 × 15 = 30 ; aire 54.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-24",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; thème des tarifs de l'exercice 2 (Fonctions) du sujet de référence n° 1 du DNB, série générale (sept. 2026) ; énoncé original, non repris du sujet",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Tarif A : 2 € par entrée, sans abonnement, f(x) = 2x. Tarif B : 6 € d’abonnement puis 1 € par entrée, g(x) = x + 6. Pour 8 entrées, quel tarif est le moins cher ?",
+      "choix": [
+        "Le tarif A",
+        "Les deux coûtent pareil",
+        "Le tarif B",
+        "On ne peut pas savoir"
+      ],
+      "reponse": "Le tarif B",
+      "indice": "Calcule f(8) et g(8).",
+      "explication": "f(8) = 2 × 8 = 16 € et g(8) = 8 + 6 = 14 €. Le tarif B est le moins cher.",
+      "verification": "16 > 14.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-B-016",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-24",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; thème des tarifs de l'exercice 2 (Fonctions) du sujet de référence n° 1 du DNB, série générale (sept. 2026) ; énoncé original, non repris du sujet",
+      "consigne": "Résous.",
+      "enonce": "Tarif A : f(x) = 2x. Tarif B : g(x) = x + 6. Pour combien d’entrées les deux tarifs coûtent-ils le même prix ?",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Résous 2x = x + 6.",
+      "explication": "2x = x + 6 donc x = 6. Pour 6 entrées, les deux tarifs coûtent 12 €.",
+      "verification": "f(6) = 12 et g(6) = 6 + 6 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-19",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne fonction.",
+      "enonce": "Une voiture roule à vitesse constante : elle parcourt 150 km en 2 h. Quelle fonction donne la distance d(t) en km parcourue en t heures ?",
+      "choix": [
+        "d(t) = 75t",
+        "d(t) = 150t",
+        "d(t) = t/75",
+        "d(t) = 75 + t"
+      ],
+      "reponse": "d(t) = 75t",
+      "indice": "Quelle distance en 1 h ?",
+      "explication": "En 1 h, la voiture parcourt 150 ÷ 2 = 75 km, donc d(t) = 75t (situation de proportionnalité).",
+      "verification": "d(2) = 75 × 2 = 150.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-B-018",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-19",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "f est une fonction linéaire telle que f(4) = 10. Calcule f(10).",
+      "reponse": "25",
+      "reponsesAcceptees": [
+        "25"
+      ],
+      "clavier": "chiffres",
+      "indice": "Trouve d’abord le coefficient a de f(x) = ax.",
+      "explication": "a = 10 ÷ 4 = 2,5 donc f(x) = 2,5x et f(10) = 2,5 × 10 = 25.",
+      "verification": "2,5 × 4 = 10 ; 2,5 × 10 = 25.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-19",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule.",
+      "enonce": "f est une fonction linéaire telle que f(−3) = 12. Calcule f(2,5).",
+      "reponse": "−10",
+      "reponsesAcceptees": [
+        "−10",
+        "-10"
+      ],
+      "clavier": "calcul",
+      "indice": "Trouve d’abord le coefficient a, attention au signe.",
+      "explication": "a = 12 ÷ (−3) = −4 donc f(x) = −4x et f(2,5) = −4 × 2,5 = −10.",
+      "verification": "−4 × (−3) = 12 ; −4 × 2,5 = −10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-24",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne fonction.",
+      "enonce": "Un tableau de valeurs d’une fonction affine f : x = 0, 2, 4 donne f(x) = 1, 5, 9. Quelle est la formule de f ?",
+      "choix": [
+        "f(x) = x + 1",
+        "f(x) = 4x + 1",
+        "f(x) = 2x + 5",
+        "f(x) = 2x + 1"
+      ],
+      "reponse": "f(x) = 2x + 1",
+      "indice": "f(0) donne b ; la variation de f quand x augmente de 2 donne a.",
+      "explication": "f(0) = 1 donc b = 1. Quand x passe de 0 à 2, f passe de 1 à 5 : a = 4/2 = 2. Donc f(x) = 2x + 1.",
+      "verification": "f(2) = 5 ; f(4) = 9.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-21",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Fonctions : « Fonctions valeur absolue, carré, inverse : définitions et courbes représentatives » ; attendus de 3e : fonctions linéaires et affines (attendus de fin d'année de 3e, eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne valeur. (La fonction inverse est x ↦ 1/x.)",
+      "enonce": "f(x) = 1/x. Quelle est l’image de 4 par f ?",
+      "choix": [
+        "1/4",
+        "4",
+        "−1/4",
+        "−4"
+      ],
+      "reponse": "1/4",
+      "indice": "Remplace x par 4 : 1 divisé par 4.",
+      "explication": "f(4) = 1/4 = 0,25.",
+      "verification": "1/4 × 4 = 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-21",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Fonctions : « Fonctions valeur absolue, carré, inverse : définitions et courbes représentatives » ; attendus de 3e : fonctions linéaires et affines (attendus de fin d'année de 3e, eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule. (Fonction inverse : x ↦ 1/x.)",
+      "enonce": "f(x) = 1/x. Calcule f(0,5).",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Diviser 1 par 0,5, c’est chercher combien de moitiés tiennent dans 1.",
+      "explication": "f(0,5) = 1 ÷ 0,5 = 2.",
+      "verification": "2 × 0,5 = 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-21",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Fonctions : « Fonctions valeur absolue, carré, inverse : définitions et courbes représentatives » ; attendus de 3e : fonctions linéaires et affines (attendus de fin d'année de 3e, eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne valeur. (Fonction inverse : x ↦ 1/x.)",
+      "enonce": "Quel est l’antécédent de 3 par la fonction inverse ?",
+      "choix": [
+        "3",
+        "1/9",
+        "1/3",
+        "−1/3"
+      ],
+      "reponse": "1/3",
+      "indice": "Résous 1/x = 3.",
+      "explication": "1/x = 3 donc x = 1/3.",
+      "verification": "f(1/3) = 1 ÷ (1/3) = 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-F-004",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-21",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Fonctions : « Fonctions valeur absolue, carré, inverse : définitions et courbes représentatives » ; attendus de 3e : fonctions linéaires et affines (attendus de fin d'année de 3e, eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le nombre 0 n’a pas d’image par la fonction inverse x ↦ 1/x.",
+      "reponse": true,
+      "indice": "Peut-on diviser 1 par 0 ?",
+      "explication": "Il est impossible de diviser par 0 : 1/0 n’existe pas, donc 0 n’a pas d’image.",
+      "verification": "Aucun nombre multiplié par 0 ne donne 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-21",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Fonctions : « Pour les fonctions affines, valeur absolue, carré, inverse, racine carrée et cube, résoudre graphiquement ou algébriquement une équation […] du type f(x) = k » ; attendus de 3e : fonctions linéaires et affines (attendus de fin d'année de 3e, eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule. (Fonction racine carrée : x ↦ √x.)",
+      "enonce": "r(x) = √x. Calcule r(49).",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "clavier": "chiffres",
+      "indice": "Quel nombre positif, multiplié par lui-même, donne 49 ?",
+      "explication": "r(49) = √49 = 7.",
+      "verification": "7 × 7 = 49.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-21",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Fonctions : « Pour les fonctions affines, valeur absolue, carré, inverse, racine carrée et cube, résoudre graphiquement ou algébriquement une équation […] du type f(x) = k » ; attendus de 3e : fonctions linéaires et affines (attendus de fin d'année de 3e, eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne valeur. (Fonction racine carrée : x ↦ √x.)",
+      "enonce": "Quel est l’antécédent de 6 par la fonction racine carrée ?",
+      "choix": [
+        "√6",
+        "36",
+        "12",
+        "3"
+      ],
+      "reponse": "36",
+      "indice": "Cherche x tel que √x = 6.",
+      "explication": "√x = 6 donc x = 6² = 36.",
+      "verification": "√36 = 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-F-007",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-21",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Fonctions : « Pour les fonctions affines, valeur absolue, carré, inverse, racine carrée et cube, résoudre graphiquement ou algébriquement une équation […] du type f(x) = k » ; attendus de 3e : fonctions linéaires et affines (attendus de fin d'année de 3e, eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le nombre −4 a une image par la fonction racine carrée x ↦ √x.",
+      "reponse": false,
+      "indice": "Existe-t-il un nombre dont le carré vaut −4 ?",
+      "explication": "Un carré n’est jamais négatif : √(−4) n’existe pas. Seuls les nombres positifs ou nuls ont une image.",
+      "verification": "Pour tout nombre a, a² ≥ 0 donc a² ≠ −4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-F-008",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-21",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Fonctions : « Pour les fonctions affines, valeur absolue, carré, inverse, racine carrée et cube, résoudre graphiquement ou algébriquement une équation […] du type f(x) = k » ; attendus de 3e : fonctions linéaires et affines (attendus de fin d'année de 3e, eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule. (Fonction cube : x ↦ x³.)",
+      "enonce": "c(x) = x³. Calcule c(−2).",
+      "reponse": "−8",
+      "reponsesAcceptees": [
+        "−8",
+        "-8"
+      ],
+      "clavier": "calcul",
+      "indice": "Multiplie −2 trois fois par lui-même.",
+      "explication": "c(−2) = (−2) × (−2) × (−2) = 4 × (−2) = −8.",
+      "verification": "(−2)² = 4 ; 4 × (−2) = −8.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-21",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Fonctions : « Pour les fonctions affines, valeur absolue, carré, inverse, racine carrée et cube, résoudre graphiquement ou algébriquement une équation […] du type f(x) = k » ; attendus de 3e : fonctions linéaires et affines (attendus de fin d'année de 3e, eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne valeur. (Fonction cube : x ↦ x³.)",
+      "enonce": "Quel est l’antécédent de 27 par la fonction cube ?",
+      "choix": [
+        "3",
+        "9",
+        "81",
+        "−3"
+      ],
+      "reponse": "3",
+      "indice": "Quel nombre multiplié trois fois par lui-même donne 27 ?",
+      "explication": "x³ = 27 donc x = 3.",
+      "verification": "3 × 3 × 3 = 27 ; (−3)³ = −27.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-F-010",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-21",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Fonctions : « Pour les fonctions affines, valeur absolue, carré, inverse, racine carrée et cube, résoudre graphiquement ou algébriquement une équation […] du type f(x) = k » ; attendus de 3e : fonctions linéaires et affines (attendus de fin d'année de 3e, eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Par la fonction cube, deux nombres opposés ont des images opposées.",
+      "reponse": true,
+      "indice": "Essaie avec 2 et −2.",
+      "explication": "(−a)³ = −a³ : par exemple 2³ = 8 et (−2)³ = −8.",
+      "verification": "2³ = 8 ; (−2)³ = −8.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-F-011",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-21",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Nombres et calculs : « Notation en valeur absolue |a| pour la distance de a à 0 » ; Fonctions : « Fonctions valeur absolue, carré, inverse » ; attendus de 3e : fonctions linéaires et affines (attendus de fin d'année de 3e, eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule. (La valeur absolue d’un nombre est sa distance à 0 : |−7| = 7.)",
+      "enonce": "Calcule |3 − 8|.",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule d’abord 3 − 8.",
+      "explication": "3 − 8 = −5 et la valeur absolue de −5 est 5.",
+      "verification": "|−5| = 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-21",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Nombres et calculs : « Notation en valeur absolue |a| pour la distance de a à 0 » ; Fonctions : « Fonctions valeur absolue, carré, inverse » ; attendus de 3e : fonctions linéaires et affines (attendus de fin d'année de 3e, eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse. (|x| est la distance de x à 0.)",
+      "enonce": "Quelles sont les valeurs de x telles que |x| = 6 ?",
+      "choix": [
+        "6 seulement",
+        "−6 seulement",
+        "36",
+        "6 et −6"
+      ],
+      "reponse": "6 et −6",
+      "indice": "Quels nombres sont à la distance 6 de 0 ?",
+      "explication": "Les nombres 6 et −6 sont tous les deux à 6 unités de 0.",
+      "verification": "|6| = 6 et |−6| = 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-F-013",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-MA-21",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Fonctions : « Fonctions valeur absolue, carré, inverse : définitions et courbes représentatives » ; « Pour les fonctions affines, valeur absolue, carré, inverse, racine carrée et cube, résoudre graphiquement ou algébriquement une équation […] du type f(x) = k » ; attendus de 3e : fonctions linéaires et affines (attendus de fin d'année de 3e, eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque fonction à l’image de 4 par cette fonction.",
+      "paires": [
+        [
+          "cube : x ↦ x³",
+          "64"
+        ],
+        [
+          "inverse : x ↦ 1/x",
+          "1/4"
+        ],
+        [
+          "racine carrée : x ↦ √x",
+          "2"
+        ],
+        [
+          "valeur absolue : x ↦ |x|",
+          "4"
+        ]
+      ],
+      "indice": "Calcule chaque image : cube, inverse, racine, valeur absolue.",
+      "explication": "Image de 4 : cube 4³ = 64 ; inverse 1/4 ; racine carrée √4 = 2 ; valeur absolue |4| = 4.",
+      "verification": "4 × 4 × 4 = 64 ; 1 ÷ 4 = 1/4 ; 2 × 2 = 4 ; |4| = 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-F-014",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-21",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Nombres et calculs : « Notation en valeur absolue |a| pour la distance de a à 0 » ; Fonctions : « Fonctions valeur absolue, carré, inverse » ; attendus de 3e : fonctions linéaires et affines (attendus de fin d'année de 3e, eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule. (Fonction valeur absolue : x ↦ |x|.)",
+      "enonce": "f(x) = |x|. Calcule f(−2,5).",
+      "reponse": "2,5",
+      "reponsesAcceptees": [
+        "2,5"
+      ],
+      "clavier": "chiffres",
+      "indice": "La valeur absolue d’un nombre négatif est son opposé.",
+      "explication": "f(−2,5) = |−2,5| = 2,5.",
+      "verification": "−2,5 est à 2,5 unités de 0.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-23",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Droites du plan : « Déterminer une équation de droite à partir de deux points » (équation réduite) ; au cycle 4, les droites ne sont rencontrées qu'au travers des fonctions affines ; attendus de 3e : fonctions linéaires et affines (attendus de fin d'année de 3e, eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis l’équation. (Équation réduite d’une droite : y = ax + b.)",
+      "enonce": "Une droite passe par A(0 ; 1) et B(1 ; 4). Quelle est son équation réduite ?",
+      "choix": [
+        "y = x + 3",
+        "y = 4x + 1",
+        "y = 3x + 1",
+        "y = 3x + 4"
+      ],
+      "reponse": "y = 3x + 1",
+      "indice": "b est l’ordonnée de A ; a est ce que gagne y quand x augmente de 1.",
+      "explication": "A donne b = 1. De A à B, y augmente de 3 pour 1 en x : a = 3. Donc y = 3x + 1.",
+      "verification": "Pour x = 1 : 3 × 1 + 1 = 4 (point B).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-F-016",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-23",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Fonctions : « Exploiter l'équation y = f(x) d'une courbe : appartenance, calcul de coordonnées » ; Droites du plan : équation réduite ; attendus de 3e : fonctions linéaires et affines (attendus de fin d'année de 3e, eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le point A(3 ; 5) appartient à la droite d’équation y = 2x − 1.",
+      "reponse": true,
+      "indice": "Remplace x par 3 dans l’équation.",
+      "explication": "Pour x = 3 : y = 2 × 3 − 1 = 5. Le point A(3 ; 5) est sur la droite.",
+      "verification": "2 × 3 − 1 = 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-F-017",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-23",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Droites du plan : « Déterminer le point d'intersection de deux droites sécantes données par leur équation réduite » ; au cycle 4, les droites ne sont rencontrées qu'au travers des fonctions affines ; attendus de 3e : fonctions linéaires et affines (attendus de fin d'année de 3e, eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule. (Le point d’intersection de deux droites a les mêmes coordonnées sur les deux.)",
+      "enonce": "Les droites y = x + 1 et y = −x + 5 se coupent en un point. Quelle est son abscisse ?",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Au point d’intersection, les deux valeurs de y sont égales : x + 1 = −x + 5.",
+      "explication": "x + 1 = −x + 5 donc 2x = 4 et x = 2 (ordonnée : 3).",
+      "verification": "x = 2 : 2 + 1 = 3 et −2 + 5 = 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-F-018",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-23",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Droites du plan : « Déterminer le point d'intersection de deux droites sécantes données par leur équation réduite » ; au cycle 4, les droites ne sont rencontrées qu'au travers des fonctions affines ; attendus de 3e : fonctions linéaires et affines (attendus de fin d'année de 3e, eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule. (Le point d’intersection de deux droites a les mêmes coordonnées sur les deux.)",
+      "enonce": "Les droites y = 2x + 1 et y = x + 4 se coupent en un point. Quelle est son ordonnée ?",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche d’abord x avec 2x + 1 = x + 4, puis calcule y.",
+      "explication": "2x + 1 = x + 4 donc x = 3, puis y = 2 × 3 + 1 = 7.",
+      "verification": "x = 3 : 2 × 3 + 1 = 7 et 3 + 4 = 7.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-23",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Droites du plan : « Déterminer le point d'intersection de deux droites sécantes données par leur équation réduite » ; au cycle 4, les droites ne sont rencontrées qu'au travers des fonctions affines ; attendus de 3e : fonctions linéaires et affines (attendus de fin d'année de 3e, eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis le point d’intersection.",
+      "enonce": "Les droites y = 3x − 2 et y = −x + 6 se coupent en quel point ?",
+      "choix": [
+        "(4 ; 2)",
+        "(2 ; 8)",
+        "(2 ; 4)",
+        "(8 ; 2)"
+      ],
+      "reponse": "(2 ; 4)",
+      "indice": "Résous 3x − 2 = −x + 6, puis calcule y.",
+      "explication": "3x − 2 = −x + 6 donc 4x = 8 et x = 2 ; y = 3 × 2 − 2 = 4.",
+      "verification": "3 × 2 − 2 = 4 et −2 + 6 = 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P05-F-020",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-23",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Droites du plan : « Déterminer si deux droites sont parallèles ou sécantes » ; au cycle 4, les droites ne sont rencontrées qu'au travers des fonctions affines ; attendus de 3e : fonctions linéaires et affines (attendus de fin d'année de 3e, eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les droites d’équations y = 2x + 3 et y = 2x − 1 n’ont aucun point d’intersection.",
+      "reponse": true,
+      "indice": "Compare leurs coefficients directeurs.",
+      "explication": "Elles ont le même coefficient directeur 2 et des ordonnées à l’origine différentes : elles sont parallèles et distinctes.",
+      "verification": "2x + 3 = 2x − 1 donnerait 3 = −1 : impossible.",
+      "statut": "relu"
+    }
+  ]
+}
