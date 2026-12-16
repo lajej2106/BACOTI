@@ -1,0 +1,1279 @@
+{
+  "plateau": {
+    "id": "cm2-anglais-i-like-there-is",
+    "titre": "I like… / There is…",
+    "niveau": "cm2",
+    "matiere": "anglais",
+    "attendus": [
+      "CM2-AN-09",
+      "CM2-AN-10",
+      "CM2-AN-12",
+      "CM2-AN-13",
+      "CM2-AN-16"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-AN-P05-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-09",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 3 et p. 21 (« Reconnaître les pronoms interrogatifs usuels (Who? What? Where? When?) » ; « Poser quelques questions simples à l'aide d'une gamme réduite de pronoms interrogatifs »)",
+      "consigne": "Choisis le mot interrogatif : « ___ do you live? — In Lyon. »",
+      "indice": "La réponse est un endroit.",
+      "explication": "« In Lyon » est un lieu : on pose la question avec « Where » (où).",
+      "verification": "Where = où ; Who = qui ; When = quand ; What = quoi (AFA CM2 p. 3).",
+      "chronoSecondes": 20,
+      "choix": [
+        "Who",
+        "Where",
+        "When",
+        "What"
+      ],
+      "reponse": "Where",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-09",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 3 et p. 21 (« Reconnaître les pronoms interrogatifs usuels (Who? What? Where? When?) » ; « Poser quelques questions simples à l'aide d'une gamme réduite de pronoms interrogatifs »)",
+      "consigne": "Choisis le mot interrogatif : « ___ is your teacher? — Mrs Brown. »",
+      "indice": "La réponse est une personne.",
+      "explication": "« Mrs Brown » est une personne : on demande « Who is your teacher? » (qui est ton maître ou ta maîtresse ?).",
+      "verification": "Who = qui (AFA CM2 p. 3).",
+      "chronoSecondes": 20,
+      "choix": [
+        "Who",
+        "Where",
+        "When",
+        "What"
+      ],
+      "reponse": "Who",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-N-003",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-AN-09",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 3 et p. 21 (« Reconnaître les pronoms interrogatifs usuels (Who? What? Where? When?) » ; « Poser quelques questions simples à l'aide d'une gamme réduite de pronoms interrogatifs »)",
+      "consigne": "Pour chaque réponse, choisis le mot interrogatif de la question.",
+      "indice": "Qui ? quoi ? où ? quand ? : demande-toi ce que la réponse donne.",
+      "explication": "Une personne : Who. Une chose : What. Un lieu : Where. Un moment : When.",
+      "verification": "Who = qui ; What = quoi ; Where = où ; When = quand (AFA CM2 p. 3 et p. 21).",
+      "bacs": [
+        "Who",
+        "What",
+        "Where",
+        "When"
+      ],
+      "cartes": [
+        {
+          "texte": "My mother",
+          "bac": "Who"
+        },
+        {
+          "texte": "My friend Tom",
+          "bac": "Who"
+        },
+        {
+          "texte": "A red pen",
+          "bac": "What"
+        },
+        {
+          "texte": "A football",
+          "bac": "What"
+        },
+        {
+          "texte": "At school",
+          "bac": "Where"
+        },
+        {
+          "texte": "In the kitchen",
+          "bac": "Where"
+        },
+        {
+          "texte": "On Monday",
+          "bac": "When"
+        },
+        {
+          "texte": "At seven o'clock",
+          "bac": "When"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-N-004",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-AN-09",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 3 et p. 21 (« Reconnaître les pronoms interrogatifs usuels (Who? What? Where? When?) » ; « Poser quelques questions simples à l'aide d'une gamme réduite de pronoms interrogatifs »)",
+      "consigne": "Complète les deux questions avec le bon mot.",
+      "indice": "Premier trou : un lieu. Deuxième trou : une personne.",
+      "explication": "On vit dans un lieu : « Where do you live? ». Tom est une personne : « Who is your friend? ».",
+      "verification": "Where = où ; Who = qui (AFA CM2 p. 3 et p. 21).",
+      "texte": "___ do you live? I live in London. ___ is your friend? Tom is my friend.",
+      "etiquettes": [
+        "Where",
+        "Who",
+        "When",
+        "What"
+      ],
+      "reponses": [
+        "Where",
+        "Who"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-12",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Parler » p. 19 et « Écrire » p. 32 (« présenter ce qui se trouve dans l'environnement proche (there is/there are, I can see) » ; « utiliser des articles (a, the, Ø) et des adjectifs démonstratifs (this/that) »)",
+      "consigne": "Complète : « There ___ a book on the table. »",
+      "indice": "Combien de livres ? Un seul.",
+      "explication": "Un seul livre : « There is ». Pour plusieurs, on dit « There are ».",
+      "verification": "There is + nom singulier ; there are + nom pluriel (AFA CM2 p. 19).",
+      "chronoSecondes": 20,
+      "choix": [
+        "is",
+        "are",
+        "do"
+      ],
+      "reponse": "is",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-12",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Parler » p. 19 et « Écrire » p. 32 (« présenter ce qui se trouve dans l'environnement proche (there is/there are, I can see) » ; « utiliser des articles (a, the, Ø) et des adjectifs démonstratifs (this/that) »)",
+      "consigne": "Complète : « There ___ three cats in the garden. »",
+      "indice": "Compte les chats : plus d'un.",
+      "explication": "Trois chats : « There are three cats ». On n'écrit pas « There is three cats ».",
+      "verification": "There are + nom pluriel (AFA CM2 p. 19).",
+      "chronoSecondes": 20,
+      "choix": [
+        "is",
+        "are",
+        "do"
+      ],
+      "reponse": "are",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-N-007",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-AN-12",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Parler » p. 19 et « Écrire » p. 32 (« présenter ce qui se trouve dans l'environnement proche (there is/there are, I can see) » ; « utiliser des articles (a, the, Ø) et des adjectifs démonstratifs (this/that) »)",
+      "consigne": "Complète la phrase.",
+      "indice": "Un seul animal ou plusieurs ?",
+      "explication": "Deux chiens : « are ». Un chat : « is ».",
+      "verification": "There are + pluriel (two dogs) ; there is + singulier (a cat).",
+      "texte": "There ___ two dogs and there ___ a cat.",
+      "etiquettes": [
+        "is",
+        "are",
+        "am"
+      ],
+      "reponses": [
+        "are",
+        "is"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-12",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Parler » p. 19 et « Écrire » p. 32 (« présenter ce qui se trouve dans l'environnement proche (there is/there are, I can see) » ; « utiliser des articles (a, the, Ø) et des adjectifs démonstratifs (this/that) »)",
+      "consigne": "Vrai ou faux ? « There is two cats in the garden. » est une phrase juste.",
+      "indice": "Deux chats, c'est un ou plusieurs ?",
+      "explication": "Faux. Deux chats : « There are two cats in the garden. ».",
+      "verification": "There + is seulement devant un nom singulier ; two cats est pluriel, donc there are.",
+      "chronoSecondes": 20,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-12",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Parler » p. 19 et « Écrire » p. 32 (« présenter ce qui se trouve dans l'environnement proche (there is/there are, I can see) » ; « utiliser des articles (a, the, Ø) et des adjectifs démonstratifs (this/that) »)",
+      "consigne": "Le stylo est tout près, dans ma main. Complète : « ___ pen is in my hand. »",
+      "indice": "Pour montrer ce qui est près, on dit l'un de ces deux mots : l'autre est pour ce qui est loin.",
+      "explication": "« This » montre quelque chose de près, « that » quelque chose de plus loin.",
+      "verification": "this = ce ... -ci (près) ; that = ce ... -là (loin) (AFA CM2 p. 32).",
+      "chronoSecondes": 20,
+      "choix": [
+        "This",
+        "That",
+        "There",
+        "Is"
+      ],
+      "reponse": "This",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-12",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Parler » p. 19 et « Écrire » p. 32 (« présenter ce qui se trouve dans l'environnement proche (there is/there are, I can see) » ; « utiliser des articles (a, the, Ø) et des adjectifs démonstratifs (this/that) »)",
+      "consigne": "Quelle est la bonne façon de dire « un chat noir » ?",
+      "indice": "En anglais, l'adjectif est avant le nom.",
+      "explication": "L'adjectif se place devant le nom : « a black cat ».",
+      "verification": "Adjectif anglais avant le nom et invariable (AFA CM2 p. 32, erreur classique).",
+      "chronoSecondes": 20,
+      "choix": [
+        "a black cat",
+        "a cat black",
+        "a blacks cat",
+        "a cat blacks"
+      ],
+      "reponse": "a black cat",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-13",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Parler » p. 19 et « Écrire » p. 34 (« Exprimer ses goûts de façon très simple : par des verbes (I like, I love, I hate) », par le degré (very, so, too) ; « I agree/I disagree/I don't think so »)",
+      "consigne": "Tu adores le chocolat. Quelle phrase dis-tu ?",
+      "indice": "« Adorer » ressemble à « love ».",
+      "explication": "« I love » = j'adore. « I hate » = je déteste.",
+      "verification": "I like = j'aime ; I love = j'adore ; I hate = je déteste (AFA CM2 p. 19).",
+      "chronoSecondes": 20,
+      "choix": [
+        "I love chocolate.",
+        "I hate chocolate.",
+        "I have chocolate.",
+        "I am chocolate."
+      ],
+      "reponse": "I love chocolate.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-N-012",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-AN-13",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Parler » p. 19 et « Écrire » p. 34 (« Exprimer ses goûts de façon très simple : par des verbes (I like, I love, I hate) », par le degré (very, so, too) ; « I agree/I disagree/I don't think so »)",
+      "consigne": "Trie les phrases : celles qui disent qu'on aime, celles qui disent qu'on n'aime pas.",
+      "indice": "Cherche « like » et « love » d'un côté, « hate » et « don't like » de l'autre.",
+      "explication": "like et love expriment le goût ; hate et don't like expriment le contraire.",
+      "verification": "like = aimer ; love = adorer ; hate = détester ; don't like = ne pas aimer (AFA CM2 p. 19).",
+      "bacs": [
+        "J'aime",
+        "Je n'aime pas"
+      ],
+      "cartes": [
+        {
+          "texte": "I like pizza",
+          "bac": "J'aime"
+        },
+        {
+          "texte": "I love dogs",
+          "bac": "J'aime"
+        },
+        {
+          "texte": "I love music",
+          "bac": "J'aime"
+        },
+        {
+          "texte": "I hate spiders",
+          "bac": "Je n'aime pas"
+        },
+        {
+          "texte": "I don't like carrots",
+          "bac": "Je n'aime pas"
+        },
+        {
+          "texte": "I hate homework",
+          "bac": "Je n'aime pas"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-N-013",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-AN-13",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Parler » p. 19 et « Écrire » p. 34 (« Exprimer ses goûts de façon très simple : par des verbes (I like, I love, I hate) », par le degré (very, so, too) ; « I agree/I disagree/I don't think so »)",
+      "consigne": "Complète la phrase.",
+      "indice": "« Super ! » est un mot content.",
+      "explication": "« Super » est positif : « I love ice cream. ». « I hate » dirait le contraire.",
+      "verification": "love = adorer ; hate = détester ; super = adjectif de goût (AFA CM2 p. 19).",
+      "texte": "I ___ ice cream. It is super!",
+      "etiquettes": [
+        "love",
+        "hate",
+        "am"
+      ],
+      "reponses": [
+        "love"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-16",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Lire » p. 9 (« la phrase affirmative ou la phrase négative avec not » ; « connecteurs simples de coordination (and, but) ») ; programme du cycle 3, « La phrase »",
+      "consigne": "Quelle phrase est juste ?",
+      "indice": "Pour dire non avec « like », on met « don't » devant.",
+      "explication": "On forme la négative avec « don't » + le verbe sans -s : « I don't like carrots. ».",
+      "verification": "Négation : I + do not (don't) + verbe (AFA CM2 p. 9 et p. 34).",
+      "chronoSecondes": 20,
+      "choix": [
+        "I don't like carrots.",
+        "I not like carrots.",
+        "I no like carrots.",
+        "I don't likes carrots."
+      ],
+      "reponse": "I don't like carrots.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-13",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Parler » p. 19 et « Écrire » p. 34 (« Exprimer ses goûts de façon très simple : par des verbes (I like, I love, I hate) », par le degré (very, so, too) ; « I agree/I disagree/I don't think so »)",
+      "consigne": "Que veut dire « I agree » ?",
+      "indice": "Pense à « agréer », « d'un commun accord ».",
+      "explication": "« I agree » = je suis d'accord. « I disagree » = je ne suis pas d'accord.",
+      "verification": "I agree = je suis d'accord (AFA CM2 p. 34).",
+      "chronoSecondes": 20,
+      "choix": [
+        "Je suis d'accord.",
+        "Je ne suis pas d'accord.",
+        "Je ne pense pas.",
+        "J'aime ça."
+      ],
+      "reponse": "Je suis d'accord.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-16",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Lire » p. 9 (« la phrase affirmative ou la phrase négative avec not » ; « connecteurs simples de coordination (and, but) ») ; programme du cycle 3, « La phrase »",
+      "consigne": "Complète : « I like apples ___ bananas. »",
+      "indice": "On ajoute une deuxième chose que j'aime.",
+      "explication": "« and » veut dire « et » : on ajoute. « but » veut dire « mais ».",
+      "verification": "and = et (AFA CM2 p. 9).",
+      "chronoSecondes": 20,
+      "choix": [
+        "and",
+        "but",
+        "not",
+        "is"
+      ],
+      "reponse": "and",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-16",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Lire » p. 9 (« la phrase affirmative ou la phrase négative avec not » ; « connecteurs simples de coordination (and, but) ») ; programme du cycle 3, « La phrase »",
+      "consigne": "Vrai ou faux ? « but » sert à opposer deux idées : « I like tea but I don't like milk. »",
+      "indice": "« but » se traduit par « mais ».",
+      "explication": "Vrai. « but » = mais : il oppose deux idées.",
+      "verification": "but = mais, connecteur de coordination (AFA CM2 p. 9).",
+      "chronoSecondes": 20,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-16",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Lire » p. 9 (« la phrase affirmative ou la phrase négative avec not » ; « connecteurs simples de coordination (and, but) ») ; programme du cycle 3, « La phrase »",
+      "consigne": "Quelle phrase est négative ?",
+      "indice": "Cherche le petit mot « not ».",
+      "explication": "« not » rend la phrase négative : « I am not hungry. » = je n'ai pas faim.",
+      "verification": "Phrase négative avec not (AFA CM2 p. 9).",
+      "chronoSecondes": 20,
+      "choix": [
+        "I am not hungry.",
+        "I am hungry.",
+        "Are you hungry?",
+        "You are hungry."
+      ],
+      "reponse": "I am not hungry.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-N-019",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-AN-16",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Lire » p. 9 (« la phrase affirmative ou la phrase négative avec not » ; « connecteurs simples de coordination (and, but) ») ; programme du cycle 3, « La phrase »",
+      "consigne": "Complète la phrase.",
+      "indice": "Avec « I », on utilise le petit mot de la négative des verbes comme « like ».",
+      "explication": "Avec « I like », la négative est « I do not like » (ou « I don't like »).",
+      "verification": "I + do not + verbe (AFA CM2 p. 9).",
+      "texte": "I ___ not like fish.",
+      "etiquettes": [
+        "do",
+        "does",
+        "is"
+      ],
+      "reponses": [
+        "do"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-16",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Lire » p. 9 (« la phrase affirmative ou la phrase négative avec not » ; « connecteurs simples de coordination (and, but) ») ; programme du cycle 3, « La phrase »",
+      "consigne": "Dans « I am not tall », quel mot rend la phrase négative ?",
+      "indice": "Il veut dire « ne ... pas ».",
+      "explication": "« not » rend la phrase négative.",
+      "verification": "not = négation (AFA CM2 p. 9).",
+      "chronoSecondes": 20,
+      "choix": [
+        "not",
+        "am",
+        "I",
+        "tall"
+      ],
+      "reponse": "not",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-09",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 3 et p. 21 (Why? Which? How? Where from? puis How + adjectif ? Whose?)",
+      "consigne": "Choisis le mot interrogatif : « ___ are you late? — Because I am tired. »",
+      "indice": "La réponse commence par « Because ».",
+      "explication": "« Because » (parce que) répond à « Why » (pourquoi).",
+      "verification": "Why = pourquoi ; because = parce que (AFA CM2 p. 3 et p. 21).",
+      "chronoSecondes": 20,
+      "choix": [
+        "Why",
+        "Who",
+        "Where",
+        "When"
+      ],
+      "reponse": "Why",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-09",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 3 et p. 21 (Why? Which? How? Where from? puis How + adjectif ? Whose?)",
+      "consigne": "Choisis le mot interrogatif : « ___ bag do you like, the red one or the blue one? »",
+      "indice": "On choisit entre deux sacs.",
+      "explication": "« Which » (quel) sert à choisir parmi plusieurs choses.",
+      "verification": "Which = quel, lequel (AFA CM2 p. 21).",
+      "chronoSecondes": 20,
+      "choix": [
+        "Which",
+        "Why",
+        "Where",
+        "Who"
+      ],
+      "reponse": "Which",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-09",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 3 et p. 21 (Why? Which? How? Where from? puis How + adjectif ? Whose?)",
+      "consigne": "Choisis le mot interrogatif : « ___ is this bag? — It's Tom's. »",
+      "indice": "La réponse dit à qui est le sac.",
+      "explication": "« Whose » veut dire « à qui » : « Whose is this bag? » = à qui est ce sac ?",
+      "verification": "Whose = à qui (AFA CM2 p. 21).",
+      "chronoSecondes": 20,
+      "choix": [
+        "Whose",
+        "Where",
+        "When",
+        "Which"
+      ],
+      "reponse": "Whose",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-09",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 3 et p. 21 (Why? Which? How? Where from? puis How + adjectif ? Whose?)",
+      "consigne": "Choisis le mot interrogatif : « ___ old are you? — I am ten. »",
+      "indice": "On demande l'âge de la personne.",
+      "explication": "« How old are you? » = quel âge as-tu ? On met « How » devant un adjectif (old, tall…) pour demander « de quel âge », « de quelle taille ».",
+      "verification": "How + adjectif ? (AFA CM2 p. 21).",
+      "chronoSecondes": 20,
+      "choix": [
+        "How",
+        "What",
+        "Who",
+        "Where"
+      ],
+      "reponse": "How",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-09",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 3 et p. 21 (Why? Which? How? Where from? puis How + adjectif ? Whose?)",
+      "consigne": "Comment demande-t-on le pays d'origine de quelqu'un ?",
+      "indice": "On cherche un lieu.",
+      "explication": "« Where are you from? » = d'où viens-tu ? Where from? est dans l'attendu A1+.",
+      "verification": "Where ... from? (AFA CM2 p. 3 et p. 21).",
+      "chronoSecondes": 20,
+      "choix": [
+        "Where are you from?",
+        "Who are you from?",
+        "When are you from?",
+        "What are you from?"
+      ],
+      "reponse": "Where are you from?",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-B-006",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-AN-09",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 3 et p. 21 (Why? Which? How? Where from? puis How + adjectif ? Whose?)",
+      "consigne": "Pour chaque réponse, choisis le mot interrogatif de la question.",
+      "indice": "Pourquoi ? lequel ? à qui ? comment ?",
+      "explication": "Because : Why. The ... one : Which. 's : Whose. Une manière ou un état : How.",
+      "verification": "Why = pourquoi ; Which = lequel ; Whose = à qui ; How = comment (AFA CM2 p. 3 et p. 21).",
+      "bacs": [
+        "Why",
+        "Which",
+        "Whose",
+        "How"
+      ],
+      "cartes": [
+        {
+          "texte": "Because I am hungry.",
+          "bac": "Why"
+        },
+        {
+          "texte": "Because it is cold.",
+          "bac": "Why"
+        },
+        {
+          "texte": "The big one.",
+          "bac": "Which"
+        },
+        {
+          "texte": "The red one.",
+          "bac": "Which"
+        },
+        {
+          "texte": "It's Anna's.",
+          "bac": "Whose"
+        },
+        {
+          "texte": "It's my sister's.",
+          "bac": "Whose"
+        },
+        {
+          "texte": "Very well, thanks.",
+          "bac": "How"
+        },
+        {
+          "texte": "By bus.",
+          "bac": "How"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-B-007",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-09",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 3 et p. 21 (Why? Which? How? Where from? puis How + adjectif ? Whose?)",
+      "consigne": "Vrai ou faux ? « Why » veut dire « pourquoi ».",
+      "indice": "On répond à cette question par « Because ».",
+      "explication": "Vrai. « Why » = pourquoi.",
+      "verification": "Why = pourquoi (AFA CM2 p. 21).",
+      "chronoSecondes": 20,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-09",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 3 et p. 21 (Why? Which? How? Where from? puis How + adjectif ? Whose?)",
+      "consigne": "Que veut dire « Whose » dans « Whose book is this? » ?",
+      "indice": "Le livre appartient à quelqu'un.",
+      "explication": "« Whose » demande le propriétaire : à qui est ce livre ?",
+      "verification": "Whose = à qui (AFA CM2 p. 21).",
+      "chronoSecondes": 20,
+      "choix": [
+        "À qui ?",
+        "Qui ?",
+        "Pourquoi ?",
+        "Où ?"
+      ],
+      "reponse": "À qui ?",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-B-009",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-AN-12",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 19 et p. 32 (démonstratifs au pluriel these/those ; relier des phrases avec and, but, or)",
+      "consigne": "Près de moi ou loin de moi ? Choisis « These » ou « Those ».",
+      "indice": "Près : un mot. Loin : l'autre.",
+      "explication": "« These » (ces ... -ci) montre des choses près de moi ; « those » (ces ... -là) des choses loin.",
+      "verification": "these = pluriel de this ; those = pluriel de that (AFA CM2 p. 19).",
+      "bacs": [
+        "These",
+        "Those"
+      ],
+      "cartes": [
+        {
+          "texte": "Des crayons dans ma main",
+          "bac": "These"
+        },
+        {
+          "texte": "Mes chaussures à mes pieds",
+          "bac": "These"
+        },
+        {
+          "texte": "Des billes que je tiens",
+          "bac": "These"
+        },
+        {
+          "texte": "Des arbres, là-bas, loin",
+          "bac": "Those"
+        },
+        {
+          "texte": "Des nuages très loin dans le ciel",
+          "bac": "Those"
+        },
+        {
+          "texte": "Des maisons de l'autre côté de la rue",
+          "bac": "Those"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-12",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 19 et p. 32 (démonstratifs au pluriel these/those ; relier des phrases avec and, but, or)",
+      "consigne": "Que veut dire « or » dans « Is it a cat or a dog? » ?",
+      "indice": "On propose deux choix.",
+      "explication": "« or » veut dire « ou ».",
+      "verification": "or = ou (AFA CM2 p. 32).",
+      "chronoSecondes": 20,
+      "choix": [
+        "ou",
+        "et",
+        "mais",
+        "non"
+      ],
+      "reponse": "ou",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-13",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 19 et p. 34 (I dislike + V-ing, I'm fond of, I'm crazy about, I prefer cycling to swimming, very much, I disagree with you)",
+      "consigne": "Que veut dire « I'm crazy about pizza » ?",
+      "indice": "« crazy about » dit qu'on aime beaucoup.",
+      "explication": "« be crazy about » = être fou de, adorer.",
+      "verification": "I'm crazy about = j'adore (AFA CM2 p. 19).",
+      "chronoSecondes": 20,
+      "choix": [
+        "Je suis fou de pizza.",
+        "Je déteste la pizza.",
+        "Je ne mange pas de pizza.",
+        "Je prépare une pizza."
+      ],
+      "reponse": "Je suis fou de pizza.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-13",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 19 et p. 34 (I dislike + V-ing, I'm fond of, I'm crazy about, I prefer cycling to swimming, very much, I disagree with you)",
+      "consigne": "Que veut dire « I dislike getting up early » ?",
+      "indice": "« dis- » devant un mot veut dire le contraire.",
+      "explication": "« dislike » = ne pas aimer. Après dislike, le verbe prend -ing.",
+      "verification": "dislike + V-ing (AFA CM2 p. 19 et p. 34).",
+      "chronoSecondes": 20,
+      "choix": [
+        "Je n'aime pas me lever tôt.",
+        "J'aime me lever tôt.",
+        "Je me lève tôt.",
+        "Je dors tard."
+      ],
+      "reponse": "Je n'aime pas me lever tôt.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-13",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 19 et p. 34 (I dislike + V-ing, I'm fond of, I'm crazy about, I prefer cycling to swimming, very much, I disagree with you)",
+      "consigne": "Que veut dire « I prefer cycling to swimming » ?",
+      "indice": "On préfère la première activité à la seconde.",
+      "explication": "« prefer A to B » = préférer A à B : ici le vélo (cycling) à la natation (swimming).",
+      "verification": "I prefer cycling to swimming (AFA CM2 p. 34).",
+      "chronoSecondes": 20,
+      "choix": [
+        "Je préfère le vélo à la natation.",
+        "Je préfère la natation au vélo.",
+        "J'aime le vélo et la natation.",
+        "Je déteste le vélo."
+      ],
+      "reponse": "Je préfère le vélo à la natation.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-B-014",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-AN-13",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 19 et p. 34 (I dislike + V-ing, I'm fond of, I'm crazy about, I prefer cycling to swimming, very much, I disagree with you)",
+      "consigne": "Complète la phrase.",
+      "indice": "On dit « fond ... » et « crazy ... » avec deux petits mots différents.",
+      "explication": "« be fond of » et « be crazy about » expriment tous les deux un goût fort.",
+      "verification": "fond of ; crazy about (AFA CM2 p. 19).",
+      "texte": "I'm fond ___ music and I'm crazy ___ football.",
+      "etiquettes": [
+        "of",
+        "about",
+        "in"
+      ],
+      "reponses": [
+        "of",
+        "about"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-B-015",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-13",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 19 et p. 34 (I dislike + V-ing, I'm fond of, I'm crazy about, I prefer cycling to swimming, very much, I disagree with you)",
+      "consigne": "Vrai ou faux ? « I disagree with you » veut dire « Je ne suis pas d'accord avec toi ».",
+      "indice": "« dis- » veut dire le contraire de « agree ».",
+      "explication": "Vrai. « I disagree with you » = je ne suis pas d'accord avec toi.",
+      "verification": "I disagree with you (AFA CM2 p. 34).",
+      "chronoSecondes": 20,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-13",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 19 et p. 34 (I dislike + V-ing, I'm fond of, I'm crazy about, I prefer cycling to swimming, very much, I disagree with you)",
+      "consigne": "Complète : « I like pizza ___. » (j'aime beaucoup la pizza)",
+      "indice": "On dit « beaucoup » après un verbe.",
+      "explication": "Après « like », on dit « very much » : « I like pizza very much. ».",
+      "verification": "very much = beaucoup (AFA CM2 p. 19).",
+      "chronoSecondes": 20,
+      "choix": [
+        "very much",
+        "very many",
+        "so many",
+        "a many"
+      ],
+      "reponse": "very much",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-B-017",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-AN-13",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 19 et p. 34 (I dislike + V-ing, I'm fond of, I'm crazy about, I prefer cycling to swimming, very much, I disagree with you)",
+      "consigne": "Complète la phrase.",
+      "indice": "Après « dislike », le verbe se termine par -ing.",
+      "explication": "« dislike » est suivi du verbe en -ing : « I dislike getting up early. ».",
+      "verification": "dislike + V-ing (AFA CM2 p. 19).",
+      "texte": "I dislike ___ up early.",
+      "etiquettes": [
+        "getting",
+        "gets",
+        "in"
+      ],
+      "reponses": [
+        "getting"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-16",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 9 (phrases affirmative, négative et interrogative : « Andy goes to the cinema. / I don't like carrots. / Is Anna coming? »)",
+      "consigne": "Quelle phrase est une question ?",
+      "indice": "En anglais, une question commence souvent par le verbe.",
+      "explication": "« Is Anna coming? » : le verbe passe avant le sujet et on met un point d'interrogation.",
+      "verification": "Phrase interrogative (AFA CM2 p. 9).",
+      "chronoSecondes": 20,
+      "choix": [
+        "Is Anna coming?",
+        "Anna is coming.",
+        "Anna isn't coming.",
+        "Anna comes."
+      ],
+      "reponse": "Is Anna coming?",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-B-019",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-AN-16",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 9 (phrases affirmative, négative et interrogative : « Andy goes to the cinema. / I don't like carrots. / Is Anna coming? »)",
+      "consigne": "Trie les phrases.",
+      "indice": "Cherche « not » ou « don't », ou un point d'interrogation.",
+      "explication": "Affirmative : elle affirme. Négative : not / don't. Question : point d'interrogation.",
+      "verification": "Affirmative, négative, interrogative (AFA CM2 p. 9).",
+      "bacs": [
+        "Phrase affirmative",
+        "Phrase négative",
+        "Question"
+      ],
+      "cartes": [
+        {
+          "texte": "Andy goes to the cinema.",
+          "bac": "Phrase affirmative"
+        },
+        {
+          "texte": "She plays tennis.",
+          "bac": "Phrase affirmative"
+        },
+        {
+          "texte": "I don't like carrots.",
+          "bac": "Phrase négative"
+        },
+        {
+          "texte": "They are not here.",
+          "bac": "Phrase négative"
+        },
+        {
+          "texte": "Is Anna coming?",
+          "bac": "Question"
+        },
+        {
+          "texte": "Do you like pizza?",
+          "bac": "Question"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-B-020",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-AN-16",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, p. 9 (phrases affirmative, négative et interrogative : « Andy goes to the cinema. / I don't like carrots. / Is Anna coming? »)",
+      "consigne": "Complète la question.",
+      "indice": "Le verbe « coming » est en -ing : quel petit verbe l'accompagne ?",
+      "explication": "« Anna is coming » : pour poser la question, on met « Is » devant : « Is Anna coming? ».",
+      "verification": "Is Anna coming? (AFA CM2 p. 9).",
+      "texte": "___ Anna coming to the party?",
+      "etiquettes": [
+        "Is",
+        "Does",
+        "Do"
+      ],
+      "reponses": [
+        "Is"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-AN-16",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire », p. 10 (connecteurs de cause et de conséquence : so ; because est déjà en CM2)",
+      "notionSuperieure": "6e",
+      "consigne": "Complète : « I am tired, ___ I go to bed. »",
+      "indice": "On cherche un mot qui donne la conséquence.",
+      "explication": "« so » veut dire « donc » : être fatigué a pour conséquence d'aller au lit.",
+      "verification": "so = donc (AFA6 p. 10).",
+      "chronoSecondes": 20,
+      "choix": [
+        "so",
+        "but",
+        "or",
+        "because"
+      ],
+      "reponse": "so",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-AN-16",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire », p. 10 (connecteurs de cause et de conséquence : so ; because est déjà en CM2)",
+      "notionSuperieure": "6e",
+      "consigne": "Que veut dire « so » dans « It is raining, so I take my umbrella » ?",
+      "indice": "La pluie est la cause ; prendre le parapluie est le résultat.",
+      "explication": "« so » introduit la conséquence : « donc ».",
+      "verification": "so = donc (AFA6 p. 10).",
+      "chronoSecondes": 20,
+      "choix": [
+        "donc",
+        "mais",
+        "ou",
+        "parce que"
+      ],
+      "reponse": "donc",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-F-003",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-AN-16",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire », p. 10 (connecteurs de cause et de conséquence : so ; because est déjà en CM2)",
+      "notionSuperieure": "6e",
+      "consigne": "Complète la phrase.",
+      "indice": "Le froid a pour résultat de mettre un manteau.",
+      "explication": "Le froid est la cause, le manteau la conséquence : « so ».",
+      "verification": "so = donc (AFA6 p. 10).",
+      "texte": "It is cold, ___ I wear a coat.",
+      "etiquettes": [
+        "so",
+        "but",
+        "or"
+      ],
+      "reponses": [
+        "so"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-F-004",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-16",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire », p. 10 (connecteurs de cause et de conséquence : so ; because est déjà en CM2)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ? « so » introduit une conséquence : « I am hungry, so I eat. »",
+      "indice": "J'ai faim, donc...",
+      "explication": "Vrai. « so » = donc : avoir faim est la cause, manger est la conséquence.",
+      "verification": "so = donc (AFA6 p. 10).",
+      "chronoSecondes": 25,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-AN-16",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire », p. 10 (connecteurs de cause et de conséquence : so ; because est déjà en CM2)",
+      "notionSuperieure": "6e",
+      "consigne": "Quelle phrase veut dire « Il pleut, donc je reste à la maison » ?",
+      "indice": "« donc » se dit autrement qu'avec « but » ou « or ».",
+      "explication": "« so » traduit « donc ».",
+      "verification": "so = donc ; but = mais ; or = ou (AFA6 p. 10).",
+      "chronoSecondes": 25,
+      "choix": [
+        "It is raining, so I stay at home.",
+        "It is raining, but I stay at home.",
+        "It is raining, or I stay at home.",
+        "It is raining, not I stay at home."
+      ],
+      "reponse": "It is raining, so I stay at home.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-F-006",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-AN-16",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire », p. 10 (connecteurs de cause et de conséquence : so ; because est déjà en CM2)",
+      "notionSuperieure": "6e",
+      "consigne": "Dans « ..., so ... », trie ce qui est avant « so » (la cause) et après « so » (la conséquence).",
+      "indice": "Qu'est-ce qui arrive d'abord, qu'est-ce qui en découle ?",
+      "explication": "Avant « so » : la raison. Après « so » : ce qui en résulte.",
+      "verification": "so introduit la conséquence (AFA6 p. 10).",
+      "bacs": [
+        "Cause",
+        "Conséquence"
+      ],
+      "cartes": [
+        {
+          "texte": "I am tired",
+          "bac": "Cause"
+        },
+        {
+          "texte": "It is cold",
+          "bac": "Cause"
+        },
+        {
+          "texte": "I am hungry",
+          "bac": "Cause"
+        },
+        {
+          "texte": "I go to bed",
+          "bac": "Conséquence"
+        },
+        {
+          "texte": "I wear a coat",
+          "bac": "Conséquence"
+        },
+        {
+          "texte": "I eat a sandwich",
+          "bac": "Conséquence"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-AN-16",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire », p. 10 (connecteurs de cause et de conséquence : so ; because est déjà en CM2)",
+      "notionSuperieure": "6e",
+      "consigne": "Complète : « I am late, so ___ »",
+      "indice": "La suite doit être logique : une conséquence du retard.",
+      "explication": "Être en retard peut avoir pour conséquence de courir.",
+      "verification": "so + conséquence logique (AFA6 p. 10).",
+      "chronoSecondes": 25,
+      "choix": [
+        "I run.",
+        "I am early.",
+        "I am not late.",
+        "I am asleep."
+      ],
+      "reponse": "I run.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-F-008",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-16",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire », p. 10 (connecteurs de cause et de conséquence : so ; because est déjà en CM2)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ? « so » veut dire « mais ».",
+      "indice": "« mais » se dit « but ».",
+      "explication": "Faux. « so » = donc ; « but » = mais.",
+      "verification": "so = donc ; but = mais (AFA6 p. 10).",
+      "chronoSecondes": 20,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, A2, p. 17 (« choisir à bon escient entre le présent simple et le présent en be + V-ing »)",
+      "notionSuperieure": "6e",
+      "consigne": "Complète : « Look! The cat ___ on the sofa. »",
+      "indice": "« Look! » montre ce qui se passe en ce moment.",
+      "explication": "Une action qu'on voit maintenant se dit avec « be + verbe en -ing ».",
+      "verification": "be + V-ing pour une action en cours (AFA6 p. 17).",
+      "chronoSecondes": 25,
+      "choix": [
+        "is sleeping",
+        "sleeps",
+        "sleep",
+        "sleeping"
+      ],
+      "reponse": "is sleeping",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, A2, p. 17 (« choisir à bon escient entre le présent simple et le présent en be + V-ing »)",
+      "notionSuperieure": "6e",
+      "consigne": "Complète : « Every day, I ___ my teeth. »",
+      "indice": "« Every day » dit que c'est une habitude.",
+      "explication": "Une habitude se dit au présent simple : « I brush ».",
+      "verification": "Présent simple pour une habitude (AFA6 p. 17).",
+      "chronoSecondes": 25,
+      "choix": [
+        "brush",
+        "am brushing",
+        "brushing",
+        "brushes"
+      ],
+      "reponse": "brush",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-F-011",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, A2, p. 17 (« choisir à bon escient entre le présent simple et le présent en be + V-ing »)",
+      "notionSuperieure": "6e",
+      "consigne": "Complète la phrase.",
+      "indice": "« Listen! » : on l'entend maintenant. Les enfants : plusieurs.",
+      "explication": "Maintenant, avec « the children » : « are singing ».",
+      "verification": "be + V-ing, pluriel are (AFA6 p. 17).",
+      "texte": "Listen! The children ___ a song.",
+      "etiquettes": [
+        "are singing",
+        "sing",
+        "is singing"
+      ],
+      "reponses": [
+        "are singing"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-F-012",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, A2, p. 17 (« choisir à bon escient entre le présent simple et le présent en be + V-ing »)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ? Pour une habitude, on dit « He is playing football every Saturday ».",
+      "indice": "« every Saturday » dit que c'est une habitude.",
+      "explication": "Faux. Une habitude se dit au présent simple : « He plays football every Saturday. ».",
+      "verification": "Présent simple pour une habitude (AFA6 p. 17).",
+      "chronoSecondes": 20,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-F-013",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, A2, p. 17 (« choisir à bon escient entre le présent simple et le présent en be + V-ing »)",
+      "notionSuperieure": "6e",
+      "consigne": "Trie ces repères : habitude (présent simple) ou action en cours (be + V-ing).",
+      "indice": "Cherche ce qui se répète et ce qui se passe maintenant.",
+      "explication": "Habitudes : every..., on Saturdays. Action en cours : right now, at the moment, Look!.",
+      "verification": "Choix présent simple / be + V-ing (AFA6 p. 17).",
+      "bacs": [
+        "Habitude",
+        "En ce moment"
+      ],
+      "cartes": [
+        {
+          "texte": "every morning",
+          "bac": "Habitude"
+        },
+        {
+          "texte": "on Saturdays",
+          "bac": "Habitude"
+        },
+        {
+          "texte": "every day",
+          "bac": "Habitude"
+        },
+        {
+          "texte": "right now",
+          "bac": "En ce moment"
+        },
+        {
+          "texte": "at the moment",
+          "bac": "En ce moment"
+        },
+        {
+          "texte": "Look!",
+          "bac": "En ce moment"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, A2, p. 17 (« choisir à bon escient entre le présent simple et le présent en be + V-ing »)",
+      "notionSuperieure": "6e",
+      "consigne": "Complète : « My sister ___ a book now. »",
+      "indice": "Le mot « now » dit que c'est en ce moment.",
+      "explication": "Avec « now », on emploie « be + V-ing » : « is reading ».",
+      "verification": "be + V-ing avec now (AFA6 p. 17).",
+      "chronoSecondes": 25,
+      "choix": [
+        "is reading",
+        "reads",
+        "read",
+        "readings"
+      ],
+      "reponse": "is reading",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P05-F-015",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, A2, p. 17 (« choisir à bon escient entre le présent simple et le présent en be + V-ing »)",
+      "notionSuperieure": "6e",
+      "consigne": "Complète la phrase.",
+      "indice": "Premier trou : une habitude. Second trou : maintenant.",
+      "explication": "« every evening » : présent simple (watch). « now » : be + V-ing (am doing).",
+      "verification": "Présent simple pour une habitude, be + V-ing pour une action en cours (AFA6 p. 17).",
+      "texte": "I ___ TV every evening, but now I ___ my homework.",
+      "etiquettes": [
+        "watch",
+        "am watching",
+        "am doing",
+        "does"
+      ],
+      "reponses": [
+        "watch",
+        "am doing"
+      ],
+      "statut": "relu"
+    }
+  ]
+}

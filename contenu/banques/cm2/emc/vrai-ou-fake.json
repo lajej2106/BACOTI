@@ -1,0 +1,1232 @@
+{
+  "plateau": {
+    "id": "cm2-emc-vrai-ou-fake",
+    "titre": "Vrai ou fake ?",
+    "niveau": "cm2",
+    "matiere": "emc",
+    "attendus": [
+      "CM2-EMC-12"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-EMC-P07-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux : réseaux sociaux, information fiable et vérifiée) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que veut dire « désinformation » ?",
+      "choix": [
+        "Une fausse information diffusée pour tromper",
+        "Une information vérifiée par un journaliste",
+        "Un message envoyé à un ami"
+      ],
+      "reponse": "Une fausse information diffusée pour tromper",
+      "indice": "Le préfixe « dés- » indique le contraire de bien informer.",
+      "explication": "La désinformation, c'est diffuser de fausses informations pour tromper les gens.",
+      "verification": "Programme d'EMC CM2 : accès à une information fiable et vérifiée, bonnes pratiques face à l'information ; livret eduscol p. 21-25 (vérifier la source, la date, croiser avec d'autres sources).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux : réseaux sociaux, information fiable et vérifiée) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les réseaux sociaux sont un espace où la loi ne s'applique pas.",
+      "reponse": false,
+      "indice": "Pense à ce qui est interdit dans la vie de tous les jours.",
+      "explication": "Les réseaux sociaux ne sont pas un espace de non-droit : la loi s'y applique comme ailleurs.",
+      "verification": "Programme d'EMC CM2 : les réseaux sociaux « ne sont pas un espace de non-droit ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux : réseaux sociaux, information fiable et vérifiée) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une information partagée 10 000 fois est forcément vraie.",
+      "reponse": false,
+      "indice": "Le nombre de partages prouve-t-il quelque chose sur la vérité ?",
+      "explication": "Beaucoup de partages ne prouvent rien : une fausse information peut être partagée par beaucoup de gens. On vérifie la source.",
+      "verification": "Programme d'EMC CM2 : accès à une information fiable et vérifiée, bonnes pratiques face à l'information ; livret eduscol p. 21-25 (vérifier la source, la date, croiser avec d'autres sources).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux : réseaux sociaux, information fiable et vérifiée) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Tu lis une information surprenante. Que regardes-tu en premier pour savoir si elle est fiable ?",
+      "choix": [
+        "Qui l'a publiée",
+        "Le nombre d'émojis",
+        "Si elle te fait peur"
+      ],
+      "reponse": "Qui l'a publiée",
+      "indice": "Une information, ça vient toujours de quelqu'un.",
+      "explication": "On commence par repérer la source : qui a publié l'information ? Est-ce quelqu'un de connu et de sérieux ?",
+      "verification": "Programme d'EMC CM2 : accès à une information fiable et vérifiée, bonnes pratiques face à l'information ; livret eduscol p. 21-25 (vérifier la source, la date, croiser avec d'autres sources).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-N-005",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux : réseaux sociaux, information fiable et vérifiée) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25",
+      "consigne": "Range chaque situation : source plutôt fiable ou à vérifier ?",
+      "bacs": [
+        "Source plutôt fiable",
+        "À vérifier"
+      ],
+      "cartes": [
+        {
+          "texte": "Un article signé par un journaliste, avec la date et les sources citées",
+          "bac": "Source plutôt fiable"
+        },
+        {
+          "texte": "Une page d'un site officiel de l'État",
+          "bac": "Source plutôt fiable"
+        },
+        {
+          "texte": "Un livre documentaire de la bibliothèque",
+          "bac": "Source plutôt fiable"
+        },
+        {
+          "texte": "Un message transféré dont personne ne connaît l'auteur",
+          "bac": "À vérifier"
+        },
+        {
+          "texte": "Une capture d'écran sans nom de site ni date",
+          "bac": "À vérifier"
+        },
+        {
+          "texte": "Une vidéo sans date ni lieu qui dit « incroyable ! »",
+          "bac": "À vérifier"
+        }
+      ],
+      "indice": "Un auteur connu, une date et des sources sont bon signe ; l'anonymat est un signal d'alerte.",
+      "explication": "On fait plus confiance à une source qu'on peut identifier (auteur, date, sources). Un message anonyme ou sans date se vérifie avant d'être cru.",
+      "verification": "Programme d'EMC CM2 : accès à une information fiable et vérifiée, bonnes pratiques face à l'information ; livret eduscol p. 21-25 (vérifier la source, la date, croiser avec d'autres sources).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux : réseaux sociaux, information fiable et vérifiée) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un message dit : « Partage vite à tous tes contacts ! » sans dire d'où vient l'information. Que fais-tu ?",
+      "choix": [
+        "Je vérifie avant de partager",
+        "Je le partage tout de suite",
+        "Je le crois car il vient d'un ami"
+      ],
+      "reponse": "Je vérifie avant de partager",
+      "indice": "Qui te presse de partager ? Est-ce un signe de sérieux ?",
+      "explication": "Un message qui presse de partager sans source est suspect : on vérifie d'abord.",
+      "verification": "Programme d'EMC CM2 : accès à une information fiable et vérifiée, bonnes pratiques face à l'information ; livret eduscol p. 21-25 (vérifier la source, la date, croiser avec d'autres sources).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux : réseaux sociaux, information fiable et vérifiée) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un titre qui choque ou qui fait très peur doit nous donner envie de vérifier.",
+      "reponse": true,
+      "indice": "Les fausses informations cherchent souvent à émouvoir.",
+      "explication": "Un titre choquant peut servir à te faire réagir vite : c'est un indice qu'il faut vérifier.",
+      "verification": "Livret eduscol p. 21-25 : indices d'une fausse information (titre qui choque).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-N-009",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux : réseaux sociaux, information fiable et vérifiée) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25",
+      "consigne": "Complète la phrase.",
+      "texte": "Pour vérifier une information, je la compare avec d'autres ___ fiables.",
+      "etiquettes": [
+        "sources",
+        "jeux",
+        "émojis"
+      ],
+      "reponses": [
+        "sources"
+      ],
+      "indice": "Ce sont les endroits d'où vient l'information.",
+      "explication": "On croise l'information avec plusieurs sources fiables pour voir si elles disent la même chose.",
+      "verification": "Programme d'EMC CM2 : accès à une information fiable et vérifiée, bonnes pratiques face à l'information ; livret eduscol p. 21-25 (vérifier la source, la date, croiser avec d'autres sources).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-N-010",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux : réseaux sociaux, information fiable et vérifiée) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une information sans date ne permet pas de savoir si elle est encore vraie.",
+      "reponse": true,
+      "indice": "Une nouvelle d'il y a dix ans peut être fausse aujourd'hui.",
+      "explication": "Sans date, on ne sait pas si l'information est récente ou ancienne : on cherche quand elle a été publiée.",
+      "verification": "Programme d'EMC CM2 : accès à une information fiable et vérifiée, bonnes pratiques face à l'information ; livret eduscol p. 21-25 (vérifier la source, la date, croiser avec d'autres sources).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-N-011",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux : réseaux sociaux, information fiable et vérifiée) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25",
+      "consigne": "Relie chaque mot à son sens.",
+      "paires": [
+        [
+          "Une source",
+          "D'où vient l'information (la personne ou le site qui l'a publiée)"
+        ],
+        [
+          "Une rumeur",
+          "Une nouvelle qui circule sans preuve"
+        ],
+        [
+          "Un journaliste",
+          "Une personne dont le métier est de chercher et vérifier l'information"
+        ],
+        [
+          "Vérifier",
+          "S'assurer qu'une information est vraie"
+        ]
+      ],
+      "indice": "Pense à ce que chaque mot veut dire dans la vie de tous les jours.",
+      "explication": "Une source dit d'où vient l'information, une rumeur circule sans preuve, un journaliste enquête et vérifie, vérifier c'est s'assurer que c'est vrai.",
+      "verification": "Programme d'EMC CM2 : accès à une information fiable et vérifiée, bonnes pratiques face à l'information ; livret eduscol p. 21-25 (vérifier la source, la date, croiser avec d'autres sources).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux : réseaux sociaux, information fiable et vérifiée) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi est-il important, en démocratie, d'avoir accès à une information fiable et vérifiée ?",
+      "choix": [
+        "Pour que les citoyens choisissent en connaissant les faits",
+        "Pour avoir plus d'abonnés",
+        "Pour que tout le monde pense la même chose"
+      ],
+      "reponse": "Pour que les citoyens choisissent en connaissant les faits",
+      "indice": "Pense au vote : on choisit mieux quand on sait la vérité.",
+      "explication": "En démocratie, les citoyens donnent leur avis et votent : ils ont besoin d'informations vraies pour bien choisir.",
+      "verification": "Programme d'EMC CM2 : « faire comprendre que l'accès à une information fiable et vérifiée est essentiel en démocratie ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux : réseaux sociaux, information fiable et vérifiée) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Avec un pseudonyme, on peut tout dire sur un réseau social sans aucun risque.",
+      "reponse": false,
+      "indice": "La loi s'applique aussi derrière un pseudo.",
+      "explication": "Un pseudonyme ne met pas au-dessus de la loi : insulter ou harceler en ligne reste interdit.",
+      "verification": "Programme d'EMC CM2 : réseaux sociaux « pas un espace de non-droit », pseudonymes et anonymat.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-N-014",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux : réseaux sociaux, information fiable et vérifiée) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une photo prouve toujours que l'événement qu'elle montre a vraiment eu lieu.",
+      "reponse": false,
+      "indice": "Pense aux retouches et aux images faites par ordinateur.",
+      "explication": "Une image peut être retouchée ou créée avec un ordinateur : on vérifie d'où elle vient avant de la croire.",
+      "verification": "Programme d'EMC CM2 : accès à une information fiable et vérifiée, bonnes pratiques face à l'information ; livret eduscol p. 21-25 (vérifier la source, la date, croiser avec d'autres sources).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-N-015",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux : réseaux sociaux, information fiable et vérifiée) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25",
+      "consigne": "Range chaque geste : bon réflexe ou mauvais réflexe ?",
+      "bacs": [
+        "Bon réflexe",
+        "Mauvais réflexe"
+      ],
+      "cartes": [
+        {
+          "texte": "Chercher la même information ailleurs",
+          "bac": "Bon réflexe"
+        },
+        {
+          "texte": "Regarder la date de publication",
+          "bac": "Bon réflexe"
+        },
+        {
+          "texte": "Se demander qui l'a écrit",
+          "bac": "Bon réflexe"
+        },
+        {
+          "texte": "Partager tout de suite parce que ça fait peur",
+          "bac": "Mauvais réflexe"
+        },
+        {
+          "texte": "Croire une information parce qu'un ami l'a envoyée",
+          "bac": "Mauvais réflexe"
+        },
+        {
+          "texte": "Ne lire que le titre",
+          "bac": "Mauvais réflexe"
+        }
+      ],
+      "indice": "Un bon réflexe aide à vérifier ; un mauvais réflexe fait aller trop vite.",
+      "explication": "Vérifier la source, la date et d'autres sources aide à faire le tri. Partager sans réfléchir ou croire sur parole, non.",
+      "verification": "Programme d'EMC CM2 : accès à une information fiable et vérifiée, bonnes pratiques face à l'information ; livret eduscol p. 21-25 (vérifier la source, la date, croiser avec d'autres sources).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux : réseaux sociaux, information fiable et vérifiée) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un ami t'envoie une information surprenante. Quelle est la meilleure réaction ?",
+      "choix": [
+        "Je cherche si des sources fiables en parlent",
+        "Je la transmets à toute la classe",
+        "Je la crois parce que c'est mon ami"
+      ],
+      "reponse": "Je cherche si des sources fiables en parlent",
+      "indice": "Ton ami a pu se tromper sans le savoir.",
+      "explication": "Un ami peut avoir été trompé : on cherche d'abord si des sources fiables confirment.",
+      "verification": "Programme d'EMC CM2 : accès à une information fiable et vérifiée, bonnes pratiques face à l'information ; livret eduscol p. 21-25 (vérifier la source, la date, croiser avec d'autres sources).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-N-018",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux : réseaux sociaux, information fiable et vérifiée) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un message qui insulte quelqu'un est permis s'il est écrit sur un réseau social.",
+      "reponse": false,
+      "indice": "Les réseaux sociaux ne sont pas un espace de non-droit.",
+      "explication": "L'insulte est interdite par la loi, en ligne comme dans la cour de récréation.",
+      "verification": "Programme d'EMC CM2 : réseaux sociaux « pas un espace de non-droit » ; l'injure est sanctionnée par la loi (loi du 29 juillet 1881, art. 29 et 33).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux : réseaux sociaux, information fiable et vérifiée) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un article est signé par un journaliste. En quoi est-ce utile ?",
+      "choix": [
+        "On sait qui est responsable de ce qui est écrit",
+        "Cela prouve que tout est vrai",
+        "Cela rend l'article plus long"
+      ],
+      "reponse": "On sait qui est responsable de ce qui est écrit",
+      "indice": "Un auteur connu peut être contacté ou critiqué.",
+      "explication": "Un nom d'auteur permet de savoir qui répond de ses propos ; cela ne suffit pas à prouver que tout est vrai, mais c'est un bon signe.",
+      "verification": "Programme d'EMC CM2 : accès à une information fiable et vérifiée, bonnes pratiques face à l'information ; livret eduscol p. 21-25 (vérifier la source, la date, croiser avec d'autres sources).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-N-020",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux : réseaux sociaux, information fiable et vérifiée) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25",
+      "consigne": "Complète la phrase.",
+      "texte": "Avant de partager un message, je ___ l'information.",
+      "etiquettes": [
+        "vérifie",
+        "invente",
+        "efface"
+      ],
+      "reponses": [
+        "vérifie"
+      ],
+      "indice": "C'est le bon réflexe avant de partager.",
+      "explication": "Vérifier l'information avant de la partager évite de diffuser une fausse nouvelle.",
+      "verification": "Programme d'EMC CM2 : accès à une information fiable et vérifiée, bonnes pratiques face à l'information ; livret eduscol p. 21-25 (vérifier la source, la date, croiser avec d'autres sources).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Message : « URGENT !!! Un produit de tous les jours est interdit dès demain. Partage à tous ! » Quel est le principal indice d'une fausse information ?",
+      "choix": [
+        "Aucune source ni date, et on te presse de partager",
+        "Il est écrit en français",
+        "Il contient plus de dix mots"
+      ],
+      "reponse": "Aucune source ni date, et on te presse de partager",
+      "indice": "Cherche ce qui manque dans le message.",
+      "explication": "Pas de source, pas de date, et un ordre de partager vite : ce sont des signaux d'alerte.",
+      "verification": "Programme d'EMC CM2 : accès à une information fiable et vérifiée, bonnes pratiques face à l'information ; livret eduscol p. 21-25 (vérifier la source, la date, croiser avec d'autres sources).",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-B-002",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "consigne": "Range chaque indice.",
+      "bacs": [
+        "Indice de fausse information",
+        "Plutôt rassurant"
+      ],
+      "cartes": [
+        {
+          "texte": "Aucune source citée",
+          "bac": "Indice de fausse information"
+        },
+        {
+          "texte": "Titre tout en majuscules qui choque",
+          "bac": "Indice de fausse information"
+        },
+        {
+          "texte": "Message anonyme à faire suivre",
+          "bac": "Indice de fausse information"
+        },
+        {
+          "texte": "Photo sans lieu ni date",
+          "bac": "Indice de fausse information"
+        },
+        {
+          "texte": "Auteur et date indiqués",
+          "bac": "Plutôt rassurant"
+        },
+        {
+          "texte": "Plusieurs sources fiables disent la même chose",
+          "bac": "Plutôt rassurant"
+        }
+      ],
+      "indice": "Une source inconnue, pas de date ou un titre qui choque : méfiance.",
+      "explication": "Source inconnue, pas de date, titre qui choque sont des indices ; un auteur, une date et plusieurs sources fiables rassurent (sans suffire à tout prouver).",
+      "verification": "Livret eduscol p. 21-25 : indices d'une fausse information (source inconnue, pas de date, titre qui choque).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Tu vois la capture d'écran d'un message attribué à une personne célèbre. Comment vérifier ?",
+      "choix": [
+        "Chercher si un site officiel ou plusieurs médias fiables le confirment",
+        "Compter les « j'aime »",
+        "Regarder si l'image est jolie"
+      ],
+      "reponse": "Chercher si un site officiel ou plusieurs médias fiables le confirment",
+      "indice": "On cherche la confirmation à la source ou ailleurs.",
+      "explication": "Une capture d'écran peut être modifiée : on cherche une confirmation officielle ou dans plusieurs sources fiables.",
+      "verification": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-B-004",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une information relayée par un seul compte inconnu est aussi sûre que la même information donnée par plusieurs sources fiables.",
+      "reponse": false,
+      "indice": "Combien de sources indépendantes confirment ?",
+      "explication": "Plusieurs sources fiables qui disent la même chose rassurent plus qu'un seul compte inconnu.",
+      "verification": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-B-006",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "consigne": "Relie chaque indice à la bonne réaction.",
+      "paires": [
+        [
+          "Pas de date",
+          "Chercher quand l'information a été publiée"
+        ],
+        [
+          "Source inconnue",
+          "Chercher qui l'a publiée"
+        ],
+        [
+          "Titre qui choque",
+          "Lire l'article en entier avant de réagir"
+        ],
+        [
+          "Un seul site en parle",
+          "Chercher d'autres sources fiables"
+        ]
+      ],
+      "indice": "Chaque indice a sa réaction : date, auteur, lecture, autres sources.",
+      "explication": "Face à chaque indice, on mène la bonne vérification : date, auteur, lecture complète, croisement des sources.",
+      "verification": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-B-007",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un article très bien écrit, sans aucune faute, est forcément vrai.",
+      "reponse": false,
+      "indice": "Bien écrire et dire vrai, ce n'est pas la même chose.",
+      "explication": "Une fausse information peut être très bien écrite : c'est la source et la vérification qui comptent.",
+      "verification": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi les fausses informations se répandent-elles souvent vite ?",
+      "choix": [
+        "Parce qu'on les partage sans vérifier",
+        "Parce qu'elles sont toujours vraies",
+        "Parce que les réseaux sociaux les vérifient pour nous"
+      ],
+      "reponse": "Parce qu'on les partage sans vérifier",
+      "indice": "Que fait-on quand une nouvelle surprend ou fait peur ?",
+      "explication": "Quand on partage sans vérifier, une fausse information circule vite.",
+      "verification": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une personne crée un faux compte pour publier de fausses nouvelles qui font du mal à quelqu'un. Que dit la règle du programme ?",
+      "choix": [
+        "Les réseaux sociaux ne sont pas un espace de non-droit : la loi s'applique",
+        "Le faux compte la protège de la loi",
+        "Tout est permis si on ne dit pas son nom"
+      ],
+      "reponse": "Les réseaux sociaux ne sont pas un espace de non-droit : la loi s'applique",
+      "indice": "Le programme dit ce que sont les réseaux sociaux.",
+      "explication": "Même derrière un faux compte, ce qui est interdit reste interdit.",
+      "verification": "Programme d'EMC CM2 : réseaux sociaux « pas un espace de non-droit », pseudonymes et anonymat.",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-B-010",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "consigne": "Complète les phrases.",
+      "texte": "Pour juger une information, je regarde qui l'a publiée : c'est la ___ ; je regarde quand : c'est la ___.",
+      "etiquettes": [
+        "source",
+        "date",
+        "titre",
+        "photo"
+      ],
+      "reponses": [
+        "source",
+        "date"
+      ],
+      "indice": "La première dit « qui » a publié, la seconde dit « quand ».",
+      "explication": "La source dit qui a publié ; la date dit quand.",
+      "verification": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-B-011",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une capture d'écran prouve qu'un message a vraiment été écrit.",
+      "reponse": false,
+      "indice": "Peut-on modifier une image sur un ordinateur ?",
+      "explication": "Une capture d'écran peut être modifiée ou inventée : elle ne prouve rien seule.",
+      "verification": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une vidéo montre une grosse tempête. Que chercher avant de croire qu'elle est récente ?",
+      "choix": [
+        "Quand et où elle a été filmée",
+        "Combien de personnes l'ont regardée",
+        "La couleur du ciel"
+      ],
+      "reponse": "Quand et où elle a été filmée",
+      "indice": "Une vidéo peut venir d'un autre jour ou d'un autre pays.",
+      "explication": "Une vidéo peut être ancienne ou venir d'ailleurs : on cherche la date et le lieu.",
+      "verification": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un message dit : « Des scientifiques ont prouvé que… » sans donner de nom. Que fais-tu ?",
+      "choix": [
+        "Je cherche qui sont ces scientifiques et si d'autres sources le disent",
+        "Je le crois, car « scientifiques » est un mot sérieux",
+        "Je le partage en ajoutant des points d'exclamation"
+      ],
+      "reponse": "Je cherche qui sont ces scientifiques et si d'autres sources le disent",
+      "indice": "Une source sans nom ne se vérifie pas.",
+      "explication": "Une source vague ne se vérifie pas : on cherche des noms précis et d'autres sources fiables.",
+      "verification": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-B-014",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "consigne": "Range chaque source : plutôt fiable ou à vérifier ?",
+      "bacs": [
+        "Plutôt fiable",
+        "À vérifier"
+      ],
+      "cartes": [
+        {
+          "texte": "Un article de presse signé, daté, qui cite ses sources",
+          "bac": "Plutôt fiable"
+        },
+        {
+          "texte": "La page d'un ministère sur son site officiel",
+          "bac": "Plutôt fiable"
+        },
+        {
+          "texte": "Un manuel scolaire",
+          "bac": "Plutôt fiable"
+        },
+        {
+          "texte": "Un message transféré « de la part d'un ami d'un ami »",
+          "bac": "À vérifier"
+        },
+        {
+          "texte": "Un compte inconnu qui promet un remède miracle",
+          "bac": "À vérifier"
+        },
+        {
+          "texte": "Une vidéo sans date ni lieu qui fait peur",
+          "bac": "À vérifier"
+        }
+      ],
+      "indice": "Quelqu'un répond-il de ce qui est écrit ?",
+      "explication": "Une source qu'on peut identifier et recouper est plus fiable ; un message transféré ou un compte inconnu se vérifie.",
+      "verification": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi vérifier une information même si elle vient d'un ami ?",
+      "choix": [
+        "Un ami peut se tromper et la partager sans le savoir",
+        "Parce que les amis mentent toujours",
+        "Parce qu'une information d'ami est toujours fausse"
+      ],
+      "reponse": "Un ami peut se tromper et la partager sans le savoir",
+      "indice": "Avoir confiance en quelqu'un n'empêche pas l'erreur.",
+      "explication": "On peut partager une fausse information sans le savoir, comme ton ami : on vérifie toujours.",
+      "verification": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-B-016",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "consigne": "Écris la réponse.",
+      "enonce": "Comment appelle-t-on le fait de diffuser de fausses informations pour tromper ? (un seul mot)",
+      "reponse": "désinformation",
+      "reponsesAcceptees": [
+        "désinformation",
+        "Désinformation",
+        "desinformation",
+        "Desinformation"
+      ],
+      "clavier": "lettres",
+      "indice": "Le mot commence par « dés- » et se termine par « -information ».",
+      "explication": "La désinformation, c'est diffuser de fausses informations pour tromper.",
+      "verification": "Programme d'EMC CM2 : notion de « désinformation ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une information devient vraie quand beaucoup de gens la croient.",
+      "reponse": false,
+      "indice": "Est-ce le nombre de personnes qui rend une chose vraie ?",
+      "explication": "Une information est vraie si elle correspond aux faits, pas parce que beaucoup de gens y croient.",
+      "verification": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un titre dit : « INCROYABLE ! Tu ne croiras jamais ce qui arrive ! » Que fais-tu d'abord ?",
+      "choix": [
+        "Je lis l'article en entier et je cherche la source",
+        "Je clique et je partage",
+        "Je le crois puisque c'est écrit en majuscules"
+      ],
+      "reponse": "Je lis l'article en entier et je cherche la source",
+      "indice": "Un titre fait pour te faire cliquer ne dit pas toujours la vérité.",
+      "explication": "Un titre qui choque est un indice : on lit en entier et on cherche la source avant de réagir.",
+      "verification": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-B-019",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le texte d'une loi se lit plus sûrement sur un site officiel de l'État que dans un message transféré.",
+      "reponse": true,
+      "indice": "Qui peut modifier un message transféré ?",
+      "explication": "Un site officiel est tenu par l'État, alors qu'un message transféré peut être modifié ou inventé.",
+      "verification": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelqu'un dit : « Je l'ai lu sur Internet, donc c'est vrai. » Pourquoi est-ce un problème ?",
+      "choix": [
+        "Tout le monde peut publier sur Internet, du vrai comme du faux",
+        "Internet ne contient que des informations fausses",
+        "On ne peut rien lire sur Internet"
+      ],
+      "reponse": "Tout le monde peut publier sur Internet, du vrai comme du faux",
+      "indice": "Internet accueille des sources très différentes.",
+      "explication": "Internet contient du vrai comme du faux : il faut regarder la source.",
+      "verification": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 21-25 (démarche de vérification d'une information)",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Avoir des droits en tant que personne : vie privée, droit à l'image, traces et réputation numériques, données personnelles) ; Convention internationale des droits de l'enfant, 1989, art. 16",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Laquelle de ces informations est une donnée personnelle ?",
+      "choix": [
+        "Ton adresse",
+        "La capitale de la France",
+        "La date du 14 juillet"
+      ],
+      "reponse": "Ton adresse",
+      "indice": "Une donnée personnelle permet de reconnaître ou de retrouver une personne.",
+      "explication": "Ton adresse permet de te retrouver : c'est une donnée personnelle, comme ton nom ou ton numéro de téléphone.",
+      "verification": "Programme d'EMC 6e, « Avoir des droits en tant que personne » (vie privée, droit à l'image, traces numériques, données personnelles) ; CIDE art. 16.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-F-002",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Avoir des droits en tant que personne : vie privée, droit à l'image, traces et réputation numériques, données personnelles) ; Convention internationale des droits de l'enfant, 1989, art. 16",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Publier la photo d'un camarade sans l'accord de ses parents peut porter atteinte à son droit à l'image.",
+      "reponse": true,
+      "indice": "Pour un enfant, ce sont ses parents qui doivent donner l'accord.",
+      "explication": "Pour publier la photo d'un enfant, il faut l'accord de ses parents : chacun a droit au respect de son image.",
+      "verification": "service-public.gouv.fr F32103 (droit à l'image : pour un mineur, autorisation des parents) ; Programme d'EMC 6e, « Avoir des droits en tant que personne » (vie privée, droit à l'image, traces numériques, données personnelles) ; CIDE art. 16.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Avoir des droits en tant que personne : vie privée, droit à l'image, traces et réputation numériques, données personnelles) ; Convention internationale des droits de l'enfant, 1989, art. 16",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "L'article 16 de la Convention internationale des droits de l'enfant protège quoi ?",
+      "choix": [
+        "La vie privée de l'enfant",
+        "Le droit de voter à 18 ans",
+        "Le droit de ne pas aller à l'école"
+      ],
+      "reponse": "La vie privée de l'enfant",
+      "indice": "Cette convention parle des droits de l'enfant, dont ses messages et sa famille.",
+      "explication": "L'article 16 protège l'enfant contre les atteintes arbitraires ou illégales à sa vie privée, sa famille, son domicile ou sa correspondance.",
+      "verification": "Convention internationale des droits de l'enfant (1989), art. 16 ; programme d'EMC 6e.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-F-004",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Avoir des droits en tant que personne : vie privée, droit à l'image, traces et réputation numériques, données personnelles) ; Convention internationale des droits de l'enfant, 1989, art. 16",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Ce qu'on publie en ligne peut rester visible longtemps, même si on l'efface.",
+      "reponse": true,
+      "indice": "Quelqu'un a peut-être déjà copié ou enregistré le message.",
+      "explication": "Un message ou une photo peut être copié ou enregistré : il peut rester visible longtemps.",
+      "verification": "Programme d'EMC 6e, « Avoir des droits en tant que personne » (vie privée, droit à l'image, traces numériques, données personnelles) ; CIDE art. 16.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-F-005",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Avoir des droits en tant que personne : vie privée, droit à l'image, traces et réputation numériques, données personnelles) ; Convention internationale des droits de l'enfant, 1989, art. 16",
+      "notionSuperieure": "6e",
+      "consigne": "Range chaque information : à garder privée ou on peut la dire sans risque ?",
+      "bacs": [
+        "À garder privée",
+        "On peut la dire sans risque"
+      ],
+      "cartes": [
+        {
+          "texte": "Ton mot de passe",
+          "bac": "À garder privée"
+        },
+        {
+          "texte": "Ton adresse",
+          "bac": "À garder privée"
+        },
+        {
+          "texte": "Ton numéro de téléphone",
+          "bac": "À garder privée"
+        },
+        {
+          "texte": "Ton jeu préféré",
+          "bac": "On peut la dire sans risque"
+        },
+        {
+          "texte": "Le titre de ton livre préféré",
+          "bac": "On peut la dire sans risque"
+        },
+        {
+          "texte": "La couleur de ton cartable",
+          "bac": "On peut la dire sans risque"
+        }
+      ],
+      "indice": "Pense à ce qui permet de te retrouver ou d'entrer dans ton compte.",
+      "explication": "Ton mot de passe, ton adresse et ton numéro de téléphone sont des données personnelles à protéger.",
+      "verification": "Programme d'EMC 6e, « Avoir des droits en tant que personne » (vie privée, droit à l'image, traces numériques, données personnelles) ; CIDE art. 16.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-F-006",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Avoir des droits en tant que personne : vie privée, droit à l'image, traces et réputation numériques, données personnelles) ; Convention internationale des droits de l'enfant, 1989, art. 16",
+      "notionSuperieure": "6e",
+      "consigne": "Complète la phrase.",
+      "texte": "Tout ce qu'on laisse sur Internet forme nos ___ numériques.",
+      "etiquettes": [
+        "traces",
+        "couleurs",
+        "jeux"
+      ],
+      "reponses": [
+        "traces"
+      ],
+      "indice": "Ce qu'on laisse derrière soi quand on avance.",
+      "explication": "Chaque message, photo ou commentaire laisse une trace numérique.",
+      "verification": "Programme d'EMC 6e, « Avoir des droits en tant que personne » (vie privée, droit à l'image, traces numériques, données personnelles) ; CIDE art. 16.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Avoir des droits en tant que personne : vie privée, droit à l'image, traces et réputation numériques, données personnelles) ; Convention internationale des droits de l'enfant, 1989, art. 16",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que veut dire « réputation numérique » ?",
+      "choix": [
+        "L'image qu'on donne de soi sur Internet",
+        "Le nombre de jeux qu'on possède",
+        "La vitesse de sa connexion"
+      ],
+      "reponse": "L'image qu'on donne de soi sur Internet",
+      "indice": "Elle dépend de ce qu'on publie et de ce que les autres voient.",
+      "explication": "La réputation numérique, c'est l'image qu'on donne de soi par ce qu'on publie en ligne.",
+      "verification": "Programme d'EMC 6e, « Avoir des droits en tant que personne » (vie privée, droit à l'image, traces numériques, données personnelles) ; CIDE art. 16.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-F-008",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Avoir des droits en tant que personne : vie privée, droit à l'image, traces et réputation numériques, données personnelles) ; Convention internationale des droits de l'enfant, 1989, art. 16",
+      "notionSuperieure": "6e",
+      "consigne": "Relie chaque notion à son sens.",
+      "paires": [
+        [
+          "Donnée personnelle",
+          "Information qui permet de reconnaître une personne"
+        ],
+        [
+          "Trace numérique",
+          "Ce qu'on laisse derrière soi en ligne"
+        ],
+        [
+          "Droit à l'image",
+          "Sa photo ne se publie pas sans accord"
+        ],
+        [
+          "Vie privée",
+          "Ce qui concerne sa famille, sa maison et ses messages"
+        ]
+      ],
+      "indice": "Pense à ce que chaque expression veut dire.",
+      "explication": "Chaque notion protège la personne : ses informations, ses traces, son image, sa vie privée.",
+      "verification": "Programme d'EMC 6e, « Avoir des droits en tant que personne » (vie privée, droit à l'image, traces numériques, données personnelles) ; CIDE art. 16.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Avoir des droits en tant que personne : vie privée, droit à l'image, traces et réputation numériques, données personnelles) ; Convention internationale des droits de l'enfant, 1989, art. 16",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un mot de passe se partage avec ses meilleurs amis.",
+      "reponse": false,
+      "indice": "Un mot de passe donne accès à tout ton compte.",
+      "explication": "Un mot de passe est personnel : on le garde secret.",
+      "verification": "Programme d'EMC 6e, « Avoir des droits en tant que personne » (vie privée, droit à l'image, traces numériques, données personnelles) ; CIDE art. 16.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Avoir des droits en tant que personne : vie privée, droit à l'image, traces et réputation numériques, données personnelles) ; Convention internationale des droits de l'enfant, 1989, art. 16",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pendant un jeu en ligne, un inconnu te demande ton adresse. Que fais-tu ?",
+      "choix": [
+        "Je ne la donne pas et j'en parle à un adulte",
+        "Je la donne, il a l'air gentil",
+        "Je la donne pour gagner une récompense"
+      ],
+      "reponse": "Je ne la donne pas et j'en parle à un adulte",
+      "indice": "Un inconnu n'a pas besoin de savoir où tu habites.",
+      "explication": "On ne donne jamais ses données personnelles à un inconnu et on en parle à un adulte.",
+      "verification": "Programme d'EMC 6e, « Avoir des droits en tant que personne » (vie privée, droit à l'image, traces numériques, données personnelles) ; CIDE art. 16.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-F-012",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Avoir des droits en tant que personne : vie privée, droit à l'image, traces et réputation numériques, données personnelles) ; Convention internationale des droits de l'enfant, 1989, art. 16",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Avec un compte privé, personne ne peut jamais copier une photo.",
+      "reponse": false,
+      "indice": "Une personne qui voit ta photo peut en faire une capture d'écran.",
+      "explication": "Un compte privé aide, mais une personne qui voit la photo peut en faire une capture : on réfléchit avant de publier.",
+      "verification": "Programme d'EMC 6e, « Avoir des droits en tant que personne » (vie privée, droit à l'image, traces numériques, données personnelles) ; CIDE art. 16.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Avoir des droits en tant que personne : vie privée, droit à l'image, traces et réputation numériques, données personnelles) ; Convention internationale des droits de l'enfant, 1989, art. 16",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi éviter de publier l'endroit exact où on se trouve ?",
+      "choix": [
+        "Un inconnu pourrait savoir où tu es",
+        "Cela abîme la photo",
+        "Cela rend la connexion plus lente"
+      ],
+      "reponse": "Un inconnu pourrait savoir où tu es",
+      "indice": "Tout le monde ne te veut pas du bien en ligne.",
+      "explication": "Un lieu publié peut permettre à un inconnu de savoir où tu es : c'est une donnée personnelle à protéger.",
+      "verification": "Programme d'EMC 6e, « Avoir des droits en tant que personne » (vie privée, droit à l'image, traces numériques, données personnelles) ; CIDE art. 16.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-F-014",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Avoir des droits en tant que personne : vie privée, droit à l'image, traces et réputation numériques, données personnelles) ; Convention internationale des droits de l'enfant, 1989, art. 16",
+      "notionSuperieure": "6e",
+      "consigne": "Complète la phrase.",
+      "texte": "Le droit à l'___ : on ne publie pas ta photo sans l'accord de tes parents.",
+      "etiquettes": [
+        "image",
+        "école",
+        "heure"
+      ],
+      "reponses": [
+        "image"
+      ],
+      "indice": "On parle de la photo de ton visage.",
+      "explication": "Le droit à l'image protège ta photo : pour un enfant, on demande l'accord de ses parents avant de la publier.",
+      "verification": "service-public.gouv.fr F32103 (droit à l'image : pour un mineur, autorisation des parents) ; Programme d'EMC 6e, « Avoir des droits en tant que personne » (vie privée, droit à l'image, traces numériques, données personnelles) ; CIDE art. 16.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-F-015",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Avoir des droits en tant que personne : vie privée, droit à l'image, traces et réputation numériques, données personnelles) ; Convention internationale des droits de l'enfant, 1989, art. 16",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Seuls les adultes ont droit au respect de leur vie privée.",
+      "reponse": false,
+      "indice": "La convention pour les enfants dit le contraire.",
+      "explication": "Les enfants aussi ont droit au respect de leur vie privée (CIDE, art. 16).",
+      "verification": "Convention internationale des droits de l'enfant (1989), art. 16.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-F-016",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Avoir des droits en tant que personne : vie privée, droit à l'image, traces et réputation numériques, données personnelles) ; Convention internationale des droits de l'enfant, 1989, art. 16",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un camarade veut publier ta photo en ligne. Que dit le droit à l'image ?",
+      "choix": [
+        "Il doit d'abord demander ton accord et celui de tes parents",
+        "Il peut la publier si elle est jolie",
+        "Il peut la publier parce que c'est un camarade"
+      ],
+      "reponse": "Il doit d'abord demander ton accord et celui de tes parents",
+      "indice": "Ta photo est liée à ta personne.",
+      "explication": "Chacun a droit au respect de son image : pour un enfant, on demande l'accord de ses parents (et le sien) avant de publier.",
+      "verification": "service-public.gouv.fr F32103 (droit à l'image : pour un mineur, autorisation des parents) ; Programme d'EMC 6e, « Avoir des droits en tant que personne » (vie privée, droit à l'image, traces numériques, données personnelles) ; CIDE art. 16.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-F-017",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Avoir des droits en tant que personne : vie privée, droit à l'image, traces et réputation numériques, données personnelles) ; Convention internationale des droits de l'enfant, 1989, art. 16",
+      "notionSuperieure": "6e",
+      "consigne": "Range chaque geste : respecte la vie privée ou non ?",
+      "bacs": [
+        "Respecte la vie privée",
+        "Ne respecte pas la vie privée"
+      ],
+      "cartes": [
+        {
+          "texte": "Demander l'accord avant de publier une photo de groupe",
+          "bac": "Respecte la vie privée"
+        },
+        {
+          "texte": "Garder son mot de passe secret",
+          "bac": "Respecte la vie privée"
+        },
+        {
+          "texte": "Ne pas donner l'adresse d'un camarade",
+          "bac": "Respecte la vie privée"
+        },
+        {
+          "texte": "Publier l'adresse d'un camarade",
+          "bac": "Ne respecte pas la vie privée"
+        },
+        {
+          "texte": "Lire en cachette les messages d'un camarade",
+          "bac": "Ne respecte pas la vie privée"
+        },
+        {
+          "texte": "Poster la photo d'un camarade sans lui demander",
+          "bac": "Ne respecte pas la vie privée"
+        }
+      ],
+      "indice": "Pense à ce qui protège ou expose l'autre.",
+      "explication": "On protège la vie privée en demandant l'accord et en gardant le secret ; on l'abîme en exposant ou en espionnant.",
+      "verification": "Programme d'EMC 6e, « Avoir des droits en tant que personne » (vie privée, droit à l'image, traces numériques, données personnelles) ; CIDE art. 16.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-F-018",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Avoir des droits en tant que personne : vie privée, droit à l'image, traces et réputation numériques, données personnelles) ; Convention internationale des droits de l'enfant, 1989, art. 16",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi réfléchir avant de publier une photo ?",
+      "choix": [
+        "Elle peut être copiée, partagée et rester longtemps visible",
+        "Elle disparaît toujours au bout d'une heure",
+        "Elle ne peut jamais être vue par un inconnu"
+      ],
+      "reponse": "Elle peut être copiée, partagée et rester longtemps visible",
+      "indice": "Pense à ce qui arrive après la publication.",
+      "explication": "Une photo publiée peut être copiée et partagée : elle laisse une trace.",
+      "verification": "Programme d'EMC 6e, « Avoir des droits en tant que personne » (vie privée, droit à l'image, traces numériques, données personnelles) ; CIDE art. 16.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Avoir des droits en tant que personne : vie privée, droit à l'image, traces et réputation numériques, données personnelles) ; Convention internationale des droits de l'enfant, 1989, art. 16",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Lequel est un exemple de trace numérique ?",
+      "choix": [
+        "Un commentaire que tu as posté en ligne",
+        "Un dessin sur ton cahier",
+        "Une chanson que tu fredonnes"
+      ],
+      "reponse": "Un commentaire que tu as posté en ligne",
+      "indice": "Une trace numérique reste dans un appareil ou sur Internet.",
+      "explication": "Un commentaire en ligne reste enregistré : c'est une trace numérique.",
+      "verification": "Programme d'EMC 6e, « Avoir des droits en tant que personne » (vie privée, droit à l'image, traces numériques, données personnelles) ; CIDE art. 16.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P07-F-020",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-12",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Avoir des droits en tant que personne : vie privée, droit à l'image, traces et réputation numériques, données personnelles) ; Convention internationale des droits de l'enfant, 1989, art. 16",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Écrire son adresse dans un commentaire public est sans risque.",
+      "reponse": false,
+      "indice": "Qui peut lire un commentaire public ?",
+      "explication": "Un commentaire public peut être lu par n'importe qui : on ne donne pas son adresse.",
+      "verification": "Programme d'EMC 6e, « Avoir des droits en tant que personne » (vie privée, droit à l'image, traces numériques, données personnelles) ; CIDE art. 16.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    }
+  ]
+}
