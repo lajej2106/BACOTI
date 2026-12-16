@@ -1,0 +1,1208 @@
+{
+ "plateau": {
+  "id": "3e-technologie-monde-en-0-et-1",
+  "titre": "Le monde en 0 et 1 : bits, octets, codage",
+  "niveau": "3e",
+  "matiere": "technologie",
+  "attendus": [
+   "3E-TE-10",
+   "3E-TE-03"
+  ]
+ },
+ "exercices": [
+  {
+   "id": "3E-TE-P04-N-001",
+   "intensite": "normal",
+   "type": "qcm",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Choisis la bonne réponse.",
+   "enonce": "Un bit est l'élément minimum d'information. Quels symboles représentent un bit ?",
+   "choix": [
+    "0 et 1",
+    "0 à 9",
+    "1 et 2",
+    "A et B"
+   ],
+   "reponse": "0 et 1",
+   "indice": "Il n'y a que deux symboles possibles.",
+   "explication": "Un bit vaut 0 ou 1 : deux valeurs seulement.",
+   "verification": "BO 2024 : « le bit : élément minimum d'information, représentation par les symboles 0 et 1 ».",
+   "statut": "relu",
+   "chronoSecondes": 15
+  },
+  {
+   "id": "3E-TE-P04-N-002",
+   "intensite": "normal",
+   "type": "qcm",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Choisis la bonne réponse.",
+   "enonce": "Combien de bits contient un octet ?",
+   "choix": [
+    "8",
+    "4",
+    "10",
+    "16"
+   ],
+   "reponse": "8",
+   "indice": "« octet » et « octogone » commencent pareil : cherche ce que veut dire « octo ».",
+   "explication": "1 octet = 8 bits.",
+   "verification": "Définition : 1 octet = 8 bits (fiche, erreur classique bit / octet).",
+   "statut": "relu",
+   "chronoSecondes": 15
+  },
+  {
+   "id": "3E-TE-P04-N-003",
+   "intensite": "normal",
+   "type": "vrai-faux",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Vrai ou faux ?",
+   "enonce": "Un bit peut prendre trois valeurs différentes : 0, 1 et 2.",
+   "reponse": false,
+   "indice": "Relis les symboles du bit.",
+   "explication": "Un bit vaut 0 ou 1 : seulement deux valeurs.",
+   "verification": "BO 2024 : bit = symboles 0 et 1.",
+   "statut": "relu",
+   "chronoSecondes": 15
+  },
+  {
+   "id": "3E-TE-P04-N-004",
+   "intensite": "normal",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Écris le nombre.",
+   "enonce": "Combien de bits y a-t-il dans 2 octets ?",
+   "reponse": "16",
+   "reponsesAcceptees": [
+    "16"
+   ],
+   "clavier": "chiffres",
+   "indice": "Un octet contient 8 bits.",
+   "explication": "2 × 8 = 16 bits.",
+   "verification": "2 × 8 = 16.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-N-005",
+   "intensite": "normal",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Convertis en nombre décimal.",
+   "enonce": "Quel nombre décimal est écrit « 0011 » en binaire ?",
+   "reponse": "3",
+   "reponsesAcceptees": [
+    "3"
+   ],
+   "clavier": "chiffres",
+   "indice": "Les poids des chiffres, de droite à gauche : 1, 2, 4, 8, 16, 32, 64, 128.",
+   "explication": "On additionne les poids des chiffres égaux à 1 : 2 + 1 = 3.",
+   "verification": "Calcul refait : 2 + 1 = 3.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-N-006",
+   "intensite": "normal",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Convertis en nombre décimal.",
+   "enonce": "Quel nombre décimal est écrit « 1010 » en binaire ?",
+   "reponse": "10",
+   "reponsesAcceptees": [
+    "10"
+   ],
+   "clavier": "chiffres",
+   "indice": "Les poids des chiffres, de droite à gauche : 1, 2, 4, 8, 16, 32, 64, 128.",
+   "explication": "On additionne les poids des chiffres égaux à 1 : 8 + 2 = 10.",
+   "verification": "Calcul refait : 8 + 2 = 10.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-N-007",
+   "intensite": "normal",
+   "type": "qcm",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Choisis la bonne réponse.",
+   "enonce": "Quel nombre décimal est écrit 1011 en binaire ?",
+   "choix": [
+    "11",
+    "1011",
+    "13",
+    "9"
+   ],
+   "reponse": "11",
+   "indice": "Ne lis pas « mille onze » : le binaire a ses propres poids, 1, 2, 4, 8 de droite à gauche.",
+   "explication": "8 + 2 + 1 = 11 (le chiffre 0 des 4 est ignoré).",
+   "verification": "1011 : 8 + 0 + 2 + 1 = 11.",
+   "statut": "relu",
+   "chronoSecondes": 15
+  },
+  {
+   "id": "3E-TE-P04-N-008",
+   "intensite": "normal",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Écris en binaire sur 4 bits, sans espace.",
+   "enonce": "Écris le nombre 6 en binaire, sur 4 bits (4 chiffres, sans espace).",
+   "reponse": "0110",
+   "reponsesAcceptees": [
+    "0110",
+    "110"
+   ],
+   "clavier": "chiffres",
+   "indice": "Cherche les poids (128, 64, 32, 16, 8, 4, 2, 1) dont la somme fait le nombre, puis écris 1 pour ceux utilisés et 0 pour les autres.",
+   "explication": "6 = 4 + 2 ; on met 1 aux poids utilisés et 0 aux autres : 0110.",
+   "verification": "Recomposition : 4 + 2 = 6.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-N-009",
+   "intensite": "normal",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Écris le nombre.",
+   "enonce": "Quel est le plus grand nombre entier que l'on peut écrire avec 4 bits ?",
+   "reponse": "15",
+   "reponsesAcceptees": [
+    "15"
+   ],
+   "clavier": "chiffres",
+   "indice": "Le plus grand nombre s'écrit avec seulement des 1 : 1111.",
+   "explication": "1111 en binaire = 8 + 4 + 2 + 1 = 15. Avec 4 bits on peut écrire 16 nombres, de 0 à 15.",
+   "verification": "8 + 4 + 2 + 1 = 15 ; 2^4 = 16 valeurs, de 0 à 15.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-N-010",
+   "intensite": "normal",
+   "type": "qcm",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Choisis la bonne réponse.",
+   "enonce": "Combien de valeurs différentes peut-on écrire avec 2 bits ?",
+   "choix": [
+    "4",
+    "2",
+    "3",
+    "8"
+   ],
+   "reponse": "4",
+   "indice": "Liste-les : 00, 01, ...",
+   "explication": "00, 01, 10 et 11 : 4 valeurs.",
+   "verification": "2 × 2 = 4 (00, 01, 10, 11).",
+   "statut": "relu",
+   "chronoSecondes": 15
+  },
+  {
+   "id": "3E-TE-P04-N-011",
+   "intensite": "normal",
+   "type": "vrai-faux",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Vrai ou faux ?",
+   "enonce": "On peut représenter un booléen (vrai ou faux) avec un seul bit.",
+   "reponse": true,
+   "indice": "Un booléen n'a que deux valeurs possibles.",
+   "explication": "Par exemple 1 pour vrai et 0 pour faux : un bit suffit.",
+   "verification": "BO 2024 : représentation des booléens ; deux valeurs = un bit.",
+   "statut": "relu",
+   "chronoSecondes": 15
+  },
+  {
+   "id": "3E-TE-P04-N-012",
+   "intensite": "normal",
+   "type": "paires",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Relie chaque type de donnée à un exemple.",
+   "paires": [
+    [
+     "Chaîne de caractères",
+     "« bonjour »"
+    ],
+    [
+     "Nombre",
+     "42"
+    ],
+    [
+     "Booléen",
+     "vrai"
+    ]
+   ],
+   "indice": "Un booléen ne peut dire que oui ou non.",
+   "explication": "Une chaîne de caractères est un texte, un nombre sert à calculer, un booléen vaut vrai ou faux.",
+   "verification": "BO 2024 : type (chaîne de caractères, nombre, booléen).",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-N-013",
+   "intensite": "normal",
+   "type": "trier",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Range chaque extension de fichier dans le bon type.",
+   "bacs": [
+    "Texte",
+    "Image",
+    "Son"
+   ],
+   "cartes": [
+    {
+     "texte": ".txt",
+     "bac": "Texte"
+    },
+    {
+     "texte": ".docx",
+     "bac": "Texte"
+    },
+    {
+     "texte": ".jpg",
+     "bac": "Image"
+    },
+    {
+     "texte": ".png",
+     "bac": "Image"
+    },
+    {
+     "texte": ".mp3",
+     "bac": "Son"
+    },
+    {
+     "texte": ".wav",
+     "bac": "Son"
+    }
+   ],
+   "indice": "Pense aux fichiers de ton téléphone : photos, musiques, documents.",
+   "explication": ".txt et .docx contiennent du texte, .jpg et .png sont des images, .mp3 et .wav sont des sons.",
+   "verification": "BO 2024 : fichiers, extension et format ; formats usuels .txt, .docx (texte), .jpg, .png (image), .mp3, .wav (son).",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-N-014",
+   "intensite": "normal",
+   "type": "ranger",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Range ces unités de la plus petite à la plus grande.",
+   "ordre": [
+    "bit",
+    "octet",
+    "kilooctet",
+    "mégaoctet",
+    "gigaoctet"
+   ],
+   "indice": "Un octet contient 8 bits ; ensuite chaque unité vaut 1 000 fois la précédente.",
+   "explication": "bit < octet (8 bits) < kilooctet (1 000 octets) < mégaoctet (1 000 ko) < gigaoctet (1 000 Mo).",
+   "verification": "BO 2024 : « unité de quantité d'information : bit, octet et leurs multiples » ; préfixes du système international.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-N-015",
+   "intensite": "normal",
+   "type": "trous",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Complète la phrase avec les bonnes étiquettes.",
+   "texte": "Un ___ contient 8 ___.",
+   "etiquettes": [
+    "octet",
+    "bits",
+    "bit",
+    "mégaoctet"
+   ],
+   "reponses": [
+    "octet",
+    "bits"
+   ],
+   "indice": "Le plus petit élément est le bit.",
+   "explication": "Un octet contient 8 bits.",
+   "verification": "1 octet = 8 bits.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-N-016",
+   "intensite": "normal",
+   "type": "paires",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Relie chaque caractère à son code ASCII.",
+   "paires": [
+    [
+     "A",
+     "65"
+    ],
+    [
+     "B",
+     "66"
+    ],
+    [
+     "C",
+     "67"
+    ]
+   ],
+   "indice": "Les lettres majuscules se suivent : le code augmente de 1 à chaque lettre.",
+   "explication": "A = 65, donc B = 66 et C = 67.",
+   "verification": "Table ASCII : A = 65, B = 66, C = 67.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-N-017",
+   "intensite": "normal",
+   "type": "qcm",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Choisis la bonne réponse.",
+   "enonce": "Le code ASCII sert à…",
+   "choix": [
+    "associer un nombre à chaque caractère",
+    "compresser une image",
+    "relier deux réseaux",
+    "protéger un mot de passe"
+   ],
+   "reponse": "associer un nombre à chaque caractère",
+   "indice": "Un ordinateur ne stocke que des nombres, même pour écrire une lettre.",
+   "explication": "Le code ASCII donne à chaque caractère (lettre, chiffre, signe) un nombre, qui est ensuite écrit en binaire.",
+   "verification": "BO 2024 : représentation des mots, « code ASCII étendu ».",
+   "statut": "relu",
+   "chronoSecondes": 15
+  },
+  {
+   "id": "3E-TE-P04-N-018",
+   "intensite": "normal",
+   "type": "ranger",
+   "attendu": "3E-TE-03",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+   "consigne": "Range ces fichiers du plus léger au plus lourd (ordre de grandeur habituel).",
+   "ordre": [
+    "un message texte",
+    "une photo",
+    "un film d'une heure"
+   ],
+   "indice": "Un texte ne contient presque rien : pense au nombre d'informations à stocker.",
+   "explication": "Un message pèse quelques octets, une photo quelques millions d'octets (Mo), un film d'une heure des milliards d'octets (Go).",
+   "verification": "BO 2024 : ordre de grandeur de la taille d'une image, d'un son, d'une vidéo (message : quelques octets ; photo : quelques Mo ; film : plusieurs Go).",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-N-019",
+   "intensite": "normal",
+   "type": "saisie",
+   "attendu": "3E-TE-03",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+   "consigne": "Écris le nombre. Ici, 1 ko = 1 000 octets.",
+   "enonce": "Un fichier pèse 3 ko (1 ko = 1 000 octets). Combien d'octets ?",
+   "reponse": "3000",
+   "reponsesAcceptees": [
+    "3000"
+   ],
+   "clavier": "chiffres",
+   "indice": "Multiplie par le nombre d'octets dans un ko.",
+   "explication": "3 × 1 000 = 3 000 octets.",
+   "verification": "3 × 1 000 = 3 000 (convention du système international).",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-N-020",
+   "intensite": "normal",
+   "type": "saisie",
+   "attendu": "3E-TE-03",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+   "consigne": "Écris le nombre. Ici, 1 Mo = 1 000 ko.",
+   "enonce": "Un fichier pèse 2 Mo (1 Mo = 1 000 ko). Combien de ko ?",
+   "reponse": "2000",
+   "reponsesAcceptees": [
+    "2000"
+   ],
+   "clavier": "chiffres",
+   "indice": "Un Mo contient 1 000 ko.",
+   "explication": "2 × 1 000 = 2 000 ko.",
+   "verification": "2 × 1 000 = 2 000.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-B-001",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Convertis en nombre décimal.",
+   "enonce": "Quel nombre décimal est écrit « 0100 0001 » en binaire ?",
+   "reponse": "65",
+   "reponsesAcceptees": [
+    "65"
+   ],
+   "clavier": "chiffres",
+   "indice": "Les poids des chiffres, de droite à gauche : 1, 2, 4, 8, 16, 32, 64, 128.",
+   "explication": "On additionne les poids des chiffres égaux à 1 : 64 + 1 = 65.",
+   "verification": "Calcul refait : 64 + 1 = 65.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-B-002",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Convertis en nombre décimal.",
+   "enonce": "Quel nombre décimal est écrit « 0000 1111 » en binaire ?",
+   "reponse": "15",
+   "reponsesAcceptees": [
+    "15"
+   ],
+   "clavier": "chiffres",
+   "indice": "Les poids des chiffres, de droite à gauche : 1, 2, 4, 8, 16, 32, 64, 128.",
+   "explication": "On additionne les poids des chiffres égaux à 1 : 8 + 4 + 2 + 1 = 15.",
+   "verification": "Calcul refait : 8 + 4 + 2 + 1 = 15.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-B-003",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Convertis en nombre décimal.",
+   "enonce": "Quel nombre décimal est écrit « 1000 0000 » en binaire ?",
+   "reponse": "128",
+   "reponsesAcceptees": [
+    "128"
+   ],
+   "clavier": "chiffres",
+   "indice": "Les poids des chiffres, de droite à gauche : 1, 2, 4, 8, 16, 32, 64, 128.",
+   "explication": "Un seul chiffre vaut 1, celui du poids 128 : le nombre est 128.",
+   "verification": "Calcul refait : un seul 1, au poids 128 : 128.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-B-004",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Convertis en nombre décimal.",
+   "enonce": "Quel nombre décimal est écrit « 1111 1111 » en binaire ?",
+   "reponse": "255",
+   "reponsesAcceptees": [
+    "255"
+   ],
+   "clavier": "chiffres",
+   "indice": "Les poids des chiffres, de droite à gauche : 1, 2, 4, 8, 16, 32, 64, 128.",
+   "explication": "On additionne les poids des chiffres égaux à 1 : 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = 255.",
+   "verification": "Calcul refait : 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = 255.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-B-005",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Convertis en nombre décimal.",
+   "enonce": "Quel nombre décimal est écrit « 0011 0010 » en binaire ?",
+   "reponse": "50",
+   "reponsesAcceptees": [
+    "50"
+   ],
+   "clavier": "chiffres",
+   "indice": "Les poids des chiffres, de droite à gauche : 1, 2, 4, 8, 16, 32, 64, 128.",
+   "explication": "On additionne les poids des chiffres égaux à 1 : 32 + 16 + 2 = 50.",
+   "verification": "Calcul refait : 32 + 16 + 2 = 50.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-B-006",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Convertis en nombre décimal.",
+   "enonce": "Quel nombre décimal est écrit « 0110 0100 » en binaire ?",
+   "reponse": "100",
+   "reponsesAcceptees": [
+    "100"
+   ],
+   "clavier": "chiffres",
+   "indice": "Les poids des chiffres, de droite à gauche : 1, 2, 4, 8, 16, 32, 64, 128.",
+   "explication": "On additionne les poids des chiffres égaux à 1 : 64 + 32 + 4 = 100.",
+   "verification": "Calcul refait : 64 + 32 + 4 = 100.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-B-007",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Convertis en nombre décimal.",
+   "enonce": "Quel nombre décimal est écrit « 1010 1010 » en binaire ?",
+   "reponse": "170",
+   "reponsesAcceptees": [
+    "170"
+   ],
+   "clavier": "chiffres",
+   "indice": "Les poids des chiffres, de droite à gauche : 1, 2, 4, 8, 16, 32, 64, 128.",
+   "explication": "On additionne les poids des chiffres égaux à 1 : 128 + 32 + 8 + 2 = 170.",
+   "verification": "Calcul refait : 128 + 32 + 8 + 2 = 170.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-B-008",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Écris en binaire sur 8 bits, sans espace.",
+   "enonce": "Écris le nombre 5 en binaire, sur 8 bits (8 chiffres, sans espace).",
+   "reponse": "00000101",
+   "reponsesAcceptees": [
+    "00000101",
+    "101"
+   ],
+   "clavier": "chiffres",
+   "indice": "Cherche les poids (128, 64, 32, 16, 8, 4, 2, 1) dont la somme fait le nombre, puis écris 1 pour ceux utilisés et 0 pour les autres.",
+   "explication": "5 = 4 + 1 ; on met 1 aux poids utilisés et 0 aux autres : 00000101.",
+   "verification": "Recomposition : 4 + 1 = 5.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-B-009",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Écris en binaire sur 8 bits, sans espace.",
+   "enonce": "Écris le nombre 20 en binaire, sur 8 bits (8 chiffres, sans espace).",
+   "reponse": "00010100",
+   "reponsesAcceptees": [
+    "00010100",
+    "10100"
+   ],
+   "clavier": "chiffres",
+   "indice": "Cherche les poids (128, 64, 32, 16, 8, 4, 2, 1) dont la somme fait le nombre, puis écris 1 pour ceux utilisés et 0 pour les autres.",
+   "explication": "20 = 16 + 4 ; on met 1 aux poids utilisés et 0 aux autres : 00010100.",
+   "verification": "Recomposition : 16 + 4 = 20.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-B-010",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Écris en binaire sur 8 bits, sans espace.",
+   "enonce": "Écris le nombre 200 en binaire, sur 8 bits (8 chiffres, sans espace).",
+   "reponse": "11001000",
+   "reponsesAcceptees": [
+    "11001000"
+   ],
+   "clavier": "chiffres",
+   "indice": "Cherche les poids (128, 64, 32, 16, 8, 4, 2, 1) dont la somme fait le nombre, puis écris 1 pour ceux utilisés et 0 pour les autres.",
+   "explication": "200 = 128 + 64 + 8 ; on met 1 aux poids utilisés et 0 aux autres : 11001000.",
+   "verification": "Recomposition : 128 + 64 + 8 = 200.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-B-011",
+   "intensite": "bouillant",
+   "type": "trous",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Complète avec les bonnes étiquettes.",
+   "texte": "Sur 8 bits, on peut écrire ___ valeurs différentes, de 0 à ___.",
+   "etiquettes": [
+    "256",
+    "255",
+    "128",
+    "8"
+   ],
+   "reponses": [
+    "256",
+    "255"
+   ],
+   "indice": "2 × 2 × 2 ... huit fois ; et la première valeur est 0, pas 1.",
+   "explication": "2^8 = 256 valeurs, donc de 0 à 255.",
+   "verification": "2^8 = 256 ; 1111 1111 = 255.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-B-012",
+   "intensite": "bouillant",
+   "type": "ranger",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Range ces nombres binaires du plus petit au plus grand.",
+   "ordre": [
+    "0011",
+    "0101",
+    "1000",
+    "1100"
+   ],
+   "indice": "Convertis chacun en décimal avant de comparer.",
+   "explication": "0011 = 3 ; 0101 = 5 ; 1000 = 8 ; 1100 = 12.",
+   "verification": "3 ; 4 + 1 = 5 ; 8 ; 8 + 4 = 12 : ordre croissant 3 < 5 < 8 < 12.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-B-013",
+   "intensite": "bouillant",
+   "type": "vrai-faux",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Vrai ou faux ?",
+   "enonce": "Le plus grand entier que l'on peut écrire sur 8 bits est 256.",
+   "reponse": false,
+   "indice": "Compte à partir de 0 : combien y a-t-il de valeurs, et quelle est la dernière ?",
+   "explication": "Il y a 256 valeurs, mais elles vont de 0 à 255 : le plus grand est 255.",
+   "verification": "1111 1111 = 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = 255.",
+   "statut": "relu",
+   "chronoSecondes": 15
+  },
+  {
+   "id": "3E-TE-P04-B-014",
+   "intensite": "bouillant",
+   "type": "qcm",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Choisis la bonne réponse.",
+   "enonce": "Le code ASCII de la lettre A est 65. Quelle lettre a pour code 66 ?",
+   "choix": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "reponse": "B",
+   "indice": "Les lettres se suivent dans l'alphabet et leurs codes aussi.",
+   "explication": "65 pour A, donc 66 pour B.",
+   "verification": "Table ASCII : A = 65, B = 66.",
+   "statut": "relu",
+   "chronoSecondes": 15
+  },
+  {
+   "id": "3E-TE-P04-B-015",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Écris le nombre.",
+   "enonce": "Le code ASCII de A est 65, celui de B est 66, et ainsi de suite. Quel est le code de la lettre E ?",
+   "reponse": "69",
+   "reponsesAcceptees": [
+    "69"
+   ],
+   "clavier": "chiffres",
+   "indice": "Compte les lettres : A, B, C, D, E.",
+   "explication": "A = 65, B = 66, C = 67, D = 68, E = 69.",
+   "verification": "Table ASCII : E = 69.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-B-016",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-TE-03",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Écris le nombre d'octets, sans espace.",
+   "enonce": "Une image de 1 920 pixels sur 1 080 pixels, avec 3 octets par pixel, pèse combien d'octets (sans compression) ?",
+   "reponse": "6220800",
+   "reponsesAcceptees": [
+    "6220800"
+   ],
+   "clavier": "chiffres",
+   "indice": "Nombre de pixels = largeur × hauteur, puis multiplie par le nombre d'octets d'un pixel.",
+   "explication": [
+    "1 920 × 1 080 = 2 073 600 pixels.",
+    "2 073 600 × 3 = 6 220 800 octets."
+   ],
+   "verification": "1 920 × 1 080 = 2 073 600 ; × 3 = 6 220 800 (fiche, Bouillant).",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-B-017",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-TE-03",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Écris le nombre (virgule si besoin). Ici, 1 Mo = 1 000 000 octets.",
+   "enonce": "Une image pèse 1 500 000 octets. Combien de Mo (1 Mo = 1 000 000 octets) ?",
+   "reponse": "1,5",
+   "reponsesAcceptees": [
+    "1,5"
+   ],
+   "clavier": "chiffres",
+   "indice": "Divise par le nombre d'octets d'un Mo.",
+   "explication": "1 500 000 ÷ 1 000 000 = 1,5 Mo.",
+   "verification": "1 500 000 ÷ 1 000 000 = 1,5.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-B-018",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-TE-03",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Écris le nombre d'octets, sans espace.",
+   "enonce": "Une image de 800 pixels sur 600 pixels, avec 3 octets par pixel, pèse combien d'octets (sans compression) ?",
+   "reponse": "1440000",
+   "reponsesAcceptees": [
+    "1440000"
+   ],
+   "clavier": "chiffres",
+   "indice": "Largeur × hauteur, puis fois le nombre d'octets par pixel.",
+   "explication": [
+    "800 × 600 = 480 000 pixels.",
+    "480 000 × 3 = 1 440 000 octets."
+   ],
+   "verification": "800 × 600 = 480 000 ; × 3 = 1 440 000.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-B-019",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-TE-03",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Écris le nombre. Ici, 1 Go = 1 000 Mo.",
+   "enonce": "Une photo pèse 4 Mo. Combien de photos de ce poids tiennent sur une clé de 1 Go (1 Go = 1 000 Mo) ?",
+   "reponse": "250",
+   "reponsesAcceptees": [
+    "250"
+   ],
+   "clavier": "chiffres",
+   "indice": "Combien de fois 4 Mo « rentrent-ils » dans 1 000 Mo ?",
+   "explication": "1 000 ÷ 4 = 250 photos.",
+   "verification": "4 × 250 = 1 000.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-B-020",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-TE-03",
+   "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Structuration et traitement des données »",
+   "consigne": "Écris le nombre (virgule si besoin). Ici, 1 ko = 1 000 octets.",
+   "enonce": "En ASCII étendu, un caractère occupe 1 octet. Un texte de 2 500 caractères pèse combien de ko (1 ko = 1 000 octets) ?",
+   "reponse": "2,5",
+   "reponsesAcceptees": [
+    "2,5"
+   ],
+   "clavier": "chiffres",
+   "indice": "Un caractère = un octet : compte d'abord les octets.",
+   "explication": "2 500 caractères = 2 500 octets ; 2 500 ÷ 1 000 = 2,5 ko.",
+   "verification": "2 500 × 1 octet = 2 500 octets = 2,5 ko.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-F-001",
+   "intensite": "feu",
+   "type": "qcm",
+   "attendu": "3E-TE-10",
+   "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (BO spécial n° 1 du 22 janvier 2019), thème « La photographie numérique »",
+   "notionSuperieure": "2de",
+   "consigne": "Choisis la bonne réponse.",
+   "enonce": "Comment s'appelle le plus petit élément d'une image numérique ?",
+   "choix": [
+    "le pixel",
+    "le photosite",
+    "l'octet",
+    "le bit"
+   ],
+   "reponse": "le pixel",
+   "indice": "Le photosite est dans l'appareil photo, pas dans l'image.",
+   "explication": "Une image est un tableau de pixels. Les photosites sont les petites cellules du capteur de l'appareil.",
+   "verification": "SNT : « Distinguer les photosites du capteur et les pixels de l'image ».",
+   "statut": "relu",
+   "chronoSecondes": 15
+  },
+  {
+   "id": "3E-TE-P04-F-002",
+   "intensite": "feu",
+   "type": "qcm",
+   "attendu": "3E-TE-10",
+   "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (BO spécial n° 1 du 22 janvier 2019), thème « La photographie numérique »",
+   "notionSuperieure": "2de",
+   "consigne": "Choisis la bonne réponse.",
+   "enonce": "Que veut dire RVB dans le codage des couleurs d'un pixel ?",
+   "choix": [
+    "Rouge, Vert, Bleu",
+    "Rapide, Visible, Binaire",
+    "Rouge, Violet, Blanc",
+    "Réseau, Vidéo, Bit"
+   ],
+   "reponse": "Rouge, Vert, Bleu",
+   "indice": "Ce sont les trois couleurs que mélange un écran.",
+   "explication": "La couleur d'un pixel est obtenue en dosant du rouge, du vert et du bleu.",
+   "verification": "SNT, La photographie numérique : composantes RVB d'un pixel.",
+   "statut": "relu",
+   "chronoSecondes": 15
+  },
+  {
+   "id": "3E-TE-P04-F-003",
+   "intensite": "feu",
+   "type": "vrai-faux",
+   "attendu": "3E-TE-10",
+   "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (BO spécial n° 1 du 22 janvier 2019), thème « La photographie numérique »",
+   "notionSuperieure": "2de",
+   "consigne": "Vrai ou faux ?",
+   "enonce": "Un pixel de couleur est défini par trois valeurs : une pour le rouge, une pour le vert, une pour le bleu.",
+   "reponse": true,
+   "indice": "RVB, c'est trois lettres.",
+   "explication": "Chaque pixel porte une valeur de rouge, de vert et de bleu.",
+   "verification": "SNT : composantes RVB.",
+   "statut": "relu",
+   "chronoSecondes": 15
+  },
+  {
+   "id": "3E-TE-P04-F-004",
+   "intensite": "feu",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (BO spécial n° 1 du 22 janvier 2019), thème « La photographie numérique »",
+   "notionSuperieure": "2de",
+   "consigne": "Écris le nombre.",
+   "enonce": "Chaque composante (rouge, vert, bleu) d'un pixel est codée sur 1 octet. Combien d'octets faut-il pour un pixel ?",
+   "reponse": "3",
+   "reponsesAcceptees": [
+    "3"
+   ],
+   "clavier": "chiffres",
+   "indice": "Une composante = un octet ; combien de composantes ?",
+   "explication": "3 composantes × 1 octet = 3 octets par pixel.",
+   "verification": "3 × 1 = 3.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-F-005",
+   "intensite": "feu",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (BO spécial n° 1 du 22 janvier 2019), thème « La photographie numérique »",
+   "notionSuperieure": "2de",
+   "consigne": "Écris le nombre.",
+   "enonce": "Une composante est codée sur 1 octet. Combien de valeurs différentes peut-elle prendre ?",
+   "reponse": "256",
+   "reponsesAcceptees": [
+    "256"
+   ],
+   "clavier": "chiffres",
+   "indice": "Un octet = 8 bits.",
+   "explication": "2^8 = 256 valeurs, de 0 à 255.",
+   "verification": "2^8 = 256.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-F-006",
+   "intensite": "feu",
+   "type": "qcm",
+   "attendu": "3E-TE-10",
+   "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (BO spécial n° 1 du 22 janvier 2019), thème « La photographie numérique »",
+   "notionSuperieure": "2de",
+   "consigne": "Choisis la bonne réponse.",
+   "enonce": "Un pixel est codé (255, 0, 0) en RVB, avec 255 = intensité maximale. Quelle est sa couleur ?",
+   "choix": [
+    "rouge",
+    "vert",
+    "bleu",
+    "noir"
+   ],
+   "reponse": "rouge",
+   "indice": "Regarde quelle composante est au maximum.",
+   "explication": "Seule la première composante, le rouge, est au maximum : le pixel est rouge.",
+   "verification": "RVB : (255, 0, 0) = rouge pur.",
+   "statut": "relu",
+   "chronoSecondes": 15
+  },
+  {
+   "id": "3E-TE-P04-F-007",
+   "intensite": "feu",
+   "type": "qcm",
+   "attendu": "3E-TE-10",
+   "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (BO spécial n° 1 du 22 janvier 2019), thème « La photographie numérique »",
+   "notionSuperieure": "2de",
+   "consigne": "Choisis la bonne réponse.",
+   "enonce": "Un pixel est codé (0, 0, 255) en RVB. Quelle est sa couleur ?",
+   "choix": [
+    "bleu",
+    "rouge",
+    "vert",
+    "blanc"
+   ],
+   "reponse": "bleu",
+   "indice": "L'ordre est rouge, vert, bleu.",
+   "explication": "La troisième composante, le bleu, est au maximum.",
+   "verification": "RVB : (0, 0, 255) = bleu pur.",
+   "statut": "relu",
+   "chronoSecondes": 15
+  },
+  {
+   "id": "3E-TE-P04-F-008",
+   "intensite": "feu",
+   "type": "qcm",
+   "attendu": "3E-TE-10",
+   "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (BO spécial n° 1 du 22 janvier 2019), thème « La photographie numérique »",
+   "notionSuperieure": "2de",
+   "consigne": "Choisis la bonne réponse.",
+   "enonce": "Un pixel est codé (0, 0, 0) en RVB. Quelle est sa couleur ?",
+   "choix": [
+    "noir",
+    "blanc",
+    "gris",
+    "rouge"
+   ],
+   "reponse": "noir",
+   "indice": "Aucune lumière n'est ajoutée.",
+   "explication": "Sans aucune lumière rouge, verte ou bleue, le pixel est noir.",
+   "verification": "RVB : (0, 0, 0) = noir.",
+   "statut": "relu",
+   "chronoSecondes": 15
+  },
+  {
+   "id": "3E-TE-P04-F-009",
+   "intensite": "feu",
+   "type": "trous",
+   "attendu": "3E-TE-10",
+   "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (BO spécial n° 1 du 22 janvier 2019), thème « La photographie numérique »",
+   "notionSuperieure": "2de",
+   "consigne": "Complète avec les bonnes étiquettes.",
+   "texte": "Un pixel RVB est codé avec ___ octets, soit ___ bits.",
+   "etiquettes": [
+    "3",
+    "24",
+    "8",
+    "1"
+   ],
+   "reponses": [
+    "3",
+    "24"
+   ],
+   "indice": "Un octet = 8 bits.",
+   "explication": "3 octets × 8 bits = 24 bits.",
+   "verification": "3 × 8 = 24.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-F-010",
+   "intensite": "feu",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (BO spécial n° 1 du 22 janvier 2019), thème « La photographie numérique »",
+   "notionSuperieure": "2de",
+   "consigne": "Écris le nombre d'octets.",
+   "enonce": "Une image de 10 pixels sur 10 pixels, avec 3 octets par pixel, pèse combien d'octets ?",
+   "reponse": "300",
+   "reponsesAcceptees": [
+    "300"
+   ],
+   "clavier": "chiffres",
+   "indice": "Compte d'abord les pixels.",
+   "explication": "10 × 10 = 100 pixels ; 100 × 3 = 300 octets.",
+   "verification": "100 × 3 = 300.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-F-011",
+   "intensite": "feu",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (BO spécial n° 1 du 22 janvier 2019), thème « La photographie numérique »",
+   "notionSuperieure": "2de",
+   "consigne": "Écris le nombre de Mo. Ici, 1 Mo = 1 000 000 octets.",
+   "enonce": "Une image de 2 000 pixels sur 1 000 pixels, avec 3 octets par pixel, pèse combien de Mo (1 Mo = 1 000 000 octets) ?",
+   "reponse": "6",
+   "reponsesAcceptees": [
+    "6"
+   ],
+   "clavier": "chiffres",
+   "indice": "Pixels × 3 octets, puis divise par un million.",
+   "explication": [
+    "2 000 × 1 000 = 2 000 000 pixels.",
+    "2 000 000 × 3 = 6 000 000 octets = 6 Mo."
+   ],
+   "verification": "2 000 000 × 3 = 6 000 000 ; ÷ 1 000 000 = 6.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-F-012",
+   "intensite": "feu",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (BO spécial n° 1 du 22 janvier 2019), thème « La photographie numérique »",
+   "notionSuperieure": "2de",
+   "consigne": "Écris le nombre de bits.",
+   "enonce": "Une image en noir et blanc strict (1 bit par pixel) fait 8 pixels sur 8 pixels. Combien de bits pour l'image entière ?",
+   "reponse": "64",
+   "reponsesAcceptees": [
+    "64"
+   ],
+   "clavier": "chiffres",
+   "indice": "Un bit par pixel : compte les pixels.",
+   "explication": "8 × 8 = 64 pixels, donc 64 bits (soit 8 octets).",
+   "verification": "8 × 8 × 1 = 64 bits = 8 octets.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-F-013",
+   "intensite": "feu",
+   "type": "trier",
+   "attendu": "3E-TE-10",
+   "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (BO spécial n° 1 du 22 janvier 2019), thème « La photographie numérique »",
+   "notionSuperieure": "2de",
+   "consigne": "Range chaque information dans la bonne catégorie.",
+   "bacs": [
+    "Métadonnées",
+    "Contenu de l'image"
+   ],
+   "cartes": [
+    {
+     "texte": "Date de prise de vue",
+     "bac": "Métadonnées"
+    },
+    {
+     "texte": "Modèle de l'appareil photo",
+     "bac": "Métadonnées"
+    },
+    {
+     "texte": "Position GPS enregistrée",
+     "bac": "Métadonnées"
+    },
+    {
+     "texte": "Couleur de chaque pixel",
+     "bac": "Contenu de l'image"
+    },
+    {
+     "texte": "Ciel bleu sur la photo",
+     "bac": "Contenu de l'image"
+    },
+    {
+     "texte": "Visage de la personne photographiée",
+     "bac": "Contenu de l'image"
+    }
+   ],
+   "indice": "Les métadonnées décrivent la photo ; elles ne sont pas visibles sur l'image.",
+   "explication": "Date, appareil et position sont des données sur le fichier. Les pixels et ce qu'ils montrent forment le contenu.",
+   "verification": "SNT : « Retrouver les métadonnées d'un fichier personnel » (date, géolocalisation, appareil).",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-F-014",
+   "intensite": "feu",
+   "type": "vrai-faux",
+   "attendu": "3E-TE-10",
+   "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (BO spécial n° 1 du 22 janvier 2019), thème « La photographie numérique »",
+   "notionSuperieure": "2de",
+   "consigne": "Vrai ou faux ?",
+   "enonce": "Partager une photo avec ses métadonnées peut révéler l'endroit où elle a été prise.",
+   "reponse": true,
+   "indice": "Certains téléphones notent la position quand on prend la photo.",
+   "explication": "Si la position est enregistrée dans les métadonnées, quelqu'un qui reçoit le fichier peut la lire.",
+   "verification": "SNT : métadonnées d'un fichier (géolocalisation) ; lien avec 3E-TE-03 (traces numériques).",
+   "statut": "relu",
+   "chronoSecondes": 15
+  },
+  {
+   "id": "3E-TE-P04-F-015",
+   "intensite": "feu",
+   "type": "vrai-faux",
+   "attendu": "3E-TE-10",
+   "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (BO spécial n° 1 du 22 janvier 2019), thème « La photographie numérique »",
+   "notionSuperieure": "2de",
+   "consigne": "Vrai ou faux ?",
+   "enonce": "Un photosite et un pixel désignent la même chose.",
+   "reponse": false,
+   "indice": "L'un est dans l'appareil, l'autre dans le fichier.",
+   "explication": "Le photosite est une cellule du capteur de l'appareil ; le pixel est un point de l'image numérique.",
+   "verification": "SNT : « Distinguer les photosites du capteur et les pixels de l'image ».",
+   "statut": "relu",
+   "chronoSecondes": 15
+  },
+  {
+   "id": "3E-TE-P04-F-016",
+   "intensite": "feu",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (BO spécial n° 1 du 22 janvier 2019), thème « La photographie numérique »",
+   "notionSuperieure": "2de",
+   "consigne": "Écris le nombre, sans espace.",
+   "enonce": "Une composante prend 256 valeurs, et un pixel a 3 composantes. Combien de couleurs différentes un pixel peut-il avoir ? (256 × 256 × 256)",
+   "reponse": "16777216",
+   "reponsesAcceptees": [
+    "16777216"
+   ],
+   "clavier": "chiffres",
+   "indice": "256 × 256 = 65 536.",
+   "explication": [
+    "256 × 256 = 65 536.",
+    "65 536 × 256 = 16 777 216 couleurs."
+   ],
+   "verification": "256^3 = 16 777 216 (2^24).",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-F-017",
+   "intensite": "feu",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (BO spécial n° 1 du 22 janvier 2019), thème « La photographie numérique »",
+   "notionSuperieure": "2de",
+   "consigne": "Écris le nombre de pixels, sans espace.",
+   "enonce": "Une image fait 1 920 pixels sur 1 080 pixels. Combien de pixels contient-elle ?",
+   "reponse": "2073600",
+   "reponsesAcceptees": [
+    "2073600"
+   ],
+   "clavier": "chiffres",
+   "indice": "Largeur × hauteur.",
+   "explication": "1 920 × 1 080 = 2 073 600 pixels.",
+   "verification": "1 920 × 1 000 = 1 920 000 ; 1 920 × 80 = 153 600 ; total 2 073 600.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-TE-P04-F-018",
+   "intensite": "feu",
+   "type": "qcm",
+   "attendu": "3E-TE-10",
+   "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (BO spécial n° 1 du 22 janvier 2019), thème « La photographie numérique »",
+   "notionSuperieure": "2de",
+   "consigne": "Choisis la bonne réponse.",
+   "enonce": "Un pixel est codé (255, 255, 255) en RVB, avec 255 = intensité maximale. Quelle est sa couleur ?",
+   "choix": [
+    "blanc",
+    "noir",
+    "rouge",
+    "gris"
+   ],
+   "reponse": "blanc",
+   "indice": "Toutes les lumières sont au maximum.",
+   "explication": "Rouge, vert et bleu au maximum donnent du blanc.",
+   "verification": "RVB : (255, 255, 255) = blanc.",
+   "statut": "relu",
+   "chronoSecondes": 15
+  },
+  {
+   "id": "3E-TE-P04-F-019",
+   "intensite": "feu",
+   "type": "saisie",
+   "attendu": "3E-TE-10",
+   "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (BO spécial n° 1 du 22 janvier 2019), thème « La photographie numérique »",
+   "notionSuperieure": "2de",
+   "consigne": "Écris le nombre d'octets.",
+   "enonce": "Une image de 4 pixels sur 4 pixels, avec 3 octets par pixel, pèse combien d'octets ?",
+   "reponse": "48",
+   "reponsesAcceptees": [
+    "48"
+   ],
+   "clavier": "chiffres",
+   "indice": "Compte d'abord les pixels.",
+   "explication": "4 × 4 = 16 pixels ; 16 × 3 = 48 octets.",
+   "verification": "16 × 3 = 48.",
+   "statut": "relu"
+  }
+ ]
+}
