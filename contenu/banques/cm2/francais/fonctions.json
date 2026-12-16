@@ -1,0 +1,1329 @@
+{
+  "plateau": {
+    "id": "cm2-francais-fonctions",
+    "titre": "Les fonctions : sujet, COD, COI, attribut",
+    "niveau": "cm2",
+    "matiere": "francais",
+    "attendus": [
+      "CM2-FR-14",
+      "CM2-FR-15",
+      "CM2-FR-17"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-FR-P04-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quelle est la fonction de « la maîtresse » ?",
+      "enonce": "Les élèves écoutent la maîtresse.",
+      "choix": [
+        "sujet",
+        "COD",
+        "COI",
+        "attribut du sujet"
+      ],
+      "reponse": "COD",
+      "chronoSecondes": 20,
+      "indice": "Y a-t-il une préposition entre le verbe et ce groupe ?",
+      "explication": "« La maîtresse » complète le verbe « écoutent » sans préposition : c’est un COD.",
+      "verification": "écouter quelqu’un : COD (on écoute la maîtresse). Aucune préposition devant « la maîtresse » → COD.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quelle est la fonction de « à sa voisine » ?",
+      "enonce": "Mon frère parle à sa voisine.",
+      "choix": [
+        "sujet",
+        "COD",
+        "COI",
+        "attribut du sujet"
+      ],
+      "reponse": "COI",
+      "chronoSecondes": 20,
+      "indice": "Regarde le petit mot qui est devant « sa voisine ».",
+      "explication": "« À sa voisine » est relié au verbe « parle » par la préposition « à » : c’est un COI.",
+      "verification": "parler à quelqu’un : COI. Préposition « à » devant le groupe → COI.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quelle est la fonction de « très contente » ?",
+      "enonce": "Ma sœur est très contente.",
+      "choix": [
+        "sujet",
+        "COD",
+        "COI",
+        "attribut du sujet"
+      ],
+      "reponse": "attribut du sujet",
+      "chronoSecondes": 20,
+      "indice": "Le verbe « est » est un verbe d’état. Qui est « contente » ?",
+      "explication": "« Très contente » dit comment est « ma sœur », après le verbe d’état « est » : c’est l’attribut du sujet.",
+      "verification": "Verbe d’état (être) + groupe qui renseigne sur le sujet → attribut du sujet.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-14",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quelle est la fonction de « les oiseaux » ?",
+      "enonce": "Dans le jardin, les oiseaux chantent.",
+      "choix": [
+        "sujet",
+        "COD",
+        "COI",
+        "attribut du sujet"
+      ],
+      "reponse": "sujet",
+      "chronoSecondes": 20,
+      "indice": "Pose la question « Qui est-ce qui chante ? ».",
+      "explication": "Ce sont les oiseaux qui chantent : « les oiseaux » est le sujet du verbe « chantent ».",
+      "verification": "Qui est-ce qui chante ? Les oiseaux → sujet. Le groupe « Dans le jardin » est déplaçable et supprimable, ce n’est pas le sujet.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quelle est la fonction de « des croissants » ?",
+      "enonce": "Le boulanger prépare des croissants.",
+      "choix": [
+        "sujet",
+        "COD",
+        "COI",
+        "attribut du sujet"
+      ],
+      "reponse": "COD",
+      "chronoSecondes": 20,
+      "indice": "Le boulanger prépare quoi ? Y a-t-il une préposition ?",
+      "explication": "« Des croissants » complète « prépare » directement, sans préposition : c’est un COD.",
+      "verification": "préparer quelque chose : construction directe → COD.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quelle est la fonction de « de ses vacances » ?",
+      "enonce": "Il se souvient de ses vacances.",
+      "choix": [
+        "sujet",
+        "COD",
+        "COI",
+        "attribut du sujet"
+      ],
+      "reponse": "COI",
+      "chronoSecondes": 20,
+      "indice": "Regarde le petit mot qui est devant « ses vacances ».",
+      "explication": "« De ses vacances » est relié au verbe par la préposition « de » : c’est un COI.",
+      "verification": "se souvenir de quelque chose : COI. Exemple de la fiche (ER-CM2).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quelle est la fonction de « médecin » ?",
+      "enonce": "Elle devient médecin.",
+      "choix": [
+        "sujet",
+        "COD",
+        "COI",
+        "attribut du sujet"
+      ],
+      "reponse": "attribut du sujet",
+      "chronoSecondes": 20,
+      "indice": "« Devenir » est un verbe d’état. Qui est « elle » ?",
+      "explication": "« Médecin » dit ce que devient « elle », après le verbe d’état « devient » : attribut du sujet, pas un COD.",
+      "verification": "devenir est un verbe d’état → le groupe qui suit est attribut du sujet.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans « Je regarde la mer. », « la mer » est un COD.",
+      "reponse": true,
+      "chronoSecondes": 20,
+      "indice": "Y a-t-il une préposition entre « regarde » et « la mer » ?",
+      "explication": "« La mer » suit « regarde » sans préposition : c’est un COD.",
+      "verification": "regarder quelque chose : construction directe → COD.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-N-009",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans « Tom téléphone à son oncle. », « à son oncle » est un COD.",
+      "reponse": false,
+      "chronoSecondes": 20,
+      "indice": "Cherche la préposition devant « son oncle ».",
+      "explication": "« À son oncle » est relié au verbe par « à » : c’est un COI, pas un COD.",
+      "verification": "téléphoner à quelqu’un : COI.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-N-010",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans « Les fleurs semblent fanées. », « fanées » est un attribut du sujet.",
+      "reponse": true,
+      "chronoSecondes": 20,
+      "indice": "« Sembler » est-il un verbe d’état ?",
+      "explication": "« Semblent » est un verbe d’état et « fanées » dit comment sont les fleurs : attribut du sujet.",
+      "verification": "sembler fait partie des verbes d’état (être, paraître, sembler, devenir, rester, demeurer, avoir l’air).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-N-011",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-14",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans « Le vent souffle. », le sujet est « souffle ».",
+      "reponse": false,
+      "chronoSecondes": 20,
+      "indice": "Qui est-ce qui souffle ?",
+      "explication": "Le sujet est « le vent » : c’est lui qui souffle. « Souffle » est le verbe.",
+      "verification": "Qui est-ce qui souffle ? Le vent → sujet ; « souffle » est le verbe.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-N-012",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Classe chaque groupe dans le bon bac.",
+      "bacs": [
+        "COD",
+        "COI",
+        "attribut du sujet"
+      ],
+      "cartes": [
+        {
+          "texte": "« les glaces » dans « Paul aime les glaces. »",
+          "bac": "COD"
+        },
+        {
+          "texte": "« à ses cousins » dans « Paul écrit à ses cousins. »",
+          "bac": "COI"
+        },
+        {
+          "texte": "« heureux » dans « Paul semble heureux. »",
+          "bac": "attribut du sujet"
+        },
+        {
+          "texte": "« un gâteau » dans « Paul mange un gâteau. »",
+          "bac": "COD"
+        },
+        {
+          "texte": "« de son chien » dans « Paul s’occupe de son chien. »",
+          "bac": "COI"
+        },
+        {
+          "texte": "« gardien » dans « Paul reste gardien. »",
+          "bac": "attribut du sujet"
+        }
+      ],
+      "indice": "Cherche d’abord une préposition, puis un verbe d’état.",
+      "explication": "COD : directement après le verbe. COI : avec une préposition (à, de). Attribut : après un verbe d’état (sembler, rester).",
+      "verification": "aimer qqch : COD ; écrire à : COI ; sembler : état ; manger qqch : COD ; s’occuper de : COI ; rester : état.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-N-013",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-FR-14",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Classe chaque groupe dans le bon bac.",
+      "bacs": [
+        "sujet",
+        "COD",
+        "COI",
+        "attribut du sujet"
+      ],
+      "cartes": [
+        {
+          "texte": "« le facteur » dans « Le facteur distribue le courrier. »",
+          "bac": "sujet"
+        },
+        {
+          "texte": "« le courrier » dans « Le facteur distribue le courrier. »",
+          "bac": "COD"
+        },
+        {
+          "texte": "« à mon voisin » dans « Ma mère parle à mon voisin. »",
+          "bac": "COI"
+        },
+        {
+          "texte": "« très gentil » dans « Mon voisin est très gentil. »",
+          "bac": "attribut du sujet"
+        }
+      ],
+      "indice": "Le sujet fait l’action ; le COD suit le verbe tout droit ; le COI a une préposition.",
+      "explication": "Le sujet répond à « Qui est-ce qui ? », le COD suit le verbe sans préposition, le COI est introduit par une préposition, l’attribut suit un verbe d’état.",
+      "verification": "distribue qqch : COD ; parler à : COI ; être + adjectif : attribut.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-17",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Parmi ces mots, lequel est une fonction ?",
+      "choix": [
+        "nom",
+        "adjectif",
+        "COD",
+        "verbe"
+      ],
+      "reponse": "COD",
+      "chronoSecondes": 20,
+      "indice": "La nature, c’est la classe du mot. La fonction, c’est son rôle dans la phrase.",
+      "explication": "« Nom », « adjectif » et « verbe » sont des natures (classes de mots). « COD » est une fonction : un rôle dans la phrase.",
+      "verification": "Nature = classe grammaticale ; fonction = rôle. COD est une fonction (P-CM2).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-14",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quel est le groupe sujet ?",
+      "enonce": "Les enfants jouent dans la cour.",
+      "choix": [
+        "Les enfants",
+        "jouent",
+        "dans la cour",
+        "la cour"
+      ],
+      "reponse": "Les enfants",
+      "chronoSecondes": 20,
+      "indice": "Qui est-ce qui joue ?",
+      "explication": "Ce sont les enfants qui jouent : « les enfants » est le groupe sujet.",
+      "verification": "Qui est-ce qui joue ? Les enfants → groupe sujet.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-14",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quel est le sujet ?",
+      "enonce": "Où est passé le chat ?",
+      "choix": [
+        "le chat",
+        "Où",
+        "est passé",
+        "Où est"
+      ],
+      "reponse": "le chat",
+      "chronoSecondes": 25,
+      "indice": "Pose la question « Qui est-ce qui est passé ? » : le sujet est parfois après le verbe.",
+      "explication": "Ici le sujet est placé après le verbe : c’est le chat qui est passé.",
+      "verification": "Qui est-ce qui est passé ? Le chat → sujet inversé (exemple ER-CM2).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-14",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quel est le sujet ?",
+      "enonce": "Au loin brille la lumière d’un phare.",
+      "choix": [
+        "la lumière d’un phare",
+        "Au loin",
+        "brille",
+        "d’un phare"
+      ],
+      "reponse": "la lumière d’un phare",
+      "chronoSecondes": 25,
+      "indice": "Qui est-ce qui brille ? Le sujet est après le verbe.",
+      "explication": "C’est la lumière d’un phare qui brille : le sujet est placé après le verbe.",
+      "verification": "Qui est-ce qui brille ? La lumière d’un phare → sujet inversé (exemple ER-CM2).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-N-018",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L’attribut du sujet s’accorde avec le sujet : on écrit « Mes sœurs sont contentes. »",
+      "reponse": true,
+      "chronoSecondes": 20,
+      "indice": "Compare avec « Ma sœur est contente ».",
+      "explication": "L’attribut du sujet prend le genre et le nombre du sujet : « mes sœurs » est féminin pluriel, donc « contentes ».",
+      "verification": "Règle : l’attribut du sujet s’accorde avec le sujet.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-N-019",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Complète avec les bons mots.",
+      "texte": "Dans « Je parle à mon frère », « à mon frère » est un ___ car il est relié au verbe par une ___.",
+      "etiquettes": [
+        "COI",
+        "COD",
+        "préposition",
+        "attribut"
+      ],
+      "reponses": [
+        "COI",
+        "préposition"
+      ],
+      "indice": "Un groupe relié au verbe par « à » ou « de » n’est pas un COD.",
+      "explication": "« À mon frère » est un COI, car il est relié au verbe par la préposition « à ».",
+      "verification": "COI = complément d’objet indirect, introduit par une préposition (à, de).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quel verbe peut être suivi d’un attribut du sujet ?",
+      "choix": [
+        "sembler",
+        "manger",
+        "regarder",
+        "écouter"
+      ],
+      "reponse": "sembler",
+      "chronoSecondes": 20,
+      "indice": "Cherche le verbe d’état.",
+      "explication": "« Sembler » est un verbe d’état : on dit « Léa semble contente ». Manger, regarder, écouter ont un COD.",
+      "verification": "Verbes d’état : être, paraître, sembler, devenir, rester, demeurer, avoir l’air.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Par quel pronom remplace-t-on « la mer » ?",
+      "enonce": "Je regarde la mer.",
+      "choix": [
+        "la",
+        "lui",
+        "leur",
+        "elle"
+      ],
+      "reponse": "la",
+      "chronoSecondes": 20,
+      "indice": "Pour un COD, le pronom est le, la, l’ ou les.",
+      "explication": "On dit « Je la regarde ». Le COD « la mer » (féminin singulier) est remplacé par « la ».",
+      "verification": "regarder la mer → je la regarde : COD remplacé par la.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Par quel pronom remplace-t-on « à sa mère » ?",
+      "enonce": "Léa parle à sa mère.",
+      "choix": [
+        "lui",
+        "la",
+        "les",
+        "leur"
+      ],
+      "reponse": "lui",
+      "chronoSecondes": 20,
+      "indice": "Pour un COI qui désigne une personne, le pronom est lui ou leur.",
+      "explication": "On dit « Léa lui parle ». Le COI « à sa mère » (une personne) est remplacé par « lui ».",
+      "verification": "parler à sa mère → elle lui parle : COI de personne remplacé par lui.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Par quel pronom remplace-t-on « les enfants » ?",
+      "enonce": "Le chien suit les enfants.",
+      "choix": [
+        "les",
+        "leur",
+        "lui",
+        "la"
+      ],
+      "reponse": "les",
+      "chronoSecondes": 20,
+      "indice": "Suivre quelqu’un : y a-t-il une préposition ?",
+      "explication": "On dit « Le chien les suit » : « les enfants » est un COD, remplacé par « les ».",
+      "verification": "suivre quelqu’un : COD → les (pluriel).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Par quel pronom remplace-t-on « à ses amis » ?",
+      "enonce": "Tom téléphone à ses amis.",
+      "choix": [
+        "leur",
+        "les",
+        "lui",
+        "le"
+      ],
+      "reponse": "leur",
+      "chronoSecondes": 20,
+      "indice": "Ce sont plusieurs personnes et il y a une préposition « à ».",
+      "explication": "On dit « Tom leur téléphone » : le COI « à ses amis » (pluriel) est remplacé par « leur ».",
+      "verification": "téléphoner à ses amis → il leur téléphone.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quels pronoms remplacent un COD ?",
+      "choix": [
+        "le, la, les",
+        "lui, leur",
+        "je, tu, il",
+        "mon, ton, son"
+      ],
+      "reponse": "le, la, les",
+      "chronoSecondes": 25,
+      "indice": "Un COD se construit sans préposition.",
+      "explication": "Le COD se remplace par le, la, l’ ou les. Lui et leur remplacent un COI qui désigne une personne.",
+      "verification": "Règle de remplacement pronominal : COD → le, la, les ; COI de personne → lui, leur.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-B-006",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans « Il lui obéit. », « lui » remplace un COI.",
+      "reponse": true,
+      "chronoSecondes": 20,
+      "indice": "Obéir se construit avec la préposition « à ».",
+      "explication": "« Obéir à son chef » : « lui » remplace « à son chef », c’est un COI.",
+      "verification": "obéir à quelqu’un → il lui obéit : COI.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-B-007",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans « Je les écoute. », « les » remplace un COI.",
+      "reponse": false,
+      "chronoSecondes": 20,
+      "indice": "Écoute-t-on « à » quelqu’un ?",
+      "explication": "« Écouter quelqu’un » se construit sans préposition : « les » remplace un COD.",
+      "verification": "écouter les voisins → je les écoute : COD.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-14",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quel est le sujet ?",
+      "enonce": "Dans le pré galopent des chevaux.",
+      "choix": [
+        "des chevaux",
+        "Dans le pré",
+        "galopent",
+        "le pré"
+      ],
+      "reponse": "des chevaux",
+      "chronoSecondes": 25,
+      "indice": "Qui est-ce qui galope ? Le verbe est au pluriel.",
+      "explication": "Le sujet « des chevaux » est placé après le verbe « galopent » : il commande l’accord du verbe.",
+      "verification": "Qui est-ce qui galope ? Des chevaux → sujet inversé ; galopent = 3e personne du pluriel.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-14",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quel est le sujet ?",
+      "enonce": "Sur la table se trouvent mes livres.",
+      "choix": [
+        "mes livres",
+        "Sur la table",
+        "se trouvent",
+        "la table"
+      ],
+      "reponse": "mes livres",
+      "chronoSecondes": 25,
+      "indice": "Qui est-ce qui se trouve sur la table ? Regarde l’accord du verbe.",
+      "explication": "Ce sont « mes livres » qui se trouvent sur la table : le verbe est au pluriel comme le sujet.",
+      "verification": "Qui est-ce qui se trouve sur la table ? Mes livres → sujet inversé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-14",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quel est le groupe sujet ?",
+      "enonce": "Les enfants de ma voisine jouent dans la cour.",
+      "choix": [
+        "Les enfants de ma voisine",
+        "ma voisine",
+        "la cour",
+        "jouent"
+      ],
+      "reponse": "Les enfants de ma voisine",
+      "chronoSecondes": 25,
+      "indice": "Qui est-ce qui joue dans la cour ? Garde tous les mots du groupe.",
+      "explication": "Le groupe sujet est « les enfants de ma voisine » : ce sont eux qui jouent, pas « ma voisine ».",
+      "verification": "Qui est-ce qui joue ? Les enfants de ma voisine → groupe sujet entier.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-B-011",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-FR-17",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Classe chaque pronom selon sa fonction.",
+      "bacs": [
+        "sujet",
+        "COD",
+        "COI"
+      ],
+      "cartes": [
+        {
+          "texte": "je",
+          "bac": "sujet"
+        },
+        {
+          "texte": "ils",
+          "bac": "sujet"
+        },
+        {
+          "texte": "le",
+          "bac": "COD"
+        },
+        {
+          "texte": "les",
+          "bac": "COD"
+        },
+        {
+          "texte": "lui",
+          "bac": "COI"
+        },
+        {
+          "texte": "leur",
+          "bac": "COI"
+        }
+      ],
+      "indice": "Je, ils sont des sujets. Pour le reste, pense à « à quelqu’un » (COI) et au COD sans préposition.",
+      "explication": "Je et ils sont sujets. Le et les remplacent un COD. Lui et leur remplacent un COI qui désigne une personne.",
+      "verification": "Pronoms personnels sujets : je, ils ; COD : le, les ; COI : lui, leur (phrases simples, ER-CM2).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-B-012",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Le verbe a-t-il un COD ou un COI ?",
+      "bacs": [
+        "COD",
+        "COI"
+      ],
+      "cartes": [
+        {
+          "texte": "Elle aide sa sœur.",
+          "bac": "COD"
+        },
+        {
+          "texte": "Elle ressemble à sa sœur.",
+          "bac": "COI"
+        },
+        {
+          "texte": "Il invite ses amis.",
+          "bac": "COD"
+        },
+        {
+          "texte": "Il pense à ses amis.",
+          "bac": "COI"
+        },
+        {
+          "texte": "Nous remercions le facteur.",
+          "bac": "COD"
+        },
+        {
+          "texte": "Nous obéissons à la loi.",
+          "bac": "COI"
+        }
+      ],
+      "indice": "Pour chaque phrase, cherche une préposition entre le verbe et le complément.",
+      "explication": "Avec une préposition (à), c’est un COI. Sans préposition, c’est un COD.",
+      "verification": "aider qqn, inviter qqn, remercier qqn : COD ; ressembler à, penser à, obéir à : COI.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quelle phrase contient un attribut du sujet ?",
+      "choix": [
+        "Le chien devient nerveux.",
+        "Le chien mord le facteur.",
+        "Le chien aboie fort.",
+        "Le chien obéit à son maître."
+      ],
+      "reponse": "Le chien devient nerveux.",
+      "indice": "Cherche le verbe d’état.",
+      "explication": "« Devient » est un verbe d’état et « nerveux » décrit le chien : attribut du sujet. Les autres phrases ont un COD, un adverbe, un COI.",
+      "verification": "devenir + adjectif → attribut ; mord le facteur : COD ; aboie fort : fort est un adverbe ; obéit à : COI.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quelle phrase contient un COI ?",
+      "choix": [
+        "Je pense à mes cousins.",
+        "Je vois mes cousins.",
+        "Je suis content.",
+        "Mes cousins arrivent."
+      ],
+      "reponse": "Je pense à mes cousins.",
+      "indice": "Cherche la préposition qui relie le complément au verbe.",
+      "explication": "« À mes cousins » est relié à « pense » par « à » : COI. Dans « Je vois mes cousins », c’est un COD.",
+      "verification": "penser à quelqu’un : COI ; voir quelqu’un : COD ; être content : attribut ; arriver : sans complément.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quelle phrase contient un COD ?",
+      "choix": [
+        "Elle mange une orange.",
+        "Elle parle à son père.",
+        "Elle semble fatiguée.",
+        "Elle dort tard."
+      ],
+      "reponse": "Elle mange une orange.",
+      "indice": "Cherche le complément qui suit le verbe directement.",
+      "explication": "« Une orange » suit « mange » sans préposition : COD. Les autres phrases : COI, attribut, adverbe.",
+      "verification": "manger qqch : COD ; parler à : COI ; sembler fatiguée : attribut ; tard : adverbe.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-17",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quelle est la nature de « lui » et sa fonction dans la phrase ?",
+      "enonce": "Je lui parle.",
+      "choix": [
+        "pronom, COI",
+        "pronom, COD",
+        "déterminant, sujet",
+        "nom, COI"
+      ],
+      "reponse": "pronom, COI",
+      "indice": "La nature est la classe du mot ; la fonction est son rôle. « Lui » remplace « à quelqu’un ».",
+      "explication": "« Lui » est un pronom personnel (nature) ; il remplace « à lui / à elle » et complète « parle » : COI (fonction).",
+      "verification": "parler à quelqu’un → je lui parle ; lui = pronom personnel, fonction COI.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-17",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans « Je le vois. », « je » et « le » sont deux pronoms qui ont la même fonction.",
+      "reponse": false,
+      "chronoSecondes": 20,
+      "indice": "Une même nature peut avoir des fonctions différentes.",
+      "explication": "Les deux sont des pronoms (même nature), mais « je » est sujet et « le » est COD : fonctions différentes.",
+      "verification": "je : sujet de vois ; le : COD de vois. Même nature, fonctions différentes (P-CM2).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-B-018",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Complète avec les bons mots.",
+      "texte": "Dans « Le directeur félicite les élèves », on peut dire « Le directeur ___ félicite ». Donc « les élèves » est un ___.",
+      "etiquettes": [
+        "les",
+        "lui",
+        "leur",
+        "COD",
+        "COI"
+      ],
+      "reponses": [
+        "les",
+        "COD"
+      ],
+      "indice": "Félicite-t-on « à » quelqu’un ? Cherche le pronom qui va avec la réponse.",
+      "explication": "On dit « Le directeur les félicite » : « les élèves » est remplacé par « les », donc c’est un COD.",
+      "verification": "Remplacement pronominal : COD → le, la, les.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-14",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quel est le sujet ?",
+      "enonce": "Quand arrivent les vacances ?",
+      "choix": [
+        "les vacances",
+        "Quand",
+        "arrivent",
+        "Quand arrivent"
+      ],
+      "reponse": "les vacances",
+      "chronoSecondes": 25,
+      "indice": "Qui est-ce qui arrive ? Regarde l’accord du verbe.",
+      "explication": "Ce sont les vacances qui arrivent : le sujet est après le verbe.",
+      "verification": "Qui est-ce qui arrive ? Les vacances → sujet inversé ; arrivent est au pluriel.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (grammaire : analyser une phrase simple, sujet y compris inversé dans des cas simples ; différencier COD et COI, attribut du sujet et complément d’objet ; distinguer nature et fonction)",
+      "consigne": "Quelle est la fonction de « les » ?",
+      "enonce": "Ces photos, je les ai prises.",
+      "choix": [
+        "sujet",
+        "COD",
+        "COI",
+        "attribut du sujet"
+      ],
+      "reponse": "COD",
+      "chronoSecondes": 25,
+      "indice": "« Les » remplace « ces photos ». Qu’est-ce que j’ai pris ?",
+      "explication": "« Les » remplace « ces photos », complément direct de « ai prises » : c’est un COD placé avant le verbe.",
+      "verification": "prendre quelque chose : COD ; le pronom les est placé avant le verbe.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-17",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (grammaire : construction du verbe pour reconnaître les constituants ; fonction du pronom personnel hors des phrases simples)",
+      "notionSuperieure": "6e",
+      "consigne": "Quelle est la fonction de « lui » ?",
+      "enonce": "Léa pense que Tom lui ressemble.",
+      "choix": [
+        "sujet",
+        "COD",
+        "COI",
+        "attribut du sujet"
+      ],
+      "reponse": "COI",
+      "chronoSecondes": 30,
+      "indice": "Ressembler se construit avec « à ». Qui ressemble à qui ?",
+      "explication": "« Lui » remplace « à Léa » et complète « ressemble » : c’est un COI.",
+      "verification": "ressembler à quelqu’un → il lui ressemble : COI.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-17",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (grammaire : construction du verbe pour reconnaître les constituants ; fonction du pronom personnel hors des phrases simples)",
+      "notionSuperieure": "6e",
+      "consigne": "Quelle est la fonction de « l’ » ?",
+      "enonce": "Tom dit que Léa l’écoute.",
+      "choix": [
+        "sujet",
+        "COD",
+        "COI",
+        "attribut du sujet"
+      ],
+      "reponse": "COD",
+      "chronoSecondes": 30,
+      "indice": "Écouter quelqu’un : y a-t-il une préposition ?",
+      "explication": "« L’ » remplace « Tom » et complète directement « écoute » : c’est un COD.",
+      "verification": "écouter quelqu’un : COD ; l’ = le (devant voyelle).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-17",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (grammaire : construction du verbe pour reconnaître les constituants ; fonction du pronom personnel hors des phrases simples)",
+      "notionSuperieure": "6e",
+      "consigne": "Quelle est la fonction de « le » ?",
+      "enonce": "Tom pense que ses amis le remercient.",
+      "choix": [
+        "sujet",
+        "COD",
+        "COI",
+        "attribut du sujet"
+      ],
+      "reponse": "COD",
+      "chronoSecondes": 30,
+      "indice": "Remercier quelqu’un : y a-t-il une préposition ?",
+      "explication": "« Le » remplace « Tom » et complète « remercient » sans préposition : COD.",
+      "verification": "remercier quelqu’un : construction directe → COD.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-17",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (grammaire : construction du verbe pour reconnaître les constituants ; fonction du pronom personnel hors des phrases simples)",
+      "notionSuperieure": "6e",
+      "consigne": "Quelle est la fonction de « leur » ?",
+      "enonce": "Je crois qu’ils leur obéissent.",
+      "choix": [
+        "sujet",
+        "COD",
+        "COI",
+        "attribut du sujet"
+      ],
+      "reponse": "COI",
+      "chronoSecondes": 30,
+      "indice": "Obéir se construit avec « à ».",
+      "explication": "« Leur » remplace « à eux / à elles » : c’est un COI du verbe « obéissent ».",
+      "verification": "obéir à quelqu’un → ils leur obéissent : COI.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-17",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (grammaire : construction du verbe pour reconnaître les constituants ; fonction du pronom personnel hors des phrases simples)",
+      "notionSuperieure": "6e",
+      "consigne": "Quelle est la fonction de « il » ?",
+      "enonce": "Elle pense qu’il est content.",
+      "choix": [
+        "sujet",
+        "COD",
+        "COI",
+        "attribut du sujet"
+      ],
+      "reponse": "sujet",
+      "chronoSecondes": 30,
+      "indice": "Qui est content ? Cherche le verbe « est ».",
+      "explication": "« Il » fait l’action ou l’état du verbe « est » : c’est le sujet.",
+      "verification": "Qui est content ? Il → sujet de est ; « content » est attribut.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (grammaire : construction du verbe pour reconnaître les constituants ; fonction du pronom personnel hors des phrases simples)",
+      "notionSuperieure": "6e",
+      "consigne": "Comment le verbe « obéir » se construit-il ?",
+      "choix": [
+        "avec « à » : un COI",
+        "directement : un COD",
+        "avec un attribut du sujet",
+        "sans aucun complément"
+      ],
+      "reponse": "avec « à » : un COI",
+      "indice": "Dis « obéir ... son chef » : quel petit mot faut-il ?",
+      "explication": "On obéit « à » quelqu’un : « obéir » se construit avec la préposition « à » et un COI.",
+      "verification": "obéir à quelqu’un : construction indirecte.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-F-007",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (grammaire : construction du verbe pour reconnaître les constituants ; fonction du pronom personnel hors des phrases simples)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le verbe « remercier » se construit directement : on remercie quelqu’un (COD).",
+      "reponse": true,
+      "chronoSecondes": 25,
+      "indice": "Dis-tu « je remercie à ma tante » ?",
+      "explication": "On dit « remercier quelqu’un » sans préposition : le complément est un COD.",
+      "verification": "remercier quelqu’un : construction directe.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-F-008",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (grammaire : construction du verbe pour reconnaître les constituants ; fonction du pronom personnel hors des phrases simples)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le verbe « ressembler » se construit avec un COD.",
+      "reponse": false,
+      "chronoSecondes": 25,
+      "indice": "Dis-tu « je ressemble ma mère » ?",
+      "explication": "On ressemble « à » quelqu’un : le complément est un COI.",
+      "verification": "ressembler à quelqu’un : construction indirecte.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (grammaire : construction du verbe pour reconnaître les constituants ; fonction du pronom personnel hors des phrases simples)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le verbe « écouter » se construit directement : on écoute la musique (COD).",
+      "reponse": true,
+      "chronoSecondes": 25,
+      "indice": "Dis-tu « j’écoute à la musique » ?",
+      "explication": "On écoute quelque chose ou quelqu’un sans préposition : COD.",
+      "verification": "écouter qqch / qqn : construction directe.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-F-010",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (grammaire : construction du verbe pour reconnaître les constituants ; fonction du pronom personnel hors des phrases simples)",
+      "notionSuperieure": "6e",
+      "consigne": "Comment ce verbe se construit-il ?",
+      "bacs": [
+        "COD (directement)",
+        "COI (avec à)"
+      ],
+      "cartes": [
+        {
+          "texte": "aider son voisin",
+          "bac": "COD (directement)"
+        },
+        {
+          "texte": "obéir à son voisin",
+          "bac": "COI (avec à)"
+        },
+        {
+          "texte": "inviter son voisin",
+          "bac": "COD (directement)"
+        },
+        {
+          "texte": "téléphoner à son voisin",
+          "bac": "COI (avec à)"
+        },
+        {
+          "texte": "écouter son voisin",
+          "bac": "COD (directement)"
+        },
+        {
+          "texte": "parler à son voisin",
+          "bac": "COI (avec à)"
+        }
+      ],
+      "indice": "Y a-t-il « à » entre le verbe et le voisin ?",
+      "explication": "Avec « à », le complément est un COI ; sans préposition, c’est un COD.",
+      "verification": "aider, inviter, écouter qqn : directs ; obéir à, téléphoner à, parler à : indirects.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (grammaire : construction du verbe pour reconnaître les constituants ; fonction du pronom personnel hors des phrases simples)",
+      "notionSuperieure": "6e",
+      "consigne": "Quel verbe se construit avec « à » ?",
+      "choix": [
+        "plaire",
+        "adorer",
+        "regarder",
+        "prendre"
+      ],
+      "reponse": "plaire",
+      "indice": "Dis « ça ... à ma sœur » : quel verbe va avec « à » ?",
+      "explication": "On dit « plaire à quelqu’un » ; adorer, regarder et prendre se construisent directement.",
+      "verification": "plaire à quelqu’un : COI ; adorer, regarder, prendre qqch : COD.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (grammaire : construction du verbe pour reconnaître les constituants ; fonction du pronom personnel hors des phrases simples)",
+      "notionSuperieure": "6e",
+      "consigne": "Quel verbe se construit avec « de » ?",
+      "choix": [
+        "se souvenir",
+        "chercher",
+        "ranger",
+        "porter"
+      ],
+      "reponse": "se souvenir",
+      "indice": "Dis « se souvenir ... ses vacances » : quel petit mot faut-il ?",
+      "explication": "On dit « se souvenir de quelque chose ». Chercher, ranger et porter se construisent directement.",
+      "verification": "se souvenir de : COI ; chercher, ranger, porter qqch : COD.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-17",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (grammaire : construction du verbe pour reconnaître les constituants ; fonction du pronom personnel hors des phrases simples)",
+      "notionSuperieure": "6e",
+      "consigne": "Quelle est la fonction de « me » ?",
+      "enonce": "Je crois que tu me comprends.",
+      "choix": [
+        "sujet",
+        "COD",
+        "COI",
+        "attribut du sujet"
+      ],
+      "reponse": "COD",
+      "chronoSecondes": 30,
+      "indice": "Comprendre quelqu’un : y a-t-il une préposition ?",
+      "explication": "« Me » complète directement « comprends » : c’est un COD.",
+      "verification": "comprendre quelqu’un : construction directe → COD.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-F-014",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-FR-17",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (grammaire : construction du verbe pour reconnaître les constituants ; fonction du pronom personnel hors des phrases simples)",
+      "notionSuperieure": "6e",
+      "consigne": "Classe chaque pronom selon sa fonction.",
+      "bacs": [
+        "sujet",
+        "COD",
+        "COI"
+      ],
+      "cartes": [
+        {
+          "texte": "« ils » dans « Léa croit qu’ils viennent. »",
+          "bac": "sujet"
+        },
+        {
+          "texte": "« les » dans « Tom dit qu’il les invite. »",
+          "bac": "COD"
+        },
+        {
+          "texte": "« leur » dans « Je sais qu’il leur obéit. »",
+          "bac": "COI"
+        },
+        {
+          "texte": "« le » dans « Je pense qu’on le remercie. »",
+          "bac": "COD"
+        },
+        {
+          "texte": "« lui » dans « Léa croit que Tom lui ressemble. »",
+          "bac": "COI"
+        },
+        {
+          "texte": "« elle » dans « Tom pense qu’elle chante. »",
+          "bac": "sujet"
+        }
+      ],
+      "indice": "Trouve d’abord le verbe du pronom, puis demande-toi s’il y a « à ».",
+      "explication": "Chaque pronom est analysé par rapport à son propre verbe : sujet de « viennent » et de « chante » ; COD de « invite » et de « remercie » ; COI de « obéit » et de « ressemble ».",
+      "verification": "inviter qqn, remercier qqn : COD ; obéir à, ressembler à : COI ; viennent, chante : sujets ils, elle.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (grammaire : construction du verbe pour reconnaître les constituants ; fonction du pronom personnel hors des phrases simples)",
+      "notionSuperieure": "6e",
+      "consigne": "Quelle est la fonction de « pilote » ?",
+      "enonce": "Tom dit que sa sœur est devenue pilote.",
+      "choix": [
+        "sujet",
+        "COD",
+        "COI",
+        "attribut du sujet"
+      ],
+      "reponse": "attribut du sujet",
+      "chronoSecondes": 30,
+      "indice": "« Devenir » est un verbe d’état.",
+      "explication": "« Pilote » dit ce qu’est devenue « sa sœur » : attribut du sujet de « est devenue ».",
+      "verification": "devenir : verbe d’état → attribut du sujet.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-F-016",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (grammaire : construction du verbe pour reconnaître les constituants ; fonction du pronom personnel hors des phrases simples)",
+      "notionSuperieure": "6e",
+      "consigne": "Quelle est la fonction de « fatigués » ?",
+      "enonce": "Je vois que les enfants paraissent fatigués.",
+      "choix": [
+        "sujet",
+        "COD",
+        "COI",
+        "attribut du sujet"
+      ],
+      "reponse": "attribut du sujet",
+      "chronoSecondes": 30,
+      "indice": "Trouve le verbe de « fatigués » : est-ce un verbe d’état ?",
+      "explication": "« Paraissent » est un verbe d’état : « fatigués » est l’attribut du sujet « les enfants ».",
+      "verification": "paraître : verbe d’état → attribut du sujet.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-F-017",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-17",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (grammaire : construction du verbe pour reconnaître les constituants ; fonction du pronom personnel hors des phrases simples)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans « Tom dit qu’il le regarde. », « il » est sujet et « le » est COD.",
+      "reponse": true,
+      "chronoSecondes": 25,
+      "indice": "Cherche le verbe de ces deux pronoms : « regarde ».",
+      "explication": "« Il » fait l’action de regarder (sujet) et « le » complète « regarde » sans préposition (COD).",
+      "verification": "regarder quelqu’un : COD.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-F-018",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-17",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (grammaire : construction du verbe pour reconnaître les constituants ; fonction du pronom personnel hors des phrases simples)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans « Léa pense que Tom lui ressemble. », le COI du verbe « ressemble » est « Tom ».",
+      "reponse": false,
+      "chronoSecondes": 30,
+      "indice": "Qui est le sujet de « ressemble » ? Quel mot remplace « à Léa » ?",
+      "explication": "Le COI est « lui » (à Léa). « Tom » est le sujet de « ressemble ».",
+      "verification": "ressembler à : lui = COI ; Tom = sujet.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (grammaire : construction du verbe pour reconnaître les constituants ; fonction du pronom personnel hors des phrases simples)",
+      "notionSuperieure": "6e",
+      "consigne": "Quel est le COI du verbe « obéit » ?",
+      "enonce": "Léa dit qu’elle obéit à ses parents.",
+      "choix": [
+        "à ses parents",
+        "qu’elle obéit à ses parents",
+        "elle",
+        "Léa"
+      ],
+      "reponse": "à ses parents",
+      "chronoSecondes": 30,
+      "indice": "Quel groupe est relié à « obéit » par « à » ?",
+      "explication": "Le COI de « obéit » est « à ses parents ».",
+      "verification": "obéir à quelqu’un ; « elle » est le sujet de obéit, « Léa » le sujet de dit.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P04-F-020",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-15",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (grammaire : construction du verbe pour reconnaître les constituants ; fonction du pronom personnel hors des phrases simples)",
+      "notionSuperieure": "6e",
+      "consigne": "Quel est le COD du verbe « écoute » ?",
+      "enonce": "Tom pense que Léa écoute la radio.",
+      "choix": [
+        "la radio",
+        "que Léa écoute la radio",
+        "Léa",
+        "Tom"
+      ],
+      "reponse": "la radio",
+      "chronoSecondes": 30,
+      "indice": "Qu’est-ce que Léa écoute ?",
+      "explication": "Le COD du verbe « écoute » est « la radio », sans préposition.",
+      "verification": "écouter qqch : COD ; Léa : sujet de écoute ; Tom : sujet de pense.",
+      "statut": "relu"
+    }
+  ]
+}
