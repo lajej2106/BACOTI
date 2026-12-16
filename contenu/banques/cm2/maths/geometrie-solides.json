@@ -1,0 +1,1912 @@
+{
+  "plateau": {
+    "id": "cm2-maths-geometrie-solides",
+    "titre": "Géométrie, angles et solides",
+    "niveau": "cm2",
+    "matiere": "maths",
+    "attendus": [
+      "CM2-MA-49",
+      "CM2-MA-50",
+      "CM2-MA-54",
+      "CM2-MA-55",
+      "CM2-MA-56",
+      "CM2-MA-57",
+      "CM2-MA-58",
+      "CM2-MA-59",
+      "CM2-MA-60",
+      "CM2-MA-61",
+      "CM2-MA-62",
+      "CM2-MA-63",
+      "CM2-MA-64"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-MA-P10-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-50",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Angles (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Combien mesure un angle droit ?",
+      "choix": [
+        "45°",
+        "90°",
+        "100°",
+        "180°"
+      ],
+      "reponse": "90°",
+      "chronoSecondes": 15,
+      "indice": "Pense au coin d'une équerre ou d'une feuille de papier.",
+      "explication": [
+        "Un angle droit mesure 90°.",
+        "C'est l'angle du coin d'une équerre."
+      ],
+      "verification": "Le degré est introduit par l'angle droit : 90° (programme, Angles).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-49",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Angles (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un angle aigu est plus petit qu'un angle droit.",
+      "reponse": true,
+      "chronoSecondes": 15,
+      "indice": "Compare avec le coin d'une équerre.",
+      "explication": [
+        "Un angle aigu est plus petit que l'angle droit.",
+        "Un angle obtus est plus grand que l'angle droit."
+      ],
+      "verification": "Définition : aigu < droit (90°) < obtus.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-49",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Angles (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis le bon mot.",
+      "enonce": "Un angle plus grand qu'un angle droit s'appelle un angle ...",
+      "choix": [
+        "aigu",
+        "droit",
+        "obtus",
+        "parallèle"
+      ],
+      "reponse": "obtus",
+      "chronoSecondes": 15,
+      "indice": "Compare avec le coin d'une équerre : l'angle est plus ouvert.",
+      "explication": [
+        "Un angle plus grand que l'angle droit est obtus.",
+        "Un angle plus petit est aigu."
+      ],
+      "verification": "Lexique du programme (CM2) : aigu, droit, obtus.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-N-005",
+      "intensite": "normal",
+      "type": "geometrie",
+      "attendu": "CM2-MA-55",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025",
+      "consigne": "Marque l'angle droit de ce triangle.",
+      "indice": "Cherche le coin qui ressemble au coin d'une équerre.",
+      "explication": "Les côtés [BA] et [BC] sont perpendiculaires : l'angle droit est en B.",
+      "verification": "A(1 ; 1), B(5 ; 1), C(5 ; 4) : BA horizontal, BC vertical, donc perpendiculaires ; en A et en C les angles sont aigus.",
+      "figure": {
+        "largeur": 7,
+        "hauteur": 6,
+        "quadrillage": true,
+        "points": [
+          {
+            "nom": "A",
+            "x": 1,
+            "y": 1
+          },
+          {
+            "nom": "B",
+            "x": 5,
+            "y": 1
+          },
+          {
+            "nom": "C",
+            "x": 5,
+            "y": 4
+          }
+        ],
+        "segments": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "C",
+            "A"
+          ]
+        ]
+      },
+      "tache": {
+        "sorte": "angles-droits",
+        "bons": [
+          [
+            "A",
+            "B",
+            "C"
+          ]
+        ]
+      },
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-N-006",
+      "intensite": "normal",
+      "type": "geometrie",
+      "attendu": "CM2-MA-55",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025",
+      "consigne": "Trace la droite perpendiculaire à (AB) qui passe par C.",
+      "indice": "Pose l'équerre contre la droite (AB), puis fais-la glisser jusqu'à C.",
+      "explication": "Une droite perpendiculaire à (AB) forme un angle droit avec (AB). Ici (AB) est horizontale : la perpendiculaire est verticale.",
+      "verification": "A(1 ; 1) B(8 ; 1) : direction (7 ; 0). Le trait de C(4 ; 4) à (4 ; 1) a pour direction (0 ; -3) : 7 × 0 + 0 × (-3) = 0, donc perpendiculaire.",
+      "figure": {
+        "largeur": 9,
+        "hauteur": 6,
+        "quadrillage": true,
+        "points": [
+          {
+            "nom": "A",
+            "x": 1,
+            "y": 1
+          },
+          {
+            "nom": "B",
+            "x": 8,
+            "y": 1
+          },
+          {
+            "nom": "C",
+            "x": 4,
+            "y": 4
+          }
+        ],
+        "segments": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      },
+      "tache": {
+        "sorte": "perpendiculaire",
+        "droite": [
+          "A",
+          "B"
+        ],
+        "par": "C"
+      },
+      "outils": [
+        "crayon",
+        "regle",
+        "equerre"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-N-007",
+      "intensite": "normal",
+      "type": "geometrie",
+      "attendu": "CM2-MA-55",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025",
+      "consigne": "Trace la droite parallèle à (AB) qui passe par C.",
+      "indice": "Une droite parallèle garde toujours le même écartement avec (AB) : compte les carreaux.",
+      "explication": "Les droites parallèles ne se coupent jamais. Sur le quadrillage, on avance de 4 carreaux vers la droite et de 2 vers le haut, comme de A à B.",
+      "verification": "A(1 ; 1) B(5 ; 3) : direction (4 ; 2). Le trait de C(2 ; 5) à (6 ; 7) a pour direction (4 ; 2) : même direction, donc parallèle.",
+      "figure": {
+        "largeur": 9,
+        "hauteur": 8,
+        "quadrillage": true,
+        "points": [
+          {
+            "nom": "A",
+            "x": 1,
+            "y": 1
+          },
+          {
+            "nom": "B",
+            "x": 5,
+            "y": 3
+          },
+          {
+            "nom": "C",
+            "x": 2,
+            "y": 5
+          }
+        ],
+        "segments": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      },
+      "tache": {
+        "sorte": "parallele",
+        "droite": [
+          "A",
+          "B"
+        ],
+        "par": "C"
+      },
+      "outils": [
+        "crayon",
+        "regle",
+        "equerre"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-N-008",
+      "intensite": "normal",
+      "type": "geometrie",
+      "attendu": "CM2-MA-60",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025",
+      "consigne": "Trace le symétrique du triangle ABC par rapport à la droite en pointillés.",
+      "indice": "Chaque point et son symétrique sont à la même distance de la droite, de chaque côté. Compte les carreaux.",
+      "explication": "A est à 3 carreaux de la droite : son symétrique est à 3 carreaux de l'autre côté, à la même hauteur. Même chose pour B et C.",
+      "verification": "Axe x = 5. A(2 ; 1) → A'(8 ; 1) ; B(4 ; 1) → B'(6 ; 1) ; C(2 ; 4) → C'(8 ; 4) (x' = 10 − x).",
+      "figure": {
+        "largeur": 10,
+        "hauteur": 6,
+        "quadrillage": true,
+        "points": [
+          {
+            "nom": "A",
+            "x": 2,
+            "y": 1
+          },
+          {
+            "nom": "B",
+            "x": 4,
+            "y": 1
+          },
+          {
+            "nom": "C",
+            "x": 2,
+            "y": 4
+          }
+        ],
+        "segments": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "C",
+            "A"
+          ]
+        ],
+        "axe": [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      "tache": {
+        "sorte": "tracer",
+        "segments": [
+          [
+            [
+              8,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          [
+            [
+              6,
+              1
+            ],
+            [
+              8,
+              4
+            ]
+          ],
+          [
+            [
+              8,
+              4
+            ],
+            [
+              8,
+              1
+            ]
+          ]
+        ]
+      },
+      "outils": [
+        "crayon",
+        "regle"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-N-009",
+      "intensite": "normal",
+      "type": "geometrie",
+      "attendu": "CM2-MA-55",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025",
+      "consigne": "Touche le segment perpendiculaire à [AB].",
+      "indice": "Prolonge les traits dans ta tête : cherche celui dont la droite coupe (AB) en formant un angle droit.",
+      "explication": "[AB] est horizontal. Le segment vertical [CD] est perpendiculaire à [AB] (leurs droites se coupent à angle droit) ; [GH] est parallèle et [EF] est oblique.",
+      "verification": "A(1 ; 1) B(8 ; 1) : direction (7 ; 0). C(2 ; 3) D(2 ; 6) : direction (0 ; 3), produit scalaire 0. E(4 ; 3) F(7 ; 5) : (3 ; 2), produit 21 ≠ 0. G(4 ; 6) H(8 ; 6) : (4 ; 0), parallèle à [AB].",
+      "figure": {
+        "largeur": 10,
+        "hauteur": 8,
+        "quadrillage": true,
+        "points": [
+          {
+            "nom": "A",
+            "x": 1,
+            "y": 1
+          },
+          {
+            "nom": "B",
+            "x": 8,
+            "y": 1
+          },
+          {
+            "nom": "C",
+            "x": 2,
+            "y": 3
+          },
+          {
+            "nom": "D",
+            "x": 2,
+            "y": 6
+          },
+          {
+            "nom": "E",
+            "x": 4,
+            "y": 3
+          },
+          {
+            "nom": "F",
+            "x": 7,
+            "y": 5
+          },
+          {
+            "nom": "G",
+            "x": 4,
+            "y": 6
+          },
+          {
+            "nom": "H",
+            "x": 8,
+            "y": 6
+          }
+        ],
+        "segments": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "C",
+            "D"
+          ],
+          [
+            "E",
+            "F"
+          ],
+          [
+            "G",
+            "H"
+          ]
+        ]
+      },
+      "tache": {
+        "sorte": "selectionner",
+        "bonne": {
+          "segment": [
+            "C",
+            "D"
+          ]
+        }
+      },
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-61",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie, Solides (p. 22), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis le solide.",
+      "enonce": "Quel solide a 6 faces, toutes des carrés ?",
+      "choix": [
+        "un cube",
+        "une pyramide",
+        "un cylindre",
+        "un cône"
+      ],
+      "reponse": "un cube",
+      "chronoSecondes": 15,
+      "indice": "Pense à un dé.",
+      "explication": [
+        "Un cube a 6 faces carrées identiques.",
+        "Une pyramide a des faces triangulaires ; le cylindre et le cône ont une partie courbe."
+      ],
+      "verification": "Description du cube : 6 faces carrées, 12 arêtes, 8 sommets.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-N-011",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-MA-61",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie, Solides (p. 22), BO n° 16 du 17 avril 2025",
+      "consigne": "Classe chaque solide.",
+      "bacs": [
+        "Que des faces plates",
+        "Une surface courbe"
+      ],
+      "cartes": [
+        {
+          "texte": "Cube",
+          "bac": "Que des faces plates"
+        },
+        {
+          "texte": "Pavé",
+          "bac": "Que des faces plates"
+        },
+        {
+          "texte": "Pyramide",
+          "bac": "Que des faces plates"
+        },
+        {
+          "texte": "Prisme droit",
+          "bac": "Que des faces plates"
+        },
+        {
+          "texte": "Cylindre",
+          "bac": "Une surface courbe"
+        },
+        {
+          "texte": "Cône",
+          "bac": "Une surface courbe"
+        },
+        {
+          "texte": "Boule",
+          "bac": "Une surface courbe"
+        }
+      ],
+      "indice": "Un solide qui roule a une partie courbe.",
+      "explication": [
+        "Cube, pavé, pyramide et prisme droit n'ont que des faces plates.",
+        "Cylindre, cône et boule ont une surface courbe."
+      ],
+      "verification": "Solides du programme : cube, boule, pavé, cône, pyramide, cylindre, prisme droit ; cylindre, cône et boule ont une surface courbe.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-N-012",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-MA-61",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie, Solides (p. 22), BO n° 16 du 17 avril 2025",
+      "consigne": "Relie chaque solide à sa description.",
+      "paires": [
+        [
+          "Boule",
+          "Aucune face plate"
+        ],
+        [
+          "Cylindre",
+          "2 disques et une face courbe"
+        ],
+        [
+          "Cône",
+          "1 disque et une face courbe qui finit en pointe"
+        ],
+        [
+          "Pyramide à base carrée",
+          "1 carré et 4 triangles"
+        ],
+        [
+          "Cube",
+          "6 carrés identiques"
+        ]
+      ],
+      "indice": "Commence par le solide le plus facile à reconnaître.",
+      "explication": [
+        "La boule n'a aucune face plate.",
+        "Le cylindre a 2 disques et une face courbe.",
+        "Le cône a 1 disque et une pointe.",
+        "La pyramide à base carrée a 1 carré et 4 triangles.",
+        "Le cube a 6 carrés."
+      ],
+      "verification": "Pyramide à base carrée : 1 + 4 = 5 faces ; cube : 6 faces carrées ; description des solides du programme.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-N-013",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-61",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie, Solides (p. 22), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le nombre.",
+      "enonce": "Combien un cube a-t-il d'arêtes ?",
+      "reponse": "12",
+      "reponsesAcceptees": [
+        "12"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte 4 arêtes en haut, 4 en bas et celles qui les relient.",
+      "explication": [
+        "Un cube a 4 arêtes en haut, 4 en bas et 4 qui les relient.",
+        "4 + 4 + 4 = 12."
+      ],
+      "verification": "4 + 4 + 4 = 12 arêtes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-N-014",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-61",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie, Solides (p. 22), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le nombre.",
+      "enonce": "Combien une pyramide à base carrée a-t-elle de sommets ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les sommets de la base, puis la pointe.",
+      "explication": [
+        "La base carrée a 4 sommets.",
+        "Avec la pointe : 4 + 1 = 5 sommets."
+      ],
+      "verification": "4 + 1 = 5 sommets.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-62",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie, Solides (p. 22), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "De combien de carrés est formé un patron de cube ?",
+      "choix": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "reponse": "6",
+      "chronoSecondes": 15,
+      "indice": "Compte les faces d'un dé.",
+      "explication": [
+        "Un cube a 6 faces carrées.",
+        "Son patron a donc 6 carrés."
+      ],
+      "verification": "Un cube a 6 faces, donc son patron 6 carrés.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-N-016",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-62",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie, Solides (p. 22), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un patron de pavé est formé de 6 rectangles (on compte les carrés comme des rectangles).",
+      "reponse": true,
+      "chronoSecondes": 15,
+      "indice": "Combien un pavé a-t-il de faces ?",
+      "explication": [
+        "Un pavé a 6 faces rectangulaires.",
+        "Son patron a 6 rectangles ; certains peuvent être des carrés, qui sont des rectangles particuliers."
+      ],
+      "verification": "Pavé : 6 faces rectangulaires, donc 6 rectangles au patron.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-58",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un carré est un rectangle.",
+      "reponse": true,
+      "chronoSecondes": 15,
+      "indice": "Un rectangle est un quadrilatère qui a 4 angles droits.",
+      "explication": [
+        "Un carré a 4 angles droits.",
+        "C'est donc un rectangle particulier, qui a en plus 4 côtés égaux."
+      ],
+      "verification": "Rectangle = 4 angles droits ; le carré a 4 angles droits (eduscol CM2, p. 19).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-57",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la figure.",
+      "enonce": "Quel quadrilatère a 4 côtés égaux et 4 angles droits ?",
+      "choix": [
+        "un carré",
+        "un rectangle",
+        "un losange",
+        "un trapèze"
+      ],
+      "reponse": "un carré",
+      "chronoSecondes": 15,
+      "indice": "Il faut les deux propriétés à la fois.",
+      "explication": [
+        "Le carré a 4 côtés égaux et 4 angles droits.",
+        "Le rectangle a 4 angles droits, mais ses côtés ne sont pas tous égaux.",
+        "Le losange a 4 côtés égaux, mais pas forcément des angles droits."
+      ],
+      "verification": "Carré = 4 côtés égaux + 4 angles droits.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-N-019",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-MA-57",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025",
+      "consigne": "Relie chaque figure à sa propriété.",
+      "paires": [
+        [
+          "Rectangle",
+          "4 angles droits"
+        ],
+        [
+          "Losange",
+          "4 côtés égaux"
+        ],
+        [
+          "Triangle équilatéral",
+          "3 côtés égaux"
+        ],
+        [
+          "Triangle rectangle",
+          "1 angle droit"
+        ],
+        [
+          "Trapèze",
+          "2 côtés parallèles"
+        ]
+      ],
+      "indice": "Le début du mot aide : équi-latéral, rect-angle.",
+      "explication": [
+        "Le rectangle a 4 angles droits.",
+        "Le losange a 4 côtés égaux.",
+        "Le triangle équilatéral a 3 côtés égaux.",
+        "Le triangle rectangle a 1 angle droit.",
+        "Le trapèze a deux côtés parallèles."
+      ],
+      "verification": "Propriétés usuelles du programme (CM2-MA-57, 58) ; le carré est volontairement absent car il vérifie plusieurs de ces propriétés.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-N-020",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-MA-59",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025",
+      "consigne": "Remets les étapes dans l'ordre pour construire un triangle ABC rectangle en B.",
+      "ordre": [
+        "Trace le segment [AB] de 5 cm.",
+        "Trace la droite perpendiculaire à (AB) passant par B.",
+        "Place le point C sur cette droite, à 3 cm de B.",
+        "Trace le segment [AC]."
+      ],
+      "indice": "Un point ne peut être relié qu'une fois qu'il est placé.",
+      "explication": [
+        "On trace d'abord [AB].",
+        "On trace la perpendiculaire en B.",
+        "On place C dessus, à 3 cm de B.",
+        "On relie A et C : l'angle en B est droit."
+      ],
+      "verification": "La perpendiculaire en B forme un angle droit avec (AB) ; le triangle ABC est rectangle en B (AB = 5 cm, BC = 3 cm).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-54",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025; vocabulaire et symboles : exemples eduscol CM2 2025, p. 18",
+      "consigne": "Choisis la bonne lecture.",
+      "enonce": "Les droites (AB) et (CD) sont telles que (AB) ⊥ (CD). Que signifie ce symbole ?",
+      "choix": [
+        "(AB) est perpendiculaire à (CD)",
+        "(AB) est parallèle à (CD)",
+        "(AB) est égale à (CD)",
+        "(AB) appartient à (CD)"
+      ],
+      "reponse": "(AB) est perpendiculaire à (CD)",
+      "chronoSecondes": 7,
+      "indice": "Le symbole ressemble à un angle droit posé sur une droite.",
+      "explication": [
+        "Le symbole ⊥ veut dire « est perpendiculaire à ».",
+        "Le symbole // veut dire « est parallèle à »."
+      ],
+      "verification": "⊥ = perpendiculaire, // = parallèle (eduscol CM2, p. 18).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-54",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025; vocabulaire et symboles : exemples eduscol CM2 2025, p. 18",
+      "consigne": "Choisis la bonne lecture.",
+      "enonce": "A est un point et [BC] un segment. Que signifie A ∈ [BC] ?",
+      "choix": [
+        "Le point A appartient au segment [BC]",
+        "Le point A n'appartient pas au segment [BC]",
+        "Le point A est perpendiculaire à [BC]",
+        "Le point A est parallèle à [BC]"
+      ],
+      "reponse": "Le point A appartient au segment [BC]",
+      "chronoSecondes": 7,
+      "indice": "Pense à « est dans ».",
+      "explication": [
+        "Le symbole ∈ veut dire « appartient à ».",
+        "Le symbole ∉ veut dire « n'appartient pas à »."
+      ],
+      "verification": "∈ = appartient à ; ∉ = n'appartient pas à (eduscol CM2, p. 18).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-B-003",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-MA-54",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025; vocabulaire et symboles : exemples eduscol CM2 2025, p. 18",
+      "consigne": "Relie chaque symbole à sa signification.",
+      "paires": [
+        [
+          "⊥",
+          "est perpendiculaire à"
+        ],
+        [
+          "//",
+          "est parallèle à"
+        ],
+        [
+          "∈",
+          "appartient à"
+        ],
+        [
+          "∉",
+          "n'appartient pas à"
+        ]
+      ],
+      "indice": "Le symbole ∉ est un ∈ barré.",
+      "explication": [
+        "⊥ : perpendiculaire.",
+        "// : parallèle.",
+        "∈ : appartient.",
+        "∉ : n'appartient pas."
+      ],
+      "verification": "Symboles listés dans le vocabulaire géométrique du CM2 (eduscol, p. 18).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-B-004",
+      "intensite": "bouillant",
+      "type": "geometrie",
+      "attendu": "CM2-MA-55",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025",
+      "consigne": "Trace la droite parallèle à (AB) qui passe par C.",
+      "indice": "Compte les carreaux de A vers B : 6 vers la droite, 2 vers le bas. Fais pareil à partir de C.",
+      "explication": "Une parallèle garde la même direction : on suit le même déplacement que de A à B (6 carreaux vers la droite et 2 vers le bas, ou 3 et 1 en plus court) à partir de C.",
+      "verification": "A(1 ; 6) B(7 ; 4) : direction (6 ; -2) soit (3 ; -1). Le trait de C(2 ; 3) à (5 ; 2) a pour direction (3 ; -1) : même direction, donc parallèle.",
+      "figure": {
+        "largeur": 9,
+        "hauteur": 8,
+        "quadrillage": true,
+        "points": [
+          {
+            "nom": "A",
+            "x": 1,
+            "y": 6
+          },
+          {
+            "nom": "B",
+            "x": 7,
+            "y": 4
+          },
+          {
+            "nom": "C",
+            "x": 2,
+            "y": 3
+          }
+        ],
+        "segments": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      },
+      "tache": {
+        "sorte": "parallele",
+        "droite": [
+          "A",
+          "B"
+        ],
+        "par": "C"
+      },
+      "outils": [
+        "crayon",
+        "regle",
+        "equerre"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-B-005",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-58",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un quadrilatère qui a ses 4 côtés égaux est forcément un carré.",
+      "reponse": false,
+      "indice": "Pense à un losange penché.",
+      "explication": [
+        "Un losange a 4 côtés égaux sans avoir d'angle droit : ce n'est pas un carré.",
+        "Pour être un carré, il faut en plus 4 angles droits."
+      ],
+      "verification": "Contre-exemple : le losange (4 côtés égaux, angles non droits). Définition contre propriété (eduscol CM2, p. 19).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-58",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la nature de la figure.",
+      "enonce": "Un quadrilatère a 4 angles droits. Ses côtés mesurent 6 cm, 3 cm, 6 cm et 3 cm. Quelle est sa nature ?",
+      "choix": [
+        "un carré",
+        "un rectangle",
+        "un losange",
+        "un pentagone"
+      ],
+      "reponse": "un rectangle",
+      "indice": "Regarde si les 4 côtés sont égaux.",
+      "explication": [
+        "4 angles droits : c'est un rectangle.",
+        "Les côtés ne sont pas tous égaux (6 cm et 3 cm) : ce n'est pas un carré.",
+        "Un losange a 4 côtés égaux."
+      ],
+      "verification": "4 angles droits donc rectangle ; côtés 6 et 3 cm, donc ni carré ni losange.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-B-007",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-MA-58",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025",
+      "consigne": "Cette figure a-t-elle toujours 4 côtés égaux ?",
+      "bacs": [
+        "Toujours 4 côtés égaux",
+        "Pas toujours 4 côtés égaux"
+      ],
+      "cartes": [
+        {
+          "texte": "Carré",
+          "bac": "Toujours 4 côtés égaux"
+        },
+        {
+          "texte": "Losange",
+          "bac": "Toujours 4 côtés égaux"
+        },
+        {
+          "texte": "Rectangle",
+          "bac": "Pas toujours 4 côtés égaux"
+        },
+        {
+          "texte": "Trapèze",
+          "bac": "Pas toujours 4 côtés égaux"
+        },
+        {
+          "texte": "Quadrilatère à 4 angles droits",
+          "bac": "Pas toujours 4 côtés égaux"
+        }
+      ],
+      "indice": "Un rectangle peut être long et étroit.",
+      "explication": [
+        "Le carré et le losange ont toujours 4 côtés égaux.",
+        "Un rectangle, un trapèze ou un quadrilatère à 4 angles droits (un rectangle) peuvent avoir des côtés inégaux."
+      ],
+      "verification": "Carré et losange : 4 côtés égaux par définition ; un rectangle de 6 cm sur 3 cm n'a pas 4 côtés égaux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-50",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Angles (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le nombre de degrés.",
+      "enonce": "On plie en deux un angle droit pour obtenir deux angles égaux. Combien mesure chacun d'eux (en degrés) ?",
+      "reponse": "45",
+      "reponsesAcceptees": [
+        "45"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un angle droit mesure 90°.",
+      "explication": [
+        "Un angle droit mesure 90°.",
+        "90 ÷ 2 = 45."
+      ],
+      "verification": "90 ÷ 2 = 45 (moitié d'un angle droit).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-50",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Angles (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le nombre de degrés.",
+      "enonce": "On construit un angle égal à la somme d'un angle droit et de la moitié d'un angle droit. Combien mesure-t-il (en degrés) ?",
+      "reponse": "135",
+      "reponsesAcceptees": [
+        "135"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne 90° et la moitié de 90°.",
+      "explication": [
+        "La moitié de 90° est 45°.",
+        "90 + 45 = 135."
+      ],
+      "verification": "90 + 45 = 135 ; 135° est obtus (plus grand que 90°).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-B-010",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-49",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Angles (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Deux angles dessinés avec des côtés de longueurs différentes ne peuvent pas être égaux.",
+      "reponse": false,
+      "indice": "La longueur des traits change-t-elle l'ouverture ?",
+      "explication": [
+        "Un angle ne dépend pas de la longueur de ses côtés.",
+        "Seule compte l'ouverture entre les deux côtés."
+      ],
+      "verification": "Un angle ne dépend pas de la longueur de ses côtés (eduscol CM2, p. 16).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-B-011",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-MA-59",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025",
+      "consigne": "Remets dans l'ordre le programme de construction d'un triangle ABC avec BC = 6 cm, AB = 5 cm et AC = 5 cm.",
+      "ordre": [
+        "Trace le segment [BC] de 6 cm.",
+        "Trace d'abord un arc de cercle de centre B et de rayon 5 cm.",
+        "Trace ensuite un arc de cercle de centre C et de rayon 5 cm.",
+        "Nomme A le point où les deux arcs se coupent.",
+        "Trace les segments [AB] et [AC]."
+      ],
+      "indice": "On a besoin des deux arcs avant de nommer leur point commun.",
+      "explication": [
+        "On trace [BC].",
+        "Un arc autour de B, puis un arc autour de C.",
+        "Leur intersection est A.",
+        "On relie A à B et à C : le triangle est isocèle en A."
+      ],
+      "verification": "A est à 5 cm de B et à 5 cm de C : AB = AC = 5 cm, donc ABC est isocèle en A.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-B-012",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-MA-56",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025",
+      "consigne": "Complète la phrase.",
+      "texte": "Un cercle de centre O et de rayon 4 cm est l'ensemble des points situés à ___ cm du point ___.",
+      "etiquettes": [
+        "4",
+        "8",
+        "O",
+        "A"
+      ],
+      "reponses": [
+        "4",
+        "O"
+      ],
+      "indice": "Le rayon donne la distance ; le centre est le point fixe.",
+      "explication": [
+        "Tous les points du cercle sont à la même distance du centre : le rayon, 4 cm.",
+        "Le centre est O."
+      ],
+      "verification": "Définition du cercle : ensemble des points à une distance donnée (le rayon) d'un point donné (le centre).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-B-013",
+      "intensite": "bouillant",
+      "type": "geometrie",
+      "attendu": "CM2-MA-60",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025",
+      "consigne": "Trace le symétrique du triangle ABC par rapport à la diagonale du quadrillage.",
+      "indice": "Pour un point, le symétrique par rapport à cette diagonale échange le nombre de carreaux vers la droite et vers le haut.",
+      "explication": "La droite en pointillés passe par les coins des carreaux. Le point A(2 ; 1) a pour symétrique A'(1 ; 2), et ainsi de suite.",
+      "verification": "Axe y = x : le symétrique de (x ; y) est (y ; x). A(2 ; 1) → A'(1 ; 2) ; B(5 ; 1) → B'(1 ; 5) ; C(5 ; 3) → C'(3 ; 5).",
+      "figure": {
+        "largeur": 8,
+        "hauteur": 8,
+        "quadrillage": true,
+        "points": [
+          {
+            "nom": "A",
+            "x": 2,
+            "y": 1
+          },
+          {
+            "nom": "B",
+            "x": 5,
+            "y": 1
+          },
+          {
+            "nom": "C",
+            "x": 5,
+            "y": 3
+          }
+        ],
+        "segments": [
+          [
+            "A",
+            "B"
+          ],
+          [
+            "B",
+            "C"
+          ],
+          [
+            "C",
+            "A"
+          ]
+        ],
+        "axe": [
+          [
+            0,
+            0
+          ],
+          [
+            8,
+            8
+          ]
+        ]
+      },
+      "tache": {
+        "sorte": "tracer",
+        "segments": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          [
+            [
+              1,
+              5
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              5
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ]
+      },
+      "outils": [
+        "crayon",
+        "regle"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-B-014",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-56",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un point situé à 2 cm du centre d'un cercle de rayon 5 cm appartient au disque, mais pas au cercle.",
+      "reponse": true,
+      "indice": "Le disque contient les points à l'intérieur du cercle.",
+      "explication": [
+        "Le cercle est formé des points à exactement 5 cm du centre.",
+        "Le disque contient aussi les points plus proches du centre : ici 2 cm < 5 cm."
+      ],
+      "verification": "Cercle : distance = 5 cm ; disque : distance ≤ 5 cm ; 2 cm < 5 cm donc dans le disque, pas sur le cercle.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-B-015",
+      "intensite": "bouillant",
+      "type": "geometrie",
+      "attendu": "CM2-MA-55",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025",
+      "consigne": "Trace la droite perpendiculaire à (AB) qui passe par C.",
+      "indice": "Pose l'équerre contre (AB), puis fais-la glisser jusqu'à C.",
+      "explication": "(AB) est penchée : l'équerre donne l'angle droit, quelle que soit l'inclinaison de la droite.",
+      "verification": "A(1 ; 2) B(7 ; 5) : direction (6 ; 3) soit (2 ; 1). Le trait de C(5 ; 6) à (6 ; 4) a pour direction (1 ; -2) : 2 × 1 + 1 × (-2) = 0, donc perpendiculaire.",
+      "figure": {
+        "largeur": 9,
+        "hauteur": 8,
+        "quadrillage": true,
+        "points": [
+          {
+            "nom": "A",
+            "x": 1,
+            "y": 2
+          },
+          {
+            "nom": "B",
+            "x": 7,
+            "y": 5
+          },
+          {
+            "nom": "C",
+            "x": 5,
+            "y": 6
+          }
+        ],
+        "segments": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      },
+      "tache": {
+        "sorte": "perpendiculaire",
+        "droite": [
+          "A",
+          "B"
+        ],
+        "par": "C"
+      },
+      "outils": [
+        "crayon",
+        "regle",
+        "equerre"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-B-016",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-64",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie, Assemblages de cubes (p. 22), BO n° 16 du 17 avril 2025; exemples eduscol CM2 2025, p. 20-21",
+      "consigne": "Écris le nombre.",
+      "enonce": "Un pavé est construit avec des petits cubes : 3 cubes de long, 2 de large et 2 de haut. Combien de petits cubes faut-il ?",
+      "reponse": "12",
+      "reponsesAcceptees": [
+        "12"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les cubes d'une couche, puis le nombre de couches.",
+      "explication": [
+        "Une couche : 3 × 2 = 6 cubes.",
+        "Il y a 2 couches : 6 × 2 = 12 cubes."
+      ],
+      "verification": "3 × 2 × 2 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-64",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie, Assemblages de cubes (p. 22), BO n° 16 du 17 avril 2025; exemples eduscol CM2 2025, p. 20-21",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une rangée de 3 piles de cubes : une pile de 3 cubes, une de 1 cube, une de 2 cubes. Vue de dessus, combien de carrés voit-on ?",
+      "choix": [
+        "3",
+        "6",
+        "1",
+        "2"
+      ],
+      "reponse": "3",
+      "indice": "De dessus, on ne voit que le haut de chaque pile.",
+      "explication": [
+        "Chaque pile montre un seul carré vu de dessus.",
+        "Il y a 3 piles : 3 carrés."
+      ],
+      "verification": "3 piles, 1 carré visible par pile = 3 (6 est le nombre total de cubes : 3 + 1 + 2).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-B-018",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-62",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie, Solides (p. 22), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Quatre carrés alignés, avec un carré collé au-dessus du premier et un carré collé au-dessus du dernier, forment un patron de cube.",
+      "reponse": false,
+      "indice": "Plie la rangée de 4 carrés en anneau : où se trouvent le premier et le dernier ?",
+      "explication": [
+        "Les 4 carrés alignés forment le tour du cube.",
+        "Le premier et le dernier se touchent alors : leurs deux carrés du dessus se superposent."
+      ],
+      "verification": "Les deux carrés du dessus tombent sur la même face : il manque une face en dessous, ce n'est pas un patron.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-B-019",
+      "intensite": "bouillant",
+      "type": "geometrie",
+      "attendu": "CM2-MA-56",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie (p. 21), BO n° 16 du 17 avril 2025",
+      "consigne": "Trace le cercle de centre O et de rayon 3 carreaux.",
+      "indice": "Pique la pointe du compas sur O et écarte-le de 3 carreaux.",
+      "explication": "Tous les points du cercle sont à 3 carreaux de O.",
+      "verification": "Centre O(4 ; 4), rayon 3 : le cercle passe par (7 ; 4), (1 ; 4), (4 ; 7) et (4 ; 1).",
+      "figure": {
+        "largeur": 9,
+        "hauteur": 9,
+        "quadrillage": true,
+        "points": [
+          {
+            "nom": "O",
+            "x": 4,
+            "y": 4
+          }
+        ]
+      },
+      "tache": {
+        "sorte": "tracer",
+        "cercles": [
+          {
+            "centre": [
+              4,
+              4
+            ],
+            "rayon": 3
+          }
+        ]
+      },
+      "outils": [
+        "compas"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-63",
+      "source": "Programme de mathématiques du cycle 3, CM2, Espace et géométrie, Déplacements (p. 22 et 28), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un robot est sur une case, face au haut de la grille. Il avance de 2 cases, tourne d'un quart de tour vers sa droite, puis avance de 3 cases. Où est-il par rapport à sa case de départ ?",
+      "choix": [
+        "3 cases à droite et 2 cases plus haut",
+        "3 cases à gauche et 2 cases plus haut",
+        "2 cases à droite et 3 cases plus haut",
+        "3 cases à droite et 2 cases plus bas"
+      ],
+      "reponse": "3 cases à droite et 2 cases plus haut",
+      "indice": "Dessine le chemin : d'abord vers le haut, puis vers le côté.",
+      "explication": [
+        "Il monte de 2 cases.",
+        "Face au haut, un quart de tour vers sa droite le tourne vers la droite de la grille.",
+        "Il avance alors de 3 cases vers la droite."
+      ],
+      "verification": "Haut : +2 ; puis droite : +3. Position finale : 3 à droite, 2 plus haut.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-49",
+      "source": "Programme de mathématiques du cycle 3, 6e, Espace et géométrie (p. 22-23), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Combien mesure un angle plat ?",
+      "choix": [
+        "90°",
+        "180°",
+        "270°",
+        "360°"
+      ],
+      "reponse": "180°",
+      "chronoSecondes": 4,
+      "indice": "C'est l'angle que forme une droite : deux angles droits côte à côte.",
+      "explication": [
+        "Un angle plat est formé de deux angles droits.",
+        "90° + 90° = 180°."
+      ],
+      "verification": "Angle plat = 180° (programme de 6e).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-49",
+      "source": "Programme de mathématiques du cycle 3, 6e, Espace et géométrie (p. 22-23), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Combien mesure un angle plein ?",
+      "choix": [
+        "90°",
+        "180°",
+        "270°",
+        "360°"
+      ],
+      "reponse": "360°",
+      "chronoSecondes": 4,
+      "indice": "C'est un tour complet.",
+      "explication": [
+        "Un angle plein est un tour complet.",
+        "Il est formé de quatre angles droits : 4 × 90° = 360°."
+      ],
+      "verification": "4 × 90° = 360° (programme de 6e).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-49",
+      "source": "Programme de mathématiques du cycle 3, 6e, Espace et géométrie (p. 22-23), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le nombre de degrés.",
+      "enonce": "Dans un triangle, deux angles mesurent 50° et 70°. Combien mesure le troisième angle (en degrés) ?",
+      "reponse": "60",
+      "reponsesAcceptees": [
+        "60"
+      ],
+      "clavier": "chiffres",
+      "indice": "La somme des trois angles d'un triangle est toujours la même.",
+      "explication": [
+        "La somme des angles d'un triangle est 180°.",
+        "50 + 70 = 120.",
+        "180 − 120 = 60."
+      ],
+      "verification": "50 + 70 + 60 = 180.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-49",
+      "source": "Programme de mathématiques du cycle 3, 6e, Espace et géométrie (p. 22-23), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le nombre de degrés.",
+      "enonce": "Un triangle rectangle a un angle de 35° (en plus de son angle droit). Combien mesure son troisième angle (en degrés) ?",
+      "reponse": "55",
+      "reponsesAcceptees": [
+        "55"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un angle droit mesure 90°. La somme des angles d'un triangle est 180°.",
+      "explication": [
+        "90 + 35 = 125.",
+        "180 − 125 = 55."
+      ],
+      "verification": "90 + 35 + 55 = 180.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-49",
+      "source": "Programme de mathématiques du cycle 3, 6e, Espace et géométrie (p. 22-23), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le nombre de degrés.",
+      "enonce": "Deux angles côte à côte forment un angle plat. L'un mesure 125°. Combien mesure l'autre (en degrés) ?",
+      "reponse": "55",
+      "reponsesAcceptees": [
+        "55"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un angle plat mesure 180°.",
+      "explication": [
+        "Les deux angles forment un angle plat : 180°.",
+        "180 − 125 = 55."
+      ],
+      "verification": "125 + 55 = 180.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-F-006",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-49",
+      "source": "Programme de mathématiques du cycle 3, 6e, Espace et géométrie (p. 22-23), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Deux angles opposés par le sommet sont égaux.",
+      "reponse": true,
+      "indice": "Deux droites qui se coupent forment quatre angles : regarde ceux qui se font face.",
+      "explication": [
+        "Deux droites sécantes forment des angles opposés par le sommet.",
+        "Ceux-ci sont égaux."
+      ],
+      "verification": "Propriété des angles opposés par le sommet (programme de 6e).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-F-007",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-49",
+      "source": "Programme de mathématiques du cycle 3, 6e, Espace et géométrie (p. 22-23), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le nombre de degrés.",
+      "enonce": "Deux droites se coupent en O. Un angle mesure 40°. Combien mesure son angle opposé par le sommet (en degrés) ?",
+      "reponse": "40",
+      "reponsesAcceptees": [
+        "40"
+      ],
+      "clavier": "chiffres",
+      "indice": "Deux angles opposés par le sommet sont égaux.",
+      "explication": [
+        "Les angles opposés par le sommet sont égaux.",
+        "Il mesure donc 40°."
+      ],
+      "verification": "Opposés par le sommet : même mesure, 40°.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-F-008",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-49",
+      "source": "Programme de mathématiques du cycle 3, 6e, Espace et géométrie (p. 22-23), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le nombre de degrés.",
+      "enonce": "Deux droites se coupent en O. Un angle mesure 40°. Combien mesure l'angle voisin, qui forme avec lui un angle plat (en degrés) ?",
+      "reponse": "140",
+      "reponsesAcceptees": [
+        "140"
+      ],
+      "clavier": "chiffres",
+      "indice": "Les deux angles forment ensemble un angle plat : 180°.",
+      "explication": [
+        "Les deux angles forment un angle plat : 180°.",
+        "180 − 40 = 140."
+      ],
+      "verification": "40 + 140 = 180.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-49",
+      "source": "Programme de mathématiques du cycle 3, 6e, Espace et géométrie (p. 22-23), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un triangle peut avoir deux angles obtus.",
+      "reponse": false,
+      "indice": "Un angle obtus mesure plus de 90°. Additionne deux angles plus grands que 90°.",
+      "explication": [
+        "Deux angles obtus mesureraient chacun plus de 90°.",
+        "Leur somme dépasserait 180°, or la somme des trois angles est 180°."
+      ],
+      "verification": "Deux angles > 90° donnent une somme > 180° : impossible.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-F-010",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-49",
+      "source": "Programme de mathématiques du cycle 3, 6e, Espace et géométrie (p. 22-23), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un triangle équilatéral a trois angles de 60°.",
+      "reponse": true,
+      "indice": "Ses trois angles sont égaux. Utilise la somme des angles d'un triangle.",
+      "explication": [
+        "Les trois angles d'un triangle équilatéral sont égaux.",
+        "180 ÷ 3 = 60."
+      ],
+      "verification": "180° ÷ 3 = 60°.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-F-011",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-55",
+      "source": "Programme de mathématiques du cycle 3, 6e, Espace et géométrie (p. 22-23), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris la longueur en cm.",
+      "enonce": "M est le milieu du segment [AB] et AB = 14 cm. Combien mesure AM (en cm) ?",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le milieu partage le segment en deux parties égales.",
+      "explication": [
+        "Le milieu partage [AB] en deux segments de même longueur.",
+        "14 ÷ 2 = 7."
+      ],
+      "verification": "14 ÷ 2 = 7 ; AM = MB = 7 cm.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-55",
+      "source": "Programme de mathématiques du cycle 3, 6e, Espace et géométrie (p. 22-23), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne définition.",
+      "enonce": "La médiatrice d'un segment est la droite qui ...",
+      "choix": [
+        "est perpendiculaire au segment et passe par son milieu",
+        "est parallèle au segment et passe par son milieu",
+        "passe par une extrémité et est perpendiculaire au segment",
+        "passe par les deux extrémités du segment"
+      ],
+      "reponse": "est perpendiculaire au segment et passe par son milieu",
+      "indice": "Deux conditions : une direction et un point.",
+      "explication": [
+        "Elle coupe le segment à angle droit.",
+        "Elle passe par son milieu."
+      ],
+      "verification": "Médiatrice : perpendiculaire en son milieu (programme de 6e).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-55",
+      "source": "Programme de mathématiques du cycle 3, 6e, Espace et géométrie (p. 22-23), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un angle mesure 80°. Sa bissectrice le partage en deux angles égaux. Combien mesure chacun ?",
+      "choix": [
+        "20°",
+        "40°",
+        "80°",
+        "160°"
+      ],
+      "reponse": "40°",
+      "indice": "Partage en deux parts égales.",
+      "explication": [
+        "La bissectrice partage l'angle en deux angles égaux.",
+        "80 ÷ 2 = 40."
+      ],
+      "verification": "2 × 40° = 80°.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-56",
+      "source": "Programme de mathématiques du cycle 3, 6e, Espace et géométrie (p. 22-23), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le cercle circonscrit à un triangle est le cercle qui passe par ...",
+      "choix": [
+        "ses trois sommets",
+        "le milieu de chacun de ses côtés",
+        "un seul de ses sommets",
+        "ses trois angles droits"
+      ],
+      "reponse": "ses trois sommets",
+      "indice": "« Circonscrit » veut dire que le cercle entoure le triangle.",
+      "explication": [
+        "Le cercle circonscrit entoure le triangle.",
+        "Il passe par ses trois sommets."
+      ],
+      "verification": "Définition du cercle circonscrit à un triangle (programme de 6e).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-F-015",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-MA-49",
+      "source": "Programme de mathématiques du cycle 3, 6e, Espace et géométrie (p. 22-23), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Classe chaque angle.",
+      "bacs": [
+        "Angle aigu",
+        "Angle obtus",
+        "Angle plat"
+      ],
+      "cartes": [
+        {
+          "texte": "30°",
+          "bac": "Angle aigu"
+        },
+        {
+          "texte": "89°",
+          "bac": "Angle aigu"
+        },
+        {
+          "texte": "91°",
+          "bac": "Angle obtus"
+        },
+        {
+          "texte": "150°",
+          "bac": "Angle obtus"
+        },
+        {
+          "texte": "180°",
+          "bac": "Angle plat"
+        }
+      ],
+      "indice": "Compare avec 90° et avec 180°.",
+      "explication": [
+        "Un angle de moins de 90° est aigu.",
+        "Entre 90° et 180°, il est obtus.",
+        "180° est un angle plat."
+      ],
+      "verification": "30° et 89° < 90° ; 91° et 150° entre 90° et 180° ; 180° = angle plat.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-F-016",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-MA-49",
+      "source": "Programme de mathématiques du cycle 3, 6e, Espace et géométrie (p. 22-23), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Relie chaque angle à sa mesure.",
+      "paires": [
+        [
+          "Angle nul",
+          "0°"
+        ],
+        [
+          "Angle droit",
+          "90°"
+        ],
+        [
+          "Angle plat",
+          "180°"
+        ],
+        [
+          "Angle plein",
+          "360°"
+        ]
+      ],
+      "indice": "L'angle plat est le double de l'angle droit.",
+      "explication": [
+        "L'angle nul ne s'ouvre pas : 0°.",
+        "Angle droit : 90°.",
+        "Angle plat : 2 × 90° = 180°.",
+        "Angle plein : 4 × 90° = 360°."
+      ],
+      "verification": "0° ; 90° ; 2 × 90° = 180° ; 4 × 90° = 360°.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-F-017",
+      "intensite": "feu",
+      "type": "geometrie",
+      "attendu": "CM2-MA-55",
+      "source": "Programme de mathématiques du cycle 3, 6e, Espace et géométrie (p. 22-23), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Touche le milieu du segment [AB].",
+      "indice": "Le milieu est à la même distance de A et de B : compte les carreaux.",
+      "explication": "[AB] mesure 8 carreaux. Le milieu est à 4 carreaux de chaque extrémité.",
+      "verification": "A(1 ; 3) B(9 ; 3) : milieu ((1 + 9) ÷ 2 ; (3 + 3) ÷ 2) = (5 ; 3), soit le point Q. P(3 ; 3) et R(7 ; 3) ne sont pas au milieu ; S(5 ; 5) n'est pas sur [AB].",
+      "figure": {
+        "largeur": 10,
+        "hauteur": 7,
+        "quadrillage": true,
+        "points": [
+          {
+            "nom": "A",
+            "x": 1,
+            "y": 3
+          },
+          {
+            "nom": "B",
+            "x": 9,
+            "y": 3
+          },
+          {
+            "nom": "P",
+            "x": 3,
+            "y": 3
+          },
+          {
+            "nom": "Q",
+            "x": 5,
+            "y": 3
+          },
+          {
+            "nom": "R",
+            "x": 7,
+            "y": 3
+          },
+          {
+            "nom": "S",
+            "x": 5,
+            "y": 5
+          }
+        ],
+        "segments": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      },
+      "tache": {
+        "sorte": "selectionner",
+        "bonne": {
+          "point": "Q"
+        }
+      },
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-F-018",
+      "intensite": "feu",
+      "type": "geometrie",
+      "attendu": "CM2-MA-55",
+      "source": "Programme de mathématiques du cycle 3, 6e, Espace et géométrie (p. 22-23), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "M est le milieu de [AB]. Trace la médiatrice de [AB].",
+      "indice": "La médiatrice est perpendiculaire à (AB) et passe par M.",
+      "explication": "On trace la droite perpendiculaire à (AB) passant par le milieu M, avec l'équerre.",
+      "verification": "A(1 ; 1) B(7 ; 5) : milieu M(4 ; 3). Direction de (AB) : (6 ; 4) soit (3 ; 2). Le trait de M à (6 ; 0) a pour direction (2 ; -3) : 3 × 2 + 2 × (-3) = 0, donc perpendiculaire.",
+      "figure": {
+        "largeur": 9,
+        "hauteur": 8,
+        "quadrillage": true,
+        "points": [
+          {
+            "nom": "A",
+            "x": 1,
+            "y": 1
+          },
+          {
+            "nom": "B",
+            "x": 7,
+            "y": 5
+          },
+          {
+            "nom": "M",
+            "x": 4,
+            "y": 3
+          }
+        ],
+        "segments": [
+          [
+            "A",
+            "B"
+          ]
+        ]
+      },
+      "tache": {
+        "sorte": "perpendiculaire",
+        "droite": [
+          "A",
+          "B"
+        ],
+        "par": "M"
+      },
+      "outils": [
+        "crayon",
+        "regle",
+        "equerre"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-F-019",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CM2-MA-49",
+      "source": "Programme de mathématiques du cycle 3, 6e, Espace et géométrie (p. 22-23), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Range ces angles du plus petit au plus grand.",
+      "ordre": [
+        "Angle nul",
+        "Angle droit",
+        "Angle plat",
+        "Angle plein"
+      ],
+      "indice": "Pense à 0°, 90°, 180° et 360°.",
+      "explication": [
+        "Angle nul : 0°.",
+        "Angle droit : 90°.",
+        "Angle plat : 180°.",
+        "Angle plein : 360°."
+      ],
+      "verification": "0° < 90° < 180° < 360°.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P10-F-020",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-50",
+      "source": "Programme de mathématiques du cycle 3, 6e, Espace et géométrie (p. 22-23), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis le bon instrument.",
+      "enonce": "Quel instrument sert à mesurer un angle en degrés ?",
+      "choix": [
+        "le rapporteur",
+        "l'équerre",
+        "le compas",
+        "la règle graduée"
+      ],
+      "reponse": "le rapporteur",
+      "indice": "Il est gradué de 0° à 180°.",
+      "explication": [
+        "Le rapporteur mesure les angles en degrés.",
+        "L'équerre ne donne que l'angle droit."
+      ],
+      "verification": "Mesurer et construire un angle avec le rapporteur : programme de 6e.",
+      "statut": "relu"
+    }
+  ]
+}
