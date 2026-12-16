@@ -1,0 +1,1190 @@
+{
+  "plateau": {
+    "id": "3e-maths-brevet-blanc-express",
+    "titre": "Boss : brevet blanc express",
+    "niveau": "3e",
+    "matiere": "maths",
+    "attendus": [
+      "3E-MA-01",
+      "3E-MA-02",
+      "3E-MA-03",
+      "3E-MA-04",
+      "3E-MA-05",
+      "3E-MA-06",
+      "3E-MA-07",
+      "3E-MA-09",
+      "3E-MA-10",
+      "3E-MA-11",
+      "3E-MA-12",
+      "3E-MA-13",
+      "3E-MA-16",
+      "3E-MA-17",
+      "3E-MA-20",
+      "3E-MA-21",
+      "3E-MA-23",
+      "3E-MA-25",
+      "3E-MA-26",
+      "3E-MA-28",
+      "3E-MA-31",
+      "3E-MA-33",
+      "3E-MA-34",
+      "3E-MA-36",
+      "3E-MA-37",
+      "3E-MA-38",
+      "3E-MA-40"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-MA-P11-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-37",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Calcule, sans calculatrice.",
+      "enonce": "Quelle est la valeur de 3/4 de 80 ?",
+      "choix": [
+        "60",
+        "20",
+        "64",
+        "240"
+      ],
+      "reponse": "60",
+      "indice": "Un quart de 80, puis multiplie par 3.",
+      "explication": "1/4 de 80 = 20, donc 3/4 de 80 = 3 × 20 = 60.",
+      "verification": "80 ÷ 4 = 20 ; 20 × 3 = 60.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-N-002",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-06",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Écris la fraction irréductible.",
+      "enonce": "35/42 = ?",
+      "reponse": "5/6",
+      "reponsesAcceptees": [
+        "5/6"
+      ],
+      "clavier": "calcul",
+      "indice": "Cherche le plus grand nombre qui divise 35 et 42.",
+      "explication": "35 et 42 sont divisibles par 7 : 35/42 = 5/6. 5 et 6 n’ont plus de diviseur commun.",
+      "verification": "35 ÷ 7 = 5 ; 42 ÷ 7 = 6 ; PGCD(35 ; 42) = 7.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-N-003",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-37",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Calcule, sans calculatrice.",
+      "enonce": "−7 + 3 × (−2) = ?",
+      "reponse": "−13",
+      "reponsesAcceptees": [
+        "−13",
+        "-13"
+      ],
+      "clavier": "calcul",
+      "indice": "La multiplication se fait avant l’addition.",
+      "explication": "3 × (−2) = −6, puis −7 + (−6) = −13.",
+      "verification": "3 × (−2) = −6 ; −7 − 6 = −13.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-01",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne valeur.",
+      "enonce": "10⁻⁶ = ?",
+      "choix": [
+        "0,000001",
+        "−1 000 000",
+        "−0,000001",
+        "0,00001"
+      ],
+      "reponse": "0,000001",
+      "indice": "Un exposant négatif « retourne » la puissance de 10, il ne rend pas le nombre négatif.",
+      "explication": "10⁻⁶ = 1/10⁶ = 1/1 000 000 = 0,000001.",
+      "verification": "10⁶ = 1 000 000 ; 1 ÷ 1 000 000 = 0,000001 (6 chiffres après la virgule).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-N-005",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-04",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "4,7 × 10³ = 4 700",
+      "reponse": true,
+      "indice": "Multiplier par 10³, c’est décaler la virgule de 3 rangs vers la droite.",
+      "explication": "4,7 × 1 000 = 4 700.",
+      "verification": "4,7 × 1 000 = 4 700.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-N-006",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Écris le prix en euros (nombre seul).",
+      "enonce": "Un article coûte 80 €. Son prix baisse de 25 %. Quel est le nouveau prix ?",
+      "reponse": "60",
+      "reponsesAcceptees": [
+        "60"
+      ],
+      "clavier": "chiffres",
+      "indice": "25 %, c’est un quart. Calcule d’abord la baisse.",
+      "explication": "25 % de 80 = 20 €. 80 − 20 = 60 €.",
+      "verification": "80 ÷ 4 = 20 ; 80 − 20 = 60 ; (ou 80 × 0,75 = 60).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Choisis le bon coefficient multiplicateur.",
+      "enonce": "Une hausse de 15 % revient à multiplier par :",
+      "choix": [
+        "1,15",
+        "0,15",
+        "1,015",
+        "0,85"
+      ],
+      "reponse": "1,15",
+      "indice": "Augmenter de 15 %, c’est garder 100 % et en ajouter 15 %.",
+      "explication": "100 % + 15 % = 115 % = 1,15.",
+      "verification": "1 + 15/100 = 1,15.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-N-008",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Résous l’équation. Écris la valeur de x.",
+      "enonce": "3x + 5 = 20",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Enlève 5 des deux côtés, puis divise par 3.",
+      "explication": "3x = 20 − 5 = 15, donc x = 15 ÷ 3 = 5.",
+      "verification": "3 × 5 + 5 = 20 ✓.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Résous l’équation. Écris la valeur de x.",
+      "enonce": "5x − 7 = 3x + 9",
+      "reponse": "8",
+      "reponsesAcceptees": [
+        "8"
+      ],
+      "clavier": "chiffres",
+      "indice": "Regroupe les x d’un côté et les nombres de l’autre.",
+      "explication": "5x − 3x = 9 + 7, donc 2x = 16 et x = 8.",
+      "verification": "5 × 8 − 7 = 33 ; 3 × 8 + 9 = 33 ✓.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-09",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Développe.",
+      "enonce": "3(x − 4) = ?",
+      "choix": [
+        "3x − 12",
+        "3x − 4",
+        "x − 12",
+        "3x + 12"
+      ],
+      "reponse": "3x − 12",
+      "indice": "Le 3 multiplie chaque terme de la parenthèse.",
+      "explication": "3(x − 4) = 3 × x − 3 × 4 = 3x − 12.",
+      "verification": "Pour x = 2 : 3 × (2 − 4) = −6 et 3 × 2 − 12 = −6 ✓.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-10",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Factorise.",
+      "enonce": "x² − 121 = ?",
+      "choix": [
+        "(x − 11)(x + 11)",
+        "(x − 11)²",
+        "(x + 11)²",
+        "(x − 121)(x + 1)"
+      ],
+      "reponse": "(x − 11)(x + 11)",
+      "indice": "Reconnais a² − b² avec b = 11.",
+      "explication": "a² − b² = (a − b)(a + b) avec a = x et b = 11, car 11² = 121.",
+      "verification": "(x − 11)(x + 11) = x² + 11x − 11x − 121 = x² − 121 ✓.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-N-012",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-12",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L’équation x² = 25 a deux solutions : 5 et −5.",
+      "reponse": true,
+      "indice": "Quels nombres ont pour carré 25 ?",
+      "explication": "5² = 25 et (−5)² = 25 : il y a bien deux solutions.",
+      "verification": "5 × 5 = 25 ; (−5) × (−5) = 25.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-N-013",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-38",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Calcule la longueur en cm (nombre seul).",
+      "enonce": "ABC est rectangle en B, avec AB = 9 cm et BC = 12 cm. Combien mesure l’hypoténuse AC ?",
+      "reponse": "15",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pythagore : le carré de l’hypoténuse est la somme des carrés des deux autres côtés.",
+      "explication": "AC² = 9² + 12² = 81 + 144 = 225, donc AC = 15 cm.",
+      "verification": "81 + 144 = 225 ; 15 × 15 = 225.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-33",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne formule.",
+      "enonce": "ABC est rectangle en B. Le cosinus de l’angle Â est égal à :",
+      "choix": [
+        "AB / AC",
+        "BC / AC",
+        "BC / AB",
+        "AC / AB"
+      ],
+      "reponse": "AB / AC",
+      "indice": "Cosinus : côté adjacent sur hypoténuse. L’hypoténuse est en face de l’angle droit.",
+      "explication": "AB est le côté adjacent à Â ; l’hypoténuse est AC. Donc cos Â = AB / AC.",
+      "verification": "Règle « CAH » : cosinus = adjacent / hypoténuse ; hypoténuse = AC (en face de l’angle droit B).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-N-015",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-40",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Calcule la médiane.",
+      "enonce": "Notes : 4 ; 9 ; 2 ; 7 ; 5. Quelle est la médiane ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Range d’abord les notes dans l’ordre.",
+      "explication": "Rangées : 2 ; 4 ; 5 ; 7 ; 9. La valeur du milieu est 5.",
+      "verification": "5 valeurs : la 3e valeur rangée est 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-N-016",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-MA-05",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Classe chaque nombre.",
+      "enonce": "Premier ou pas premier ?",
+      "bacs": [
+        "Premier",
+        "Pas premier"
+      ],
+      "cartes": [
+        {
+          "texte": "13",
+          "bac": "Premier"
+        },
+        {
+          "texte": "21",
+          "bac": "Pas premier"
+        },
+        {
+          "texte": "29",
+          "bac": "Premier"
+        },
+        {
+          "texte": "51",
+          "bac": "Pas premier"
+        },
+        {
+          "texte": "37",
+          "bac": "Premier"
+        },
+        {
+          "texte": "49",
+          "bac": "Pas premier"
+        }
+      ],
+      "indice": "Un nombre premier n’a que deux diviseurs : 1 et lui-même. Cherche un diviseur autre que 1.",
+      "explication": "21 = 3 × 7 ; 51 = 3 × 17 ; 49 = 7 × 7 ne sont pas premiers. 13, 29 et 37 n’ont aucun autre diviseur.",
+      "verification": "21 = 3 × 7 ; 51 = 3 × 17 ; 49 = 7² ; 13, 29 et 37 ne sont divisibles ni par 2, 3 ou 5 ni par 7 (7² = 49 > 37) : premiers.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-N-017",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-17",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Écris la probabilité sous forme de fraction.",
+      "enonce": "Un sac contient 7 boules rouges et 3 boules noires. On tire une boule au hasard. Quelle est la probabilité qu’elle soit noire ?",
+      "reponse": "3/10",
+      "reponsesAcceptees": [
+        "3/10",
+        "0,3"
+      ],
+      "clavier": "calcul",
+      "indice": "Nombre de cas favorables sur nombre de cas possibles.",
+      "explication": "Il y a 3 boules noires sur 10 boules : la probabilité est 3/10.",
+      "verification": "7 + 3 = 10 boules ; 3/10 = 0,3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-21",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule l’image.",
+      "enonce": "f(x) = 2x − 3. Quelle est l’image de 5 par f ?",
+      "choix": [
+        "7",
+        "13",
+        "2",
+        "10"
+      ],
+      "reponse": "7",
+      "indice": "Remplace x par 5 dans 2x − 3.",
+      "explication": "f(5) = 2 × 5 − 3 = 10 − 3 = 7.",
+      "verification": "2 × 5 = 10 ; 10 − 3 = 7.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-N-019",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-26",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Convertis en m/s (nombre seul).",
+      "enonce": "Une voiture roule à 90 km/h. Quelle est sa vitesse en m/s ?",
+      "reponse": "25",
+      "reponsesAcceptees": [
+        "25"
+      ],
+      "clavier": "chiffres",
+      "indice": "90 km = 90 000 m et 1 h = 3 600 s.",
+      "explication": "90 000 m ÷ 3 600 s = 25 m/s.",
+      "verification": "3 600 × 25 = 90 000 ✓.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-N-020",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-MA-37",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste indicative d'automatismes du DNB (eduscol, octobre 2025)",
+      "consigne": "Range du plus petit au plus grand.",
+      "enonce": "Range ces nombres.",
+      "ordre": [
+        "−1,5",
+        "−1/2",
+        "0,2",
+        "3/4"
+      ],
+      "indice": "Les nombres négatifs sont plus petits que les positifs. Convertis les fractions en décimaux.",
+      "explication": "−1,5 < −0,5 < 0,2 < 0,75.",
+      "verification": "−1/2 = −0,5 ; 3/4 = 0,75 ; −1,5 < −0,5 < 0,2 < 0,75.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-04",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Écris l’exposant n (nombre seul).",
+      "enonce": "(3 × 10⁻³) × (5 × 10⁶) = 1,5 × 10ⁿ. Quelle est la valeur de n ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Multiplie les nombres entre eux, les puissances de 10 entre elles, puis remets en notation scientifique.",
+      "explication": "3 × 5 = 15 ; 10⁻³ × 10⁶ = 10³. Donc 15 × 10³ = 1,5 × 10⁴ : n = 4.",
+      "verification": "0,003 × 5 000 000 = 15 000 = 1,5 × 10⁴.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-02",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Écris la fraction irréductible.",
+      "enonce": "Une balle lâchée de 3 m rebondit à chaque fois aux 2/3 de la hauteur précédente. Quelle est sa hauteur (en m) au 3e rebond ?",
+      "reponse": "8/9",
+      "reponsesAcceptees": [
+        "8/9"
+      ],
+      "clavier": "calcul",
+      "indice": "Au 3e rebond, il faut multiplier trois fois par 2/3.",
+      "explication": "3 × (2/3)³ = 3 × 8/27 = 24/27 = 8/9 m.",
+      "verification": "3 → 2 → 4/3 → 8/9 ; 24/27 = 8/9 (÷ 3).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-B-003",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-02",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "2/3 + 1/4 = 3/7",
+      "reponse": false,
+      "indice": "Pour additionner, il faut le même dénominateur.",
+      "explication": "2/3 + 1/4 = 8/12 + 3/12 = 11/12, pas 3/7.",
+      "verification": "8/12 + 3/12 = 11/12 ≠ 3/7.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-03",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Donne la valeur arrondie au dixième (nombre seul).",
+      "enonce": "Un carré a une aire de 30 cm². Quelle est la longueur de son côté, arrondie au dixième de cm près ?",
+      "reponse": "5,5",
+      "reponsesAcceptees": [
+        "5,5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le côté est √30. Encadre-le avec des carrés connus.",
+      "explication": "Le côté vaut √30 cm. 5,4² = 29,16 et 5,5² = 30,25 : √30 ≈ 5,48, soit 5,5 cm au dixième.",
+      "verification": "5,47² = 29,92 ; 5,48² = 30,03 ; √30 ≈ 5,477 → 5,5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-05",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Écris un nombre premier.",
+      "enonce": "On décompose 462 en produit de facteurs premiers. Quel est le plus grand de ces facteurs ?",
+      "reponse": "11",
+      "reponsesAcceptees": [
+        "11"
+      ],
+      "clavier": "chiffres",
+      "indice": "Divise par 2, puis par 3, puis cherche la suite.",
+      "explication": "462 = 2 × 231 = 2 × 3 × 77 = 2 × 3 × 7 × 11. Le plus grand facteur premier est 11.",
+      "verification": "2 × 3 × 7 × 11 = 6 × 77 = 462.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-06",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Écris la fraction irréductible.",
+      "enonce": "1 260 / 1 540 = ?",
+      "reponse": "9/11",
+      "reponsesAcceptees": [
+        "9/11"
+      ],
+      "clavier": "calcul",
+      "indice": "Cherche un diviseur commun : 10, puis 14.",
+      "explication": "PGCD(1 260 ; 1 540) = 140 : 1 260 ÷ 140 = 9 ; 1 540 ÷ 140 = 11. 9 et 11 sont premiers entre eux.",
+      "verification": "140 × 9 = 1 260 ; 140 × 11 = 1 540.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-07",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Écris la durée en minutes (nombre seul).",
+      "enonce": "Deux bus partent ensemble de la gare : l’un repasse toutes les 20 min, l’autre toutes les 36 min. Au bout de combien de minutes repartent-ils ensemble pour la première fois après le départ ?",
+      "reponse": "180",
+      "reponsesAcceptees": [
+        "180"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche le plus petit multiple commun de 20 et 36.",
+      "explication": "20 = 2² × 5 et 36 = 2² × 3². Le PPCM est 2² × 3² × 5 = 180 min (3 h).",
+      "verification": "180 ÷ 20 = 9 ; 180 ÷ 36 = 5 ; aucun multiple commun plus petit.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-09",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Écris un nombre.",
+      "enonce": "On développe et on réduit (x + 4)(2x − 3). Quel est le coefficient de x ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Double distributivité : quatre produits, puis regroupe les termes en x.",
+      "explication": "(x + 4)(2x − 3) = 2x² − 3x + 8x − 12 = 2x² + 5x − 12. Le coefficient de x est 5.",
+      "verification": "−3x + 8x = 5x.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-10",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Factorise.",
+      "enonce": "25x² − 81 = ?",
+      "choix": [
+        "(5x − 9)(5x + 9)",
+        "(5x − 9)²",
+        "(5x + 9)²",
+        "(25x − 81)(x + 1)"
+      ],
+      "reponse": "(5x − 9)(5x + 9)",
+      "indice": "25x² est le carré de 5x ; 81 est le carré de 9.",
+      "explication": "25x² − 81 = (5x)² − 9² = (5x − 9)(5x + 9).",
+      "verification": "(5x − 9)(5x + 9) = 25x² + 45x − 45x − 81 = 25x² − 81 ✓.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-B-010",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Résous l’équation. Écris la valeur de x.",
+      "enonce": "4(x − 2) = 3x + 5",
+      "reponse": "13",
+      "reponsesAcceptees": [
+        "13"
+      ],
+      "clavier": "chiffres",
+      "indice": "Développe d’abord le membre de gauche.",
+      "explication": "4x − 8 = 3x + 5, donc x = 5 + 8 = 13.",
+      "verification": "4 × (13 − 2) = 44 ; 3 × 13 + 5 = 44 ✓.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-B-011",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-MA-02",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Range du plus petit au plus grand.",
+      "enonce": "Range ces nombres.",
+      "ordre": [
+        "0,6",
+        "0,65",
+        "2/3",
+        "7/10"
+      ],
+      "indice": "Écris tout en décimaux : 2/3 ≈ 0,667.",
+      "explication": "0,6 < 0,65 < 2/3 ≈ 0,667 < 7/10 = 0,7.",
+      "verification": "2 ÷ 3 = 0,666… ; 7 ÷ 10 = 0,7.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-B-012",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-12",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Écris la solution (nombre seul).",
+      "enonce": "(2x − 6)(x + 5) = 0 a deux solutions. Quelle est la solution positive ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un produit est nul si l’un des facteurs est nul.",
+      "explication": "2x − 6 = 0 donne x = 3 ; x + 5 = 0 donne x = −5. La solution positive est 3.",
+      "verification": "2 × 3 − 6 = 0 ✓ ; −5 + 5 = 0 ✓.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-B-013",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-13",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Mets en équation, puis écris le prix en € (nombre seul).",
+      "enonce": "Au cinéma, 3 places adultes et 2 places enfants coûtent 31 €. Une place enfant coûte 5 €. Quel est le prix d’une place adulte ?",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "clavier": "chiffres",
+      "indice": "Appelle a le prix d’une place adulte : 3a + 2 × 5 = 31.",
+      "explication": "3a + 10 = 31, donc 3a = 21 et a = 7 €.",
+      "verification": "3 × 7 + 2 × 5 = 21 + 10 = 31 ✓.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-B-014",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-17",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Écris la probabilité sous forme de fraction.",
+      "enonce": "On lance deux dés équilibrés à 6 faces et on additionne les résultats. Quelle est la probabilité d’obtenir 8 ?",
+      "reponse": "5/36",
+      "reponsesAcceptees": [
+        "5/36"
+      ],
+      "clavier": "calcul",
+      "indice": "Compte les couples qui donnent 8 dans un tableau à double entrée (36 cas).",
+      "explication": "Les couples (2 ; 6), (3 ; 5), (4 ; 4), (5 ; 3), (6 ; 2) donnent 8 : 5 cas sur 36.",
+      "verification": "6 × 6 = 36 cas ; 5 couples favorables.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-B-015",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-31",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la longueur en cm (nombre seul).",
+      "enonce": "M est sur [AB], N est sur [AC], (MN) // (BC). On a AM = 3 cm, AB = 9 cm et MN = 4 cm. Combien mesure BC ?",
+      "reponse": "12",
+      "reponsesAcceptees": [
+        "12"
+      ],
+      "clavier": "chiffres",
+      "indice": "Thalès : AM/AB = MN/BC.",
+      "explication": "AM/AB = 3/9 = 1/3, donc BC = 3 × MN = 12 cm.",
+      "verification": "3/9 = 4/12 ; 12 × 3 = 36 = 4 × 9 ✓.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-B-016",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Écris le prix en euros (nombre seul).",
+      "enonce": "Après une baisse de 20 %, un article coûte 48 €. Quel était son prix avant la baisse ?",
+      "reponse": "60",
+      "reponsesAcceptees": [
+        "60"
+      ],
+      "clavier": "chiffres",
+      "indice": "48 € représente 80 % du prix de départ, soit × 0,8.",
+      "explication": "Prix de départ × 0,8 = 48, donc prix de départ = 48 ÷ 0,8 = 60 €.",
+      "verification": "60 × 0,8 = 48 ✓.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis l’angle.",
+      "enonce": "Dans Scratch, pour dessiner un pentagone régulier : répéter 5 fois [avancer de 80 ; tourner de ? degrés]. Quel angle faut-il ?",
+      "choix": [
+        "72",
+        "108",
+        "60",
+        "36"
+      ],
+      "reponse": "72",
+      "indice": "Le lutin fait un tour complet (360°) en 5 rotations égales.",
+      "explication": "360 ÷ 5 = 72°. (108° est l’angle intérieur du pentagone, pas l’angle de rotation.)",
+      "verification": "5 × 72 = 360 ; angle intérieur 180 − 72 = 108.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-B-018",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-28",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Écris l’aire en cm² (nombre seul).",
+      "enonce": "Une figure d’aire 3 cm² est agrandie avec un rapport 4. Quelle est l’aire de l’agrandissement ?",
+      "reponse": "48",
+      "reponsesAcceptees": [
+        "48"
+      ],
+      "clavier": "chiffres",
+      "indice": "Quand les longueurs sont multipliées par k, les aires sont multipliées par k².",
+      "explication": "k = 4, donc l’aire est multipliée par 4² = 16 : 3 × 16 = 48 cm².",
+      "verification": "4² = 16 ; 3 × 16 = 48.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-25",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Écris le coefficient (nombre seul).",
+      "enonce": "Le volume d’une boule de rayon 9 cm s’écrit V = k × π cm³. Quelle est la valeur de k ?",
+      "reponse": "972",
+      "reponsesAcceptees": [
+        "972"
+      ],
+      "clavier": "chiffres",
+      "indice": "V = 4/3 × π × r³.",
+      "explication": "V = 4/3 × π × 9³ = 4/3 × 729 × π = 972π cm³.",
+      "verification": "9³ = 729 ; 729 ÷ 3 = 243 ; 243 × 4 = 972.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-B-020",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-33",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule en cm (nombre seul). On donne sin 30° = 0,5.",
+      "enonce": "ABC est rectangle en B, AC = 12 cm et l’angle Â mesure 30°. Combien mesure BC ?",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "BC est le côté opposé à Â : utilise le sinus.",
+      "explication": "sin Â = BC / AC, donc BC = 12 × sin 30° = 12 × 0,5 = 6 cm.",
+      "verification": "12 × 0,5 = 6 ; BC = AC/2 (triangle à 30°).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-F-001",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-11",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Algèbre (copie annotée de l'académie de Bordeaux, juin 2026) ; prolonge les attendus de 3e (BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Résous l’inéquation (nombre seul).",
+      "enonce": "2x − 5 > 7. Quel est le plus petit nombre entier qui vérifie cette inéquation ?",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "clavier": "chiffres",
+      "indice": "Résous comme une équation : 2x > 12.",
+      "explication": "2x > 12 donc x > 6. Le plus petit entier strictement supérieur à 6 est 7.",
+      "verification": "2 × 6 − 5 = 7, pas > 7 ; 2 × 7 − 5 = 9 > 7.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-11",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Algèbre (copie annotée de l'académie de Bordeaux, juin 2026) ; prolonge les attendus de 3e (BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis l’ensemble des solutions.",
+      "enonce": "−4x ≥ 12",
+      "choix": [
+        "x ≤ −3",
+        "x ≥ −3",
+        "x ≥ 3",
+        "x ≤ 3"
+      ],
+      "reponse": "x ≤ −3",
+      "indice": "Quand on divise par un nombre négatif, le sens de l’inégalité change.",
+      "explication": "En divisant par −4, on change le sens : x ≤ −3.",
+      "verification": "−4 × (−3) = 12 ; −4 × (−5) = 20 ≥ 12 ✓ ; −4 × 0 = 0 < 12 ✗.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-03",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Algèbre, règles de calcul sur les racines carrées (copie annotée de l'académie de Bordeaux, juin 2026) ; prolonge les attendus de 3e (BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Simplifie.",
+      "enonce": "√45 − √5 = ?",
+      "choix": [
+        "2√5",
+        "40",
+        "√40",
+        "4√5"
+      ],
+      "reponse": "2√5",
+      "indice": "Écris √45 sous la forme 3√5.",
+      "explication": "√45 = √(9 × 5) = 3√5, donc 3√5 − √5 = 2√5.",
+      "verification": "3√5 − √5 = 2√5 ; 2√5 = √20 et √45 − √5 ≈ 6,708 − 2,236 = 4,472 = √20 ✓.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-37",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Algèbre (copie annotée de l'académie de Bordeaux, juin 2026) ; prolonge les attendus de 3e (BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule (nombre seul).",
+      "enonce": "|−4| + |6 − 10| = ?",
+      "reponse": "8",
+      "reponsesAcceptees": [
+        "8"
+      ],
+      "clavier": "chiffres",
+      "indice": "La valeur absolue d’un nombre est sa distance à 0 : elle est toujours positive.",
+      "explication": "|−4| = 4 et |6 − 10| = |−4| = 4. Total : 8.",
+      "verification": "4 + 4 = 8.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-09",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Algèbre (copie annotée de l'académie de Bordeaux, juin 2026) ; prolonge les attendus de 3e (BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Développe.",
+      "enonce": "(x − 5)² = ?",
+      "choix": [
+        "x² − 10x + 25",
+        "x² − 25",
+        "x² + 25",
+        "x² − 5x + 25"
+      ],
+      "reponse": "x² − 10x + 25",
+      "indice": "(a − b)² = a² − 2ab + b².",
+      "explication": "(x − 5)² = x² − 2 × x × 5 + 5² = x² − 10x + 25.",
+      "verification": "Pour x = 6 : (6 − 5)² = 1 et 36 − 60 + 25 = 1 ✓.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-F-006",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-09",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Algèbre (copie annotée de l'académie de Bordeaux, juin 2026) ; prolonge les attendus de 3e (BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris un nombre.",
+      "enonce": "On développe (2x + 3)². Quel est le coefficient de x ?",
+      "reponse": "12",
+      "reponsesAcceptees": [
+        "12"
+      ],
+      "clavier": "chiffres",
+      "indice": "(a + b)² = a² + 2ab + b² avec a = 2x et b = 3.",
+      "explication": "(2x + 3)² = 4x² + 2 × 2x × 3 + 9 = 4x² + 12x + 9.",
+      "verification": "Pour x = 1 : 25 = 4 + 12 + 9 ✓.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-F-007",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-09",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Algèbre (copie annotée de l'académie de Bordeaux, juin 2026) ; prolonge les attendus de 3e (BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule de tête (nombre seul).",
+      "enonce": "51² = (50 + 1)² = ?",
+      "reponse": "2601",
+      "reponsesAcceptees": [
+        "2601"
+      ],
+      "clavier": "chiffres",
+      "indice": "Utilise (a + b)² = a² + 2ab + b² avec a = 50 et b = 1.",
+      "explication": "50² + 2 × 50 × 1 + 1² = 2 500 + 100 + 1 = 2 601.",
+      "verification": "51 × 51 = 2 601.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-10",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Algèbre (copie annotée de l'académie de Bordeaux, juin 2026) ; prolonge les attendus de 3e (BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Factorise.",
+      "enonce": "x² + 10x + 25 = ?",
+      "choix": [
+        "(x + 5)²",
+        "(x + 25)(x + 1)",
+        "(x − 5)²",
+        "(x + 5)(x − 5)"
+      ],
+      "reponse": "(x + 5)²",
+      "indice": "Reconnais a² + 2ab + b² avec b = 5.",
+      "explication": "x² + 2 × x × 5 + 5² = (x + 5)².",
+      "verification": "(x + 5)² = x² + 10x + 25 ✓.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-F-009",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Algèbre (copie annotée de l'académie de Bordeaux, juin 2026) ; prolonge les attendus de 3e (BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le prix en euros (nombre seul).",
+      "enonce": "Un article à 200 € augmente de 30 %, puis baisse de 10 %. Quel est son prix final ?",
+      "reponse": "234",
+      "reponsesAcceptees": [
+        "234"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule le prix après chaque évolution : × 1,3 puis × 0,9.",
+      "explication": "200 × 1,3 = 260 ; 260 × 0,9 = 234 €.",
+      "verification": "1,3 × 0,9 = 1,17 ; 200 × 1,17 = 234.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-F-010",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Algèbre (copie annotée de l'académie de Bordeaux, juin 2026) ; prolonge les attendus de 3e (BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le taux en % (nombre décimal).",
+      "enonce": "Un prix augmente de 60 %. De quel pourcentage doit-il baisser ensuite pour retrouver son prix de départ ?",
+      "reponse": "37,5",
+      "reponsesAcceptees": [
+        "37,5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Il faut multiplier par l’inverse de 1,6.",
+      "explication": "1 ÷ 1,6 = 0,625 : coefficient 0,625, donc baisse de 1 − 0,625 = 0,375 = 37,5 %.",
+      "verification": "100 → 160 ; 160 × 0,625 = 100 ✓.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-34",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Vecteurs et problèmes de géométrie (copie annotée de l'académie de Bordeaux, juin 2026) ; prolonge les attendus de 3e (BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis les coordonnées.",
+      "enonce": "Dans un repère, A(1 ; 2) et B(5 ; 7). Quelles sont les coordonnées du vecteur AB ?",
+      "choix": [
+        "(4 ; 5)",
+        "(6 ; 9)",
+        "(−4 ; −5)",
+        "(3 ; 4,5)"
+      ],
+      "reponse": "(4 ; 5)",
+      "indice": "On retranche les coordonnées de A à celles de B.",
+      "explication": "AB(5 − 1 ; 7 − 2) = (4 ; 5).",
+      "verification": "5 − 1 = 4 ; 7 − 2 = 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-F-012",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-34",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Vecteurs et problèmes de géométrie (copie annotée de l'académie de Bordeaux, juin 2026) ; prolonge les attendus de 3e (BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris l’ordonnée (nombre seul).",
+      "enonce": "Dans un repère, A(−3 ; 4) et B(7 ; −2). Quelle est l’ordonnée du milieu de [AB] ?",
+      "reponse": "1",
+      "reponsesAcceptees": [
+        "1"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le milieu a pour coordonnées les moyennes de celles de A et B.",
+      "explication": "(4 + (−2)) ÷ 2 = 2 ÷ 2 = 1.",
+      "verification": "Abscisse : (−3 + 7) ÷ 2 = 2 ; ordonnée : 1. Milieu (2 ; 1).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-F-013",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-34",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Vecteurs et problèmes de géométrie (copie annotée de l'académie de Bordeaux, juin 2026) ; prolonge les attendus de 3e (BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans un repère, les vecteurs u(3 ; 6) et v(1 ; 2) sont colinéaires.",
+      "reponse": true,
+      "indice": "Compare les produits en croix.",
+      "explication": "3 × 2 − 6 × 1 = 0 : les vecteurs sont colinéaires (u = 3v).",
+      "verification": "3 × 2 = 6 ; 6 × 1 = 6 ; 6 − 6 = 0.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-F-014",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-21",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Fonctions (copie annotée de l'académie de Bordeaux, juin 2026) ; prolonge les attendus de 3e (BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris un nombre.",
+      "enonce": "f est la fonction inverse : f(x) = 1/x. Quelle est l’image de 0,25 ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Diviser 1 par 0,25, c’est chercher combien de quarts il y a dans 1.",
+      "explication": "f(0,25) = 1 ÷ 0,25 = 4.",
+      "verification": "0,25 × 4 = 1 ✓.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-F-015",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-12",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Algèbre (copie annotée de l'académie de Bordeaux, juin 2026) ; prolonge les attendus de 3e (BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris un nombre entier.",
+      "enonce": "On résout (x − 1)(x + 4) < 0, ce qui donne −4 < x < 1. Combien y a-t-il de nombres entiers solutions ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Liste les entiers strictement compris entre −4 et 1.",
+      "explication": "Les entiers sont −3, −2, −1 et 0 : 4 solutions.",
+      "verification": "−3 ; −2 ; −1 ; 0 → 4 nombres. (−4 et 1 sont exclus.)",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-F-016",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-23",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Fonctions (copie annotée de l'académie de Bordeaux, juin 2026) ; prolonge les attendus de 3e (BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis l’équation.",
+      "enonce": "Une droite passe par A(0 ; 3) et B(2 ; 7). Quelle est son équation réduite ?",
+      "choix": [
+        "y = 2x + 3",
+        "y = 4x + 3",
+        "y = 2x + 7",
+        "y = 3x + 2"
+      ],
+      "reponse": "y = 2x + 3",
+      "indice": "Calcule la pente (variation de y sur variation de x), puis lis l’ordonnée à l’origine.",
+      "explication": "Pente = (7 − 3) ÷ (2 − 0) = 2 ; A(0 ; 3) donne l’ordonnée à l’origine 3.",
+      "verification": "Pour x = 2 : 2 × 2 + 3 = 7 ✓.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-F-017",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-23",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Fonctions (copie annotée de l'académie de Bordeaux, juin 2026) ; prolonge les attendus de 3e (BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris un nombre.",
+      "enonce": "Les droites d’équations y = 2x − 1 et y = −x + 8 se coupent en un point. Quelle est l’ordonnée de ce point ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pour trouver x, résous 2x − 1 = −x + 8.",
+      "explication": "3x = 9, donc x = 3 ; y = 2 × 3 − 1 = 5.",
+      "verification": "−3 + 8 = 5 ✓.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-F-018",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-17",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Statistiques et probabilités (copie annotée de l'académie de Bordeaux, juin 2026) ; prolonge les attendus de 3e (BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la probabilité sous forme décimale.",
+      "enonce": "P(A) = 0,6 ; P(B) = 0,5 et P(A ∩ B) = 0,2. Quelle est P(A ∪ B) ?",
+      "reponse": "0,9",
+      "reponsesAcceptees": [
+        "0,9"
+      ],
+      "clavier": "chiffres",
+      "indice": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B).",
+      "explication": "0,6 + 0,5 − 0,2 = 0,9.",
+      "verification": "1,1 − 0,2 = 0,9.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-16",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Statistiques et probabilités (copie annotée de l'académie de Bordeaux, juin 2026) ; prolonge les attendus de 3e (BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne fréquence.",
+      "enonce": "Dans un groupe de 50 personnes, 20 portent des lunettes, dont 12 femmes. Parmi les personnes qui portent des lunettes, quelle est la fréquence de femmes ?",
+      "choix": [
+        "60 %",
+        "24 %",
+        "40 %",
+        "12 %"
+      ],
+      "reponse": "60 %",
+      "indice": "Ne garde que les 20 personnes qui portent des lunettes.",
+      "explication": "12 ÷ 20 = 0,6 = 60 %. (24 % = 12/50 est la part dans tout le groupe.)",
+      "verification": "12/20 = 0,6 ; 12/50 = 0,24.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P11-F-020",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-03",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), Algèbre, règles de calcul sur les racines carrées (copie annotée de l'académie de Bordeaux, juin 2026) ; prolonge les attendus de 3e (BO n° 31 du 30 juil. 2020)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "√((−3)²) = 3",
+      "reponse": true,
+      "indice": "La racine carrée d’un nombre est toujours positive.",
+      "explication": "(−3)² = 9 et √9 = 3 : √(x²) vaut |x|, donc 3.",
+      "verification": "√9 = 3.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    }
+  ]
+}
