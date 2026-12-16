@@ -1,0 +1,1123 @@
+{
+  "plateau": {
+    "id": "3e-maths-proportionnalite-pourcentages",
+    "titre": "Proportionnalité, pourcentages, grandeurs composées",
+    "niveau": "3e",
+    "matiere": "maths",
+    "attendus": [
+      "3E-MA-20",
+      "3E-MA-26",
+      "3E-MA-42"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-MA-P06-N-001",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Calcule le nouveau prix, en euros.",
+      "enonce": "Un article coûte 80 €. Son prix baisse de 25 %. Quel est le nouveau prix (en €) ?",
+      "reponse": "60",
+      "reponsesAcceptees": [
+        "60"
+      ],
+      "clavier": "chiffres",
+      "indice": "25 % = un quart : combien vaut un quart de 80 ?",
+      "explication": "Baisse de 25 % : 80 × 0,75 = 60. Le nouveau prix est 60 €.",
+      "verification": "25 % de 80 = 20 ; 80 − 20 = 60 ; 80 × 0,75 = 60.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Choisis le bon coefficient.",
+      "enonce": "Quel est le coefficient multiplicateur d’une hausse de 30 % ?",
+      "choix": [
+        "0,3",
+        "1,3",
+        "1,03",
+        "130"
+      ],
+      "reponse": "1,3",
+      "indice": "Hausse de 30 % : on garde 100 % et on ajoute 30 %.",
+      "explication": "100 % + 30 % = 130 % = 1,3.",
+      "verification": "1 + 30/100 = 1,3.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Choisis le bon coefficient.",
+      "enonce": "Quel est le coefficient multiplicateur d’une baisse de 20 % ?",
+      "choix": [
+        "0,2",
+        "0,8",
+        "1,2",
+        "0,02"
+      ],
+      "reponse": "0,8",
+      "indice": "Baisse de 20 % : il reste 100 % − 20 %.",
+      "explication": "100 % − 20 % = 80 % = 0,8 (et pas 0,2).",
+      "verification": "1 − 20/100 = 0,8.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-N-004",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Baisser un prix de 50 % revient à le multiplier par 0,5.",
+      "reponse": true,
+      "indice": "Que reste-t-il quand on enlève la moitié ?",
+      "explication": "Il reste 50 % du prix, soit 0,5 × le prix.",
+      "verification": "1 − 50/100 = 0,5.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-N-005",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Calcule le nouveau prix, en euros.",
+      "enonce": "Un article coûte 150 €. Son prix augmente de 10 %. Quel est le nouveau prix (en €) ?",
+      "reponse": "165",
+      "reponsesAcceptees": [
+        "165"
+      ],
+      "clavier": "chiffres",
+      "indice": "10 % de 150 : divise par 10, puis ajoute.",
+      "explication": "10 % de 150 = 15 ; 150 + 15 = 165 (150 × 1,1 = 165).",
+      "verification": "150 × 1,1 = 165.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-N-006",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-42",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Convertis en minutes.",
+      "enonce": "2,5 h = ? min",
+      "reponse": "150",
+      "reponsesAcceptees": [
+        "150"
+      ],
+      "clavier": "chiffres",
+      "indice": "1 h = 60 min ; 0,5 h = 30 min.",
+      "explication": "2 h = 120 min et 0,5 h = 30 min : 150 min.",
+      "verification": "2,5 × 60 = 150.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-42",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Choisis la bonne conversion.",
+      "enonce": "3,5 km = ?",
+      "choix": [
+        "350 m",
+        "3500 m",
+        "35 m",
+        "35000 m"
+      ],
+      "reponse": "3500 m",
+      "indice": "1 km = 1000 m.",
+      "explication": "3,5 × 1000 = 3500 m.",
+      "verification": "3,5 × 1000 = 3500.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-N-008",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-42",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Convertis en millilitres.",
+      "enonce": "0,75 L = ? mL",
+      "reponse": "750",
+      "reponsesAcceptees": [
+        "750"
+      ],
+      "clavier": "chiffres",
+      "indice": "1 L = 1000 mL.",
+      "explication": "0,75 × 1000 = 750 mL.",
+      "verification": "0,75 × 1000 = 750.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-26",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Calcule la vitesse moyenne, en km/h.",
+      "enonce": "Un cycliste parcourt 180 km en 3 h. Quelle est sa vitesse moyenne (en km/h) ?",
+      "reponse": "60",
+      "reponsesAcceptees": [
+        "60"
+      ],
+      "clavier": "chiffres",
+      "indice": "Vitesse = distance ÷ durée.",
+      "explication": "180 ÷ 3 = 60 : le cycliste roule à 60 km/h.",
+      "verification": "3 × 60 = 180 km.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-26",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Choisis la bonne distance.",
+      "enonce": "Un scooter roule à 90 km/h pendant 20 min. Quelle distance parcourt-il ?",
+      "choix": [
+        "30 km",
+        "45 km",
+        "18 km",
+        "60 km"
+      ],
+      "reponse": "30 km",
+      "indice": "20 min, c’est le tiers d’une heure.",
+      "explication": "En 1 h : 90 km ; en 20 min (un tiers d’heure) : 90 ÷ 3 = 30 km.",
+      "verification": "90 × 20/60 = 30.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-N-011",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-26",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "72 km/h = 20 m/s.",
+      "reponse": true,
+      "indice": "1 km = 1000 m et 1 h = 3600 s.",
+      "explication": "72 km/h = 72 000 m en 3 600 s = 20 m/s.",
+      "verification": "72000 ÷ 3600 = 20.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-N-012",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-26",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Convertis en m/s.",
+      "enonce": "36 km/h = ? m/s",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "indice": "36 000 m en 3 600 s.",
+      "explication": "36 000 ÷ 3 600 = 10 : 36 km/h = 10 m/s.",
+      "verification": "36000 ÷ 3600 = 10.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-N-013",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Donne le taux en pourcentage.",
+      "enonce": "Le coefficient multiplicateur d’une hausse est 1,25. De combien de pourcents le prix augmente-t-il ?",
+      "reponse": "25",
+      "reponsesAcceptees": [
+        "25"
+      ],
+      "clavier": "chiffres",
+      "indice": "1,25 = 1 + ?",
+      "explication": "1,25 = 1 + 0,25 : la hausse est de 25 %.",
+      "verification": "1,25 − 1 = 0,25 = 25 %.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-N-014",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Calcule le nouveau prix, en euros.",
+      "enonce": "Un livre à 45 € est soldé : −20 %. Quel est son nouveau prix (en €) ?",
+      "reponse": "36",
+      "reponsesAcceptees": [
+        "36"
+      ],
+      "clavier": "chiffres",
+      "indice": "Coefficient 0,8, ou retire 20 % de 45.",
+      "explication": "20 % de 45 = 9 ; 45 − 9 = 36 (45 × 0,8 = 36).",
+      "verification": "45 × 0,8 = 36.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-N-015",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une augmentation de 5 % revient à multiplier par 1,5.",
+      "reponse": false,
+      "indice": "Écris 5 % sous forme décimale.",
+      "explication": "5 % = 0,05, donc le coefficient est 1,05, pas 1,5.",
+      "verification": "1 + 5/100 = 1,05.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-N-016",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-26",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Calcule le volume, en litres.",
+      "enonce": "Un robinet coule à 12 L par minute pendant 5 minutes. Quel volume (en L) s’écoule ?",
+      "reponse": "60",
+      "reponsesAcceptees": [
+        "60"
+      ],
+      "clavier": "chiffres",
+      "indice": "Débit × durée.",
+      "explication": "12 × 5 = 60 : 60 L s’écoulent.",
+      "verification": "12 × 5 = 60.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-N-017",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-42",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Convertis en minutes.",
+      "enonce": "2 h 15 min = ? min",
+      "reponse": "135",
+      "reponsesAcceptees": [
+        "135"
+      ],
+      "clavier": "chiffres",
+      "indice": "2 h = 120 min.",
+      "explication": "120 + 15 = 135 min.",
+      "verification": "2 × 60 + 15 = 135.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-42",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Choisis la bonne écriture.",
+      "enonce": "1,5 h = ?",
+      "choix": [
+        "1 h 30 min",
+        "1 h 50 min",
+        "1 h 15 min",
+        "1 h 5 min"
+      ],
+      "reponse": "1 h 30 min",
+      "indice": "0,5 h, c’est une demi-heure.",
+      "explication": "0,5 h = 30 min, donc 1,5 h = 1 h 30 min.",
+      "verification": "0,5 × 60 = 30.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-N-019",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-42",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Convertis en kilogrammes.",
+      "enonce": "2500 g = ? kg",
+      "reponse": "2,5",
+      "reponsesAcceptees": [
+        "2,5"
+      ],
+      "clavier": "chiffres",
+      "indice": "1 kg = 1000 g.",
+      "explication": "2500 ÷ 1000 = 2,5 kg.",
+      "verification": "2500 ÷ 1000 = 2,5.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Calcule, sans calculatrice.",
+      "enonce": "25 % de 400 = ?",
+      "reponse": "100",
+      "reponsesAcceptees": [
+        "100"
+      ],
+      "clavier": "chiffres",
+      "indice": "25 %, c’est un quart.",
+      "explication": "25 % de 400 = 400 ÷ 4 = 100.",
+      "verification": "400 × 0,25 = 100.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Donne le taux de baisse, en pourcentage.",
+      "enonce": "Un prix est multiplié par 0,85. De combien de pourcents baisse-t-il ?",
+      "reponse": "15",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres",
+      "indice": "1 − 0,85 = ?",
+      "explication": "1 − 0,85 = 0,15 : le prix baisse de 15 %.",
+      "verification": "1 − 0,85 = 0,15 = 15 %.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Choisis la bonne évolution.",
+      "enonce": "Un prix est multiplié par 1,07. Que se passe-t-il ?",
+      "choix": [
+        "hausse de 7 %",
+        "hausse de 107 %",
+        "baisse de 7 %",
+        "hausse de 0,7 %"
+      ],
+      "reponse": "hausse de 7 %",
+      "indice": "1,07 = 1 + ?",
+      "explication": "1,07 = 1 + 0,07 : hausse de 7 %.",
+      "verification": "1,07 − 1 = 0,07 = 7 %.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Retrouve le prix avant l’augmentation, en euros.",
+      "enonce": "Après une hausse de 20 %, un abonnement coûte 90 €. Quel était son prix avant (en €) ?",
+      "reponse": "75",
+      "reponsesAcceptees": [
+        "75"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le prix avant × 1,2 = 90 : comment retrouver le prix avant ?",
+      "explication": "Prix avant × 1,2 = 90, donc prix avant = 90 ÷ 1,2 = 75 €.",
+      "verification": "75 × 1,2 = 90.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Retrouve le prix avant la baisse, en euros.",
+      "enonce": "Après une baisse de 15 %, un jeu coûte 68 €. Quel était son prix avant (en €) ?",
+      "reponse": "80",
+      "reponsesAcceptees": [
+        "80"
+      ],
+      "clavier": "chiffres",
+      "indice": "Prix avant × 0,85 = 68.",
+      "explication": "68 ÷ 0,85 = 80 : le jeu coûtait 80 €.",
+      "verification": "80 × 0,85 = 68.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Donne le taux d’évolution, en pourcentage.",
+      "enonce": "Un prix passe de 40 € à 46 €. De combien de pourcents augmente-t-il ?",
+      "reponse": "15",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule d’abord l’augmentation en euros, puis compare au prix de départ.",
+      "explication": "Augmentation : 6 €, soit 6 ÷ 40 = 0,15 = 15 % du prix de départ.",
+      "verification": "46 ÷ 40 = 1,15 ; 40 × 1,15 = 46.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Donne le taux de baisse, en pourcentage.",
+      "enonce": "Un prix passe de 250 € à 200 €. De combien de pourcents baisse-t-il ?",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compare la baisse (en €) au prix de départ.",
+      "explication": "Baisse : 50 €, soit 50 ÷ 250 = 0,2 = 20 %.",
+      "verification": "200 ÷ 250 = 0,8 ; 1 − 0,8 = 0,2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-B-007",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pour retrouver le prix initial après une hausse de 20 %, on divise le prix final par 1,2.",
+      "reponse": true,
+      "indice": "Diviser, c’est l’opération contraire de multiplier.",
+      "explication": "Prix final = prix initial × 1,2, donc prix initial = prix final ÷ 1,2.",
+      "verification": "Exemple : 100 × 1,2 = 120 ; 120 ÷ 1,2 = 100.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-B-008",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pour retrouver le prix initial après une baisse de 30 %, on multiplie le prix final par 1,3.",
+      "reponse": false,
+      "indice": "Quelle opération annule « × 0,7 » ?",
+      "explication": "Prix final = prix initial × 0,7 : on le divise par 0,7. Exemple : 100 × 0,7 = 70 et 70 × 1,3 = 91 ≠ 100.",
+      "verification": "70 ÷ 0,7 = 100 ; 70 × 1,3 = 91.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-42",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Convertis en cm².",
+      "enonce": "3 m² = ? cm²",
+      "reponse": "30000",
+      "reponsesAcceptees": [
+        "30000"
+      ],
+      "clavier": "chiffres",
+      "indice": "1 m = 100 cm : pour une aire, on élève 100 au carré.",
+      "explication": "1 m² = 100 × 100 = 10 000 cm², donc 3 m² = 30 000 cm².",
+      "verification": "3 × 10000 = 30000.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-B-010",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-42",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Convertis en litres.",
+      "enonce": "4500 cm³ = ? L",
+      "reponse": "4,5",
+      "reponsesAcceptees": [
+        "4,5"
+      ],
+      "clavier": "chiffres",
+      "indice": "1 L = 1 dm³ = 1000 cm³.",
+      "explication": "4500 ÷ 1000 = 4,5 L.",
+      "verification": "4500 cm³ = 4,5 dm³ = 4,5 L.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-42",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Choisis la bonne conversion.",
+      "enonce": "2,4 dm³ = ?",
+      "choix": [
+        "2,4 L",
+        "24 L",
+        "0,24 L",
+        "2400 L"
+      ],
+      "reponse": "2,4 L",
+      "indice": "1 dm³ = 1 L.",
+      "explication": "Un décimètre cube contient exactement un litre : 2,4 dm³ = 2,4 L.",
+      "verification": "1 dm³ = 1 L.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-B-012",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-26",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Convertis en m/s.",
+      "enonce": "90 km/h = ? m/s",
+      "reponse": "25",
+      "reponsesAcceptees": [
+        "25"
+      ],
+      "clavier": "chiffres",
+      "indice": "90 km = 90 000 m ; 1 h = 3 600 s.",
+      "explication": "90 000 ÷ 3 600 = 25 : 90 km/h = 25 m/s.",
+      "verification": "25 × 3,6 = 90.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-B-013",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-26",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Convertis en km/h.",
+      "enonce": "15 m/s = ? km/h",
+      "reponse": "54",
+      "reponsesAcceptees": [
+        "54"
+      ],
+      "clavier": "chiffres",
+      "indice": "En 1 h = 3 600 s, on parcourt 3 600 fois plus de mètres.",
+      "explication": "15 × 3 600 = 54 000 m en 1 h = 54 km/h.",
+      "verification": "15 × 3,6 = 54.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-B-014",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-26",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Calcule la distance, en km.",
+      "enonce": "Une voiture roule à 84 km/h pendant 2 h 30 min. Quelle distance parcourt-elle (en km) ?",
+      "reponse": "210",
+      "reponsesAcceptees": [
+        "210"
+      ],
+      "clavier": "chiffres",
+      "indice": "2 h 30 min = 2,5 h.",
+      "explication": "2 h 30 min = 2,5 h, donc 84 × 2,5 = 210 km.",
+      "verification": "84 × 2 = 168 ; 84 × 0,5 = 42 ; 168 + 42 = 210.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-B-015",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-26",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Calcule la vitesse moyenne, en km/h.",
+      "enonce": "Un train parcourt 135 km en 1 h 30 min. Quelle est sa vitesse moyenne (en km/h) ?",
+      "reponse": "90",
+      "reponsesAcceptees": [
+        "90"
+      ],
+      "clavier": "chiffres",
+      "indice": "1 h 30 min = 1,5 h.",
+      "explication": "135 ÷ 1,5 = 90 : le train roule à 90 km/h.",
+      "verification": "90 × 1,5 = 135.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-B-016",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-26",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Calcule le volume, en litres.",
+      "enonce": "Un robinet coule à 8 L par minute pendant 1 h 15 min. Quel volume (en L) s’écoule ?",
+      "reponse": "600",
+      "reponsesAcceptees": [
+        "600"
+      ],
+      "clavier": "chiffres",
+      "indice": "Mets la durée en minutes avant de calculer.",
+      "explication": "1 h 15 min = 75 min ; 8 × 75 = 600 L.",
+      "verification": "8 × 75 = 600.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-42",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Choisis la bonne conversion.",
+      "enonce": "0,5 m³ = ? litres",
+      "choix": [
+        "5 L",
+        "50 L",
+        "500 L",
+        "5000 L"
+      ],
+      "reponse": "500 L",
+      "indice": "1 m³ = 1000 L.",
+      "explication": "0,5 × 1000 = 500 L.",
+      "verification": "0,5 × 1000 = 500.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-B-018",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-26",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Calcule la durée, en minutes.",
+      "enonce": "Une piscine contient 12 m³ d’eau. Elle se remplit au débit de 400 L par minute. Combien de minutes faut-il ?",
+      "reponse": "30",
+      "reponsesAcceptees": [
+        "30"
+      ],
+      "clavier": "chiffres",
+      "indice": "Convertis d’abord 12 m³ en litres.",
+      "explication": "12 m³ = 12 000 L ; 12 000 ÷ 400 = 30 min.",
+      "verification": "400 × 30 = 12000.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-B-019",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-42",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "1 m² = 100 cm².",
+      "reponse": false,
+      "indice": "1 m² est un carré de 100 cm de côté.",
+      "explication": "1 m² = 100 cm × 100 cm = 10 000 cm².",
+      "verification": "100 × 100 = 10000.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-B-020",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025)",
+      "consigne": "Retrouve le prix avant les soldes, en euros.",
+      "enonce": "Après une réduction de 30 %, un manteau coûte 49 €. Quel était son prix avant (en €) ?",
+      "reponse": "70",
+      "reponsesAcceptees": [
+        "70"
+      ],
+      "clavier": "chiffres",
+      "indice": "Prix avant × 0,7 = 49.",
+      "explication": "49 ÷ 0,7 = 70 : le manteau coûtait 70 €.",
+      "verification": "70 × 0,7 = 49.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-F-001",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025) ; programme de mathématiques de 2de (BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule le prix final, en euros.",
+      "enonce": "Un article à 100 € baisse de 20 %, puis augmente de 20 %. Quel est son prix final (en €) ?",
+      "reponse": "96",
+      "reponsesAcceptees": [
+        "96"
+      ],
+      "clavier": "chiffres",
+      "indice": "Les 20 % ne portent pas sur le même prix.",
+      "explication": "100 × 0,8 = 80 ; 80 × 1,2 = 96. La hausse porte sur 80 €, pas sur 100 €.",
+      "verification": "100 × 0,8 × 1,2 = 96.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025) ; programme de mathématiques de 2de (BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Donne le taux global de hausse, en pourcentage.",
+      "enonce": "Un prix augmente de 10 %, puis de 20 %. Quel est le taux global de hausse (en %) ?",
+      "reponse": "32",
+      "reponsesAcceptees": [
+        "32"
+      ],
+      "clavier": "chiffres",
+      "indice": "Multiplie les deux coefficients.",
+      "explication": "1,1 × 1,2 = 1,32 : hausse globale de 32 % (et pas 30 %).",
+      "verification": "1,1 × 1,2 = 1,32.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025) ; programme de mathématiques de 2de (BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Donne le taux global de baisse, en pourcentage.",
+      "enonce": "Un prix baisse de 10 %, puis encore de 10 %. Quel est le taux global de baisse (en %) ?",
+      "reponse": "19",
+      "reponsesAcceptees": [
+        "19"
+      ],
+      "clavier": "chiffres",
+      "indice": "Multiplie les deux coefficients.",
+      "explication": "0,9 × 0,9 = 0,81 : baisse globale de 19 % (et pas 20 %).",
+      "verification": "1 − 0,81 = 0,19.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025) ; programme de mathématiques de 2de (BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis le bon taux.",
+      "enonce": "Un prix a augmenté de 25 %. De combien de pourcents doit-il baisser pour revenir au prix de départ ?",
+      "choix": [
+        "25 %",
+        "20 %",
+        "15 %",
+        "80 %"
+      ],
+      "reponse": "20 %",
+      "indice": "Le coefficient de la baisse est l’inverse de 1,25.",
+      "explication": "1 ÷ 1,25 = 0,8 : baisse de 20 %.",
+      "verification": "1,25 × 0,8 = 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025) ; programme de mathématiques de 2de (BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Donne le taux de la hausse réciproque, en pourcentage.",
+      "enonce": "Un prix a baissé de 20 %. De combien de pourcents doit-il augmenter pour revenir au prix de départ ?",
+      "reponse": "25",
+      "reponsesAcceptees": [
+        "25"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le coefficient de la hausse est l’inverse de 0,8.",
+      "explication": "1 ÷ 0,8 = 1,25 : hausse de 25 %.",
+      "verification": "0,8 × 1,25 = 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-F-006",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025) ; programme de mathématiques de 2de (BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une hausse de 50 % suivie d’une baisse de 50 % redonne le prix de départ.",
+      "reponse": false,
+      "indice": "Calcule 1,5 × 0,5.",
+      "explication": "1,5 × 0,5 = 0,75 : le prix final est 75 % du prix de départ.",
+      "verification": "1,5 × 0,5 = 0,75 ≠ 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-F-007",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025) ; programme de mathématiques de 2de (BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une hausse de 100 % suivie d’une baisse de 50 % redonne le prix de départ.",
+      "reponse": true,
+      "indice": "Calcule 2 × 0,5.",
+      "explication": "Hausse de 100 % : coefficient 2 ; baisse de 50 % : coefficient 0,5 ; 2 × 0,5 = 1.",
+      "verification": "2 × 0,5 = 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-F-008",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025) ; programme de mathématiques de 2de (BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Donne le pourcentage, sans calculatrice.",
+      "enonce": "Dans un collège, 40 % des élèves sont des filles, et 25 % des filles sont en 3e. Quel pourcentage des élèves est une fille de 3e (en %) ?",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "indice": "Prends 25 % de 40 %.",
+      "explication": "25 % de 40 % = 0,25 × 0,4 = 0,1 = 10 % des élèves.",
+      "verification": "0,25 × 0,4 = 0,10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-F-009",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025) ; programme de mathématiques de 2de (BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Donne le pourcentage, sans calculatrice.",
+      "enonce": "Dans un club, 60 % des membres sont adultes, et 50 % des adultes ont plus de 40 ans. Quel pourcentage des membres est un adulte de plus de 40 ans (en %) ?",
+      "reponse": "30",
+      "reponsesAcceptees": [
+        "30"
+      ],
+      "clavier": "chiffres",
+      "indice": "Prends 50 % de 60 %.",
+      "explication": "50 % de 60 % = 0,5 × 0,6 = 0,3 = 30 % des membres.",
+      "verification": "0,5 × 0,6 = 0,3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-F-010",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025) ; programme de mathématiques de 2de (BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule le prix final, en euros.",
+      "enonce": "Un article à 200 € augmente de 10 %, puis baisse de 10 %. Quel est son prix final (en €) ?",
+      "reponse": "198",
+      "reponsesAcceptees": [
+        "198"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule le prix après la hausse, puis applique la baisse à ce nouveau prix.",
+      "explication": "200 × 1,1 = 220 ; 220 × 0,9 = 198 €.",
+      "verification": "200 × 0,99 = 198.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025) ; programme de mathématiques de 2de (BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis le bon taux global.",
+      "enonce": "Un prix augmente de 10 %, puis de 10 % encore. Quel est le taux global de hausse ?",
+      "choix": [
+        "20 %",
+        "21 %",
+        "11 %",
+        "10 %"
+      ],
+      "reponse": "21 %",
+      "indice": "Multiplie les coefficients : 1,1 × 1,1.",
+      "explication": "1,1 × 1,1 = 1,21 : hausse globale de 21 %.",
+      "verification": "1,1 × 1,1 = 1,21.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-F-012",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025) ; programme de mathématiques de 2de (BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule le prix final, en euros.",
+      "enonce": "Un prix de 80 € baisse de 50 %, puis rebaisse de 50 %. Quel est le prix final (en €) ?",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "indice": "Deux fois « × 0,5 ».",
+      "explication": "80 × 0,5 = 40 ; 40 × 0,5 = 20 €. La baisse globale est de 75 %, pas de 100 %.",
+      "verification": "80 × 0,25 = 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-F-013",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025) ; programme de mathématiques de 2de (BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Donne le taux global de hausse, en pourcentage.",
+      "enonce": "Un prix augmente de 50 %, puis baisse de 20 %. Quel est le taux global de hausse (en %) ?",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "indice": "Multiplie les coefficients 1,5 et 0,8.",
+      "explication": "1,5 × 0,8 = 1,2 : hausse globale de 20 %.",
+      "verification": "1,5 × 0,8 = 1,2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-F-014",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025) ; programme de mathématiques de 2de (BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Donne le taux global de hausse, en pourcentage.",
+      "enonce": "Une population augmente de 20 %, puis de 25 %. Quel est le taux global de hausse (en %) ?",
+      "reponse": "50",
+      "reponsesAcceptees": [
+        "50"
+      ],
+      "clavier": "chiffres",
+      "indice": "Multiplie les coefficients 1,2 et 1,25.",
+      "explication": "1,2 × 1,25 = 1,5 : hausse globale de 50 %.",
+      "verification": "1,2 × 1,25 = 1,5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-F-015",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025) ; programme de mathématiques de 2de (BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Retrouve le prix de départ, en euros.",
+      "enonce": "Un prix augmente de 50 %, puis baisse de 10 %. Il vaut alors 135 €. Quel était le prix de départ (en €) ?",
+      "reponse": "100",
+      "reponsesAcceptees": [
+        "100"
+      ],
+      "clavier": "chiffres",
+      "indice": "Trouve d’abord le coefficient global.",
+      "explication": "Coefficient global : 1,5 × 0,9 = 1,35. Prix de départ : 135 ÷ 1,35 = 100 €.",
+      "verification": "100 × 1,35 = 135.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-F-016",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025) ; programme de mathématiques de 2de (BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un prix a baissé de 10 %. De combien de pourcents doit-il augmenter pour revenir au prix de départ ?",
+      "choix": [
+        "10 %",
+        "environ 11,1 %",
+        "9 %",
+        "90 %"
+      ],
+      "reponse": "environ 11,1 %",
+      "indice": "Le coefficient de la hausse est l’inverse de 0,9.",
+      "explication": "1 ÷ 0,9 ≈ 1,111 : hausse d’environ 11,1 %.",
+      "verification": "0,9 × 1,111 ≈ 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-F-017",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025) ; programme de mathématiques de 2de (BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Deux baisses successives de 20 % équivalent à une baisse de 40 %.",
+      "reponse": false,
+      "indice": "Calcule 0,8 × 0,8.",
+      "explication": "0,8 × 0,8 = 0,64 : baisse globale de 36 %.",
+      "verification": "1 − 0,64 = 0,36.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-F-018",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025) ; programme de mathématiques de 2de (BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Donne le taux global de baisse, en pourcentage.",
+      "enonce": "Un prix baisse de 20 %, puis encore de 20 %. Quel est le taux global de baisse (en %) ?",
+      "reponse": "36",
+      "reponsesAcceptees": [
+        "36"
+      ],
+      "clavier": "chiffres",
+      "indice": "Multiplie les deux coefficients.",
+      "explication": "0,8 × 0,8 = 0,64 : baisse globale de 36 %.",
+      "verification": "1 − 0,64 = 0,36.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-F-019",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025) ; programme de mathématiques de 2de (BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule le montant final, en euros.",
+      "enonce": "Une somme de 1000 € augmente de 10 % trois années de suite. Quel est le montant final (en €) ?",
+      "reponse": "1331",
+      "reponsesAcceptees": [
+        "1331"
+      ],
+      "clavier": "chiffres",
+      "indice": "Multiplie trois fois par 1,1.",
+      "explication": "1,1³ = 1,331 ; 1000 × 1,331 = 1331 €. Les hausses se cumulent sur un montant qui grossit.",
+      "verification": "1000 × 1,1 = 1100 ; × 1,1 = 1210 ; × 1,1 = 1331.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P06-F-020",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-20",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020 ; liste d'automatismes du DNB (eduscol, oct. 2025) ; programme de mathématiques de 2de (BO n° 14 du 2 avril 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Donne le taux global, en pourcentage.",
+      "enonce": "Un prix augmente de 25 %, puis baisse de 20 %. Quel est le taux global d’évolution (en %) ?",
+      "reponse": "0",
+      "reponsesAcceptees": [
+        "0"
+      ],
+      "clavier": "chiffres",
+      "indice": "Multiplie les coefficients 1,25 et 0,8.",
+      "explication": "1,25 × 0,8 = 1 : le prix revient à sa valeur de départ, taux global 0 %.",
+      "verification": "1,25 × 0,8 = 1.",
+      "statut": "relu"
+    }
+  ]
+}
