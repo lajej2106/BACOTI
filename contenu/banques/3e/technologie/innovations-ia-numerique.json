@@ -1,0 +1,897 @@
+{
+  "plateau": {
+    "id": "3e-technologie-innovations-ia-numerique",
+    "titre": "Innovations, IA et société numérique",
+    "niveau": "3e",
+    "matiere": "technologie",
+    "attendus": [
+      "3E-TE-01",
+      "3E-TE-02",
+      "3E-TE-03"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-TE-P08-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-01",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu'est-ce qu'une innovation ?",
+      "choix": [
+        "Une invention qui est diffusée et adoptée par des utilisateurs",
+        "Une idée qui n'a jamais été réalisée",
+        "Un objet très ancien",
+        "Un objet qui n'existe que dans un laboratoire"
+      ],
+      "reponse": "Une invention qui est diffusée et adoptée par des utilisateurs",
+      "indice": "Une invention reste une idée ou un prototype tant que personne ne l'utilise.",
+      "explication": "L'invention est la création d'un objet ou d'un procédé nouveau. Elle devient une innovation quand elle est diffusée et utilisée.",
+      "verification": "BO 2024 : connaissances « invention, innovation » ; définition usuelle des manuels de technologie ; formulation : proposition du PO.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-01",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Toute invention devient automatiquement une innovation.",
+      "reponse": false,
+      "indice": "Un objet que personne n'utilise a-t-il changé la vie des gens ?",
+      "explication": "Faux : une invention n'est une innovation que si elle est diffusée et adoptée. Beaucoup d'inventions n'ont jamais dépassé le stade du prototype.",
+      "verification": "BO 2024 : « invention, innovation » ; définition usuelle ; formulation : proposition du PO.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-N-003",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-TE-01",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Range ces innovations de la plus ancienne à la plus récente.",
+      "ordre": [
+        "Imprimerie à caractères mobiles",
+        "Machine à vapeur de Watt",
+        "Ampoule électrique à incandescence",
+        "Avion des frères Wright",
+        "Premier appel avec un téléphone mobile"
+      ],
+      "indice": "Les trois premières sont avant 1900, les deux dernières après.",
+      "explication": "Imprimerie à caractères mobiles (vers 1450), machine à vapeur de Watt (1769), ampoule à incandescence (1879), premier vol des frères Wright (1903), premier appel avec un téléphone mobile (1973).",
+      "verification": "Gutenberg : vers 1450 ; Watt : brevet du condenseur séparé, 1769 ; Edison : lampe présentée le 21 octobre 1879 (ebsco.com, history.com) ; Wright : 17 décembre 1903 (nps.gov) ; Martin Cooper : 3 avril 1973 (npr.org). Écarts d'au moins 24 ans.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-N-004",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-TE-03",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+      "consigne": "Range ces fichiers du plus petit au plus gros.",
+      "ordre": [
+        "Un SMS de quelques mots",
+        "Une page de texte",
+        "Une photo prise avec un téléphone",
+        "Un film en haute définition"
+      ],
+      "indice": "Compare le texte, l'image et la vidéo : laquelle contient le plus d'informations ?",
+      "explication": "Un SMS pèse moins d'un ko (quelques centaines d'octets au plus), une page de texte quelques ko, une photo quelques Mo et un film plusieurs Go.",
+      "verification": "BO 2024 : « ordre de grandeur de la taille d'une image, d'un son, d'une vidéo » ; ordres de grandeur (octets, ko, Mo, Go) de classes différentes, la convention 1 ko = 1 000 ou 1 024 octets ne change pas l'ordre.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-N-005",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-TE-01",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Relie chaque innovation à sa date.",
+      "paires": [
+        [
+          "Imprimerie à caractères mobiles",
+          "vers 1450"
+        ],
+        [
+          "Avion des frères Wright",
+          "1903"
+        ],
+        [
+          "Premier appel avec un téléphone mobile",
+          "1973"
+        ],
+        [
+          "Proposition du World Wide Web",
+          "1989"
+        ]
+      ],
+      "indice": "Pense au siècle de chaque invention.",
+      "explication": "L'imprimerie date du milieu du XVe siècle, l'avion de 1903, le premier appel mobile de 1973, la proposition du Web de 1989.",
+      "verification": "Gutenberg : vers 1450 ; Wright : 17 décembre 1903 (nps.gov) ; Cooper : 3 avril 1973 (npr.org) ; Berners-Lee : mars 1989, document « Information Management: A Proposal » (home.cern).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-N-006",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-TE-01",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Trie ces innovations selon leur époque.",
+      "bacs": [
+        "Avant 1900",
+        "Après 1900"
+      ],
+      "cartes": [
+        {
+          "texte": "Imprimerie à caractères mobiles",
+          "bac": "Avant 1900"
+        },
+        {
+          "texte": "Machine à vapeur de Watt",
+          "bac": "Avant 1900"
+        },
+        {
+          "texte": "Ampoule à incandescence",
+          "bac": "Avant 1900"
+        },
+        {
+          "texte": "Téléphone de Bell",
+          "bac": "Avant 1900"
+        },
+        {
+          "texte": "Avion des frères Wright",
+          "bac": "Après 1900"
+        },
+        {
+          "texte": "Transistor",
+          "bac": "Après 1900"
+        },
+        {
+          "texte": "World Wide Web",
+          "bac": "Après 1900"
+        },
+        {
+          "texte": "Premier appel mobile",
+          "bac": "Après 1900"
+        }
+      ],
+      "indice": "Le premier vol motorisé date du tout début du XXe siècle.",
+      "explication": "Imprimerie (vers 1450), vapeur (1769), téléphone (1876) et ampoule (1879) sont du XVe au XIXe siècle ; avion (1903), transistor (1947), premier appel mobile (1973) et Web (1989) sont du XXe siècle.",
+      "verification": "Dates : 1450 ; 1769 ; 1876 (brevet de Bell) ; 1879 (Edison) ; 1903 ; 1947 (transistor, Bell Labs) ; 1973 ; 1989. Aucune n'est proche de 1900 à moins de 20 ans.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-N-007",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-TE-01",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Relie chaque découverte scientifique à ce qu'elle a permis d'inventer.",
+      "paires": [
+        [
+          "Les rayons X",
+          "La radiographie médicale"
+        ],
+        [
+          "L'induction électromagnétique",
+          "L'alternateur de centrale électrique"
+        ],
+        [
+          "L'effet photovoltaïque",
+          "Le panneau solaire"
+        ]
+      ],
+      "indice": "Le nom de la découverte donne un indice sur l'objet : lumière, électricité, image du corps.",
+      "explication": "Les rayons X permettent de voir l'intérieur du corps ; l'induction (Faraday, 1831) est le principe des alternateurs ; l'effet photovoltaïque transforme la lumière en électricité.",
+      "verification": "Röntgen : rayons X, 1895 ; Faraday : induction électromagnétique, 1831 ; Becquerel : effet photovoltaïque, 1839. BO 2024 : « mettre en relation une découverte scientifique avec ses développements technologiques ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-03",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle extension désigne généralement un fichier image ?",
+      "choix": [
+        ".jpg",
+        ".mp3",
+        ".txt",
+        ".zip"
+      ],
+      "reponse": ".jpg",
+      "indice": "Une image, un son et un texte n'ont pas la même terminaison.",
+      "explication": "L'extension .jpg est celle d'une image ; .mp3 est un son, .txt un texte brut, .zip un dossier compressé.",
+      "verification": "BO 2024 : connaissances « fichiers, extension et format » ; JPEG : format d'image courant.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-N-009",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-TE-01",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Complète avec les bons mots.",
+      "texte": "L'évolution dans le temps d'un même objet (téléphone à cadran, puis à touches, puis mobile) est une ___. Des objets qui répondent au même besoin forment une ___.",
+      "etiquettes": [
+        "lignée",
+        "famille",
+        "norme",
+        "invention"
+      ],
+      "reponses": [
+        "lignée",
+        "famille"
+      ],
+      "indice": "L'une parle du temps, l'autre regroupe des objets différents.",
+      "explication": "Une lignée suit l'évolution d'un objet dans le temps ; une famille regroupe des objets de même fonction d'usage.",
+      "verification": "BO 2024 : connaissances « famille et lignée d'OST » ; définitions usuelles ; formulation : proposition du PO.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-N-010",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-03",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un témoin de connexion (cookie) est un petit fichier qu'un site web enregistre sur ton appareil.",
+      "reponse": true,
+      "indice": "Le site s'en sert pour te reconnaître à ta prochaine visite.",
+      "explication": "Vrai : un témoin de connexion est un petit fichier enregistré par le navigateur à la demande d'un site.",
+      "verification": "BO 2024 : cybersécurité, « témoins de connexion » ; définition CNIL (fichier déposé sur l'appareil par un site).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-02",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pour reconnaître des chats sur des photos, une IA a « appris » avec des milliers d'images. Comment s'appellent ces images ?",
+      "choix": [
+        "Les données d'apprentissage",
+        "Les cookies",
+        "Les métadonnées",
+        "Les mots de passe"
+      ],
+      "reponse": "Les données d'apprentissage",
+      "indice": "L'IA s'entraîne avec ces exemples avant de pouvoir répondre.",
+      "explication": "Les exemples qui servent à entraîner une IA sont ses données d'apprentissage ; sa qualité en dépend.",
+      "verification": "BO 2024 : « les grands types d'apprentissage des intelligences artificielles et leurs usages possibles » ; vocabulaire usuel.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-N-012",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-02",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une IA ne peut pas se tromper, puisque c'est un ordinateur.",
+      "reponse": false,
+      "indice": "Une IA n'est exacte que si ses données et son entraînement le sont.",
+      "explication": "Faux : une IA se trompe parfois, et elle reproduit les biais de ses données d'apprentissage.",
+      "verification": "Fiche 3e technologie, erreur classique « croire qu'une IA est neutre » ; BO 2024 : « étude du biais ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-02",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une IA a appris avec des photos de chats presque tous gris. Elle reconnaît mal les chats roux. D'où vient le problème ?",
+      "choix": [
+        "Les données d'apprentissage n'étaient pas assez variées",
+        "Les chats roux sont impossibles à reconnaître",
+        "L'ordinateur n'était pas assez lent",
+        "L'IA n'avait pas d'écran"
+      ],
+      "reponse": "Les données d'apprentissage n'étaient pas assez variées",
+      "indice": "L'IA ne connaît que ce qu'on lui a montré.",
+      "explication": "C'est un biais : les exemples d'entraînement manquent de variété, donc l'IA se trompe sur ce qu'elle n'a jamais vu.",
+      "verification": "BO 2024 : « l'étude du biais et de l'effet de l'usage d'une IA » ; fiche, Au-delà : biais dû à des données peu variées.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-N-014",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-TE-02",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Relie chaque usage d'une IA à sa catégorie.",
+      "paires": [
+        [
+          "Se repérer sur une carte avec un GPS",
+          "Géolocalisation"
+        ],
+        [
+          "Déverrouiller un téléphone avec son visage",
+          "Identification"
+        ],
+        [
+          "Passer un texte de l'anglais au français",
+          "Traduction"
+        ]
+      ],
+      "indice": "Cherche le mot qui décrit ce que fait l'IA dans chaque situation.",
+      "explication": "Les usages cités par le programme sont la géolocalisation, l'identification, le calcul et la traduction.",
+      "verification": "BO 2024 : « usages possibles (géolocalisation, identification, calcul, traduction, etc.) ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-N-015",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-02",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pour qu'une IA fonctionne bien dans tous les cas, il faut l'entraîner avec des données variées.",
+      "reponse": true,
+      "indice": "Pense à l'exemple des chats tous gris.",
+      "explication": "Vrai : plus les exemples sont variés, moins l'IA est biaisée.",
+      "verification": "BO 2024 : « l'étude du biais » ; fiche 3e technologie, Au-delà 3E-TE-02.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-02",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Les normes antipollution sur les voitures obligent les constructeurs à…",
+      "choix": [
+        "réduire les émissions polluantes de leurs véhicules",
+        "supprimer tous les moteurs",
+        "rendre les voitures plus lourdes",
+        "baisser le prix des voitures"
+      ],
+      "reponse": "réduire les émissions polluantes de leurs véhicules",
+      "indice": "Une contrainte de la société agit sur la façon de concevoir les objets.",
+      "explication": "Une contrainte sociétale (ici l'air plus propre) conduit à modifier les objets techniques : moteurs plus propres, véhicules électriques.",
+      "verification": "BO 2024 : « l'incidence des contraintes sociétales sur les OST » ; les normes européennes (Euro) limitent les émissions des véhicules neufs.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-03",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le numérique a fait apparaître de nouveaux métiers, comme spécialiste en cybersécurité.",
+      "reponse": true,
+      "indice": "Pense aux métiers qui n'existaient pas avant les ordinateurs en réseau.",
+      "explication": "Vrai : le numérique a créé des métiers (cybersécurité, développement, analyse de données) et en a transformé beaucoup d'autres.",
+      "verification": "BO 2024 : « le rôle du développement stratégique du numérique au sein de la société et des environnements professionnels (ou des métiers) ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-N-018",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-TE-03",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+      "consigne": "Trie ces gestes : bon ou mauvais réflexe de cybersécurité ?",
+      "bacs": [
+        "Bon réflexe",
+        "Mauvais réflexe"
+      ],
+      "cartes": [
+        {
+          "texte": "Utiliser un mot de passe différent pour chaque compte",
+          "bac": "Bon réflexe"
+        },
+        {
+          "texte": "Activer une double vérification à la connexion",
+          "bac": "Bon réflexe"
+        },
+        {
+          "texte": "Verrouiller son téléphone avec un code",
+          "bac": "Bon réflexe"
+        },
+        {
+          "texte": "Se déconnecter d'un ordinateur partagé",
+          "bac": "Bon réflexe"
+        },
+        {
+          "texte": "Utiliser le même mot de passe partout",
+          "bac": "Mauvais réflexe"
+        },
+        {
+          "texte": "Donner son mot de passe à un ami",
+          "bac": "Mauvais réflexe"
+        },
+        {
+          "texte": "Cliquer sur un lien d'un message qui annonce un cadeau",
+          "bac": "Mauvais réflexe"
+        },
+        {
+          "texte": "Noter son mot de passe sur un papier collé à l'écran",
+          "bac": "Mauvais réflexe"
+        }
+      ],
+      "indice": "Un bon réflexe protège tes données ; un mauvais réflexe les met à la portée des autres.",
+      "explication": "Un mot de passe est personnel et unique ; un lien suspect et un mot de passe visible sont des risques.",
+      "verification": "BO 2024 : cybersécurité (données personnelles, identification, authentification) ; recommandations ANSSI et CNIL (mot de passe unique, secret, double authentification) ; formulation : proposition du PO.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-03",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Taper son mot de passe pour prouver qu'on est bien le propriétaire du compte, c'est…",
+      "choix": [
+        "s'authentifier",
+        "s'identifier",
+        "se déconnecter",
+        "archiver ses fichiers"
+      ],
+      "reponse": "s'authentifier",
+      "indice": "Dire qui on est et le prouver sont deux gestes différents.",
+      "explication": "L'identifiant dit qui on est (identification) ; le mot de passe le prouve (authentification).",
+      "verification": "BO 2024 : cybersécurité, « identification, authentification ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-TE-03",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+      "consigne": "Tape un nombre.",
+      "enonce": "Combien de bits y a-t-il dans un octet ?",
+      "reponse": "8",
+      "reponsesAcceptees": [
+        "8"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un octet regroupe plusieurs chiffres binaires, pas dix.",
+      "explication": "1 octet = 8 bits (huit symboles 0 ou 1).",
+      "verification": "BO 2024 : « unité de quantité d'information : bit, octet et leurs multiples » ; 1 octet = 8 bits (fiche, erreur classique bit/octet).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-03",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+      "consigne": "Calcule la taille de l'image.",
+      "enonce": "Une image de 1000 × 500 pixels. Chaque pixel utilise 3 octets. Quelle est la taille de l'image en octets ?",
+      "reponse": "1500000",
+      "reponsesAcceptees": [
+        "1500000"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte d'abord le nombre de pixels, puis multiplie par 3.",
+      "explication": [
+        "1000 × 500 = 500 000 pixels.",
+        "500 000 × 3 = 1 500 000 octets."
+      ],
+      "verification": "1000 × 500 = 500 000 ; 500 000 × 3 = 1 500 000 (fiche, Au-delà 3E-TE-03 / 10 ; « 3 octets par pixel » donné).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-03",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+      "consigne": "Choisis la taille.",
+      "enonce": "Une image de 1 920 × 1 080 pixels, 3 octets par pixel (1 Mo = 1 000 000 octets). Quelle est sa taille environ ?",
+      "choix": [
+        "6,2 Mo",
+        "62 Mo",
+        "620 ko",
+        "2 Mo"
+      ],
+      "reponse": "6,2 Mo",
+      "indice": "Multiplie les deux dimensions, puis par 3, puis divise par un million.",
+      "explication": [
+        "1 920 × 1 080 = 2 073 600 pixels.",
+        "2 073 600 × 3 = 6 220 800 octets, soit environ 6,2 Mo."
+      ],
+      "verification": "1 920 × 1 080 = 2 073 600 ; × 3 = 6 220 800 octets ≈ 6,2 Mo (fiche, Au-delà 3E-TE-03 / 10).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-03",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+      "consigne": "Calcule en mégaoctets.",
+      "enonce": "Une image de 800 × 600 pixels, 3 octets par pixel. Quelle est sa taille en Mo ? (1 Mo = 1 000 000 octets)",
+      "reponse": "1,44",
+      "reponsesAcceptees": [
+        "1,44"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pixels × 3, puis divise par un million.",
+      "explication": [
+        "800 × 600 = 480 000 pixels.",
+        "480 000 × 3 = 1 440 000 octets, soit 1,44 Mo."
+      ],
+      "verification": "800 × 600 = 480 000 ; × 3 = 1 440 000 octets ; ÷ 1 000 000 = 1,44 Mo.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-03",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+      "consigne": "Calcule le nombre de photos.",
+      "enonce": "Une photo pèse 4 Mo. Une carte mémoire a une capacité de 64 Go. Combien de photos peut-elle contenir ? (1 Go = 1 000 Mo)",
+      "reponse": "16000",
+      "reponsesAcceptees": [
+        "16000"
+      ],
+      "clavier": "chiffres",
+      "indice": "Convertis d'abord les Go en Mo.",
+      "explication": [
+        "64 Go = 64 000 Mo.",
+        "64 000 ÷ 4 = 16 000 photos."
+      ],
+      "verification": "64 × 1 000 = 64 000 Mo ; 64 000 ÷ 4 = 16 000 (convention 1 Go = 1 000 Mo écrite dans l'énoncé, fiche § À confirmer 8).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-03",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+      "consigne": "Choisis la taille.",
+      "enonce": "Une image de 4 000 × 3 000 pixels, 3 octets par pixel (1 Mo = 1 000 000 octets). Quelle est sa taille ?",
+      "choix": [
+        "36 Mo",
+        "12 Mo",
+        "3,6 Mo",
+        "360 Mo"
+      ],
+      "reponse": "36 Mo",
+      "indice": "4 000 × 3 000 fait 12 millions de pixels.",
+      "explication": [
+        "4 000 × 3 000 = 12 000 000 pixels.",
+        "12 000 000 × 3 = 36 000 000 octets, soit 36 Mo."
+      ],
+      "verification": "4 000 × 3 000 = 12 000 000 ; × 3 = 36 000 000 octets = 36 Mo.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-B-006",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-03",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Avec 3 octets par pixel, chaque pixel est codé sur 24 bits.",
+      "reponse": true,
+      "indice": "Un octet, c'est 8 bits.",
+      "explication": "Vrai : 3 × 8 = 24 bits par pixel.",
+      "verification": "1 octet = 8 bits ; 3 × 8 = 24.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-B-007",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-TE-01",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Innovation de rupture ou amélioration ? Trie.",
+      "bacs": [
+        "Innovation de rupture",
+        "Amélioration d'un objet existant"
+      ],
+      "cartes": [
+        {
+          "texte": "Le passage de la photo argentique à la photo numérique",
+          "bac": "Innovation de rupture"
+        },
+        {
+          "texte": "Le téléphone mobile, qui remplace le téléphone fixe pour téléphoner en se déplaçant",
+          "bac": "Innovation de rupture"
+        },
+        {
+          "texte": "Le courrier électronique, qui remplace la lettre postale pour écrire à distance",
+          "bac": "Innovation de rupture"
+        },
+        {
+          "texte": "Un téléphone avec un écran un peu plus grand",
+          "bac": "Amélioration d'un objet existant"
+        },
+        {
+          "texte": "Une batterie qui dure 10 % de plus",
+          "bac": "Amélioration d'un objet existant"
+        },
+        {
+          "texte": "Un appareil photo avec 2 mégapixels de plus",
+          "bac": "Amélioration d'un objet existant"
+        }
+      ],
+      "indice": "La rupture change le principe technique ou les usages en profondeur ; l'amélioration retouche un détail.",
+      "explication": "Une innovation de rupture change le principe technique et les usages ; une amélioration perfectionne un objet qui garde le même principe.",
+      "verification": "BO 2024 : « identifier les innovations de rupture qui sont attachées à l'évolution d'un OST » ; critère de distinction : définition usuelle ; formulation : proposition du PO.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-B-008",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-TE-01",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Range ces innovations de la plus ancienne à la plus récente.",
+      "ordre": [
+        "Pile électrique de Volta",
+        "Téléphone de Bell",
+        "Transistor",
+        "Premier appel avec un téléphone mobile",
+        "Proposition du World Wide Web",
+        "Un programme bat un champion de go"
+      ],
+      "indice": "De 1800 à 2016.",
+      "explication": "Pile de Volta (1800), téléphone de Bell (1876), transistor (1947), premier appel mobile (1973), proposition du Web (1989), programme qui bat un champion de go (2016).",
+      "verification": "Volta : 1800 ; Bell : brevet de 1876 ; transistor : décembre 1947, Bell Labs ; Cooper : 3 avril 1973 (npr.org) ; Berners-Lee : mars 1989 (home.cern) ; AlphaGo contre Lee Sedol : mars 2016. Écarts d'au moins 16 ans.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-B-009",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-TE-02",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Range ces étapes de l'histoire de l'IA de la plus ancienne à la plus récente.",
+      "ordre": [
+        "Le terme « intelligence artificielle » est proposé lors d'un atelier à Dartmouth",
+        "Un ordinateur bat le champion du monde d'échecs",
+        "Un programme bat un champion de go"
+      ],
+      "indice": "Le mot est né au milieu du XXe siècle ; les deux victoires sont plus récentes.",
+      "explication": "Dartmouth (été 1956), victoire aux échecs (1997), victoire au go (2016).",
+      "verification": "Dartmouth Summer Research Project on Artificial Intelligence, 1956 (dartmouth.edu, computerhistory.org) ; Deep Blue contre Kasparov : mai 1997 ; AlphaGo contre Lee Sedol : mars 2016. Écarts de 41 et 19 ans.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-02",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un outil de tri de CV apprend sur les anciens recrutements d'une entreprise, où 90 % des personnes embauchées étaient des hommes. Quel risque ?",
+      "choix": [
+        "Il reproduira cette préférence et pénalisera des candidatures de femmes",
+        "Il sera neutre, car c'est un ordinateur",
+        "Il refusera tous les CV",
+        "Il choisira au hasard"
+      ],
+      "reponse": "Il reproduira cette préférence et pénalisera des candidatures de femmes",
+      "indice": "L'IA apprend à partir du passé qu'on lui montre, y compris ses défauts.",
+      "explication": "Les données d'apprentissage contiennent un déséquilibre : l'IA l'apprend et le reproduit. C'est un biais.",
+      "verification": "BO 2024 : « l'étude du biais et de l'effet de l'usage d'une IA » ; fiche, Au-delà 3E-TE-02 (formulation : proposition du PO).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-02",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une IA de reconnaissance de visages fait plus d'erreurs sur certains visages. Comment réduire ce biais ?",
+      "choix": [
+        "Ajouter des données d'apprentissage plus variées",
+        "Répéter l'entraînement avec les mêmes photos",
+        "Utiliser moins de photos",
+        "Changer la couleur de l'écran"
+      ],
+      "reponse": "Ajouter des données d'apprentissage plus variées",
+      "indice": "Le problème vient de ce que l'IA a vu pendant son apprentissage.",
+      "explication": "Un biais venant de données peu variées se réduit en ajoutant des exemples plus variés.",
+      "verification": "BO 2024 : « l'étude du biais » ; fiche, Au-delà 3E-TE-02.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-02",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un programme d'IA n'est biaisé que si ses créateurs le veulent.",
+      "reponse": false,
+      "indice": "Un biais peut venir des données, sans mauvaise intention.",
+      "explication": "Faux : un biais peut venir de données déséquilibrées, même sans intention.",
+      "verification": "BO 2024 : « l'étude du biais » ; fiche, erreur classique « croire qu'une IA est neutre ».",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-02",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une IA qui rédige des textes peut produire une réponse fausse écrite avec assurance.",
+      "reponse": true,
+      "indice": "Le ton assuré prouve-t-il que la réponse est exacte ?",
+      "explication": "Vrai : l'IA produit des textes plausibles, pas forcément exacts. Il faut vérifier avec une source fiable.",
+      "verification": "BO 2024 : « l'effet de l'usage d'une IA » ; limite connue des IA qui génèrent du texte ; formulation : proposition du PO.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-01",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La découverte des rayons X (1895) a permis la radiographie. Quel effet sur la société ?",
+      "choix": [
+        "Voir l'intérieur du corps sans l'ouvrir pour mieux soigner",
+        "Supprimer toutes les maladies",
+        "Remplacer les médecins",
+        "Fabriquer de l'électricité"
+      ],
+      "reponse": "Voir l'intérieur du corps sans l'ouvrir pour mieux soigner",
+      "indice": "Que montre une radiographie ?",
+      "explication": "Les rayons X permettent de voir les os et certains organes : diagnostics plus précis et soins mieux adaptés.",
+      "verification": "Röntgen : rayons X, 1895 ; BO 2024 : « mettre en relation une découverte scientifique avec ses développements technologiques et leurs effets sur la société ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-B-015",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-01",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les liens entre usages et évolutions technologiques »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Augmenter l'autonomie d'une batterie de 10 % est une innovation de rupture.",
+      "reponse": false,
+      "indice": "Le principe technique change-t-il ?",
+      "explication": "Faux : c'est une amélioration, la batterie garde le même principe.",
+      "verification": "BO 2024 : « innovations de rupture » ; distinction rupture / amélioration : définition usuelle ; formulation : proposition du PO.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-03",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Tu reçois un SMS : « Votre colis est bloqué, cliquez ici et saisissez votre mot de passe. » Que fais-tu ?",
+      "choix": [
+        "Je ne clique pas et je vérifie sur le site officiel du transporteur",
+        "Je clique et je saisis mon mot de passe",
+        "Je transfère le message à mes amis",
+        "Je réponds avec mon adresse"
+      ],
+      "reponse": "Je ne clique pas et je vérifie sur le site officiel du transporteur",
+      "indice": "Un vrai transporteur demande-t-il ton mot de passe par message ?",
+      "explication": "C'est de l'hameçonnage : un faux message qui cherche à voler tes informations. Un lien reçu n'est jamais une preuve ; on passe par le site officiel.",
+      "verification": "BO 2024 : cybersécurité (données personnelles, authentification) ; conseils CNIL et ANSSI sur l'hameçonnage ; formulation : proposition du PO.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-B-017",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-TE-03",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+      "consigne": "Quelle cyberviolence ? Trie.",
+      "bacs": [
+        "Usurpation d'identité",
+        "Usage détourné",
+        "Pratique respectueuse"
+      ],
+      "cartes": [
+        {
+          "texte": "Créer un faux compte au nom d'un camarade",
+          "bac": "Usurpation d'identité"
+        },
+        {
+          "texte": "Écrire sur le compte d'un ami en se faisant passer pour lui",
+          "bac": "Usurpation d'identité"
+        },
+        {
+          "texte": "Modifier la photo d'un camarade pour se moquer de lui, puis la diffuser",
+          "bac": "Usage détourné"
+        },
+        {
+          "texte": "Diffuser une conversation privée pour humilier quelqu'un",
+          "bac": "Usage détourné"
+        },
+        {
+          "texte": "Demander l'accord de chacun avant de publier une photo de groupe",
+          "bac": "Pratique respectueuse"
+        }
+      ],
+      "indice": "Se faire passer pour quelqu'un, ou utiliser quelque chose de lui pour lui nuire ?",
+      "explication": "Se faire passer pour quelqu'un est une usurpation ; détourner une photo ou un message pour nuire est un usage détourné. Demander l'accord est respectueux.",
+      "verification": "BO 2024 : « cyberviolence : usurpation d'identité, usage détourné » ; le droit à l'image demande l'accord de la personne photographiée.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-B-018",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-03",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Supprimer une publication de son compte garantit que personne n'en a gardé de copie.",
+      "reponse": false,
+      "indice": "Quelqu'un a pu la voir, l'enregistrer ou la partager avant.",
+      "explication": "Faux : une capture d'écran ou un partage peut déjà exister. Ce qu'on publie laisse des traces.",
+      "verification": "BO 2024 : « traces numériques ».",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-B-019",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-03",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une image trouvée sur Internet est libre de droits : on peut la publier sans autorisation.",
+      "reponse": false,
+      "indice": "Qui a créé l'image ?",
+      "explication": "Faux : une image appartient à son auteur ; la publier demande son autorisation ou une licence qui le permet.",
+      "verification": "BO 2024 : cybersécurité, « propriété intellectuelle » ; droit d'auteur.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P08-B-020",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-TE-03",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Usages et impacts sociétaux du numérique »",
+      "consigne": "Complète avec les bons mots.",
+      "texte": "Un mot de passe sert à ___. Il faut un mot de passe ___ pour chaque compte. Plus il est ___, plus il est difficile à deviner.",
+      "etiquettes": [
+        "s'authentifier",
+        "différent",
+        "long",
+        "court",
+        "identique"
+      ],
+      "reponses": [
+        "s'authentifier",
+        "différent",
+        "long"
+      ],
+      "indice": "Pense à ce que protège un compte, et à ce qu'il vaut mieux ne pas répéter.",
+      "explication": "Le mot de passe sert à s'authentifier, doit être différent pour chaque compte et d'autant plus difficile à deviner qu'il est long.",
+      "verification": "BO 2024 : « identification, authentification » ; recommandations ANSSI / CNIL (mot de passe long et unique).",
+      "statut": "relu"
+    }
+  ]
+}

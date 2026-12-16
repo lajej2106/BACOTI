@@ -1,0 +1,530 @@
+{
+  "plateau": {
+    "id": "3e-technologie-mecanismes-et-materiaux",
+    "titre": "Mécanismes et matériaux",
+    "niveau": "3e",
+    "matiere": "technologie",
+    "attendus": ["3E-TE-07", "3E-TE-08", "3E-TE-12", "3E-TE-15"]
+  },
+  "exercices": [
+    {
+      "id": "3E-TE-P03-N-001", "intensite": "normal", "type": "qcm", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie » (mécanismes de transmission et de transformation de mouvements)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Sur un vélo, la chaîne relie le pédalier à la roue arrière. Que fait-elle ?",
+      "choix": ["Elle transmet une rotation", "Elle transforme la rotation en translation", "Elle produit de l'énergie", "Elle mesure la vitesse"],
+      "reponse": "Elle transmet une rotation",
+      "indice": "Le pédalier tourne, la roue arrière tourne aussi : le type de mouvement change-t-il ?",
+      "explication": "La chaîne amène la rotation du pédalier jusqu'à la roue : elle transmet un mouvement de rotation sans changer sa nature.",
+      "verification": "BO 2024 : « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) » ; chaîne : rotation → rotation (fiche 3e technologie, erreur classique « transmettre / transformer »).",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-N-002", "intensite": "normal", "type": "trier", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie » (mécanismes de transmission et de transformation de mouvements) ; exemples vis-écrou et bielle-manivelle : usage courant des manuels, hors liste du BO, à confirmer",
+      "consigne": "Le mouvement est-il transmis ou transformé ?",
+      "bacs": ["Transmet une rotation", "Transforme le mouvement"],
+      "cartes": [
+        { "texte": "Engrenage de deux roues dentées", "bac": "Transmet une rotation" },
+        { "texte": "Courroie et poulies", "bac": "Transmet une rotation" },
+        { "texte": "Chaîne et pignons", "bac": "Transmet une rotation" },
+        { "texte": "Pignon et crémaillère", "bac": "Transforme le mouvement" },
+        { "texte": "Vis et écrou", "bac": "Transforme le mouvement" },
+        { "texte": "Bielle et manivelle", "bac": "Transforme le mouvement" }
+      ],
+      "indice": "Transformer, c'est changer de sorte de mouvement : tourner devient avancer en ligne droite, ou l'inverse.",
+      "explication": "Engrenage, courroie et chaîne amènent une rotation d'un axe à un autre. Pignon-crémaillère, vis-écrou et bielle-manivelle passent de la rotation à la translation (ou l'inverse).",
+      "verification": "Engrenage, courroie, chaîne : rotation → rotation (transmission, BO 2024) ; pignon-crémaillère, vis-écrou, bielle-manivelle : rotation ↔ translation (transformation).",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-TE-P03-N-003", "intensite": "normal", "type": "vrai-faux", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie » (mécanismes de transmission et de transformation de mouvements)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une chaîne de vélo transforme la rotation du pédalier en un mouvement en ligne droite.",
+      "reponse": false,
+      "indice": "Regarde ce que fait la roue arrière quand tu pédales.",
+      "explication": "La roue arrière tourne : la chaîne transmet une rotation en rotation, elle ne la transforme pas.",
+      "verification": "BO 2024 : la chaîne fait partie des mécanismes de transmission ; rotation → rotation.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-N-004", "intensite": "normal", "type": "paires", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie » (mécanismes de transmission et de transformation de mouvements) ; exemples d'objets : usage courant, à confirmer",
+      "consigne": "Relie chaque mécanisme à un objet qui l'utilise.",
+      "paires": [
+        ["Chaîne", "Vélo"],
+        ["Engrenage", "Boîte de vitesses d'une voiture"],
+        ["Pignon et crémaillère", "Direction d'une voiture"],
+        ["Vis et écrou", "Cric à vis"]
+      ],
+      "indice": "Le cric monte la voiture en tournant une manivelle ; la direction transforme le volant qui tourne en roues qui se déplacent sur le côté.",
+      "explication": "Le vélo utilise une chaîne, la boîte de vitesses des engrenages, la direction un pignon et une crémaillère, le cric une vis et un écrou.",
+      "verification": "Chaîne de vélo ; boîte de vitesses : engrenages ; direction à crémaillère ; cric à vis : mécanismes classiques cités dans les manuels de technologie.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-TE-P03-N-005", "intensite": "normal", "type": "trous", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie » (mécanismes de transmission et de transformation de mouvements)",
+      "consigne": "Complète avec les bons mots.",
+      "texte": "Une courroie ___ une rotation. Un pignon et une crémaillère ___ une rotation en translation.",
+      "etiquettes": ["transmet", "transforme", "mesure", "stocke"],
+      "reponses": ["transmet", "transforme"],
+      "indice": "Dans le premier cas, le type de mouvement reste le même ; dans le second, il change.",
+      "explication": "La courroie transmet une rotation (rotation → rotation). Le pignon et la crémaillère transforment une rotation en translation.",
+      "verification": "BO 2024 : courroie = transmission ; pignon-crémaillère = transformation rotation → translation.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-N-006", "intensite": "normal", "type": "qcm", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'énergie » (mécanismes de transmission et de transformation de mouvements) ; exemple du pignon-crémaillère : hors liste du BO, expliqué dans l'énoncé",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un portail coulissant s'ouvre grâce à un moteur qui fait tourner un pignon. Ce pignon engrène avec une barre dentée fixée au portail. Que fait ce mécanisme ?",
+      "choix": ["Il transforme une rotation en translation", "Il transmet une rotation", "Il transforme une translation en rotation", "Il stocke de l'énergie"],
+      "reponse": "Il transforme une rotation en translation",
+      "indice": "Le pignon tourne, mais que fait le portail ?",
+      "explication": "Le pignon tourne et la barre dentée (la crémaillère) avance tout droit : la rotation est transformée en translation.",
+      "verification": "Pignon (rotation) + crémaillère (translation) : transformation rotation → translation.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-N-007", "intensite": "normal", "type": "qcm", "attendu": "3E-TE-08",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Matériaux et procédés » (propriétés des principaux matériaux ; conductibilités électrique et thermique)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel matériau choisit-on pour fabriquer le fil d'un câble électrique ?",
+      "choix": ["Le cuivre", "Le bois", "Le verre", "Le caoutchouc"],
+      "reponse": "Le cuivre",
+      "indice": "On cherche un matériau qui laisse passer le courant électrique.",
+      "explication": "Le cuivre est un métal bon conducteur électrique : il laisse bien passer le courant. Le plastique qui entoure le fil, lui, est isolant.",
+      "verification": "BO 2024 : conductibilité électrique ; cuivre conducteur ; bois, verre, caoutchouc isolants.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-N-008", "intensite": "normal", "type": "trier", "attendu": "3E-TE-08",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Matériaux et procédés » (propriétés des principaux matériaux ; conductibilités électrique et thermique)",
+      "consigne": "Le matériau laisse-t-il passer le courant électrique ?",
+      "bacs": ["Conducteur électrique", "Isolant électrique"],
+      "cartes": [
+        { "texte": "Cuivre", "bac": "Conducteur électrique" },
+        { "texte": "Aluminium", "bac": "Conducteur électrique" },
+        { "texte": "Acier", "bac": "Conducteur électrique" },
+        { "texte": "Plastique", "bac": "Isolant électrique" },
+        { "texte": "Verre", "bac": "Isolant électrique" },
+        { "texte": "Bois sec", "bac": "Isolant électrique" }
+      ],
+      "indice": "Les métaux laissent passer le courant ; les autres matériaux de la liste, non.",
+      "explication": "Les métaux (cuivre, aluminium, acier) sont conducteurs. Le plastique, le verre et le bois sec sont isolants.",
+      "verification": "Métaux : conducteurs ; plastique, verre, bois sec : isolants électriques (propriétés usuelles, BO 2024 : conductibilité électrique).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-N-009", "intensite": "normal", "type": "paires", "attendu": "3E-TE-08",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Matériaux et procédés » (propriétés des principaux matériaux)",
+      "consigne": "Relie chaque usage au matériau bien choisi.",
+      "paires": [
+        ["Isoler un mur du froid", "Laine de verre"],
+        ["Évier qui ne rouille pas", "Acier inoxydable"],
+        ["Vitre transparente", "Verre"],
+        ["Fil électrique", "Cuivre"]
+      ],
+      "indice": "Pense à la propriété utile : isoler, résister à la rouille, laisser passer la lumière, conduire le courant.",
+      "explication": "On choisit un matériau pour sa propriété : la laine de verre isole, l'inox résiste à la corrosion, le verre est transparent, le cuivre conduit l'électricité.",
+      "verification": "Propriétés usuelles : laine de verre = isolant thermique ; acier inoxydable = résiste à la corrosion ; verre transparent ; cuivre conducteur électrique.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-N-010", "intensite": "normal", "type": "vrai-faux", "attendu": "3E-TE-08",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Matériaux et procédés » (propriétés des principaux matériaux)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'acier ordinaire rouille quand il reste au contact de l'eau et de l'air.",
+      "reponse": true,
+      "indice": "Pense à un vieux vélo oublié dehors sous la pluie.",
+      "explication": "L'acier contient du fer, qui s'oxyde au contact de l'eau et de l'air : c'est la rouille. On le protège par une peinture ou on utilise de l'acier inoxydable.",
+      "verification": "L'acier ordinaire (fer + carbone) se corrode au contact de l'eau et du dioxygène de l'air ; fait de physique-chimie usuel.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-N-011", "intensite": "normal", "type": "qcm", "attendu": "3E-TE-08",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Matériaux et procédés » (conductibilités électrique et thermique)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On veut une poignée de casserole qui ne brûle pas la main. Quel matériau choisir ?",
+      "choix": ["Du bois", "Du cuivre", "De l'aluminium", "De l'acier"],
+      "reponse": "Du bois",
+      "indice": "Cherche un matériau qui ne laisse pas passer la chaleur : un isolant thermique.",
+      "explication": "Les métaux conduisent bien la chaleur : la poignée serait brûlante. Le bois est un isolant thermique, la main ne chauffe pas.",
+      "verification": "BO 2024 : conductibilité thermique ; métaux (cuivre, aluminium, acier) bons conducteurs thermiques ; bois isolant.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-N-012", "intensite": "normal", "type": "ranger", "attendu": "3E-TE-08",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Matériaux et procédés » (étapes du cycle de vie : extraction, traitement, fabrication, assemblage, utilisation, fin de vie)",
+      "consigne": "Vélo en aluminium : range les étapes de sa vie dans l'ordre.",
+      "ordre": [
+        "Extraction de la bauxite (le minerai)",
+        "Traitement : production de l'aluminium",
+        "Fabrication des pièces du cadre",
+        "Assemblage du vélo",
+        "Utilisation par le cycliste",
+        "Fin de vie : recyclage de l'aluminium"
+      ],
+      "indice": "On sort d'abord le minerai de la terre ; le recyclage vient tout à la fin.",
+      "explication": "Le minerai est extrait, traité pour obtenir le métal, les pièces sont fabriquées puis assemblées. Le vélo est utilisé, puis, en fin de vie, son aluminium est recyclé.",
+      "verification": "Ordre du BO 2024 (extraction, traitement, fabrication, assemblage, utilisation, fin de vie), transport exclu ; l'aluminium se fabrique à partir de la bauxite et se recycle.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-N-013", "intensite": "normal", "type": "qcm", "attendu": "3E-TE-12",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le dépannage et la réparation » (sollicitations : flexion, torsion)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un plongeoir se plie vers le bas quand le plongeur monte dessus. Quelle sollicitation subit-il ?",
+      "choix": ["La flexion", "La torsion", "La dilatation", "La corrosion"],
+      "reponse": "La flexion",
+      "indice": "La planche se courbe sous le poids.",
+      "explication": "Une pièce qui se courbe sous une charge subit une flexion. La torsion, c'est quand on la tord comme un chiffon qu'on essore.",
+      "verification": "BO 2024 : sollicitations « flexion, torsion » ; dilatation et corrosion ne sont pas des sollicitations mécaniques.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-N-014", "intensite": "normal", "type": "trier", "attendu": "3E-TE-12",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le dépannage et la réparation » (procédés : ajout et enlèvement de matière, mise en forme : pliage, thermoformage ; découpe au laser, centre d'usinage, fabrication additive)",
+      "consigne": "Range chaque procédé.",
+      "bacs": ["Ajout de matière", "Enlèvement de matière", "Mise en forme"],
+      "cartes": [
+        { "texte": "Imprimante 3D", "bac": "Ajout de matière" },
+        { "texte": "Découpe au laser", "bac": "Enlèvement de matière" },
+        { "texte": "Centre d'usinage (fraisage)", "bac": "Enlèvement de matière" },
+        { "texte": "Perçage avec une perceuse", "bac": "Enlèvement de matière" },
+        { "texte": "Pliage d'une tôle", "bac": "Mise en forme" },
+        { "texte": "Thermoformage d'une plaque de plastique", "bac": "Mise en forme" }
+      ],
+      "indice": "Se demande-t-on si de la matière s'ajoute, s'enlève ou si la pièce est seulement déformée ?",
+      "explication": "L'imprimante 3D construit la pièce en ajoutant de la matière. Laser, usinage et perçage en enlèvent. Pliage et thermoformage déforment la pièce sans en ajouter ni en enlever.",
+      "verification": "Fabrication additive = ajout (fiche, erreur classique) ; découpe laser, usinage, perçage = enlèvement ; pliage, thermoformage = mise en forme (BO 2024).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-N-015", "intensite": "normal", "type": "qcm", "attendu": "3E-TE-12",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le dépannage et la réparation » (« Formuler des hypothèses expliquant le dysfonctionnement d'un objet technique »)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Ta lampe de poche ne s'allume plus. Quelle hypothèse faut-il tester en premier ?",
+      "choix": ["Les piles sont usées ou mal placées", "Le boîtier est trop léger", "La couleur du boîtier a changé", "Il faut tout de suite en racheter une"],
+      "reponse": "Les piles sont usées ou mal placées",
+      "indice": "Commence par la cause la plus simple et la plus probable à vérifier.",
+      "explication": "Une hypothèse doit expliquer la panne et pouvoir être testée facilement : changer ou replacer les piles se fait en quelques secondes.",
+      "verification": "Démarche de dépannage : hypothèse plausible et testable en premier (BO 2024 : « Formuler des hypothèses expliquant le dysfonctionnement ») ; la masse ou la couleur n'expliquent pas une panne.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-N-016", "intensite": "normal", "type": "paires", "attendu": "3E-TE-12",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le dépannage et la réparation » (découpe au laser, centre d'usinage, fabrication additive, thermoformage)",
+      "consigne": "Relie chaque procédé à la machine ou à la méthode qui le réalise.",
+      "paires": [
+        ["Fabrication additive", "Imprimante 3D"],
+        ["Découpe de précision d'une plaque", "Découpeuse laser"],
+        ["Usinage (fraisage, perçage)", "Centre d'usinage"],
+        ["Thermoformage", "Plaque chauffée mise en forme sur un moule"]
+      ],
+      "indice": "« Additive » veut dire qu'on ajoute : de la matière est déposée couche par couche.",
+      "explication": "Chaque procédé a sa machine : imprimante 3D pour l'ajout de matière, laser pour la découpe, centre d'usinage pour l'enlèvement, plaque chauffée sur un moule pour le thermoformage.",
+      "verification": "BO 2024 : « découpe au laser, centre d'usinage, fabrication additive (imprimante 3D) », mise en forme « thermoformage ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-N-017", "intensite": "normal", "type": "paires", "attendu": "3E-TE-12",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le dépannage et la réparation » (fiabilité, durabilité, réparabilité, recyclage des matériaux)",
+      "consigne": "Relie chaque mot à sa définition.",
+      "paires": [
+        ["Fiabilité", "Tombe rarement en panne"],
+        ["Durabilité", "Dure longtemps malgré l'usage"],
+        ["Réparabilité", "Facile à réparer"],
+        ["Recyclage", "La matière sert à fabriquer de nouveaux objets"]
+      ],
+      "indice": "Une pièce fiable évite la panne ; une pièce réparable se répare quand la panne a eu lieu.",
+      "explication": "Fiable : peu de pannes. Durable : longue durée de vie. Réparable : on peut remettre l'objet en état. Recyclage : la matière de l'objet en fin de vie est réutilisée.",
+      "verification": "BO 2024, connaissances : « fiabilité, durabilité, réparabilité » ; recyclage des matériaux ; définitions usuelles des manuels.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-N-018", "intensite": "normal", "type": "ranger", "attendu": "3E-TE-12",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le dépannage et la réparation » (« Proposer un protocole de dépannage puis de réparation »)",
+      "consigne": "Range les étapes d'un dépannage.",
+      "ordre": [
+        "Constater la panne",
+        "Formuler des hypothèses sur la cause",
+        "Tester les hypothèses, la plus simple d'abord",
+        "Réparer ou remplacer la pièce défaillante",
+        "Vérifier que l'objet fonctionne de nouveau"
+      ],
+      "indice": "On ne répare pas avant de savoir ce qui est cassé, et on contrôle à la fin.",
+      "explication": "On constate la panne, on imagine des causes possibles, on les teste, on répare, puis on vérifie que l'objet marche.",
+      "verification": "Démarche de dépannage (BO 2024 : formuler des hypothèses, protocole de dépannage puis de réparation) ; ordre des étapes proposé par le PO.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-N-019", "intensite": "normal", "type": "trier", "attendu": "3E-TE-12",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le dépannage et la réparation » (sécurité en atelier, équipements de protection individuelle)",
+      "consigne": "Est-ce un équipement de protection pour l'atelier ?",
+      "bacs": ["Équipement de protection", "Pas un équipement de protection"],
+      "cartes": [
+        { "texte": "Lunettes de protection", "bac": "Équipement de protection" },
+        { "texte": "Casque anti-bruit", "bac": "Équipement de protection" },
+        { "texte": "Gants de protection", "bac": "Équipement de protection" },
+        { "texte": "Écouteurs de musique", "bac": "Pas un équipement de protection" },
+        { "texte": "Casquette", "bac": "Pas un équipement de protection" },
+        { "texte": "Montre connectée", "bac": "Pas un équipement de protection" }
+      ],
+      "indice": "Un équipement de protection protège les yeux, les oreilles ou les mains des risques de l'atelier.",
+      "explication": "Lunettes, casque anti-bruit et gants protègent contre les projections, le bruit et les coupures. Écouteurs, casquette et montre ne protègent de rien en atelier.",
+      "verification": "BO 2024 : « équipements de protection individuelle » ; lunettes, protection auditive, gants : EPI usuels d'atelier.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-N-020", "intensite": "normal", "type": "qcm", "attendu": "3E-TE-15",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le choix des matériaux » (conductibilité thermique)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On veut le fond d'une casserole qui transmet bien la chaleur de la plaque aux aliments. Quel matériau choisir ?",
+      "choix": ["Aluminium", "Bois", "Polystyrène", "Verre"],
+      "reponse": "Aluminium",
+      "indice": "Il faut un matériau conducteur de la chaleur, pas un isolant.",
+      "explication": "L'aluminium est un métal : il conduit bien la chaleur. Le bois et le polystyrène isolent, le verre conduit mal la chaleur.",
+      "verification": "BO 2024 : conductibilité thermique ; métaux bons conducteurs ; bois, polystyrène, verre mauvais conducteurs thermiques.",
+      "chronoSecondes": 15, "statut": "relu"
+    },
+
+    {
+      "id": "3E-TE-P03-B-001", "intensite": "bouillant", "type": "qcm", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) » ; calcul : proposition du PO (fiche 3e technologie, Au-delà)",
+      "consigne": "Calcule la vitesse de sortie.",
+      "enonce": "Un pignon menant de 15 dents tourne à 240 tr/min. Il entraîne une roue menée de 45 dents. À quelle vitesse tourne la roue ?",
+      "choix": ["80 tr/min", "720 tr/min", "240 tr/min", "45 tr/min"],
+      "reponse": "80 tr/min",
+      "indice": "La roue a trois fois plus de dents que le pignon : elle fait trois fois moins de tours.",
+      "explication": ["Quand le pignon fait 1 tour, 15 dents passent : la roue de 45 dents fait 15 ÷ 45 = 1/3 de tour.", "240 × 15 ÷ 45 = 80 tr/min."],
+      "verification": "240 × 15 = 3 600 ; 3 600 ÷ 45 = 80 tr/min ; distracteur 720 = 240 × 45 ÷ 15 (rapport inversé).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-B-002", "intensite": "bouillant", "type": "saisie", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) » ; calcul : proposition du PO (fiche 3e technologie, Au-delà)",
+      "consigne": "Calcule la vitesse de la roue, en tr/min.",
+      "enonce": "Un pignon menant de 8 dents tourne à 120 tr/min. Il entraîne une roue menée de 24 dents. Combien de tours par minute fait la roue ?",
+      "reponse": "40", "reponsesAcceptees": ["40"], "clavier": "chiffres",
+      "indice": "La roue a plus de dents que le pignon : sa vitesse sera plus petite.",
+      "explication": ["Le rapport des nombres de dents est 8 ÷ 24 = 1/3.", "120 × 8 ÷ 24 = 40 tr/min."],
+      "verification": "120 × 8 = 960 ; 960 ÷ 24 = 40.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-B-003", "intensite": "bouillant", "type": "qcm", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) » ; calcul : proposition du PO (fiche 3e technologie, Au-delà)",
+      "consigne": "Calcule la vitesse de sortie.",
+      "enonce": "Un grand pignon menant de 40 dents tourne à 90 tr/min. Il entraîne une petite roue menée de 10 dents. À quelle vitesse tourne la petite roue ?",
+      "choix": ["360 tr/min", "22,5 tr/min", "90 tr/min", "400 tr/min"],
+      "reponse": "360 tr/min",
+      "indice": "La roue menée a quatre fois moins de dents : elle tourne quatre fois plus vite.",
+      "explication": ["Quand le pignon fait 1 tour, 40 dents passent : la roue de 10 dents fait 40 ÷ 10 = 4 tours.", "90 × 4 = 360 tr/min."],
+      "verification": "90 × 40 = 3 600 ; 3 600 ÷ 10 = 360 tr/min ; distracteur 22,5 = 90 × 10 ÷ 40 (rapport inversé).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-B-004", "intensite": "bouillant", "type": "qcm", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) » ; sens de rotation des engrenages : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quatre roues dentées A, B, C et D sont alignées et engrènent à la suite (A avec B, B avec C, C avec D). A tourne dans le sens des aiguilles d'une montre. Dans quel sens tourne D ?",
+      "choix": ["Sens inverse des aiguilles d'une montre", "Sens des aiguilles d'une montre", "Elle ne tourne pas", "Cela dépend du nombre de dents"],
+      "reponse": "Sens inverse des aiguilles d'une montre",
+      "indice": "Chaque contact entre deux roues inverse le sens. Combien y a-t-il de contacts de A à D ?",
+      "explication": "Il y a 3 contacts (A-B, B-C, C-D) : le sens est inversé 3 fois, donc D tourne à l'inverse de A.",
+      "verification": "A : horaire ; B : anti-horaire ; C : horaire ; D : anti-horaire. Le nombre de dents ne change pas le sens.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-B-005", "intensite": "bouillant", "type": "qcm", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) » ; calcul : proposition du PO (fiche 3e technologie, Au-delà)",
+      "consigne": "Calcule la vitesse de sortie et le sens.",
+      "enonce": "Une courroie simple (non croisée) relie une poulie motrice de 4 cm de diamètre, qui tourne à 1 200 tr/min, à une poulie réceptrice de 12 cm de diamètre. Que fait la poulie réceptrice ?",
+      "choix": ["400 tr/min, dans le même sens", "3 600 tr/min, dans le même sens", "400 tr/min, en sens inverse", "1 200 tr/min, dans le même sens"],
+      "reponse": "400 tr/min, dans le même sens",
+      "indice": "La poulie réceptrice est trois fois plus grande : elle tourne trois fois moins vite. Une courroie simple ne change pas le sens.",
+      "explication": ["La grande poulie fait moins de tours : 1 200 × 4 ÷ 12 = 400 tr/min.", "Avec une courroie simple, les deux poulies tournent dans le même sens."],
+      "verification": "1 200 × 4 = 4 800 ; 4 800 ÷ 12 = 400 ; distracteur 3 600 = 1 200 × 12 ÷ 4 (rapport inversé) ; courroie simple : même sens.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-B-006", "intensite": "bouillant", "type": "saisie", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) » ; calcul : proposition du PO (fiche 3e technologie, Au-delà)",
+      "consigne": "Calcule la vitesse de la roue, en tr/min.",
+      "enonce": "Sur un vélo, le plateau a 50 dents et le pignon de la roue arrière en a 20. Tu pédales à 60 tr/min. Combien de tours par minute fait la roue arrière ?",
+      "reponse": "150", "reponsesAcceptees": ["150"], "clavier": "chiffres",
+      "indice": "Pour un tour de pédalier, la chaîne fait passer 50 maillons : combien de tours pour le pignon de 20 dents ?",
+      "explication": ["Un tour de pédalier : 50 dents passent, le pignon de 20 dents fait 50 ÷ 20 = 2,5 tours.", "60 × 2,5 = 150 tr/min."],
+      "verification": "60 × 50 = 3 000 ; 3 000 ÷ 20 = 150.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-B-007", "intensite": "bouillant", "type": "qcm", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) » ; calcul : proposition du PO (fiche 3e technologie, Au-delà)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un pignon de 18 dents entraîne une roue de 54 dents. Quand la roue fait 1 tour, combien de tours fait le pignon ?",
+      "choix": ["3 tours", "Un tiers de tour", "36 tours", "18 tours"],
+      "reponse": "3 tours",
+      "indice": "Pendant un tour de la roue, 54 dents passent au point de contact.",
+      "explication": "Pour un tour de la roue, 54 dents passent ; le pignon n'a que 18 dents, il fait donc 54 ÷ 18 = 3 tours.",
+      "verification": "54 ÷ 18 = 3 ; le petit pignon tourne plus vite que la grande roue.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-B-008", "intensite": "bouillant", "type": "vrai-faux", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) » ; proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une roue dentée entraînée par un pignon qui a moins de dents qu'elle tourne plus lentement que ce pignon.",
+      "reponse": true,
+      "indice": "Pour un tour du pignon, la grande roue ne fait qu'une partie de tour.",
+      "explication": "La roue qui a plus de dents fait moins de tours que le pignon : elle tourne plus lentement.",
+      "verification": "Vitesse menée = vitesse menante × dents menantes ÷ dents menées ; si dents menées > dents menantes, le résultat est plus petit.",
+      "chronoSecondes": 7, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-B-009", "intensite": "bouillant", "type": "vrai-faux", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) » ; proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Deux roues dentées de 20 dents chacune, en contact, tournent à la même vitesse et dans le même sens.",
+      "reponse": false,
+      "indice": "Deux dents qui se poussent au point de contact vont dans des directions opposées.",
+      "explication": "Avec le même nombre de dents, la vitesse est la même, mais deux roues dentées en contact tournent en sens inverse.",
+      "verification": "20 ÷ 20 = 1 : même vitesse ; contact direct entre deux roues dentées : sens inverse.",
+      "chronoSecondes": 7, "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-B-010", "intensite": "bouillant", "type": "qcm", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) » ; rapport de transmission : proposition du PO (fiche 3e technologie, Au-delà)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le rapport de transmission est la vitesse de sortie divisée par la vitesse d'entrée. Un pignon de 20 dents entraîne une roue de 60 dents. Quel est le rapport de transmission ?",
+      "choix": ["1/3", "3", "1/2", "60"],
+      "reponse": "1/3",
+      "indice": "La roue de sortie tourne plus lentement que le pignon d'entrée : le rapport est inférieur à 1.",
+      "explication": "Sortie ÷ entrée = 20 ÷ 60 = 1/3 : la roue tourne trois fois moins vite que le pignon.",
+      "verification": "20 ÷ 60 = 1/3 ; distracteur 3 = 60 ÷ 20 (rapport inversé).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-B-011", "intensite": "bouillant", "type": "saisie", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) » ; calcul : proposition du PO (fiche 3e technologie, Au-delà)",
+      "consigne": "Calcule la vitesse finale, en tr/min.",
+      "enonce": "Un moteur fait tourner à 1 200 tr/min un pignon de 10 dents. Ce pignon entraîne une roue de 40 dents. Sur le même axe que cette roue est fixé un pignon de 12 dents, qui entraîne une roue de 36 dents. Combien de tours par minute fait la dernière roue ?",
+      "reponse": "100", "reponsesAcceptees": ["100"], "clavier": "chiffres",
+      "indice": "Fais-le en deux étapes : la roue de 40 dents et le pignon de 12 dents tournent à la même vitesse.",
+      "explication": ["Premier étage : 1 200 × 10 ÷ 40 = 300 tr/min (la roue de 40 dents et le pignon de 12 dents tournent à 300 tr/min).", "Deuxième étage : 300 × 12 ÷ 36 = 100 tr/min."],
+      "verification": "1 200 × 10 = 12 000 ; 12 000 ÷ 40 = 300 ; 300 × 12 = 3 600 ; 3 600 ÷ 36 = 100.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-B-012", "intensite": "bouillant", "type": "saisie", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) » ; calcul : proposition du PO (fiche 3e technologie, Au-delà)",
+      "consigne": "Calcule la vitesse de sortie, en tr/min.",
+      "enonce": "Un réducteur divise la vitesse par 6. Le moteur tourne à 3 000 tr/min à l'entrée du réducteur. Combien de tours par minute à la sortie ?",
+      "reponse": "500", "reponsesAcceptees": ["500"], "clavier": "chiffres",
+      "indice": "Diviser la vitesse par 6, c'est faire six fois moins de tours.",
+      "explication": "3 000 ÷ 6 = 500 tr/min : la sortie est plus lente que le moteur.",
+      "verification": "3 000 ÷ 6 = 500.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-B-013", "intensite": "bouillant", "type": "saisie", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) » (transformation de mouvement) ; exemple du système vis-écrou : hors liste du BO, expliqué dans l'énoncé",
+      "consigne": "Calcule la distance, en millimètres.",
+      "enonce": "Une vis a un pas de 2 mm : l'écrou avance de 2 mm à chaque tour de la vis. De combien de millimètres avance l'écrou après 5 tours ?",
+      "reponse": "10", "reponsesAcceptees": ["10"], "clavier": "chiffres",
+      "indice": "À chaque tour, l'écrou avance de la même longueur.",
+      "explication": "5 tours × 2 mm = 10 mm : la rotation de la vis est transformée en translation de l'écrou.",
+      "verification": "5 × 2 = 10 mm.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-B-014", "intensite": "bouillant", "type": "saisie", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) » (transformation de mouvement) ; exemple du pignon-crémaillère : hors liste du BO, expliqué dans l'énoncé",
+      "consigne": "Calcule la distance, en millimètres.",
+      "enonce": "Un pignon de 12 dents engrène avec une crémaillère dont les dents sont espacées de 5 mm. Le pignon fait 1 tour. De combien de millimètres avance la crémaillère ?",
+      "reponse": "60", "reponsesAcceptees": ["60"], "clavier": "chiffres",
+      "indice": "Pendant un tour, les 12 dents du pignon passent chacune devant une dent de la crémaillère.",
+      "explication": "12 dents passent, chacune sur 5 mm : la crémaillère avance de 12 × 5 = 60 mm.",
+      "verification": "12 × 5 = 60 mm.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-B-015", "intensite": "bouillant", "type": "qcm", "attendu": "3E-TE-15",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le choix des matériaux » ; sujet de référence DNB 2027, Q2 (choisir selon deux exigences) ; valeurs fictives",
+      "consigne": "Choisis le matériau qui respecte les deux exigences.",
+      "enonce": "Exigences : masse volumique inférieure à 3 g/cm³ et prix le plus bas. Matériau A : 2,7 g/cm³, 2 €/kg. Matériau B : 7,8 g/cm³, 1 €/kg. Matériau C : 1,2 g/cm³, 3 €/kg. Matériau D : 1,8 g/cm³, 12 €/kg.",
+      "choix": ["Matériau A", "Matériau B", "Matériau C", "Matériau D"],
+      "reponse": "Matériau A",
+      "indice": "Élimine d'abord ceux qui sont trop denses, puis compare les prix.",
+      "explication": "B est le moins cher mais trop dense (7,8 > 3). Parmi A, C et D, A est le moins cher.",
+      "verification": "A : 2,7 < 3, 2 €/kg ; B : 7,8 ≥ 3, éliminé ; C : 1,2 < 3, 3 €/kg ; D : 1,8 < 3, 12 €/kg ; 2 < 3 < 12 → A.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-B-016", "intensite": "bouillant", "type": "qcm", "attendu": "3E-TE-15",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le choix des matériaux » (conductibilités électrique et thermique) ; valeurs fictives",
+      "consigne": "Choisis le matériau qui respecte les deux exigences.",
+      "enonce": "Pour un manche d'outil chauffé : il doit supporter au moins 100 °C et isoler le mieux possible (plus la conductivité thermique est petite, mieux le matériau isole). A : conductivité 0,04, tient 80 °C. B : 0,2, tient 150 °C. C : 200, tient 600 °C. D : 0,15, tient 120 °C.",
+      "choix": ["Matériau A", "Matériau B", "Matériau C", "Matériau D"],
+      "reponse": "Matériau D",
+      "indice": "A est le meilleur isolant, mais tient-il assez de chaleur ?",
+      "explication": "A isole le mieux mais fond avant 100 °C. B, C et D supportent la chaleur ; parmi eux, D a la plus petite conductivité : il isole le mieux.",
+      "verification": "A : 80 < 100, éliminé ; B : 150 ≥ 100, 0,2 ; C : 600 ≥ 100, 200 ; D : 120 ≥ 100, 0,15 ; 0,15 < 0,2 < 200 → D.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-B-017", "intensite": "bouillant", "type": "qcm", "attendu": "3E-TE-12",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le dépannage et la réparation » (« Réaliser une pièce sur mesure pour réparer un objet technique » ; fabrication additive)",
+      "consigne": "Choisis le procédé le plus adapté.",
+      "enonce": "Une pièce en plastique de forme complexe et creuse s'est cassée dans un appareil. Il n'en existe plus en vente : on veut en fabriquer un seul exemplaire. Quel procédé choisir ?",
+      "choix": ["La fabrication additive (imprimante 3D)", "Le pliage d'une tôle", "La découpe laser d'une plaque plane", "L'usinage dans un bloc de métal massif"],
+      "reponse": "La fabrication additive (imprimante 3D)",
+      "indice": "Une forme creuse et complexe se construit plus facilement en ajoutant la matière couche par couche.",
+      "explication": "L'imprimante 3D fabrique une pièce unique, même creuse et de forme complexe. Le pliage et la découpe laser donnent des formes planes ou pliées, l'usinage dans un bloc gaspillerait beaucoup de matière.",
+      "verification": "BO 2024 : fabrication additive (imprimante 3D) pour une pièce sur mesure ; pliage et découpe laser : pièces planes ; creux complexe difficile à usiner.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-B-018", "intensite": "bouillant", "type": "trier", "attendu": "3E-TE-12",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le dépannage et la réparation » (sollicitations : flexion, torsion) ; traction et compression : usage courant des manuels, hors liste du BO, définies dans l'indice",
+      "consigne": "Quelle sollicitation subit chaque pièce ?",
+      "bacs": ["Traction", "Compression", "Flexion", "Torsion"],
+      "cartes": [
+        { "texte": "Câble qui retient la cabine d'un ascenseur", "bac": "Traction" },
+        { "texte": "Pied d'une table qui porte le plateau", "bac": "Compression" },
+        { "texte": "Étagère chargée de livres au milieu", "bac": "Flexion" },
+        { "texte": "Tournevis qu'on tourne pour serrer une vis", "bac": "Torsion" }
+      ],
+      "indice": "Étirée, écrasée, courbée ou tordue ?",
+      "explication": "Le câble est tiré (traction), le pied de table est écrasé (compression), l'étagère se courbe (flexion), la tige du tournevis est tordue (torsion).",
+      "verification": "Traction : étirement ; compression : écrasement ; flexion : courbure ; torsion : rotation d'une partie de la pièce par rapport à l'autre.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-B-019", "intensite": "bouillant", "type": "trous", "attendu": "3E-TE-07",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « mécanismes de transmission et de transformation de mouvements (engrenages, courroies, chaînes) » ; proposition du PO (fiche 3e technologie, Au-delà)",
+      "consigne": "Complète avec les bons mots.",
+      "texte": "Dans un engrenage, la roue qui a le plus de dents tourne ___ vite. Elle tourne dans le sens ___ de celui de la roue qui l'entraîne.",
+      "etiquettes": ["moins", "plus", "inverse", "même"],
+      "reponses": ["moins", "inverse"],
+      "indice": "Une roue qui a plus de dents fait moins de tours ; deux roues en contact se poussent en sens opposés.",
+      "explication": "Plus de dents : moins de tours, donc elle tourne moins vite. Deux roues dentées en contact tournent en sens inverse.",
+      "verification": "Vitesse menée = vitesse menante × dents menantes ÷ dents menées ; contact direct : sens inversé.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P03-B-020", "intensite": "bouillant", "type": "vrai-faux", "attendu": "3E-TE-12",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le dépannage et la réparation » (fiabilité, durabilité, réparabilité) ; proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un objet très facile à réparer est forcément très fiable.",
+      "reponse": false,
+      "indice": "Facile à réparer veut dire qu'on peut le remettre en état. Cela dit-il qu'il tombe rarement en panne ?",
+      "explication": "La réparabilité mesure la facilité à réparer, la fiabilité mesure la rareté des pannes. Un objet peut tomber souvent en panne tout en étant facile à réparer.",
+      "verification": "Fiabilité (peu de pannes) et réparabilité (facile à réparer) sont deux notions distinctes (BO 2024, connaissances).",
+      "chronoSecondes": 7, "statut": "relu"
+    }
+  ]
+}

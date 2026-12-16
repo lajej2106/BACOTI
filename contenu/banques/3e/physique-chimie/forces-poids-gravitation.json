@@ -1,0 +1,1357 @@
+{
+  "plateau": {
+    "id": "3e-physique-chimie-forces-poids-gravitation",
+    "titre": "Forces, poids et gravitation",
+    "niveau": "3e",
+    "matiere": "physique-chimie",
+    "attendus": [
+      "3E-PC-18",
+      "3E-PC-19",
+      "3E-PC-20"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-PC-P08-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Choisis l'unité du poids.",
+      "enonce": "Dans quelle unité exprime-t-on le poids d'un objet ?",
+      "choix": [
+        "le newton (N)",
+        "le kilogramme (kg)",
+        "le joule (J)",
+        "le watt (W)"
+      ],
+      "reponse": "le newton (N)",
+      "indice": "Le poids est une force : cherche l'unité des forces.",
+      "explication": "Le poids est une force ; une force s'exprime en newtons (N).",
+      "verification": "Unité d'une force dans le système international : le newton. Le kilogramme est l'unité de la masse, le joule celle de l'énergie, le watt celle de la puissance.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Choisis l'unité de la masse.",
+      "enonce": "Quelle est l'unité de la masse dans le système international ?",
+      "choix": [
+        "le newton (N)",
+        "le newton par kilogramme (N/kg)",
+        "le kilogramme (kg)",
+        "le mètre (m)"
+      ],
+      "reponse": "le kilogramme (kg)",
+      "indice": "Pense à ce qu'indique l'étiquette d'un paquet de farine.",
+      "explication": "La masse s'exprime en kilogrammes (kg). Le newton (N) est l'unité du poids, qui est une force.",
+      "verification": "Unité SI de masse : kg. Le newton mesure une force ; le N/kg mesure l'intensité de la pesanteur ; le mètre une longueur.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-N-003",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris le poids du sac, en newtons.",
+      "enonce": "Un sac a une masse de 5 kg. On prend g = 10 N/kg. Quel est son poids, en newtons ? (Exemple : 3 kg donnent 3 × 10 = 30 N.)",
+      "reponse": "50",
+      "reponsesAcceptees": [
+        "50"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le poids se calcule avec P = m × g.",
+      "explication": [
+        "P = m × g",
+        "P = 5 kg × 10 N/kg",
+        "P = 50 N"
+      ],
+      "verification": "5 × 10 = 50 ; kg × N/kg = N.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-N-004",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris le poids de l'élève, en newtons.",
+      "enonce": "Un élève a une masse de 50 kg. Sur Terre, g = 9,8 N/kg. Quel est son poids, en newtons ?",
+      "reponse": "490",
+      "reponsesAcceptees": [
+        "490"
+      ],
+      "clavier": "chiffres",
+      "indice": "P = m × g : multiplie la masse par l'intensité de la pesanteur.",
+      "explication": [
+        "P = m × g",
+        "P = 50 kg × 9,8 N/kg",
+        "P = 490 N"
+      ],
+      "verification": "50 × 9,8 = 490 ; 50 × 10 = 500 donnerait une valeur approchée, pas 490.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-N-005",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La masse d'un objet change quand on l'emmène sur la Lune.",
+      "reponse": false,
+      "indice": "La masse mesure la quantité de matière de l'objet.",
+      "explication": "Faux : la masse ne dépend pas de l'endroit, c'est le poids qui change. Un objet de 2 kg a une masse de 2 kg sur Terre comme sur la Lune.",
+      "verification": "La masse est une grandeur de l'objet (kg), invariante ; le poids dépend de g (BO 2020 : différence entre poids et masse).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-18",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un livre est posé immobile sur une table. La seule force qui s'exerce sur lui est son poids.",
+      "reponse": false,
+      "indice": "La table aussi agit sur le livre.",
+      "explication": "Faux : la table exerce aussi une force sur le livre (l'action du support, vers le haut). Elle compense le poids, et c'est pour cela que le livre ne bouge pas.",
+      "verification": "Le livre subit deux actions : la Terre (poids, à distance) et la table (action de contact).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-N-007",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris la masse de l'objet, en kilogrammes.",
+      "enonce": "Un objet a un poids de 196 N sur Terre (g = 9,8 N/kg). Quelle est sa masse, en kilogrammes ?",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche m dans P = m × g : on divise le poids par g.",
+      "explication": [
+        "P = m × g, donc m = P ÷ g",
+        "m = 196 N ÷ 9,8 N/kg",
+        "m = 20 kg"
+      ],
+      "verification": "196 ÷ 9,8 = 20 ; contrôle : 20 × 9,8 = 196.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-N-008",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris le poids de l'objet sur la Lune, en newtons.",
+      "enonce": "Un objet a une masse de 10 kg. Sur la Lune, g = 1,6 N/kg. Quel est son poids sur la Lune, en newtons ?",
+      "reponse": "16",
+      "reponsesAcceptees": [
+        "16"
+      ],
+      "clavier": "chiffres",
+      "indice": "Utilise P = m × g avec la valeur de g de la Lune.",
+      "explication": [
+        "P = m × g",
+        "P = 10 kg × 1,6 N/kg",
+        "P = 16 N"
+      ],
+      "verification": "10 × 1,6 = 16 ; kg × N/kg = N.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-N-009",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Associe chaque grandeur à son unité ou à son instrument.",
+      "paires": [
+        [
+          "la masse",
+          "le kilogramme (kg)"
+        ],
+        [
+          "le poids",
+          "le newton (N)"
+        ],
+        [
+          "l'intensité de la pesanteur g",
+          "le newton par kilogramme (N/kg)"
+        ],
+        [
+          "le poids se mesure avec",
+          "un dynamomètre"
+        ]
+      ],
+      "indice": "Le poids est une force ; la masse se mesure en kilogrammes.",
+      "explication": "La masse s'exprime en kg, le poids en N ; g en N/kg ; un dynamomètre mesure une force, donc un poids.",
+      "verification": "Unités SI : kg, N, N/kg ; dynamomètre = instrument de mesure des forces (BO 2020, thème 2).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-N-010",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-PC-18",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Trie les actions : au contact ou à distance ?",
+      "bacs": [
+        "Action de contact",
+        "Action à distance"
+      ],
+      "cartes": [
+        {
+          "texte": "une main pousse un chariot",
+          "bac": "Action de contact"
+        },
+        {
+          "texte": "un aimant attire un clou",
+          "bac": "Action à distance"
+        },
+        {
+          "texte": "la Terre attire une pomme",
+          "bac": "Action à distance"
+        },
+        {
+          "texte": "une corde retient un seau",
+          "bac": "Action de contact"
+        },
+        {
+          "texte": "le sol soutient un cartable posé",
+          "bac": "Action de contact"
+        },
+        {
+          "texte": "la Lune attire la mer (marées)",
+          "bac": "Action à distance"
+        }
+      ],
+      "indice": "Y a-t-il un contact entre les deux objets qui agissent l'un sur l'autre ?",
+      "explication": "Une action est de contact si les deux objets se touchent. L'attraction de la Terre (poids), d'un aimant ou de la Lune s'exerce à distance.",
+      "verification": "BO 2020 : « identifier les actions (de contact ou à distance) ». Poids et attraction magnétique : actions à distance ; poussée, tension d'une corde, appui du sol : actions de contact.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-18",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Choisis ce qui caractérise une force.",
+      "enonce": "Pour modéliser une force, quelles caractéristiques faut-il donner ?",
+      "choix": [
+        "sa masse et sa couleur",
+        "son point d'application, sa direction, son sens et sa valeur",
+        "sa valeur seulement",
+        "son point d'application et sa valeur seulement"
+      ],
+      "reponse": "son point d'application, sa direction, son sens et sa valeur",
+      "indice": "Une force se représente par une flèche : que faut-il savoir pour la dessiner ?",
+      "explication": "Une force a quatre caractéristiques : un point d'application, une direction, un sens et une valeur (en newtons).",
+      "verification": "BO 2020, thème 2 : modéliser par une force « point d'application, direction, sens, valeur ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Choisis la direction et le sens du poids.",
+      "enonce": "Quelle est la direction et le sens du poids d'un objet posé sur Terre ?",
+      "choix": [
+        "verticale, vers le haut",
+        "horizontale, vers la droite",
+        "horizontale, vers la gauche",
+        "verticale, vers le bas"
+      ],
+      "reponse": "verticale, vers le bas",
+      "indice": "Dans quel sens tombe un objet qu'on lâche ?",
+      "explication": "Le poids est dirigé suivant la verticale du lieu, vers le centre de la Terre, donc vers le bas.",
+      "verification": "Poids d'un objet : verticale du lieu, vers le bas (vers la Terre).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le poids d'un objet est la force d'attraction que la Terre exerce sur lui.",
+      "reponse": true,
+      "indice": "Pense à la Terre qui attire les objets vers elle.",
+      "explication": "Vrai : le poids est la force d'attraction exercée par la Terre sur l'objet (à distance).",
+      "verification": "BO 2020, thème 2 : force de pesanteur ; sur Terre, le poids est l'attraction de la Terre.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-N-014",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Complète avec les bonnes unités.",
+      "texte": "Dans P = m × g, le poids P s'exprime en ___, la masse m en ___ et g en ___.",
+      "etiquettes": [
+        "newtons (N)",
+        "kilogrammes (kg)",
+        "N/kg",
+        "joules (J)",
+        "mètres (m)"
+      ],
+      "reponses": [
+        "newtons (N)",
+        "kilogrammes (kg)",
+        "N/kg"
+      ],
+      "indice": "Le poids est une force ; g est un poids par kilogramme.",
+      "explication": "P en newtons, m en kilogrammes, g en N/kg : N = kg × N/kg.",
+      "verification": "Cohérence des unités : kg × N/kg = N.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-19",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Choisis la bonne conséquence.",
+      "enonce": "La force de gravitation entre deux objets A et B s'écrit F = G × mA × mB ÷ d² (G est une constante, d la distance). La masse de A double, la distance ne change pas. Que devient F ?",
+      "choix": [
+        "elle est multipliée par 2",
+        "elle est multipliée par 4",
+        "elle est divisée par 2",
+        "elle ne change pas"
+      ],
+      "reponse": "elle est multipliée par 2",
+      "indice": "mA est au numérateur, et la distance ne change pas.",
+      "explication": "F est proportionnelle à mA : si mA double, F double.",
+      "verification": "F' = G × (2 mA) × mB ÷ d² = 2 F.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-N-016",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-19",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Deux élèves assis côte à côte s'attirent par gravitation, mais cette force est bien trop petite pour qu'on la remarque.",
+      "reponse": true,
+      "indice": "Regarde la valeur de la constante G : elle est minuscule.",
+      "explication": "Vrai : tout objet qui a une masse attire les autres, mais avec des masses de quelques dizaines de kilogrammes la force est minuscule. On ne la remarque que pour des astres.",
+      "verification": "F = G × mA × mB ÷ d² avec G = 6,67 × 10⁻¹¹ : pour 50 kg et 60 kg à 1 m, F ≈ 2,0 × 10⁻⁷ N, ce qui est négligeable.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-N-017",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris la masse de l'objet sur la Lune, en kilogrammes.",
+      "enonce": "Sur Terre, un objet a une masse de 30 kg. Quelle est sa masse sur la Lune, en kilogrammes ?",
+      "reponse": "30",
+      "reponsesAcceptees": [
+        "30"
+      ],
+      "clavier": "chiffres",
+      "indice": "La masse ne dépend pas de l'endroit où l'on est.",
+      "explication": "La masse ne change pas : elle reste 30 kg. Ce qui change sur la Lune, c'est le poids.",
+      "verification": "Masse invariante ; poids sur la Lune : 30 × 1,6 = 48 N (non demandé) ; piège : 30 × 1,6 = 48 « kg ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-N-018",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Range ces astres du poids le plus faible au poids le plus fort d'un même objet.",
+      "ordre": [
+        "sur la Lune (g = 1,6 N/kg)",
+        "sur Mars (g = 3,7 N/kg)",
+        "sur la Terre (g = 9,8 N/kg)",
+        "sur Jupiter (g = 24,8 N/kg)"
+      ],
+      "indice": "Pour une même masse, le poids est proportionnel à g.",
+      "explication": "P = m × g : pour la même masse m, plus g est grand, plus le poids est grand. On range donc selon g : 1,6 < 3,7 < 9,8 < 24,8.",
+      "verification": "Pour m = 10 kg : 16 N, 37 N, 98 N, 248 N (valeurs de g données dans l'énoncé).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Choisis le poids.",
+      "enonce": "Un paquet a une masse de 2 kg. Sur Terre, g = 9,8 N/kg. Quel est son poids ?",
+      "choix": [
+        "0,2 N",
+        "19,6 N",
+        "11,8 N",
+        "7,8 N"
+      ],
+      "reponse": "19,6 N",
+      "indice": "P = m × g.",
+      "explication": [
+        "P = m × g",
+        "P = 2 kg × 9,8 N/kg",
+        "P = 19,6 N"
+      ],
+      "verification": "2 × 9,8 = 19,6. Pièges : 2 ÷ 9,8 ≈ 0,2 ; 2 + 9,8 = 11,8 ; 9,8 − 2 = 7,8.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Choisis la grandeur.",
+      "enonce": "Une balance de salle de bain affiche « 55 kg ». Quelle grandeur l'affichage donne-t-il ?",
+      "choix": [
+        "le poids",
+        "l'intensité de la pesanteur",
+        "la masse",
+        "la force de gravitation"
+      ],
+      "reponse": "la masse",
+      "indice": "Regarde l'unité affichée : le kilogramme.",
+      "explication": "Le kilogramme est l'unité de la masse : la balance affiche la masse. Le poids, lui, s'exprime en newtons.",
+      "verification": "kg = unité de masse ; N = unité de poids (P = 55 × 9,8 ≈ 539 N, non affiché).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris le poids, en newtons.",
+      "enonce": "Un paquet de sucre a une masse de 250 g. Sur Terre, g = 9,8 N/kg. Quel est son poids, en newtons ?",
+      "reponse": "2,45",
+      "reponsesAcceptees": [
+        "2,45"
+      ],
+      "clavier": "chiffres",
+      "indice": "Convertis d'abord la masse en kilogrammes.",
+      "explication": [
+        "250 g = 0,25 kg",
+        "P = m × g = 0,25 kg × 9,8 N/kg",
+        "P = 2,45 N"
+      ],
+      "verification": "0,25 × 9,8 = 2,45. Erreur classique : 250 × 9,8 = 2 450 (masse restée en grammes).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris le poids, en newtons.",
+      "enonce": "Une bouteille d'eau a une masse de 500 g. On prend g = 10 N/kg. Quel est son poids, en newtons ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "500 g, c'est une demi-fois le kilogramme.",
+      "explication": [
+        "500 g = 0,5 kg",
+        "P = 0,5 kg × 10 N/kg",
+        "P = 5 N"
+      ],
+      "verification": "0,5 × 10 = 5. Erreur classique : 500 × 10 = 5 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris le poids de l'astronaute sur la Lune, en newtons.",
+      "enonce": "Une astronaute a une masse de 60 kg. Sur la Lune, g = 1,6 N/kg. Quel est son poids sur la Lune, en newtons ?",
+      "reponse": "96",
+      "reponsesAcceptees": [
+        "96"
+      ],
+      "clavier": "chiffres",
+      "indice": "Sa masse reste 60 kg : c'est g qui change.",
+      "explication": [
+        "P = m × g",
+        "P = 60 kg × 1,6 N/kg",
+        "P = 96 N"
+      ],
+      "verification": "60 × 1,6 = 96 ; sur Terre, 60 × 9,8 = 588 N.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris la masse de l'objet, en kilogrammes.",
+      "enonce": "Sur Terre (g = 9,8 N/kg), un dynamomètre indique 588 N pour un objet. Quelle est la masse de cet objet, en kilogrammes ?",
+      "reponse": "60",
+      "reponsesAcceptees": [
+        "60"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le dynamomètre mesure un poids : on cherche m dans P = m × g.",
+      "explication": [
+        "m = P ÷ g",
+        "m = 588 N ÷ 9,8 N/kg",
+        "m = 60 kg"
+      ],
+      "verification": "588 ÷ 9,8 = 60 ; contrôle : 60 × 9,8 = 588.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris la masse de l'objet, en kilogrammes.",
+      "enonce": "Sur la Lune (g = 1,6 N/kg), un dynamomètre indique 80 N pour un objet. Quelle est sa masse, en kilogrammes ?",
+      "reponse": "50",
+      "reponsesAcceptees": [
+        "50"
+      ],
+      "clavier": "chiffres",
+      "indice": "m = P ÷ g, avec g de la Lune.",
+      "explication": [
+        "m = P ÷ g",
+        "m = 80 N ÷ 1,6 N/kg",
+        "m = 50 kg"
+      ],
+      "verification": "80 ÷ 1,6 = 50 ; contrôle : 50 × 1,6 = 80. Piège : 80 ÷ 9,8 ≈ 8,2 (g de la Terre).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Choisis le poids sur la Lune.",
+      "enonce": "Sur Terre (g = 9,8 N/kg), un objet pèse 49 N. Quel est son poids sur la Lune (g = 1,6 N/kg) ?",
+      "choix": [
+        "8 N",
+        "78,4 N",
+        "30,6 N",
+        "49 N"
+      ],
+      "reponse": "8 N",
+      "indice": "Trouve d'abord la masse de l'objet : elle ne change pas.",
+      "explication": [
+        "Masse : m = 49 ÷ 9,8 = 5 kg",
+        "Sur la Lune : P = 5 kg × 1,6 N/kg",
+        "P = 8 N"
+      ],
+      "verification": "49 ÷ 9,8 = 5 ; 5 × 1,6 = 8. Pièges : 49 × 1,6 = 78,4 ; 49 ÷ 1,6 ≈ 30,6 ; 49 (poids inchangé).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Choisis la bonne explication.",
+      "enonce": "Pourquoi un objet pèse-t-il moins sur la Lune que sur la Terre ?",
+      "choix": [
+        "La masse de l'objet diminue sur la Lune",
+        "L'attraction exercée par la Lune est plus faible que celle de la Terre",
+        "Il n'y a pas d'air sur la Lune",
+        "La Lune est plus loin du Soleil que la Terre"
+      ],
+      "reponse": "L'attraction exercée par la Lune est plus faible que celle de la Terre",
+      "indice": "Le poids est l'attraction exercée par l'astre sur lequel on se trouve.",
+      "explication": "La Lune a une masse bien plus petite que la Terre : elle attire moins, g est plus petit (1,6 N/kg au lieu de 9,8 N/kg). La masse de l'objet, elle, ne change pas.",
+      "verification": "g Lune = 1,6 N/kg < g Terre = 9,8 N/kg ; P = m × g avec m inchangée.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-B-008",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Sur Terre, un objet de masse 3 kg a un poids de 3 N.",
+      "reponse": false,
+      "indice": "Calcule P = m × g avec g = 9,8 N/kg.",
+      "explication": "Faux : P = 3 kg × 9,8 N/kg = 29,4 N. Le nombre est le même seulement si g valait 1 N/kg, ce qui n'est pas le cas.",
+      "verification": "3 × 9,8 = 29,4 N ≠ 3 N.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-19",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Choisis la conséquence.",
+      "enonce": "La force de gravitation vaut F = G × mA × mB ÷ d². Les masses ne changent pas, mais la distance d entre A et B est multipliée par 2. Que devient F ?",
+      "choix": [
+        "elle est divisée par 2",
+        "elle est multipliée par 2",
+        "elle est divisée par 4",
+        "elle est multipliée par 4"
+      ],
+      "reponse": "elle est divisée par 4",
+      "indice": "d est élevée au carré dans la formule, et placée en bas.",
+      "explication": "d devient 2d, donc d² devient 4 d² : F est divisée par 4.",
+      "verification": "F' = G mA mB ÷ (2d)² = F ÷ 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-19",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Choisis la conséquence.",
+      "enonce": "Dans F = G × mA × mB ÷ d², les deux masses mA et mB doublent, la distance ne change pas. Que devient F ?",
+      "choix": [
+        "elle est multipliée par 2",
+        "elle est divisée par 4",
+        "elle ne change pas",
+        "elle est multipliée par 4"
+      ],
+      "reponse": "elle est multipliée par 4",
+      "indice": "Chaque masse double : combien de fois en tout ?",
+      "explication": "mA devient 2 mA et mB devient 2 mB : le produit est multiplié par 2 × 2 = 4, donc F est multipliée par 4.",
+      "verification": "F' = G × 2 mA × 2 mB ÷ d² = 4 F.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-19",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Calcule la force de gravitation.",
+      "enonce": "Deux camions de 1 000 kg chacun sont à 10 m l'un de l'autre. Avec G = 6,67 × 10⁻¹¹ N·m²/kg² et F = G × mA × mB ÷ d², quelle est la force de gravitation entre eux ?",
+      "choix": [
+        "6,67 × 10⁻⁷ N",
+        "6,67 × 10⁻⁵ N",
+        "6,67 × 10⁻⁶ N",
+        "6,67 × 10⁻⁹ N"
+      ],
+      "reponse": "6,67 × 10⁻⁷ N",
+      "indice": "Calcule le produit des masses, puis d², puis divise ; attention à la puissance de dix.",
+      "explication": [
+        "F = G × mA × mB ÷ d²",
+        "F = 6,67 × 10⁻¹¹ × 1 000 × 1 000 ÷ 10²",
+        "F = 6,67 × 10⁻¹¹ × 10⁶ ÷ 100 = 6,67 × 10⁻⁷ N"
+      ],
+      "verification": "10⁶ ÷ 10² = 10⁴ ; 6,67 × 10⁻¹¹ × 10⁴ = 6,67 × 10⁻⁷ N. Pièges : d oubliée (ou d = 1 m), 6,67 × 10⁻⁵ N ; d non élevée au carré (÷ 10), 6,67 × 10⁻⁶ N.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-19",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Calcule la force de gravitation (2 chiffres significatifs).",
+      "enonce": "Deux personnes de 60 kg et de 50 kg sont à 1 m l'une de l'autre. Avec G = 6,67 × 10⁻¹¹ N·m²/kg² et F = G × mA × mB ÷ d², quelle est la force de gravitation entre elles ?",
+      "choix": [
+        "7,3 × 10⁻⁹ N",
+        "3 000 N",
+        "2,0 × 10⁻⁷ N",
+        "2,0 × 10⁻⁵ N"
+      ],
+      "reponse": "2,0 × 10⁻⁷ N",
+      "indice": "Multiplie 6,67 × 10⁻¹¹ par 60 puis par 50.",
+      "explication": [
+        "F = 6,67 × 10⁻¹¹ × 60 × 50 ÷ 1²",
+        "F = 6,67 × 10⁻¹¹ × 3 000",
+        "F ≈ 2,0 × 10⁻⁷ N"
+      ],
+      "verification": "6,67 × 3 000 = 20 010 ; 20 010 × 10⁻¹¹ = 2,001 × 10⁻⁷ N. Pièges : masses additionnées 110 × 6,67 × 10⁻¹¹ ≈ 7,3 × 10⁻⁹ N ; G oubliée : 3 000 N.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-B-013",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-19",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris par combien la force est divisée.",
+      "enonce": "Dans F = G × mA × mB ÷ d², la distance d est multipliée par 3, les masses ne changent pas. Par quel nombre la force F est-elle divisée ?",
+      "reponse": "9",
+      "reponsesAcceptees": [
+        "9"
+      ],
+      "clavier": "chiffres",
+      "indice": "d est au carré : calcule 3².",
+      "explication": [
+        "(3d)² = 9 d²",
+        "F est donc divisée par 9"
+      ],
+      "verification": "F' = F ÷ 3² = F ÷ 9.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-B-014",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-PC-18",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Associe chaque force à son origine.",
+      "paires": [
+        [
+          "le poids d'un objet",
+          "exercé par la Terre, à distance"
+        ],
+        [
+          "l'action d'une table sur un livre",
+          "exercée par le support, au contact"
+        ],
+        [
+          "la tension d'un fil qui retient un lustre",
+          "exercée par le fil, au contact"
+        ],
+        [
+          "l'attraction d'un aimant sur un clou",
+          "exercée par l'aimant, à distance"
+        ]
+      ],
+      "indice": "Demande-toi qui agit sur l'objet et s'il le touche.",
+      "explication": "Chaque force est exercée par un objet précis : la Terre (poids), la table (appui), le fil (tension), l'aimant (attraction magnétique). Le poids et l'aimant agissent à distance.",
+      "verification": "Modélisation par une force : quel objet agit sur lequel, au contact ou à distance (BO 2020, thème 2).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-B-015",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Trie ces grandeurs : changent-elles quand on passe de la Terre à la Lune ?",
+      "bacs": [
+        "Change sur la Lune",
+        "Ne change pas"
+      ],
+      "cartes": [
+        {
+          "texte": "le poids de l'objet",
+          "bac": "Change sur la Lune"
+        },
+        {
+          "texte": "la masse de l'objet",
+          "bac": "Ne change pas"
+        },
+        {
+          "texte": "l'intensité de la pesanteur g",
+          "bac": "Change sur la Lune"
+        },
+        {
+          "texte": "le volume de l'objet",
+          "bac": "Ne change pas"
+        },
+        {
+          "texte": "la force d'attraction exercée par l'astre sur l'objet",
+          "bac": "Change sur la Lune"
+        }
+      ],
+      "indice": "Le poids vient de l'attraction de l'astre ; la masse et le volume sont propres à l'objet.",
+      "explication": "Le poids, g et l'attraction de l'astre dépendent de l'astre. La masse et le volume appartiennent à l'objet : ils ne changent pas.",
+      "verification": "g Terre = 9,8 N/kg, g Lune = 1,6 N/kg ; m et V inchangés.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Terre : g = 9,8 N/kg ; Lune : g = 1,6 N/kg. Un même objet pèse environ combien de fois moins sur la Lune que sur Terre ?",
+      "choix": [
+        "2 fois",
+        "4 fois",
+        "6 fois",
+        "16 fois"
+      ],
+      "reponse": "6 fois",
+      "indice": "Divise g de la Terre par g de la Lune.",
+      "explication": [
+        "Pour une même masse, le rapport des poids est le rapport des g",
+        "9,8 ÷ 1,6 ≈ 6,1",
+        "Le poids est environ 6 fois plus petit sur la Lune"
+      ],
+      "verification": "9,8 ÷ 1,6 = 6,125 ≈ 6. Pièges : 9,8 − 1,6 = 8,2 ; 1,6 × 9,8 ≈ 15,7 ; 1,6 ÷ 9,8 ≈ 0,16.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-B-017",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris la masse, en kilogrammes.",
+      "enonce": "Sur Terre (g = 9,8 N/kg), un objet a un poids de 14,7 N. Quelle est sa masse, en kilogrammes ?",
+      "reponse": "1,5",
+      "reponsesAcceptees": [
+        "1,5"
+      ],
+      "clavier": "chiffres",
+      "indice": "m = P ÷ g.",
+      "explication": [
+        "m = P ÷ g",
+        "m = 14,7 N ÷ 9,8 N/kg",
+        "m = 1,5 kg"
+      ],
+      "verification": "14,7 ÷ 9,8 = 1,5 ; contrôle : 1,5 × 9,8 = 14,7.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-B-018",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris la masse, en grammes.",
+      "enonce": "Sur Terre (g = 9,8 N/kg), un dynamomètre indique 0,98 N pour un objet. Quelle est la masse de l'objet, en grammes ?",
+      "reponse": "100",
+      "reponsesAcceptees": [
+        "100"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule d'abord la masse en kilogrammes, puis convertis.",
+      "explication": [
+        "m = P ÷ g = 0,98 N ÷ 9,8 N/kg = 0,1 kg",
+        "0,1 kg = 100 g"
+      ],
+      "verification": "0,98 ÷ 9,8 = 0,1 kg ; 0,1 × 1 000 = 100 g.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris le poids total sur la Lune, en newtons.",
+      "enonce": "Sur la Lune (g = 1,6 N/kg), une astronaute de 60 kg porte un équipement de 20 kg. Quel est le poids total de l'astronaute et de son équipement, en newtons ?",
+      "reponse": "128",
+      "reponsesAcceptees": [
+        "128"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne d'abord les masses.",
+      "explication": [
+        "Masse totale : 60 + 20 = 80 kg",
+        "P = m × g = 80 kg × 1,6 N/kg",
+        "P = 128 N"
+      ],
+      "verification": "80 × 1,6 = 128 ; contrôle : 60 × 1,6 + 20 × 1,6 = 96 + 32 = 128.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-B-020",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Complète la phrase.",
+      "texte": "Sur la Lune, la masse d'un objet est ___ et son poids est ___ que sur Terre.",
+      "etiquettes": [
+        "inchangée",
+        "plus faible",
+        "nulle",
+        "plus grand"
+      ],
+      "reponses": [
+        "inchangée",
+        "plus faible"
+      ],
+      "indice": "La masse appartient à l'objet ; le poids vient de l'attraction de l'astre.",
+      "explication": "La masse est inchangée ; le poids est plus faible car g (1,6 N/kg) est plus petit que sur Terre (9,8 N/kg).",
+      "verification": "m identique ; P = m × g avec g Lune < g Terre.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-19",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (interaction gravitationnelle, force d'interaction gravitationnelle) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 2",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la formule.",
+      "enonce": "Deux corps A et B, de masses mA et mB, dont les centres sont distants de d, s'attirent. Quelle est l'expression de la valeur de la force de gravitation (G : constante de gravitation) ?",
+      "choix": [
+        "F = G × (mA + mB) ÷ d",
+        "F = G × mA × mB ÷ d²",
+        "F = G × mA × mB × d²",
+        "F = G × mA × mB ÷ d"
+      ],
+      "reponse": "F = G × mA × mB ÷ d²",
+      "indice": "La force augmente avec les masses et diminue quand la distance augmente, et d est élevée au carré.",
+      "explication": "La valeur de la force est F = G × mA × mB ÷ d² : produit des masses au numérateur, carré de la distance au dénominateur.",
+      "verification": "Loi de gravitation universelle (2de) : F = G mA mB / d². Les autres propositions ne respectent pas ces variations.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-19",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (interaction gravitationnelle, force d'interaction gravitationnelle) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 2",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis l'unité de G.",
+      "enonce": "Dans F = G × mA × mB ÷ d², F est en newtons (N), les masses en kilogrammes (kg) et d en mètres (m). Quelle est l'unité de la constante G ?",
+      "choix": [
+        "N·m²/kg²",
+        "N·kg/m²",
+        "N/kg",
+        "kg·m²/N"
+      ],
+      "reponse": "N·m²/kg²",
+      "indice": "Isole G : G = F × d² ÷ (mA × mB).",
+      "explication": "G = F × d² ÷ (mA × mB) : son unité est N × m² ÷ kg², soit N·m²/kg².",
+      "verification": "Analyse dimensionnelle de G = F d² / (mA mB) : N·m²/kg² (soit m³·kg⁻¹·s⁻²).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-19",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (interaction gravitationnelle, force d'interaction gravitationnelle) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 2",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la force Terre-Lune.",
+      "enonce": "G = 6,67 × 10⁻¹¹ N·m²/kg², masse de la Terre 5,97 × 10²⁴ kg, masse de la Lune 7,35 × 10²² kg, distance entre leurs centres 3,84 × 10⁸ m. Quelle est la valeur de la force de gravitation entre elles ?",
+      "choix": [
+        "1,98 × 10¹⁸ N",
+        "7,6 × 10¹¹ N",
+        "1,98 × 10²² N",
+        "1,98 × 10²⁰ N"
+      ],
+      "reponse": "1,98 × 10²⁰ N",
+      "indice": "F = G × mT × mL ÷ d², puis regroupe les puissances de dix.",
+      "explication": [
+        "F = 6,67 × 10⁻¹¹ × 5,97 × 10²⁴ × 7,35 × 10²² ÷ (3,84 × 10⁸)²",
+        "Numérateur ≈ 2,927 × 10³⁷ ; dénominateur ≈ 1,475 × 10¹⁷",
+        "F ≈ 1,98 × 10²⁰ N"
+      ],
+      "verification": "Calcul refait : 6,67e-11 × 5,97e24 × 7,35e22 ÷ (3,84e8)² ≈ 1,985 × 10²⁰ N (numérateur 2,927 × 10³⁷, d² = 1,475 × 10¹⁷). Pièges : d non élevée au carré donnerait 7,6 × 10²⁸ N ; les autres choix sont de mauvais ordres de grandeur.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-F-004",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-19",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (interaction gravitationnelle, force d'interaction gravitationnelle) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 2",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La Terre attire la Lune avec une force plus grande que celle avec laquelle la Lune attire la Terre, car la Terre est plus massive.",
+      "reponse": false,
+      "indice": "Regarde la formule : elle est symétrique en mA et mB.",
+      "explication": "Faux : l'interaction est réciproque. Les deux forces ont la même valeur, la même direction, mais des sens opposés. La Lune subit l'effet le plus visible parce qu'elle est moins massive.",
+      "verification": "F = G mT mL / d² est la même pour les deux ; forces de sens opposés (interaction réciproque).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-19",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (interaction gravitationnelle, force d'interaction gravitationnelle) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 2",
+      "notionSuperieure": "2de",
+      "consigne": "Écris g sur Terre (arrondi au dixième).",
+      "enonce": "À la surface d'un astre de masse M et de rayon R, l'attraction d'un objet de masse m est F = G × M × m ÷ R², et elle est voisine du poids m × g. Avec G = 6,67 × 10⁻¹¹ N·m²/kg², M = 5,97 × 10²⁴ kg et R = 6,37 × 10⁶ m pour la Terre, calcule g en N/kg, arrondi au dixième.",
+      "reponse": "9,8",
+      "reponsesAcceptees": [
+        "9,8"
+      ],
+      "clavier": "chiffres",
+      "indice": "Simplifie par m : m × g = G × M × m ÷ R², donc g = G × M ÷ R².",
+      "explication": [
+        "m × g = G × M × m ÷ R², donc g = G × M ÷ R²",
+        "g = 6,67 × 10⁻¹¹ × 5,97 × 10²⁴ ÷ (6,37 × 10⁶)²",
+        "g ≈ 9,81, soit 9,8 N/kg au dixième"
+      ],
+      "verification": "6,67e-11 × 5,97e24 = 3,982e14 ; (6,37e6)² = 4,058e13 ; rapport ≈ 9,81 N/kg.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-F-006",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-19",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (interaction gravitationnelle, force d'interaction gravitationnelle) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 2",
+      "notionSuperieure": "2de",
+      "consigne": "Écris g sur la Lune (arrondi au dixième).",
+      "enonce": "Même méthode que sur Terre : g = G × M ÷ R². Pour la Lune, M = 7,35 × 10²² kg et R = 1,74 × 10⁶ m, avec G = 6,67 × 10⁻¹¹ N·m²/kg². Calcule g en N/kg, arrondi au dixième.",
+      "reponse": "1,6",
+      "reponsesAcceptees": [
+        "1,6"
+      ],
+      "clavier": "chiffres",
+      "indice": "g = G × M ÷ R² ; attention au carré du rayon.",
+      "explication": [
+        "g = 6,67 × 10⁻¹¹ × 7,35 × 10²² ÷ (1,74 × 10⁶)²",
+        "g ≈ 4,90 × 10¹² ÷ 3,03 × 10¹²",
+        "g ≈ 1,62, soit 1,6 N/kg au dixième"
+      ],
+      "verification": "6,67e-11 × 7,35e22 = 4,902e12 ; (1,74e6)² = 3,028e12 ; rapport ≈ 1,62 N/kg.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-20",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (poids approché par la force d'interaction gravitationnelle) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 2",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne affirmation.",
+      "enonce": "Pourquoi peut-on écrire, à la surface de la Terre, que le poids d'un objet est voisin de la force de gravitation exercée par la Terre sur lui ?",
+      "choix": [
+        "Le poids est, à très peu près, l'attraction gravitationnelle exercée par la Terre sur l'objet",
+        "Le poids est une force électrique exercée par le sol",
+        "La masse de l'objet est égale à son poids",
+        "La force de gravitation est nulle à la surface de la Terre"
+      ],
+      "reponse": "Le poids est, à très peu près, l'attraction gravitationnelle exercée par la Terre sur l'objet",
+      "indice": "Compare g = 9,8 N/kg avec G × M ÷ R².",
+      "explication": "Le calcul de G × M ÷ R² pour la Terre donne environ 9,8 N/kg, la valeur de g : le poids est, à très peu près, la force gravitationnelle exercée par la Terre.",
+      "verification": "G M / R² ≈ 9,81 N/kg ≈ g : les deux valeurs sont voisines.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-19",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (interaction gravitationnelle, force d'interaction gravitationnelle) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 2",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la conséquence.",
+      "enonce": "Dans F = G × mA × mB ÷ d², la masse mA est multipliée par 2 et la distance d est multipliée par 3. Que devient F ?",
+      "choix": [
+        "elle est multipliée par 6",
+        "elle est multipliée par 2/3",
+        "elle est multipliée par 2/9",
+        "elle est multipliée par 9/2"
+      ],
+      "reponse": "elle est multipliée par 2/9",
+      "indice": "Multiplie l'effet de la masse (×2) par celui de d² (÷ 3²).",
+      "explication": [
+        "La masse mA donne un facteur 2",
+        "La distance donne un facteur 1/3² = 1/9",
+        "F est multipliée par 2 × 1/9 = 2/9"
+      ],
+      "verification": "F' = G × 2 mA × mB ÷ (3d)² = (2/9) F.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-18",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (modéliser une action par une force, principe d’inertie) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 2",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un objet en mouvement rectiligne uniforme est soumis à des forces qui se compensent (leur somme est nulle).",
+      "reponse": true,
+      "indice": "Que dit le principe d'inertie d'un objet dont la vitesse ne change pas ?",
+      "explication": "Vrai : d'après le principe d'inertie, si les forces qui s'exercent sur un objet se compensent, il est immobile ou en mouvement rectiligne uniforme, et réciproquement.",
+      "verification": "Principe d'inertie (2de) : mouvement rectiligne uniforme ou repos ⇔ somme des forces nulle.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-F-010",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-18",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (modéliser une action par une force, principe d’inertie) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 2",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un palet lancé sur une glace parfaitement lisse, sans aucune force qui s'exerce horizontalement, finit par s'arrêter tout seul.",
+      "reponse": false,
+      "indice": "Sans force, qu'est-ce qui pourrait changer sa vitesse ?",
+      "explication": "Faux : sans force horizontale, la somme des forces est nulle (le poids est compensé par le support) : le palet continue en ligne droite à vitesse constante. Dans la vie courante, il s'arrête à cause des frottements.",
+      "verification": "Principe d'inertie : forces qui se compensent ⇒ mouvement rectiligne uniforme.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-18",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (modéliser une action par une force, principe d’inertie) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 2",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne conclusion.",
+      "enonce": "Une voiture roule en ligne droite à 90 km/h constants sur une route horizontale. Que peut-on dire des forces qui s'exercent sur elle (poids, action de la route, force du moteur, frottements) ?",
+      "choix": [
+        "le moteur exerce une force plus grande que les frottements",
+        "il n'y a aucune force qui s'exerce sur la voiture",
+        "le poids est plus grand que l'action de la route",
+        "leur somme est nulle : elles se compensent"
+      ],
+      "reponse": "leur somme est nulle : elles se compensent",
+      "indice": "La vitesse et la direction sont constantes : applique le principe d'inertie.",
+      "explication": "Le mouvement est rectiligne et uniforme : d'après le principe d'inertie, les forces se compensent, leur somme est nulle.",
+      "verification": "Mouvement rectiligne uniforme ⇒ somme des forces = 0.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-F-012",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-18",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (modéliser une action par une force, principe d’inertie) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 2",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la valeur de la force de l'air, en newtons.",
+      "enonce": "Un parachutiste descend en ligne droite à vitesse constante. Son poids est de 800 N. Quelle est la valeur de la force de frottement de l'air, en newtons ?",
+      "reponse": "800",
+      "reponsesAcceptees": [
+        "800"
+      ],
+      "clavier": "chiffres",
+      "indice": "La vitesse est constante : que doivent faire les forces ?",
+      "explication": [
+        "La vitesse est constante, la trajectoire est rectiligne : les forces se compensent",
+        "Le poids (800 N, vers le bas) est compensé par la force de l'air (vers le haut)",
+        "La force de l'air vaut 800 N"
+      ],
+      "verification": "Principe d'inertie : somme des forces nulle, donc forces de même valeur et de sens opposés : 800 N.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-F-013",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-18",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur force, représentation d’une force) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 2",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la valeur de la force, en newtons.",
+      "enonce": "Un vecteur force est représenté par une flèche de 4 cm. L'échelle est : 1 cm représente 10 N. Quelle est la valeur de la force, en newtons ?",
+      "reponse": "40",
+      "reponsesAcceptees": [
+        "40"
+      ],
+      "clavier": "chiffres",
+      "indice": "La longueur de la flèche est proportionnelle à la valeur de la force.",
+      "explication": [
+        "4 cm × 10 N par cm",
+        "La valeur de la force est 40 N"
+      ],
+      "verification": "4 × 10 = 40 N. Piège : 4 ÷ 10 = 0,4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-F-014",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-19",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (interaction gravitationnelle, force d'interaction gravitationnelle) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 2",
+      "notionSuperieure": "2de",
+      "consigne": "Écris g sur Mars (arrondi au dixième).",
+      "enonce": "Pour Mars, M = 6,42 × 10²³ kg et R = 3,39 × 10⁶ m, avec G = 6,67 × 10⁻¹¹ N·m²/kg². Calcule g = G × M ÷ R², en N/kg, arrondi au dixième.",
+      "reponse": "3,7",
+      "reponsesAcceptees": [
+        "3,7"
+      ],
+      "clavier": "chiffres",
+      "indice": "g = G × M ÷ R² ; attention au carré du rayon.",
+      "explication": [
+        "g = 6,67 × 10⁻¹¹ × 6,42 × 10²³ ÷ (3,39 × 10⁶)²",
+        "g ≈ 4,28 × 10¹³ ÷ 1,149 × 10¹³",
+        "g ≈ 3,73, soit 3,7 N/kg au dixième"
+      ],
+      "verification": "6,67e-11 × 6,42e23 = 4,282e13 ; (3,39e6)² = 1,149e13 ; rapport ≈ 3,73 N/kg.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-19",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (interaction gravitationnelle, force d'interaction gravitationnelle) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 2",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la conséquence.",
+      "enonce": "Un satellite est à une distance 2R du centre de la Terre (R est le rayon de la Terre). Comparée à la force d'attraction qu'elle exercerait à la surface de la Terre (distance R), la force exercée par la Terre sur lui est...",
+      "choix": [
+        "divisée par 2",
+        "divisée par 4",
+        "multipliée par 4",
+        "inchangée"
+      ],
+      "reponse": "divisée par 4",
+      "indice": "Pense à d² : d double.",
+      "explication": [
+        "d passe de R à 2R, donc d² passe de R² à 4 R²",
+        "La force est divisée par 4"
+      ],
+      "verification": "F' = G M m ÷ (2R)² = F ÷ 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-F-016",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-PC-18",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (modéliser une action par une force, principe d’inertie) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 2",
+      "notionSuperieure": "2de",
+      "consigne": "Trie ces situations selon que les forces se compensent ou non.",
+      "bacs": [
+        "Les forces se compensent",
+        "Les forces ne se compensent pas"
+      ],
+      "cartes": [
+        {
+          "texte": "un parachutiste descend en ligne droite à vitesse constante",
+          "bac": "Les forces se compensent"
+        },
+        {
+          "texte": "une voiture accélère sur une route droite",
+          "bac": "Les forces ne se compensent pas"
+        },
+        {
+          "texte": "un livre est posé immobile sur une table",
+          "bac": "Les forces se compensent"
+        },
+        {
+          "texte": "une pierre tombe en accélérant (frottements négligés)",
+          "bac": "Les forces ne se compensent pas"
+        },
+        {
+          "texte": "un satellite tourne autour de la Terre sur une trajectoire circulaire",
+          "bac": "Les forces ne se compensent pas"
+        },
+        {
+          "texte": "un palet glisse en ligne droite à vitesse constante sur une glace lisse",
+          "bac": "Les forces se compensent"
+        }
+      ],
+      "indice": "Un mouvement rectiligne uniforme ou le repos : forces qui se compensent. Sinon, la vitesse change (valeur ou direction).",
+      "explication": "Si l'objet est immobile ou en mouvement rectiligne uniforme, les forces se compensent. Si sa vitesse change en valeur ou en direction (accélération, trajectoire courbe), elles ne se compensent pas.",
+      "verification": "Principe d'inertie et sa réciproque : somme nulle ⇔ repos ou mouvement rectiligne uniforme.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-F-017",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-PC-19",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (interaction gravitationnelle, force d'interaction gravitationnelle) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 2",
+      "notionSuperieure": "2de",
+      "consigne": "Associe chaque grandeur de la loi de gravitation à son unité.",
+      "paires": [
+        [
+          "la force F",
+          "le newton (N)"
+        ],
+        [
+          "la masse mA",
+          "le kilogramme (kg)"
+        ],
+        [
+          "la distance d",
+          "le mètre (m)"
+        ],
+        [
+          "la constante G",
+          "N·m²/kg²"
+        ]
+      ],
+      "indice": "Pour utiliser la formule, tout doit être en unités du système international.",
+      "explication": "F en newtons, les masses en kilogrammes, d en mètres et G en N·m²/kg² : c'est ce qui rend la formule cohérente.",
+      "verification": "Unités SI de F = G mA mB / d².",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-F-018",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-19",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (interaction gravitationnelle, force d'interaction gravitationnelle) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 2",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la distance en mètres.",
+      "enonce": "La distance entre la Terre et la Lune est de 384 000 km. Pour utiliser la loi de gravitation, il faut la distance en mètres. Écris-la en mètres (sans espace).",
+      "reponse": "384000000",
+      "reponsesAcceptees": [
+        "384000000"
+      ],
+      "clavier": "chiffres",
+      "indice": "1 km = 1 000 m.",
+      "explication": [
+        "1 km = 1 000 m",
+        "384 000 km × 1 000 = 384 000 000 m",
+        "soit 3,84 × 10⁸ m"
+      ],
+      "verification": "384 000 × 1 000 = 384 000 000 = 3,84 × 10⁸ m.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-19",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (interaction gravitationnelle, force d'interaction gravitationnelle) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 2",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule g sur la planète.",
+      "enonce": "Une planète a la même masse que la Terre mais un rayon deux fois plus grand. Sur Terre, g = 9,8 N/kg. Que vaut g à la surface de cette planète, avec g = G × M ÷ R² ?",
+      "choix": [
+        "2,45 N/kg",
+        "4,9 N/kg",
+        "19,6 N/kg",
+        "39,2 N/kg"
+      ],
+      "reponse": "2,45 N/kg",
+      "indice": "R est au carré au dénominateur.",
+      "explication": [
+        "Le rayon double : R² est multiplié par 4",
+        "g est divisé par 4",
+        "g = 9,8 ÷ 4 = 2,45 N/kg"
+      ],
+      "verification": "9,8 ÷ 4 = 2,45. Pièges : 9,8 ÷ 2 = 4,9 ; 9,8 × 2 = 19,6 ; 9,8 × 4 = 39,2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P08-F-020",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-19",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (interaction gravitationnelle, force d'interaction gravitationnelle) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 2",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la force Soleil-Terre.",
+      "enonce": "G = 6,67 × 10⁻¹¹ N·m²/kg², masse du Soleil 1,99 × 10³⁰ kg, masse de la Terre 5,97 × 10²⁴ kg, distance Soleil-Terre 1,50 × 10¹¹ m. Quelle est la valeur de la force de gravitation exercée par le Soleil sur la Terre ?",
+      "choix": [
+        "3,52 × 10³³ N",
+        "5,28 × 10²² N",
+        "3,52 × 10²² N",
+        "3,52 × 10¹¹ N"
+      ],
+      "reponse": "3,52 × 10²² N",
+      "indice": "F = G × mS × mT ÷ d² ; calcule d'abord d².",
+      "explication": [
+        "F = 6,67 × 10⁻¹¹ × 1,99 × 10³⁰ × 5,97 × 10²⁴ ÷ (1,50 × 10¹¹)²",
+        "Numérateur ≈ 7,92 × 10⁴⁴ ; dénominateur = 2,25 × 10²²",
+        "F ≈ 3,52 × 10²² N"
+      ],
+      "verification": "6,67e-11 × 1,99e30 × 5,97e24 ≈ 7,924e44 ; (1,5e11)² = 2,25e22 ; quotient ≈ 3,52e22 N. Piège : d non élevée au carré donnerait 5,28 × 10³³ N.",
+      "statut": "relu"
+    }
+  ]
+}

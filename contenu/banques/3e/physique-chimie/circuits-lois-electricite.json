@@ -1,0 +1,1224 @@
+{
+  "plateau": {
+    "id": "3e-physique-chimie-circuits-lois-electricite",
+    "titre": "Circuits et lois de l'électricité",
+    "niveau": "3e",
+    "matiere": "physique-chimie",
+    "attendus": [
+      "3E-PC-25",
+      "3E-PC-26",
+      "3E-PC-28"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-PC-P10-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées",
+      "consigne": "Choisis le type de montage.",
+      "enonce": "Une pile, une lampe L1 et une lampe L2 sont placées dans une seule boucle, l'une à la suite de l'autre. Comment L1 et L2 sont-elles montées ?",
+      "choix": [
+        "en série",
+        "en dérivation",
+        "en court-circuit"
+      ],
+      "reponse": "en série",
+      "indice": "Combien de chemins le courant peut-il suivre dans cette boucle ?",
+      "explication": "Il n'y a qu'un seul chemin pour le courant, sans nœud : les deux lampes sont en série.",
+      "verification": "Série = un seul chemin, dipôles les uns à la suite des autres ; dérivation = plusieurs branches reliées par des nœuds.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans un circuit en série, l'intensité du courant est la même en tout point du circuit.",
+      "reponse": true,
+      "indice": "Le courant ne s'use pas en traversant une lampe.",
+      "explication": "Dans un circuit en série, le courant n'a qu'un seul chemin : son intensité est la même avant et après chaque dipôle.",
+      "verification": "Unicité de l'intensité dans un circuit en série (programme du cycle 4).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-N-003",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées",
+      "consigne": "Écris l'intensité qui traverse L2, en ampères (A).",
+      "enonce": "Deux lampes L1 et L2 sont montées en série avec une pile. L'intensité qui traverse L1 est de 0,25 A. Quelle est l'intensité qui traverse L2 ? (Exemple : si L1 est traversée par 0,1 A, L2 l'est aussi par 0,1 A.)",
+      "reponse": "0,25",
+      "reponsesAcceptees": [
+        "0,25"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le courant ne s'use pas dans un circuit en série.",
+      "explication": [
+        "Les lampes sont en série.",
+        "L'intensité est la même en tout point.",
+        "I2 = I1 = 0,25 A"
+      ],
+      "verification": "Série : I2 = I1 = 0,25 A. Erreur classique : croire que L2 reçoit moins que L1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-N-004",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées",
+      "consigne": "Écris la tension aux bornes de L2, en volts (V).",
+      "enonce": "Une pile de 9 V alimente deux lampes L1 et L2 montées en série. La tension aux bornes de L1 est de 4 V. Quelle est la tension aux bornes de L2 ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Les tensions aux bornes des dipôles en série s'ajoutent pour donner la tension de la pile.",
+      "explication": [
+        "En série : U pile = U1 + U2",
+        "9 V = 4 V + U2",
+        "U2 = 9 − 4 = 5 V"
+      ],
+      "verification": "9 − 4 = 5 ; contrôle : 4 + 5 = 9. Piège : répondre 9 V (tension de la pile) ou 13 V (9 + 4).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées",
+      "consigne": "Choisis la tension aux bornes de chaque lampe.",
+      "enonce": "Deux lampes sont montées en dérivation aux bornes d'une pile de 6 V. Quelle est la tension aux bornes de chaque lampe ?",
+      "choix": [
+        "3 V",
+        "6 V",
+        "12 V",
+        "0 V"
+      ],
+      "reponse": "6 V",
+      "indice": "En dérivation, chaque branche est reliée directement aux deux bornes de la pile.",
+      "explication": "En dérivation, la tension est la même aux bornes de chaque branche (unicité des tensions) : elle est égale à celle de la pile, soit 6 V.",
+      "verification": "Unicité des tensions en dérivation : U1 = U2 = U pile = 6 V. Pièges : 6 ÷ 2 = 3 (partage comme en série) ; 6 × 2 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-N-006",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées",
+      "consigne": "Écris l'intensité qui traverse L2, en ampères (A).",
+      "enonce": "Deux lampes L1 et L2 sont montées en dérivation. L'intensité dans la branche principale est de 0,9 A et celle qui traverse L1 est de 0,35 A. Quelle est l'intensité qui traverse L2 ?",
+      "reponse": "0,55",
+      "reponsesAcceptees": [
+        "0,55"
+      ],
+      "clavier": "chiffres",
+      "indice": "Dans la branche principale, l'intensité est la somme des intensités des deux branches.",
+      "explication": [
+        "Dérivation : I principale = I1 + I2",
+        "0,9 A = 0,35 A + I2",
+        "I2 = 0,9 − 0,35 = 0,55 A"
+      ],
+      "verification": "0,9 − 0,35 = 0,55 ; contrôle : 0,35 + 0,55 = 0,90. Piège : répondre 0,9 A (intensité de la branche principale).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-N-007",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées (loi d'Ohm écrite U = R × I comme dans les manuels)",
+      "consigne": "Écris la tension aux bornes du conducteur ohmique, en volts (V).",
+      "enonce": "Un conducteur ohmique de résistance R = 20 Ω est traversé par un courant de 0,3 A. Quelle est la tension à ses bornes ? (Exemple : R = 10 Ω et I = 0,2 A donnent U = 10 × 0,2 = 2 V.)",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Loi d'Ohm : U = R × I.",
+      "explication": [
+        "Loi d'Ohm : U = R × I",
+        "U = 20 Ω × 0,3 A",
+        "U = 6 V"
+      ],
+      "verification": "20 × 0,3 = 6 ; Ω × A = V.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées (loi d'Ohm écrite U = R × I comme dans les manuels)",
+      "consigne": "Choisis la loi d'Ohm.",
+      "enonce": "Pour un conducteur ohmique de résistance R, traversé par un courant d'intensité I, sous la tension U, quelle relation est la loi d'Ohm ?",
+      "choix": [
+        "U = R × I",
+        "U = R + I",
+        "U = R ÷ I",
+        "U = I ÷ R"
+      ],
+      "reponse": "U = R × I",
+      "indice": "Les unités : 1 V = 1 Ω × 1 A.",
+      "explication": "La tension aux bornes d'un conducteur ohmique est proportionnelle à l'intensité : U = R × I.",
+      "verification": "Loi d'Ohm U = R × I ; les autres relations ne donnent pas des volts avec R en ohms et I en ampères.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées (loi d'Ohm écrite U = R × I comme dans les manuels)",
+      "consigne": "Écris l'intensité du courant, en ampères (A).",
+      "enonce": "Un conducteur ohmique de résistance R = 60 Ω est soumis à une tension de 12 V. Quelle intensité le traverse ?",
+      "reponse": "0,2",
+      "reponsesAcceptees": [
+        "0,2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Dans U = R × I, on cherche I : I = U ÷ R.",
+      "explication": [
+        "U = R × I donc I = U ÷ R",
+        "I = 12 V ÷ 60 Ω",
+        "I = 0,2 A"
+      ],
+      "verification": "12 ÷ 60 = 0,2 ; contrôle : 60 × 0,2 = 12 V.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-N-010",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées (loi d'Ohm écrite U = R × I comme dans les manuels)",
+      "consigne": "Écris la résistance du conducteur, en ohms (Ω).",
+      "enonce": "Un conducteur ohmique est soumis à une tension de 9 V et il est traversé par un courant de 0,03 A. Quelle est sa résistance ?",
+      "reponse": "300",
+      "reponsesAcceptees": [
+        "300"
+      ],
+      "clavier": "chiffres",
+      "indice": "Dans U = R × I, on cherche R : R = U ÷ I.",
+      "explication": [
+        "U = R × I donc R = U ÷ I",
+        "R = 9 V ÷ 0,03 A",
+        "R = 300 Ω"
+      ],
+      "verification": "9 ÷ 0,03 = 300 ; contrôle : 300 × 0,03 = 9 V.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées (loi d'Ohm écrite U = R × I comme dans les manuels)",
+      "consigne": "Choisis l'unité de la résistance.",
+      "enonce": "Dans quelle unité exprime-t-on la résistance d'un conducteur ohmique ?",
+      "choix": [
+        "l'ohm (Ω)",
+        "le volt (V)",
+        "l'ampère (A)",
+        "le watt (W)"
+      ],
+      "reponse": "l'ohm (Ω)",
+      "indice": "Cette unité porte le nom du physicien de la loi qui relie U, R et I.",
+      "explication": "La résistance se mesure en ohms, de symbole Ω. Le volt mesure la tension, l'ampère l'intensité, le watt la puissance.",
+      "verification": "Unités du Système international : R en Ω, U en V, I en A, P en W.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-N-012",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées (loi d'Ohm écrite U = R × I comme dans les manuels)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Sous la même tension, un conducteur ohmique de résistance plus grande est traversé par un courant plus petit.",
+      "reponse": true,
+      "indice": "Dans I = U ÷ R, que devient I quand R augmente et que U ne change pas ?",
+      "explication": "I = U ÷ R : si R augmente, I diminue. Exemple sous 12 V : 60 Ω donnent 0,2 A, 120 Ω donnent 0,1 A.",
+      "verification": "12 ÷ 60 = 0,2 A ; 12 ÷ 120 = 0,1 A : I diminue quand R augmente.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-N-013",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées",
+      "consigne": "Complète la phrase sur le montage en série.",
+      "texte": "Dans un circuit en série, la ___ est la même en tout point et les ___ s'ajoutent.",
+      "etiquettes": [
+        "intensité",
+        "tensions",
+        "intensités"
+      ],
+      "reponses": [
+        "intensité",
+        "tensions"
+      ],
+      "indice": "Une seule boucle : une grandeur reste la même, l'autre se partage.",
+      "explication": "En série : unicité de l'intensité et additivité des tensions. L'additivité des intensités concerne la dérivation.",
+      "verification": "Série : I identique partout ; U générateur = U1 + U2 + … (programme du cycle 4).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-N-014",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées",
+      "consigne": "Complète la phrase sur le montage en dérivation.",
+      "texte": "En dérivation, la ___ aux bornes de chaque branche est la même, et les ___ dans les branches s'ajoutent.",
+      "etiquettes": [
+        "tension",
+        "intensités",
+        "tensions"
+      ],
+      "reponses": [
+        "tension",
+        "intensités"
+      ],
+      "indice": "Chaque branche est reliée aux deux mêmes points du circuit.",
+      "explication": "En dérivation : unicité des tensions et additivité des intensités (I principale = I1 + I2).",
+      "verification": "Dérivation : U identique aux bornes de chaque branche ; I principale = somme des I des branches.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-N-015",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées",
+      "consigne": "Relie chaque grandeur à son unité.",
+      "paires": [
+        [
+          "Tension",
+          "volt (V)"
+        ],
+        [
+          "Intensité",
+          "ampère (A)"
+        ],
+        [
+          "Résistance",
+          "ohm (Ω)"
+        ],
+        [
+          "Puissance",
+          "watt (W)"
+        ]
+      ],
+      "indice": "Ce sont les unités du Système international.",
+      "explication": "Tension en volts, intensité en ampères, résistance en ohms, puissance en watts.",
+      "verification": "Unités du Système international : V, A, Ω, W.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-28",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées",
+      "consigne": "Choisis ce qui se passe.",
+      "enonce": "Un fil de cuivre relie directement les deux bornes d'une pile, sans aucun autre dipôle entre elles. Que se passe-t-il ?",
+      "choix": [
+        "L'intensité devient très grande et le fil peut chauffer",
+        "La pile se recharge",
+        "Le courant s'arrête sans aucun risque",
+        "Rien ne change, car le fil ne contient pas de lampe"
+      ],
+      "reponse": "L'intensité devient très grande et le fil peut chauffer",
+      "indice": "Sans dipôle, rien ne limite le courant.",
+      "explication": "C'est un court-circuit : l'intensité devient très grande, ce qui échauffe les fils et peut provoquer un incendie ou des brûlures.",
+      "verification": "Règle de sécurité : éviter le court-circuit, qui produit une intensité très grande (I = U ÷ R avec R presque nulle).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-28",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un fusible ou un disjoncteur protège une installation en coupant le courant quand l'intensité devient trop grande.",
+      "reponse": true,
+      "indice": "Pense à ce qu'il se passe quand le disjoncteur « saute ».",
+      "explication": "Fusible et disjoncteur sont des protections : ils coupent le circuit quand l'intensité dépasse leur valeur limite, ce qui évite l'échauffement des fils.",
+      "verification": "Règle de sécurité : protection contre les intensités trop grandes (court-circuit, surcharge).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-N-019",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées",
+      "consigne": "Écris la tension aux bornes de L3, en volts (V).",
+      "enonce": "Un générateur de 12 V alimente trois lampes en série. Les tensions aux bornes de L1 et de L2 sont de 3,5 V et de 4,5 V. Quelle est la tension aux bornes de L3 ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne d'abord les deux tensions connues.",
+      "explication": [
+        "En série : U générateur = U1 + U2 + U3",
+        "12 = 3,5 + 4,5 + U3",
+        "U3 = 12 − 8 = 4 V"
+      ],
+      "verification": "3,5 + 4,5 = 8 ; 12 − 8 = 4 ; contrôle : 3,5 + 4,5 + 4 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées",
+      "consigne": "Écris l'intensité dans la branche principale, en ampères (A).",
+      "enonce": "Deux dipôles sont montés en dérivation. L'intensité dans la première branche est de 0,4 A et dans la seconde de 0,25 A. Quelle est l'intensité dans la branche principale ?",
+      "reponse": "0,65",
+      "reponsesAcceptees": [
+        "0,65"
+      ],
+      "clavier": "chiffres",
+      "indice": "Dans la branche principale, le courant se partage ensuite entre les deux branches.",
+      "explication": [
+        "Dérivation : I principale = I1 + I2",
+        "I = 0,4 A + 0,25 A",
+        "I = 0,65 A"
+      ],
+      "verification": "0,4 + 0,25 = 0,65 ; contrôle : 0,65 − 0,25 = 0,4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées (loi d'Ohm écrite U = R × I comme dans les manuels); niveau Bouillant : proposition du PO (fiche d'attendus, § Au-delà et générateurs)",
+      "consigne": "Écris la tension, en volts (V).",
+      "enonce": "Un conducteur ohmique de résistance R = 100 Ω est traversé par un courant de 50 mA. Quelle est la tension à ses bornes ? (Rappel : 1 mA = 0,001 A.)",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Convertis d'abord les milliampères en ampères.",
+      "explication": [
+        "50 mA = 0,05 A",
+        "U = R × I = 100 × 0,05",
+        "U = 5 V"
+      ],
+      "verification": "100 × 0,05 = 5 V. Erreur classique : 100 × 50 = 5 000 sans convertir.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées (loi d'Ohm écrite U = R × I comme dans les manuels); niveau Bouillant : proposition du PO (fiche d'attendus, § Au-delà et générateurs)",
+      "consigne": "Écris la tension, en volts (V).",
+      "enonce": "Un conducteur ohmique de résistance R = 220 Ω est traversé par un courant de 20 mA. Quelle est la tension à ses bornes ?",
+      "reponse": "4,4",
+      "reponsesAcceptees": [
+        "4,4"
+      ],
+      "clavier": "chiffres",
+      "indice": "20 mA, c'est 0,02 A.",
+      "explication": [
+        "20 mA = 0,02 A",
+        "U = R × I = 220 × 0,02",
+        "U = 4,4 V"
+      ],
+      "verification": "220 × 0,02 = 4,4 V.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées (loi d'Ohm écrite U = R × I comme dans les manuels); niveau Bouillant : proposition du PO (fiche d'attendus, § Au-delà et générateurs)",
+      "consigne": "Écris l'intensité, en milliampères (mA).",
+      "enonce": "Un conducteur ohmique de résistance R = 150 Ω est soumis à une tension de 4,5 V. Quelle intensité le traverse, en milliampères ? (1 A = 1 000 mA.)",
+      "reponse": "30",
+      "reponsesAcceptees": [
+        "30"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule d'abord I en ampères, puis convertis.",
+      "explication": [
+        "I = U ÷ R = 4,5 ÷ 150 = 0,03 A",
+        "0,03 A = 30 mA"
+      ],
+      "verification": "4,5 ÷ 150 = 0,03 ; 0,03 × 1 000 = 30 mA ; contrôle : 150 × 0,03 = 4,5 V.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées (loi d'Ohm écrite U = R × I comme dans les manuels); niveau Bouillant : proposition du PO (fiche d'attendus, § Au-delà et générateurs)",
+      "consigne": "Écris la résistance, en ohms (Ω).",
+      "enonce": "Un conducteur ohmique soumis à une tension de 6 V est traversé par un courant de 15 mA. Quelle est sa résistance ?",
+      "reponse": "400",
+      "reponsesAcceptees": [
+        "400"
+      ],
+      "clavier": "chiffres",
+      "indice": "15 mA, c'est 0,015 A.",
+      "explication": [
+        "15 mA = 0,015 A",
+        "R = U ÷ I = 6 ÷ 0,015",
+        "R = 400 Ω"
+      ],
+      "verification": "6 ÷ 0,015 = 400 ; contrôle : 400 × 0,015 = 6 V.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées (loi d'Ohm écrite U = R × I comme dans les manuels); niveau Bouillant : proposition du PO (fiche d'attendus, § Au-delà et générateurs)",
+      "consigne": "Écris la résistance, en ohms (Ω).",
+      "enonce": "Une tension de 9 V est appliquée à un conducteur ohmique qui est traversé par un courant de 45 mA. Quelle est sa résistance ?",
+      "reponse": "200",
+      "reponsesAcceptees": [
+        "200"
+      ],
+      "clavier": "chiffres",
+      "indice": "45 mA, c'est 0,045 A.",
+      "explication": [
+        "45 mA = 0,045 A",
+        "R = U ÷ I = 9 ÷ 0,045",
+        "R = 200 Ω"
+      ],
+      "verification": "9 ÷ 0,045 = 200 ; contrôle : 200 × 0,045 = 9 V.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées (loi d'Ohm écrite U = R × I comme dans les manuels); niveau Bouillant : proposition du PO (fiche d'attendus, § Au-delà et générateurs)",
+      "consigne": "Choisis la bonne conversion.",
+      "enonce": "Une intensité de 250 mA est égale à :",
+      "choix": [
+        "0,25 A",
+        "2,5 A",
+        "25 A",
+        "0,025 A"
+      ],
+      "reponse": "0,25 A",
+      "indice": "1 mA = 0,001 A : on divise par 1 000.",
+      "explication": "250 mA ÷ 1 000 = 0,25 A.",
+      "verification": "250 × 0,001 = 0,25 ; contrôle : 0,25 × 1 000 = 250 mA.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées (loi d'Ohm écrite U = R × I comme dans les manuels); niveau Bouillant : proposition du PO (fiche d'attendus, § Au-delà et générateurs)",
+      "consigne": "Écris l'intensité, en milliampères (mA).",
+      "enonce": "Un conducteur ohmique de résistance R = 470 Ω est soumis à une tension de 9,4 V. Quelle intensité le traverse, en milliampères ?",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule I en ampères avec I = U ÷ R, puis convertis en mA.",
+      "explication": [
+        "I = 9,4 ÷ 470 = 0,02 A",
+        "0,02 A = 20 mA"
+      ],
+      "verification": "9,4 ÷ 470 = 0,02 ; 0,02 × 1 000 = 20 mA ; contrôle : 470 × 0,02 = 9,4 V.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées (loi d'Ohm écrite U = R × I comme dans les manuels); niveau Bouillant : proposition du PO (fiche d'attendus, § Au-delà et générateurs)",
+      "consigne": "Écris la valeur de la résistance R2, en ohms (Ω).",
+      "enonce": "Une pile de 9 V alimente deux conducteurs ohmiques en série : R1 = 100 Ω et R2. La tension aux bornes de R1 est de 3 V. Quelle est la valeur de R2 ?",
+      "reponse": "200",
+      "reponsesAcceptees": [
+        "200"
+      ],
+      "clavier": "chiffres",
+      "indice": "Trouve d'abord l'intensité avec R1, puis la tension aux bornes de R2.",
+      "explication": [
+        "I = U1 ÷ R1 = 3 ÷ 100 = 0,03 A (la même dans R2)",
+        "U2 = 9 − 3 = 6 V",
+        "R2 = U2 ÷ I = 6 ÷ 0,03 = 200 Ω"
+      ],
+      "verification": "I = 0,03 A ; U2 = 6 V ; R2 = 200 Ω ; contrôle : 100 × 0,03 + 200 × 0,03 = 3 + 6 = 9 V.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées (loi d'Ohm écrite U = R × I comme dans les manuels); niveau Bouillant : proposition du PO (fiche d'attendus, § Au-delà et générateurs)",
+      "consigne": "Écris l'intensité dans la branche principale, en ampères (A).",
+      "enonce": "Une pile de 6 V alimente deux conducteurs ohmiques montés en dérivation : R1 = 30 Ω et R2 = 60 Ω. Quelle est l'intensité dans la branche principale ?",
+      "reponse": "0,3",
+      "reponsesAcceptees": [
+        "0,3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Chaque branche est sous 6 V : calcule l'intensité de chacune.",
+      "explication": [
+        "Dérivation : U1 = U2 = 6 V",
+        "I1 = 6 ÷ 30 = 0,2 A ; I2 = 6 ÷ 60 = 0,1 A",
+        "I = I1 + I2 = 0,3 A"
+      ],
+      "verification": "0,2 + 0,1 = 0,3 A ; contrôle : 6 ÷ 0,3 = 20 Ω, plus petit que 30 Ω et 60 Ω (normal en dérivation).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-B-010",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées; niveau Bouillant : proposition du PO (fiche d'attendus, § Au-delà et générateurs)",
+      "consigne": "Écris l'intensité dans la troisième branche, en ampères (A).",
+      "enonce": "Trois lampes sont montées en dérivation. L'intensité dans la branche principale est de 2 A. Les deux premières branches sont traversées par 0,5 A et 0,8 A. Quelle est l'intensité dans la troisième branche ?",
+      "reponse": "0,7",
+      "reponsesAcceptees": [
+        "0,7"
+      ],
+      "clavier": "chiffres",
+      "indice": "Soustrais les deux intensités connues à celle de la branche principale.",
+      "explication": [
+        "I principale = I1 + I2 + I3",
+        "2 = 0,5 + 0,8 + I3",
+        "I3 = 2 − 1,3 = 0,7 A"
+      ],
+      "verification": "0,5 + 0,8 = 1,3 ; 2 − 1,3 = 0,7 ; contrôle : 0,5 + 0,8 + 0,7 = 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-B-011",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées; niveau Bouillant : proposition du PO (fiche d'attendus, § Au-delà et générateurs)",
+      "consigne": "Écris l'intensité qui traverse L3, en ampères (A).",
+      "enonce": "Une pile alimente la lampe L1 en série avec un ensemble de deux lampes L2 et L3 montées en dérivation entre elles. L1 est traversée par 0,5 A et L2 par 0,2 A. Quelle intensité traverse L3 ?",
+      "reponse": "0,3",
+      "reponsesAcceptees": [
+        "0,3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Tout le courant qui traverse L1 arrive ensuite à L2 et L3.",
+      "explication": [
+        "Le courant qui traverse L1 se partage entre L2 et L3",
+        "I1 = I2 + I3",
+        "I3 = 0,5 − 0,2 = 0,3 A"
+      ],
+      "verification": "0,5 − 0,2 = 0,3 ; contrôle : 0,2 + 0,3 = 0,5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées; niveau Bouillant : proposition du PO (fiche d'attendus, § Au-delà et générateurs)",
+      "consigne": "Choisis le bon branchement.",
+      "enonce": "Comment branche-t-on un ampèremètre pour mesurer l'intensité du courant qui traverse une lampe ?",
+      "choix": [
+        "en série avec la lampe",
+        "en dérivation aux bornes de la lampe",
+        "aux bornes de la pile seulement",
+        "en court-circuit autour de la lampe"
+      ],
+      "reponse": "en série avec la lampe",
+      "indice": "L'intensité est la même en tout point d'un circuit en série.",
+      "explication": "L'ampèremètre doit être traversé par le courant à mesurer : on le place en série avec la lampe, dans la même boucle.",
+      "verification": "Mesure d'une intensité : ampèremètre en série ; mesure d'une tension : voltmètre en dérivation.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées; niveau Bouillant : proposition du PO (fiche d'attendus, § Au-delà et générateurs)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pour mesurer la tension aux bornes d'une lampe, on branche le voltmètre en dérivation sur la lampe.",
+      "reponse": true,
+      "indice": "Une tension se mesure entre deux points, comme une différence.",
+      "explication": "Le voltmètre se branche en dérivation, directement entre les deux bornes du dipôle dont on veut la tension.",
+      "verification": "Mesure d'une tension : voltmètre en dérivation aux bornes du dipôle.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-B-014",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées; niveau Bouillant : proposition du PO (fiche d'attendus, § Au-delà et générateurs)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une pile alimente deux lampes en dérivation. On ajoute une troisième lampe en dérivation : l'intensité dans la branche principale augmente.",
+      "reponse": true,
+      "indice": "Les intensités des branches s'ajoutent dans la branche principale.",
+      "explication": "Chaque branche est traversée par son courant et la branche principale porte leur somme : avec une branche de plus, la somme augmente.",
+      "verification": "I principale = I1 + I2 + I3 ; ajouter une branche (non nulle) augmente la somme.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-B-015",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées; niveau Bouillant : proposition du PO (fiche d'attendus, § Au-delà et générateurs)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Deux lampes sont montées en série. On dévisse L1 : L2 continue de briller.",
+      "reponse": false,
+      "indice": "Combien de chemins le courant a-t-il en série ?",
+      "explication": "En série, il n'y a qu'un seul chemin : si on dévisse L1, le circuit est ouvert et le courant ne passe plus dans L2, qui s'éteint.",
+      "verification": "Circuit en série ouvert : intensité nulle partout.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-28",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées; niveau Bouillant : proposition du PO (fiche d'attendus, § Au-delà et générateurs)",
+      "consigne": "Choisis ce que fait le disjoncteur.",
+      "enonce": "Une prise de 230 V est protégée par un disjoncteur de 16 A. On y branche une bouilloire de 2 300 W (10 A) et un four de 2 300 W (10 A). Que se passe-t-il ?",
+      "choix": [
+        "L'intensité totale est de 20 A : le disjoncteur coupe le courant",
+        "L'intensité totale est de 10 A : rien ne se passe",
+        "L'intensité totale est de 20 A : rien ne se passe",
+        "L'intensité totale est de 5 A : le disjoncteur coupe le courant"
+      ],
+      "reponse": "L'intensité totale est de 20 A : le disjoncteur coupe le courant",
+      "indice": "Les deux appareils sont en dérivation sur la prise : leurs intensités s'ajoutent.",
+      "explication": "Les appareils sont en dérivation : 10 A + 10 A = 20 A. Cette intensité dépasse 16 A : le disjoncteur coupe pour éviter l'échauffement des fils.",
+      "verification": "10 + 10 = 20 A > 16 A. Contrôle de l'intensité d'un appareil : P ÷ U = 2 300 ÷ 230 = 10 A.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-28",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées (loi d'Ohm écrite U = R × I comme dans les manuels); niveau Bouillant : proposition du PO (fiche d'attendus, § Au-delà et générateurs)",
+      "consigne": "Choisis la bonne conclusion.",
+      "enonce": "La tension d'un circuit ne change pas, mais sa résistance devient presque nulle (court-circuit). Que devient l'intensité ?",
+      "choix": [
+        "Elle devient très grande",
+        "Elle devient très petite",
+        "Elle reste la même",
+        "Elle devient nulle"
+      ],
+      "reponse": "Elle devient très grande",
+      "indice": "Dans I = U ÷ R, que devient I quand on divise par un nombre presque nul ?",
+      "explication": "I = U ÷ R : quand R devient presque nulle, I devient très grande, d'où l'échauffement dangereux d'un court-circuit.",
+      "verification": "Exemple : U = 6 V ; R = 100 Ω donne 0,06 A ; R = 0,01 Ω donne 600 A.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-B-019",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées (loi d'Ohm écrite U = R × I comme dans les manuels); niveau Bouillant : proposition du PO (fiche d'attendus, § Au-delà et générateurs)",
+      "consigne": "Complète les deux phrases.",
+      "texte": "Pour un conducteur ohmique, la tension U est égale à la résistance R multipliée par ___. Sous une tension fixe, si R augmente, l'intensité I ___.",
+      "etiquettes": [
+        "l'intensité I",
+        "diminue",
+        "augmente",
+        "la puissance P"
+      ],
+      "reponses": [
+        "l'intensité I",
+        "diminue"
+      ],
+      "indice": "Pense à I = U ÷ R.",
+      "explication": "U = R × I, donc I = U ÷ R : sous une tension fixe, plus R est grande, plus I est petite.",
+      "verification": "Exemple : U = 12 V ; R = 60 Ω donne 0,2 A ; R = 120 Ω donne 0,1 A.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-B-020",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées; niveau Bouillant : proposition du PO (fiche d'attendus, § Au-delà et générateurs)",
+      "consigne": "Relie chaque montage à ce qu'on peut en dire.",
+      "paires": [
+        [
+          "Deux lampes l'une après l'autre dans une seule boucle",
+          "Même intensité dans chaque lampe"
+        ],
+        [
+          "Deux lampes sur deux branches reliées à la pile",
+          "Même tension aux bornes de chaque lampe"
+        ],
+        [
+          "Deux lampes en série sous 9 V",
+          "U1 + U2 = 9 V"
+        ],
+        [
+          "Deux branches en dérivation, 0,4 A et 0,3 A",
+          "0,7 A dans la branche principale"
+        ]
+      ],
+      "indice": "Série : une seule boucle. Dérivation : plusieurs branches.",
+      "explication": "Série : I identique, tensions qui s'ajoutent. Dérivation : U identique, intensités qui s'ajoutent.",
+      "verification": "0,4 + 0,3 = 0,7 A ; en série sous 9 V, U1 + U2 = 9 V.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie de la classe de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Signaux et capteurs » (loi des nœuds, loi des mailles, caractéristique d'un dipôle, capteurs électriques)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis l'énoncé de la loi des nœuds.",
+      "enonce": "Quelle phrase énonce la loi des nœuds ?",
+      "choix": [
+        "La somme des intensités qui arrivent à un nœud est égale à la somme de celles qui en repartent",
+        "La somme des tensions qui arrivent à un nœud est égale à la somme de celles qui en repartent",
+        "L'intensité qui arrive à un nœud est toujours plus grande que celles qui en repartent",
+        "Les intensités de toutes les branches d'un nœud sont égales"
+      ],
+      "reponse": "La somme des intensités qui arrivent à un nœud est égale à la somme de celles qui en repartent",
+      "indice": "Un nœud n'accumule pas de courant.",
+      "explication": "Au nœud, le courant qui arrive se répartit dans les branches qui repartent, sans perte : c'est la loi des nœuds (elle généralise l'additivité des intensités).",
+      "verification": "Loi des nœuds : somme des intensités entrantes = somme des intensités sortantes.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie de la classe de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Signaux et capteurs » (loi des nœuds, loi des mailles, caractéristique d'un dipôle, capteurs électriques)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris l'intensité I3, en ampères (A).",
+      "enonce": "Trois fils se rejoignent en un nœud. Dans le fil 1, un courant de 1,2 A arrive au nœud ; dans le fil 2, un courant de 0,5 A repart du nœud ; dans le fil 3, un courant I3 repart du nœud. Quelle est la valeur de I3 ?",
+      "reponse": "0,7",
+      "reponsesAcceptees": [
+        "0,7"
+      ],
+      "clavier": "chiffres",
+      "indice": "Ce qui arrive est égal à ce qui repart.",
+      "explication": [
+        "Loi des nœuds : I1 = I2 + I3",
+        "1,2 = 0,5 + I3",
+        "I3 = 1,2 − 0,5 = 0,7 A"
+      ],
+      "verification": "1,2 − 0,5 = 0,7 ; contrôle : 0,5 + 0,7 = 1,2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie de la classe de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Signaux et capteurs » (loi des nœuds, loi des mailles, caractéristique d'un dipôle, capteurs électriques)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris l'intensité I3, en ampères (A).",
+      "enonce": "Trois fils se rejoignent en un nœud. Dans le fil 1, un courant de 0,8 A arrive au nœud ; dans le fil 2, un courant de 0,6 A arrive aussi au nœud ; dans le fil 3, un courant I3 repart du nœud. Quelle est la valeur de I3 ?",
+      "reponse": "1,4",
+      "reponsesAcceptees": [
+        "1,4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Deux courants arrivent et un seul repart : tout ce qui arrive doit repartir.",
+      "explication": [
+        "Loi des nœuds : I1 + I2 = I3",
+        "I3 = 0,8 + 0,6 = 1,4 A"
+      ],
+      "verification": "0,8 + 0,6 = 1,4 ; contrôle : 1,4 − 0,6 = 0,8.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-F-004",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie de la classe de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Signaux et capteurs » (loi des nœuds, loi des mailles, caractéristique d'un dipôle, capteurs électriques)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En régime continu, il peut arriver 2 A à un nœud et en repartir seulement 1,5 A, le reste s'accumulant dans le nœud.",
+      "reponse": false,
+      "indice": "Peut-on stocker du courant dans un point d'un fil ?",
+      "explication": "Un nœud ne stocke pas de charges : d'après la loi des nœuds, il repart exactement ce qui arrive, soit 2 A.",
+      "verification": "Loi des nœuds : 2 A arrivent donc 2 A repartent.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie de la classe de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Signaux et capteurs » (loi des nœuds, loi des mailles, caractéristique d'un dipôle, capteurs électriques)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis l'énoncé de la loi des mailles.",
+      "enonce": "Quelle phrase énonce la loi des mailles ?",
+      "choix": [
+        "En parcourant une maille, la somme algébrique des tensions est nulle",
+        "En parcourant une maille, la somme des intensités est nulle",
+        "Toutes les tensions d'une maille sont égales",
+        "La tension aux bornes du générateur est égale à la plus grande des tensions de la maille"
+      ],
+      "reponse": "En parcourant une maille, la somme algébrique des tensions est nulle",
+      "indice": "Une maille est une boucle fermée du circuit.",
+      "explication": "Loi des mailles : en faisant le tour d'une maille, on compte les tensions avec un signe selon leur sens, et leur somme vaut 0. Pour une seule boucle, cela donne U générateur = U1 + U2 + …",
+      "verification": "Loi des mailles ; exemple : U gén − U1 − U2 = 0 revient à U gén = U1 + U2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-F-006",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie de la classe de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Signaux et capteurs » (loi des nœuds, loi des mailles, caractéristique d'un dipôle, capteurs électriques)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la tension U3 aux bornes du troisième dipôle, en volts (V).",
+      "enonce": "Une maille contient un générateur de 12 V et trois dipôles en série. D'après la loi des mailles, 12 − U1 − U2 − U3 = 0. On a U1 = 2,5 V et U2 = 4 V. Quelle est la valeur de U3 ?",
+      "reponse": "5,5",
+      "reponsesAcceptees": [
+        "5,5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Isole U3 dans l'égalité donnée.",
+      "explication": [
+        "12 − 2,5 − 4 − U3 = 0",
+        "U3 = 12 − 2,5 − 4",
+        "U3 = 5,5 V"
+      ],
+      "verification": "12 − 6,5 = 5,5 ; contrôle : 2,5 + 4 + 5,5 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-F-007",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie de la classe de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Signaux et capteurs » (loi des nœuds, loi des mailles, caractéristique d'un dipôle, capteurs électriques)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la tension aux bornes de chaque lampe, en volts (V).",
+      "enonce": "Une pile de 9 V alimente un conducteur ohmique R0 monté en série avec deux lampes placées en dérivation l'une de l'autre. La tension aux bornes de R0 est de 4 V. Quelle est la tension aux bornes de chaque lampe ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Utilise la loi des mailles sur la boucle pile, R0, une lampe.",
+      "explication": [
+        "Maille pile, R0, lampe : 9 − 4 − U lampe = 0",
+        "U lampe = 9 − 4 = 5 V",
+        "Les deux lampes sont en dérivation : même tension, 5 V"
+      ],
+      "verification": "9 − 4 = 5 V ; contrôle : 4 + 5 = 9. Les deux lampes ont la même tension car elles sont entre les mêmes nœuds.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-F-008",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie de la classe de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Signaux et capteurs » (loi des nœuds, loi des mailles, caractéristique d'un dipôle, capteurs électriques)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris l'intensité dans la branche principale, en milliampères (mA).",
+      "enonce": "Une pile de 6 V alimente deux conducteurs ohmiques en dérivation : R1 = 100 Ω et R2 = 200 Ω. En utilisant la loi d'Ohm et la loi des nœuds, calcule l'intensité dans la branche principale, en milliampères. (1 A = 1 000 mA.)",
+      "reponse": "90",
+      "reponsesAcceptees": [
+        "90"
+      ],
+      "clavier": "chiffres",
+      "indice": "Chaque branche est sous 6 V ; la loi des nœuds donne ensuite la somme.",
+      "explication": [
+        "I1 = 6 ÷ 100 = 0,06 A ; I2 = 6 ÷ 200 = 0,03 A",
+        "Loi des nœuds : I = I1 + I2 = 0,09 A",
+        "0,09 A = 90 mA"
+      ],
+      "verification": "0,06 + 0,03 = 0,09 A = 90 mA ; contrôle : 6 ÷ 0,09 ≈ 66,7 Ω, plus petit que 100 Ω et 200 Ω.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie de la classe de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Signaux et capteurs » (loi des nœuds, loi des mailles, caractéristique d'un dipôle, capteurs électriques)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis l'allure de la caractéristique.",
+      "enonce": "On trace la tension U aux bornes d'un conducteur ohmique en fonction de l'intensité I qui le traverse. Quelle est l'allure de la caractéristique obtenue ?",
+      "choix": [
+        "Une droite qui passe par l'origine",
+        "Une droite horizontale",
+        "Une courbe qui monte puis redescend",
+        "Un point unique"
+      ],
+      "reponse": "Une droite qui passe par l'origine",
+      "indice": "Quelle relation lie U et I pour un conducteur ohmique ?",
+      "explication": "U = R × I : la tension est proportionnelle à l'intensité, donc la caractéristique est une droite passant par l'origine, de pente R.",
+      "verification": "U = R × I est de la forme y = a × x : droite passant par l'origine.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-F-010",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie de la classe de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Signaux et capteurs » (loi des nœuds, loi des mailles, caractéristique d'un dipôle, capteurs électriques)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la résistance R, en ohms (Ω).",
+      "enonce": "La caractéristique d'un conducteur ohmique est une droite passant par l'origine et par le point (I = 0,04 A ; U = 6 V). Quelle est sa résistance ?",
+      "reponse": "150",
+      "reponsesAcceptees": [
+        "150"
+      ],
+      "clavier": "chiffres",
+      "indice": "La résistance est la pente de la droite U = f(I).",
+      "explication": [
+        "Pente de la droite = R = U ÷ I",
+        "R = 6 ÷ 0,04",
+        "R = 150 Ω"
+      ],
+      "verification": "6 ÷ 0,04 = 150 ; contrôle : 150 × 0,04 = 6 V.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-F-011",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie de la classe de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Signaux et capteurs » (loi des nœuds, loi des mailles, caractéristique d'un dipôle, capteurs électriques)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pour un conducteur ohmique, la tension est proportionnelle à l'intensité : si l'intensité double, la tension double.",
+      "reponse": true,
+      "indice": "U = R × I avec R constante.",
+      "explication": "U = R × I avec R constante : doubler I double U. C'est ce que traduit une caractéristique qui est une droite passant par l'origine.",
+      "verification": "Ex. R = 50 Ω : I = 0,1 A donne 5 V ; I = 0,2 A donne 10 V.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie de la classe de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Signaux et capteurs » (loi des nœuds, loi des mailles, caractéristique d'un dipôle, capteurs électriques)",
+      "notionSuperieure": "2de",
+      "consigne": "Ce dipôle est-il ohmique ?",
+      "enonce": "On mesure pour un dipôle : (U = 1 V ; I = 5 mA), (U = 2 V ; I = 20 mA), (U = 3 V ; I = 45 mA). Que peut-on dire de ce dipôle ?",
+      "choix": [
+        "Il n'est pas ohmique : le rapport U ÷ I n'est pas constant",
+        "Il est ohmique : U et I augmentent ensemble",
+        "Il est ohmique de résistance 200 Ω",
+        "Il n'est pas ohmique car U est toujours plus petite que I"
+      ],
+      "reponse": "Il n'est pas ohmique : le rapport U ÷ I n'est pas constant",
+      "indice": "Calcule U ÷ I pour chaque mesure.",
+      "explication": "Un dipôle ohmique a un rapport U ÷ I constant. Ici : 1 ÷ 0,005 = 200 Ω ; 2 ÷ 0,02 = 100 Ω ; 3 ÷ 0,045 ≈ 66,7 Ω : il varie.",
+      "verification": "1 ÷ 0,005 = 200 ; 2 ÷ 0,02 = 100 ; 3 ÷ 0,045 = 66,67 : rapport non constant.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-F-013",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie de la classe de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Signaux et capteurs » (loi des nœuds, loi des mailles, caractéristique d'un dipôle, capteurs électriques)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la température, en degrés Celsius (°C).",
+      "enonce": "Courbe d'étalonnage fictive d'un capteur résistif à thermistance : à 10 °C sa résistance vaut 20 kΩ, à 20 °C elle vaut 12 kΩ, à 30 °C elle vaut 8 kΩ, à 40 °C elle vaut 5 kΩ. On mesure 8 kΩ. Quelle est la température ?",
+      "reponse": "30",
+      "reponsesAcceptees": [
+        "30"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche dans la liste la température pour laquelle la résistance vaut 8 kΩ.",
+      "explication": [
+        "On lit la courbe d'étalonnage dans le sens résistance vers température",
+        "8 kΩ correspond à 30 °C"
+      ],
+      "verification": "Lecture directe : 8 kΩ pour 30 °C. Données fictives : c'est la méthode qui compte.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie de la classe de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Signaux et capteurs » (loi des nœuds, loi des mailles, caractéristique d'un dipôle, capteurs électriques)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis ce qui arrive à la résistance.",
+      "enonce": "Une photorésistance est éclairée de plus en plus fort. Que devient sa résistance ?",
+      "choix": [
+        "Elle diminue",
+        "Elle augmente",
+        "Elle reste constante",
+        "Elle devient négative"
+      ],
+      "reponse": "Elle diminue",
+      "indice": "Dans le noir, une photorésistance laisse très mal passer le courant.",
+      "explication": "La résistance d'une photorésistance diminue quand l'éclairement augmente : c'est ce qui permet de s'en servir comme capteur de lumière.",
+      "verification": "Propriété d'une photorésistance (LDR) : résistance décroissante avec l'éclairement.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-F-015",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie de la classe de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Signaux et capteurs » (loi des nœuds, loi des mailles, caractéristique d'un dipôle, capteurs électriques)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un capteur électrique résistif traduit une grandeur physique (température, lumière, pression…) en une valeur de résistance.",
+      "reponse": true,
+      "indice": "La résistance du capteur varie quand la grandeur à mesurer varie.",
+      "explication": "Dans un capteur résistif, la résistance dépend de la grandeur à mesurer ; une courbe d'étalonnage permet de passer de la résistance à la grandeur.",
+      "verification": "Programme de 2de : capteurs électriques résistifs et courbes d'étalonnage.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-F-016",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie de la classe de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Signaux et capteurs » (loi des nœuds, loi des mailles, caractéristique d'un dipôle, capteurs électriques)",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque notion à sa description.",
+      "paires": [
+        [
+          "Loi des nœuds",
+          "Somme des intensités arrivant = somme de celles repartant"
+        ],
+        [
+          "Loi des mailles",
+          "Somme algébrique des tensions d'une maille = 0"
+        ],
+        [
+          "Thermistance",
+          "Résistance qui varie avec la température"
+        ],
+        [
+          "Photorésistance",
+          "Résistance qui varie avec la lumière reçue"
+        ]
+      ],
+      "indice": "Une loi porte sur les intensités, l'autre sur les tensions.",
+      "explication": "Nœuds : intensités. Mailles : tensions. Thermistance : température. Photorésistance : lumière.",
+      "verification": "Notions du programme de 2de, « Signaux et capteurs ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-F-017",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie de la classe de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Signaux et capteurs » (loi des nœuds, loi des mailles, caractéristique d'un dipôle, capteurs électriques)",
+      "notionSuperieure": "2de",
+      "consigne": "Complète la phrase.",
+      "texte": "La loi des ___ porte sur les intensités et la loi des ___ porte sur les tensions.",
+      "etiquettes": [
+        "nœuds",
+        "mailles",
+        "branches"
+      ],
+      "reponses": [
+        "nœuds",
+        "mailles"
+      ],
+      "indice": "Un nœud relie des fils ; une maille est une boucle.",
+      "explication": "Loi des nœuds : intensités entrant et sortant d'un nœud. Loi des mailles : tensions le long d'une boucle.",
+      "verification": "Notions du programme de 2de, « Signaux et capteurs ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-F-018",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "3E-PC-26",
+      "source": "Programme de physique-chimie de la classe de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Signaux et capteurs » (loi des nœuds, loi des mailles, caractéristique d'un dipôle, capteurs électriques)",
+      "notionSuperieure": "2de",
+      "consigne": "Complète la phrase sur la caractéristique.",
+      "texte": "La caractéristique U = f(I) d'un conducteur ohmique est une ___ qui passe par l'___.",
+      "etiquettes": [
+        "droite",
+        "origine",
+        "parabole",
+        "hyperbole"
+      ],
+      "reponses": [
+        "droite",
+        "origine"
+      ],
+      "indice": "U est proportionnelle à I.",
+      "explication": "U = R × I : la tension est proportionnelle à l'intensité, donc la caractéristique est une droite passant par l'origine.",
+      "verification": "Proportionnalité : y = a × x donne une droite passant par l'origine.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-F-019",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie de la classe de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Signaux et capteurs » (loi des nœuds, loi des mailles, caractéristique d'un dipôle, capteurs électriques)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la tension aux bornes de la lampe, en volts (V).",
+      "enonce": "Un générateur de 12 V alimente en série un conducteur ohmique de résistance 80 Ω et une lampe. Le courant dans le circuit est de 0,1 A. Quelle est la tension aux bornes de la lampe ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule d'abord la tension aux bornes du conducteur ohmique.",
+      "explication": [
+        "U conducteur = R × I = 80 × 0,1 = 8 V",
+        "Loi des mailles : 12 − 8 − U lampe = 0",
+        "U lampe = 4 V"
+      ],
+      "verification": "80 × 0,1 = 8 ; 12 − 8 = 4 V ; contrôle : 8 + 4 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P10-F-020",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-25",
+      "source": "Programme de physique-chimie de la classe de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Signaux et capteurs » (loi des nœuds, loi des mailles, caractéristique d'un dipôle, capteurs électriques)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La loi des mailles appliquée à une boucle formée de deux branches en dérivation montre que ces deux branches ont la même tension.",
+      "reponse": true,
+      "indice": "Fais le tour de la boucle : on monte par une branche et on redescend par l'autre.",
+      "explication": "Dans cette maille, la tension de la première branche moins celle de la seconde vaut 0 : elles sont égales (unicité des tensions en dérivation).",
+      "verification": "U1 − U2 = 0 donc U1 = U2.",
+      "statut": "relu"
+    }
+  ]
+}

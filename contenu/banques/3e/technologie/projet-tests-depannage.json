@@ -1,0 +1,907 @@
+{
+  "plateau": {
+    "id": "3e-technologie-projet-tests-depannage",
+    "titre": "Projet, tests et dépannage",
+    "niveau": "3e",
+    "matiere": "technologie",
+    "attendus": [
+      "3E-TE-04",
+      "3E-TE-06",
+      "3E-TE-12",
+      "3E-TE-14",
+      "3E-TE-16",
+      "3E-TE-18"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-TE-P09-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-12",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le dépannage et la réparation »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que signifie « EPI » en atelier de technologie ?",
+      "choix": [
+        "Équipement de protection individuelle",
+        "Élément de production industrielle",
+        "Entretien des postes informatiques",
+        "Essai de pièce intérieure"
+      ],
+      "reponse": "Équipement de protection individuelle",
+      "indice": "Pense à ce qu'on porte sur soi pour se protéger.",
+      "explication": "EPI veut dire équipement de protection individuelle : lunettes, gants, blouse, casque antibruit…",
+      "verification": "Connaissance du BO 2024 : « sécurité en atelier, équipements de protection individuelle » ; sigle EPI = équipement de protection individuelle.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-12",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le dépannage et la réparation »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Tu utilises une ponceuse qui projette des poussières et des éclats. Quel EPI protège tes yeux ?",
+      "choix": [
+        "Des lunettes de protection",
+        "Un casque antibruit",
+        "Un tablier",
+        "Des chaussures de sécurité"
+      ],
+      "reponse": "Des lunettes de protection",
+      "indice": "Quelle partie du corps veut-on protéger ?",
+      "explication": "Les lunettes de protection arrêtent les poussières et les éclats : ce sont elles qui protègent les yeux.",
+      "verification": "Rôle de chaque EPI : lunettes = yeux ; casque antibruit = oreilles ; tablier = vêtements et corps ; chaussures de sécurité = pieds.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-N-003",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-TE-12",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le dépannage et la réparation »",
+      "consigne": "Trie ces procédés : ajout ou enlèvement de matière ?",
+      "bacs": [
+        "Ajout de matière",
+        "Enlèvement de matière"
+      ],
+      "cartes": [
+        {
+          "texte": "Imprimante 3D",
+          "bac": "Ajout de matière"
+        },
+        {
+          "texte": "Fabrication additive",
+          "bac": "Ajout de matière"
+        },
+        {
+          "texte": "Découpe au laser",
+          "bac": "Enlèvement de matière"
+        },
+        {
+          "texte": "Centre d'usinage",
+          "bac": "Enlèvement de matière"
+        },
+        {
+          "texte": "Perçage à la perceuse",
+          "bac": "Enlèvement de matière"
+        },
+        {
+          "texte": "Dépôt de plastique fondu couche par couche",
+          "bac": "Ajout de matière"
+        }
+      ],
+      "indice": "Une pièce fabriquée « couche par couche » grossit ; une pièce découpée ou percée perd de la matière.",
+      "explication": "L'imprimante 3D construit la pièce en ajoutant de la matière. Le laser, l'usinage et le perçage en retirent.",
+      "verification": "BO 2024 : procédés « ajout et enlèvement de matière », « découpe au laser, centre d'usinage, fabrication additive (imprimante 3D) ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-N-004",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-TE-12",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le dépannage et la réparation »",
+      "consigne": "Trie ces assemblages : fixe ou démontable ?",
+      "bacs": [
+        "Assemblage fixe",
+        "Assemblage démontable"
+      ],
+      "cartes": [
+        {
+          "texte": "Collage",
+          "bac": "Assemblage fixe"
+        },
+        {
+          "texte": "Soudure",
+          "bac": "Assemblage fixe"
+        },
+        {
+          "texte": "Rivetage",
+          "bac": "Assemblage fixe"
+        },
+        {
+          "texte": "Vis et écrou",
+          "bac": "Assemblage démontable"
+        },
+        {
+          "texte": "Boulon",
+          "bac": "Assemblage démontable"
+        },
+        {
+          "texte": "Vis de fixation d'un capot",
+          "bac": "Assemblage démontable"
+        }
+      ],
+      "indice": "Peut-on défaire l'assemblage sans casser les pièces ?",
+      "explication": "Colle, soudure et rivet ne se défont pas sans abîmer les pièces : assemblage fixe. Vis, écrou et boulon se dévissent : assemblage démontable.",
+      "verification": "BO 2024 : assemblage « fixe et démontable » ; vis, écrou, boulon se démontent ; colle, soudure, rivet non.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-N-005",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-TE-16",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le prototypage de solutions » et « La modélisation et la fabrication »",
+      "consigne": "Relie chaque machine au procédé qu'elle réalise.",
+      "paires": [
+        [
+          "Imprimante 3D",
+          "Fabrication additive"
+        ],
+        [
+          "Découpeuse laser",
+          "Découpe"
+        ],
+        [
+          "Plieuse",
+          "Pliage"
+        ],
+        [
+          "Machine à thermoformer",
+          "Thermoformage"
+        ]
+      ],
+      "indice": "Le nom du procédé est souvent proche de ce que fait la machine.",
+      "explication": "L'imprimante 3D fait de la fabrication additive, le laser découpe, la plieuse plie une tôle et la machine à thermoformer chauffe une plaque de plastique pour la mouler.",
+      "verification": "BO 2024 : mise en forme « pliage, thermoformage » ; « découpe au laser, centre d'usinage, fabrication additive (imprimante 3D) ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-N-006",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-TE-12",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le dépannage et la réparation »",
+      "consigne": "Un objet ne fonctionne plus. Range les étapes du dépannage dans l'ordre.",
+      "ordre": [
+        "Constater que l'objet ne fonctionne pas",
+        "Formuler des hypothèses sur la cause",
+        "Tester les hypothèses une par une",
+        "Réparer ou remplacer la pièce en cause",
+        "Vérifier que l'objet refonctionne"
+      ],
+      "indice": "On observe d'abord, on répare ensuite, et on contrôle à la fin.",
+      "explication": "On constate la panne, on imagine des causes possibles (hypothèses), on les teste, on répare ou remplace la pièce en cause, puis on vérifie.",
+      "verification": "BO 2024 : « Formuler des hypothèses expliquant le dysfonctionnement » puis « Proposer un protocole de dépannage puis de réparation » ; ordre : constat, hypothèses, tests, réparation, contrôle (on ne répare qu'après avoir testé, on contrôle en dernier).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-12",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le dépannage et la réparation »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une lampe à piles ne s'allume plus. Laquelle de ces phrases est une hypothèse qu'on peut tester ?",
+      "choix": [
+        "Les piles sont vides.",
+        "La lampe n'aime pas le lundi.",
+        "Le magasin est fermé.",
+        "La couleur de la lampe a passé."
+      ],
+      "reponse": "Les piles sont vides.",
+      "indice": "Une hypothèse est une cause possible qu'on peut vérifier par un essai.",
+      "explication": "On peut tester « les piles sont vides » en les remplaçant par des piles neuves. Les autres phrases n'expliquent pas la panne.",
+      "verification": "Une hypothèse de dépannage est une cause plausible et vérifiable ; changer les piles est un test simple.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-12",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le dépannage et la réparation »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Réparer un objet technique permet de prolonger sa durée de vie.",
+      "reponse": true,
+      "indice": "Que devient un objet qu'on répare au lieu de le jeter ?",
+      "explication": "Vrai : un objet réparé reste utilisable plus longtemps, ce qui améliore sa durabilité.",
+      "verification": "BO 2024 : connaissances « fiabilité, durabilité, réparabilité » ; réparer prolonge l'usage.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-12",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le dépannage et la réparation »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La « réparabilité » d'un objet, c'est…",
+      "choix": [
+        "la facilité avec laquelle on peut le réparer",
+        "le fait qu'il ne tombe jamais en panne",
+        "le temps pendant lequel il reste utilisable",
+        "son prix de vente"
+      ],
+      "reponse": "la facilité avec laquelle on peut le réparer",
+      "indice": "Le mot vient de « réparer ».",
+      "explication": "La réparabilité mesure si l'objet se répare facilement. Ne jamais tomber en panne, c'est la fiabilité ; durer longtemps, c'est la durabilité.",
+      "verification": "BO 2024 : « fiabilité, durabilité, réparabilité » : trois notions distinctes.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-06",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La performance des OST »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans un protocole pour mesurer une performance, quelle étape vient en dernier ?",
+      "choix": [
+        "Choisir l'instrument de mesure",
+        "Fixer les conditions de l'essai",
+        "Réaliser la mesure plusieurs fois",
+        "Comparer avec l'exigence du cahier des charges"
+      ],
+      "reponse": "Comparer avec l'exigence du cahier des charges",
+      "indice": "Que fait-on une fois les mesures terminées ?",
+      "explication": "On choisit l'instrument, on fixe les conditions, on mesure plusieurs fois, puis on compare le résultat à l'exigence du cahier des charges.",
+      "verification": "BO 2024 : « Définir et mettre en œuvre un protocole pour mesurer une caractéristique, une performance » ; la comparaison à l'exigence clôt le protocole (les trois autres étapes la précèdent).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-N-011",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-TE-06",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La performance des OST »",
+      "consigne": "Calcule la vitesse (en m/s).",
+      "enonce": "Un robot parcourt 12 m en 8 s à vitesse constante. Quelle est sa vitesse en m/s ?",
+      "clavier": "chiffres",
+      "reponse": "1,5",
+      "reponsesAcceptees": [
+        "1,5"
+      ],
+      "indice": "Vitesse = distance ÷ durée.",
+      "explication": "12 ÷ 8 = 1,5. Le robot avance de 1,5 m par seconde.",
+      "verification": "12 ÷ 8 = 1,5 (8 × 1,5 = 12).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-06",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La performance des OST »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Laquelle de ces grandeurs mesurables décrit la performance d'une trottinette électrique ?",
+      "choix": [
+        "Son autonomie (en km)",
+        "Sa couleur",
+        "Son élégance",
+        "Le nom de sa marque"
+      ],
+      "reponse": "Son autonomie (en km)",
+      "indice": "On peut la mesurer avec un instrument et exprimer le résultat avec une unité.",
+      "explication": "L'autonomie se mesure (distance parcourue avec une batterie pleine). La couleur, l'élégance et la marque ne se mesurent pas.",
+      "verification": "BO 2024 : critères de performance, « grandeurs mesurables : vitesse, autonomie énergétique, etc. ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-06",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La performance des OST »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel instrument utilises-tu pour mesurer la durée d'une course d'un robot ?",
+      "choix": [
+        "Un chronomètre",
+        "Une balance",
+        "Un pied à coulisse",
+        "Un thermomètre"
+      ],
+      "reponse": "Un chronomètre",
+      "indice": "On mesure un temps en secondes.",
+      "explication": "Le chronomètre mesure une durée. La balance mesure une masse, le pied à coulisse une longueur et le thermomètre une température.",
+      "verification": "Instruments : chronomètre = durée ; balance = masse ; pied à coulisse = longueur ; thermomètre = température.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-N-014",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-TE-14",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La gestion de projet technique »",
+      "consigne": "Range les étapes d'un projet technique dans l'ordre.",
+      "ordre": [
+        "Exprimer le besoin",
+        "Rédiger le cahier des charges",
+        "Imaginer des solutions (croquis)",
+        "Choisir la solution",
+        "Fabriquer le prototype",
+        "Tester le prototype"
+      ],
+      "indice": "On sait ce qu'on veut avant de dessiner, et on fabrique avant de tester.",
+      "explication": "Le besoin donne le cahier des charges, qui guide la recherche de solutions ; on en choisit une, on fabrique un prototype puis on le teste.",
+      "verification": "BO 2024 : « étapes d'un projet » ; ordre usuel besoin, cahier des charges, solutions, choix, prototype, essais.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-14",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La gestion de projet technique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans un projet, le cahier des charges est…",
+      "choix": [
+        "la liste des exigences que l'objet doit respecter",
+        "le carnet où chacun note ses idées",
+        "la facture des pièces achetées",
+        "le mode d'emploi du produit fini"
+      ],
+      "reponse": "la liste des exigences que l'objet doit respecter",
+      "indice": "Il est écrit au début du projet, avant la fabrication.",
+      "explication": "Le cahier des charges dit ce que l'objet doit faire et avec quelles exigences (taille, coût, performances…).",
+      "verification": "BO 2024 : « exigences issues des normes ou d'un cahier des charges ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-N-016",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-TE-14",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La gestion de projet technique »",
+      "consigne": "Complète la phrase sur le diagramme de planification.",
+      "texte": "Un diagramme de planification indique pour chaque tâche sa ___ et les ___ qui l'obligent à commencer après une autre.",
+      "etiquettes": [
+        "durée",
+        "contraintes",
+        "couleur",
+        "prix"
+      ],
+      "reponses": [
+        "durée",
+        "contraintes"
+      ],
+      "indice": "Combien de temps dure la tâche ? Et de quelle autre dépend-elle ?",
+      "explication": "Le diagramme donne la durée de chaque tâche et les contraintes entre tâches (une tâche attend la fin d'une autre).",
+      "verification": "BO 2024 : « diagramme de planification des tâches : notion de tâches, durée et contraintes entre tâches ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-04",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les interactions entre un OST, son environnement et les utilisateurs »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un enfant utilise un robot jouet. Pour le robot, l'enfant est un…",
+      "choix": [
+        "usager",
+        "capteur",
+        "actionneur",
+        "constituant de la chaîne d'énergie"
+      ],
+      "reponse": "usager",
+      "indice": "C'est la personne qui se sert de l'objet.",
+      "explication": "La personne qui utilise l'objet est l'usager : c'est l'un des interacteurs extérieurs de l'objet.",
+      "verification": "BO 2024 : interacteurs extérieurs « usagers, données, autres objets, environnement ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-N-018",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-TE-04",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les interactions entre un OST, son environnement et les utilisateurs »",
+      "consigne": "Relie chaque mode de représentation à ce qu'il montre.",
+      "paires": [
+        [
+          "Croquis",
+          "Dessin à main levée d'une idée"
+        ],
+        [
+          "Schéma",
+          "Blocs reliés par des flèches"
+        ],
+        [
+          "Algorithme",
+          "Suite d'instructions"
+        ],
+        [
+          "Modélisation",
+          "Maquette numérique en 3D"
+        ]
+      ],
+      "indice": "Pense à ce que tu dessines, tapes ou construis avec chacun.",
+      "explication": "Le croquis est un dessin rapide, le schéma relie des blocs, l'algorithme liste des instructions et la modélisation crée une maquette numérique.",
+      "verification": "BO 2024 : modes de représentation « croquis, schéma, graphique, algorithme, modélisation ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-18",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La validation du comportement mécanique » et « La validation des performances »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une règle plate posée sur deux appuis et chargée en son milieu se courbe. À quelle sollicitation est-elle soumise ?",
+      "choix": [
+        "La flexion",
+        "La torsion",
+        "La traction",
+        "La dilatation"
+      ],
+      "reponse": "La flexion",
+      "indice": "La règle se plie, elle ne se tord pas.",
+      "explication": "Une pièce qui se courbe sous une charge subit de la flexion. La torsion tord la pièce autour de son axe.",
+      "verification": "BO 2024 : sollicitations « flexion, torsion » ; poutre sur deux appuis chargée au milieu : flexion.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-N-020",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-18",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La validation du comportement mécanique » et « La validation des performances »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un test valide un objet quand on compare le résultat mesuré à une exigence du cahier des charges.",
+      "reponse": true,
+      "indice": "Valider, c'est vérifier qu'on respecte ce qui était demandé.",
+      "explication": "Vrai : on mesure, puis on compare à l'exigence (par exemple une vitesse minimale).",
+      "verification": "BO 2024 : « exigences issues des normes ou d'un cahier des charges » ; test = comparaison mesure / exigence.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-14",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La gestion de projet technique » ; niveau d'exigence et données de l'énoncé : proposition du PO",
+      "consigne": "Calcule la durée minimale du projet (en jours).",
+      "enonce": "Tâche A : 2 jours. Tâche B : 3 jours, après A. Tâche C : 1 jour, après A. Tâche D : 2 jours, après B et après C. Les tâches B et C peuvent se faire en même temps. Quelle est la durée minimale du projet ?",
+      "clavier": "chiffres",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "indice": "Cherche le chemin le plus long entre le début et la fin du projet.",
+      "explication": "A (2 j) puis B (3 j) puis D (2 j) : 2 + 3 + 2 = 7 jours. C se fait pendant B.",
+      "verification": "Fin de A : jour 2 ; fin de B : 5 ; fin de C : 3 ; D commence à 5 et finit à 7.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-14",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La gestion de projet technique » ; niveau d'exigence et données de l'énoncé : proposition du PO",
+      "consigne": "Calcule la durée minimale du projet (en jours).",
+      "enonce": "Conception : 3 jours. Découpe : 2 jours, après la conception. Impression 3D : 4 jours, après la conception. Assemblage : 1 jour, après la découpe et après l'impression. Découpe et impression peuvent se faire en même temps. Quelle est la durée minimale ?",
+      "clavier": "chiffres",
+      "reponse": "8",
+      "reponsesAcceptees": [
+        "8"
+      ],
+      "indice": "Garde le chemin le plus long entre les deux branches.",
+      "explication": "Conception (3) + impression (4) + assemblage (1) = 8 jours. La découpe se fait pendant l'impression.",
+      "verification": "Fin de conception : 3 ; découpe finit à 5 ; impression à 7 ; assemblage de 7 à 8.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-14",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La gestion de projet technique » ; niveau d'exigence et données de l'énoncé : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un projet comporte quatre tâches : A (2 j), puis B (3 j) et C (1 j) en même temps, puis D (2 j) après B et C. Quelle tâche peut prendre 2 jours de retard sans retarder la fin du projet ?",
+      "choix": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "reponse": "C",
+      "indice": "Cherche la tâche qui finit bien avant que D puisse commencer.",
+      "explication": "C finit au jour 3, mais D ne commence qu'au jour 5 (fin de B). C a 2 jours de marge. A, B et D retardent le projet.",
+      "verification": "C : fin au jour 3, D démarre au jour 5 : marge 5 − 3 = 2 jours.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-18",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La validation du comportement mécanique » et « La validation des performances » ; niveau d'exigence et données de l'énoncé : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans un test de flexion, une poutre est posée sur deux appuis et on place des masses de plus en plus grandes en son milieu. Que mesure-t-on à chaque fois ?",
+      "choix": [
+        "L'enfoncement de la poutre en son milieu (la flèche)",
+        "La couleur de la poutre",
+        "Le prix de la poutre",
+        "Le nom du matériau"
+      ],
+      "reponse": "L'enfoncement de la poutre en son milieu (la flèche)",
+      "indice": "La poutre se courbe : comment le chiffrer ?",
+      "explication": "Sous la charge, la poutre s'enfonce en son milieu. Cet enfoncement (la flèche) se mesure et se compare à la valeur maximale du cahier des charges.",
+      "verification": "BO 2024 : « protocole de test… tenue mécanique d'un matériau » ; paramètres et grandeurs mesurées ; en flexion on mesure la déformation (flèche).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-18",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La validation du comportement mécanique » et « La validation des performances » ; niveau d'exigence et données de l'énoncé : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On compare la tenue en flexion de deux matériaux. Pour que le test soit valable, il faut que…",
+      "choix": [
+        "les deux poutres aient les mêmes dimensions et reçoivent la même charge",
+        "l'une soit plus épaisse que l'autre",
+        "l'une reçoive une charge plus grande",
+        "les mesures soient faites une seule fois"
+      ],
+      "reponse": "les deux poutres aient les mêmes dimensions et reçoivent la même charge",
+      "indice": "On ne change qu'une seule chose à la fois.",
+      "explication": "Pour comparer deux matériaux, tout le reste doit être identique : dimensions, charge, appuis. Sinon on ne sait pas ce qui explique la différence.",
+      "verification": "Principe d'un protocole de test : un seul paramètre varie (ici le matériau).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-B-006",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-18",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La validation du comportement mécanique » et « La validation des performances » ; niveau d'exigence et données de l'énoncé : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "On change à la fois le matériau et l'épaisseur d'une poutre entre deux essais. On peut alors affirmer que seul le matériau explique la différence mesurée.",
+      "reponse": false,
+      "indice": "Combien de paramètres ont changé ?",
+      "explication": "Faux : deux paramètres ont changé, on ne sait pas lequel explique la différence.",
+      "verification": "Un seul paramètre doit varier pour conclure sur son effet.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-06",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La performance des OST » ; niveau d'exigence et données de l'énoncé : proposition du PO",
+      "consigne": "Calcule la vitesse (en m/s).",
+      "enonce": "Un drone parcourt 30 m en 12 s à vitesse constante. Quelle est sa vitesse en m/s ?",
+      "clavier": "chiffres",
+      "reponse": "2,5",
+      "reponsesAcceptees": [
+        "2,5"
+      ],
+      "indice": "Vitesse = distance ÷ durée.",
+      "explication": "30 ÷ 12 = 2,5. Le drone avance de 2,5 m par seconde.",
+      "verification": "30 ÷ 12 = 2,5 (12 × 2,5 = 30).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-06",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La performance des OST » ; niveau d'exigence et données de l'énoncé : proposition du PO",
+      "consigne": "Calcule l'autonomie (en heures).",
+      "enonce": "Une batterie stocke 60 Wh d'énergie. Le moteur d'un robot consomme 15 W en continu. Pendant combien d'heures peut-il fonctionner ?",
+      "clavier": "chiffres",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "indice": "Énergie = puissance × durée, donc durée = énergie ÷ puissance.",
+      "explication": "60 ÷ 15 = 4. Le robot fonctionne 4 heures.",
+      "verification": "15 W × 4 h = 60 Wh.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-06",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La performance des OST » ; niveau d'exigence et données de l'énoncé : proposition du PO",
+      "consigne": "Calcule l'erreur maximale (en m).",
+      "enonce": "La distance réelle à un mur est de 2,00 m. Un sonar donne trois mesures : 2,03 m ; 1,98 m ; 2,01 m. Quel est le plus grand écart avec la valeur réelle, en mètres ?",
+      "clavier": "chiffres",
+      "reponse": "0,03",
+      "reponsesAcceptees": [
+        "0,03"
+      ],
+      "indice": "Calcule l'écart de chaque mesure avec 2,00 puis garde le plus grand.",
+      "explication": "Écarts : 0,03 ; 0,02 ; 0,01. Le plus grand est 0,03 m.",
+      "verification": "2,03 − 2,00 = 0,03 ; 2,00 − 1,98 = 0,02 ; 2,01 − 2,00 = 0,01.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-B-010",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-06",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La performance des OST » ; niveau d'exigence et données de l'énoncé : proposition du PO",
+      "consigne": "Calcule la durée moyenne (en s).",
+      "enonce": "Quatre essais de course d'un robot ont duré 4,1 s ; 3,9 s ; 4,0 s ; 4,2 s. Quelle est la durée moyenne, en secondes ?",
+      "clavier": "chiffres",
+      "reponse": "4,05",
+      "reponsesAcceptees": [
+        "4,05"
+      ],
+      "indice": "Additionne les quatre durées puis divise par 4.",
+      "explication": "4,1 + 3,9 + 4,0 + 4,2 = 16,2 ; 16,2 ÷ 4 = 4,05 s.",
+      "verification": "16,2 ÷ 4 = 4,05 (4 × 4,05 = 16,2).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-18",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La validation du comportement mécanique » et « La validation des performances » ; niveau d'exigence et données de l'énoncé : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le cahier des charges d'un robot exige « vitesse ≥ 2 m/s ». Un test donne 15 m en 10 s. Quelle conclusion est juste ?",
+      "choix": [
+        "L'exigence n'est pas respectée : 1,5 m/s est inférieur à 2 m/s",
+        "L'exigence est respectée : 15 est supérieur à 2",
+        "L'exigence est respectée : 1,5 est proche de 2",
+        "On ne peut pas conclure avec un seul chiffre"
+      ],
+      "reponse": "L'exigence n'est pas respectée : 1,5 m/s est inférieur à 2 m/s",
+      "indice": "Calcule d'abord la vitesse en m/s.",
+      "explication": "15 ÷ 10 = 1,5 m/s, ce qui est inférieur à 2 m/s : le robot est trop lent.",
+      "verification": "15 ÷ 10 = 1,5 ; 1,5 < 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-B-012",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-TE-12",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le dépannage et la réparation » ; niveau d'exigence et données de l'énoncé : proposition du PO",
+      "consigne": "Trie : hypothèse sur la panne ou test pour la vérifier ?",
+      "bacs": [
+        "Hypothèse",
+        "Test pour la vérifier"
+      ],
+      "cartes": [
+        {
+          "texte": "La pile est peut-être vide",
+          "bac": "Hypothèse"
+        },
+        {
+          "texte": "Le moteur est peut-être bloqué",
+          "bac": "Hypothèse"
+        },
+        {
+          "texte": "Le fil est peut-être coupé",
+          "bac": "Hypothèse"
+        },
+        {
+          "texte": "Essayer avec une pile neuve",
+          "bac": "Test pour la vérifier"
+        },
+        {
+          "texte": "Faire tourner l'axe du moteur à la main",
+          "bac": "Test pour la vérifier"
+        },
+        {
+          "texte": "Vérifier le fil avec un multimètre",
+          "bac": "Test pour la vérifier"
+        }
+      ],
+      "indice": "Une hypothèse dit « peut-être » ; un test est une action.",
+      "explication": "Une hypothèse est une cause possible. Un test est une action qui permet de la confirmer ou de l'écarter.",
+      "verification": "BO 2024 : « Formuler des hypothèses » puis « Proposer un protocole de dépannage » : hypothèse (cause) et test (action) sont distincts.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-14",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La gestion de projet technique » ; niveau d'exigence et données de l'énoncé : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans un projet technique, quelle étape vient juste après la rédaction du cahier des charges ?",
+      "choix": [
+        "Imaginer et proposer des solutions (croquis)",
+        "Exprimer le besoin",
+        "Fabriquer le prototype",
+        "Tester le prototype"
+      ],
+      "reponse": "Imaginer et proposer des solutions (croquis)",
+      "indice": "On sait ce qu'il faut faire ; on cherche maintenant comment.",
+      "explication": "Le cahier des charges fixe les exigences ; on cherche ensuite des solutions, puis on choisit, on modélise, on fabrique et on teste.",
+      "verification": "BO 2024 : « étapes d'un projet » ; ordre usuel besoin, cahier des charges, solutions, choix, prototype, essais.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-14",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La gestion de projet technique » ; niveau d'exigence et données de l'énoncé : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À quoi sert une revue de projet ?",
+      "choix": [
+        "À faire le point sur l'avancement et décider de la suite",
+        "À acheter les pièces du projet",
+        "À fabriquer le prototype",
+        "À écrire le mode d'emploi"
+      ],
+      "reponse": "À faire le point sur l'avancement et décider de la suite",
+      "indice": "On s'arrête pour regarder où on en est.",
+      "explication": "Une revue de projet est un moment où l'équipe fait le point sur l'avancement et décide de la suite.",
+      "verification": "BO 2024 : connaissance « revue de projet » (étapes d'un projet).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-B-015",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-TE-16",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le prototypage de solutions » et « La modélisation et la fabrication » ; niveau d'exigence et données de l'énoncé : proposition du PO",
+      "consigne": "Relie chaque besoin de fabrication à la machine adaptée.",
+      "paires": [
+        [
+          "Pièce en plastique cassée à refaire en 3D",
+          "Imprimante 3D"
+        ],
+        [
+          "Plaque de contreplaqué à découper précisément",
+          "Découpeuse laser"
+        ],
+        [
+          "Tôle à plier à angle droit",
+          "Plieuse"
+        ],
+        [
+          "Plaque de plastique à mouler en coque",
+          "Machine à thermoformer"
+        ]
+      ],
+      "indice": "Lis ce que la pièce doit subir : ajout, découpe, pliage ou moulage.",
+      "explication": "Imprimante 3D : ajout de matière ; laser : découpe ; plieuse : pliage ; thermoformage : plaque chauffée puis moulée.",
+      "verification": "BO 2024 : « découpe au laser, centre d'usinage, fabrication additive (imprimante 3D) » ; mise en forme « pliage, thermoformage ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-16",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le prototypage de solutions » et « La modélisation et la fabrication » ; niveau d'exigence et données de l'énoncé : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel instrument mesure l'épaisseur d'une pièce de 2,3 mm avec une précision d'un dixième de millimètre ?",
+      "choix": [
+        "Un pied à coulisse",
+        "Un mètre ruban",
+        "Un rapporteur",
+        "Un chronomètre"
+      ],
+      "reponse": "Un pied à coulisse",
+      "indice": "Il mesure de petites longueurs avec précision grâce à deux mâchoires.",
+      "explication": "Le pied à coulisse mesure de petites épaisseurs avec une précision de l'ordre du dixième de millimètre. Le mètre ruban est trop peu précis.",
+      "verification": "Pied à coulisse usuel : précision de 0,1 mm (ou 0,05 mm).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-18",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La validation du comportement mécanique » et « La validation des performances » ; niveau d'exigence et données de l'énoncé : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une exigence comme « supporter 5 kg sans se déformer de plus de 2 mm » peut être vérifiée par un test sur la pièce ou par une simulation.",
+      "reponse": true,
+      "indice": "On peut essayer pour de vrai ou sur ordinateur.",
+      "explication": "Vrai : le test réel et la simulation permettent de valider une tenue mécanique.",
+      "verification": "BO 2024 : « Mettre en œuvre une simulation pour valider la tenue mécanique » et « Proposer un protocole de test ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-12",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le dépannage et la réparation » ; niveau d'exigence et données de l'énoncé : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le manche d'une casserole ne doit pas laisser la chaleur passer vers la main. On choisit un matériau…",
+      "choix": [
+        "mauvais conducteur thermique",
+        "bon conducteur thermique",
+        "bon conducteur électrique",
+        "très lourd"
+      ],
+      "reponse": "mauvais conducteur thermique",
+      "indice": "On veut que la chaleur reste dans la casserole.",
+      "explication": "Un mauvais conducteur thermique (bois, plastique) laisse peu passer la chaleur : la main ne brûle pas.",
+      "verification": "BO 2024 : « conductibilités électrique et thermique » ; bois et plastiques conduisent mal la chaleur, les métaux la conduisent bien.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-B-019",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-TE-04",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les interactions entre un OST, son environnement et les utilisateurs » ; niveau d'exigence et données de l'énoncé : proposition du PO",
+      "consigne": "Robot tondeuse : trie chaque élément dans son groupe d'interacteurs.",
+      "bacs": [
+        "Usager",
+        "Environnement",
+        "Autre objet"
+      ],
+      "cartes": [
+        {
+          "texte": "Le propriétaire du jardin",
+          "bac": "Usager"
+        },
+        {
+          "texte": "Le jardinier qui règle la hauteur de coupe",
+          "bac": "Usager"
+        },
+        {
+          "texte": "La pluie",
+          "bac": "Environnement"
+        },
+        {
+          "texte": "La pente du terrain",
+          "bac": "Environnement"
+        },
+        {
+          "texte": "La station de recharge",
+          "bac": "Autre objet"
+        },
+        {
+          "texte": "Le smartphone qui le commande",
+          "bac": "Autre objet"
+        }
+      ],
+      "indice": "Une personne, le milieu extérieur, ou un autre appareil ?",
+      "explication": "Les personnes qui s'en servent sont des usagers, la pluie et la pente forment l'environnement, la station et le smartphone sont d'autres objets.",
+      "verification": "BO 2024 : interacteurs extérieurs « usagers, données, autres objets, environnement ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P09-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-04",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Décrire les interactions entre un OST, son environnement et les utilisateurs » ; niveau d'exigence et données de l'énoncé : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une norme est…",
+      "choix": [
+        "une règle commune qu'un objet doit respecter (par exemple pour la sécurité)",
+        "le prix conseillé d'un objet",
+        "le nom de la marque du fabricant",
+        "la couleur choisie par le client"
+      ],
+      "reponse": "une règle commune qu'un objet doit respecter (par exemple pour la sécurité)",
+      "indice": "Elle s'impose à plusieurs fabricants.",
+      "explication": "Une norme est une règle commune, par exemple de sécurité, que doivent respecter les objets d'un même type.",
+      "verification": "BO 2024 : contraintes « normes, cahier des charges, labels, certifications ».",
+      "statut": "relu"
+    }
+  ]
+}

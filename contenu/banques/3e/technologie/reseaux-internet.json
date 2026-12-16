@@ -1,0 +1,1309 @@
+{
+  "plateau": {
+    "id": "3e-technologie-reseaux-internet",
+    "titre": "Réseaux et Internet",
+    "niveau": "3e",
+    "matiere": "technologie",
+    "attendus": [
+      "3E-TE-11",
+      "3E-TE-17"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-TE-P05-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans une salle informatique, quel équipement relie les ordinateurs entre eux, au sein du même réseau local ?",
+      "choix": [
+        "Le commutateur",
+        "Le serveur",
+        "L'écran",
+        "Le clavier"
+      ],
+      "reponse": "Le commutateur",
+      "indice": "Il relie des appareils proches, sans sortir du réseau local.",
+      "explication": "Le commutateur relie les appareils d'un même réseau local et fait passer les données de l'un à l'autre.",
+      "verification": "BO 2024 : rôle du commutateur dans un réseau informatique ; fiche, erreur classique commutateur / routeur.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel équipement relie le réseau local d'un collège à Internet, donc à d'autres réseaux ?",
+      "choix": [
+        "Le routeur",
+        "Le commutateur",
+        "La carte réseau",
+        "L'imprimante"
+      ],
+      "reponse": "Le routeur",
+      "indice": "Il relie des réseaux différents.",
+      "explication": "Le routeur relie des réseaux différents. Celui du collège fait le lien entre le réseau local et Internet.",
+      "verification": "BO 2024 : rôle du routeur ; fiche : le commutateur relie les appareils d'un même réseau, le routeur relie des réseaux différents.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un serveur est un ordinateur qui…",
+      "choix": [
+        "fournit des pages ou des données aux terminaux qui les demandent",
+        "ne sert qu'à imprimer des documents",
+        "relie deux réseaux entre eux",
+        "mesure la température d'une pièce"
+      ],
+      "reponse": "fournit des pages ou des données aux terminaux qui les demandent",
+      "indice": "Quand tu ouvres un site, d'où viennent les pages ?",
+      "explication": "Un serveur stocke des données ou des sites et les envoie aux terminaux (ordinateur, tablette, téléphone) qui les demandent.",
+      "verification": "BO 2024 : rôle d'un serveur dans un réseau informatique.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À quoi sert la carte réseau d'un ordinateur ?",
+      "choix": [
+        "À le connecter au réseau, par câble ou en Wi-Fi",
+        "À afficher les images à l'écran",
+        "À stocker les fichiers",
+        "À l'alimenter en électricité"
+      ],
+      "reponse": "À le connecter au réseau, par câble ou en Wi-Fi",
+      "indice": "Sans elle, l'ordinateur ne peut pas communiquer avec les autres appareils.",
+      "explication": "La carte réseau permet à un terminal d'envoyer et de recevoir des données sur le réseau, par câble ou en Wi-Fi.",
+      "verification": "BO 2024 : rôle d'une carte réseau.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-N-005",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Range chaque appareil ou machine : terminal ou serveur ?",
+      "bacs": [
+        "Terminal",
+        "Serveur"
+      ],
+      "cartes": [
+        {
+          "texte": "Smartphone",
+          "bac": "Terminal"
+        },
+        {
+          "texte": "Tablette",
+          "bac": "Terminal"
+        },
+        {
+          "texte": "Ordinateur portable",
+          "bac": "Terminal"
+        },
+        {
+          "texte": "Ordinateur qui héberge un site web",
+          "bac": "Serveur"
+        },
+        {
+          "texte": "Ordinateur qui stocke les messages d'une messagerie",
+          "bac": "Serveur"
+        },
+        {
+          "texte": "Ordinateur qui diffuse des vidéos en ligne",
+          "bac": "Serveur"
+        }
+      ],
+      "indice": "Le terminal est l'appareil de l'utilisateur ; le serveur répond aux demandes des terminaux.",
+      "explication": "Un terminal est l'appareil qu'on utilise. Un serveur est un ordinateur qui fournit des sites, des messages ou des vidéos à ceux qui les demandent.",
+      "verification": "BO 2024 : rôle d'un terminal et d'un serveur.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-N-006",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Quel équipement joue ce rôle : commutateur ou routeur ?",
+      "bacs": [
+        "Commutateur",
+        "Routeur"
+      ],
+      "cartes": [
+        {
+          "texte": "Relie les ordinateurs d'une salle entre eux",
+          "bac": "Commutateur"
+        },
+        {
+          "texte": "Relie les appareils d'un même réseau local",
+          "bac": "Commutateur"
+        },
+        {
+          "texte": "Relie deux réseaux différents",
+          "bac": "Routeur"
+        },
+        {
+          "texte": "Relie le réseau du collège à Internet",
+          "bac": "Routeur"
+        },
+        {
+          "texte": "Choisit vers quel réseau envoyer un paquet",
+          "bac": "Routeur"
+        },
+        {
+          "texte": "Fait circuler les données dans un seul réseau local",
+          "bac": "Commutateur"
+        }
+      ],
+      "indice": "Un seul réseau : commutateur. Plusieurs réseaux : routeur.",
+      "explication": "Le commutateur travaille à l'intérieur d'un réseau local ; le routeur fait le lien entre des réseaux différents.",
+      "verification": "Fiche 3e technologie, erreur classique : commutateur = même réseau local ; routeur = réseaux différents.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Internet est un réseau de réseaux : il relie de nombreux réseaux locaux entre eux.",
+      "reponse": true,
+      "indice": "Pense au mot « inter » : entre les réseaux.",
+      "explication": "Internet relie entre eux d'innombrables réseaux (réseaux locaux, d'entreprises, de fournisseurs d'accès).",
+      "verification": "BO 2024 : réseau local, Internet ; Internet = interconnexion de réseaux par des routeurs.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un commutateur relie des réseaux différents entre eux.",
+      "reponse": false,
+      "indice": "Qui relie les réseaux différents : le commutateur ou le routeur ?",
+      "explication": "C'est le routeur qui relie des réseaux différents. Le commutateur relie les appareils d'un même réseau local.",
+      "verification": "Fiche 3e technologie, erreur classique commutateur / routeur.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-N-009",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un réseau local relie des appareils situés dans un espace limité, comme une maison ou un collège.",
+      "reponse": true,
+      "indice": "« Local » veut dire proche.",
+      "explication": "Un réseau local (en anglais LAN) relie des appareils proches : une maison, une salle, un collège.",
+      "verification": "BO 2024 : notion de réseau local.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-N-010",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Chaque appareil connecté à un réseau possède une adresse IP qui permet de l'identifier.",
+      "reponse": true,
+      "indice": "Pour envoyer un message à quelqu'un, il faut son adresse.",
+      "explication": "L'adresse IP identifie un appareil sur le réseau : elle sert à lui envoyer des données.",
+      "verification": "BO 2024 : « rôle et structure d'une adresse IP ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-N-011",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-17",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Les objets communicants »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pour qu'un objet connecté (un thermostat par exemple) échange des données sur un réseau, il lui faut une adresse IP.",
+      "reponse": true,
+      "indice": "Un objet connecté est un terminal comme un autre.",
+      "explication": "Un objet communicant est un terminal du réseau : il a une carte réseau (souvent Wi-Fi) et une adresse IP.",
+      "verification": "BO 2024 : « Les objets communicants » ; connaissances terminal, carte réseau, adresse IP.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle adresse est une adresse IPv4 valide ?",
+      "choix": [
+        "192.168.1.20",
+        "192.168.1.256",
+        "192.168.1",
+        "192.168.1.20.4"
+      ],
+      "reponse": "192.168.1.20",
+      "indice": "Une adresse IPv4 a quatre nombres, chacun entre 0 et 255.",
+      "explication": "192.168.1.20 a quatre nombres compris entre 0 et 255. 256 est trop grand ; 192.168.1 n'a que trois nombres ; la dernière en a cinq.",
+      "verification": "IPv4 : 4 nombres de 0 à 255 séparés par des points ; 256 > 255 ; 3 nombres ; 5 nombres. Seule la première convient.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'adresse 172.16.0.300 est une adresse IPv4 valide.",
+      "reponse": false,
+      "indice": "Regarde le dernier nombre : jusqu'où peut-il aller ?",
+      "explication": "En IPv4, chaque nombre va de 0 à 255. Ici 300 dépasse 255 : l'adresse est invalide.",
+      "verification": "300 > 255 donc invalide (IPv4, 8 bits par nombre, plus grand 255).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Combien de nombres compte une adresse IPv4 ?",
+      "choix": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "reponse": "4",
+      "indice": "Pense à 192.168.1.20 : compte les nombres séparés par des points.",
+      "explication": "Une adresse IPv4 s'écrit avec quatre nombres séparés par des points.",
+      "verification": "IPv4 : quatre nombres de 0 à 255, ex. 192.168.1.20.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-N-015",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Un message part d'un ordinateur du collège vers un site. Range le chemin dans l'ordre.",
+      "ordre": [
+        "Ordinateur du collège",
+        "Commutateur du collège",
+        "Routeur du collège",
+        "Internet (autres routeurs)",
+        "Serveur du site"
+      ],
+      "indice": "Il sort d'abord du réseau local avant d'entrer dans Internet.",
+      "explication": "Le message passe par le commutateur (réseau local), par le routeur qui sort du réseau, traverse Internet puis arrive au serveur.",
+      "verification": "Terminal → commutateur (même réseau local) → routeur (autre réseau) → Internet → serveur.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-N-016",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Le serveur renvoie la page à une tablette. Range le chemin du retour dans l'ordre.",
+      "ordre": [
+        "Serveur du site",
+        "Internet (routeurs)",
+        "Box de la maison (routeur)",
+        "Tablette"
+      ],
+      "indice": "Le chemin du retour est l'inverse de celui de l'aller.",
+      "explication": "La page quitte le serveur, traverse Internet, entre dans la maison par la box (routeur), puis arrive sur la tablette.",
+      "verification": "Serveur → Internet → routeur de la maison → terminal.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-N-017",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Relie chaque élément à son rôle.",
+      "paires": [
+        [
+          "Terminal",
+          "Appareil utilisé par l'élève"
+        ],
+        [
+          "Commutateur",
+          "Relie les appareils d'un même réseau local"
+        ],
+        [
+          "Routeur",
+          "Relie des réseaux différents"
+        ],
+        [
+          "Serveur",
+          "Fournit des pages ou des données"
+        ],
+        [
+          "Carte réseau",
+          "Connecte un appareil au réseau"
+        ]
+      ],
+      "indice": "Deux de ces éléments se ressemblent : un seul sort du réseau local.",
+      "explication": "Chaque élément du réseau a son rôle : terminal, commutateur, routeur, serveur, carte réseau.",
+      "verification": "BO 2024 : rôle d'un terminal, d'une carte réseau, d'un commutateur, d'un routeur, d'un serveur.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-N-018",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Un fichier fait 3 Mo. Un octet contient 8 bits. Combien de mégabits (Mbit) fait-il ?",
+      "reponse": "24",
+      "reponsesAcceptees": [
+        "24"
+      ],
+      "clavier": "chiffres",
+      "indice": "Multiplie le nombre de mégaoctets par 8.",
+      "explication": "3 Mo × 8 = 24 Mbit.",
+      "verification": "3 × 8 = 24.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-N-019",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Complète avec les bons mots.",
+      "texte": "Le ___ relie les appareils d'un même réseau local ; le ___ relie des réseaux différents ; un ___ fournit des pages aux terminaux.",
+      "etiquettes": [
+        "commutateur",
+        "routeur",
+        "serveur",
+        "terminal"
+      ],
+      "reponses": [
+        "commutateur",
+        "routeur",
+        "serveur"
+      ],
+      "indice": "Un seul réseau, plusieurs réseaux, puis celui qui répond aux demandes.",
+      "explication": "Commutateur : un réseau local ; routeur : plusieurs réseaux ; serveur : il fournit les pages.",
+      "verification": "BO 2024 : rôle d'un commutateur, d'un routeur, d'un serveur.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quand un message circule sur Internet, il est découpé en petits morceaux appelés…",
+      "choix": [
+        "paquets",
+        "cartes réseau",
+        "routeurs",
+        "serveurs"
+      ],
+      "reponse": "paquets",
+      "indice": "Comme un colis : on envoie plusieurs petits morceaux.",
+      "explication": "L'information est découpée en paquets, qui circulent d'un routeur à l'autre jusqu'à leur destination.",
+      "verification": "BO 2024 : « identifier et représenter la circulation d'une information dans le réseau Internet » ; fiche : chemin d'un paquet.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Un fichier de 50 Mo est transféré à 100 Mbit/s. Combien de secondes dure le transfert ? (1 octet = 8 bits)",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Convertis d'abord les mégaoctets en mégabits (× 8), puis divise par le débit.",
+      "explication": [
+        "50 Mo × 8 = 400 Mbit.",
+        "400 ÷ 100 = 4 s."
+      ],
+      "verification": "50 × 8 = 400 ; 400 ÷ 100 = 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Un fichier de 60 Mo est transféré à 80 Mbit/s. Combien de secondes dure le transfert ? (1 octet = 8 bits)",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Convertis d'abord les mégaoctets en mégabits (× 8), puis divise par le débit.",
+      "explication": [
+        "60 Mo × 8 = 480 Mbit.",
+        "480 ÷ 80 = 6 s."
+      ],
+      "verification": "60 × 8 = 480 ; 480 ÷ 80 = 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Un fichier de 30 Mo est transféré à 120 Mbit/s. Combien de secondes dure le transfert ? (1 octet = 8 bits)",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Convertis d'abord les mégaoctets en mégabits (× 8), puis divise par le débit.",
+      "explication": [
+        "30 Mo × 8 = 240 Mbit.",
+        "240 ÷ 120 = 2 s."
+      ],
+      "verification": "30 × 8 = 240 ; 240 ÷ 120 = 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Un fichier de 750 Mo est transféré à 100 Mbit/s. Combien de secondes dure le transfert ? (1 octet = 8 bits)",
+      "reponse": "60",
+      "reponsesAcceptees": [
+        "60"
+      ],
+      "clavier": "chiffres",
+      "indice": "Convertis d'abord les mégaoctets en mégabits (× 8), puis divise par le débit.",
+      "explication": [
+        "750 Mo × 8 = 6000 Mbit.",
+        "6000 ÷ 100 = 60 s."
+      ],
+      "verification": "750 × 8 = 6000 ; 6000 ÷ 100 = 60.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Un fichier de 12 Mo est transféré à 16 Mbit/s. Combien de secondes dure le transfert ? (1 octet = 8 bits)",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Convertis d'abord les mégaoctets en mégabits (× 8), puis divise par le débit.",
+      "explication": [
+        "12 Mo × 8 = 96 Mbit.",
+        "96 ÷ 16 = 6 s."
+      ],
+      "verification": "12 × 8 = 96 ; 96 ÷ 16 = 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Un fichier de 5 Mo est transféré à 20 Mbit/s. Combien de secondes dure le transfert ? (1 octet = 8 bits)",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Convertis d'abord les mégaoctets en mégabits (× 8), puis divise par le débit.",
+      "explication": [
+        "5 Mo × 8 = 40 Mbit.",
+        "40 ÷ 20 = 2 s."
+      ],
+      "verification": "5 × 8 = 40 ; 40 ÷ 20 = 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Un débit de 80 Mbit/s correspond à combien de mégaoctets par seconde (Mo/s) ?",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pour passer des bits aux octets, divise par 8.",
+      "explication": "80 Mbit/s ÷ 8 = 10 Mo/s.",
+      "verification": "80 ÷ 8 = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Un fichier de 600 Mo est téléchargé à 12 Mo/s. Combien de secondes faut-il ?",
+      "reponse": "50",
+      "reponsesAcceptees": [
+        "50"
+      ],
+      "clavier": "chiffres",
+      "indice": "Ici le débit est déjà en octets : divise la taille par le débit.",
+      "explication": "600 Mo ÷ 12 Mo/s = 50 s.",
+      "verification": "12 × 50 = 600.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel est le débit le plus élevé ? (1 Gbit/s = 1000 Mbit/s ; 1 Mbit/s = 1000 kbit/s)",
+      "choix": [
+        "800 kbit/s",
+        "5 Mbit/s",
+        "50 Mbit/s",
+        "1 Gbit/s"
+      ],
+      "reponse": "1 Gbit/s",
+      "indice": "Mets tous les débits dans la même unité, par exemple en Mbit/s.",
+      "explication": "800 kbit/s = 0,8 Mbit/s ; 1 Gbit/s = 1000 Mbit/s. Le plus élevé est 1 Gbit/s.",
+      "verification": "0,8 < 5 < 50 < 1000 (en Mbit/s).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Trois réseaux R1, R2, R3 sont alignés. Le routeur Ra relie R1 et R2. Le routeur Rb relie R2 et R3. Un paquet part d'un ordinateur de R1 vers un ordinateur de R3. Par quels routeurs passe-t-il ?",
+      "choix": [
+        "Ra puis Rb",
+        "Rb puis Ra",
+        "Ra seulement",
+        "Rb seulement"
+      ],
+      "reponse": "Ra puis Rb",
+      "indice": "Fais un croquis : R1, Ra, R2, Rb, R3.",
+      "explication": "Le paquet quitte R1 par Ra, traverse R2, puis quitte R2 par Rb pour arriver dans R3.",
+      "verification": "R1 → Ra → R2 → Rb → R3 : Ra puis Rb.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-B-011",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Trois réseaux R1, R2, R3 sont alignés. Le routeur Ra relie R1 et R2. Le routeur Rb relie R2 et R3. Range le trajet d'un paquet de R1 vers R3.",
+      "ordre": [
+        "Ordinateur du réseau R1",
+        "Routeur Ra",
+        "Réseau R2",
+        "Routeur Rb",
+        "Ordinateur du réseau R3"
+      ],
+      "indice": "Les routeurs sont entre les réseaux qu'ils relient.",
+      "explication": "Le paquet va de R1 à R2 par Ra, puis de R2 à R3 par Rb.",
+      "verification": "Ra relie R1-R2 ; Rb relie R2-R3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Table de routage de Ra : destination R1 → directement ; destination R2 → directement ; destination R3 → envoyer à Rb. Un paquet destiné à R3 arrive à Ra. Que fait Ra ?",
+      "choix": [
+        "Il l'envoie à Rb",
+        "Il le garde",
+        "Il le renvoie à l'expéditeur",
+        "Il l'envoie directement dans R3"
+      ],
+      "reponse": "Il l'envoie à Rb",
+      "indice": "Lis la ligne de la table qui correspond à la destination R3.",
+      "explication": "La ligne « destination R3 → envoyer à Rb » dit à Ra de transmettre le paquet à Rb.",
+      "verification": "Table de Ra, ligne R3 → Rb.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Même schéma (Ra relie R1-R2, Rb relie R2-R3). Table de Rb : R3 → directement ; R2 → directement ; R1 → envoyer à Ra. Un paquet part de R3 vers R1. Quel est l'ordre des routeurs ?",
+      "choix": [
+        "Rb puis Ra",
+        "Ra puis Rb",
+        "Rb seulement",
+        "Ra seulement"
+      ],
+      "reponse": "Rb puis Ra",
+      "indice": "Le premier routeur est celui du réseau de départ, R3.",
+      "explication": "Le paquet quitte R3 par Rb, traverse R2, puis Ra l'envoie vers R1.",
+      "verification": "R3 → Rb → R2 → Ra → R1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-B-014",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un routeur utilise sa table de routage pour décider vers quel voisin envoyer un paquet.",
+      "reponse": true,
+      "indice": "À quoi sert un tableau « destination → où envoyer » ?",
+      "explication": "La table de routage associe chaque destination au prochain voisin à qui transmettre le paquet.",
+      "verification": "BO 2024 : « rôle des tables de routage ».",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans un même réseau local, les trois premiers nombres des adresses sont identiques. Quelle adresse est dans le même réseau que 192.168.1.20 ?",
+      "choix": [
+        "192.168.1.35",
+        "192.168.2.20",
+        "10.0.1.20",
+        "172.16.1.20"
+      ],
+      "reponse": "192.168.1.35",
+      "indice": "Compare les trois premiers nombres à ceux de 192.168.1.20.",
+      "explication": "192.168.1.35 commence par 192.168.1 comme 192.168.1.20. Les autres commencent différemment.",
+      "verification": "Trois premiers nombres 192.168.1 : seule 192.168.1.35 les a.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-B-016",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Deux appareils d'un même réseau peuvent avoir la même adresse IP en même temps.",
+      "reponse": false,
+      "indice": "Que se passerait-il si deux maisons avaient la même adresse postale ?",
+      "explication": "L'adresse IP identifie un appareil : deux appareils du même réseau ne peuvent pas avoir la même.",
+      "verification": "BO 2024 : rôle d'une adresse IP (identifier).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-B-017",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Adresse IPv4 valide ou invalide ? (4 nombres de 0 à 255)",
+      "bacs": [
+        "Valide",
+        "Invalide"
+      ],
+      "cartes": [
+        {
+          "texte": "78.12.5.200",
+          "bac": "Valide"
+        },
+        {
+          "texte": "192.168.0.254",
+          "bac": "Valide"
+        },
+        {
+          "texte": "10.0.0.1",
+          "bac": "Valide"
+        },
+        {
+          "texte": "256.1.1.1",
+          "bac": "Invalide"
+        },
+        {
+          "texte": "192.168.1",
+          "bac": "Invalide"
+        },
+        {
+          "texte": "172.16.300.2",
+          "bac": "Invalide"
+        }
+      ],
+      "indice": "Vérifie le nombre de nombres, puis que chacun est au plus 255.",
+      "explication": "Les trois premières ont quatre nombres entre 0 et 255. 256 et 300 dépassent 255 ; 192.168.1 n'a que trois nombres.",
+      "verification": "78,12,5,200 ≤ 255 ; 192,168,0,254 ≤ 255 ; 10,0,0,1 ≤ 255 ; 256 > 255 ; 3 nombres ; 300 > 255.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-B-018",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Quel est le plus grand nombre possible dans une adresse IPv4 ?",
+      "reponse": "255",
+      "reponsesAcceptees": [
+        "255"
+      ],
+      "clavier": "chiffres",
+      "indice": "Chaque nombre s'écrit avec 8 bits : de 00000000 à 11111111.",
+      "explication": "Avec 8 bits, on compte de 0 à 255 : 255 est le plus grand nombre.",
+      "verification": "11111111 en binaire = 128+64+32+16+8+4+2+1 = 255.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-B-019",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-TE-11",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La circulation de l'information dans un réseau informatique »",
+      "consigne": "Complète avec les bons mots.",
+      "texte": "Pour afficher une page, le ___ envoie une demande au ___ ; celui-ci renvoie la page, découpée en ___.",
+      "etiquettes": [
+        "terminal",
+        "serveur",
+        "paquets",
+        "commutateur"
+      ],
+      "reponses": [
+        "terminal",
+        "serveur",
+        "paquets"
+      ],
+      "indice": "Qui demande, qui répond, et sous quelle forme circulent les données ?",
+      "explication": "Le terminal demande, le serveur répond, et les données circulent en petits paquets.",
+      "verification": "BO 2024 : circulation de l'information par paquets (fiche 3e technologie, chemin d'un paquet).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-B-020",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-TE-17",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Les objets communicants »",
+      "consigne": "Relie chaque besoin au constituant qu'il faut utiliser.",
+      "paires": [
+        [
+          "Relier 12 ordinateurs d'une salle entre eux",
+          "Commutateur"
+        ],
+        [
+          "Relier la salle à Internet",
+          "Routeur"
+        ],
+        [
+          "Héberger le site du collège",
+          "Serveur"
+        ],
+        [
+          "Brancher un ordinateur au réseau",
+          "Carte réseau"
+        ]
+      ],
+      "indice": "Un seul réseau, plusieurs réseaux, un site à héberger, un appareil à connecter.",
+      "explication": "Commutateur dans la salle, routeur vers Internet, serveur pour le site, carte réseau dans chaque ordinateur.",
+      "verification": "BO 2024 : « Les objets communicants » ; terminal, carte réseau, commutateur, routeur, serveur.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de SNT de seconde, arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, thèmes « Internet » et « Le Web »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel est le rôle du protocole IP ?",
+      "choix": [
+        "Adresser les paquets et les acheminer d'un réseau à l'autre",
+        "Redemander les paquets perdus",
+        "Chiffrer les pages web",
+        "Retrouver l'adresse d'un nom de site"
+      ],
+      "reponse": "Adresser les paquets et les acheminer d'un réseau à l'autre",
+      "indice": "IP donne une adresse aux appareils et permet d'acheminer les paquets.",
+      "explication": "IP s'occupe de l'adressage et du routage des paquets.",
+      "verification": "SNT : rôle d'IP (adressage, routage) ; fiche 3e technologie, Feu.",
+      "chronoSecondes": 30,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de SNT de seconde, arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, thèmes « Internet » et « Le Web »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel est le rôle du protocole TCP ?",
+      "choix": [
+        "Remettre les paquets dans l'ordre et redemander ceux qui sont perdus",
+        "Donner une adresse à chaque appareil",
+        "Relier deux réseaux",
+        "Traduire un nom de site en adresse IP"
+      ],
+      "reponse": "Remettre les paquets dans l'ordre et redemander ceux qui sont perdus",
+      "indice": "Il s'occupe de la fiabilité du message reçu.",
+      "explication": "TCP numérote les paquets, les remet dans l'ordre à l'arrivée et redemande ceux qui manquent.",
+      "verification": "SNT : rôle de TCP (ordre, paquets perdus redemandés).",
+      "chronoSecondes": 30,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-F-003",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-11",
+      "source": "Programme de SNT de seconde, arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, thèmes « Internet » et « Le Web »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le protocole TCP permet de redemander un paquet perdu en route.",
+      "reponse": true,
+      "indice": "Pense à la fiabilité de la transmission.",
+      "explication": "Quand un paquet n'arrive pas, TCP le fait renvoyer.",
+      "verification": "SNT : TCP, paquets perdus redemandés.",
+      "chronoSecondes": 30,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-F-004",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-11",
+      "source": "Programme de SNT de seconde, arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, thèmes « Internet » et « Le Web »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le protocole IP suffit à garantir que tous les paquets arrivent, dans l'ordre.",
+      "reponse": false,
+      "indice": "Qui remet les paquets dans l'ordre ?",
+      "explication": "IP achemine les paquets mais ne garantit ni l'ordre ni l'arrivée. C'est TCP qui les remet dans l'ordre et redemande ceux qui manquent.",
+      "verification": "SNT : rôles distincts d'IP (adressage, routage) et de TCP (ordre, reprise des pertes).",
+      "chronoSecondes": 30,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-TE-11",
+      "source": "Programme de SNT de seconde, arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, thèmes « Internet » et « Le Web »",
+      "notionSuperieure": "2de",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Quel protocole, en trois lettres, remet les paquets dans l'ordre et redemande ceux qui sont perdus ?",
+      "reponse": "TCP",
+      "reponsesAcceptees": [
+        "TCP",
+        "tcp",
+        "Tcp"
+      ],
+      "clavier": "lettres",
+      "indice": "Ce n'est pas IP : c'est celui qui contrôle la transmission.",
+      "explication": "C'est TCP.",
+      "verification": "SNT : TCP remet en ordre et redemande les paquets perdus.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-F-006",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-TE-11",
+      "source": "Programme de SNT de seconde, arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, thèmes « Internet » et « Le Web »",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque protocole ou service à son rôle.",
+      "paires": [
+        [
+          "IP",
+          "Adresser et acheminer les paquets"
+        ],
+        [
+          "TCP",
+          "Remettre les paquets dans l'ordre"
+        ],
+        [
+          "DNS",
+          "Retrouver l'adresse IP d'un nom de domaine"
+        ],
+        [
+          "HTTPS",
+          "Échanger des pages web de façon chiffrée"
+        ]
+      ],
+      "indice": "Quatre sigles, quatre rôles différents.",
+      "explication": "IP adresse, TCP fiabilise, DNS traduit un nom en adresse IP, HTTPS sécurise les échanges du Web.",
+      "verification": "SNT : IP et TCP ; DNS ; pages sécurisées (HTTPS).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de SNT de seconde, arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, thèmes « Internet » et « Le Web »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que fait le service DNS ?",
+      "choix": [
+        "Il retrouve l'adresse IP à partir d'un nom de domaine",
+        "Il découpe les fichiers en paquets",
+        "Il fabrique les routeurs",
+        "Il protège l'ordinateur des virus"
+      ],
+      "reponse": "Il retrouve l'adresse IP à partir d'un nom de domaine",
+      "indice": "On tape un nom facile à retenir, mais les machines ont besoin d'une adresse.",
+      "explication": "Le DNS associe un nom de domaine (adresse symbolique) à l'adresse IP du serveur.",
+      "verification": "SNT : « retrouver une adresse IP à partir d'une adresse symbolique ».",
+      "chronoSecondes": 30,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de SNT de seconde, arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, thèmes « Internet » et « Le Web »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "« www.exemple.fr » est…",
+      "choix": [
+        "une adresse symbolique (un nom de domaine)",
+        "une adresse IPv4",
+        "un paquet",
+        "un protocole"
+      ],
+      "reponse": "une adresse symbolique (un nom de domaine)",
+      "indice": "Elle est écrite avec des lettres, pas avec quatre nombres.",
+      "explication": "C'est un nom de domaine : le DNS le traduit en adresse IP.",
+      "verification": "SNT : adresse symbolique ↔ adresse IP.",
+      "chronoSecondes": 30,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-11",
+      "source": "Programme de SNT de seconde, arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, thèmes « Internet » et « Le Web »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Avant de contacter un site, un navigateur interroge un serveur DNS pour obtenir l'adresse IP du site.",
+      "reponse": true,
+      "indice": "Le navigateur connaît le nom, pas l'adresse IP.",
+      "explication": "Le navigateur demande au DNS l'adresse IP qui correspond au nom de domaine.",
+      "verification": "SNT : DNS, de l'adresse symbolique vers l'adresse IP.",
+      "chronoSecondes": 30,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-F-010",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "3E-TE-11",
+      "source": "Programme de SNT de seconde, arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, thèmes « Internet » et « Le Web »",
+      "notionSuperieure": "2de",
+      "consigne": "Range les étapes pour afficher la page www.exemple.fr.",
+      "ordre": [
+        "Tu tapes le nom du site",
+        "Le DNS donne l'adresse IP du serveur",
+        "Le navigateur envoie sa demande au serveur",
+        "Le serveur renvoie la page"
+      ],
+      "indice": "Il faut connaître l'adresse du serveur avant de lui écrire.",
+      "explication": "Nom du site, puis adresse IP via le DNS, puis demande, puis réponse du serveur.",
+      "verification": "SNT : DNS puis échange client-serveur.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-F-011",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-TE-11",
+      "source": "Programme de SNT de seconde, arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, thèmes « Internet » et « Le Web »",
+      "notionSuperieure": "2de",
+      "consigne": "Pour une adresse comme https://www.exemple.org/maths/cours.html, range chaque morceau.",
+      "bacs": [
+        "Protocole",
+        "Nom de domaine",
+        "Chemin de la page"
+      ],
+      "cartes": [
+        {
+          "texte": "https",
+          "bac": "Protocole"
+        },
+        {
+          "texte": "http",
+          "bac": "Protocole"
+        },
+        {
+          "texte": "www.exemple.org",
+          "bac": "Nom de domaine"
+        },
+        {
+          "texte": "www.autre-site.fr",
+          "bac": "Nom de domaine"
+        },
+        {
+          "texte": "/maths/cours.html",
+          "bac": "Chemin de la page"
+        },
+        {
+          "texte": "/images/photo.png",
+          "bac": "Chemin de la page"
+        }
+      ],
+      "indice": "Le protocole est au début, le nom de domaine entre // et le premier /, le chemin ensuite.",
+      "explication": "Une URL se décompose en protocole, nom de domaine, chemin vers la ressource.",
+      "verification": "SNT : « Décomposer l'URL d'une page ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de SNT de seconde, arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, thèmes « Internet » et « Le Web »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans l'URL https://www.exemple.org/maths/cours.html, quel est le nom de domaine ?",
+      "choix": [
+        "www.exemple.org",
+        "https",
+        "/maths/cours.html",
+        "cours.html"
+      ],
+      "reponse": "www.exemple.org",
+      "indice": "C'est le nom du serveur, entre « // » et le premier « / ».",
+      "explication": "Le nom de domaine est www.exemple.org ; https est le protocole ; /maths/cours.html est le chemin.",
+      "verification": "Décomposition de l'URL : https | www.exemple.org | /maths/cours.html.",
+      "chronoSecondes": 30,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de SNT de seconde, arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, thèmes « Internet » et « Le Web »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans l'URL http://www.exemple.fr/info/page.html, quel morceau désigne la page sur le serveur ?",
+      "choix": [
+        "/info/page.html",
+        "http",
+        "www.exemple.fr",
+        "//"
+      ],
+      "reponse": "/info/page.html",
+      "indice": "Il est à la fin : il indique le dossier et le fichier.",
+      "explication": "/info/page.html est le chemin vers la page sur le serveur.",
+      "verification": "SNT : décomposer l'URL : protocole http, domaine www.exemple.fr, chemin /info/page.html.",
+      "chronoSecondes": 30,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de SNT de seconde, arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, thèmes « Internet » et « Le Web »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle différence y a-t-il entre http et https ?",
+      "choix": [
+        "https chiffre les échanges entre le navigateur et le serveur",
+        "https est plus lent car il passe par un routeur de plus",
+        "http chiffre les échanges, pas https",
+        "Aucune : ce sont deux noms du même protocole"
+      ],
+      "reponse": "https chiffre les échanges entre le navigateur et le serveur",
+      "indice": "Le « s » veut dire « sécurisé ».",
+      "explication": "Avec https, les échanges sont chiffrés : on les lit difficilement si on les intercepte.",
+      "verification": "SNT : « Reconnaître les pages sécurisées » ; https = http chiffré.",
+      "chronoSecondes": 30,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-F-015",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-11",
+      "source": "Programme de SNT de seconde, arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, thèmes « Internet » et « Le Web »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une page en https est forcément un site honnête.",
+      "reponse": false,
+      "indice": "https protège le trajet des données, pas l'intention du site.",
+      "explication": "https chiffre les échanges, mais n'assure pas que le site est honnête : un site malveillant peut aussi être en https.",
+      "verification": "SNT : pages sécurisées ; la sécurisation concerne l'échange, pas la fiabilité du site.",
+      "chronoSecondes": 30,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-F-016",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-11",
+      "source": "Programme de SNT de seconde, arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, thèmes « Internet » et « Le Web »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans le modèle client-serveur, le navigateur est le client : il demande une page au serveur.",
+      "reponse": true,
+      "indice": "Qui demande ? Qui répond ?",
+      "explication": "Le client (navigateur) envoie la demande, le serveur renvoie la page.",
+      "verification": "SNT, thème Le Web : modèle client / serveur.",
+      "chronoSecondes": 30,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-F-017",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de SNT de seconde, arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, thèmes « Internet » et « Le Web »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans le modèle client-serveur, qui répond à la demande d'une page ?",
+      "choix": [
+        "Le serveur",
+        "Le client",
+        "Le commutateur",
+        "La carte réseau"
+      ],
+      "reponse": "Le serveur",
+      "indice": "Celui qui héberge le site.",
+      "explication": "Le serveur répond aux demandes des clients.",
+      "verification": "SNT : client / serveur.",
+      "chronoSecondes": 30,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-F-018",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "3E-TE-11",
+      "source": "Programme de SNT de seconde, arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, thèmes « Internet » et « Le Web »",
+      "notionSuperieure": "2de",
+      "consigne": "Complète avec les bons mots.",
+      "texte": "Le protocole ___ remet les paquets dans l'ordre ; le protocole ___ adresse et achemine les paquets ; le ___ retrouve l'adresse IP à partir d'un nom.",
+      "etiquettes": [
+        "TCP",
+        "IP",
+        "DNS",
+        "HTTPS"
+      ],
+      "reponses": [
+        "TCP",
+        "IP",
+        "DNS"
+      ],
+      "indice": "Ordre, adresse, nom : trois rôles, trois sigles.",
+      "explication": "TCP fiabilise, IP adresse et achemine, DNS traduit un nom en adresse IP.",
+      "verification": "SNT : rôles d'IP, de TCP, du DNS.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-F-019",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-11",
+      "source": "Programme de SNT de seconde, arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, thèmes « Internet » et « Le Web »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Deux paquets d'un même message peuvent suivre des chemins différents sur Internet.",
+      "reponse": true,
+      "indice": "Chaque routeur choisit selon sa table de routage.",
+      "explication": "Chaque paquet est acheminé séparément : TCP les remet ensuite dans l'ordre à l'arrivée.",
+      "verification": "SNT : IP achemine chaque paquet ; TCP remet dans l'ordre.",
+      "chronoSecondes": 30,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P05-F-020",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-TE-11",
+      "source": "Programme de SNT de seconde, arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, thèmes « Internet » et « Le Web »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le paquet n° 4 d'un message n'est pas arrivé. Quel protocole fait repartir une demande de renvoi ?",
+      "choix": [
+        "TCP",
+        "DNS",
+        "HTTPS",
+        "Le commutateur"
+      ],
+      "reponse": "TCP",
+      "indice": "Celui qui s'occupe des paquets perdus.",
+      "explication": "TCP détecte qu'un paquet manque et le redemande.",
+      "verification": "SNT : TCP, paquets perdus redemandés.",
+      "chronoSecondes": 30,
+      "statut": "relu"
+    }
+  ]
+}

@@ -1,0 +1,1148 @@
+{
+  "plateau": {
+    "id": "3e-physique-chimie-acides-bases-combustions-climat",
+    "titre": "Acides, bases, combustions et climat",
+    "niveau": "3e",
+    "matiere": "physique-chimie",
+    "attendus": [
+      "3E-PC-11",
+      "3E-PC-12",
+      "3E-PC-24"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-PC-P05-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-11",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Donne le caractère de la solution.",
+      "enonce": "Une solution a un pH égal à 3. Elle est :",
+      "choix": [
+        "acide",
+        "neutre",
+        "basique",
+        "ni acide ni basique ni neutre"
+      ],
+      "reponse": "acide",
+      "indice": "Compare 3 à 7.",
+      "explication": "Un pH inférieur à 7 indique une solution acide.",
+      "verification": "pH < 7 : acide ; pH = 7 : neutre ; pH > 7 : basique. 3 < 7, donc acide.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-11",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Donne le caractère de la solution.",
+      "enonce": "L'eau pure a un pH égal à 7. Elle est :",
+      "choix": [
+        "neutre",
+        "acide",
+        "basique",
+        "très acide"
+      ],
+      "reponse": "neutre",
+      "indice": "Le pH 7 est au milieu de l'échelle.",
+      "explication": "Un pH égal à 7 indique une solution neutre.",
+      "verification": "pH = 7 : neutre.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-11",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une solution de pH égal à 12 est très acide.",
+      "reponse": false,
+      "indice": "Un pH élevé n'est pas un pH acide : compare 12 à 7.",
+      "explication": "Faux : 12 > 7, la solution est basique.",
+      "verification": "pH > 7 : basique. 12 > 7.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-N-004",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-PC-11",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Place chaque solution dans le bon bac.",
+      "bacs": [
+        "Acide",
+        "Neutre",
+        "Basique"
+      ],
+      "cartes": [
+        {
+          "texte": "pH = 2",
+          "bac": "Acide"
+        },
+        {
+          "texte": "pH = 6",
+          "bac": "Acide"
+        },
+        {
+          "texte": "pH = 7",
+          "bac": "Neutre"
+        },
+        {
+          "texte": "pH = 9",
+          "bac": "Basique"
+        },
+        {
+          "texte": "pH = 13",
+          "bac": "Basique"
+        }
+      ],
+      "indice": "Le repère est le pH 7.",
+      "explication": "pH inférieur à 7 : acide ; égal à 7 : neutre ; supérieur à 7 : basique.",
+      "verification": "2 < 7 et 6 < 7 : acide ; 7 = 7 : neutre ; 9 > 7 et 13 > 7 : basique.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-11",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une solution basique contient plus d'ions…",
+      "choix": [
+        "OH⁻ que d'ions H⁺",
+        "H⁺ que d'ions OH⁻",
+        "Cl⁻ que d'ions Na⁺",
+        "H⁺ que d'atomes d'hydrogène"
+      ],
+      "reponse": "OH⁻ que d'ions H⁺",
+      "indice": "Une solution acide est riche en H⁺ ; une solution basique, c'est l'inverse.",
+      "explication": "Dans une solution basique, il y a plus d'ions OH⁻ que d'ions H⁺ ; dans une solution acide, c'est l'inverse.",
+      "verification": "Programme : associer le caractère acide ou basique à la présence d'ions H⁺ et OH⁻.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-N-006",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-PC-11",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Relie chaque liquide à son caractère.",
+      "paires": [
+        [
+          "Jus de citron",
+          "acide"
+        ],
+        [
+          "Eau distillée",
+          "neutre"
+        ],
+        [
+          "Eau de Javel",
+          "basique"
+        ]
+      ],
+      "indice": "Le citron a un goût piquant : c'est un acide.",
+      "explication": "Le jus de citron est acide (pH autour de 2), l'eau distillée est neutre (pH 7), l'eau de Javel est basique (pH autour de 12).",
+      "verification": "Valeurs usuelles : citron pH ≈ 2, eau distillée pH ≈ 7, eau de Javel pH ≈ 12 (ordres de grandeur).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-11",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis le bon outil.",
+      "enonce": "Quel matériel permet de mesurer le pH d'une solution ?",
+      "choix": [
+        "un pH-mètre ou du papier pH",
+        "un thermomètre",
+        "une balance",
+        "un ampèremètre"
+      ],
+      "reponse": "un pH-mètre ou du papier pH",
+      "indice": "Le nom de l'appareil contient « pH ».",
+      "explication": "On mesure un pH avec un pH-mètre (précis) ou du papier pH (indicateur coloré).",
+      "verification": "Instruments de mesure du pH : pH-mètre, papier pH.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-11",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Plus le pH d'une solution est petit (en dessous de 7), plus elle est acide.",
+      "reponse": true,
+      "indice": "Pense à l'échelle de 0 à 14 : l'acidité augmente vers 0.",
+      "explication": "Vrai : entre 0 et 7, plus le pH diminue, plus la solution est acide.",
+      "verification": "Échelle de pH de 0 à 14 : acide en dessous de 7.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-11",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris le pH d'une solution neutre.",
+      "enonce": "Quelle est la valeur du pH d'une solution neutre ? (Écris un nombre.)",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "clavier": "chiffres",
+      "indice": "C'est le milieu de l'échelle de 0 à 14.",
+      "explication": "Une solution neutre a un pH égal à 7.",
+      "verification": "Milieu de l'échelle 0 à 14 : 7 (à 25 °C).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis le gaz nécessaire.",
+      "enonce": "Pour qu'un morceau de bois brûle dans l'air, il faut un combustible et aussi…",
+      "choix": [
+        "du dioxygène",
+        "du diazote",
+        "du dioxyde de carbone",
+        "de l'eau"
+      ],
+      "reponse": "du dioxygène",
+      "indice": "Dans l'air, c'est le gaz qui représente environ 21 %.",
+      "explication": "Une combustion a besoin d'un combustible et du dioxygène de l'air (le comburant).",
+      "verification": "Combustion dans l'air : combustible + dioxygène. L'air contient environ 21 % de dioxygène.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Complète la phrase.",
+      "enonce": "La combustion complète du méthane (CH₄) dans le dioxygène produit de l'eau et…",
+      "choix": [
+        "du dioxyde de carbone",
+        "du dihydrogène",
+        "du diazote",
+        "du carbone seul"
+      ],
+      "reponse": "du dioxyde de carbone",
+      "indice": "Le méthane contient des atomes de carbone.",
+      "explication": "Le carbone du méthane se retrouve dans le dioxyde de carbone (CO₂).",
+      "verification": "CH₄ + 2 O₂ → CO₂ + 2 H₂O.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-N-012",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La combustion du carbone dans le dioxygène produit du dioxyde de carbone, un gaz à effet de serre.",
+      "reponse": true,
+      "indice": "Pense au CO₂.",
+      "explication": "Vrai : C + O₂ → CO₂, et le CO₂ est un gaz à effet de serre.",
+      "verification": "C + O₂ → CO₂ ; le CO₂ est cité par le programme comme gaz à effet de serre.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Identifie le gaz.",
+      "enonce": "Lequel de ces gaz est un gaz à effet de serre ?",
+      "choix": [
+        "le dioxyde de carbone",
+        "le diazote",
+        "le dioxygène",
+        "le dihydrogène"
+      ],
+      "reponse": "le dioxyde de carbone",
+      "indice": "Il est produit quand on brûle du charbon ou du pétrole.",
+      "explication": "Le dioxyde de carbone (CO₂) est un gaz à effet de serre ; les autres ne le sont pas.",
+      "verification": "Programme : identifier les gaz à effet de serre produits (CO₂, CH₄…). N₂, O₂ et H₂ n'absorbent pas le rayonnement terrestre.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-N-014",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Relie chaque transformation à son exemple.",
+      "paires": [
+        [
+          "Combustion",
+          "une bougie qui brûle"
+        ],
+        [
+          "Corrosion",
+          "un clou en fer qui rouille"
+        ],
+        [
+          "Réaction acide-métal",
+          "du zinc qui dégage des bulles dans l'acide chlorhydrique"
+        ]
+      ],
+      "indice": "La corrosion abîme un métal à l'air humide.",
+      "explication": "La bougie brûle (combustion), le fer rouille (corrosion), le zinc réagit avec l'acide en dégageant du dihydrogène.",
+      "verification": "Exemples cités par le programme : combustions, corrosion d'un métal, réactions acide-métal.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-N-015",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Classe chaque situation.",
+      "bacs": [
+        "Combustion",
+        "Corrosion"
+      ],
+      "cartes": [
+        {
+          "texte": "une flamme de gaz de cuisinière",
+          "bac": "Combustion"
+        },
+        {
+          "texte": "un morceau de bois qui brûle",
+          "bac": "Combustion"
+        },
+        {
+          "texte": "un vélo en fer qui rouille sous la pluie",
+          "bac": "Corrosion"
+        },
+        {
+          "texte": "une grille en fer qui rouille",
+          "bac": "Corrosion"
+        },
+        {
+          "texte": "un moteur qui brûle de l'essence",
+          "bac": "Combustion"
+        }
+      ],
+      "indice": "La combustion produit de la chaleur et souvent une flamme.",
+      "explication": "Brûler = combustion ; rouiller = corrosion du fer.",
+      "verification": "Rouille : corrosion du fer. Gaz, bois, essence : combustibles.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-24",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que font les gaz à effet de serre du rayonnement émis par la Terre ?",
+      "choix": [
+        "Ils en absorbent une partie",
+        "Ils le laissent passer entièrement",
+        "Ils le fabriquent",
+        "Ils le transforment en son"
+      ],
+      "reponse": "Ils en absorbent une partie",
+      "indice": "C'est ce qui retient de l'énergie près de la Terre.",
+      "explication": "Les gaz à effet de serre absorbent une partie du rayonnement émis par la Terre : de l'énergie est transférée à l'atmosphère.",
+      "verification": "Programme : absorption du rayonnement terrestre par les gaz à effet de serre.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-24",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La surface de la Terre, chauffée par le Soleil, émet elle aussi un rayonnement.",
+      "reponse": true,
+      "indice": "Un objet chaud émet un rayonnement.",
+      "explication": "Vrai : la Terre émet un rayonnement, en partie absorbé par les gaz à effet de serre.",
+      "verification": "Tout corps chaud émet un rayonnement (transfert d'énergie).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-24",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Sans aucun effet de serre naturel, la Terre serait en moyenne…",
+      "choix": [
+        "beaucoup plus froide",
+        "beaucoup plus chaude",
+        "exactement à la même température",
+        "recouverte de glace seulement la nuit"
+      ],
+      "reponse": "beaucoup plus froide",
+      "indice": "L'effet de serre retient de l'énergie.",
+      "explication": "L'effet de serre naturel garde de la chaleur : sans lui, la température moyenne serait environ -18 °C au lieu d'environ 15 °C.",
+      "verification": "Ordres de grandeur usuels : -18 °C sans effet de serre, +15 °C avec.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-N-019",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-PC-24",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées",
+      "consigne": "Classe chaque gaz.",
+      "bacs": [
+        "Gaz à effet de serre",
+        "Pas un gaz à effet de serre"
+      ],
+      "cartes": [
+        {
+          "texte": "le dioxyde de carbone (CO₂)",
+          "bac": "Gaz à effet de serre"
+        },
+        {
+          "texte": "le méthane (CH₄)",
+          "bac": "Gaz à effet de serre"
+        },
+        {
+          "texte": "le protoxyde d'azote (N₂O)",
+          "bac": "Gaz à effet de serre"
+        },
+        {
+          "texte": "le diazote (N₂)",
+          "bac": "Pas un gaz à effet de serre"
+        },
+        {
+          "texte": "le dioxygène (O₂)",
+          "bac": "Pas un gaz à effet de serre"
+        }
+      ],
+      "indice": "Les deux gaz les plus abondants de l'air n'en sont pas.",
+      "explication": "CO₂, CH₄ et N₂O sont des gaz à effet de serre ; N₂ et O₂ ne le sont pas.",
+      "verification": "Gaz à effet de serre usuels : CO₂, CH₄, N₂O. N₂ et O₂, molécules de deux atomes identiques, n'en sont pas.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris un nombre.",
+      "enonce": "Combien d'atomes d'oxygène y a-t-il dans une molécule de dioxyde de carbone (CO₂) ?",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Regarde l'indice après la lettre O.",
+      "explication": "CO₂ : 1 atome de carbone et 2 atomes d'oxygène.",
+      "verification": "CO₂ = C + 2 O.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-11",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Prévois le pH.",
+      "enonce": "On ajoute beaucoup d'eau à une solution acide de pH égal à 2. Le pH de la solution diluée est…",
+      "choix": [
+        "entre 2 et 7",
+        "inférieur à 2",
+        "supérieur à 7",
+        "égal à 14"
+      ],
+      "reponse": "entre 2 et 7",
+      "indice": "Diluer rapproche le pH de 7 sans le dépasser.",
+      "explication": "La dilution d'un acide fait monter son pH vers 7 ; la solution reste acide (pH inférieur à 7).",
+      "verification": "Dilution : le pH se rapproche de 7 sans le franchir.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-B-002",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-11",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Quand on dilue une solution basique de pH 12 avec de l'eau, son pH augmente encore.",
+      "reponse": false,
+      "indice": "Diluer rapproche de la neutralité.",
+      "explication": "Faux : le pH d'une base diluée diminue vers 7.",
+      "verification": "Dilution d'une base : pH décroît vers 7 sans passer en dessous.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-11",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Prévois l'évolution du pH.",
+      "enonce": "On ajoute peu à peu une solution basique à une solution acide. Le pH du mélange…",
+      "choix": [
+        "augmente",
+        "diminue",
+        "reste toujours identique",
+        "devient négatif"
+      ],
+      "reponse": "augmente",
+      "indice": "La base fait monter le pH.",
+      "explication": "Ajouter une base fait augmenter le pH : le mélange devient moins acide.",
+      "verification": "Une base apporte des ions OH⁻ qui diminuent la quantité d'ions H⁺ : le pH monte.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris le nom du gaz formé.",
+      "enonce": "Quand on plonge du zinc dans de l'acide chlorhydrique, des bulles se forment. Quel gaz se dégage ? (Écris son nom.)",
+      "reponse": "dihydrogène",
+      "reponsesAcceptees": [
+        "dihydrogène",
+        "Dihydrogène",
+        "le dihydrogène",
+        "dihydrogene",
+        "hydrogène"
+      ],
+      "clavier": "lettres",
+      "indice": "Sa formule est H₂.",
+      "explication": "La réaction acide-métal dégage du dihydrogène.",
+      "verification": "Zn + 2 H⁺ → Zn²⁺ + H₂ (programme : exemple acide-métal).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis le test.",
+      "enonce": "Comment reconnaît-on le dihydrogène ?",
+      "choix": [
+        "une petite détonation à l'approche d'une flamme",
+        "il trouble l'eau de chaux",
+        "il rallume une allumette qui rougeoie",
+        "il bleuit le sulfate de cuivre anhydre"
+      ],
+      "reponse": "une petite détonation à l'approche d'une flamme",
+      "indice": "Ce gaz est inflammable.",
+      "explication": "Le dihydrogène produit une petite détonation (« pop ») à l'approche d'une flamme.",
+      "verification": "Test usuel du dihydrogène : détonation. Eau de chaux : CO₂ ; allumette rougeoyante : O₂ ; sulfate de cuivre anhydre : eau.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis le gaz.",
+      "enonce": "Un gaz fait se troubler l'eau de chaux. De quel gaz s'agit-il ?",
+      "choix": [
+        "le dioxyde de carbone",
+        "le dihydrogène",
+        "le dioxygène",
+        "le diazote"
+      ],
+      "reponse": "le dioxyde de carbone",
+      "indice": "C'est le gaz produit par les combustions du carbone.",
+      "explication": "L'eau de chaux se trouble en présence de dioxyde de carbone.",
+      "verification": "Test caractéristique du CO₂ : eau de chaux qui se trouble.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Repère l'équation ajustée.",
+      "enonce": "Quelle équation de combustion du méthane est ajustée ?",
+      "choix": [
+        "CH₄ + 2 O₂ → CO₂ + 2 H₂O",
+        "CH₄ + O₂ → CO₂ + H₂O",
+        "CH₄ + 2 O₂ → CO₂ + H₂O",
+        "CH₄ + O₂ → CO₂ + 2 H₂O"
+      ],
+      "reponse": "CH₄ + 2 O₂ → CO₂ + 2 H₂O",
+      "indice": "Compte les atomes d'hydrogène et d'oxygène de chaque côté.",
+      "explication": "C : 1 = 1 ; H : 4 = 2 × 2 ; O : 2 × 2 = 2 + 2 × 1.",
+      "verification": "Première : C 1/1, H 4/4, O 4/4. Deuxième : H 4/2. Troisième : H 4/2, O 4/3. Quatrième : O 2/4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-B-008",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'équation C + O₂ → CO₂ est ajustée.",
+      "reponse": true,
+      "indice": "Compte les atomes de chaque côté.",
+      "explication": "Vrai : 1 C et 2 O de chaque côté.",
+      "verification": "Réactifs : 1 C, 2 O. Produit : 1 C, 2 O.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Repère l'équation ajustée.",
+      "enonce": "Quelle équation de combustion de l'hydrogène est ajustée ?",
+      "choix": [
+        "2 H₂ + O₂ → 2 H₂O",
+        "H₂ + O₂ → H₂O",
+        "H₂ + O₂ → 2 H₂O",
+        "2 H₂ + 2 O₂ → 2 H₂O"
+      ],
+      "reponse": "2 H₂ + O₂ → 2 H₂O",
+      "indice": "Compte les atomes d'oxygène.",
+      "explication": "H : 4 = 4 ; O : 2 = 2.",
+      "verification": "Première : H 4/4, O 2/2. Deuxième : O 2/1. Troisième : H 2/4. Quatrième : O 4/2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-B-010",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris un nombre.",
+      "enonce": "Dans CH₄ + 2 O₂ → CO₂ + 2 H₂O, combien d'atomes d'oxygène y a-t-il du côté des réactifs ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le « 2 » devant O₂ multiplie la molécule entière.",
+      "explication": "2 molécules O₂ contiennent 2 × 2 = 4 atomes d'oxygène.",
+      "verification": "2 × 2 = 4 ; côté produits : 2 + 2 × 1 = 4, l'équation est ajustée.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Complète la phrase.",
+      "enonce": "Quand le dioxygène manque, une combustion peut produire du monoxyde de carbone. Ce gaz est…",
+      "choix": [
+        "très toxique",
+        "sans danger",
+        "un gaz de l'air en grande quantité",
+        "un gaz rare"
+      ],
+      "reponse": "très toxique",
+      "indice": "Les chaudières mal réglées provoquent des intoxications.",
+      "explication": "Le monoxyde de carbone (CO) est un gaz très toxique, produit par une combustion incomplète.",
+      "verification": "Combustion incomplète : CO produit ; risque d'intoxication bien établi.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Quand un clou en fer rouille, il se forme une nouvelle espèce chimique : c'est une transformation chimique.",
+      "reponse": true,
+      "indice": "La rouille n'est pas du fer.",
+      "explication": "Vrai : la rouille (oxyde de fer) est une espèce chimique nouvelle formée à partir du fer et du dioxygène.",
+      "verification": "Corrosion du fer : apparition d'une nouvelle espèce, donc transformation chimique.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-B-013",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Classe chaque espèce de l'équation.",
+      "enonce": "Équation de combustion du méthane : CH₄ + 2 O₂ → CO₂ + 2 H₂O",
+      "bacs": [
+        "Réactif",
+        "Produit"
+      ],
+      "cartes": [
+        {
+          "texte": "CH₄",
+          "bac": "Réactif"
+        },
+        {
+          "texte": "O₂",
+          "bac": "Réactif"
+        },
+        {
+          "texte": "CO₂",
+          "bac": "Produit"
+        },
+        {
+          "texte": "H₂O",
+          "bac": "Produit"
+        }
+      ],
+      "indice": "Les réactifs sont à gauche de la flèche.",
+      "explication": "À gauche de la flèche : réactifs (CH₄, O₂). À droite : produits (CO₂, H₂O).",
+      "verification": "Lecture de CH₄ + 2 O₂ → CO₂ + 2 H₂O.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis le gaz.",
+      "enonce": "Quel gaz à effet de serre est rejeté par un moteur à essence en fonctionnement ?",
+      "choix": [
+        "le dioxyde de carbone",
+        "le dioxygène",
+        "le diazote",
+        "le dihydrogène"
+      ],
+      "reponse": "le dioxyde de carbone",
+      "indice": "L'essence est un combustible contenant du carbone.",
+      "explication": "La combustion de l'essence (hydrocarbures) produit du dioxyde de carbone, gaz à effet de serre.",
+      "verification": "Combustion d'un combustible carboné : CO₂ et H₂O.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-B-015",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le méthane est à la fois un combustible et un gaz à effet de serre.",
+      "reponse": true,
+      "indice": "C'est le gaz de ville.",
+      "explication": "Vrai : il brûle (gaz naturel) et, relâché dans l'air, il absorbe le rayonnement terrestre.",
+      "verification": "CH₄ : combustible ; gaz à effet de serre cité dans les exemples du programme.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-B-016",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-PC-11",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Relie chaque pH à ce qu'il indique.",
+      "paires": [
+        [
+          "pH = 3",
+          "plus d'ions H⁺ que d'ions OH⁻"
+        ],
+        [
+          "pH = 7",
+          "autant d'ions H⁺ que d'ions OH⁻"
+        ],
+        [
+          "pH = 11",
+          "plus d'ions OH⁻ que d'ions H⁺"
+        ]
+      ],
+      "indice": "Acide = beaucoup de H⁺.",
+      "explication": "pH < 7 : H⁺ en excès (acide) ; pH = 7 : autant des deux (neutre) ; pH > 7 : OH⁻ en excès (basique).",
+      "verification": "Programme : associer pH et ions H⁺ / OH⁻.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-B-017",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris un nombre.",
+      "enonce": "Dans 2 H₂O, combien d'atomes d'hydrogène y a-t-il en tout ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Multiplie le coefficient par l'indice de H.",
+      "explication": "2 molécules × 2 atomes d'hydrogène = 4.",
+      "verification": "2 × 2 = 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-24",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi l'augmentation du dioxyde de carbone dans l'atmosphère réchauffe-t-elle la Terre ?",
+      "choix": [
+        "Il absorbe davantage de rayonnement terrestre",
+        "Il produit de la chaleur en brûlant",
+        "Il fait fondre le Soleil",
+        "Il empêche la Terre d'émettre quoi que ce soit"
+      ],
+      "reponse": "Il absorbe davantage de rayonnement terrestre",
+      "indice": "Plus de gaz, plus d'absorption.",
+      "explication": "Plus il y a de CO₂, plus de rayonnement terrestre est absorbé : l'atmosphère retient plus d'énergie.",
+      "verification": "Mécanisme de l'effet de serre renforcé : absorption accrue du rayonnement terrestre.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-B-019",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-24",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 3 « L'énergie, ses transferts et ses conversions », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Quand un gaz à effet de serre absorbe un rayonnement, de l'énergie est transférée à ce gaz.",
+      "reponse": true,
+      "indice": "Absorber un rayonnement, c'est recevoir de l'énergie.",
+      "explication": "Vrai : absorption d'un rayonnement = transfert d'énergie vers la matière.",
+      "verification": "Programme : associer absorption et transfert d'énergie.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-B-020",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-PC-11",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Range du plus acide au plus basique.",
+      "ordre": [
+        "pH = 2",
+        "pH = 5",
+        "pH = 7",
+        "pH = 9",
+        "pH = 13"
+      ],
+      "indice": "Le plus acide a le pH le plus petit.",
+      "explication": "Plus le pH est petit, plus la solution est acide ; au-delà de 7, plus il est grand, plus elle est basique.",
+      "verification": "2 < 5 < 7 < 9 < 13.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P05-F-001",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Ajuste l'équation.",
+      "enonce": "Combustion du propane : C₃H₈ + x O₂ → 3 CO₂ + 4 H₂O. Quelle est la valeur de x ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les atomes d'oxygène à droite.",
+      "explication": "À droite : 3 × 2 + 4 × 1 = 10 atomes d'oxygène, donc x = 10 ÷ 2 = 5.",
+      "verification": "C 3/3, H 8/8, O 10 = 2 × 5.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P05-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Ajuste l'équation.",
+      "enonce": "Combustion de l'éthane : 2 C₂H₆ + x O₂ → 4 CO₂ + 6 H₂O. Quelle est la valeur de x ?",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les atomes d'oxygène à droite.",
+      "explication": "À droite : 4 × 2 + 6 = 14 atomes d'oxygène, donc x = 7.",
+      "verification": "C 4/4, H 12/12, O 14 = 2 × 7.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P05-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Ajuste l'équation.",
+      "enonce": "Combustion du butane : 2 C₄H₁₀ + x O₂ → 8 CO₂ + 10 H₂O. Quelle est la valeur de x ?",
+      "reponse": "13",
+      "reponsesAcceptees": [
+        "13"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les atomes d'oxygène à droite.",
+      "explication": "À droite : 8 × 2 + 10 = 26 atomes d'oxygène, donc x = 13.",
+      "verification": "C 8/8, H 20/20, O 26 = 2 × 13.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P05-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Ajuste l'équation.",
+      "enonce": "Combustion de l'hydrogène : 2 H₂ + O₂ → x H₂O. Quelle est la valeur de x ?",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les atomes d'hydrogène.",
+      "explication": "4 atomes d'hydrogène à gauche : il faut 2 molécules d'eau.",
+      "verification": "H 4 = 2 × 2 ; O 2 = 2 × 1.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P05-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Repère l'équation ajustée.",
+      "enonce": "Quelle équation de corrosion du fer est ajustée ?",
+      "choix": [
+        "4 Fe + 3 O₂ → 2 Fe₂O₃",
+        "2 Fe + O₂ → Fe₂O₃",
+        "Fe + O₂ → Fe₂O₃",
+        "4 Fe + 2 O₂ → 2 Fe₂O₃"
+      ],
+      "reponse": "4 Fe + 3 O₂ → 2 Fe₂O₃",
+      "indice": "Compte les atomes de fer, puis d'oxygène.",
+      "explication": "Fe : 4 = 2 × 2 ; O : 3 × 2 = 6 = 2 × 3.",
+      "verification": "Première : Fe 4/4, O 6/6. Deuxième : Fe 2/2, O 2/3. Troisième : Fe 1/2, O 2/3. Quatrième : O 4/6.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P05-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Repère l'équation ajustée.",
+      "enonce": "Quelle équation de combustion du magnésium est ajustée ?",
+      "choix": [
+        "2 Mg + O₂ → 2 MgO",
+        "Mg + O₂ → MgO",
+        "Mg + O₂ → 2 MgO",
+        "2 Mg + 2 O₂ → 2 MgO"
+      ],
+      "reponse": "2 Mg + O₂ → 2 MgO",
+      "indice": "Compte les atomes d'oxygène.",
+      "explication": "Mg : 2 = 2 ; O : 2 = 2.",
+      "verification": "Première : Mg 2/2, O 2/2. Deuxième : O 2/1. Troisième : Mg 1/2. Quatrième : O 4/2.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P05-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Repère l'équation ajustée (atomes et charges).",
+      "enonce": "Quelle équation de la réaction du zinc avec un acide est ajustée ?",
+      "choix": [
+        "Zn + 2 H⁺ → Zn²⁺ + H₂",
+        "Zn + H⁺ → Zn²⁺ + H₂",
+        "Zn + 2 H⁺ → Zn⁺ + H₂",
+        "Zn + 2 H⁺ → Zn²⁺ + 2 H₂"
+      ],
+      "reponse": "Zn + 2 H⁺ → Zn²⁺ + H₂",
+      "indice": "Vérifie aussi que la charge totale est la même des deux côtés.",
+      "explication": "H : 2 = 2 ; charge : 2+ = 2+.",
+      "verification": "Première : H 2/2, charge +2/+2. Deuxième : H 1/2, charge +1/+2. Troisième : charge +2/+1. Quatrième : H 2/4.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P05-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Identifie l'espèce.",
+      "enonce": "Équation complète : Zn + 2 H⁺ + 2 Cl⁻ → Zn²⁺ + 2 Cl⁻ + H₂. Quelle est l'espèce spectatrice ?",
+      "choix": [
+        "Cl⁻",
+        "H⁺",
+        "Zn",
+        "H₂"
+      ],
+      "reponse": "Cl⁻",
+      "indice": "C'est l'espèce présente avant et après, sans changer.",
+      "explication": "Les ions Cl⁻ sont présents avant et après la réaction sans être transformés : ils sont spectateurs.",
+      "verification": "Cl⁻ : 2 à gauche, 2 à droite, inchangés.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P05-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une espèce spectatrice participe à la transformation et sa quantité varie.",
+      "reponse": false,
+      "indice": "Spectatrice, comme au théâtre.",
+      "explication": "Faux : une espèce spectatrice ne participe pas à la transformation et sa quantité ne varie pas.",
+      "verification": "Définition d'une espèce spectatrice.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P05-F-013",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Utilise l'équation.",
+      "enonce": "CH₄ + 2 O₂ → CO₂ + 2 H₂O. Le dioxygène est en excès. On brûle 3 mol de méthane. Combien de moles de CO₂ se forment ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le rapport est 1 pour 1 dans l'équation.",
+      "explication": "1 mol de CH₄ donne 1 mol de CO₂ : 3 mol donnent 3 mol.",
+      "verification": "Coefficients 1 et 1 : n(CO₂) = n(CH₄) = 3 mol.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P05-F-014",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Utilise l'équation.",
+      "enonce": "CH₄ + 2 O₂ → CO₂ + 2 H₂O. Le dioxygène est en excès. On brûle 3 mol de méthane. Combien de moles d'eau se forment ?",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Il y a un coefficient 2 devant H₂O.",
+      "explication": "1 mol de CH₄ donne 2 mol d'eau : 3 mol donnent 6 mol.",
+      "verification": "3 × 2 = 6.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P05-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Trouve le réactif limitant.",
+      "enonce": "CH₄ + 2 O₂ → CO₂ + 2 H₂O. On mélange 1 mol de CH₄ et 1 mol de O₂. Quel est le réactif limitant ?",
+      "choix": [
+        "le dioxygène",
+        "le méthane",
+        "les deux à la fois",
+        "le dioxyde de carbone"
+      ],
+      "reponse": "le dioxygène",
+      "indice": "Il faut 2 mol de O₂ pour 1 mol de CH₄.",
+      "explication": "Il faudrait 2 mol de O₂ pour brûler 1 mol de CH₄ : le dioxygène manque, c'est le réactif limitant.",
+      "verification": "1 mol O₂ < 2 mol nécessaires.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P05-F-016",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Utilise l'équation.",
+      "enonce": "C + O₂ → CO₂. On a 2 mol de carbone et 1 mol de dioxygène. Combien de moles de CO₂ se forment au maximum ?",
+      "reponse": "1",
+      "reponsesAcceptees": [
+        "1"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le dioxygène est le réactif limitant.",
+      "explication": "1 mol de O₂ donne au plus 1 mol de CO₂ ; il reste 1 mol de carbone.",
+      "verification": "n(CO₂) = n(O₂) = 1 mol (C en excès).",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P05-F-017",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la masse, en grammes.",
+      "enonce": "C + O₂ → CO₂. On brûle 12 g de carbone (M = 12 g/mol) avec du dioxygène en excès. M(CO₂) = 44 g/mol. Quelle masse de CO₂ se forme, en g ?",
+      "reponse": "44",
+      "reponsesAcceptees": [
+        "44"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule d'abord n(C).",
+      "explication": "n(C) = 12 ÷ 12 = 1 mol, donc n(CO₂) = 1 mol et m = 1 × 44 = 44 g.",
+      "verification": "12 ÷ 12 = 1 ; 1 × 44 = 44.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P05-F-019",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans 2 H₂ + O₂ → 2 H₂O, on consomme 2 mol de H₂ pour 1 mol de O₂.",
+      "reponse": true,
+      "indice": "Lis les coefficients.",
+      "explication": "Vrai : les coefficients 2 et 1 donnent le rapport des quantités consommées.",
+      "verification": "Coefficients : 2 H₂ pour 1 O₂.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P05-F-020",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-12",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la quantité restante, en mol.",
+      "enonce": "CH₄ + 2 O₂ → CO₂ + 2 H₂O. On mélange 1 mol de CH₄ et 5 mol de O₂ : tout le méthane brûle. Combien de moles de O₂ restent ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Il en faut 2 par mole de CH₄.",
+      "explication": "1 mol de CH₄ consomme 2 mol de O₂ : 5 − 2 = 3 mol restent.",
+      "verification": "5 − 2 × 1 = 3.",
+      "statut": "brouillon"
+    }
+  ]
+}

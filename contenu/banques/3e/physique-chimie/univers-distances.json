@@ -1,0 +1,1173 @@
+{
+  "plateau": {
+    "id": "3e-physique-chimie-univers-distances",
+    "titre": "L'Univers et ses distances",
+    "niveau": "3e",
+    "matiere": "physique-chimie",
+    "attendus": [
+      "3E-PC-14",
+      "3E-PC-15",
+      "3E-PC-29"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-PC-P06-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-14",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (structure de l'Univers, ordres de grandeur, année-lumière)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une année-lumière est une unité de quelle grandeur ?",
+      "choix": [
+        "distance",
+        "durée",
+        "vitesse",
+        "masse"
+      ],
+      "reponse": "distance",
+      "indice": "Le mot « lumière » dit ce qui voyage ; l'année dit pendant combien de temps.",
+      "explication": [
+        "La lumière voyage pendant un an.",
+        "La longueur de ce trajet est une distance."
+      ],
+      "verification": "1 a.l. ≈ 9,46 × 10¹² km : des kilomètres, donc une distance (erreur classique : la prendre pour un an).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-14",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (structure de l'Univers, ordres de grandeur, année-lumière)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une année-lumière est une durée d'un an.",
+      "reponse": false,
+      "indice": "Pense à l'unité qui sert à dire la distance entre deux étoiles.",
+      "explication": "Faux : l'année-lumière est la distance parcourue par la lumière en un an.",
+      "verification": "1 a.l. ≈ 9,46 × 10¹² km, des kilomètres : c'est une distance.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-14",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (structure de l'Univers, ordres de grandeur, année-lumière)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Comment s'appelle la galaxie dans laquelle se trouvent le Soleil et la Terre ?",
+      "choix": [
+        "la Voie lactée",
+        "la galaxie d'Andromède",
+        "le système solaire",
+        "la Grande Ourse"
+      ],
+      "reponse": "la Voie lactée",
+      "indice": "Elle porte le nom d'une longue trace blanchâtre visible dans le ciel, la nuit.",
+      "explication": [
+        "Notre galaxie est la Voie lactée.",
+        "Le système solaire est beaucoup plus petit : il est dans la galaxie.",
+        "Andromède est une autre galaxie ; la Grande Ourse est une constellation."
+      ],
+      "verification": "Faits : le Soleil est une étoile de la Voie lactée.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-N-004",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-PC-14",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (structure de l'Univers, ordres de grandeur, année-lumière)",
+      "consigne": "Complète avec les bons mots.",
+      "texte": "Le Soleil est une ___. La Terre est une ___ qui tourne autour du Soleil. La Lune est le ___ naturel de la Terre.",
+      "etiquettes": [
+        "étoile",
+        "planète",
+        "satellite",
+        "galaxie"
+      ],
+      "reponses": [
+        "étoile",
+        "planète",
+        "satellite"
+      ],
+      "indice": "Le Soleil produit sa propre lumière ; la Terre tourne autour de lui.",
+      "explication": [
+        "Le Soleil est une étoile (il produit sa lumière).",
+        "La Terre est une planète.",
+        "La Lune tourne autour de la Terre : c'est son satellite naturel."
+      ],
+      "verification": "Faits : Soleil = étoile, Terre = planète, Lune = satellite naturel de la Terre ; « galaxie » est intrus (ensemble d'étoiles).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-N-005",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-PC-14",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (structure de l'Univers, ordres de grandeur, année-lumière)",
+      "consigne": "Range du plus petit au plus grand.",
+      "enonce": "Range ces objets du plus petit au plus grand.",
+      "ordre": [
+        "la Terre",
+        "le Soleil",
+        "le système solaire",
+        "la Voie lactée",
+        "l'Univers observable"
+      ],
+      "indice": "Chaque objet contient le précédent ou le dépasse largement.",
+      "explication": [
+        "La Terre est une planète.",
+        "Le Soleil est bien plus gros que la Terre.",
+        "Le système solaire contient le Soleil et ses planètes.",
+        "La Voie lactée contient des centaines de milliards d'étoiles, dont le Soleil.",
+        "Elle n'est qu'une galaxie parmi d'autres dans l'Univers observable."
+      ],
+      "verification": "Diamètres : Terre ≈ 1,3 × 10⁴ km ; Soleil ≈ 1,4 × 10⁶ km ; système solaire ≈ 10¹⁰ km ; Voie lactée ≈ 10⁵ a.l. ≈ 10¹⁸ km ; l'Univers observable est encore plus grand.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-N-006",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées (lumière, vitesse de la lumière, année-lumière)",
+      "consigne": "Écris le nombre, sans espace.",
+      "enonce": "Dans le vide, la lumière parcourt environ combien de kilomètres en une seconde ?",
+      "reponse": "300000",
+      "reponsesAcceptees": [
+        "300000",
+        "299792"
+      ],
+      "clavier": "chiffres",
+      "indice": "Tu connais la vitesse de la lumière en km/s : trois cent mille.",
+      "explication": "La vitesse de la lumière dans le vide est d'environ 300 000 km/s.",
+      "verification": "c = 299 792 458 m/s ≈ 3 × 10⁸ m/s = 300 000 km/s.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-N-007",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées (lumière, vitesse de la lumière, année-lumière)",
+      "consigne": "Écris la durée en secondes, sans espace.",
+      "enonce": "La lumière du Soleil parcourt les 150 000 000 km qui le séparent de la Terre. Sa vitesse est de 300 000 km/s. Combien de secondes met-elle ?",
+      "reponse": "500",
+      "reponsesAcceptees": [
+        "500"
+      ],
+      "clavier": "chiffres",
+      "indice": "La durée est la distance divisée par la vitesse : t = d ÷ v.",
+      "explication": [
+        "t = d ÷ v",
+        "t = 150 000 000 ÷ 300 000",
+        "t = 500 s (soit 8 min 20 s)"
+      ],
+      "verification": "150 000 000 ÷ 300 000 = 1 500 ÷ 3 = 500.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-14",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (structure de l'Univers, ordres de grandeur, année-lumière)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le système solaire compte huit planètes.",
+      "reponse": true,
+      "indice": "Compte de Mercure à Neptune.",
+      "explication": "Vrai : Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune.",
+      "verification": "Liste vérifiée : 8 noms.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-14",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (structure de l'Univers, ordres de grandeur, année-lumière)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle planète est la plus proche du Soleil ?",
+      "choix": [
+        "Mercure",
+        "Vénus",
+        "Mars",
+        "Neptune"
+      ],
+      "reponse": "Mercure",
+      "indice": "C'est la plus petite des huit planètes.",
+      "explication": [
+        "Dans l'ordre à partir du Soleil : Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus, Neptune."
+      ],
+      "verification": "Mercure ≈ 5,8 × 10⁷ km du Soleil ; Vénus ≈ 1,1 × 10⁸ km.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-N-010",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-PC-14",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (structure de l'Univers, ordres de grandeur, année-lumière)",
+      "consigne": "Relie chaque trajet à son ordre de grandeur.",
+      "paires": [
+        [
+          "Terre – Lune",
+          "environ 384 000 km"
+        ],
+        [
+          "Terre – Soleil",
+          "environ 150 millions de km"
+        ],
+        [
+          "Soleil – Neptune",
+          "environ 4,5 milliards de km"
+        ],
+        [
+          "Soleil – Proxima du Centaure",
+          "environ 4,2 années-lumière"
+        ]
+      ],
+      "indice": "Classe d'abord les distances de la plus petite à la plus grande.",
+      "explication": [
+        "Terre–Lune ≈ 3,8 × 10⁵ km.",
+        "Terre–Soleil ≈ 1,5 × 10⁸ km.",
+        "Soleil–Neptune ≈ 4,5 × 10⁹ km.",
+        "Proxima du Centaure, l'étoile la plus proche du Soleil, est à ≈ 4,2 a.l."
+      ],
+      "verification": "4,2 a.l. × 9,46 × 10¹² ≈ 4,0 × 10¹³ km ; ordre croissant : 10⁵ < 10⁸ < 10⁹ < 10¹³ km.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-N-011",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-15",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (origine de la matière)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les lois de la physique sont les mêmes partout dans l'Univers observable.",
+      "reponse": true,
+      "indice": "La matière observable ne change pas de nature d'un endroit à l'autre.",
+      "explication": "Vrai : la matière observable est partout de même nature et obéit aux mêmes lois.",
+      "verification": "Énoncé du programme du cycle 4, thème 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-15",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (origine de la matière)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quels sont les deux éléments chimiques les plus abondants dans l'Univers ?",
+      "choix": [
+        "l'hydrogène et l'hélium",
+        "l'oxygène et le carbone",
+        "le fer et le silicium",
+        "l'azote et l'oxygène"
+      ],
+      "reponse": "l'hydrogène et l'hélium",
+      "indice": "Ce sont les deux éléments les plus légers.",
+      "explication": [
+        "L'Univers est surtout fait d'hydrogène et d'hélium.",
+        "Les autres éléments, plus lourds, sont bien moins abondants."
+      ],
+      "verification": "Répartition courante : environ les trois quarts de la masse en hydrogène (≈ 75 %), environ un quart en hélium (≈ 24 %), le reste (≈ 1 %) d'éléments plus lourds.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-15",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (origine de la matière)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le Soleil est surtout composé d'hydrogène et d'hélium.",
+      "reponse": true,
+      "indice": "Le Soleil est une étoile, pas une planète rocheuse.",
+      "explication": "Vrai : le Soleil est formé presque entièrement d'hydrogène et d'hélium.",
+      "verification": "≈ 73 % d'hydrogène et ≈ 25 % d'hélium en masse.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-N-014",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées (lumière, vitesse de la lumière, année-lumière)",
+      "consigne": "Place chaque objet dans le bon bac.",
+      "bacs": [
+        "Source primaire",
+        "Objet diffusant"
+      ],
+      "cartes": [
+        {
+          "texte": "le Soleil",
+          "bac": "Source primaire"
+        },
+        {
+          "texte": "Sirius (une étoile)",
+          "bac": "Source primaire"
+        },
+        {
+          "texte": "la flamme d'une bougie",
+          "bac": "Source primaire"
+        },
+        {
+          "texte": "la Lune",
+          "bac": "Objet diffusant"
+        },
+        {
+          "texte": "la planète Mars",
+          "bac": "Objet diffusant"
+        },
+        {
+          "texte": "la page d'un livre",
+          "bac": "Objet diffusant"
+        }
+      ],
+      "indice": "Une source primaire produit sa lumière ; l'objet diffusant renvoie celle qu'il reçoit.",
+      "explication": [
+        "Les sources primaires fabriquent leur lumière : Soleil, étoiles, flamme.",
+        "La Lune, Mars et la page d'un livre renvoient la lumière reçue."
+      ],
+      "verification": "Définitions du programme (source primaire / objet diffusant).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées (lumière, vitesse de la lumière, année-lumière)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Comment la lumière se propage-t-elle dans le vide ?",
+      "choix": [
+        "en ligne droite",
+        "en zigzag",
+        "en spirale",
+        "en suivant les planètes"
+      ],
+      "reponse": "en ligne droite",
+      "indice": "On la représente par un rayon.",
+      "explication": [
+        "La lumière se propage en ligne droite : c'est le modèle du rayon lumineux."
+      ],
+      "verification": "Programme : « propagation rectiligne dans le vide ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-N-016",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées (lumière, vitesse de la lumière, année-lumière)",
+      "consigne": "Écris le nombre d'années.",
+      "enonce": "Une étoile est située à 12 années-lumière de la Terre. Depuis combien d'années sa lumière voyage-t-elle pour nous parvenir ?",
+      "reponse": "12",
+      "reponsesAcceptees": [
+        "12"
+      ],
+      "clavier": "chiffres",
+      "indice": "Une année-lumière, c'est la distance parcourue en un an.",
+      "explication": "Une année-lumière correspond à un an de trajet de la lumière : 12 a.l. donnent 12 ans.",
+      "verification": "12 a.l. × 1 an par a.l. = 12 ans.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées (lumière, vitesse de la lumière, année-lumière)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La Lune est une source primaire de lumière.",
+      "reponse": false,
+      "indice": "Que se passe-t-il pendant la nouvelle Lune ?",
+      "explication": "Faux : la Lune renvoie la lumière du Soleil, c'est un objet diffusant.",
+      "verification": "Source primaire = produit sa lumière ; la Lune n'en produit pas.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées (lumière, vitesse de la lumière, année-lumière)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Lequel de ces « voyageurs » va le plus vite ?",
+      "choix": [
+        "la lumière",
+        "le son",
+        "un avion de ligne",
+        "un TGV"
+      ],
+      "reponse": "la lumière",
+      "indice": "Compare environ 300 000 km/s avec les autres vitesses.",
+      "explication": [
+        "Lumière ≈ 300 000 km/s.",
+        "Son ≈ 0,34 km/s.",
+        "Les avions et trains font quelques centaines de km/h."
+      ],
+      "verification": "3 × 10⁸ m/s contre 340 m/s (son), ≈ 250 m/s (avion), ≈ 90 m/s (TGV) : la lumière est de loin la plus rapide.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-N-019",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées (lumière, vitesse de la lumière, année-lumière)",
+      "consigne": "Écris la durée en secondes, arrondie au dixième (avec une virgule).",
+      "enonce": "La Lune est à 384 000 km de la Terre. La lumière va à 300 000 km/s. Combien de secondes met-elle pour faire ce trajet ?",
+      "reponse": "1,3",
+      "reponsesAcceptees": [
+        "1,3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Divise la distance par la vitesse.",
+      "explication": [
+        "t = d ÷ v",
+        "t = 384 000 ÷ 300 000",
+        "t ≈ 1,28 s, soit 1,3 s au dixième"
+      ],
+      "verification": "384 000 ÷ 300 000 = 1,28 ≈ 1,3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-14",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (structure de l'Univers, ordres de grandeur, année-lumière)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle unité est la mieux adaptée pour donner la distance entre deux étoiles ?",
+      "choix": [
+        "l'année-lumière",
+        "le mètre",
+        "le centimètre",
+        "le millimètre"
+      ],
+      "reponse": "l'année-lumière",
+      "indice": "Ces distances sont gigantesques.",
+      "explication": [
+        "Entre deux étoiles, le nombre de kilomètres est énorme.",
+        "On utilise l'année-lumière."
+      ],
+      "verification": "Proxima du Centaure : 4,2 a.l. contre ≈ 4 × 10¹³ km.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées (lumière, vitesse de la lumière, année-lumière)",
+      "consigne": "Écris le nombre avec une virgule.",
+      "enonce": "On donne : 1 a.l. ≈ 9,46 × 10¹² km. 10 années-lumière valent combien de milliers de milliards de km (c'est-à-dire en unités de 10¹² km) ?",
+      "reponse": "94,6",
+      "reponsesAcceptees": [
+        "94,6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Multiplie la valeur d'une année-lumière par 10.",
+      "explication": [
+        "10 a.l. = 10 × 9,46 × 10¹² km",
+        "= 94,6 × 10¹² km"
+      ],
+      "verification": "9,46 × 10 = 94,6.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées (lumière, vitesse de la lumière, année-lumière)",
+      "consigne": "Écris le nombre arrondi au dixième, avec une virgule.",
+      "enonce": "On donne : 1 a.l. ≈ 9,46 × 10¹² km. Sirius est à 8,6 années-lumière. Quelle est cette distance en unités de 10¹² km ? (arrondi au dixième)",
+      "reponse": "81,4",
+      "reponsesAcceptees": [
+        "81,4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Multiplie 8,6 par 9,46.",
+      "explication": [
+        "d = 8,6 × 9,46 × 10¹² km",
+        "d ≈ 81,4 × 10¹² km"
+      ],
+      "verification": "8,6 × 9,46 = 81,356 ≈ 81,4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-14",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (structure de l'Univers, ordres de grandeur, année-lumière)",
+      "consigne": "Écris le nombre arrondi au dixième, avec une virgule.",
+      "enonce": "On donne : 1 a.l. ≈ 9,46 × 10¹² km. L'étoile Proxima du Centaure est à 4,0 × 10¹³ km. Quelle est cette distance en années-lumière ? (arrondi au dixième)",
+      "reponse": "4,2",
+      "reponsesAcceptees": [
+        "4,2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pour passer des km aux années-lumière, on divise.",
+      "explication": [
+        "d = (4,0 × 10¹³) ÷ (9,46 × 10¹²) a.l.",
+        "d = 40 ÷ 9,46 ≈ 4,2 a.l."
+      ],
+      "verification": "40 ÷ 9,46 = 4,228 ≈ 4,2 ; contrôle : 4,2 × 9,46 = 39,7 ≈ 40.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-14",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (structure de l'Univers, ordres de grandeur, année-lumière)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On donne : 1 a.l. ≈ 9,46 × 10¹² km. La galaxie d'Andromède est à 2,5 millions d'années-lumière, soit 2,5 × 10⁶ a.l. Quelle est cette distance en km ?",
+      "choix": [
+        "2,4 × 10¹⁹ km",
+        "2,4 × 10¹⁸ km",
+        "2,4 × 10²⁰ km",
+        "2,4 × 10⁶ km"
+      ],
+      "reponse": "2,4 × 10¹⁹ km",
+      "indice": "Multiplie les nombres, puis ajoute les exposants des puissances de dix.",
+      "explication": [
+        "d = 2,5 × 10⁶ × 9,46 × 10¹² km",
+        "d = 23,65 × 10¹⁸ km",
+        "d ≈ 2,4 × 10¹⁹ km"
+      ],
+      "verification": "2,5 × 9,46 = 23,65 ; 10⁶ × 10¹² = 10¹⁸ ; 23,65 × 10¹⁸ = 2,365 × 10¹⁹ ≈ 2,4 × 10¹⁹.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-14",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (structure de l'Univers, ordres de grandeur, année-lumière)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On donne : 1 a.l. ≈ 9,46 × 10¹² km. La Terre est à 1,5 × 10⁸ km du Soleil. Quelle est cette distance en années-lumière ?",
+      "choix": [
+        "1,6 × 10⁻⁵ a.l.",
+        "1,6 × 10⁻³ a.l.",
+        "1,6 × 10⁵ a.l.",
+        "1,6 × 10⁻⁷ a.l."
+      ],
+      "reponse": "1,6 × 10⁻⁵ a.l.",
+      "indice": "C'est très petit devant une année-lumière : l'exposant est négatif.",
+      "explication": [
+        "d = (1,5 × 10⁸) ÷ (9,46 × 10¹²) a.l.",
+        "d ≈ 0,1586 × 10⁻⁴ a.l.",
+        "d ≈ 1,6 × 10⁻⁵ a.l."
+      ],
+      "verification": "1,5 ÷ 9,46 = 0,1586 ; 10⁸ ÷ 10¹² = 10⁻⁴ ; 0,1586 × 10⁻⁴ = 1,586 × 10⁻⁵ ≈ 1,6 × 10⁻⁵.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées (lumière, vitesse de la lumière, année-lumière)",
+      "consigne": "Écris la durée en minutes, sans espace.",
+      "enonce": "Neptune est à 4,5 × 10⁹ km du Soleil. La lumière va à 3 × 10⁵ km/s. Combien de minutes sa lumière met-elle pour arriver jusqu'à Neptune ?",
+      "reponse": "250",
+      "reponsesAcceptees": [
+        "250"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule d'abord la durée en secondes, puis convertis en minutes.",
+      "explication": [
+        "t = (4,5 × 10⁹) ÷ (3 × 10⁵) = 1,5 × 10⁴ s = 15 000 s",
+        "15 000 ÷ 60 = 250 min"
+      ],
+      "verification": "4,5 ÷ 3 = 1,5 ; 10⁹ ÷ 10⁵ = 10⁴ ; 15 000 s ÷ 60 = 250 min (soit 4 h 10 min).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées (lumière, vitesse de la lumière, année-lumière)",
+      "consigne": "Écris la durée en minutes, arrondie au dixième (avec une virgule).",
+      "enonce": "Jupiter est à 7,8 × 10⁸ km du Soleil. La lumière va à 3 × 10⁵ km/s. Combien de minutes sa lumière met-elle pour arriver jusqu'à Jupiter ? (arrondi au dixième)",
+      "reponse": "43,3",
+      "reponsesAcceptees": [
+        "43,3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule d'abord la durée en secondes.",
+      "explication": [
+        "t = (7,8 × 10⁸) ÷ (3 × 10⁵) = 2 600 s",
+        "2 600 ÷ 60 ≈ 43,3 min"
+      ],
+      "verification": "7,8 ÷ 3 = 2,6 ; 10³ → 2 600 s ; 2 600 ÷ 60 = 43,33.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées (lumière, vitesse de la lumière, année-lumière)",
+      "consigne": "Écris la durée en minutes, arrondie à l'unité.",
+      "enonce": "Quand Mars est le plus loin de la Terre, elle en est à 4 × 10⁸ km. Un signal radio voyage comme la lumière, à 3 × 10⁵ km/s. Combien de minutes met-il ? (arrondi à l'unité)",
+      "reponse": "22",
+      "reponsesAcceptees": [
+        "22"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule la durée en secondes, puis divise par 60.",
+      "explication": [
+        "t = (4 × 10⁸) ÷ (3 × 10⁵) ≈ 1 333 s",
+        "1 333 ÷ 60 ≈ 22 min"
+      ],
+      "verification": "4 ÷ 3 = 1,333 ; × 10³ = 1 333 s ; ÷ 60 = 22,2 min.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-B-009",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-15",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (origine de la matière)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le Soleil contient de l'hydrogène, élément que l'on trouve aussi dans l'eau de la Terre.",
+      "reponse": true,
+      "indice": "Pense à la formule de l'eau.",
+      "explication": "Vrai : l'hydrogène est présent dans le Soleil et dans la molécule d'eau H₂O ; la matière est de même nature partout.",
+      "verification": "H₂O contient de l'hydrogène ; le Soleil en est composé à environ trois quarts de sa masse.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées (lumière, vitesse de la lumière, année-lumière)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La lumière va à 3 × 10⁵ km/s. Quelle distance parcourt-elle en une heure ?",
+      "choix": [
+        "1,08 × 10⁹ km",
+        "1,8 × 10⁷ km",
+        "1,08 × 10⁶ km",
+        "3 × 10⁸ km"
+      ],
+      "reponse": "1,08 × 10⁹ km",
+      "indice": "Une heure = 3 600 s.",
+      "explication": [
+        "d = v × t",
+        "d = 3 × 10⁵ × 3 600",
+        "d = 1,08 × 10⁹ km"
+      ],
+      "verification": "3 × 3 600 = 10 800 ; 10 800 × 10⁵ = 1,08 × 10⁹ ; piège 1,8 × 10⁷ = trajet en une minute.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-14",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (structure de l'Univers, ordres de grandeur, année-lumière)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La Terre est à 1,5 × 10⁸ km du Soleil et à 3,84 × 10⁵ km de la Lune. Combien de fois le Soleil est-il plus loin que la Lune ?",
+      "choix": [
+        "environ 400 fois",
+        "environ 40 fois",
+        "environ 4 000 fois",
+        "environ 4 fois"
+      ],
+      "reponse": "environ 400 fois",
+      "indice": "Divise la grande distance par la petite.",
+      "explication": [
+        "(1,5 × 10⁸) ÷ (3,84 × 10⁵)",
+        "≈ 0,39 × 10³",
+        "≈ 390, soit environ 400 fois"
+      ],
+      "verification": "150 000 000 ÷ 384 000 = 390,6.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-14",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (structure de l'Univers, ordres de grandeur, année-lumière)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le diamètre du Soleil est d'environ 1,4 × 10⁶ km et celui de la Terre d'environ 1,3 × 10⁴ km. Le Soleil est environ combien de fois plus large que la Terre ?",
+      "choix": [
+        "environ 100 fois",
+        "environ 10 fois",
+        "environ 1 000 fois",
+        "environ 10 000 fois"
+      ],
+      "reponse": "environ 100 fois",
+      "indice": "Divise les deux nombres, puis les puissances de dix.",
+      "explication": [
+        "(1,4 × 10⁶) ÷ (1,3 × 10⁴)",
+        "≈ 1,08 × 10²",
+        "≈ 108, soit environ 100 fois"
+      ],
+      "verification": "1,4 ÷ 1,3 = 1,08 ; 10⁶ ÷ 10⁴ = 10² ; donc ≈ 108 (valeurs précises : 1 392 700 ÷ 12 742 = 109).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-B-013",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-PC-14",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (structure de l'Univers, ordres de grandeur, année-lumière)",
+      "consigne": "Range du plus petit au plus grand.",
+      "enonce": "Range ces distances de la plus petite à la plus grande.",
+      "ordre": [
+        "Terre – Lune : 3,84 × 10⁵ km",
+        "Terre – Soleil : 1,5 × 10⁸ km",
+        "Soleil – Neptune : 4,5 × 10⁹ km",
+        "Soleil – Proxima du Centaure : 4,0 × 10¹³ km"
+      ],
+      "indice": "Compare d'abord les exposants des puissances de dix.",
+      "explication": [
+        "Exposants : 5, 8, 9, 13.",
+        "Plus l'exposant est grand, plus la distance est grande."
+      ],
+      "verification": "10⁵ < 10⁸ < 10⁹ < 10¹³ ; les exposants sont tous différents.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-B-014",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-PC-14",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (structure de l'Univers, ordres de grandeur, année-lumière)",
+      "consigne": "Range du plus petit au plus grand.",
+      "enonce": "Range ces astres du plus petit au plus grand diamètre.",
+      "ordre": [
+        "la Lune",
+        "la Terre",
+        "Jupiter",
+        "le Soleil"
+      ],
+      "indice": "La Terre est une petite planète rocheuse ; Jupiter est la plus grosse planète.",
+      "explication": [
+        "Lune ≈ 3 500 km.",
+        "Terre ≈ 12 700 km.",
+        "Jupiter ≈ 140 000 km.",
+        "Soleil ≈ 1 400 000 km."
+      ],
+      "verification": "3 474 < 12 742 < 139 820 < 1 392 700 (km).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-B-015",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées (lumière, vitesse de la lumière, année-lumière)",
+      "consigne": "Relie chaque trajet de la lumière à sa durée.",
+      "paires": [
+        [
+          "Terre – Lune",
+          "environ 1,3 s"
+        ],
+        [
+          "Soleil – Terre",
+          "environ 8 min 20 s"
+        ],
+        [
+          "Soleil – Neptune",
+          "environ 4 h 10 min"
+        ],
+        [
+          "Soleil – Proxima du Centaure",
+          "environ 4,2 ans"
+        ]
+      ],
+      "indice": "Plus la distance est grande, plus la durée est longue.",
+      "explication": [
+        "Terre–Lune : 384 000 ÷ 300 000 ≈ 1,3 s.",
+        "Soleil–Terre : 1,5 × 10⁸ ÷ 3 × 10⁵ = 500 s.",
+        "Soleil–Neptune : 4,5 × 10⁹ ÷ 3 × 10⁵ = 15 000 s.",
+        "Proxima : 4,2 années-lumière, soit 4,2 ans."
+      ],
+      "verification": "500 s = 8 min 20 s ; 15 000 s = 4 h 10 min (15 000 ÷ 3 600 = 4,17 h).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-B-016",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées (lumière, vitesse de la lumière, année-lumière)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Quand on observe une étoile située à 100 années-lumière, on la voit telle qu'elle était il y a 100 ans.",
+      "reponse": true,
+      "indice": "La lumière met du temps à voyager.",
+      "explication": "Vrai : la lumière reçue aujourd'hui est partie de l'étoile il y a 100 ans.",
+      "verification": "100 a.l. = 100 ans de trajet de la lumière.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-15",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (origine de la matière)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Où ont été fabriqués, pour l'essentiel, les éléments plus lourds que l'hélium comme le carbone, l'oxygène ou le fer ?",
+      "choix": [
+        "dans les étoiles",
+        "dans les océans",
+        "dans les volcans",
+        "dans les nuages de la Terre"
+      ],
+      "reponse": "dans les étoiles",
+      "indice": "Ces éléments n'ont pas été créés sur Terre.",
+      "explication": [
+        "Pour l'essentiel, ces éléments se forment dans les étoiles.",
+        "Ils sont ensuite dispersés dans l'espace, puis rassemblés dans des planètes comme la Terre."
+      ],
+      "verification": "Nucléosynthèse stellaire : carbone, oxygène, fer… sont formés par fusion dans les étoiles (hydrogène et hélium viennent du Big Bang) ; vérifié en ligne le 2026-12-16 (CEA, Futura, Digischool). « Pour l'essentiel » écarte les rares éléments légers d'autre origine.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-B-018",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées (lumière, vitesse de la lumière, année-lumière)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "1 année-lumière vaut environ 9 460 milliards de kilomètres.",
+      "reponse": true,
+      "indice": "Écris 9,46 × 10¹² en toutes lettres.",
+      "explication": "Vrai : 9,46 × 10¹² km = 9 460 milliards de km.",
+      "verification": "10¹² = mille milliards ; 9,46 × 1 000 = 9 460 milliards. Contrôle : 3 × 10⁵ × 3,1536 × 10⁷ = 9,46 × 10¹².",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-B-019",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées (lumière, vitesse de la lumière, année-lumière)",
+      "consigne": "Complète avec les bons mots.",
+      "texte": "Une année-lumière est la ___ parcourue par la ___ dans le ___ en une ___.",
+      "etiquettes": [
+        "distance",
+        "durée",
+        "lumière",
+        "vide",
+        "année",
+        "son"
+      ],
+      "reponses": [
+        "distance",
+        "lumière",
+        "vide",
+        "année"
+      ],
+      "indice": "Le nom de l'unité te dit ce qui voyage et pendant combien de temps.",
+      "explication": [
+        "C'est une distance.",
+        "Parcourue par la lumière.",
+        "Dans le vide.",
+        "En une année."
+      ],
+      "verification": "Définition de l'année-lumière.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-B-020",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-PC-14",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées (structure de l'Univers, ordres de grandeur, année-lumière)",
+      "consigne": "Place chaque astre dans le bon bac.",
+      "enonce": "Compare le diamètre de chaque astre à celui de la Terre (≈ 12 700 km).",
+      "bacs": [
+        "Plus petit que la Terre",
+        "Plus grand que la Terre"
+      ],
+      "cartes": [
+        {
+          "texte": "la Lune",
+          "bac": "Plus petit que la Terre"
+        },
+        {
+          "texte": "Mercure",
+          "bac": "Plus petit que la Terre"
+        },
+        {
+          "texte": "Mars",
+          "bac": "Plus petit que la Terre"
+        },
+        {
+          "texte": "Vénus",
+          "bac": "Plus petit que la Terre"
+        },
+        {
+          "texte": "Neptune",
+          "bac": "Plus grand que la Terre"
+        },
+        {
+          "texte": "Jupiter",
+          "bac": "Plus grand que la Terre"
+        },
+        {
+          "texte": "le Soleil",
+          "bac": "Plus grand que la Terre"
+        }
+      ],
+      "indice": "Vénus est presque une jumelle de la Terre, mais un peu plus petite.",
+      "explication": [
+        "Lune ≈ 3 500 km, Mercure ≈ 4 900 km, Mars ≈ 6 800 km, Vénus ≈ 12 100 km : plus petits que la Terre.",
+        "Neptune ≈ 49 000 km, Jupiter ≈ 140 000 km, Soleil ≈ 1 400 000 km : plus grands."
+      ],
+      "verification": "Diamètres : 3 474 ; 4 879 ; 6 779 ; 12 104 < 12 742 < 49 244 ; 139 820 ; 1 392 700 (km).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P06-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Ondes et signaux » (lumière, spectres)",
+      "consigne": "Choisis la bonne réponse.",
+      "notionSuperieure": "2de",
+      "enonce": "La lumière d'une ampoule à incandescence, dont le filament est très chaud, donne un spectre :",
+      "choix": [
+        "continu",
+        "de raies",
+        "d'un seul trait",
+        "vide"
+      ],
+      "reponse": "continu",
+      "indice": "Le filament chaud émet toutes les couleurs, sans trou.",
+      "explication": [
+        "Un corps chaud émet un spectre continu.",
+        "Toutes les couleurs sont présentes."
+      ],
+      "verification": "Programme de 2de : « spectres continus d'origine thermique ».",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P06-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Ondes et signaux » (lumière, spectres)",
+      "consigne": "Choisis la bonne réponse.",
+      "notionSuperieure": "2de",
+      "enonce": "La lumière d'une lampe à vapeur de sodium donne un spectre :",
+      "choix": [
+        "de raies",
+        "continu",
+        "qui contient toutes les couleurs",
+        "sans aucune lumière"
+      ],
+      "reponse": "de raies",
+      "indice": "Un gaz excité n'émet que certaines couleurs.",
+      "explication": [
+        "Un gaz excité émet seulement quelques couleurs.",
+        "Le spectre est fait de raies colorées sur fond noir."
+      ],
+      "verification": "Programme de 2de : « spectres de raies ».",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P06-F-003",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Ondes et signaux » (lumière, spectres)",
+      "consigne": "Vrai ou faux ?",
+      "notionSuperieure": "2de",
+      "enonce": "Un prisme peut décomposer la lumière blanche en plusieurs couleurs.",
+      "reponse": true,
+      "indice": "Pense à l'arc-en-ciel.",
+      "explication": "Vrai : c'est la dispersion de la lumière blanche par un prisme.",
+      "verification": "Programme de 2de : « dispersion de la lumière blanche par un prisme ».",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P06-F-004",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Ondes et signaux » (lumière, spectres)",
+      "consigne": "Vrai ou faux ?",
+      "notionSuperieure": "2de",
+      "enonce": "Un rayonnement monochromatique est caractérisé par sa longueur d'onde.",
+      "reponse": true,
+      "indice": "« Mono » veut dire « une seule ».",
+      "explication": "Vrai : une lumière d'une seule couleur est caractérisée par sa longueur d'onde.",
+      "verification": "Programme de 2de : caractériser un rayonnement monochromatique par sa longueur d'onde.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P06-F-005",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Ondes et signaux » (lumière, spectres)",
+      "consigne": "Classe chaque source selon son spectre.",
+      "notionSuperieure": "2de",
+      "bacs": [
+        "Spectre continu",
+        "Spectre de raies"
+      ],
+      "cartes": [
+        {
+          "texte": "un filament chaud d'ampoule à incandescence",
+          "bac": "Spectre continu"
+        },
+        {
+          "texte": "une étoile",
+          "bac": "Spectre continu"
+        },
+        {
+          "texte": "un métal chauffé au rouge",
+          "bac": "Spectre continu"
+        },
+        {
+          "texte": "une lampe à vapeur de sodium",
+          "bac": "Spectre de raies"
+        },
+        {
+          "texte": "un tube à néon allumé",
+          "bac": "Spectre de raies"
+        },
+        {
+          "texte": "un gaz excité à basse pression",
+          "bac": "Spectre de raies"
+        }
+      ],
+      "indice": "Corps chaud : toutes les couleurs ; gaz excité : quelques couleurs seulement.",
+      "explication": [
+        "Les corps chauds (filament, étoile, métal chauffé) émettent un spectre continu.",
+        "Les gaz excités (sodium, néon) émettent des raies."
+      ],
+      "verification": "Programme de 2de, Ondes et signaux : spectres d'émission continus d'origine thermique et spectres de raies.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P06-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Ondes et signaux » (lumière, spectres)",
+      "consigne": "Choisis la bonne réponse.",
+      "notionSuperieure": "2de",
+      "enonce": "Dans quelle unité exprime-t-on souvent une longueur d'onde de lumière visible ?",
+      "choix": [
+        "le nanomètre (nm)",
+        "le hertz (Hz)",
+        "le watt (W)",
+        "le décibel (dB)"
+      ],
+      "reponse": "le nanomètre (nm)",
+      "indice": "C'est une longueur, mais très petite.",
+      "explication": [
+        "Une longueur d'onde est une longueur.",
+        "On l'exprime souvent en nanomètres (1 nm = 10⁻⁹ m)."
+      ],
+      "verification": "1 nm = 10⁻⁹ m ; Hz = fréquence, W = puissance, dB = niveau sonore.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P06-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Ondes et signaux » (lumière, spectres)",
+      "consigne": "Choisis la bonne réponse.",
+      "notionSuperieure": "2de",
+      "enonce": "Une lumière jaune de la lampe au sodium a une longueur d'onde de 589 nm (1 nm = 10⁻⁹ m). Quelle est-elle en mètres ?",
+      "choix": [
+        "5,89 × 10⁻⁷ m",
+        "5,89 × 10⁻⁶ m",
+        "5,89 × 10⁻⁹ m",
+        "5,89 × 10⁻³ m"
+      ],
+      "reponse": "5,89 × 10⁻⁷ m",
+      "indice": "Écris 589 en écriture scientifique d'abord.",
+      "explication": [
+        "589 nm = 589 × 10⁻⁹ m",
+        "589 = 5,89 × 10²",
+        "5,89 × 10² × 10⁻⁹ = 5,89 × 10⁻⁷ m"
+      ],
+      "verification": "10² × 10⁻⁹ = 10⁻⁷.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P06-F-009",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Ondes et signaux » (lumière, spectres)",
+      "consigne": "Complète avec les bons mots.",
+      "notionSuperieure": "2de",
+      "texte": "Un corps chaud émet un spectre ___. Un gaz excité émet un spectre de ___. Un ___ décompose la lumière blanche.",
+      "etiquettes": [
+        "continu",
+        "raies",
+        "prisme",
+        "miroir"
+      ],
+      "reponses": [
+        "continu",
+        "raies",
+        "prisme"
+      ],
+      "indice": "Un miroir renvoie la lumière sans la décomposer.",
+      "explication": [
+        "Corps chaud : spectre continu.",
+        "Gaz excité : spectre de raies.",
+        "Un prisme disperse la lumière blanche."
+      ],
+      "verification": "Programme de 2de, Ondes et signaux.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P06-F-010",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, thème « Ondes et signaux » (lumière, spectres)",
+      "consigne": "Relie chaque terme à sa description.",
+      "notionSuperieure": "2de",
+      "paires": [
+        [
+          "Spectre continu",
+          "lumière d'une étoile ou d'un filament chaud"
+        ],
+        [
+          "Spectre de raies",
+          "lumière d'un gaz excité à basse pression"
+        ],
+        [
+          "Dispersion",
+          "décomposition de la lumière blanche par un prisme"
+        ],
+        [
+          "Longueur d'onde",
+          "grandeur qui caractérise un rayonnement monochromatique"
+        ]
+      ],
+      "indice": "Pense à l'objet qui produit ou qui décompose la lumière.",
+      "explication": [
+        "Corps chaud : spectre continu.",
+        "Gaz excité : spectre de raies.",
+        "Prisme : dispersion.",
+        "Une lumière d'une couleur : sa longueur d'onde."
+      ],
+      "verification": "Programme de 2de, Ondes et signaux.",
+      "statut": "brouillon"
+    }
+  ]
+}

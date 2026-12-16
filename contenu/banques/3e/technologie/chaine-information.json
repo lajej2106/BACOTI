@@ -1,0 +1,936 @@
+{
+  "plateau": {
+    "id": "3e-technologie-chaine-information",
+    "titre": "Capteurs, cerveau, actionneurs : la chaîne d'information",
+    "niveau": "3e",
+    "matiere": "technologie",
+    "attendus": [
+      "3E-TE-09",
+      "3E-TE-17"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-TE-P02-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel constituant mesure une grandeur comme la température, la distance ou la présence ?",
+      "choix": [
+        "Le capteur",
+        "L'actionneur",
+        "L'afficheur",
+        "La batterie"
+      ],
+      "reponse": "Le capteur",
+      "indice": "Son nom vient du verbe « capter » : il recueille une information sur l'environnement.",
+      "explication": "Le capteur mesure (température, présence, distance) et transmet l'information au microcontrôleur.",
+      "verification": "BO 2024 : capteurs (température, présence, distance, etc.) dans la chaîne d'information ; l'actionneur agit, l'afficheur montre, la batterie stocke l'énergie.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans un objet technique, quel constituant reçoit les informations des capteurs et décide des ordres à envoyer ?",
+      "choix": [
+        "Le microcontrôleur",
+        "Le capteur",
+        "Le moteur",
+        "L'afficheur"
+      ],
+      "reponse": "Le microcontrôleur",
+      "indice": "On le surnomme parfois le « cerveau » de l'objet.",
+      "explication": "Le microcontrôleur exécute le programme : il lit les informations des capteurs et envoie des ordres.",
+      "verification": "BO 2024 : fonctions du microcontrôleur dans la chaîne d'information (capteurs, microcontrôleur, IHM).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information » et « … de la chaîne d'énergie »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une porte de garage reçoit l'ordre de s'ouvrir. Quel constituant fait bouger la porte ?",
+      "choix": [
+        "Le moteur",
+        "Le capteur de présence",
+        "Le bouton de la télécommande",
+        "L'afficheur"
+      ],
+      "reponse": "Le moteur",
+      "indice": "Qui exécute l'ordre : celui qui mesure, ou celui qui agit ?",
+      "explication": "Le moteur est l'actionneur : il exécute l'ordre et met la porte en mouvement.",
+      "verification": "Moteur électrique = actionneur (BO 2024 : entrées/sorties : capteurs, IHM, actionneurs) ; capteur de présence : mesure ; bouton : IHM ; afficheur : IHM.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-N-004",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information » et « … de la chaîne d'énergie »",
+      "consigne": "Range chaque constituant : capteur ou actionneur ?",
+      "bacs": [
+        "Capteur",
+        "Actionneur"
+      ],
+      "cartes": [
+        {
+          "texte": "Capteur de température",
+          "bac": "Capteur"
+        },
+        {
+          "texte": "Capteur de distance",
+          "bac": "Capteur"
+        },
+        {
+          "texte": "Capteur de présence",
+          "bac": "Capteur"
+        },
+        {
+          "texte": "Moteur",
+          "bac": "Actionneur"
+        },
+        {
+          "texte": "Résistance chauffante",
+          "bac": "Actionneur"
+        },
+        {
+          "texte": "Ventilateur",
+          "bac": "Actionneur"
+        }
+      ],
+      "indice": "Le capteur mesure ; l'actionneur agit sur le monde (bouger, chauffer).",
+      "explication": "Les capteurs mesurent une grandeur. Moteur, résistance chauffante et ventilateur agissent : ce sont des actionneurs.",
+      "verification": "BO 2024 : capteurs (température, présence, distance) ; actionneurs : constituants qui exécutent l'ordre (moteur, résistance, ventilateur).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-N-005",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Range chaque constituant dans son groupe.",
+      "bacs": [
+        "Capteur",
+        "Interface humain-machine (IHM)",
+        "Actionneur"
+      ],
+      "cartes": [
+        {
+          "texte": "Capteur de distance",
+          "bac": "Capteur"
+        },
+        {
+          "texte": "Capteur de présence",
+          "bac": "Capteur"
+        },
+        {
+          "texte": "Bouton",
+          "bac": "Interface humain-machine (IHM)"
+        },
+        {
+          "texte": "Afficheur",
+          "bac": "Interface humain-machine (IHM)"
+        },
+        {
+          "texte": "Moteur",
+          "bac": "Actionneur"
+        },
+        {
+          "texte": "Ventilateur",
+          "bac": "Actionneur"
+        }
+      ],
+      "indice": "L'IHM, c'est ce que l'utilisateur touche ou regarde.",
+      "explication": "Bouton et afficheur forment l'IHM (l'humain agit ou lit). Les capteurs mesurent, le moteur et le ventilateur agissent.",
+      "verification": "BO 2024 : composants d'une IHM « boutons, afficheurs » ; capteurs ; actionneurs.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-N-006",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Relie chaque constituant à son rôle.",
+      "paires": [
+        [
+          "Capteur",
+          "mesure une grandeur"
+        ],
+        [
+          "Microcontrôleur",
+          "décide et envoie les ordres"
+        ],
+        [
+          "Actionneur",
+          "exécute l'ordre"
+        ],
+        [
+          "Afficheur",
+          "montre une information à l'utilisateur"
+        ]
+      ],
+      "indice": "Un seul de ces constituants prend des décisions.",
+      "explication": "Le capteur mesure, le microcontrôleur décide, l'actionneur agit et l'afficheur informe l'utilisateur.",
+      "verification": "BO 2024 : capteurs, microcontrôleur, IHM (boutons, afficheurs) ; actionneur : exécute l'ordre.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-N-007",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Relie chaque constituant à ce qu'il mesure ou transmet.",
+      "paires": [
+        [
+          "Capteur de température",
+          "le chaud ou le froid"
+        ],
+        [
+          "Capteur de distance",
+          "l'éloignement d'un obstacle"
+        ],
+        [
+          "Capteur de présence",
+          "si quelqu'un est là ou non"
+        ],
+        [
+          "Bouton",
+          "l'ordre donné par l'utilisateur"
+        ]
+      ],
+      "indice": "Regarde le nom du capteur : il dit presque tout.",
+      "explication": "Chaque capteur mesure une grandeur ; le bouton, lui, transmet un ordre de l'utilisateur.",
+      "verification": "BO 2024 : capteurs « température, présence, distance, etc. » ; bouton : composant d'IHM.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-N-008",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Range les étapes dans l'ordre où l'information circule.",
+      "ordre": [
+        "Le capteur mesure",
+        "Le microcontrôleur reçoit l'information",
+        "Le microcontrôleur envoie un ordre",
+        "L'actionneur agit"
+      ],
+      "indice": "Ça commence par une mesure et ça finit par une action.",
+      "explication": "Le capteur mesure, le microcontrôleur reçoit l'information et décide, puis l'actionneur exécute l'ordre.",
+      "verification": "BO 2024 : capteur → microcontrôleur → actionneur (chaîne d'information puis commande).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-N-009",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Éclairage automatique : range les étapes.",
+      "ordre": [
+        "Une personne s'approche",
+        "Le capteur de présence la détecte",
+        "Le microcontrôleur décide d'allumer",
+        "La lampe s'allume"
+      ],
+      "indice": "Avant de décider d'allumer, il faut avoir détecté quelqu'un.",
+      "explication": "La présence est détectée, le microcontrôleur décide, puis la lampe s'allume.",
+      "verification": "Capteur de présence (BO 2024) → microcontrôleur → lampe : cause avant décision, décision avant action.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-N-010",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un capteur de température fait partie de la chaîne d'information.",
+      "reponse": true,
+      "indice": "Le capteur donne-t-il de l'énergie ou une information ?",
+      "explication": "Il mesure la température : c'est une information. Il appartient à la chaîne d'information.",
+      "verification": "BO 2024 : capteurs (température…) dans la chaîne d'information.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-N-011",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un bouton-poussoir est un exemple d'interface entre l'humain et la machine.",
+      "reponse": true,
+      "indice": "C'est par le bouton que l'utilisateur donne un ordre.",
+      "explication": "Bouton et afficheur sont des composants d'IHM (interface humain-machine).",
+      "verification": "BO 2024 : composants d'une IHM « boutons, afficheurs ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-N-012",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le microcontrôleur mesure la température de la pièce.",
+      "reponse": false,
+      "indice": "Qui mesure : le cerveau ou le capteur ?",
+      "explication": "C'est le capteur qui mesure. Le microcontrôleur reçoit la mesure et décide.",
+      "verification": "BO 2024 : capteurs mesurent ; microcontrôleur traite (fiche 3e technologie, erreur classique capteur / actionneur).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un afficheur permet à l'objet de donner une information à l'utilisateur.",
+      "reponse": true,
+      "indice": "Pense à l'écran d'un four ou d'une montre.",
+      "explication": "L'afficheur fait partie de l'IHM : il montre une information (heure, température…).",
+      "verification": "BO 2024 : IHM : boutons, afficheurs.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un capteur de température mesure 21,5 °C et envoie cette mesure au microcontrôleur. Pour celui-ci, la mesure est…",
+      "choix": [
+        "une donnée (un nombre) qu'il peut utiliser",
+        "un ordre pour un moteur",
+        "de l'énergie électrique à stocker",
+        "un mouvement"
+      ],
+      "reponse": "une donnée (un nombre) qu'il peut utiliser",
+      "indice": "Le microcontrôleur calcule avec des nombres.",
+      "explication": "Le capteur transforme la grandeur mesurée en donnée exploitable par le microcontrôleur, qui peut la comparer à un seuil.",
+      "verification": "BO 2024 : les grandeurs mesurées par les capteurs sont converties en données exploitables par le microcontrôleur ; 21,5 est un nombre que le programme peut comparer à un seuil.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-N-015",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Complète avec les bons constituants.",
+      "texte": "Le ___ mesure, le ___ décide et l'___ exécute l'ordre.",
+      "etiquettes": [
+        "capteur",
+        "microcontrôleur",
+        "actionneur",
+        "afficheur",
+        "batterie"
+      ],
+      "reponses": [
+        "capteur",
+        "microcontrôleur",
+        "actionneur"
+      ],
+      "indice": "Mesurer, décider, agir : dans cet ordre.",
+      "explication": "Le capteur mesure, le microcontrôleur décide et l'actionneur exécute l'ordre.",
+      "verification": "BO 2024 : capteurs, microcontrôleur ; actionneur = constituant qui agit.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-N-016",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Complète.",
+      "texte": "Un ___ ou un afficheur permet à l'utilisateur de dialoguer avec l'objet : ce sont des composants de l'___.",
+      "etiquettes": [
+        "bouton",
+        "IHM",
+        "moteur",
+        "relais"
+      ],
+      "reponses": [
+        "bouton",
+        "IHM"
+      ],
+      "indice": "Le premier trou est un composant qu'on presse.",
+      "explication": "Un bouton et un afficheur sont des composants de l'IHM, l'interface entre l'humain et la machine.",
+      "verification": "BO 2024 : composants d'une IHM : boutons, afficheurs.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-17",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Les objets communicants »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Deux objets connectés échangent des informations. Ce qui les relie, par fil ou par ondes, s'appelle…",
+      "choix": [
+        "une liaison",
+        "un capteur",
+        "un actionneur",
+        "un afficheur"
+      ],
+      "reponse": "une liaison",
+      "indice": "On peut la voir (un câble) ou non (des ondes).",
+      "explication": "Une liaison, filaire ou sans fil, permet à deux objets communicants d'échanger des données.",
+      "verification": "BO 2024, « Les objets communicants » : connaissances remobilisées : liaisons entre terminaux.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-17",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Les objets communicants »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une enceinte Bluetooth reçoit la musique d'un téléphone. Quel type de liaison utilise-t-elle ?",
+      "choix": [
+        "Sans fil",
+        "Filaire",
+        "Aucune liaison",
+        "Une liaison par câble Ethernet"
+      ],
+      "reponse": "Sans fil",
+      "indice": "Y a-t-il un câble entre le téléphone et l'enceinte ?",
+      "explication": "Le Bluetooth est une liaison sans fil (ondes radio).",
+      "verification": "Bluetooth : liaison radio courte portée, sans câble.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un thermostat d'ambiance mesure la température d'une pièce. Quel constituant effectue cette mesure ?",
+      "choix": [
+        "Le capteur de température",
+        "Le microcontrôleur",
+        "Le radiateur",
+        "L'afficheur"
+      ],
+      "reponse": "Le capteur de température",
+      "indice": "Cherche celui dont le nom dit ce qu'il mesure.",
+      "explication": "Le capteur de température mesure ; le microcontrôleur compare à la température voulue ; le radiateur chauffe.",
+      "verification": "BO 2024 : capteur de température dans la chaîne d'information.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un distributeur de savon se déclenche quand une main passe dessous. Quel capteur détecte la main ?",
+      "choix": [
+        "Un capteur de présence",
+        "Un capteur de température",
+        "Un afficheur",
+        "Un moteur"
+      ],
+      "reponse": "Un capteur de présence",
+      "indice": "Il détecte que quelqu'un ou quelque chose est là.",
+      "explication": "Le capteur de présence détecte la main ; le microcontrôleur commande alors la pompe.",
+      "verification": "BO 2024 : capteurs de présence.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-B-001",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information » et « … de la chaîne d'énergie »",
+      "consigne": "Aspirateur robot : range chaque constituant dans sa chaîne.",
+      "bacs": [
+        "Chaîne d'énergie",
+        "Chaîne d'information"
+      ],
+      "cartes": [
+        {
+          "texte": "Batterie",
+          "bac": "Chaîne d'énergie"
+        },
+        {
+          "texte": "Moteur des roues",
+          "bac": "Chaîne d'énergie"
+        },
+        {
+          "texte": "Moteur de la brosse",
+          "bac": "Chaîne d'énergie"
+        },
+        {
+          "texte": "Capteur de choc",
+          "bac": "Chaîne d'information"
+        },
+        {
+          "texte": "Capteur de chute (vide)",
+          "bac": "Chaîne d'information"
+        },
+        {
+          "texte": "Microcontrôleur",
+          "bac": "Chaîne d'information"
+        },
+        {
+          "texte": "Bouton marche / arrêt",
+          "bac": "Chaîne d'information"
+        }
+      ],
+      "indice": "Les capteurs et le bouton donnent des informations ; les moteurs consomment de l'énergie pour bouger.",
+      "explication": "Batterie et moteurs forment la chaîne d'énergie. Les capteurs, le microcontrôleur et le bouton (IHM) forment la chaîne d'information.",
+      "verification": "BO 2024 : batterie, moteur dans la chaîne d'énergie ; capteurs, microcontrôleur, IHM (boutons) dans la chaîne d'information.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-B-002",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information » et « … de la chaîne d'énergie »",
+      "consigne": "Station météo isolée : range chaque constituant dans sa chaîne.",
+      "bacs": [
+        "Chaîne d'énergie",
+        "Chaîne d'information"
+      ],
+      "cartes": [
+        {
+          "texte": "Panneau photovoltaïque",
+          "bac": "Chaîne d'énergie"
+        },
+        {
+          "texte": "Batterie",
+          "bac": "Chaîne d'énergie"
+        },
+        {
+          "texte": "Ventilateur de l'abri",
+          "bac": "Chaîne d'énergie"
+        },
+        {
+          "texte": "Capteur de température",
+          "bac": "Chaîne d'information"
+        },
+        {
+          "texte": "Microcontrôleur",
+          "bac": "Chaîne d'information"
+        },
+        {
+          "texte": "Afficheur",
+          "bac": "Chaîne d'information"
+        }
+      ],
+      "indice": "Qui produit ou stocke l'énergie ? Qui mesure ou affiche ?",
+      "explication": "Panneau, batterie et ventilateur (qui consomme l'énergie pour tourner) sont dans la chaîne d'énergie ; capteur, microcontrôleur et afficheur dans la chaîne d'information.",
+      "verification": "BO 2024 : batterie ; capteurs, microcontrôleur, afficheurs ; panneau photovoltaïque cité dans le sujet de référence DNB 2027 (chaîne d'énergie).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-B-003",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information » et « … de la chaîne d'énergie »",
+      "consigne": "Portail à télécommande : range les étapes dans l'ordre.",
+      "ordre": [
+        "On appuie sur le bouton de la télécommande",
+        "Le microcontrôleur reçoit l'information",
+        "Le microcontrôleur envoie l'ordre au relais",
+        "Le relais laisse passer l'énergie électrique",
+        "Le moteur ouvre le portail"
+      ],
+      "indice": "L'information circule d'abord ; l'énergie n'arrive au moteur qu'à la fin.",
+      "explication": "Le bouton (IHM) donne l'ordre, le microcontrôleur le traite et commande le relais ; celui-ci laisse passer l'énergie vers le moteur.",
+      "verification": "BO 2024 : boutons (IHM), microcontrôleur (chaîne d'information) ; relais/interrupteur, moteur (chaîne d'énergie).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Choisis le capteur qui respecte les deux exigences.",
+      "enonce": "Exigences : portée d'au moins 2 m, et le moins cher possible. Capteur A : 1,5 m, 3 €. Capteur B : 3 m, 8 €. Capteur C : 4 m, 12 €. Capteur D : 2 m, 6 €.",
+      "choix": [
+        "Capteur A",
+        "Capteur B",
+        "Capteur C",
+        "Capteur D"
+      ],
+      "reponse": "Capteur D",
+      "indice": "Élimine d'abord ceux dont la portée est trop courte, puis compare les prix.",
+      "explication": "A est le moins cher mais sa portée est trop courte. Parmi B, C et D, D est le moins cher.",
+      "verification": "A : 1,5 < 2, éliminé ; B : 3 ≥ 2, 8 € ; C : 4 ≥ 2, 12 € ; D : 2 ≥ 2, 6 € ; 6 < 8 < 12 → D.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Choisis le capteur de température.",
+      "enonce": "Exigences : mesurer de −10 °C à 40 °C, et avoir la meilleure précision (écart le plus petit). A : −20 à 50 °C, ± 2 °C. B : 0 à 100 °C, ± 0,5 °C. C : −10 à 60 °C, ± 1 °C. D : −40 à 125 °C, ± 3 °C.",
+      "choix": [
+        "Capteur A",
+        "Capteur B",
+        "Capteur C",
+        "Capteur D"
+      ],
+      "reponse": "Capteur C",
+      "indice": "Vérifie d'abord la plage de mesure, puis compare la précision.",
+      "explication": "B ne descend pas jusqu'à −10 °C. A, C et D couvrent la plage ; C est le plus précis (± 1 °C).",
+      "verification": "B : 0 > −10, éliminé ; A : −20 ≤ −10 et 50 ≥ 40, ± 2 ; C : −10 ≤ −10 et 60 ≥ 40, ± 1 ; D : plage bonne, ± 3 ; 1 < 2 < 3 → C.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un robot doit reculer dès qu'un obstacle est à moins de 20 cm. Quel capteur lui faut-il ?",
+      "choix": [
+        "Un capteur de distance",
+        "Un capteur de température",
+        "Un afficheur",
+        "Un bouton"
+      ],
+      "reponse": "Un capteur de distance",
+      "indice": "Il faut connaître l'éloignement de l'obstacle.",
+      "explication": "Le capteur de distance mesure l'éloignement ; le microcontrôleur le compare à 20 cm.",
+      "verification": "BO 2024 : capteurs de distance.",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-B-007",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information » et « … de la chaîne d'énergie »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans un aspirateur robot, le capteur de chute (vide) fait partie de la chaîne d'énergie.",
+      "reponse": false,
+      "indice": "Il mesure ou il fournit de l'énergie ?",
+      "explication": "Le capteur de chute mesure : il appartient à la chaîne d'information.",
+      "verification": "BO 2024 : capteurs dans la chaîne d'information ; fiche 3e technologie, erreur classique capteur dans la chaîne d'énergie.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-B-008",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information » et « … de la chaîne d'énergie »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'ordre envoyé par le microcontrôleur n'alimente pas le moteur : l'énergie du moteur vient de la batterie, par le relais.",
+      "reponse": true,
+      "indice": "Le microcontrôleur donne un ordre, il n'est pas la source d'énergie.",
+      "explication": "Le microcontrôleur commande le relais ; c'est la batterie qui fournit l'énergie au moteur.",
+      "verification": "BO 2024 : batterie, relais/interrupteur (chaîne d'énergie) ; microcontrôleur (chaîne d'information).",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un éclairage s'allume si « présence détectée » ET « il fait nuit ». Une personne est détectée, mais il fait jour. La lampe…",
+      "choix": [
+        "reste éteinte",
+        "s'allume",
+        "clignote",
+        "s'allume puis s'éteint"
+      ],
+      "reponse": "reste éteinte",
+      "indice": "Avec ET, il faut que les deux conditions soient vraies.",
+      "explication": "Présence vraie ET nuit fausse donne faux : la lampe reste éteinte.",
+      "verification": "ET : vrai ET faux = faux (BO 2024 : opérateurs logiques ET, OU, NON).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une alarme sonne si « porte ouverte » OU « fenêtre ouverte ». La porte est fermée, la fenêtre est ouverte. L'alarme…",
+      "choix": [
+        "sonne",
+        "reste silencieuse",
+        "sonne puis s'arrête",
+        "ne peut pas se décider"
+      ],
+      "reponse": "sonne",
+      "indice": "Avec OU, une seule condition vraie suffit.",
+      "explication": "Faux OU vrai donne vrai : l'alarme sonne.",
+      "verification": "OU : faux OU vrai = vrai (BO 2024 : opérateurs logiques).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un ventilateur démarre si la température est strictement supérieure à 28 °C. Le capteur mesure exactement 28 °C. Le ventilateur…",
+      "choix": [
+        "ne démarre pas",
+        "démarre",
+        "démarre à moitié",
+        "démarre une seconde"
+      ],
+      "reponse": "ne démarre pas",
+      "indice": "« Strictement supérieure » : 28 est-il plus grand que 28 ?",
+      "explication": "28 n'est pas strictement supérieur à 28 : la condition est fausse, le ventilateur ne démarre pas.",
+      "verification": "28 > 28 est faux.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Programme : si température < 19 alors chauffer, sinon arrêter le chauffage. Le capteur mesure 19 °C. Que fait le chauffage ?",
+      "choix": [
+        "Il s'arrête (ou reste arrêté)",
+        "Il chauffe",
+        "Il chauffe plus fort",
+        "Le programme plante"
+      ],
+      "reponse": "Il s'arrête (ou reste arrêté)",
+      "indice": "19 est-il plus petit que 19 ?",
+      "explication": "19 < 19 est faux, donc on exécute le « sinon » : le chauffage est arrêté.",
+      "verification": "19 < 19 est faux → branche « sinon ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un capteur de distance envoie 0,35 m. Le programme freine si la distance est inférieure à 0,5 m. Que décide le microcontrôleur ?",
+      "choix": [
+        "Freiner",
+        "Accélérer",
+        "Ne rien faire",
+        "Éteindre le capteur"
+      ],
+      "reponse": "Freiner",
+      "indice": "Compare 0,35 à 0,5.",
+      "explication": "0,35 < 0,5 : la condition est vraie, le microcontrôleur commande le freinage.",
+      "verification": "0,35 < 0,5 → vrai → freiner.",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-B-014",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Voiture : range chaque élément dans son groupe.",
+      "bacs": [
+        "Capteur",
+        "Interface humain-machine (IHM)",
+        "Actionneur"
+      ],
+      "cartes": [
+        {
+          "texte": "Capteur de recul (distance)",
+          "bac": "Capteur"
+        },
+        {
+          "texte": "Caméra de recul",
+          "bac": "Capteur"
+        },
+        {
+          "texte": "Écran du tableau de bord",
+          "bac": "Interface humain-machine (IHM)"
+        },
+        {
+          "texte": "Bouton du klaxon",
+          "bac": "Interface humain-machine (IHM)"
+        },
+        {
+          "texte": "Moteur d'essuie-glace",
+          "bac": "Actionneur"
+        },
+        {
+          "texte": "Pompe de lave-glace",
+          "bac": "Actionneur"
+        }
+      ],
+      "indice": "Qui mesure ? Qui parle à l'utilisateur ? Qui agit ?",
+      "explication": "Les capteurs recueillent des informations, l'écran et le bouton dialoguent avec le conducteur (IHM), le moteur et la pompe agissent.",
+      "verification": "BO 2024 : capteurs, IHM (boutons, afficheurs), actionneurs.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-B-015",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Relie chaque objet au capteur dont il a besoin.",
+      "paires": [
+        [
+          "Éclairage de couloir",
+          "capteur de présence"
+        ],
+        [
+          "Radar de recul",
+          "capteur de distance"
+        ],
+        [
+          "Thermostat",
+          "capteur de température"
+        ]
+      ],
+      "indice": "Pense à la grandeur à surveiller dans chaque objet.",
+      "explication": "L'éclairage détecte quelqu'un, le radar mesure une distance, le thermostat mesure la température.",
+      "verification": "BO 2024 : capteurs de présence, distance, température.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-B-016",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Complète.",
+      "texte": "Le capteur envoie une ___ au microcontrôleur, qui envoie un ___ à l'actionneur.",
+      "etiquettes": [
+        "information",
+        "ordre",
+        "énergie",
+        "mouvement"
+      ],
+      "reponses": [
+        "information",
+        "ordre"
+      ],
+      "indice": "Le premier mot est ce que le capteur apporte, le second ce que l'actionneur reçoit.",
+      "explication": "Le capteur transmet une information ; le microcontrôleur répond par un ordre.",
+      "verification": "BO 2024 : chaîne d'information : capteur → microcontrôleur → ordre à l'actionneur.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-B-017",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information »",
+      "consigne": "Radiateur avec thermostat : range les étapes.",
+      "ordre": [
+        "La température de la pièce baisse",
+        "Le capteur mesure la nouvelle température",
+        "Le microcontrôleur la compare à la température voulue",
+        "Il commande la mise en marche du chauffage",
+        "Le radiateur chauffe"
+      ],
+      "indice": "Une mesure, une comparaison, puis un ordre.",
+      "explication": "Le capteur mesure, le microcontrôleur compare et décide, puis le radiateur (actionneur) chauffe.",
+      "verification": "BO 2024 : capteur de température, microcontrôleur ; radiateur : électrique → thermique.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-17",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Les objets communicants »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Interfacer une montre connectée et un téléphone, c'est…",
+      "choix": [
+        "leur permettre d'échanger des données par une liaison",
+        "les ranger dans la même boîte",
+        "remplacer l'un par l'autre",
+        "les brancher sur le secteur"
+      ],
+      "reponse": "leur permettre d'échanger des données par une liaison",
+      "indice": "Le mot « interface » vient de « entre deux ».",
+      "explication": "Interfacer deux objets communicants, c'est faire en sorte qu'ils puissent échanger des informations.",
+      "verification": "BO 2024 : « Interfacer deux objets techniques communicants ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-B-019",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-17",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Les objets communicants »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un commutateur relie des appareils d'un même réseau local.",
+      "reponse": true,
+      "indice": "Il ne relie pas ton réseau à Internet : c'est le routeur qui le fait.",
+      "explication": "Le commutateur relie les appareils d'un même réseau local ; le routeur relie des réseaux différents.",
+      "verification": "Fiche 3e technologie, erreur classique commutateur / routeur ; BO 2024 : rôle d'un commutateur, d'un routeur.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P02-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-09",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Fonctions, solutions, constituants de la chaîne d'information » et « … de la chaîne d'énergie »",
+      "consigne": "Drone : lequel n'appartient PAS à la chaîne d'information ?",
+      "enonce": "Lequel de ces constituants d'un drone n'est pas dans la chaîne d'information ?",
+      "choix": [
+        "L'hélice",
+        "Le récepteur GPS",
+        "La caméra",
+        "Le microcontrôleur"
+      ],
+      "reponse": "L'hélice",
+      "indice": "Un seul de ces constituants ne mesure ni ne traite d'information : il agit sur l'air.",
+      "explication": "Récepteur GPS, caméra et microcontrôleur recueillent ou traitent des informations. L'hélice fait voler le drone : chaîne d'énergie.",
+      "verification": "Fiche 3e technologie, erreur classique caméra dans la chaîne d'énergie ; sujet de référence DNB 2027, Q1 (distinguer les deux chaînes).",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    }
+  ]
+}
