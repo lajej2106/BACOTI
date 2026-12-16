@@ -1,0 +1,1278 @@
+{
+  "plateau": {
+    "id": "cm2-emc-devoirs-du-citoyen",
+    "titre": "Les devoirs du citoyen",
+    "niveau": "cm2",
+    "matiere": "emc",
+    "attendus": [
+      "CM2-EMC-03",
+      "CM2-EMC-04",
+      "CM2-EMC-05"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-EMC-P03-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel devoir concerne toute personne qui vit en France, enfant comme adulte ?",
+      "choix": [
+        "Voter aux élections",
+        "Respecter les lois",
+        "Être juré d'assises"
+      ],
+      "reponse": "Respecter les lois",
+      "indice": "Un seul de ces trois devoirs s'applique même aux enfants.",
+      "explication": "Toute personne qui vit en France doit respecter les lois. Voter ou être juré concerne seulement certains citoyens adultes.",
+      "verification": "Programme EMC CM2 : « devoirs du citoyen et de toute personne résidant sur le territoire national : respecter les lois, contribuer à financer les dépenses publiques ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un enfant qui vit en France n'a pas à respecter la loi.",
+      "reponse": false,
+      "indice": "Le programme parle de « toute personne » qui vit sur le territoire.",
+      "explication": "Toute personne qui vit en France doit respecter les lois, quel que soit son âge.",
+      "verification": "Programme EMC CM2 : devoirs « de toute personne résidant sur le territoire national ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une personne de nationalité étrangère qui vit en France doit respecter les lois françaises.",
+      "reponse": true,
+      "indice": "Pense à « toute personne résidant sur le territoire national ».",
+      "explication": "Les lois s'appliquent à toutes les personnes qui vivent en France, françaises ou non.",
+      "verification": "Programme EMC CM2 : devoirs « de toute personne résidant sur le territoire national ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; vie-publique.fr, fiche « Pourquoi est-on obligé de déclarer ses revenus et de payer ses impôts ? » (23906), lue le 2026-12-16",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À quoi servent surtout les impôts que paient les citoyens ?",
+      "choix": [
+        "À acheter des jouets pour chaque habitant",
+        "À financer des dépenses publiques, comme les écoles publiques, les hôpitaux publics et les routes",
+        "À payer les vacances de chaque habitant"
+      ],
+      "reponse": "À financer des dépenses publiques, comme les écoles publiques, les hôpitaux publics et les routes",
+      "indice": "Pense à ce qui sert à tout le monde : l'école publique, les routes…",
+      "explication": "Les impôts financent les dépenses publiques : des services utiles à tous, comme l'école publique, les hôpitaux publics ou les routes.",
+      "verification": "Programme EMC CM2 : « contribuer à financer les dépenses publiques » ; vie-publique.fr, fiche « Pourquoi est-on obligé de déclarer ses revenus et de payer ses impôts ? » (23906), lue le 2026-12-16 (ce que financent les impôts : écoles, hôpitaux, routes).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-N-005",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité)",
+      "consigne": "Complète avec les bons mots.",
+      "texte": "Les citoyens doivent ___ les lois et contribuer à financer les ___ publiques.",
+      "etiquettes": [
+        "respecter",
+        "dépenses",
+        "ignorer",
+        "vacances"
+      ],
+      "reponses": [
+        "respecter",
+        "dépenses"
+      ],
+      "indice": "Un mot pour obéir à la loi, un mot pour ce que l'État paie avec les impôts.",
+      "explication": "Les deux devoirs du citoyen cités par le programme : respecter les lois et contribuer à financer les dépenses publiques.",
+      "verification": "Programme EMC CM2 : « respecter les lois, contribuer à financer les dépenses publiques ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; vie-publique.fr, fiche « Les droits et les devoirs du citoyen » (respect de la loi, impôt, défense, juré, vote), lue le 2026-12-16",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Payer l'impôt est un devoir du citoyen.",
+      "reponse": true,
+      "indice": "Le programme cite deux devoirs : respecter les lois et… contribuer aux dépenses publiques.",
+      "explication": "Contribuer à financer les dépenses publiques, par l'impôt, fait partie des devoirs du citoyen.",
+      "verification": "Programme EMC CM2 ; vie-publique.fr, fiche « Les droits et les devoirs du citoyen » (respect de la loi, impôt, défense, juré, vote), lue le 2026-12-16.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; DDHC art. 13 (Conseil constitutionnel)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "L'article 13 de la Déclaration des droits de l'homme et du citoyen (1789) parle d'une « contribution commune ». Que dit-il ?",
+      "choix": [
+        "Tous les citoyens doivent voter à chaque élection",
+        "Les citoyens contribuent aux dépenses publiques, chacun selon ses moyens",
+        "Tous les citoyens doivent exercer le même métier"
+      ],
+      "reponse": "Les citoyens contribuent aux dépenses publiques, chacun selon ses moyens",
+      "indice": "« Contribution » veut dire qu'on participe en donnant de l'argent.",
+      "explication": "L'article 13 dit qu'une contribution commune est indispensable pour les dépenses publiques et qu'elle est répartie entre les citoyens selon leurs moyens (« leurs facultés »).",
+      "verification": "Déclaration des droits de l'homme et du citoyen de 1789, art. 13 (Conseil constitutionnel / Légifrance) : « une contribution commune est indispensable : elle doit être également répartie entre tous les citoyens, en raison de leurs facultés ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Chaque citoyen doit respecter les droits des autres, qui sont identiques aux siens.",
+      "reponse": true,
+      "indice": "Mes droits ne valent pas plus que ceux des autres.",
+      "explication": "Les droits sont les mêmes pour tous : chacun doit donc respecter ceux des autres.",
+      "verification": "Programme EMC CM2 : « Chaque citoyen doit respecter les droits des autres qui sont identiques aux siens (DDHC, art. 3 et 13) ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Chaque citoyen doit respecter les droits des autres. Ces droits sont…",
+      "choix": [
+        "identiques aux siens",
+        "plus importants que les siens",
+        "moins importants que les siens"
+      ],
+      "reponse": "identiques aux siens",
+      "indice": "Les droits sont les mêmes pour tous.",
+      "explication": "Les droits des autres sont identiques aux nôtres : personne n'a plus de droits qu'un autre.",
+      "verification": "Programme EMC CM2 : « les droits des autres qui sont identiques aux siens ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-N-010",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; vie-publique.fr, fiche « Pourquoi est-on obligé de déclarer ses revenus et de payer ses impôts ? » (23906), lue le 2026-12-16",
+      "consigne": "Range chaque carte dans le bon bac.",
+      "bacs": [
+        "Respecter la loi",
+        "Financer les dépenses publiques"
+      ],
+      "cartes": [
+        {
+          "texte": "Ne pas voler",
+          "bac": "Respecter la loi"
+        },
+        {
+          "texte": "Respecter le code de la route",
+          "bac": "Respecter la loi"
+        },
+        {
+          "texte": "Ne pas frapper les autres",
+          "bac": "Respecter la loi"
+        },
+        {
+          "texte": "Payer l'impôt sur le revenu",
+          "bac": "Financer les dépenses publiques"
+        },
+        {
+          "texte": "Payer la TVA comprise dans le prix d'un achat",
+          "bac": "Financer les dépenses publiques"
+        }
+      ],
+      "indice": "Un bac pour ce qu'on n'a pas le droit de faire, un bac pour l'argent qu'on verse à l'État.",
+      "explication": "Voler, frapper ou ne pas respecter le code de la route sont interdits par la loi. L'impôt sur le revenu et la TVA sont des impôts qui financent les dépenses publiques.",
+      "verification": "Programme EMC CM2 : « respecter les lois, contribuer à financer les dépenses publiques » ; vie-publique.fr, fiche « Pourquoi est-on obligé de déclarer ses revenus et de payer ses impôts ? » (23906), lue le 2026-12-16 (impôts directs, TVA).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-05",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans la phrase « Voter est un droit, c'est aussi un devoir civique », que veut dire le mot « devoir » ?",
+      "choix": [
+        "Un exercice à faire à la maison",
+        "Une punition prévue par la loi",
+        "Une règle morale qui guide le citoyen"
+      ],
+      "reponse": "Une règle morale qui guide le citoyen",
+      "indice": "Ici, ce n'est pas un devoir d'école.",
+      "explication": "Le mot « devoir » peut désigner une réalité morale : voter est un droit, et c'est aussi ce qu'un bon citoyen se doit de faire.",
+      "verification": "Programme EMC CM2 : « le terme de devoir peut aussi désigner une réalité plus morale » (carte électorale : « Voter est un droit, c'est aussi un devoir civique »).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-N-012",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-05",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; vie-publique.fr, fiche « Le vote est-il un devoir ? » (23909), lue le 2026-12-16",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pour une élection municipale, un électeur qui ne vote pas est puni par la loi.",
+      "reponse": false,
+      "indice": "Voter est un devoir civique, mais le mot devoir est ici moral.",
+      "explication": "En France, voter est un droit et un devoir civique, mais ne pas voter n'entraîne pas de sanction juridique.",
+      "verification": "vie-publique.fr, fiche « Le vote est-il un devoir ? » (23909), lue le 2026-12-16 : le vote est un droit, moralement un devoir ; pas de sanction juridique pour les élections au suffrage universel.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-05",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel geste est un geste d'éco-citoyen ?",
+      "choix": [
+        "Jeter son emballage dans la nature",
+        "Trier ses déchets pour le recyclage",
+        "Laisser la lumière allumée dans une pièce vide"
+      ],
+      "reponse": "Trier ses déchets pour le recyclage",
+      "indice": "Un geste d'éco-citoyen protège l'environnement.",
+      "explication": "Trier ses déchets permet le recyclage : c'est un geste pour protéger l'environnement. Les deux autres le dégradent ou gaspillent de l'énergie.",
+      "verification": "Programme EMC CM2 : éco-citoyenneté (recyclage, réduction des déchets, lutte contre le gaspillage).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-N-014",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-EMC-05",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité)",
+      "consigne": "Range chaque carte dans le bon bac.",
+      "bacs": [
+        "Geste éco-citoyen",
+        "Pas un geste éco-citoyen"
+      ],
+      "cartes": [
+        {
+          "texte": "Éteindre la lumière en quittant une pièce",
+          "bac": "Geste éco-citoyen"
+        },
+        {
+          "texte": "Utiliser une gourde plutôt que des bouteilles en plastique jetables",
+          "bac": "Geste éco-citoyen"
+        },
+        {
+          "texte": "Prendre seulement ce qu'on va manger à la cantine",
+          "bac": "Geste éco-citoyen"
+        },
+        {
+          "texte": "Jeter un papier par terre",
+          "bac": "Pas un geste éco-citoyen"
+        },
+        {
+          "texte": "Laisser couler l'eau en se brossant les dents",
+          "bac": "Pas un geste éco-citoyen"
+        }
+      ],
+      "indice": "Un geste éco-citoyen économise ou protège la planète.",
+      "explication": "Économiser l'énergie, réduire les déchets et éviter le gaspillage sont des gestes éco-citoyens. Jeter par terre ou laisser couler l'eau sont à éviter.",
+      "verification": "Programme EMC CM2 : éco-citoyenneté : recyclage, réduction des déchets, lutte contre le gaspillage.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-N-015",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-EMC-05",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité)",
+      "consigne": "Relie ce qui va ensemble.",
+      "paires": [
+        [
+          "Recycler",
+          "Donner une nouvelle vie à des déchets"
+        ],
+        [
+          "Réduire ses déchets",
+          "Acheter moins d'emballages jetables"
+        ],
+        [
+          "Lutter contre le gaspillage",
+          "Ne pas jeter de nourriture encore bonne"
+        ],
+        [
+          "Trier ses déchets",
+          "Mettre chaque déchet dans la bonne poubelle"
+        ]
+      ],
+      "indice": "Lis bien chaque idée : elle se retrouve dans la phrase qui la décrit.",
+      "explication": "Recycler, réduire les déchets, lutter contre le gaspillage et trier sont quatre gestes d'éco-citoyen.",
+      "verification": "Programme EMC CM2 : éco-citoyenneté (recyclage, réduction des déchets, lutte contre le gaspillage).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-N-016",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-05",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Éteindre la lumière en quittant une pièce vide est un geste d'éco-citoyen.",
+      "reponse": true,
+      "indice": "Pense à l'énergie qu'on peut économiser.",
+      "explication": "Éteindre une lumière inutile économise de l'énergie : c'est un geste éco-citoyen.",
+      "verification": "Programme EMC CM2 : éco-citoyenneté, comportement dans l'espace public et en société.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-05",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Ne pas jeter ses déchets dans la rue fait partie du bon comportement d'un citoyen dans l'espace public.",
+      "reponse": true,
+      "indice": "L'espace public appartient à tout le monde.",
+      "explication": "Le devoir moral du citoyen guide son comportement dans l'espace public : respecter la propreté des lieux communs en fait partie.",
+      "verification": "Programme EMC CM2 : « un devoir [...] plus moral, qui doit guider le citoyen dans son comportement dans l'espace public ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-N-018",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité)",
+      "consigne": "Range chaque carte dans le bon bac.",
+      "bacs": [
+        "Un droit",
+        "Un devoir"
+      ],
+      "cartes": [
+        {
+          "texte": "Avoir un enseignement public gratuit",
+          "bac": "Un droit"
+        },
+        {
+          "texte": "Exprimer librement son opinion, dans le cadre de la loi",
+          "bac": "Un droit"
+        },
+        {
+          "texte": "Respecter les lois",
+          "bac": "Un devoir"
+        },
+        {
+          "texte": "Contribuer aux dépenses publiques",
+          "bac": "Un devoir"
+        },
+        {
+          "texte": "Respecter les droits des autres",
+          "bac": "Un devoir"
+        }
+      ],
+      "indice": "Un droit, c'est ce dont on peut profiter ; un devoir, c'est ce qu'on doit faire.",
+      "explication": "L'école publique gratuite et la liberté d'opinion sont des droits. Respecter les lois, contribuer aux dépenses publiques et respecter les droits des autres sont des devoirs.",
+      "verification": "Programme EMC CM2 : devoirs du citoyen ; droits : « gratuité de l'enseignement public » (Libertés et droits fondamentaux) ; DDHC art. 10 (opinions).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi doit-on respecter les lois ?",
+      "choix": [
+        "Elles ne servent à rien, on peut les ignorer",
+        "Elles protègent chacun et permettent de vivre ensemble",
+        "Elles ne concernent que les adultes"
+      ],
+      "reponse": "Elles protègent chacun et permettent de vivre ensemble",
+      "indice": "Pense à ce qui se passerait si personne ne respectait aucune règle.",
+      "explication": "Les lois fixent des règles pour tous : elles protègent chacun et permettent de vivre ensemble. Elles s'appliquent à toute personne qui vit en France.",
+      "verification": "Programme EMC CM2 : « respecter les lois » ; devoir de « toute personne résidant sur le territoire national ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-N-020",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-EMC-05",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité)",
+      "consigne": "Complète avec les bons mots.",
+      "texte": "Voter est un ___, c'est aussi un devoir ___.",
+      "etiquettes": [
+        "droit",
+        "civique",
+        "interdit",
+        "gratuit"
+      ],
+      "reponses": [
+        "droit",
+        "civique"
+      ],
+      "indice": "C'est la phrase écrite sur la carte d'électeur.",
+      "explication": "La carte électorale dit : « Voter est un droit, c'est aussi un devoir civique ».",
+      "verification": "Programme EMC CM2 : carte électorale : « Voter est un droit, c'est aussi un devoir civique ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; service-public.gouv.fr F34533 (Juré d'assises), lu le 2026-12-16",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pour être tiré au sort comme juré d'assises, quel âge faut-il avoir ?",
+      "choix": [
+        "Plus de 16 ans",
+        "Plus de 23 ans",
+        "Plus de 12 ans"
+      ],
+      "reponse": "Plus de 23 ans",
+      "indice": "Il faut être un adulte depuis quelques années.",
+      "explication": "Un juré d'assises doit avoir plus de 23 ans.",
+      "verification": "service-public.gouv.fr F34533 (Juré d'assises), lu le 2026-12-16 : « Vous êtes âgé de plus de 23 ans ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-B-002",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; service-public.gouv.fr F34533 (Juré d'assises), lu le 2026-12-16",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pour être tiré au sort comme juré d'assises, il faut avoir la nationalité française.",
+      "reponse": true,
+      "indice": "Le juré est un citoyen qui participe à la justice.",
+      "explication": "Il faut être de nationalité française, avoir plus de 23 ans et savoir lire et écrire le français.",
+      "verification": "service-public.gouv.fr F34533 (Juré d'assises), lu le 2026-12-16 : « Vous êtes de nationalité française ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-B-003",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; service-public.gouv.fr F34533 (Juré d'assises), lu le 2026-12-16",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un juré d'assises doit savoir lire et écrire en français.",
+      "reponse": true,
+      "indice": "Il doit lire des documents et suivre le procès.",
+      "explication": "Savoir lire et écrire en français est une des conditions pour être juré d'assises.",
+      "verification": "service-public.gouv.fr F34533 (Juré d'assises), lu le 2026-12-16 : « Vous savez lire et écrire en français ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; service-public.gouv.fr F34533 (Juré d'assises), lu le 2026-12-16",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Comment les jurés d'assises sont-ils choisis ?",
+      "choix": [
+        "Par un vote des habitants",
+        "Par tirage au sort",
+        "Par une décision du maire"
+      ],
+      "reponse": "Par tirage au sort",
+      "indice": "Le hasard joue un rôle, pour que chaque citoyen puisse être choisi.",
+      "explication": "Les jurés sont tirés au sort, d'abord à partir de la liste électorale de la commune.",
+      "verification": "service-public.gouv.fr F34533 (Juré d'assises), lu le 2026-12-16 : sélection par tirages au sort successifs, le premier par la mairie sur les listes électorales.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-B-005",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; service-public.gouv.fr F34533 (Juré d'assises), lu le 2026-12-16",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un juré d'assises tiré au sort peut refuser de siéger librement et sans motif.",
+      "reponse": false,
+      "indice": "Être juré est un devoir de citoyen, pas un choix.",
+      "explication": "Être juré d'assises est un devoir civique : il n'est pas possible de refuser librement et sans motif.",
+      "verification": "service-public.gouv.fr F1044 (Peut-on refuser d'être juré ?), lu le 2026-12-16 : « vous êtes obligé d'exercer cette fonction le temps de la session d'assises. Il n'est donc pas possible de refuser librement et sans motif ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-B-006",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; service-public.gouv.fr F34533 (Juré d'assises), lu le 2026-12-16",
+      "consigne": "Remets dans le bon ordre.",
+      "enonce": "Remets dans l'ordre les étapes qui désignent les jurés d'une affaire.",
+      "ordre": [
+        "La mairie tire au sort des noms sur la liste électorale",
+        "Une commission spéciale établit la liste annuelle des jurés",
+        "Pour chaque session, de nouveaux jurés sont tirés au sort",
+        "Pour chaque affaire, un dernier tirage au sort forme le jury"
+      ],
+      "indice": "On part de la commune et on finit à l'audience.",
+      "explication": "Quatre étapes se suivent : la mairie, la commission spéciale, la session, puis la dernière sélection pour chaque affaire.",
+      "verification": "service-public.gouv.fr F34533 (Juré d'assises), lu le 2026-12-16 : sélection en 4 étapes (maire ; commission spéciale, liste annuelle ; tirage pour chaque session ; dernier tirage pour chaque affaire).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-B-007",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; service-public.gouv.fr F34533 (Juré d'assises), lu le 2026-12-16",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un juré d'assises reçoit un salaire pour son travail.",
+      "reponse": false,
+      "indice": "Le juré remplit un devoir de citoyen, pas un métier.",
+      "explication": "Le juré n'est pas rémunéré, mais il peut recevoir des indemnités.",
+      "verification": "service-public.gouv.fr F34533 (Juré d'assises), lu le 2026-12-16 : « vous ne percevez pas de rémunération. Toutefois, vous pouvez percevoir des indemnités ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; service-public.gouv.fr F870 (Recensement et JDC), lu le 2026-12-16",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À partir de quel âge un jeune Français doit-il se faire recenser à la mairie (recensement citoyen) ?",
+      "choix": [
+        "10 ans",
+        "21 ans",
+        "16 ans"
+      ],
+      "reponse": "16 ans",
+      "indice": "C'est avant la majorité, mais pas dans l'enfance.",
+      "explication": "Le recensement citoyen se fait à partir de 16 ans, dans les 3 mois qui suivent le 16e anniversaire.",
+      "verification": "service-public.gouv.fr F870 (Recensement et JDC), lu le 2026-12-16 : recensement « à partir de 16 ans ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; service-public.gouv.fr F870 (Recensement et JDC), lu le 2026-12-16",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans quel délai un jeune né Français doit-il se faire recenser après ses 16 ans ?",
+      "choix": [
+        "Dans les 3 mois",
+        "Dans les 3 jours",
+        "Dans les 10 ans"
+      ],
+      "reponse": "Dans les 3 mois",
+      "indice": "Quelques mois après l'anniversaire.",
+      "explication": "Il doit se faire recenser dans les 3 mois suivant son 16e anniversaire.",
+      "verification": "service-public.gouv.fr F870 (Recensement et JDC), lu le 2026-12-16 : « dans les 3 mois suivant son 16e anniversaire ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-B-010",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; service-public.gouv.fr F870 (Recensement et JDC), lu le 2026-12-16",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Avant ses 18 ans, chaque jeune Français doit participer à la Journée défense et citoyenneté (JDC).",
+      "reponse": true,
+      "indice": "Cette journée suit le recensement.",
+      "explication": "Après le recensement, le jeune est convoqué à la Journée défense et citoyenneté, avant ses 18 ans.",
+      "verification": "service-public.gouv.fr F870 (Recensement et JDC), lu le 2026-12-16 : « avant 18 ans, chaque jeune doit participer à la Journée défense et citoyenneté ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-B-011",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; service-public.gouv.fr F870 (Recensement et JDC), lu le 2026-12-16",
+      "consigne": "Complète avec les bons mots.",
+      "texte": "Le recensement se fait à partir de ___ ans ; ensuite, le jeune participe à la Journée défense et ___.",
+      "etiquettes": [
+        "16",
+        "citoyenneté",
+        "10",
+        "laïcité"
+      ],
+      "reponses": [
+        "16",
+        "citoyenneté"
+      ],
+      "indice": "L'âge est celui d'un lycéen ; le mot est celui du nom officiel de la journée.",
+      "explication": "Recensement à partir de 16 ans, puis Journée défense et citoyenneté (JDC).",
+      "verification": "service-public.gouv.fr F870 (Recensement et JDC), lu le 2026-12-16.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; service-public.gouv.fr F870 (Recensement et JDC), lu le 2026-12-16",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Entre 17 et 24 ans, un jeune qui n'a pas de justificatif de JDC ne peut pas s'inscrire à l'examen du permis de conduire.",
+      "reponse": true,
+      "indice": "Ces démarches sont demandées pour certains examens.",
+      "explication": "De 17 à 24 ans, un justificatif de JDC est demandé pour s'inscrire au permis de conduire.",
+      "verification": "service-public.gouv.fr F870 (Recensement et JDC), lu le 2026-12-16 : permis de conduire, justificatif de JDC demandé de 17 à 24 ans.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; service-public.gouv.fr F870 (Recensement et JDC), lu le 2026-12-16",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le recensement citoyen concerne les jeunes Français, pas les jeunes étrangers.",
+      "reponse": true,
+      "indice": "Le recensement prépare à la JDC, liée à la défense de la nation.",
+      "explication": "Le recensement est obligatoire pour les jeunes Français ; les étrangers n'y sont pas soumis.",
+      "verification": "service-public.gouv.fr F870 (Recensement et JDC), lu le 2026-12-16 : « Les étrangers n'y sont pas soumis ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-B-014",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; vie-publique.fr, fiche « Pourquoi est-on obligé de déclarer ses revenus et de payer ses impôts ? » (23906), lue le 2026-12-16",
+      "consigne": "Range chaque carte dans le bon bac.",
+      "bacs": [
+        "Pour toute personne qui vit en France",
+        "Pour les citoyens français"
+      ],
+      "cartes": [
+        {
+          "texte": "Respecter les lois",
+          "bac": "Pour toute personne qui vit en France"
+        },
+        {
+          "texte": "Ne pas frapper les autres",
+          "bac": "Pour toute personne qui vit en France"
+        },
+        {
+          "texte": "Payer la TVA en achetant",
+          "bac": "Pour toute personne qui vit en France"
+        },
+        {
+          "texte": "Participer à la Journée défense et citoyenneté",
+          "bac": "Pour les citoyens français"
+        },
+        {
+          "texte": "Être juré si on est tiré au sort",
+          "bac": "Pour les citoyens français"
+        }
+      ],
+      "indice": "La JDC et le jury d'assises demandent la nationalité française.",
+      "explication": "Les lois et la TVA concernent toute personne qui vit en France ou y achète. La JDC et le jury d'assises concernent seulement les citoyens français.",
+      "verification": "Programme EMC CM2 (devoirs de « toute personne résidant ») ; service-public.gouv.fr F870 (Recensement et JDC), lu le 2026-12-16 ; service-public.gouv.fr F34533 (Juré d'assises), lu le 2026-12-16 ; vie-publique.fr, fiche « Pourquoi est-on obligé de déclarer ses revenus et de payer ses impôts ? » (23906), lue le 2026-12-16 (TVA).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; vie-publique.fr, fiche « Pourquoi est-on obligé de déclarer ses revenus et de payer ses impôts ? » (23906), lue le 2026-12-16",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La TVA est un impôt compris dans le prix de ce qu'on achète. Qui la paie, en règle générale ?",
+      "choix": [
+        "Toute personne qui achète, même un enfant",
+        "Seulement les adultes qui travaillent",
+        "Seulement les maires"
+      ],
+      "reponse": "Toute personne qui achète, même un enfant",
+      "indice": "Elle est dans le prix affiché en magasin.",
+      "explication": "La TVA est incluse dans le prix : chaque acheteur la paie, même un enfant qui achète un cahier.",
+      "verification": "vie-publique.fr, fiche « Qu'est-ce que la TVA ? » (21884), lue le 2026-12-16 : impôt indirect supporté par tous les consommateurs, compris dans le prix.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-B-016",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-05",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; vie-publique.fr, fiche « Le vote est-il un devoir ? » (23909), lue le 2026-12-16",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pour les élections ouvertes à tous les citoyens, comme les municipales, le vote est obligatoire sous peine d'amende.",
+      "reponse": false,
+      "indice": "Voter est un devoir civique, mais le mot « devoir » est ici moral.",
+      "explication": "Voter est un droit et un devoir civique, mais le vote n'est pas obligatoire pour les élections au suffrage universel : ne pas voter n'est pas puni.",
+      "verification": "vie-publique.fr, fiche « Le vote est-il un devoir ? » (23909), lue le 2026-12-16 : devoir civique, pas d'obligation ni de sanction pour les élections au suffrage universel (hors élection des sénateurs, par des grands électeurs).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-05",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; Constitution art. 3",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À quel âge un citoyen français peut-il voter, en général ?",
+      "choix": [
+        "16 ans",
+        "21 ans",
+        "18 ans"
+      ],
+      "reponse": "18 ans",
+      "indice": "C'est l'âge de la majorité.",
+      "explication": "Les électeurs sont les citoyens majeurs, c'est-à-dire à partir de 18 ans.",
+      "verification": "Constitution, art. 3 : « tous les nationaux français majeurs » ; majorité civile à 18 ans (Code civil, art. 414) ; service-public.gouv.fr F1962, lu le 2026-12-16.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-B-018",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; service-public.gouv.fr F870 (Recensement et JDC), lu le 2026-12-16",
+      "consigne": "Relie ce qui va ensemble.",
+      "paires": [
+        [
+          "Recensement",
+          "À partir de 16 ans"
+        ],
+        [
+          "Juré d'assises",
+          "Plus de 23 ans"
+        ],
+        [
+          "Vote",
+          "À partir de 18 ans"
+        ],
+        [
+          "Journée défense et citoyenneté",
+          "Avant 18 ans"
+        ]
+      ],
+      "indice": "Classe les âges du plus petit au plus grand : 16, avant 18, 18, plus de 23.",
+      "explication": "Recensement dès 16 ans, JDC avant 18 ans, vote à 18 ans et juré à plus de 23 ans.",
+      "verification": "service-public.gouv.fr F870 (Recensement et JDC), lu le 2026-12-16 ; service-public.gouv.fr F34533 (Juré d'assises), lu le 2026-12-16 ; Constitution art. 3 (majeurs) ; majorité : 18 ans.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; DDHC art. 13",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Selon l'article 13 de la DDHC, la contribution commune est répartie entre les citoyens « en raison de leurs facultés ». Cela veut dire…",
+      "choix": [
+        "selon leur âge",
+        "selon leurs moyens",
+        "selon leur prénom"
+      ],
+      "reponse": "selon leurs moyens",
+      "indice": "« Facultés » désigne ici ce dont chacun est capable de payer.",
+      "explication": "Chacun contribue selon ses moyens : « facultés » veut dire ici les capacités de payer.",
+      "verification": "Déclaration des droits de l'homme et du citoyen de 1789, art. 13 (Conseil constitutionnel / Légifrance) : « une contribution commune est indispensable : elle doit être également répartie entre tous les citoyens, en raison de leurs facultés ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-B-020",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Citoyenneté et nationalité) ; service-public.gouv.fr F34533 (Juré d'assises), lu le 2026-12-16",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le premier tirage au sort des jurés d'assises se fait à partir de la liste électorale de la commune.",
+      "reponse": true,
+      "indice": "Les jurés sont choisis parmi les citoyens inscrits pour voter.",
+      "explication": "La mairie tire d'abord au sort des noms sur la liste électorale.",
+      "verification": "service-public.gouv.fr F34533 (Juré d'assises), lu le 2026-12-16 : « Le premier tirage au sort est effectué par la mairie de chaque commune, à partir de la liste électorale ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-05",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Représenter les autres et servir l'intérêt général)",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu'est-ce que l'intérêt général ?",
+      "choix": [
+        "L'intérêt d'une seule personne",
+        "L'intérêt commun de tous les membres de la société",
+        "L'intérêt d'un petit groupe d'amis"
+      ],
+      "reponse": "L'intérêt commun de tous les membres de la société",
+      "indice": "Le mot « général » veut dire « qui concerne tout le monde ».",
+      "explication": "L'intérêt général est l'intérêt commun de tous les membres de la société.",
+      "verification": "Programme EMC 6e : « l'intérêt commun de tous les membres de la société ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-F-002",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-05",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Représenter les autres et servir l'intérêt général)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'intérêt général est toujours identique à l'intérêt de chaque personne.",
+      "reponse": false,
+      "indice": "Pense à une décision qui plaît à tous sauf à un seul.",
+      "explication": "L'intérêt général n'est pas toujours compatible avec l'intérêt de chacun.",
+      "verification": "Programme EMC 6e : l'intérêt général n'est pas toujours compatible avec les intérêts de chacun.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-F-003",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-EMC-05",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Représenter les autres et servir l'intérêt général)",
+      "notionSuperieure": "6e",
+      "consigne": "Range chaque carte dans le bon bac.",
+      "bacs": [
+        "Intérêt général",
+        "Intérêt particulier"
+      ],
+      "cartes": [
+        {
+          "texte": "Construire une école pour tous les enfants du quartier",
+          "bac": "Intérêt général"
+        },
+        {
+          "texte": "Entretenir les routes que tout le monde utilise",
+          "bac": "Intérêt général"
+        },
+        {
+          "texte": "Protéger l'eau potable de toute la ville",
+          "bac": "Intérêt général"
+        },
+        {
+          "texte": "Garder pour soi seul la meilleure place dans le parc",
+          "bac": "Intérêt particulier"
+        },
+        {
+          "texte": "Obtenir un avantage pour sa seule famille",
+          "bac": "Intérêt particulier"
+        }
+      ],
+      "indice": "L'intérêt général sert tout le monde ; l'intérêt particulier sert une personne.",
+      "explication": "Une école, des routes, de l'eau potable servent tous les habitants : c'est l'intérêt général. Garder une place pour soi seul est un intérêt particulier.",
+      "verification": "Programme EMC 6e : l'intérêt général est l'intérêt commun de tous les membres de la société.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-05",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Représenter les autres et servir l'intérêt général)",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quand on sert l'intérêt général, à qui pense-t-on aussi ?",
+      "choix": [
+        "Seulement aux gens d'aujourd'hui",
+        "Aux générations futures",
+        "Seulement aux gens de sa famille"
+      ],
+      "reponse": "Aux générations futures",
+      "indice": "Pense à ceux qui vivront après nous.",
+      "explication": "L'intérêt général prend aussi en compte les générations futures, par exemple en protégeant l'environnement.",
+      "verification": "Programme EMC 6e : l'intérêt général prend en compte les générations futures.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-04",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Représenter les autres et servir l'intérêt général) ; vie-publique.fr, fiche « Pourquoi est-on obligé de déclarer ses revenus et de payer ses impôts ? » (23906), lue le 2026-12-16",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Les impôts financent des dépenses publiques utiles à tous. Au collège, on dit qu'ils servent…",
+      "choix": [
+        "un intérêt particulier",
+        "le hasard",
+        "l'intérêt général"
+      ],
+      "reponse": "l'intérêt général",
+      "indice": "Les dépenses publiques servent tout le monde.",
+      "explication": "Les impôts financent des services publics (école, hôpitaux, routes) : ils servent l'intérêt général.",
+      "verification": "Programme EMC 6e (intérêt général) ; vie-publique.fr, fiche « Pourquoi est-on obligé de déclarer ses revenus et de payer ses impôts ? » (23906), lue le 2026-12-16.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-F-006",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-03",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Représenter les autres et servir l'intérêt général) ; education.gouv.fr (représentants des élèves)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un délégué de classe représente les élèves de sa classe.",
+      "reponse": true,
+      "indice": "Délégué veut dire « qui représente d'autres personnes ».",
+      "explication": "Chaque classe de collège élit des délégués qui parlent au nom des élèves.",
+      "verification": "Programme EMC 6e : délégué de classe ; education.gouv.fr « Les représentants des élèves au collège et au lycée » (lu le 2026-12-16).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-03",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Représenter les autres et servir l'intérêt général) ; education.gouv.fr (représentants des élèves)",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Au collège, qui est élu par ses camarades pour représenter la classe ?",
+      "choix": [
+        "Le conseiller régional",
+        "Le délégué de classe",
+        "Le président de la République"
+      ],
+      "reponse": "Le délégué de classe",
+      "indice": "C'est un élève de la classe.",
+      "explication": "Les délégués de classe sont des élèves élus par leur classe.",
+      "verification": "Programme EMC 6e : « délégué de classe » ; education.gouv.fr « Les représentants des élèves au collège et au lycée » (lu le 2026-12-16).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-F-008",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-03",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Représenter les autres et servir l'intérêt général) ; education.gouv.fr (éco-délégués)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans chaque classe de collège, des élèves sont élus éco-délégués pour agir pour l'environnement dans l'établissement.",
+      "reponse": true,
+      "indice": "Le préfixe « éco » renvoie à l'écologie.",
+      "explication": "Chaque classe de collège élit au moins un éco-délégué, qui aide l'établissement à mener des actions pour l'environnement.",
+      "verification": "Programme EMC 6e : éco-délégués ; education.gouv.fr, circulaire EDD du 24 septembre 2020 : au moins un éco-délégué par classe de collège et de lycée (lu le 2026-12-16).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-03",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Représenter les autres et servir l'intérêt général) ; education.gouv.fr (représentants des élèves)",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le conseil de la vie collégienne est un lieu où…",
+      "choix": [
+        "des élèves élus donnent leur avis sur la vie du collège",
+        "on corrige les devoirs de la classe",
+        "on vote les lois du pays"
+      ],
+      "reponse": "des élèves élus donnent leur avis sur la vie du collège",
+      "indice": "Son nom parle de la vie dans le collège.",
+      "explication": "Le conseil de la vie collégienne réunit des élèves élus, des personnels et des parents ; il est présidé par le chef d'établissement.",
+      "verification": "Programme EMC 6e : conseil de la vie collégienne ; circulaire n° 2016-190 du 7-12-2016 (BO n° 45, 8 décembre 2016) : présidé par le chef d'établissement, avec des représentants des élèves, des personnels et des parents (lu le 2026-12-16).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-F-010",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-EMC-03",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Représenter les autres et servir l'intérêt général) ; vie-publique.fr (institutions)",
+      "notionSuperieure": "6e",
+      "consigne": "Relie ce qui va ensemble.",
+      "paires": [
+        [
+          "Commune",
+          "Conseillers municipaux et maire"
+        ],
+        [
+          "Département",
+          "Conseillers départementaux"
+        ],
+        [
+          "Région",
+          "Conseillers régionaux"
+        ],
+        [
+          "Pays",
+          "Députés et sénateurs"
+        ],
+        [
+          "Union européenne",
+          "Députés européens"
+        ]
+      ],
+      "indice": "Chaque échelle a ses élus qui la représentent.",
+      "explication": "Les citoyens sont représentés à chaque échelle par des élus : commune, département, région, pays, Union européenne.",
+      "verification": "Programme EMC 6e : représentants à toutes les échelles (commune, département, région, pays, UE) ; vie-publique.fr (institutions locales, Parlement, Parlement européen).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-F-011",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CM2-EMC-03",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Représenter les autres et servir l'intérêt général) ; organisation territoriale",
+      "notionSuperieure": "6e",
+      "consigne": "Remets dans le bon ordre.",
+      "enonce": "Range ces échelles du plus petit territoire au plus grand.",
+      "ordre": [
+        "Commune",
+        "Département",
+        "Région",
+        "France",
+        "Union européenne"
+      ],
+      "indice": "Une commune se trouve dans un département.",
+      "explication": "Une commune est dans un département, qui est dans une région ; elles font partie de la France, membre de l'Union européenne.",
+      "verification": "Programme EMC 6e : représentants à toutes les échelles (commune, département, région, pays, UE) ; organisation territoriale de la France.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-F-012",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-03",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Représenter les autres et servir l'intérêt général) ; education.gouv.fr (représentants des élèves)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les élèves de chaque classe de collège élisent leurs délégués.",
+      "reponse": true,
+      "indice": "Un délégué est choisi par ceux qu'il représente.",
+      "explication": "Les délégués de classe sont élus par les élèves de la classe.",
+      "verification": "education.gouv.fr « Les représentants des élèves au collège et au lycée » (lu le 2026-12-16) ; programme EMC 6e : délégué de classe.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-03",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Représenter les autres et servir l'intérêt général)",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel est le point commun entre un délégué de classe et un maire ?",
+      "choix": [
+        "Ils font voter les lois du pays",
+        "Ils représentent d'autres personnes",
+        "Ils sont tirés au sort"
+      ],
+      "reponse": "Ils représentent d'autres personnes",
+      "indice": "Ils parlent au nom d'un groupe.",
+      "explication": "Un délégué représente sa classe, un maire représente les habitants de sa commune. Tous deux sont élus.",
+      "verification": "Programme EMC 6e : « représenter les autres et servir l'intérêt général ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-F-014",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-EMC-03",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Représenter les autres et servir l'intérêt général) ; education.gouv.fr (représentants des élèves)",
+      "notionSuperieure": "6e",
+      "consigne": "Complète avec les bons mots.",
+      "texte": "Un délégué de classe est ___ par les élèves pour les ___.",
+      "etiquettes": [
+        "élu",
+        "représenter",
+        "tiré au sort",
+        "punir"
+      ],
+      "reponses": [
+        "élu",
+        "représenter"
+      ],
+      "indice": "Un délégué est choisi par un vote, pour parler au nom des autres.",
+      "explication": "Le délégué est élu par la classe pour la représenter.",
+      "verification": "Programme EMC 6e : délégué de classe ; education.gouv.fr (lu le 2026-12-16).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-F-015",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-05",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Représenter les autres et servir l'intérêt général)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pour servir l'intérêt général, il faut parfois renoncer à un avantage personnel.",
+      "reponse": true,
+      "indice": "L'intérêt général n'est pas toujours compatible avec l'intérêt de chacun.",
+      "explication": "Quand l'intérêt de tous et l'intérêt d'une personne ne vont pas ensemble, l'intérêt général peut demander un effort à chacun.",
+      "verification": "Programme EMC 6e : l'intérêt général n'est pas toujours compatible avec les intérêts de chacun.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-F-016",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-05",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Représenter les autres et servir l'intérêt général)",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Protéger l'environnement pour les générations futures relève de l'intérêt général parce que…",
+      "choix": [
+        "cela ne concerne que les enfants d'aujourd'hui",
+        "cela concerne tous les membres de la société, aujourd'hui et demain",
+        "cela ne concerne que les scientifiques"
+      ],
+      "reponse": "cela concerne tous les membres de la société, aujourd'hui et demain",
+      "indice": "Pense à tous les habitants, présents et à venir.",
+      "explication": "L'environnement est commun à tous ; l'intérêt général prend aussi en compte les générations futures.",
+      "verification": "Programme EMC 6e : intérêt général et générations futures ; programme CM2 : droit à un environnement équilibré.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-F-017",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-05",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Représenter les autres et servir l'intérêt général)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une décision d'intérêt général est une décision qui ne profite qu'à une seule personne.",
+      "reponse": false,
+      "indice": "Le mot « général » concerne tout le monde.",
+      "explication": "Une décision d'intérêt général sert l'ensemble des membres de la société.",
+      "verification": "Programme EMC 6e : « l'intérêt commun de tous les membres de la société ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-F-018",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-03",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Représenter les autres et servir l'intérêt général) ; education.gouv.fr (représentants des élèves)",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quand un délégué parle au conseil de classe, il parle…",
+      "choix": [
+        "au nom des élèves de sa classe",
+        "au nom du maire",
+        "au nom du ministre"
+      ],
+      "reponse": "au nom des élèves de sa classe",
+      "indice": "Il a été élu par sa classe.",
+      "explication": "Le délégué porte la parole des élèves de sa classe.",
+      "verification": "Programme EMC 6e : délégué de classe ; education.gouv.fr « Les représentants des élèves au collège et au lycée » (lu le 2026-12-16).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-F-019",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-EMC-03",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Représenter les autres et servir l'intérêt général) ; education.gouv.fr (représentants des élèves)",
+      "notionSuperieure": "6e",
+      "consigne": "Range chaque carte dans le bon bac.",
+      "bacs": [
+        "Représente des élèves",
+        "Représente des habitants"
+      ],
+      "cartes": [
+        {
+          "texte": "Délégué de classe",
+          "bac": "Représente des élèves"
+        },
+        {
+          "texte": "Éco-délégué",
+          "bac": "Représente des élèves"
+        },
+        {
+          "texte": "Élu au conseil de la vie collégienne",
+          "bac": "Représente des élèves"
+        },
+        {
+          "texte": "Maire",
+          "bac": "Représente des habitants"
+        },
+        {
+          "texte": "Conseiller départemental",
+          "bac": "Représente des habitants"
+        }
+      ],
+      "indice": "Les uns sont élus au collège, les autres sont des élus locaux.",
+      "explication": "Les délégués sont élus par les élèves ; le maire et les conseillers départementaux sont élus par les habitants.",
+      "verification": "Programme EMC 6e : délégués, éco-délégués, conseil de la vie collégienne, représentants à toutes les échelles ; education.gouv.fr (lu le 2026-12-16).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P03-F-020",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-03",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Représenter les autres et servir l'intérêt général) ; eduscol (éco-délégués)",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel est le rôle d'un éco-délégué au collège ?",
+      "choix": [
+        "Choisir les menus de la cantine seul",
+        "Remplacer le professeur de sciences",
+        "Aider l'établissement à mener des actions pour l'environnement"
+      ],
+      "reponse": "Aider l'établissement à mener des actions pour l'environnement",
+      "indice": "Le préfixe « éco » vient d'écologie.",
+      "explication": "L'éco-délégué, élu par ses camarades, aide son établissement à mener des actions écoresponsables.",
+      "verification": "Programme EMC 6e : éco-délégués ; education.gouv.fr, eduscol « Les éco-délégués » (lus le 2026-12-16).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    }
+  ]
+}
