@@ -1,0 +1,1348 @@
+{
+  "plateau": {
+    "id": "3e-francais-epreuve-blanche-partie-1",
+    "titre": "Boss : épreuve blanche partie 1",
+    "niveau": "3e",
+    "matiere": "francais",
+    "attendus": [
+      "3E-FR-06",
+      "3E-FR-07",
+      "3E-FR-09",
+      "3E-FR-10",
+      "3E-FR-12",
+      "3E-FR-13",
+      "3E-FR-14",
+      "3E-FR-16",
+      "3E-FR-17",
+      "3E-FR-18",
+      "3E-FR-19",
+      "3E-FR-20",
+      "3E-FR-21",
+      "3E-FR-22",
+      "3E-FR-23",
+      "3E-FR-24",
+      "3E-FR-25",
+      "3E-FR-26",
+      "3E-FR-27",
+      "3E-FR-28",
+      "3E-FR-29",
+      "3E-FR-31",
+      "3E-FR-33"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-FR-P12-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-13",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; texte écrit pour BACOTI",
+      "consigne": "Lis le texte puis choisis la bonne réponse.",
+      "enonce": "Texte : « Le vieux phare dominait la falaise. Chaque soir, le gardien allumait la lampe et surveillait la mer, qui grondait comme un animal en cage. » Quelle figure de style trouve-t-on dans « la mer […] grondait comme un animal en cage » ?",
+      "indice": "Cherche le petit mot qui rapproche deux éléments.",
+      "explication": "« la mer » est rapprochée de « un animal en cage » par l'outil « comme » : c'est une comparaison (comparé, outil, comparant). Sans « comme », ce serait une métaphore.",
+      "verification": "Outil de comparaison « comme » présent entre « la mer » et « un animal en cage » → comparaison (l'antithèse oppose deux idées, l'hyperbole exagère).",
+      "choix": [
+        "Une comparaison",
+        "Une métaphore",
+        "Une antithèse",
+        "Une hyperbole"
+      ],
+      "reponse": "Une comparaison",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-18",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; texte écrit pour BACOTI",
+      "consigne": "Lis le texte puis choisis la bonne réponse.",
+      "enonce": "Texte : « Le vieux phare dominait la falaise. Chaque soir, le gardien allumait la lampe et surveillait la mer, qui grondait comme un animal en cage. » Quelle est la nature du mot « qui » dans « la mer, qui grondait » ?",
+      "indice": "Ce mot reprend « la mer » et introduit une proposition qui la complète.",
+      "explication": "« qui » reprend « la mer » (son antécédent) et est sujet de « grondait » : c'est un pronom relatif.",
+      "verification": "« qui » a un antécédent (« la mer ») et la proposition « qui grondait… » complète ce nom → pronom relatif, sujet de « grondait ».",
+      "choix": [
+        "Un pronom relatif",
+        "Une conjonction de subordination",
+        "Un pronom interrogatif",
+        "Un adverbe"
+      ],
+      "reponse": "Un pronom relatif",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-29",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle phrase est correcte ?",
+      "indice": "Après « bien que », cherche le mode qui exprime ce qui n'est pas affirmé comme un fait seul.",
+      "explication": "« Bien que » demande le subjonctif : « Bien qu'il soit malade, il vient. »",
+      "verification": "« bien que » + subjonctif présent (« soit »). Les autres formes sont à l'indicatif ou au conditionnel.",
+      "choix": [
+        "Bien qu'il soit malade, il vient.",
+        "Bien qu'il est malade, il vient.",
+        "Bien qu'il sera malade, il vient.",
+        "Bien qu'il serait malade, il vient."
+      ],
+      "reponse": "Bien qu'il soit malade, il vient.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-N-004",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-FR-24",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans « Chacune des filles a rangé son sac », le verbe est au singulier parce que son sujet est « chacune ».",
+      "indice": "Trouve le vrai sujet du verbe : est-ce « les filles » ?",
+      "explication": "Le sujet est « chacune » (singulier) : « Chacune des filles a rangé son sac. » Le verbe s'accorde avec « chacune », pas avec « filles ».",
+      "verification": "Sujet distributif « chacune » → verbe au singulier (« a rangé »).",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-28",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; texte écrit pour BACOTI",
+      "consigne": "Lis le texte puis choisis la bonne réponse.",
+      "enonce": "Texte : « La pluie tombait depuis l'aube quand la jeune fille poussa la porte de la bibliothèque. Les livres que son grand-père lui avait légués dormaient sous la poussière. » Que montre le contraste entre l'imparfait « tombait » et le passé simple « poussa » ?",
+      "indice": "Un des deux verbes décrit ce qui dure ; l'autre, ce qui se passe à un moment précis.",
+      "explication": "« tombait » (imparfait) montre une action qui dure : c'est l'arrière-plan. « poussa » (passé simple) est l'action ponctuelle qui fait avancer le récit : le premier plan.",
+      "verification": "Imparfait = action qui dure, décor (arrière-plan) ; passé simple = action ponctuelle (premier plan).",
+      "choix": [
+        "« tombait » est à l'arrière-plan, « poussa » au premier plan",
+        "« tombait » est au premier plan, « poussa » à l'arrière-plan",
+        "« tombait » exprime une habitude, « poussa » une action future",
+        "Les deux verbes expriment une action ponctuelle"
+      ],
+      "reponse": "« tombait » est à l'arrière-plan, « poussa » au premier plan",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-N-006",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-FR-31",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Écris le mot.",
+      "enonce": "Quel mot, formé de la racine grecque « géo » (la Terre) et de « -graphie » (écrire, décrire), signifie « description de la Terre » ?",
+      "indice": "Pense à « géo » (la Terre) et « -graphie » (écrire, décrire).",
+      "explication": "« géo » = la Terre et « -graphie » = écrire, décrire : « géographie » signifie « description de la Terre ».",
+      "verification": "géo- (Terre) + -graphie (écrire, décrire) = géographie.",
+      "reponse": "géographie",
+      "reponsesAcceptees": [
+        "géographie",
+        "geographie"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-FR-23",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; texte écrit pour BACOTI",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Texte : « La pluie tombait depuis l'aube quand la jeune fille poussa la porte de la bibliothèque. Les livres que son grand-père lui avait légués dormaient sous la poussière. » Dans « Les livres que son grand-père lui avait légués », « légués » prend un -s parce que le COD « que » (= les livres) est placé avant le verbe.",
+      "indice": "Cherche ce que reprend « que » et où il se trouve par rapport à « avait légués ».",
+      "explication": "« que » est le COD du verbe : il reprend « les livres » (masculin pluriel) et se trouve avant « avait légués » : le participe s'accorde.",
+      "verification": "Participe passé avec « avoir » : accord avec le COD placé avant. COD = « que » = « les livres » → « légués ».",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; texte écrit pour BACOTI",
+      "consigne": "Lis le texte puis choisis la bonne réponse.",
+      "enonce": "Texte : « La pluie tombait depuis l'aube quand la jeune fille poussa la porte de la bibliothèque. Les livres que son grand-père lui avait légués dormaient sous la poussière. » Quelle est la nature de la proposition « quand la jeune fille poussa la porte de la bibliothèque » ?",
+      "indice": "Cherche le mot qui introduit la proposition et ce qu'elle indique.",
+      "explication": "« quand la jeune fille poussa la porte » indique le moment de l'action principale : c'est une subordonnée circonstancielle de temps.",
+      "verification": "« quand » + proposition qui répond à « à quel moment ? » → subordonnée circonstancielle de temps.",
+      "choix": [
+        "Une subordonnée circonstancielle de temps",
+        "Une subordonnée relative",
+        "Une subordonnée complétive COD",
+        "Une subordonnée circonstancielle de cause"
+      ],
+      "reponse": "Une subordonnée circonstancielle de temps",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-14",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; texte écrit pour BACOTI",
+      "consigne": "Lis le texte puis choisis la bonne réponse.",
+      "enonce": "Texte : « Je pense que le téléphone devrait rester dans le sac pendant les cours : il distrait les élèves. Certes, il peut servir à chercher un mot, mais un dictionnaire fait la même chose sans notification. » Quelle est la thèse de l'auteur ?",
+      "indice": "La thèse est l'opinion défendue par l'auteur ; elle est annoncée au début.",
+      "explication": "La thèse est l'idée défendue : « le téléphone devrait rester dans le sac pendant les cours ». « Il distrait les élèves » est un argument.",
+      "verification": "Opinion annoncée par « Je pense que » = thèse ; la raison qui suit (« il distrait… ») est un argument.",
+      "choix": [
+        "Le téléphone devrait rester dans le sac pendant les cours.",
+        "Un dictionnaire sert à chercher un mot.",
+        "Le téléphone permet de chercher un mot.",
+        "Les élèves aiment leur téléphone."
+      ],
+      "reponse": "Le téléphone devrait rester dans le sac pendant les cours.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-N-010",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-FR-14",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; texte écrit pour BACOTI",
+      "consigne": "Classe chaque phrase : thèse, argument ou exemple ? Il y a deux sujets.",
+      "indice": "La thèse est l'opinion, l'argument la justifie, l'exemple est un cas précis.",
+      "explication": "La thèse est l'idée défendue, l'argument est la raison générale qui la soutient, l'exemple est un cas concret qui l'illustre. Deux sujets : le vélo et la bibliothèque.",
+      "verification": "Thèse = opinion (« il faut », « devrait ») ; argument = raison générale ; exemple = cas particulier concret.",
+      "bacs": [
+        "Thèse",
+        "Argument",
+        "Exemple"
+      ],
+      "cartes": [
+        {
+          "texte": "Il faut encourager les élèves à venir au collège à vélo.",
+          "bac": "Thèse"
+        },
+        {
+          "texte": "Le vélo est bon pour la santé et ne pollue pas.",
+          "bac": "Argument"
+        },
+        {
+          "texte": "Un collégien qui pédale vingt minutes arrive réveillé en classe.",
+          "bac": "Exemple"
+        },
+        {
+          "texte": "La bibliothèque du collège devrait ouvrir le samedi.",
+          "bac": "Thèse"
+        },
+        {
+          "texte": "Beaucoup d'élèves n'ont pas de coin calme pour travailler chez eux.",
+          "bac": "Argument"
+        },
+        {
+          "texte": "Un élève de 3e pourrait y réviser son brevet sans être dérangé par ses frères et sœurs.",
+          "bac": "Exemple"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-N-011",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-FR-06",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Relie chaque terme du vocabulaire de l'image à sa définition.",
+      "indice": "Pense à la place de la caméra et à ce qu'on voit dans le cadre.",
+      "explication": "Gros plan : cadre serré sur un détail ou un visage. Plan d'ensemble : on voit tout le décor. Plongée : caméra en haut. Contre-plongée : caméra en bas. Hors-champ : ce qui est hors du cadre mais suggéré.",
+      "verification": "Vocabulaire de l'image : cadrage (gros plan, plan d'ensemble), point de vue (plongée, contre-plongée), hors-champ.",
+      "paires": [
+        [
+          "Gros plan",
+          "Cadre serré sur un visage ou un détail"
+        ],
+        [
+          "Plan d'ensemble",
+          "On voit le décor en entier, les personnages sont petits"
+        ],
+        [
+          "Plongée",
+          "La caméra filme d'en haut"
+        ],
+        [
+          "Contre-plongée",
+          "La caméra filme d'en bas"
+        ],
+        [
+          "Hors-champ",
+          "Ce qui n'est pas dans le cadre mais qu'on devine"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-06",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un personnage est filmé en contre-plongée. Quel effet cela produit-il le plus souvent ?",
+      "indice": "Où est la caméra : au-dessus ou en dessous du personnage ?",
+      "explication": "En contre-plongée, la caméra est en dessous du personnage : il paraît grand et puissant. En plongée, il paraîtrait petit, écrasé.",
+      "verification": "Contre-plongée = vue d'en bas → effet de grandeur et de puissance.",
+      "choix": [
+        "Il paraît grand et puissant.",
+        "Il paraît petit et écrasé.",
+        "Il paraît lointain et minuscule.",
+        "Il paraît flou et fragile."
+      ],
+      "reponse": "Il paraît grand et puissant.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-07",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel est le but principal d'une caricature ?",
+      "indice": "Pense à ce que fait un dessinateur qui exagère un trait pour faire passer une idée.",
+      "explication": "Une caricature exagère certains traits pour se moquer ou dénoncer : elle a une portée polémique ou argumentative.",
+      "verification": "Programme et attendus : comprendre « la portée polémique ou argumentative d'une image (caricature, publicité…) ».",
+      "choix": [
+        "Dénoncer ou se moquer en exagérant certains traits",
+        "Décrire un paysage avec exactitude",
+        "Informer de façon neutre, sans point de vue",
+        "Illustrer un texte sans rien dire de plus"
+      ],
+      "reponse": "Dénoncer ou se moquer en exagérant certains traits",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-09",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; Voltaire, Candide (1759), chapitre 3, domaine public",
+      "consigne": "Lis le texte puis choisis la bonne réponse.",
+      "enonce": "Texte : « Rien n'était si beau, si leste, si brillant, si bien ordonné que les deux armées. » (Voltaire, Candide, 1759, chapitre 3, le début d'une bataille.) Quel est l'effet de cette phrase ?",
+      "indice": "Voltaire dit « beau » : est-ce vraiment ce qu'il pense d'une bataille ?",
+      "explication": "Voltaire feint d'admirer la beauté des armées pour mieux dénoncer l'horreur de la guerre : c'est de l'ironie.",
+      "verification": "Ironie : dire le contraire de ce qu'on pense, ici louer une scène de guerre pour la condamner (attendus : l'ironie dans Candide).",
+      "choix": [
+        "Elle est ironique : Voltaire feint d'admirer pour dénoncer la guerre.",
+        "Elle est sincère : Voltaire admire les armées.",
+        "Elle exprime la peur du narrateur.",
+        "Elle explique pourquoi la guerre a commencé."
+      ],
+      "reponse": "Elle est ironique : Voltaire feint d'admirer pour dénoncer la guerre.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-N-015",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-FR-33",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Complète avec le bon connecteur.",
+      "indice": "Un mot pour la cause, un pour ajouter un argument, un pour l'opposition.",
+      "explication": "« car » donne la cause ; « De plus » ajoute un argument ; « Même si » introduit une réserve qui n'empêche pas la conclusion.",
+      "verification": "« car il fortifie… » (cause) ; « De plus, il apprend… » (addition) ; « Même si certains… » (concession, indicatif).",
+      "texte": "Je pense que le sport est utile ___ il fortifie le corps. ___, il apprend à vivre en équipe. ___ certains le trouvent fatigant, ses bienfaits l'emportent.",
+      "etiquettes": [
+        "car",
+        "De plus",
+        "Même si",
+        "donc",
+        "Pourtant"
+      ],
+      "reponses": [
+        "car",
+        "De plus",
+        "Même si"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-N-016",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-FR-25",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Complète avec la bonne forme du verbe.",
+      "indice": "Après « si » + imparfait, quel mode et quelle terminaison ?",
+      "explication": "Après « si » + imparfait, on emploie le conditionnel présent : « je lirais ».",
+      "verification": "Si + imparfait → conditionnel présent (je lirais), pas futur (lirai).",
+      "texte": "Si j'avais le temps, je ___ ce roman.",
+      "etiquettes": [
+        "lirais",
+        "lirai",
+        "lis",
+        "lus"
+      ],
+      "reponses": [
+        "lirais"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-N-017",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-FR-25",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Écris le verbe conjugué.",
+      "enonce": "Conjugue « prendre » au subjonctif présent : Il faut que nous ___ le train.",
+      "indice": "Subjonctif présent après « il faut que » ; pense au radical de « nous prenons ».",
+      "explication": "Au subjonctif présent, « prendre » donne « que nous prenions » (radical de la 1re personne du pluriel + -ions).",
+      "verification": "Subjonctif présent de prendre : que je prenne, que tu prennes, qu'il prenne, que nous prenions.",
+      "reponse": "prenions",
+      "reponsesAcceptees": [
+        "prenions"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-27",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle phrase est le passif de « On a réparé la voiture. » ?",
+      "indice": "Garde le même temps : « a réparé » est un passé composé.",
+      "explication": "À la voix passive on garde le temps : passé composé → « a été réparée » (être au passé composé + participe passé).",
+      "verification": "« On a réparé la voiture » (passé composé) → « La voiture a été réparée » (passé composé passif).",
+      "choix": [
+        "La voiture a été réparée.",
+        "La voiture est réparée.",
+        "La voiture avait été réparée.",
+        "La voiture sera réparée."
+      ],
+      "reponse": "La voiture a été réparée.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-N-019",
+      "intensite": "normal",
+      "type": "corriger",
+      "attendu": "3E-FR-22",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Touche les mots mal accordés et corrige-les.",
+      "indice": "Cherche à qui se rapporte chaque mot : apposition, COD placé avant, sujet « chacun ».",
+      "explication": [
+        "« Épuisé » est en apposition à « les randonneuses » : il s'accorde en genre et en nombre, « Épuisées ».",
+        "« que » (= les histoires) est COD placé avant « ai lu » : « lues ».",
+        "Le sujet est « chacun » : « a rendu »."
+      ],
+      "verification": "Apposition accordée avec le nom ; participe avec avoir accordé avec le COD placé avant ; verbe accordé avec « chacun ».",
+      "texte": "Épuisé par la longue marche, les randonneuses s'abritèrent sous un arbre. Les histoires que j'ai lu ce soir-là me sont restées en mémoire. Chacun des élèves ont rendu sa copie.",
+      "fautes": [
+        {
+          "faux": "Épuisé",
+          "correct": "Épuisées",
+          "choix": [
+            "Épuisées",
+            "Épuisé",
+            "Épuisée"
+          ]
+        },
+        {
+          "faux": "lu",
+          "correct": "lues",
+          "choix": [
+            "lues",
+            "lu",
+            "lus"
+          ]
+        },
+        {
+          "faux": "ont",
+          "correct": "a",
+          "choix": [
+            "a",
+            "ont",
+            "aient"
+          ]
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-21",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle phrase est correctement ponctuée ?",
+      "indice": "Une virgule ne sépare pas le sujet de son verbe.",
+      "explication": "On ne met pas de virgule entre le sujet et le verbe, ni entre le verbe et son complément essentiel, ni dans un groupe nominal simple.",
+      "verification": "« Mes cousins de Lyon viennent chez nous en été. » : aucune virgule n'est nécessaire ; les autres en ont une qui sépare des mots qui vont ensemble (sujet / verbe, nom / complément du nom, verbe / complément).",
+      "choix": [
+        "Mes cousins de Lyon viennent chez nous en été.",
+        "Mes cousins, de Lyon viennent chez nous en été.",
+        "Mes cousins de Lyon, viennent chez nous en été.",
+        "Mes cousins de Lyon viennent, chez nous en été."
+      ],
+      "reponse": "Mes cousins de Lyon viennent chez nous en été.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-17",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; manipulation par pronominalisation (programme du cycle 4, BO n° 31 du 30 juillet 2020) ; exemples : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Elle juge cette règle injuste », quelle est la fonction de « injuste » ?",
+      "indice": "Essaie de remplacer le groupe nominal par « la » : l'adjectif reste-t-il ?",
+      "explication": "« Elle la juge injuste » : l'adjectif reste après le pronom, il ne fait pas partie du groupe nominal COD : c'est un attribut du COD.",
+      "verification": "Pronominalisation : « Elle juge cette règle injuste » → « Elle la juge injuste » : « injuste » reste → attribut du COD.",
+      "choix": [
+        "Attribut du COD",
+        "Épithète de « règle »",
+        "Attribut du sujet",
+        "COD du verbe « juge »"
+      ],
+      "reponse": "Attribut du COD",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-17",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemples : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Il a été félicité pour avoir sauvé un chien », quelle est la valeur de « pour avoir sauvé un chien » ?",
+      "indice": "Est-il félicité pour une raison, ou pour atteindre un résultat ?",
+      "explication": "« pour avoir sauvé un chien » dit pourquoi il est félicité (la raison, une action déjà faite) : c'est un complément circonstanciel de cause, non de but.",
+      "verification": "« pour » + infinitif passé (« avoir sauvé ») : réponse à « pourquoi est-il félicité ? » → cause.",
+      "choix": [
+        "Cause",
+        "But",
+        "Conséquence",
+        "Comparaison"
+      ],
+      "reponse": "Cause",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Que tu réussisses me rassure », quelle est la fonction de la proposition « Que tu réussisses » ?",
+      "indice": "Que représente la proposition entière : un sujet, un complément ?",
+      "explication": "« Que tu réussisses » est le sujet du verbe « rassure » : c'est une proposition subordonnée complétive sujet.",
+      "verification": "Qui me rassure ? → « Que tu réussisses » : complétive sujet de « rassure ».",
+      "choix": [
+        "Sujet de « rassure »",
+        "COD de « rassure »",
+        "Complément circonstanciel de condition",
+        "Complément du nom"
+      ],
+      "reponse": "Sujet de « rassure »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « La rivière le long de laquelle nous marchons est calme », quelle est la fonction de « le long de laquelle » ?",
+      "indice": "Replace « le long de laquelle » dans la phrase : « nous marchons le long de quoi ? »",
+      "explication": "« le long de laquelle » indique où l'on marche : le groupe est complément circonstanciel de lieu de « marchons ».",
+      "verification": "« Nous marchons le long de la rivière » : « le long de laquelle » remplace « le long de la rivière » → CC de lieu.",
+      "choix": [
+        "Complément circonstanciel de lieu",
+        "COD de « marchons »",
+        "Sujet de « marchons »",
+        "Attribut du sujet"
+      ],
+      "reponse": "Complément circonstanciel de lieu",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-B-005",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-FR-23",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans « Elles se sont lavé les mains », « lavé » est invariable parce que le COD « les mains » est placé après le verbe.",
+      "indice": "Où est le COD : avant ou après le verbe ?",
+      "explication": "Le COD « les mains » est placé après le verbe : le participe « lavé » reste invariable. (« se » est ici complément d'attribution.)",
+      "verification": "Participe d'un verbe pronominal : accord avec le COD seulement s'il est placé avant. « les mains » est après → pas d'accord.",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-23",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Complète : Les lettres qu'elles se sont ___ étaient longues.",
+      "indice": "Dans « s'écrire », « se » est un complément d'attribution (écrire à quelqu'un). Qui est le COD ?",
+      "explication": "Le COD est « que » (= les lettres, féminin pluriel), placé avant : « écrites ». « se » n'est pas le COD.",
+      "verification": "COD = « que » = « les lettres », placé avant « sont écrit(es) » → accord au féminin pluriel.",
+      "choix": [
+        "écrites",
+        "écrit",
+        "écrite",
+        "écrits"
+      ],
+      "reponse": "écrites",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-24",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; règle : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle phrase est correcte ?",
+      "indice": "Avec « plus d'un », le verbe s'accorde avec « un » : singulier.",
+      "explication": "« Plus d'un » entraîne le verbe au singulier, et le nom qui suit reste au singulier : « Plus d'un élève est venu. »",
+      "verification": "Règle : « plus d'un » + nom singulier + verbe singulier.",
+      "choix": [
+        "Plus d'un élève est venu.",
+        "Plus d'un élève sont venus.",
+        "Plus d'un élèves est venu.",
+        "Plus d'un élèves sont venus."
+      ],
+      "reponse": "Plus d'un élève est venu.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-FR-26",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Écris le verbe conjugué.",
+      "enonce": "Écris « venir » au subjonctif imparfait : Il fallait que nous ___ à l'heure.",
+      "indice": "Pars de la 3e personne du passé simple : « il vint »… puis cherche la terminaison -ssions.",
+      "explication": "Subjonctif imparfait de « venir » : que je vinsse, que tu vinsses, qu'il vînt, que nous vinssions, que vous vinssiez, qu'ils vinssent.",
+      "verification": "Imparfait du subjonctif de venir, 1re personne du pluriel : vinssions.",
+      "reponse": "vinssions",
+      "reponsesAcceptees": [
+        "vinssions"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-FR-26",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Écris le verbe conjugué.",
+      "enonce": "Écris « savoir » au plus-que-parfait du subjonctif : Il aurait fallu que vous ___ la réponse.",
+      "indice": "C'est un temps composé : auxiliaire au subjonctif imparfait + participe passé.",
+      "explication": "Plus-que-parfait du subjonctif de « savoir » : que j'eusse su, que tu eusses su, qu'il eût su, que nous eussions su, que vous eussiez su, qu'ils eussent su.",
+      "verification": "« avoir » au subjonctif imparfait (eussiez) + participe passé « su ».",
+      "reponse": "eussiez su",
+      "reponsesAcceptees": [
+        "eussiez su"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-27",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "« Des maisons ont été détruites. » Quel est l'effet de ce passif sans complément d'agent ?",
+      "indice": "Cherche qui a fait l'action : est-il nommé ?",
+      "explication": "Au passif sans complément d'agent, l'auteur de l'action n'est pas nommé : la phrase le cache.",
+      "verification": "« Des maisons ont été détruites » : aucun « par… » → on ne sait pas qui a détruit.",
+      "choix": [
+        "Il ne dit pas qui a détruit les maisons.",
+        "Il insiste sur le coupable.",
+        "Il exprime un souhait.",
+        "Il met la phrase à la voix active."
+      ],
+      "reponse": "Il ne dit pas qui a détruit les maisons.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-29",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; règle normative : Académie française, « Dire, ne pas dire », « Après que » (consulté le 2026-12-14)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Selon la règle de l'Académie française, quelle forme complète « Après qu'il ___ parti, nous avons mangé » ?",
+      "indice": "L'action de partir est déjà réalisée quand on mange.",
+      "explication": "Selon l'Académie française, « après que » est suivi de l'indicatif, car le fait est réalisé : « Après qu'il est parti ».",
+      "verification": "« après que » + indicatif (fait accompli) ; « avant que » + subjonctif (fait non encore accompli).",
+      "choix": [
+        "est",
+        "soit",
+        "fût",
+        "serait"
+      ],
+      "reponse": "est",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-31",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Complète : Il a payé une amende pour une ___ au code de la route.",
+      "indice": "Un mot désigne le fait de ne pas respecter une règle ; l'autre, le fait de forcer une porte ou une serrure.",
+      "explication": "« infraction » = fait de ne pas respecter une règle ; « effraction » = fait de forcer une serrure ou une porte pour entrer.",
+      "verification": "Paronymes : infraction (violation d'une règle, d'une loi) / effraction (bris d'une clôture, d'une serrure).",
+      "choix": [
+        "infraction",
+        "effraction"
+      ],
+      "reponse": "infraction",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-31",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemples : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Complète : Il faut ___ cette tradition pour qu'elle survive.",
+      "indice": "Un verbe signifie « commettre » (un crime) ; l'autre, « faire durer ».",
+      "explication": "« perpétuer » = faire durer, continuer ; « perpétrer » = commettre (un crime, une faute).",
+      "verification": "Paronymes : perpétuer (faire durer) / perpétrer (commettre un acte criminel).",
+      "choix": [
+        "perpétuer",
+        "perpétrer"
+      ],
+      "reponse": "perpétuer",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-14",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Certes, ce film est long, mais il est passionnant », quel procédé argumentatif est employé ?",
+      "indice": "On admet un point à l'adversaire avant de le dépasser.",
+      "explication": "« Certes… mais… » est une concession : on reconnaît un point (le film est long) avant d'affirmer l'idée principale (il est passionnant).",
+      "verification": "Concession : « Certes » reconnaît une objection, « mais » la réfute.",
+      "choix": [
+        "Une concession",
+        "Une cause",
+        "Un but",
+        "Une condition"
+      ],
+      "reponse": "Une concession",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-09",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; « antiphrase » : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un homme trempé sous une pluie battante dit : « Quel beau temps ! » Quel procédé emploie-t-il ?",
+      "indice": "Quelqu'un dit « beau temps » alors qu'il est trempé : que dit-il vraiment ?",
+      "explication": "Dire le contraire de ce qu'on pense pour se moquer ou protester est une antiphrase, procédé de l'ironie.",
+      "verification": "Antiphrase : « Quel beau temps ! » dit sous une pluie battante exprime le contraire de la pensée.",
+      "choix": [
+        "Une antiphrase",
+        "Une hyperbole",
+        "Une comparaison",
+        "Une gradation"
+      ],
+      "reponse": "Une antiphrase",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-B-016",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-FR-13",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Classe chaque phrase selon sa figure de style.",
+      "indice": "Cherche d'abord un outil comme « comme » ou « tel », puis une opposition.",
+      "explication": "Comparaison : outil de comparaison. Métaphore : identification sans outil. Antithèse : deux idées opposées.",
+      "verification": "« fort comme un bœuf », « tel un lièvre » : outils → comparaison ; « une perle », « un marteau » : sans outil → métaphore ; « rit / pleure », « petit / grand » : oppositions → antithèse.",
+      "bacs": [
+        "Comparaison",
+        "Métaphore",
+        "Antithèse"
+      ],
+      "cartes": [
+        {
+          "texte": "Il est fort comme un bœuf.",
+          "bac": "Comparaison"
+        },
+        {
+          "texte": "Elle court tel un lièvre.",
+          "bac": "Comparaison"
+        },
+        {
+          "texte": "Cette femme est une perle.",
+          "bac": "Métaphore"
+        },
+        {
+          "texte": "Son poing était un marteau.",
+          "bac": "Métaphore"
+        },
+        {
+          "texte": "Elle rit le jour, elle pleure la nuit.",
+          "bac": "Antithèse"
+        },
+        {
+          "texte": "Il est petit par la taille mais grand par le cœur.",
+          "bac": "Antithèse"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-B-017",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-FR-33",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Complète avec le bon connecteur.",
+      "indice": "Un mot qui donne la cause, un mot qui introduit une opposition suivie du subjonctif.",
+      "explication": "« car » introduit la cause ; « Bien que » introduit une concession et se construit avec le subjonctif (« ait couru »).",
+      "verification": "« car elle craignait » (cause) ; « Bien que la jeune fille ait couru » (concession + subjonctif).",
+      "texte": "La jeune fille a couru, ___ elle craignait d'être en retard. ___ la jeune fille ait couru, elle est arrivée après les autres.",
+      "etiquettes": [
+        "car",
+        "Bien que",
+        "donc",
+        "mais"
+      ],
+      "reponses": [
+        "car",
+        "Bien que"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-B-018",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-FR-31",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Range du moins intense au plus intense.",
+      "indice": "Pense à la force de la voix.",
+      "explication": "On passe de la voix la plus faible à la plus forte : murmurer, parler, crier, hurler.",
+      "verification": "Degrés d'intensité d'un même sens (émettre des sons avec sa voix) : murmurer < parler < crier < hurler.",
+      "ordre": [
+        "murmurer",
+        "parler",
+        "crier",
+        "hurler"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-33",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Il est sans doute le meilleur candidat », que marque l'expression « sans doute » ?",
+      "indice": "Celui qui parle affirme-t-il avec une certitude totale ?",
+      "explication": "« sans doute » exprime une probabilité : le locuteur nuance sa certitude. C'est une marque de modalisation.",
+      "verification": "Modalisation : marques par lesquelles le locuteur exprime son degré de certitude (sans doute, peut-être, sûrement).",
+      "choix": [
+        "Une modalisation : le locuteur nuance sa certitude",
+        "Une négation",
+        "Un connecteur de cause",
+        "Une comparaison"
+      ],
+      "reponse": "Une modalisation : le locuteur nuance sa certitude",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-16",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; texte écrit pour BACOTI",
+      "consigne": "Lis le texte puis choisis la bonne réponse.",
+      "enonce": "Texte : « Il hésitait devant la porte. Irait-il vraiment ? Il en avait assez de cette ville. » Quel procédé rapporte les pensées de l'homme dans « Irait-il vraiment ? » ?",
+      "indice": "Y a-t-il des guillemets ou un verbe comme « se demanda » ?",
+      "explication": "Les pensées du personnage sont rapportées sans guillemets ni verbe introducteur, à la 3e personne : c'est du discours indirect libre.",
+      "verification": "« Irait-il vraiment ? » : question à la 3e personne, au conditionnel, sans verbe introducteur ni guillemets → discours indirect libre.",
+      "choix": [
+        "Le discours indirect libre",
+        "Le discours direct",
+        "Le discours indirect",
+        "La description"
+      ],
+      "reponse": "Le discours indirect libre",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-26",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) : « concordance des temps » ; exemples : proposition du PO",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "En langue soutenue, avec le subjonctif imparfait, complète : « Je voulais qu'il ___ me voir. »",
+      "indice": "En langue soutenue, le verbe subordonné suit le temps du verbe principal (ici passé).",
+      "explication": "Après « Je voulais que » (passé), la concordance traditionnelle demande le subjonctif imparfait : « qu'il vînt ». Le passé simple « vint » est un autre temps.",
+      "verification": "Subjonctif imparfait de venir, 3e personne : qu'il vînt (accent circonflexe) ; « vint » = passé simple.",
+      "choix": [
+        "vînt",
+        "vint",
+        "vienne",
+        "viendra"
+      ],
+      "reponse": "vînt",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-FR-26",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) : « concordance des temps » ; exemples : proposition du PO",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le verbe conjugué.",
+      "enonce": "En langue soutenue, écris « partir » au subjonctif imparfait : Elle exigea que nous ___ aussitôt.",
+      "indice": "Verbe principal au passé simple : cherche la forme du subjonctif imparfait, terminaison -ssions.",
+      "explication": "Après un verbe principal au passé (« exigea »), la concordance soutenue demande le subjonctif imparfait : « que nous partissions ».",
+      "verification": "Subjonctif imparfait de partir : que je partisse, que tu partisses, qu'il partît, que nous partissions, que vous partissiez, qu'ils partissent.",
+      "reponse": "partissions",
+      "reponsesAcceptees": [
+        "partissions"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-F-003",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-FR-26",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) : « concordance des temps »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans la langue soutenue, après un verbe principal à l'imparfait ou au passé simple (« il fallait que… »), on emploie en principe le subjonctif imparfait.",
+      "indice": "Dans une langue très soignée, quel temps suit un verbe principal à l'imparfait ?",
+      "explication": "La concordance des temps traditionnelle (langue soutenue) place le subjonctif à l'imparfait après un verbe principal à l'imparfait ou au passé simple : « Il fallait qu'elle partît ».",
+      "verification": "Concordance des temps : verbe principal à l'imparfait ou au passé simple + subjonctif → subjonctif imparfait (langue soutenue) ; en langue courante, le présent est admis.",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-F-004",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-FR-26",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) : « concordance des temps »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« Je voulais qu'il vînt » est la seule forme correcte dans la langue de tous les jours.",
+      "indice": "Dis-toi comment on parle tous les jours : emploie-t-on « qu'il vînt » ?",
+      "explication": "Dans la langue courante, on emploie le subjonctif présent (« Je voulais qu'il vienne »). Le subjonctif imparfait est réservé à la langue soutenue et à l'écrit littéraire.",
+      "verification": "Registres : « qu'il vînt » (soutenu) / « qu'il vienne » (courant, admis).",
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-F-005",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-FR-26",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) : « concordance des temps » ; exemples : proposition du PO",
+      "notionSuperieure": "2de",
+      "consigne": "Classe chaque phrase selon la langue employée : courante ou soutenue.",
+      "indice": "Le subjonctif imparfait appartient à la langue soutenue ; le subjonctif présent à la langue courante.",
+      "explication": "Le subjonctif imparfait (vînt, partît, fût) marque la langue soutenue ; le présent (vienne, parte, soit) la langue courante.",
+      "verification": "Formes : vînt / partît / fût = imparfait du subjonctif ; vienne / parte / soit = présent du subjonctif.",
+      "bacs": [
+        "Langue courante",
+        "Langue soutenue"
+      ],
+      "cartes": [
+        {
+          "texte": "Je voulais qu'il vienne.",
+          "bac": "Langue courante"
+        },
+        {
+          "texte": "Je voulais qu'il vînt.",
+          "bac": "Langue soutenue"
+        },
+        {
+          "texte": "Il fallait qu'elle parte.",
+          "bac": "Langue courante"
+        },
+        {
+          "texte": "Il fallait qu'elle partît.",
+          "bac": "Langue soutenue"
+        },
+        {
+          "texte": "Bien qu'il soit fatigué, il travaille.",
+          "bac": "Langue courante"
+        },
+        {
+          "texte": "Bien qu'il fût fatigué, il travaillait.",
+          "bac": "Langue soutenue"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) (« Les relations au sein de la phrase complexe » : étude sémantique des rapports entre propositions) ; exemples : proposition du PO",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "« Il ne put avancer : la neige bouchait la route. » Qu'exprime la proposition « la neige bouchait la route » par rapport à « Il ne put avancer » ?",
+      "indice": "Les deux points peuvent se remplacer par « car » ou « parce que ».",
+      "explication": "Les deux points introduisent une explication : « la neige bouchait la route » dit pourquoi il ne put avancer. Elle exprime la cause.",
+      "verification": "Deux propositions juxtaposées ; « il ne put avancer, car la neige bouchait la route » : la seconde donne la cause de la première.",
+      "choix": [
+        "La cause",
+        "La conséquence",
+        "Le but",
+        "La comparaison"
+      ],
+      "reponse": "La cause",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) (« Les relations au sein de la phrase complexe » : étude sémantique des rapports entre propositions) ; exemples : proposition du PO",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "« Il est petit mais il court vite. » Quel rapport la coordination exprime-t-elle ?",
+      "indice": "« mais » relie deux idées qui s'opposent.",
+      "explication": "« mais » coordonne deux propositions dont les idées s'opposent : rapport d'opposition.",
+      "verification": "« mais » : opposition entre « il est petit » et « il court vite ».",
+      "choix": [
+        "Opposition",
+        "Cause",
+        "Condition",
+        "Temps"
+      ],
+      "reponse": "Opposition",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-F-008",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-FR-19",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) (« Les relations au sein de la phrase complexe » : étude sémantique des rapports entre propositions) ; exemples : proposition du PO",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque phrase au rapport qu'elle exprime entre ses deux propositions.",
+      "indice": "Cherche le mot ou le signe qui relie les deux propositions.",
+      "explication": "Les deux points ou « car » expriment la cause, « mais » l'opposition, « donc » la conséquence.",
+      "verification": "« Il a glissé : le sol était mouillé » (cause) ; « mais » (opposition) ; « donc » (conséquence).",
+      "paires": [
+        [
+          "Il a glissé : le sol était mouillé.",
+          "Cause"
+        ],
+        [
+          "Il est gentil, mais il est maladroit.",
+          "Opposition"
+        ],
+        [
+          "Il est fatigué, donc il se couche tôt.",
+          "Conséquence"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) (« La syntaxe des propositions subordonnées relatives ») ; exemples : proposition du PO",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « La maison dont je rêve est très ancienne », quelle est la fonction de « dont » ?",
+      "indice": "Que complète « de quoi » : le verbe ou un nom ?",
+      "explication": "« dont » remplace « de la maison » : on rêve de quelque chose, il est complément indirect du verbe « rêve » (COI), et non COD.",
+      "verification": "« je rêve de la maison » → « dont » = « de + la maison », complément du verbe → COI.",
+      "choix": [
+        "COI de « rêve »",
+        "COD de « rêve »",
+        "Sujet de « rêve »",
+        "Complément du nom « maison »"
+      ],
+      "reponse": "COI de « rêve »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) (« La syntaxe des propositions subordonnées relatives ») ; exemples : proposition du PO",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Le film dont j'ai oublié le titre est sorti hier », quelle est la fonction de « dont » ?",
+      "indice": "Remplace « dont » par « de + le film » : à quel mot « de le film » se rattache-t-il ?",
+      "explication": "« le titre du film » : « dont » remplace « du film » et complète le nom « titre » : complément du nom.",
+      "verification": "« J'ai oublié le titre du film » → « dont » = « du film », complément du nom « titre ».",
+      "choix": [
+        "Complément du nom « titre »",
+        "COI de « ai oublié »",
+        "COD de « ai oublié »",
+        "Complément circonstanciel de lieu"
+      ],
+      "reponse": "Complément du nom « titre »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) (« La syntaxe des propositions subordonnées relatives ») ; exemples : proposition du PO",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « L'ami auquel j'écris souvent habite loin », quelle est la fonction de « auquel » ?",
+      "indice": "« auquel » est la forme contractée de « à lequel ».",
+      "explication": "« auquel » = « à lequel » : « j'écris à l'ami » ; c'est un complément indirect du verbe « écris » (COI).",
+      "verification": "« J'écris à mon ami » → « auquel » = « à + lequel » → COI.",
+      "choix": [
+        "COI de « écris »",
+        "COD de « écris »",
+        "Sujet de « habite »",
+        "Complément circonstanciel de temps"
+      ],
+      "reponse": "COI de « écris »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) (« La syntaxe des propositions subordonnées relatives ») ; exemples : proposition du PO",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Le stylo avec lequel j'écris est cassé », quelle est la fonction de « avec lequel » ?",
+      "indice": "Pose la question « avec quoi j'écris ? ».",
+      "explication": "« avec lequel » = « avec le stylo » : il indique l'instrument de l'écriture, c'est un complément circonstanciel de moyen.",
+      "verification": "« J'écris avec le stylo » → « avec lequel » : CC de moyen.",
+      "choix": [
+        "Complément circonstanciel de moyen",
+        "COD de « écris »",
+        "Sujet de « écris »",
+        "Attribut du sujet"
+      ],
+      "reponse": "Complément circonstanciel de moyen",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-31",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019), « Lexique » : relations lexicales (synonymie, antonymie, hyperonymie…)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel mot est l'hyperonyme de « chêne », « hêtre » et « sapin » ?",
+      "indice": "Cherche le mot plus général qui contient « chêne », « hêtre » et « sapin ».",
+      "explication": "Un hyperonyme est un mot plus général qui englobe d'autres mots : « arbre » englobe « chêne », « hêtre » et « sapin ».",
+      "verification": "Chêne, hêtre et sapin sont tous des arbres : « arbre » est l'hyperonyme.",
+      "choix": [
+        "arbre",
+        "feuille",
+        "forêt",
+        "racine"
+      ],
+      "reponse": "arbre",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-F-014",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-FR-31",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019), « Lexique » : relations lexicales (synonymie, antonymie, hyperonymie…)",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque consigne au mot qui convient.",
+      "indice": "Synonyme = même sens ; antonyme = sens contraire ; hyperonyme = mot plus général.",
+      "explication": "Synonyme de « courageux » : brave. Antonyme de « généreux » : avare. Hyperonyme de « rose » : fleur. Hyperonyme de « chien » : animal.",
+      "verification": "Relations lexicales : synonymie, antonymie, hyperonymie.",
+      "paires": [
+        [
+          "Synonyme de « courageux »",
+          "brave"
+        ],
+        [
+          "Antonyme de « généreux »",
+          "avare"
+        ],
+        [
+          "Hyperonyme de « rose »",
+          "fleur"
+        ],
+        [
+          "Hyperonyme de « chien »",
+          "animal"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-14",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) (« La littérature d'idées et la presse » : dégager la visée d'une argumentation et en déterminer les présupposés)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle information est présupposée dans « Arrête de fumer ! » ?",
+      "indice": "« Arrêter de » suppose que l'action a déjà lieu.",
+      "explication": "Un présupposé est une information présentée comme déjà vraie, sans être dite directement : « Arrête de fumer » suppose que la personne fume en ce moment.",
+      "verification": "« arrêter de + verbe » présuppose que l'action est en cours.",
+      "choix": [
+        "La personne fume en ce moment.",
+        "La personne n'a jamais fumé.",
+        "La personne veut commencer à fumer.",
+        "Fumer est interdit par la loi."
+      ],
+      "reponse": "La personne fume en ce moment.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-F-016",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-14",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) (« La littérature d'idées et la presse » : dégager la visée d'une argumentation et en déterminer les présupposés)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Il est regrettable que les jeunes ne lisent plus », qu'est-ce que l'auteur présente comme un fait déjà admis ?",
+      "indice": "Qu'est-ce que l'auteur présente comme déjà admis, avant de le juger « regrettable » ?",
+      "explication": "Avec « il est regrettable que… », l'auteur présente comme un fait acquis ce qu'il regrette : ici, que les jeunes ne lisent plus.",
+      "verification": "« Il est regrettable que » + subjonctif présuppose la vérité de la proposition qui suit.",
+      "choix": [
+        "Que les jeunes ne lisent plus",
+        "Que les jeunes n'ont jamais lu",
+        "Que lire est inutile",
+        "Que les jeunes liront bientôt"
+      ],
+      "reponse": "Que les jeunes ne lisent plus",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-F-017",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-FR-14",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) (contraction de texte : respecter l'énonciation, la thèse, la composition et le mouvement)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans une contraction de texte, on respecte l'énonciation et la thèse de l'auteur.",
+      "indice": "Une contraction reproduit l'idée de l'auteur, pas la tienne.",
+      "explication": "Dans une contraction de texte, on réduit le texte en respectant son énonciation, sa thèse, sa composition et son mouvement ; on n'ajoute pas son avis.",
+      "verification": "Contraction : respecter l'énonciation, la thèse, la composition et le mouvement du texte (programme de 2de).",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-F-018",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-FR-10",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019), objets d'étude : poésie, littérature d'idées et presse, roman et récit, théâtre",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque objet d'étude de 2de à sa période.",
+      "indice": "Le théâtre commence au XVIIe siècle ; la poésie est la plus ancienne.",
+      "explication": "Poésie : du Moyen Âge au XVIIIe siècle. Littérature d'idées et presse : du XIXe au XXIe. Roman et récit : du XVIIIe au XXIe. Théâtre : du XVIIe au XXIe.",
+      "verification": "Objets d'étude du programme de 2de, enseignement commun (période indiquée pour chacun).",
+      "paires": [
+        [
+          "La poésie",
+          "du Moyen Âge au XVIIIe siècle"
+        ],
+        [
+          "La littérature d'idées et la presse",
+          "du XIXe au XXIe siècle"
+        ],
+        [
+          "Le roman et le récit",
+          "du XVIIIe au XXIe siècle"
+        ],
+        [
+          "Le théâtre",
+          "du XVIIe au XXIe siècle"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-12",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) (exercices d'écriture : commentaire, dissertation, contraction de texte)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel exercice du lycée consiste à analyser comment un texte littéraire est écrit et ce qu'il signifie ?",
+      "indice": "Cet exercice parle de la façon dont le texte est construit et écrit.",
+      "explication": "Le commentaire de texte analyse un texte littéraire (sens, procédés d'écriture) ; la dissertation répond à une question par une réflexion argumentée ; la contraction réduit un texte argumentatif.",
+      "verification": "Commentaire = analyse d'un texte ; dissertation = réflexion argumentée ; contraction = résumé fidèle d'un texte argumentatif.",
+      "choix": [
+        "Le commentaire de texte",
+        "La dissertation",
+        "La contraction de texte",
+        "Le résumé de film"
+      ],
+      "reponse": "Le commentaire de texte",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P12-F-020",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-22",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) (étude de la langue : accords)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle phrase est correctement accordée ?",
+      "indice": "« quelles » s'accorde avec le mot sujet de « soient » ; « que » reste séparé.",
+      "explication": "« Quelles que soient tes raisons » : « quelles » (en deux mots) s'accorde avec « raisons », sujet de « soient », au subjonctif.",
+      "verification": "« quel que » en deux mots + verbe être au subjonctif ; « quelles » féminin pluriel comme « raisons » ; « soient » pluriel.",
+      "choix": [
+        "Quelles que soient tes raisons, je t'écoute.",
+        "Quelque soient tes raisons, je t'écoute.",
+        "Quel que soient tes raisons, je t'écoute.",
+        "Quelles que soit tes raisons, je t'écoute."
+      ],
+      "reponse": "Quelles que soient tes raisons, je t'écoute.",
+      "statut": "relu"
+    }
+  ]
+}
