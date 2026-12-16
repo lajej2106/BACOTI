@@ -1,0 +1,1276 @@
+{
+  "plateau": {
+    "id": "3e-technologie-algorithmes-programmes",
+    "titre": "Algorithmes et programmes",
+    "niveau": "3e",
+    "matiere": "technologie",
+    "attendus": [
+      "3E-TE-13",
+      "3E-TE-19"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-TE-P06-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (affectation, variable)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans un programme, une variable sert à…",
+      "choix": [
+        "garder une valeur en mémoire sous un nom",
+        "brancher un capteur",
+        "dessiner le schéma bloc",
+        "répéter des instructions"
+      ],
+      "reponse": "garder une valeur en mémoire sous un nom",
+      "indice": "Pense à une boîte avec une étiquette : on y range quelque chose pour le retrouver plus tard.",
+      "explication": "Une variable a un nom et une valeur (nombre, mot ou booléen) que le programme peut lire et modifier.",
+      "verification": "BO 2024, connaissances : « affectation, variable (mot, nombre, booléen) » ; définition d'une variable.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-N-002",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (affectation, variable)",
+      "consigne": "Quelle est la valeur finale de x ? Tape un nombre.",
+      "enonce": "x ← 3 ; puis x ← x + 2. Que vaut x à la fin ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "On calcule d'abord le côté droit avec l'ancienne valeur de x, puis on range le résultat dans x.",
+      "explication": "x ← 3 : x vaut 3. x ← x + 2 : on calcule 3 + 2 = 5, puis on range 5 dans x.",
+      "verification": "x = 3 ; x = 3 + 2 = 5. Fiche 3e technologie, erreur classique « lire une affectation comme une égalité » : x vaut 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-N-003",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (affectation, variable)",
+      "consigne": "Quelle est la valeur finale de n ? Tape un nombre.",
+      "enonce": "n ← 10 ; n ← n − 4 ; n ← n × 2. Que vaut n à la fin ?",
+      "reponse": "12",
+      "reponsesAcceptees": [
+        "12"
+      ],
+      "clavier": "chiffres",
+      "indice": "Suis les trois lignes dans l'ordre, une à la fois, en notant la nouvelle valeur de n.",
+      "explication": "n ← 10 : n vaut 10. n ← n − 4 : 10 − 4 = 6. n ← n × 2 : 6 × 2 = 12.",
+      "verification": "10 ; 10 − 4 = 6 ; 6 × 2 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-N-004",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (instructions itératives)",
+      "consigne": "Quelle distance totale ? Tape un nombre.",
+      "enonce": "Un robot exécute : répéter 4 fois : avancer de 10 cm. Quelle distance totale parcourt-il, en cm ?",
+      "reponse": "40",
+      "reponsesAcceptees": [
+        "40"
+      ],
+      "clavier": "chiffres",
+      "indice": "Combien de fois la même instruction est-elle répétée ?",
+      "explication": "La boucle répète 4 fois « avancer de 10 cm » : 4 × 10 = 40 cm.",
+      "verification": "4 × 10 = 40 (fiche 3e technologie, erreur classique « compter mal les tours d'une boucle »).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-N-005",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (instructions itératives, variable)",
+      "consigne": "Quelle est la valeur finale de compteur ? Tape un nombre.",
+      "enonce": "compteur ← 0 ; répéter 5 fois : compteur ← compteur + 3. Que vaut compteur à la fin ?",
+      "reponse": "15",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres",
+      "indice": "À chaque tour, la valeur augmente de 3. Combien de tours ?",
+      "explication": "Départ : 0. Après les 5 tours : 3, 6, 9, 12, 15. compteur vaut 15.",
+      "verification": "0 + 3 = 3 ; 6 ; 9 ; 12 ; 15 = 5 × 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (opérateurs logiques ET, OU, NON)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Avec présence = vrai et nuit = faux, l'expression « présence ET nuit » vaut vrai.",
+      "reponse": false,
+      "indice": "ET exige que les deux conditions soient vraies en même temps.",
+      "explication": "« nuit » est faux : le ET n'est pas satisfait. L'expression vaut faux.",
+      "verification": "vrai ET faux = faux (fiche 3e technologie, erreur classique « confondre ET et OU »).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (opérateurs logiques ET, OU, NON)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Avec présence = vrai et nuit = faux, l'expression « présence OU nuit » vaut vrai.",
+      "reponse": true,
+      "indice": "OU est vrai dès qu'une seule des deux conditions est vraie.",
+      "explication": "« présence » est vrai : il suffit d'une condition vraie pour que le OU soit vrai.",
+      "verification": "vrai OU faux = vrai.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (opérateurs logiques ET, OU, NON)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'expression NON(vrai ET faux) vaut vrai.",
+      "reponse": true,
+      "indice": "Calcule d'abord ce qu'il y a dans la parenthèse, puis inverse.",
+      "explication": "vrai ET faux = faux ; NON(faux) = vrai.",
+      "verification": "vrai ET faux = faux ; NON(faux) = vrai (fiche 3e technologie, erreur classique).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (opérateurs logiques ET, OU, NON ; instruction conditionnelle)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un portail s'ouvre si « présence détectée ET code correct ». Dans quel cas s'ouvre-t-il ?",
+      "choix": [
+        "Présence détectée et code correct",
+        "Présence détectée et code faux",
+        "Pas de présence et code correct",
+        "Pas de présence et code faux"
+      ],
+      "reponse": "Présence détectée et code correct",
+      "indice": "Avec ET, les deux conditions doivent être vraies.",
+      "explication": "Le portail s'ouvre seulement si les deux conditions sont vraies à la fois.",
+      "verification": "vrai ET vrai = vrai ; les trois autres cas contiennent au moins un faux, donc faux.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (opérateurs logiques ET, OU, NON ; instruction conditionnelle)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un éclairage s'allume si « il fait nuit OU une présence est détectée ». Dans quel cas reste-t-il éteint ?",
+      "choix": [
+        "Il fait jour et personne n'est détecté",
+        "Il fait nuit et personne n'est détecté",
+        "Il fait jour et une présence est détectée",
+        "Il fait nuit et une présence est détectée"
+      ],
+      "reponse": "Il fait jour et personne n'est détecté",
+      "indice": "Avec OU, une seule condition vraie suffit pour allumer. Cherche le cas où les deux sont fausses.",
+      "explication": "Il reste éteint seulement si aucune des deux conditions n'est vraie : jour et personne.",
+      "verification": "faux OU faux = faux ; les trois autres cas ont au moins une condition vraie, donc vrai.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-N-011",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (séquence, événement)",
+      "consigne": "Porte automatique : range les instructions dans l'ordre d'exécution.",
+      "ordre": [
+        "Détecter une personne",
+        "Ouvrir la porte",
+        "Attendre 5 secondes",
+        "Fermer la porte"
+      ],
+      "indice": "La porte ne s'ouvre qu'après la détection, et se ferme en dernier.",
+      "explication": "Un programme exécute ses instructions les unes après les autres : détecter, ouvrir, attendre, fermer.",
+      "verification": "Séquence logique : l'événement (détection) déclenche l'ouverture ; l'attente précède la fermeture.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-N-012",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (instruction conditionnelle) ; sujet de référence DNB 2027, Q4",
+      "consigne": "Complète le programme à partir du tableau de comportements.",
+      "enonce": "Comportements voulus : obstacle à moins de 20 cm → vitesse 0 ; sinon → vitesse 50.",
+      "texte": "si distance < 20 alors vitesse ← ___ sinon vitesse ← ___",
+      "etiquettes": [
+        "0",
+        "50",
+        "20"
+      ],
+      "reponses": [
+        "0",
+        "50"
+      ],
+      "indice": "La première valeur correspond au cas « obstacle proche ».",
+      "explication": "Si l'obstacle est à moins de 20 cm, le véhicule s'arrête (vitesse 0) ; sinon il roule à 50.",
+      "verification": "Tableau : distance < 20 → 0 ; sinon → 50. L'étiquette 20 est le seuil de la condition, pas une vitesse.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-N-013",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (instruction conditionnelle, instructions itératives)",
+      "consigne": "Complète avec le bon mot.",
+      "texte": "Le bloc « si … alors … sinon » est une instruction ___. Le bloc « répéter 10 fois » est une instruction ___ (une boucle).",
+      "etiquettes": [
+        "conditionnelle",
+        "itérative",
+        "modulaire",
+        "booléenne"
+      ],
+      "reponses": [
+        "conditionnelle",
+        "itérative"
+      ],
+      "indice": "L'une choisit selon une condition, l'autre refait plusieurs fois.",
+      "explication": "« si … sinon » est une instruction conditionnelle ; une boucle est une instruction itérative.",
+      "verification": "BO 2024, connaissances : « instruction conditionnelle », « instructions itératives ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-N-014",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (entrées/sorties : capteurs, IHM, actionneurs)",
+      "consigne": "Range chaque élément : entrée ou sortie du programme ?",
+      "bacs": [
+        "Entrée",
+        "Sortie"
+      ],
+      "cartes": [
+        {
+          "texte": "Capteur de distance",
+          "bac": "Entrée"
+        },
+        {
+          "texte": "Bouton poussoir",
+          "bac": "Entrée"
+        },
+        {
+          "texte": "Capteur de température",
+          "bac": "Entrée"
+        },
+        {
+          "texte": "Moteur",
+          "bac": "Sortie"
+        },
+        {
+          "texte": "Écran",
+          "bac": "Sortie"
+        },
+        {
+          "texte": "Buzzer",
+          "bac": "Sortie"
+        }
+      ],
+      "indice": "Une entrée envoie une information au programme ; une sortie reçoit un ordre du programme.",
+      "explication": "Capteurs et boutons donnent des informations au programme (entrées). Moteur, écran et buzzer agissent sur ordre du programme (sorties).",
+      "verification": "BO 2024 : « entrées/sorties (capteurs, IHM, actionneurs) » ; capteurs et boutons = entrées ; moteur (actionneur), afficheur, buzzer = sorties.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-N-015",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (affectation, instruction conditionnelle, instructions itératives, événement)",
+      "consigne": "Relie chaque bloc à son rôle.",
+      "paires": [
+        [
+          "si … alors … sinon",
+          "choisir selon une condition"
+        ],
+        [
+          "répéter 10 fois",
+          "refaire plusieurs fois les mêmes instructions"
+        ],
+        [
+          "x ← 5",
+          "ranger la valeur 5 dans la variable x"
+        ],
+        [
+          "quand le bouton est pressé",
+          "réagir à un événement"
+        ]
+      ],
+      "indice": "Lis chaque bloc à voix haute : que fait-il ?",
+      "explication": "Le « si » choisit, la boucle répète, l'affectation range une valeur, l'événement déclenche le programme.",
+      "verification": "BO 2024, connaissances : instruction conditionnelle, instructions itératives, affectation, événement.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (instruction conditionnelle)",
+      "consigne": "Choisis le bon bloc.",
+      "enonce": "Un programme doit afficher « chaud » seulement quand la température dépasse 30 °C. Quel bloc faut-il ?",
+      "choix": [
+        "si température > 30 alors afficher « chaud »",
+        "répéter 30 fois afficher « chaud »",
+        "température ← 30",
+        "afficher 30"
+      ],
+      "reponse": "si température > 30 alors afficher « chaud »",
+      "indice": "On veut agir seulement dans un cas précis : quelle structure teste une condition ?",
+      "explication": "Il faut une instruction conditionnelle qui compare la température à 30.",
+      "verification": "Action liée à une condition → « si … alors » ; une boucle répète sans tester, une affectation ne fait pas afficher.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (variable) ; sujet de référence DNB 2027, Q4 (« respecter le nom des variables »)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le document donne la variable « vitesse ». Tu écris « vitesse_drone » dans ton programme. Que se passe-t-il ?",
+      "choix": [
+        "Le programme ne fonctionne pas : ce n'est pas la même variable",
+        "Rien, c'est la même chose",
+        "Le drone va plus vite",
+        "Le programme se corrige tout seul"
+      ],
+      "reponse": "Le programme ne fonctionne pas : ce n'est pas la même variable",
+      "indice": "Pour un ordinateur, deux noms différents désignent deux variables différentes.",
+      "explication": "Il faut recopier le nom exactement : « vitesse_drone » serait une autre variable, que le programme ne connaît pas.",
+      "verification": "Fiche 3e technologie, erreur classique « ne pas respecter le nom des variables » ; sujet de référence DNB 2027, Q4.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-N-018",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (instructions itératives, instruction conditionnelle)",
+      "consigne": "Quelle est la valeur finale de n ? Tape un nombre.",
+      "enonce": "n ← 0 ; répéter 6 fois : si n < 4 alors n ← n + 1. Que vaut n à la fin ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Regarde bien quand la condition « n < 4 » cesse d'être vraie.",
+      "explication": "Tours 1 à 4 : n passe de 0 à 4. Tours 5 et 6 : n vaut 4, la condition n < 4 est fausse, rien ne change. n vaut 4.",
+      "verification": "n : 0 → 1 → 2 → 3 → 4 (4 tours) ; tour 5 : 4 < 4 faux ; tour 6 : idem ; n = 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-N-019",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (instructions itératives)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le programme « répéter 3 fois : avancer de 5 cm » fait avancer le robot de 15 cm au total.",
+      "reponse": true,
+      "indice": "Multiplie le nombre de tours par la distance de chaque tour.",
+      "explication": "3 tours de 5 cm : 3 × 5 = 15 cm.",
+      "verification": "3 × 5 = 15.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-N-020",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (variable : mot, nombre, booléen)",
+      "consigne": "Range chaque valeur selon son type.",
+      "bacs": [
+        "Nombre",
+        "Mot",
+        "Booléen"
+      ],
+      "cartes": [
+        {
+          "texte": "42",
+          "bac": "Nombre"
+        },
+        {
+          "texte": "3,5",
+          "bac": "Nombre"
+        },
+        {
+          "texte": "« bonjour »",
+          "bac": "Mot"
+        },
+        {
+          "texte": "« OK »",
+          "bac": "Mot"
+        },
+        {
+          "texte": "vrai",
+          "bac": "Booléen"
+        },
+        {
+          "texte": "faux",
+          "bac": "Booléen"
+        }
+      ],
+      "indice": "Un booléen n'a que deux valeurs possibles : vrai ou faux.",
+      "explication": "Les nombres se calculent, les mots (entre guillemets) sont du texte, les booléens valent vrai ou faux.",
+      "verification": "BO 2024, connaissances : variable « mot, nombre, booléen ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (instructions itératives, instruction conditionnelle) ; fiche 3e technologie, Au-delà : tracer un programme avec boucle et condition",
+      "consigne": "Quelle est la valeur finale de total ? Tape un nombre.",
+      "enonce": "total ← 0 ; répéter 5 fois : (total ← total + 2 ; puis si total > 6 alors total ← total − 1). Que vaut total à la fin ?",
+      "reponse": "8",
+      "reponsesAcceptees": [
+        "8"
+      ],
+      "clavier": "chiffres",
+      "indice": "Fais un tableau tour par tour : valeur après +2, puis après le test.",
+      "explication": "Tour 1 : 2 ; tour 2 : 4 ; tour 3 : 6 (6 > 6 est faux). Tour 4 : 6 + 2 = 8 ; comme 8 > 6, on retire 1 : 7. Tour 5 : 7 + 2 = 9 ; comme 9 > 6, on retire 1 : 8.",
+      "verification": "Tours : 0→2 ; 2→4 ; 4→6 (6 > 6 faux, reste 6) ; 6→8 → 7 ; 7→9 → 8. Total = 8.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (instructions itératives, instruction conditionnelle) ; fiche 3e technologie, Au-delà",
+      "consigne": "Quelle est la valeur finale de x ? Tape un nombre.",
+      "enonce": "x ← 0 ; répéter 4 fois : (x ← x + 3 ; puis si x est pair alors x ← x + 1). Que vaut x à la fin ?",
+      "reponse": "15",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres",
+      "indice": "À chaque tour, regarde si le résultat après +3 est pair (6, 10, 14…) avant de continuer.",
+      "explication": "Tour 1 : 3 (impair) ; tour 2 : 6 (pair) → 7. Tour 3 : 10 (pair) → 11 ; tour 4 : 14 (pair) → 15. x vaut 15.",
+      "verification": "0→3 (impair) ; 3→6 pair → 7 ; 7→10 pair → 11 ; 11→14 pair → 15. x = 15.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (instructions itératives, instruction conditionnelle) ; fiche 3e technologie, Au-delà",
+      "consigne": "Quel est le niveau final de la batterie ? Tape un nombre.",
+      "enonce": "niveau ← 100 ; répéter 4 fois : si niveau > 50 alors niveau ← niveau − 20 sinon niveau ← niveau − 10. Que vaut niveau à la fin ?",
+      "reponse": "30",
+      "reponsesAcceptees": [
+        "30"
+      ],
+      "clavier": "chiffres",
+      "indice": "Teste « niveau > 50 » au début de chaque tour, avec la valeur du moment.",
+      "explication": "Tour 1 : 100 > 50 → 80 ; tour 2 : 80 > 50 → 60 ; tour 3 : 60 > 50 → 40. Tour 4 : 40 > 50 est faux → on retire 10 : 30.",
+      "verification": "100→80 ; 80→60 ; 60→40 ; 40 non > 50 → 30. Niveau = 30.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (instructions itératives, variable)",
+      "consigne": "Quelle est la valeur finale de n ? Tape un nombre.",
+      "enonce": "n ← 1 ; répéter 5 fois : n ← n × 2. Que vaut n à la fin ?",
+      "reponse": "32",
+      "reponsesAcceptees": [
+        "32"
+      ],
+      "clavier": "chiffres",
+      "indice": "La valeur est doublée à chaque tour, pas augmentée de 2.",
+      "explication": "n vaut successivement 2, 4, 8, 16, 32 : n = 32.",
+      "verification": "1 × 2 = 2 ; 4 ; 8 ; 16 ; 32 (= 2 puissance 5).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (instructions itératives) ; fiche 3e technologie, Au-delà",
+      "consigne": "Quelle est la valeur finale de total ? Tape un nombre.",
+      "enonce": "total ← 0 ; répéter 3 fois : (répéter 2 fois : total ← total + 4). Que vaut total à la fin ?",
+      "reponse": "24",
+      "reponsesAcceptees": [
+        "24"
+      ],
+      "clavier": "chiffres",
+      "indice": "La petite boucle est exécutée en entier à chaque tour de la grande boucle.",
+      "explication": "La boucle intérieure ajoute 2 × 4 = 8. Elle est exécutée 3 fois : 3 × 8 = 24.",
+      "verification": "2 × 4 = 8 par tour de la grande boucle ; 3 × 8 = 24.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-B-006",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (opérateurs logiques ET, OU, NON)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Avec a = vrai, b = faux et c = vrai, l'expression (a ET b) OU c vaut vrai.",
+      "reponse": true,
+      "indice": "Calcule d'abord la parenthèse, puis le OU.",
+      "explication": "(vrai ET faux) = faux ; faux OU vrai = vrai.",
+      "verification": "a ET b = vrai ET faux = faux ; faux OU c = faux OU vrai = vrai.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-B-007",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (opérateurs logiques ET, OU, NON)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Avec a = vrai et b = faux, l'expression NON(a OU b) vaut vrai.",
+      "reponse": false,
+      "indice": "Calcule le OU, puis inverse le résultat.",
+      "explication": "a OU b = vrai ; NON(vrai) = faux.",
+      "verification": "vrai OU faux = vrai ; NON(vrai) = faux.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (opérateurs logiques ET, OU, NON)",
+      "consigne": "Choisis l'expression vraie.",
+      "enonce": "Avec a = faux et b = faux, quelle expression vaut vrai ?",
+      "choix": [
+        "NON a ET NON b",
+        "a OU b",
+        "a ET NON b",
+        "NON(NON a)"
+      ],
+      "reponse": "NON a ET NON b",
+      "indice": "Remplace a et b par faux, puis calcule chaque expression.",
+      "explication": "NON a = vrai et NON b = vrai, donc « vrai ET vrai » = vrai. Les autres expressions valent faux.",
+      "verification": "NON a ET NON b = vrai ET vrai = vrai ; a OU b = faux ; a ET NON b = faux ET vrai = faux ; NON(NON a) = a = faux.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (opérateurs logiques ET, OU, NON)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "L'alarme sonne si « porte ouverte ET NON(alarme désactivée) ». Dans quel cas sonne-t-elle ?",
+      "choix": [
+        "Porte ouverte et alarme active",
+        "Porte ouverte et alarme désactivée",
+        "Porte fermée et alarme active",
+        "Porte fermée et alarme désactivée"
+      ],
+      "reponse": "Porte ouverte et alarme active",
+      "indice": "« NON(alarme désactivée) » veut dire que l'alarme est active.",
+      "explication": "Il faut la porte ouverte ET l'alarme non désactivée, donc active.",
+      "verification": "Alarme active : désactivée = faux, NON(faux) = vrai ; porte ouverte = vrai ; vrai ET vrai = vrai. Les autres cas ont un facteur faux.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-B-010",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (séquence, instruction conditionnelle)",
+      "consigne": "Arrosage automatique : range les instructions dans l'ordre d'exécution.",
+      "ordre": [
+        "Lire l'humidité du sol",
+        "Si l'humidité est inférieure à 30 % : ouvrir la vanne",
+        "Attendre 60 secondes",
+        "Fermer la vanne",
+        "Retourner lire l'humidité du sol"
+      ],
+      "indice": "On mesure d'abord, on agit ensuite, et le programme revient au début à la fin.",
+      "explication": "Le programme lit le capteur, ouvre la vanne si le sol est sec, attend, ferme la vanne, puis recommence.",
+      "verification": "Ordre logique : mesure → test et action → attente → arrêt de l'action → retour au début de la boucle.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-B-011",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (instruction conditionnelle) ; sujet de référence DNB 2027, Q4",
+      "consigne": "Complète le programme à partir du tableau de comportements.",
+      "enonce": "Comportements voulus : distance supérieure à 100 → vitesse 8 ; distance inférieure à 20 → vitesse 0 ; sinon → vitesse 4.",
+      "texte": "si distance > 100 alors vitesse ← ___ sinon si distance < 20 alors vitesse ← ___ sinon vitesse ← ___",
+      "etiquettes": [
+        "8",
+        "0",
+        "4",
+        "100"
+      ],
+      "reponses": [
+        "8",
+        "0",
+        "4"
+      ],
+      "indice": "Lis le tableau cas par cas, dans le même ordre que le programme.",
+      "explication": "Loin (> 100) : 8 ; tout près (< 20) : 0 ; dans les autres cas : 4.",
+      "verification": "Cas 1 : distance > 100 → 8 ; cas 2 : distance < 20 → 0 ; cas par défaut → 4. L'étiquette 100 est un seuil, pas une vitesse.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-B-012",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (instructions itératives, entrées/sorties)",
+      "consigne": "Complète le programme.",
+      "enonce": "Objectif : faire clignoter une LED 5 fois.",
+      "texte": "répéter ___ fois : [allumer la LED ; attendre 1 s ; ___ la LED ; attendre 1 s]",
+      "etiquettes": [
+        "5",
+        "éteindre",
+        "10",
+        "allumer"
+      ],
+      "reponses": [
+        "5",
+        "éteindre"
+      ],
+      "indice": "Un clignotement = allumer puis faire l'inverse. Combien de clignotements veut-on ?",
+      "explication": "On répète 5 fois le groupe « allumer, attendre, éteindre, attendre » : 5 clignotements.",
+      "verification": "5 clignotements = 5 tours de boucle ; l'inverse de « allumer » est « éteindre » ; 10 compterait 10 clignotements.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-19",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation des OST » (« La modularité : sous-programme, fonction »)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un sous-programme « avancer_carre » est appelé 4 fois au lieu de recopier ses blocs 4 fois. Quel est l'avantage ?",
+      "choix": [
+        "Le programme est plus court et plus facile à modifier",
+        "Le robot avance plus vite",
+        "La batterie dure plus longtemps",
+        "Le robot n'a plus besoin de capteur"
+      ],
+      "reponse": "Le programme est plus court et plus facile à modifier",
+      "indice": "Si tu corriges le sous-programme, combien d'endroits dois-tu modifier ?",
+      "explication": "Un sous-programme s'écrit une seule fois et s'appelle autant de fois qu'on veut : le programme est plus court et plus facile à corriger.",
+      "verification": "BO 2024, 3E-TE-19 : modularité (sous-programme, fonction) ; la vitesse et la batterie dépendent du matériel, pas de la structure du programme.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-B-014",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-19",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation des OST » (« La modularité : sous-programme, fonction »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Si on modifie un sous-programme appelé à 4 endroits, le comportement change aux 4 endroits.",
+      "reponse": true,
+      "indice": "Le sous-programme est écrit une seule fois : tous les appels utilisent la même version.",
+      "explication": "Chaque appel exécute le même sous-programme : une modification se répercute partout.",
+      "verification": "Principe de la modularité : un appel exécute le code du sous-programme tel qu'il est écrit.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-B-015",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-19",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation des OST » (« La modularité : sous-programme, fonction »)",
+      "consigne": "Quelle distance totale ? Tape un nombre.",
+      "enonce": "Le sous-programme avancer(d) fait avancer le robot de d cm. Programme : avancer(10) ; répéter 3 fois : [avancer(5)] ; puis avancer(2), en dehors de la boucle. Quelle distance totale, en cm ?",
+      "reponse": "27",
+      "reponsesAcceptees": [
+        "27"
+      ],
+      "clavier": "chiffres",
+      "indice": "Note chaque appel avec sa valeur, sans oublier que la boucle en contient un seul.",
+      "explication": "avancer(10) : 10 cm. La boucle : 3 × 5 = 15 cm. avancer(2) : 2 cm. Total : 10 + 15 + 2 = 27 cm.",
+      "verification": "10 + 3 × 5 + 2 = 10 + 15 + 2 = 27.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-B-016",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (affectation, variable) ; fiche 3e technologie, Au-delà",
+      "consigne": "Quelle est la valeur de a + b à la fin ? Tape un nombre.",
+      "enonce": "a ← 4 ; b ← a + 1 ; a ← b × 2 ; b ← a − b. Que vaut a + b à la fin ?",
+      "reponse": "15",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres",
+      "indice": "Note la valeur de a et de b après chaque ligne ; une ligne n'utilise que les valeurs du moment.",
+      "explication": "a ← 4 ; b ← 4 + 1 = 5. a ← 5 × 2 = 10. b ← 10 − 5 = 5. a + b = 10 + 5 = 15.",
+      "verification": "a=4 ; b=5 ; a=10 ; b=10−5=5 ; a+b = 15.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-B-017",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (affectation, variable) ; fiche 3e technologie, erreur classique « lire une affectation comme une égalité »",
+      "consigne": "Quelle est la valeur finale de y ? Tape un nombre.",
+      "enonce": "x ← 3 ; y ← 7 ; x ← y ; y ← x. Que vaut y à la fin ?",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "clavier": "chiffres",
+      "indice": "Après la troisième ligne, que vaut x ? La quatrième ligne recopie x dans y.",
+      "explication": "x ← y : x prend la valeur de y, soit 7 (l'ancien 3 est perdu). y ← x : y prend la valeur de x, soit 7. y vaut 7.",
+      "verification": "x=3 ; y=7 ; x=7 ; y=x=7. Les deux variables valent 7 : cet enchaînement n'échange pas les valeurs.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (« Lien entre la programmation graphique par bloc et la programmation textuelle (fin de 3e) ») ; sujet de référence DNB 2027, Q4 (pseudo-code)",
+      "consigne": "Choisis l'écriture équivalente.",
+      "enonce": "Programme en blocs : [répéter 4 fois : [avancer de 10 ; tourner de 90°]]. Quelle écriture en pseudo-code est équivalente ?",
+      "choix": [
+        "répéter 4 fois : [avancer(10) ; tourner(90)]",
+        "avancer(10) ; répéter 4 fois : [tourner(90)]",
+        "répéter 10 fois : [avancer(4) ; tourner(90)]",
+        "répéter 4 fois : [avancer(90) ; tourner(10)]"
+      ],
+      "reponse": "répéter 4 fois : [avancer(10) ; tourner(90)]",
+      "indice": "Vérifie le nombre de tours, puis les valeurs de chaque instruction, puis ce qui est dans la boucle.",
+      "explication": "Les deux instructions sont dans la boucle de 4 tours, avec les valeurs 10 (avancer) et 90 (tourner).",
+      "verification": "Dans les blocs : boucle de 4 tours contenant avancer(10) puis tourner(90) ; les autres choix changent la place des instructions ou inversent les valeurs.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-B-019",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-TE-13",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation d'une nouvelle fonctionnalité » (« Déterminer les données utilisées et produites par un programme »)",
+      "consigne": "Programme : si distance < 20 alors vitesse ← 0 et allumer le voyant rouge. Range chaque élément.",
+      "bacs": [
+        "Donnée utilisée",
+        "Donnée produite"
+      ],
+      "cartes": [
+        {
+          "texte": "La distance mesurée",
+          "bac": "Donnée utilisée"
+        },
+        {
+          "texte": "Le seuil de 20 cm",
+          "bac": "Donnée utilisée"
+        },
+        {
+          "texte": "La vitesse",
+          "bac": "Donnée produite"
+        },
+        {
+          "texte": "Le voyant rouge",
+          "bac": "Donnée produite"
+        }
+      ],
+      "indice": "Ce que le programme lit pour décider est utilisé ; ce qu'il modifie ou commande est produit.",
+      "explication": "Le programme lit la distance et le seuil pour décider, et produit une vitesse et l'allumage du voyant.",
+      "verification": "BO 2024, 3E-TE-13 : déterminer les données utilisées et produites ; distance et seuil sont lus dans la condition ; vitesse et voyant sont affectés ou commandés.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-B-020",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-TE-19",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « La programmation des OST » (structuration, modularité) et « La programmation d'une nouvelle fonctionnalité »",
+      "consigne": "Relie chaque besoin à la structure de programme adaptée.",
+      "paires": [
+        [
+          "Faire clignoter une LED 10 fois",
+          "une boucle (répéter)"
+        ],
+        [
+          "Ouvrir la porte seulement si quelqu'un est détecté",
+          "une instruction conditionnelle (si)"
+        ],
+        [
+          "Mémoriser la dernière température mesurée",
+          "une variable"
+        ],
+        [
+          "Réutiliser le même groupe de blocs à plusieurs endroits",
+          "un sous-programme (fonction)"
+        ]
+      ],
+      "indice": "Répéter, choisir, mémoriser, réutiliser : quatre besoins, quatre structures.",
+      "explication": "La boucle répète, le « si » choisit, la variable mémorise, le sous-programme évite de recopier.",
+      "verification": "BO 2024 : instructions itératives, instruction conditionnelle, variable, modularité (sous-programme, fonction).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-TE-13",
+      "notionSuperieure": "2de",
+      "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (référence BO à confirmer), préambule « programmation » (Python 3) ; fiche 3e technologie, § Notions dépassées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "En Python, la ligne x = 5 signifie…",
+      "choix": [
+        "ranger la valeur 5 dans la variable x",
+        "tester si x est égal à 5",
+        "afficher 5 à l'écran",
+        "répéter 5 fois"
+      ],
+      "reponse": "ranger la valeur 5 dans la variable x",
+      "indice": "C'est l'équivalent de la flèche x ← 5 que tu connais.",
+      "explication": "En Python, le signe = range une valeur dans une variable (affectation). Pour tester l'égalité, on écrit ==.",
+      "verification": "Python 3 : x = 5 est une affectation ; == est le test d'égalité.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-TE-13",
+      "notionSuperieure": "2de",
+      "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (référence BO à confirmer), préambule « programmation » (Python 3) ; fiche 3e technologie, § Notions dépassées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "En Python, quel symbole sert à tester si deux valeurs sont égales ?",
+      "choix": [
+        "==",
+        "=",
+        "!=",
+        "=>"
+      ],
+      "reponse": "==",
+      "indice": "Le symbole = est déjà pris pour ranger une valeur dans une variable.",
+      "explication": "== teste l'égalité et donne vrai ou faux ; = fait une affectation ; != teste la différence.",
+      "verification": "Python 3 : == égalité, = affectation, != différent ; => n'existe pas en Python.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-TE-13",
+      "notionSuperieure": "2de",
+      "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (référence BO à confirmer), préambule « programmation » (Python 3) ; fiche 3e technologie, § Notions dépassées",
+      "consigne": "Quelle est la valeur finale de x ? Tape un nombre.",
+      "enonce": "x = 0 ; for i in range(5) : (ligne décalée) x = x + 2. Que vaut x à la fin ?",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "indice": "range(5) donne 5 tours. La ligne décalée est répétée à chaque tour.",
+      "explication": "La boucle fait 5 tours et ajoute 2 à chaque tour : 5 × 2 = 10.",
+      "verification": "range(5) : i = 0, 1, 2, 3, 4 soit 5 tours ; x = 0 + 5 × 2 = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-TE-13",
+      "notionSuperieure": "2de",
+      "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (référence BO à confirmer), préambule « programmation » (Python 3) ; fiche 3e technologie, § Notions dépassées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "En Python, quelles valeurs prend i dans for i in range(3) ?",
+      "choix": [
+        "0, 1, 2",
+        "1, 2, 3",
+        "0, 1, 2, 3",
+        "3"
+      ],
+      "reponse": "0, 1, 2",
+      "indice": "Python commence à compter à 0, et range(3) s'arrête juste avant 3.",
+      "explication": "range(3) donne 3 valeurs, en partant de 0 : 0, 1, 2.",
+      "verification": "Python 3 : range(n) génère les entiers de 0 à n − 1 ; range(3) = 0, 1, 2.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-TE-13",
+      "notionSuperieure": "2de",
+      "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (référence BO à confirmer), préambule « programmation » (Python 3) ; fiche 3e technologie, § Notions dépassées",
+      "consigne": "Quelle est la valeur finale de s ? Tape un nombre.",
+      "enonce": "s = 0 ; for i in range(4) : (ligne décalée) s = s + i. Que vaut s à la fin ?",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cette fois on ajoute i, qui change à chaque tour : liste les valeurs de i.",
+      "explication": "i vaut 0, 1, 2, 3 : s = 0 + 0 + 1 + 2 + 3 = 6.",
+      "verification": "range(4) : i = 0, 1, 2, 3 ; 0 + 1 + 2 + 3 = 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-F-006",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-TE-13",
+      "notionSuperieure": "2de",
+      "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (référence BO à confirmer), préambule « programmation » (Python 3) ; fiche 3e technologie, § Notions dépassées",
+      "consigne": "Quelle est la valeur finale de n ? Tape un nombre.",
+      "enonce": "n = 1 ; while n < 20 : (ligne décalée) n = n * 2. Que vaut n à la fin ?",
+      "reponse": "32",
+      "reponsesAcceptees": [
+        "32"
+      ],
+      "clavier": "chiffres",
+      "indice": "La boucle continue tant que n est inférieur à 20 ; elle s'arrête dès que ce n'est plus vrai.",
+      "explication": "n : 1 → 2 → 4 → 8 → 16 (toujours < 20, on continue). 16 < 20 : n devient 32. 32 < 20 est faux : on s'arrête avec n = 32.",
+      "verification": "1, 2, 4, 8, 16 (16 < 20 vrai) → 32 ; 32 < 20 faux. n = 32.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-F-007",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-TE-13",
+      "notionSuperieure": "2de",
+      "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (référence BO à confirmer), préambule « programmation » (Python 3) ; fiche 3e technologie, § Notions dépassées",
+      "consigne": "Quelle est la valeur finale de c ? Tape un nombre.",
+      "enonce": "c = 0 ; while c * c < 30 : (ligne décalée) c = c + 1. Que vaut c à la fin ?",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule c × c à chaque tour et compare à 30.",
+      "explication": "On s'arrête dès que c × c n'est plus inférieur à 30 : 5 × 5 = 25 est encore < 30, puis c devient 6 et 6 × 6 = 36 n'est plus < 30.",
+      "verification": "c=0 (0<30) ; 1 ; 2 ; 3 ; 4 ; 5 (25<30) → c=6 ; 36 < 30 faux. c = 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-TE-13",
+      "notionSuperieure": "2de",
+      "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (référence BO à confirmer), préambule « programmation » (Python 3) ; fiche 3e technologie, § Notions dépassées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle boucle répète tant qu'une condition est vraie, sans savoir à l'avance combien de tours il y aura ?",
+      "choix": [
+        "while (tant que)",
+        "for i in range(10)",
+        "if (si)",
+        "def (définir une fonction)"
+      ],
+      "reponse": "while (tant que)",
+      "indice": "Une des boucles a un nombre de tours fixé d'avance, l'autre pas.",
+      "explication": "while répète tant que la condition est vraie : c'est une boucle non bornée. for … in range(…) est une boucle bornée.",
+      "verification": "Python 3 : while = boucle non bornée ; for … in range(n) = n tours (bornée) ; if = test ; def = définition de fonction.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-13",
+      "notionSuperieure": "2de",
+      "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (référence BO à confirmer), préambule « programmation » (Python 3) ; fiche 3e technologie, § Notions dépassées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une boucle while dont la condition reste toujours vraie ne s'arrête jamais.",
+      "reponse": true,
+      "indice": "Une boucle while s'arrête quand sa condition devient fausse.",
+      "explication": "Si la condition ne devient jamais fausse, le programme tourne sans fin : il faut que quelque chose change dans la boucle.",
+      "verification": "Sémantique de while : la boucle s'arrête dès que la condition est fausse ; condition toujours vraie → boucle infinie.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-F-010",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-TE-19",
+      "notionSuperieure": "2de",
+      "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (référence BO à confirmer), préambule « programmation » (Python 3) ; fiche 3e technologie, § Notions dépassées",
+      "consigne": "Que vaut f(5) ? Tape un nombre.",
+      "enonce": "def f(x) : (ligne décalée) return 3 * x + 1. Que vaut f(5) ?",
+      "reponse": "16",
+      "reponsesAcceptees": [
+        "16"
+      ],
+      "clavier": "chiffres",
+      "indice": "Remplace x par 5 dans 3 × x + 1, en respectant la multiplication avant l'addition.",
+      "explication": "f(5) = 3 × 5 + 1 = 15 + 1 = 16.",
+      "verification": "3 × 5 = 15 ; 15 + 1 = 16.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-F-011",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-TE-19",
+      "notionSuperieure": "2de",
+      "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (référence BO à confirmer), préambule « programmation » (Python 3) ; fiche 3e technologie, § Notions dépassées",
+      "consigne": "Que vaut g(3) + g(2) ? Tape un nombre.",
+      "enonce": "def g(x) : (ligne décalée) return x * x. Que vaut g(3) + g(2) ?",
+      "reponse": "13",
+      "reponsesAcceptees": [
+        "13"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule chaque appel séparément, puis additionne.",
+      "explication": "g(3) = 3 × 3 = 9 ; g(2) = 2 × 2 = 4 ; 9 + 4 = 13.",
+      "verification": "3 × 3 = 9 ; 2 × 2 = 4 ; 9 + 4 = 13.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-TE-19",
+      "notionSuperieure": "2de",
+      "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (référence BO à confirmer), préambule « programmation » (Python 3) ; fiche 3e technologie, § Notions dépassées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans une fonction Python, à quoi sert l'instruction return ?",
+      "choix": [
+        "à renvoyer un résultat à l'endroit où la fonction est appelée",
+        "à répéter la fonction",
+        "à effacer l'écran",
+        "à créer une variable"
+      ],
+      "reponse": "à renvoyer un résultat à l'endroit où la fonction est appelée",
+      "indice": "Quand tu écris g(3) dans un calcul, par quoi cet appel est-il remplacé ?",
+      "explication": "return donne la valeur calculée par la fonction : g(3) est remplacé par ce résultat dans le programme.",
+      "verification": "Python 3 : return termine la fonction et renvoie sa valeur à l'appelant.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-F-013",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-13",
+      "notionSuperieure": "2de",
+      "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (référence BO à confirmer), préambule « programmation » (Python 3) ; fiche 3e technologie, § Notions dépassées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En Python, les lignes qui appartiennent à une boucle ou à un « if » sont repérées par leur décalage vers la droite (indentation).",
+      "reponse": true,
+      "indice": "Python n'utilise pas de bloc coloré comme en programmation graphique.",
+      "explication": "L'indentation indique quelles lignes sont dans le bloc : c'est une règle de la syntaxe de Python.",
+      "verification": "Python 3 : les blocs sont délimités par l'indentation.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-F-014",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-TE-13",
+      "notionSuperieure": "2de",
+      "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (référence BO à confirmer), préambule « programmation » (Python 3) ; fiche 3e technologie, § Notions dépassées",
+      "consigne": "Quelle est la valeur finale de etat ? Tape un nombre.",
+      "enonce": "Programme, ligne par ligne : 1) t = 18  2) if t > 25 :  3) (décalée) etat = 3  4) elif t > 15 :  5) (décalée) etat = 2  6) else :  7) (décalée) etat = 1. Que vaut etat à la fin ?",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Teste les conditions dans l'ordre ; dès qu'une est vraie, les suivantes sont ignorées.",
+      "explication": "18 > 25 est faux ; 18 > 15 est vrai : etat vaut 2, et le else est ignoré.",
+      "verification": "t = 18 : 18 > 25 faux ; 18 > 15 vrai → etat = 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-TE-13",
+      "notionSuperieure": "2de",
+      "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (référence BO à confirmer), préambule « programmation » (Python 3) ; fiche 3e technologie, § Notions dépassées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "En Python, l'expression (a and b) vaut True quand…",
+      "choix": [
+        "a et b valent True tous les deux",
+        "a ou b vaut True",
+        "a vaut False",
+        "b vaut False"
+      ],
+      "reponse": "a et b valent True tous les deux",
+      "indice": "and est le ET que tu connais déjà.",
+      "explication": "and (ET) n'est vrai que si les deux valeurs sont vraies.",
+      "verification": "Python 3 : and = ET logique ; True and True = True, tous les autres cas = False.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-F-016",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-TE-13",
+      "notionSuperieure": "2de",
+      "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (référence BO à confirmer), préambule « programmation » (boucles bornées et non bornées) ; fiche 3e technologie, § Notions dépassées",
+      "consigne": "Quelle boucle choisir ? Range chaque besoin.",
+      "bacs": [
+        "Boucle bornée (for)",
+        "Boucle non bornée (while)"
+      ],
+      "cartes": [
+        {
+          "texte": "Faire clignoter une LED 5 fois",
+          "bac": "Boucle bornée (for)"
+        },
+        {
+          "texte": "Tourner 4 fois de 90°",
+          "bac": "Boucle bornée (for)"
+        },
+        {
+          "texte": "Afficher les 10 premiers nombres",
+          "bac": "Boucle bornée (for)"
+        },
+        {
+          "texte": "Attendre que le bouton soit pressé",
+          "bac": "Boucle non bornée (while)"
+        },
+        {
+          "texte": "Avancer tant que l'obstacle est à plus de 20 cm",
+          "bac": "Boucle non bornée (while)"
+        },
+        {
+          "texte": "Chauffer tant que la température est inférieure à 60 °C",
+          "bac": "Boucle non bornée (while)"
+        }
+      ],
+      "indice": "Peut-on dire à l'avance combien de tours il faudra ?",
+      "explication": "Quand le nombre de tours est connu d'avance, on utilise une boucle bornée ; quand on répète jusqu'à un événement, une boucle non bornée.",
+      "verification": "Nombre de tours connu (5, 4, 10) → for ; fin liée à une condition mesurée (bouton, distance, température) → while.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-F-017",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-TE-13",
+      "notionSuperieure": "2de",
+      "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (référence BO à confirmer), préambule « programmation » (Python 3) ; fiche 3e technologie, § Notions dépassées",
+      "consigne": "Relie chaque ligne Python à sa signification.",
+      "paires": [
+        [
+          "print(x)",
+          "afficher la valeur de x"
+        ],
+        [
+          "x = x + 1",
+          "augmenter x de 1"
+        ],
+        [
+          "x == 3",
+          "tester si x est égal à 3"
+        ],
+        [
+          "def f(x) :",
+          "définir une fonction"
+        ]
+      ],
+      "indice": "Attention à la différence entre = et ==.",
+      "explication": "print affiche ; x = x + 1 est une affectation ; x == 3 est un test ; def définit une fonction.",
+      "verification": "Python 3 : print affiche, = affecte, == teste l'égalité, def définit une fonction.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-F-018",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-TE-13",
+      "notionSuperieure": "2de",
+      "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (référence BO à confirmer), préambule « programmation » (Python 3) ; fiche 3e technologie, § Notions dépassées",
+      "consigne": "Quelle est la valeur finale de b ? Tape un nombre.",
+      "enonce": "a = 2 ; b = 0 ; while a < 40 : (lignes décalées) a = a * 3 ; b = b + 1. Que vaut b à la fin ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "b compte les tours. Note a et b à chaque tour.",
+      "explication": "Tour 1 : a = 6, b = 1 ; tour 2 : a = 18, b = 2. 18 < 40 : tour 3 : a = 54, b = 3. 54 < 40 est faux : on s'arrête avec b = 3.",
+      "verification": "a=2 (2<40) → a=6,b=1 ; 6<40 → a=18,b=2 ; 18<40 → a=54,b=3 ; 54<40 faux. b = 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-F-019",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-TE-13",
+      "notionSuperieure": "2de",
+      "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (référence BO à confirmer), préambule « programmation » (Python 3) ; fiche 3e technologie, § Notions dépassées",
+      "consigne": "Quelle est la valeur finale de n ? Tape un nombre.",
+      "enonce": "Programme, ligne par ligne : 1) n = 0  2) for i in range(7) :  3) (décalée) if i > 2 :  4) (décalée deux fois) n = n + 1. Que vaut n à la fin ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Liste les valeurs de i, puis compte celles qui passent le test « i > 2 ».",
+      "explication": "i vaut 0, 1, 2, 3, 4, 5, 6. Seules les valeurs 3, 4, 5, 6 sont supérieures à 2 : n vaut 4.",
+      "verification": "range(7) : i = 0 à 6 ; i > 2 pour 3, 4, 5, 6 soit 4 valeurs ; n = 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P06-F-020",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "3E-TE-19",
+      "notionSuperieure": "2de",
+      "source": "Programme de SNT de 2de, arrêté du 17 janvier 2019 (référence BO à confirmer), préambule « programmation » (Python 3, fonctions) ; fiche 3e technologie, § Notions dépassées",
+      "consigne": "Remets les lignes de ce programme Python dans l'ordre.",
+      "ordre": [
+        "def aire(l, h) :",
+        "(décalée) a = l * h",
+        "(décalée) return a",
+        "print(aire(3, 4))"
+      ],
+      "indice": "On définit la fonction avant de l'appeler, et return termine la fonction.",
+      "explication": "La fonction est définie (def), calcule l'aire, la renvoie (return), puis on l'appelle dans print : le programme affiche 12.",
+      "verification": "Une fonction doit être définie avant son appel ; return est la dernière ligne de la fonction ; aire(3, 4) = 3 × 4 = 12.",
+      "statut": "relu"
+    }
+  ]
+}

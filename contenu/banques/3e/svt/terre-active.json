@@ -1,0 +1,1235 @@
+{
+  "plateau": {
+    "id": "3e-svt-terre-active",
+    "titre": "La Terre, planète active",
+    "niveau": "3e",
+    "matiere": "svt",
+    "attendus": [
+      "3E-SVT-01",
+      "3E-SVT-02"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-SVT-P01-N-001",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111",
+      "consigne": "Range chaque planète : tellurique ou gazeuse ?",
+      "indice": "Les telluriques sont les quatre planètes les plus proches du Soleil.",
+      "explication": "Mercure, Vénus, la Terre et Mars ont une surface rocheuse (telluriques) ; Jupiter et Saturne, très grosses, sont surtout faites de gaz (gazeuses).",
+      "verification": "Telluriques : Mercure, Vénus, Terre, Mars ; gazeuses : Jupiter, Saturne (programme C4 p. 109).",
+      "bacs": [
+        "Tellurique",
+        "Gazeuse"
+      ],
+      "cartes": [
+        {
+          "texte": "Mercure",
+          "bac": "Tellurique"
+        },
+        {
+          "texte": "Vénus",
+          "bac": "Tellurique"
+        },
+        {
+          "texte": "Mars",
+          "bac": "Tellurique"
+        },
+        {
+          "texte": "Terre",
+          "bac": "Tellurique"
+        },
+        {
+          "texte": "Jupiter",
+          "bac": "Gazeuse"
+        },
+        {
+          "texte": "Saturne",
+          "bac": "Gazeuse"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Laquelle de ces planètes est une planète gazeuse ?",
+      "indice": "Cherche la planète géante aux anneaux.",
+      "explication": "Saturne est surtout composée d’hydrogène et d’hélium ; les trois autres sont telluriques.",
+      "verification": "Saturne : planète gazeuse ; Mars, Vénus, Mercure : telluriques.",
+      "chronoSecondes": 15,
+      "choix": [
+        "Mars",
+        "Vénus",
+        "Saturne",
+        "Mercure"
+      ],
+      "reponse": "Saturne",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La Terre est une planète tellurique.",
+      "indice": "Pense à la nature de sa surface.",
+      "explication": "Vrai : la Terre a une surface rocheuse, comme Mercure, Vénus et Mars.",
+      "verification": "Telluriques : Mercure, Vénus, Terre, Mars.",
+      "chronoSecondes": 15,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-N-004",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111",
+      "consigne": "Remets les couches de la Terre dans l’ordre, de la surface vers le centre.",
+      "indice": "On part de la couche que l’on voit, on finit par la boule solide du centre.",
+      "explication": "La croûte est la couche mince de surface, puis vient le manteau, puis le noyau externe liquide, et enfin la graine solide au centre.",
+      "verification": "Structure interne usuelle : croûte, manteau, noyau externe liquide, graine solide.",
+      "ordre": [
+        "Croûte",
+        "Manteau",
+        "Noyau externe (liquide)",
+        "Graine (noyau interne solide)"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle est la forme de la Terre ?",
+      "indice": "Les photos prises depuis l’espace la montrent.",
+      "explication": "La Terre est presque sphérique, très légèrement aplatie aux pôles.",
+      "verification": "Rayon polaire environ 21 km plus court que le rayon à l’équateur : forme quasi sphérique.",
+      "chronoSecondes": 15,
+      "choix": [
+        "presque une sphère",
+        "un disque plat",
+        "un cylindre",
+        "un cube"
+      ],
+      "reponse": "presque une sphère",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La Terre fait un tour sur elle-même en environ 24 heures.",
+      "indice": "C’est la durée d’un jour.",
+      "explication": "Vrai : la rotation de la Terre sur elle-même dure environ 24 heures et donne l’alternance du jour et de la nuit.",
+      "verification": "Jour solaire moyen = 24 h (rotation sidérale 23 h 56 min).",
+      "chronoSecondes": 15,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu’est-ce que la lithosphère ?",
+      "indice": "« Litho » veut dire « pierre » : c’est l’enveloppe rigide.",
+      "explication": "La lithosphère est l’enveloppe rigide de la Terre : la croûte et le haut du manteau. Elle est découpée en plaques.",
+      "verification": "Lithosphère = croûte + manteau supérieur rigide (C4 p. 109, « tectonique des plaques lithosphériques »).",
+      "choix": [
+        "la croûte et la partie supérieure rigide du manteau",
+        "le noyau liquide",
+        "la couche d’air autour de la Terre",
+        "tout le manteau"
+      ],
+      "reponse": "la croûte et la partie supérieure rigide du manteau",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La lithosphère est un seul bloc qui ne bouge pas.",
+      "indice": "Pense aux plaques.",
+      "explication": "Faux : la lithosphère est découpée en plaques qui se déplacent lentement.",
+      "verification": "Tectonique des plaques lithosphériques (C4 p. 109).",
+      "chronoSecondes": 15,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-N-009",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111",
+      "consigne": "Relie chaque type de limite de plaques à ce qui s’y passe.",
+      "indice": "Pense au mot : écarter, plonger, se rapprocher, glisser.",
+      "explication": "Une dorsale est une limite où les plaques s’écartent ; une subduction, c’est une plaque qui plonge ; une collision forme des montagnes ; une faille coulissante laisse glisser les plaques.",
+      "verification": "Limites divergente, convergente (subduction, collision) et coulissante.",
+      "paires": [
+        [
+          "Dorsale océanique",
+          "Les plaques s’écartent"
+        ],
+        [
+          "Zone de subduction",
+          "Une plaque plonge sous une autre"
+        ],
+        [
+          "Collision",
+          "Deux continents se rapprochent et forment une chaîne de montagnes"
+        ],
+        [
+          "Faille coulissante",
+          "Les plaques glissent l’une contre l’autre"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À quelle vitesse les plaques lithosphériques se déplacent-elles ?",
+      "indice": "À peu près la vitesse de pousse de tes ongles.",
+      "explication": "Les plaques se déplacent de quelques centimètres par an, environ 1 à 10 cm.",
+      "verification": "Mesures GPS : de l’ordre de 1 à 10 cm par an.",
+      "chronoSecondes": 15,
+      "choix": [
+        "quelques centimètres par an",
+        "quelques mètres par jour",
+        "quelques kilomètres par an",
+        "elles ne bougent pas"
+      ],
+      "reponse": "quelques centimètres par an",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu’est-ce que le foyer d’un séisme ?",
+      "indice": "Il est sous terre, pas à la surface.",
+      "explication": "Le foyer est le lieu, en profondeur, où les roches se rompent et libèrent l’énergie. L’épicentre est le point de la surface à sa verticale.",
+      "verification": "Foyer : en profondeur ; épicentre : à la surface, à la verticale du foyer.",
+      "choix": [
+        "le point en profondeur où les roches se rompent",
+        "le point de la surface juste au-dessus",
+        "la ville la plus touchée",
+        "la mesure de l’énergie du séisme"
+      ],
+      "reponse": "le point en profondeur où les roches se rompent",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-N-012",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L’épicentre est le point de la surface situé à la verticale du foyer.",
+      "indice": "« Épi » veut dire « au-dessus ».",
+      "explication": "Vrai : l’épicentre est à la surface, juste au-dessus du foyer.",
+      "verification": "Définition de l’épicentre.",
+      "chronoSecondes": 15,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-N-013",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111",
+      "consigne": "Séisme ou éruption volcanique ? Range chaque mot.",
+      "indice": "Le sismographe mesure les secousses.",
+      "explication": "La faille, les ondes sismiques et le sismographe vont avec les séismes ; le magma, la lave et le cratère avec les volcans.",
+      "verification": "Vocabulaire usuel de géologie, C4 p. 109, 111.",
+      "bacs": [
+        "Séisme",
+        "Éruption volcanique"
+      ],
+      "cartes": [
+        {
+          "texte": "Faille",
+          "bac": "Séisme"
+        },
+        {
+          "texte": "Ondes sismiques",
+          "bac": "Séisme"
+        },
+        {
+          "texte": "Sismographe",
+          "bac": "Séisme"
+        },
+        {
+          "texte": "Magma",
+          "bac": "Éruption volcanique"
+        },
+        {
+          "texte": "Lave",
+          "bac": "Éruption volcanique"
+        },
+        {
+          "texte": "Cratère",
+          "bac": "Éruption volcanique"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle est la cause d’un séisme ?",
+      "indice": "Les roches se déforment lentement puis cassent d’un coup.",
+      "explication": "Les roches sous contrainte se rompent d’un coup le long d’une faille : l’énergie libérée se propage en ondes sismiques.",
+      "verification": "Origine tectonique de la grande majorité des séismes.",
+      "choix": [
+        "la rupture brutale de roches le long d’une faille",
+        "le passage de la Lune",
+        "la pluie qui s’infiltre",
+        "le vent dans les montagnes"
+      ],
+      "reponse": "la rupture brutale de roches le long d’une faille",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Comment appelle-t-on le magma qui arrive à la surface lors d’une éruption ?",
+      "indice": "On la voit couler sur les pentes d’un volcan.",
+      "explication": "Le magma, roche fondue sous terre, s’appelle lave quand il atteint la surface.",
+      "verification": "Magma (en profondeur) → lave (en surface).",
+      "chronoSecondes": 15,
+      "choix": [
+        "la lave",
+        "la croûte",
+        "l’épicentre",
+        "la faille"
+      ],
+      "reponse": "la lave",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-N-016",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le manteau de la Terre est un grand océan de lave liquide.",
+      "indice": "Il est solide, mais se déforme très lentement.",
+      "explication": "Faux : le manteau est solide. Il se déforme très lentement ; seules quelques zones fondent localement et donnent du magma.",
+      "verification": "Le manteau transmet les ondes S, qui ne traversent pas les liquides : il est solide.",
+      "chronoSecondes": 15,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-02",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 108-109",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel est l’âge de la Terre ?",
+      "indice": "C’est un nombre qui s’exprime en milliards.",
+      "explication": "La Terre s’est formée il y a environ 4,5 milliards d’années.",
+      "verification": "Âge de la Terre : environ 4,54 milliards d’années.",
+      "chronoSecondes": 15,
+      "choix": [
+        "environ 4,5 milliards d’années",
+        "environ 4,5 millions d’années",
+        "environ 450 millions d’années",
+        "environ 45 000 ans"
+      ],
+      "reponse": "environ 4,5 milliards d’années",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-N-018",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-SVT-02",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 108-109",
+      "consigne": "Remets les grandes ères géologiques dans l’ordre, de la plus ancienne à la plus récente.",
+      "indice": "Les dinosaures vivent à l’ère secondaire.",
+      "explication": "Le Précambrien est de loin le plus long ; viennent ensuite le Paléozoïque, le Mésozoïque et le Cénozoïque, où nous vivons.",
+      "verification": "Précambrien jusqu’à -539 Ma ; Paléozoïque -539 à -252 Ma ; Mésozoïque -252 à -66 Ma ; Cénozoïque depuis -66 Ma.",
+      "ordre": [
+        "Précambrien",
+        "Paléozoïque (ère primaire)",
+        "Mésozoïque (ère secondaire)",
+        "Cénozoïque"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-N-019",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-SVT-02",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 108-109",
+      "consigne": "Range ces événements du plus ancien au plus récent.",
+      "indice": "Les êtres humains sont arrivés très tard.",
+      "explication": "La Terre se forme il y a 4,5 milliards d’années, les premières traces de vie datent d’environ 3,5 milliards d’années, les premiers animaux à coquille d’environ 540 millions, les dinosaures d’environ 230 millions, Homo sapiens d’environ 300 000 ans.",
+      "verification": "Dates : -4,54 Ga ; -3,5 Ga ; -540 Ma ; -230 Ma ; -300 000 ans.",
+      "ordre": [
+        "Formation de la Terre",
+        "Premières traces de vie : des êtres microscopiques",
+        "Premiers animaux à coquille",
+        "Les dinosaures",
+        "Homo sapiens"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-N-020",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-02",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 108-109",
+      "consigne": "Range chaque être vivant dans l’ère géologique où il vivait.",
+      "indice": "Les dinosaures ont disparu à la fin du Mésozoïque.",
+      "explication": "Trilobites et fougères géantes : Paléozoïque ; dinosaures et Archaeopteryx : Mésozoïque ; mammouths et Homo sapiens : Cénozoïque.",
+      "verification": "Trilobites (Cambrien à Permien), forêts du Carbonifère, dinosaures (Trias à Crétacé), Archaeopteryx (Jurassique), mammouths et Homo sapiens (Cénozoïque).",
+      "bacs": [
+        "Paléozoïque",
+        "Mésozoïque",
+        "Cénozoïque"
+      ],
+      "cartes": [
+        {
+          "texte": "Trilobites",
+          "bac": "Paléozoïque"
+        },
+        {
+          "texte": "Forêts de fougères géantes",
+          "bac": "Paléozoïque"
+        },
+        {
+          "texte": "Dinosaures",
+          "bac": "Mésozoïque"
+        },
+        {
+          "texte": "Archaeopteryx (premier oiseau connu)",
+          "bac": "Mésozoïque"
+        },
+        {
+          "texte": "Mammouths",
+          "bac": "Cénozoïque"
+        },
+        {
+          "texte": "Homo sapiens",
+          "bac": "Cénozoïque"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111 ; approfondissement : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le foyer d’un séisme est à 10 km de profondeur. Où est l’épicentre ?",
+      "indice": "L’épicentre est toujours à la surface.",
+      "explication": "L’épicentre est le point de la surface situé juste au-dessus du foyer.",
+      "verification": "Épicentre = projection verticale du foyer à la surface.",
+      "chronoSecondes": 10,
+      "choix": [
+        "à la surface, à la verticale du foyer",
+        "à 10 km sous le foyer",
+        "au centre de la Terre",
+        "là où l’on a ressenti la plus petite secousse"
+      ],
+      "reponse": "à la surface, à la verticale du foyer",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-B-002",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111 ; approfondissement : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L’épicentre d’un séisme est situé en profondeur.",
+      "indice": "C’est le foyer qui est en profondeur.",
+      "explication": "Faux : le foyer est en profondeur ; l’épicentre est à la surface.",
+      "verification": "Foyer en profondeur, épicentre en surface.",
+      "chronoSecondes": 7,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-B-003",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111 ; approfondissement : proposition du PO",
+      "consigne": "Magnitude ou intensité ? Range chaque phrase.",
+      "indice": "Une seule des deux change d’une ville à l’autre.",
+      "explication": "La magnitude est la même partout ; l’intensité varie selon la distance, le sol et les constructions.",
+      "verification": "Magnitude : énergie au foyer ; intensité : effets observés en un lieu (échelle EMS-98 en Europe).",
+      "bacs": [
+        "Magnitude",
+        "Intensité"
+      ],
+      "cartes": [
+        {
+          "texte": "Une seule valeur pour un séisme",
+          "bac": "Magnitude"
+        },
+        {
+          "texte": "Mesure l’énergie libérée au foyer",
+          "bac": "Magnitude"
+        },
+        {
+          "texte": "Décrit les effets et les dégâts ressentis",
+          "bac": "Intensité"
+        },
+        {
+          "texte": "Diminue en général quand on s’éloigne de l’épicentre",
+          "bac": "Intensité"
+        },
+        {
+          "texte": "Dépend aussi de la solidité des constructions",
+          "bac": "Intensité"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111 ; approfondissement : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un même séisme est ressenti plus fortement dans une ville A que dans une ville B. Qu’est-ce qui diffère ?",
+      "indice": "Le séisme est le même : une seule de ses caractéristiques change selon le lieu.",
+      "explication": "Le séisme est unique : sa magnitude, son foyer et son énergie sont les mêmes. Les effets ressentis, l’intensité, varient selon le lieu.",
+      "verification": "Magnitude unique ; intensité variable selon le lieu.",
+      "chronoSecondes": 10,
+      "choix": [
+        "l’intensité",
+        "la magnitude",
+        "le foyer",
+        "l’énergie libérée"
+      ],
+      "reponse": "l’intensité",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111 ; approfondissement : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Entre un séisme de magnitude 6 et un séisme de magnitude 7, l’énergie libérée est…",
+      "indice": "L’échelle de magnitude n’est pas linéaire.",
+      "explication": "Quand la magnitude augmente de 1, l’énergie libérée est multipliée par environ 32.",
+      "verification": "E proportionnelle à 10^(1,5 × M) : 10^1,5 ≈ 31,6.",
+      "choix": [
+        "environ 32 fois plus grande",
+        "à peu près la même",
+        "environ 7 fois plus grande",
+        "environ 2 fois plus grande"
+      ],
+      "reponse": "environ 32 fois plus grande",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-B-006",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111 ; approfondissement : proposition du PO",
+      "consigne": "Relie chaque lieu au type de limite de plaques.",
+      "indice": "L’Himalaya est la plus haute chaîne de montagnes du monde.",
+      "explication": "Islande : dorsale, ouverture de l’Atlantique ; Himalaya : collision de l’Inde et de l’Eurasie ; San Andreas : plaques qui coulissent ; Andes : subduction.",
+      "verification": "Limites divergente, de collision, coulissante et de subduction : ces exemples sont classiques.",
+      "paires": [
+        [
+          "Dorsale médio-atlantique (Islande)",
+          "Les plaques s’écartent"
+        ],
+        [
+          "Himalaya",
+          "Deux continents en collision"
+        ],
+        [
+          "Faille de San Andreas (Californie)",
+          "Les plaques glissent l’une contre l’autre"
+        ],
+        [
+          "Andes (côte ouest de l’Amérique du Sud)",
+          "Une plaque océanique plonge sous le continent"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111 ; approfondissement : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Où se trouvent la plupart des séismes et des volcans ?",
+      "indice": "Sur une carte, les séismes dessinent des lignes.",
+      "explication": "Séismes et volcans se concentrent en bandes étroites, le long des limites de plaques.",
+      "verification": "Carte mondiale des épicentres : bandes le long des limites de plaques.",
+      "chronoSecondes": 10,
+      "choix": [
+        "le long des limites de plaques",
+        "n’importe où, au hasard",
+        "uniquement au milieu des continents",
+        "uniquement dans les déserts"
+      ],
+      "reponse": "le long des limites de plaques",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-B-008",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111 ; approfondissement : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les séismes se produisent au hasard sur la planète, sans lien avec les plaques.",
+      "indice": "Regarde où ils sont rassemblés.",
+      "explication": "Faux : la plupart des séismes ont lieu le long des limites de plaques.",
+      "verification": "Répartition mondiale des séismes.",
+      "chronoSecondes": 7,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-B-009",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111 ; approfondissement : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Il existe des volcans actifs loin des limites de plaques, comme ceux d’Hawaï.",
+      "indice": "Hawaï est au milieu de l’océan Pacifique.",
+      "explication": "Vrai : Hawaï est au milieu de la plaque Pacifique, loin de toute limite : c’est un volcanisme de point chaud.",
+      "verification": "Les îles Hawaï sont des volcans de point chaud intraplaque.",
+      "chronoSecondes": 7,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-B-010",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111 ; approfondissement : proposition du PO",
+      "consigne": "Sur un sismogramme, remets les ondes dans l’ordre d’arrivée.",
+      "indice": "Plus l’onde est rapide, plus elle arrive tôt.",
+      "explication": "Les ondes P arrivent en premier, puis les ondes S, puis les ondes de surface, plus lentes mais qui font les plus gros dégâts.",
+      "verification": "Vitesse : P > S > ondes de surface.",
+      "ordre": [
+        "Ondes P (les plus rapides)",
+        "Ondes S",
+        "Ondes de surface"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-B-011",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111 ; approfondissement : proposition du PO",
+      "consigne": "Calcule puis tape le nombre.",
+      "enonce": "On suppose que les ondes P vont à 6 km/s et les ondes S à 4 km/s. Une station est à 120 km de l’épicentre. Combien de secondes séparent l’arrivée des ondes P et celle des ondes S ?",
+      "indice": "Calcule d’abord chaque durée : distance ÷ vitesse.",
+      "explication": "Ondes P : 120 ÷ 6 = 20 s ; ondes S : 120 ÷ 4 = 30 s ; écart : 30 − 20 = 10 s.",
+      "verification": "120 / 6 = 20 ; 120 / 4 = 30 ; 30 − 20 = 10.",
+      "clavier": "chiffres",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-B-012",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111 ; approfondissement : proposition du PO",
+      "consigne": "Calcule puis tape le nombre.",
+      "enonce": "Une plaque avance de 5 cm par an. Quelle distance parcourt-elle en 1 million d’années ? Donne la réponse en kilomètres.",
+      "indice": "1 km = 100 000 cm.",
+      "explication": "5 cm × 1 000 000 = 5 000 000 cm. Comme 1 km = 100 000 cm, on obtient 5 000 000 ÷ 100 000 = 50 km.",
+      "verification": "5 x 10^6 cm = 5 x 10^6 / 10^5 km = 50 km.",
+      "clavier": "chiffres",
+      "reponse": "50",
+      "reponsesAcceptees": [
+        "50"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-B-013",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111 ; approfondissement : proposition du PO",
+      "consigne": "Calcule puis tape le nombre.",
+      "enonce": "L’océan Atlantique s’élargit d’environ 2 cm par an. De combien de kilomètres s’est-il élargi en 100 millions d’années ?",
+      "indice": "Calcule d’abord en centimètres, puis convertis.",
+      "explication": "2 cm × 100 000 000 = 200 000 000 cm. Comme 1 km = 100 000 cm : 200 000 000 ÷ 100 000 = 2 000 km.",
+      "verification": "2 x 10^8 cm = 2 x 10^3 km = 2000 km.",
+      "clavier": "chiffres",
+      "reponse": "2000",
+      "reponsesAcceptees": [
+        "2000"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111 ; approfondissement : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans une zone de subduction, quand on s’éloigne de la fosse océanique vers l’intérieur du continent, les foyers des séismes sont…",
+      "indice": "La plaque qui plonge s’enfonce dans le manteau.",
+      "explication": "Les foyers se placent le long de la plaque qui plonge : plus on avance, plus elle est profonde, jusqu’à environ 700 km.",
+      "verification": "Plan de Wadati-Benioff : foyers jusqu’à environ 700 km de profondeur.",
+      "choix": [
+        "de plus en plus profonds",
+        "de moins en moins profonds",
+        "tous à la même profondeur",
+        "tous à la surface"
+      ],
+      "reponse": "de plus en plus profonds",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-B-015",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111 ; approfondissement : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans une zone de subduction, c’est la plaque océanique, plus dense, qui plonge sous l’autre.",
+      "indice": "La lithosphère océanique est plus lourde que la continentale.",
+      "explication": "Vrai : la lithosphère océanique est plus dense que la lithosphère continentale et plonge dans le manteau.",
+      "verification": "Densité lithosphère océanique > continentale.",
+      "chronoSecondes": 10,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-B-016",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111 ; approfondissement : proposition du PO",
+      "consigne": "Complète le texte avec les bons mots.",
+      "indice": "Une dorsale est une zone d’expansion.",
+      "explication": "Les plaques bougent de quelques centimètres par an ; elles s’écartent à une dorsale ; l’une plonge sous l’autre dans une subduction.",
+      "verification": "Vitesses de 1 à 10 cm/an ; dorsale : divergence ; subduction : convergence.",
+      "texte": "La lithosphère est découpée en plaques qui se déplacent de quelques ___ par an. À une dorsale océanique, les plaques ___ ; dans une zone de subduction, une plaque ___ sous l’autre.",
+      "etiquettes": [
+        "centimètres",
+        "kilomètres",
+        "s’écartent",
+        "se rapprochent",
+        "plonge",
+        "s’élève"
+      ],
+      "reponses": [
+        "centimètres",
+        "s’écartent",
+        "plonge"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111 ; approfondissement : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi y a-t-il autant de séismes et de volcans autour de l’océan Pacifique ?",
+      "indice": "Pense aux limites de plaques.",
+      "explication": "La plaque Pacifique et d’autres plaques plongent sous les continents autour de l’océan : séismes et volcans s’y concentrent (« ceinture de feu »).",
+      "verification": "Ceinture de feu du Pacifique = zones de subduction.",
+      "choix": [
+        "De nombreuses zones de subduction bordent cet océan",
+        "L’eau du Pacifique est plus chaude",
+        "C’est l’océan le plus profond, donc le plus lourd",
+        "Les marées y sont plus fortes"
+      ],
+      "reponse": "De nombreuses zones de subduction bordent cet océan",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111 ; approfondissement : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un magma très fluide, pauvre en gaz, donne plutôt une éruption…",
+      "indice": "Un liquide qui s’écoule facilement coule.",
+      "explication": "Un magma fluide laisse échapper ses gaz facilement : la lave coule en coulées. Un magma visqueux, riche en gaz, explose.",
+      "verification": "Éruptions effusives (Piton de la Fournaise) vs explosives (Montagne Pelée).",
+      "choix": [
+        "effusive, avec des coulées de lave",
+        "explosive, avec des nuées ardentes",
+        "sans lave",
+        "toujours très meurtrière"
+      ],
+      "reponse": "effusive, avec des coulées de lave",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-B-019",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111 ; approfondissement : proposition du PO",
+      "consigne": "Éruption effusive ou explosive ? Range chaque carte.",
+      "indice": "Fluide : ça coule. Visqueux : les gaz restent piégés puis explosent.",
+      "explication": "Un magma fluide donne des coulées (Piton de la Fournaise) ; un magma visqueux explose en nuées ardentes et cendres (Montagne Pelée en 1902).",
+      "verification": "Piton de la Fournaise : volcan basaltique effusif ; éruption de la Pelée en 1902 : nuée ardente.",
+      "bacs": [
+        "Effusive",
+        "Explosive"
+      ],
+      "cartes": [
+        {
+          "texte": "Magma fluide",
+          "bac": "Effusive"
+        },
+        {
+          "texte": "Magma visqueux",
+          "bac": "Explosive"
+        },
+        {
+          "texte": "Coulées de lave",
+          "bac": "Effusive"
+        },
+        {
+          "texte": "Nuées ardentes et cendres",
+          "bac": "Explosive"
+        },
+        {
+          "texte": "Piton de la Fournaise (La Réunion)",
+          "bac": "Effusive"
+        },
+        {
+          "texte": "Montagne Pelée (Martinique, 1902)",
+          "bac": "Explosive"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-B-020",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-01",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109, 111 ; approfondissement : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le plus haut volcan connu du système solaire est situé sur Mars.",
+      "indice": "Il s’appelle Olympus Mons.",
+      "explication": "Vrai : Olympus Mons, sur Mars, culmine à plus de 20 km d’altitude, bien plus que l’Everest (environ 8,8 km).",
+      "verification": "Olympus Mons : environ 22 km au-dessus du niveau de référence de Mars, environ 25 km au-dessus de sa base selon les sources (NASA, Guinness) ; Rheasilvia sur Vesta est une montagne d’impact, non un volcan.",
+      "chronoSecondes": 10,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-F-001",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "3E-SVT-01",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Géosciences et dynamique des paysages »",
+      "notionSuperieure": "2de",
+      "consigne": "Remets les étapes qui font naître une roche sédimentaire dans l’ordre.",
+      "indice": "Suis le voyage d’un grain de roche, de sa naissance à son dépôt.",
+      "explication": "La roche s’altère, les particules sont arrachées (érosion), emportées (transport) puis déposées (sédimentation).",
+      "verification": "Enchaînement altération, érosion, transport, sédimentation (programme de 2de).",
+      "ordre": [
+        "Altération de la roche",
+        "Érosion",
+        "Transport",
+        "Sédimentation"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-01",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Géosciences et dynamique des paysages »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel processus dépose les particules transportées par un fleuve au fond d’un lac ou de la mer ?",
+      "indice": "Les particules se déposent en couches.",
+      "explication": "La sédimentation est le dépôt des particules : elles s’accumulent en couches.",
+      "verification": "Sédimentation = dépôt des matériaux transportés.",
+      "choix": [
+        "la sédimentation",
+        "l’altération",
+        "la subduction",
+        "la magnitude"
+      ],
+      "reponse": "la sédimentation",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-F-003",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-SVT-01",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Géosciences et dynamique des paysages »",
+      "notionSuperieure": "2de",
+      "consigne": "Altération, transport ou sédimentation ? Range chaque situation.",
+      "indice": "Sur place, en mouvement, ou déposé ?",
+      "explication": "L’altération dégrade la roche sur place ; le transport déplace les particules ; la sédimentation les dépose.",
+      "verification": "Les trois étapes du devenir d’une roche à la surface.",
+      "bacs": [
+        "Altération",
+        "Transport",
+        "Sédimentation"
+      ],
+      "cartes": [
+        {
+          "texte": "La pluie dissout peu à peu le calcaire",
+          "bac": "Altération"
+        },
+        {
+          "texte": "Un torrent roule des galets vers l’aval",
+          "bac": "Transport"
+        },
+        {
+          "texte": "Du sable se dépose à l’embouchure d’un fleuve",
+          "bac": "Sédimentation"
+        },
+        {
+          "texte": "Un granite se transforme en sable et en argile sur place",
+          "bac": "Altération"
+        },
+        {
+          "texte": "Une rivière emporte des grains de sable",
+          "bac": "Transport"
+        },
+        {
+          "texte": "Des boues s’accumulent en couches au fond de la mer",
+          "bac": "Sédimentation"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-F-004",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-01",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Géosciences et dynamique des paysages »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans une série de couches sédimentaires non déformées, la couche du bas est la plus ancienne.",
+      "indice": "La première couche déposée est en bas.",
+      "explication": "Vrai : les couches se déposent les unes sur les autres ; la plus basse est la plus ancienne (principe de superposition).",
+      "verification": "Principe de superposition.",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-01",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Géosciences et dynamique des paysages »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un fleuve ralentit en arrivant dans la mer. Que font alors ses sédiments ?",
+      "indice": "Moins de vitesse, moins de force pour porter.",
+      "explication": "Quand la vitesse du courant diminue, l’eau ne peut plus porter les particules : elles se déposent.",
+      "verification": "Dépôt des sédiments au ralentissement du courant.",
+      "choix": [
+        "ils se déposent",
+        "ils se transforment en lave",
+        "ils remontent vers la source",
+        "ils disparaissent"
+      ],
+      "reponse": "ils se déposent",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-F-006",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-SVT-01",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Géosciences et dynamique des paysages »",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque processus à son exemple.",
+      "indice": "Un delta est un dépôt.",
+      "explication": "Altération sur place, transport par l’eau, dépôt en couches.",
+      "verification": "Processus de la dynamique des paysages.",
+      "paires": [
+        [
+          "Altération",
+          "Une roche granitique se transforme en sable et en argile"
+        ],
+        [
+          "Transport",
+          "Une rivière emporte des grains vers l’aval"
+        ],
+        [
+          "Sédimentation",
+          "Des grains se déposent en couches dans un delta"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-01",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Géosciences et dynamique des paysages »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Les roches sédimentaires se forment à partir…",
+      "indice": "Pense à des couches de sable ou de boue qui durcissent.",
+      "explication": "Les sédiments s’accumulent, sont compactés puis cimentés : ils forment une roche sédimentaire.",
+      "verification": "Compaction et cimentation des sédiments.",
+      "choix": [
+        "de particules déposées puis durcies",
+        "de magma qui refroidit en surface",
+        "de roches qui fondent dans le noyau",
+        "de la glace des pôles"
+      ],
+      "reponse": "de particules déposées puis durcies",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-02",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l’évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu’est-ce qu’une crise biologique ?",
+      "indice": "On l’appelle aussi extinction massive.",
+      "explication": "Une crise biologique est une extinction massive : un très grand nombre d’espèces disparaît en un temps court à l’échelle géologique.",
+      "verification": "Crise biologique = extinction massive.",
+      "choix": [
+        "la disparition d’un grand nombre d’espèces sur une courte durée géologique",
+        "la naissance d’une nouvelle espèce",
+        "la mort d’un individu",
+        "une maladie qui touche une seule espèce"
+      ],
+      "reponse": "la disparition d’un grand nombre d’espèces sur une courte durée géologique",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-02",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l’évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les dinosaures non aviens ont disparu lors d’une crise biologique, il y a environ 66 millions d’années.",
+      "indice": "C’est la fin du Mésozoïque.",
+      "explication": "Vrai : la crise de la fin du Crétacé, il y a environ 66 millions d’années, a fait disparaître les dinosaures non aviens.",
+      "verification": "Crise Crétacé-Paléogène : -66 Ma.",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-F-010",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "3E-SVT-02",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l’évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Remets ces grandes crises biologiques dans l’ordre, de la plus ancienne à la plus récente.",
+      "indice": "Les dinosaures disparaissent à la fin de la dernière.",
+      "explication": "Ordovicien (environ -445 Ma), Permien (environ -252 Ma), Trias (environ -201 Ma), Crétacé (environ -66 Ma).",
+      "verification": "Ordre des périodes : Ordovicien, Permien, Trias, Crétacé.",
+      "ordre": [
+        "Fin de l’Ordovicien",
+        "Fin du Permien",
+        "Fin du Trias",
+        "Fin du Crétacé"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-02",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l’évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Après une crise biologique, que se passe-t-il généralement ?",
+      "indice": "La vie reprend sur des milliers d’années.",
+      "explication": "Après une crise, des milieux se libèrent : les espèces survivantes se diversifient, et de nouvelles espèces apparaissent.",
+      "verification": "Radiation évolutive après extinction.",
+      "choix": [
+        "les espèces survivantes se diversifient",
+        "plus aucune espèce n’apparaît jamais",
+        "toutes les espèces reviennent à l’identique",
+        "la Terre perd son atmosphère"
+      ],
+      "reponse": "les espèces survivantes se diversifient",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-F-012",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-02",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l’évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Toutes les extinctions massives ont été causées par la chute d’un astéroïde.",
+      "indice": "D’autres phénomènes ont existé, comme un volcanisme intense.",
+      "explication": "Faux : on invoque aussi un volcanisme très intense et des changements du climat ou des océans selon les crises.",
+      "verification": "Crétacé : impact et volcanisme ; Permien : volcanisme de grande ampleur.",
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-02",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l’évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Après la crise de la fin du Crétacé, quel groupe d’animaux se diversifie fortement ?",
+      "indice": "Les trois autres ont déjà disparu.",
+      "explication": "Les dinosaures non aviens et les ammonites disparaissent à la fin du Crétacé ; les mammifères se diversifient ensuite au Cénozoïque.",
+      "verification": "Radiation des mammifères au Paléogène.",
+      "choix": [
+        "les mammifères",
+        "les trilobites",
+        "les ammonites",
+        "les dinosaures non aviens"
+      ],
+      "reponse": "les mammifères",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-F-014",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-SVT-02",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l’évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Cet être vivant a-t-il vécu avant ou après la crise de la fin du Crétacé (-66 millions d’années) ?",
+      "indice": "Les dinosaures non aviens disparaissent à cette date.",
+      "explication": "Tyrannosaure, ammonites et tricératops ont disparu à cette crise ; mammouths, baleines et Homo sapiens apparaissent après.",
+      "verification": "Tyrannosaure et tricératops : fin du Crétacé ; ammonites : disparues à -66 Ma ; baleines : Éocène ; mammouth, Homo sapiens : bien plus tard.",
+      "bacs": [
+        "Avant",
+        "Après"
+      ],
+      "cartes": [
+        {
+          "texte": "Tyrannosaure",
+          "bac": "Avant"
+        },
+        {
+          "texte": "Ammonites",
+          "bac": "Avant"
+        },
+        {
+          "texte": "Tricératops",
+          "bac": "Avant"
+        },
+        {
+          "texte": "Mammouth",
+          "bac": "Après"
+        },
+        {
+          "texte": "Homo sapiens",
+          "bac": "Après"
+        },
+        {
+          "texte": "Baleines",
+          "bac": "Après"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P01-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-01",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Géosciences et dynamique des paysages »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu’est-ce que l’érosion ?",
+      "indice": "Pense à un fleuve qui creuse sa vallée.",
+      "explication": "L’érosion arrache des particules à la roche et les déplace, par l’eau, le vent ou la glace. Le dépôt, lui, s’appelle sédimentation.",
+      "verification": "Érosion : enlèvement ; sédimentation : dépôt.",
+      "choix": [
+        "l’enlèvement et le déplacement de particules de roche par l’eau, le vent ou la glace",
+        "la fusion de la roche dans le manteau",
+        "le dépôt de sable au fond de la mer",
+        "la rupture d’une roche le long d’une faille"
+      ],
+      "reponse": "l’enlèvement et le déplacement de particules de roche par l’eau, le vent ou la glace",
+      "statut": "relu"
+    }
+  ]
+}

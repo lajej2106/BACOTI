@@ -1,0 +1,1242 @@
+{
+  "plateau": {
+    "id": "3e-physique-chimie-signaux",
+    "titre": "Signaux : son, lumière, information",
+    "niveau": "3e",
+    "matiere": "physique-chimie",
+    "attendus": [
+      "3E-PC-29",
+      "3E-PC-30",
+      "3E-PC-31"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-PC-P12-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Choisis la vitesse du son.",
+      "enonce": "Dans l'air, à quelle vitesse environ se propage le son ?",
+      "choix": [
+        "340 m/s",
+        "300 000 km/s",
+        "1 500 m/s",
+        "34 m/s"
+      ],
+      "reponse": "340 m/s",
+      "indice": "C'est bien plus lent que la lumière : environ un kilomètre en trois secondes.",
+      "explication": "Le son se propage dans l'air à environ 340 m/s. 300 000 km/s est la vitesse de la lumière ; 1 500 m/s est celle du son dans l'eau.",
+      "verification": "Valeurs de référence : son dans l'air ≈ 340 m/s (à 15 °C environ), dans l'eau ≈ 1 500 m/s, lumière ≈ 300 000 km/s. 34 m/s est un piège de virgule.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un son peut se propager dans le vide, par exemple dans l'espace entre la Terre et la Lune.",
+      "reponse": false,
+      "indice": "Le son est une vibration : il faut quelque chose qui vibre.",
+      "explication": "Faux : le son a besoin d'un milieu matériel (air, eau, solide) pour se propager. Dans le vide, il n'y a rien qui puisse vibrer.",
+      "verification": "Programme cycle 4 : « conditions de propagation d'un son » ; le son ne se propage pas dans le vide.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Où le son ne passe-t-il pas ?",
+      "enonce": "Dans lequel de ces endroits un son ne peut-il pas se propager ?",
+      "choix": [
+        "Dans le vide de l'espace",
+        "Dans l'air",
+        "Dans l'eau",
+        "Dans un mur"
+      ],
+      "reponse": "Dans le vide de l'espace",
+      "indice": "Un son a besoin de matière pour avancer.",
+      "explication": "Le son se propage dans l'air, dans l'eau et dans les solides, mais pas dans le vide, où il n'y a pas de matière.",
+      "verification": "Propagation d'un son : milieu matériel nécessaire (gaz, liquide ou solide) ; aucun dans le vide.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-N-004",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Écris la distance de l'orage, en mètres.",
+      "enonce": "Pendant un orage, on compte 3 s entre l'éclair et le tonnerre. On considère que la lumière arrive instantanément et que le son avance à 340 m/s. À quelle distance est l'éclair, en mètres ?",
+      "reponse": "1020",
+      "reponsesAcceptees": [
+        "1020"
+      ],
+      "clavier": "chiffres",
+      "indice": "Distance = vitesse × durée : d = v × t.",
+      "explication": [
+        "d = v × t",
+        "d = 340 m/s × 3 s",
+        "d = 1 020 m"
+      ],
+      "verification": "340 × 3 = 1 020 m. Erreur classique : 340 + 3 = 343.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-N-005",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Écris la durée, en secondes.",
+      "enonce": "Un éclair frappe un arbre à 680 m. Combien de secondes le son met-il à arriver jusqu'à toi (vitesse du son : 340 m/s) ?",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "La durée, c'est la distance divisée par la vitesse : t = d ÷ v.",
+      "explication": [
+        "t = d ÷ v",
+        "t = 680 m ÷ 340 m/s",
+        "t = 2 s"
+      ],
+      "verification": "680 ÷ 340 = 2 ; contrôle : 340 × 2 = 680.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Choisis la vitesse de la lumière.",
+      "enonce": "Dans le vide, la lumière se propage à environ :",
+      "choix": [
+        "300 000 km/s",
+        "340 m/s",
+        "300 000 m/s",
+        "30 000 km/s"
+      ],
+      "reponse": "300 000 km/s",
+      "indice": "C'est la plus grande vitesse qu'on connaisse : en une seconde, la lumière fait plus de sept fois le tour de la Terre.",
+      "explication": "La lumière va à environ 300 000 km/s dans le vide, soit 3 × 10⁸ m/s. 300 000 m/s serait mille fois trop petit.",
+      "verification": "c ≈ 3 × 10⁸ m/s = 300 000 km/s (299 792 km/s exactement). 300 000 m/s = 300 km/s : faux. Tour de la Terre ≈ 40 000 km : 300 000 ÷ 40 000 = 7,5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-N-007",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Trie ces objets.",
+      "enonce": "Une source primaire produit sa propre lumière. Un objet diffusant renvoie la lumière qu'il reçoit.",
+      "bacs": [
+        "Source primaire",
+        "Objet diffusant"
+      ],
+      "cartes": [
+        {
+          "texte": "Le Soleil",
+          "bac": "Source primaire"
+        },
+        {
+          "texte": "Une bougie allumée",
+          "bac": "Source primaire"
+        },
+        {
+          "texte": "L'écran allumé d'un téléphone",
+          "bac": "Source primaire"
+        },
+        {
+          "texte": "La Lune",
+          "bac": "Objet diffusant"
+        },
+        {
+          "texte": "Une page de cahier",
+          "bac": "Objet diffusant"
+        },
+        {
+          "texte": "Un mur blanc",
+          "bac": "Objet diffusant"
+        }
+      ],
+      "indice": "Demande-toi : cet objet brille-t-il dans une pièce complètement noire ?",
+      "explication": "Le Soleil, la bougie allumée et l'écran allumé fabriquent leur lumière. La Lune, la page et le mur renvoient seulement la lumière qu'ils reçoivent.",
+      "verification": "Programme cycle 4 : source primaire et objet diffusant. La Lune renvoie la lumière du Soleil.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La Lune est une source primaire de lumière.",
+      "reponse": false,
+      "indice": "La Lune brille-t-elle toute seule, ou grâce à un autre astre ?",
+      "explication": "Faux : la Lune est un objet diffusant. Elle renvoie la lumière du Soleil.",
+      "verification": "Erreur classique de la fiche : la Lune n'émet pas de lumière, elle diffuse celle du Soleil.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-N-009",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans le vide, la lumière se propage en ligne droite.",
+      "reponse": true,
+      "indice": "On représente sa trajectoire par un rayon lumineux.",
+      "explication": "Vrai : dans le vide, la lumière se propage en ligne droite ; on la modélise par un rayon lumineux, représenté par une droite fléchée.",
+      "verification": "Programme cycle 4 : propagation rectiligne de la lumière dans le vide, modèle du rayon lumineux.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-N-010",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Trie ces sons selon leur fréquence.",
+      "enonce": "Les sons audibles ont une fréquence de 20 Hz à 20 000 Hz. En dessous, ce sont des infrasons ; au-dessus, des ultrasons.",
+      "bacs": [
+        "Infrason",
+        "Son audible",
+        "Ultrason"
+      ],
+      "cartes": [
+        {
+          "texte": "10 Hz",
+          "bac": "Infrason"
+        },
+        {
+          "texte": "15 Hz",
+          "bac": "Infrason"
+        },
+        {
+          "texte": "100 Hz",
+          "bac": "Son audible"
+        },
+        {
+          "texte": "1 000 Hz",
+          "bac": "Son audible"
+        },
+        {
+          "texte": "10 000 Hz",
+          "bac": "Son audible"
+        },
+        {
+          "texte": "30 000 Hz",
+          "bac": "Ultrason"
+        },
+        {
+          "texte": "50 000 Hz",
+          "bac": "Ultrason"
+        }
+      ],
+      "indice": "Compare chaque fréquence à 20 Hz et à 20 000 Hz.",
+      "explication": "10 Hz et 15 Hz sont inférieurs à 20 Hz : infrasons. 100, 1 000 et 10 000 Hz sont entre 20 et 20 000 Hz : audibles. 30 000 et 50 000 Hz dépassent 20 000 Hz : ultrasons.",
+      "verification": "Domaine audible de l'être humain : 20 Hz à 20 000 Hz ; 10 et 15 < 20 ; 100, 1 000, 10 000 dans l'intervalle ; 30 000 et 50 000 > 20 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Choisis l'unité.",
+      "enonce": "Dans quelle unité mesure-t-on la fréquence d'un son ?",
+      "choix": [
+        "le hertz (Hz)",
+        "le newton (N)",
+        "le mètre par seconde (m/s)",
+        "le watt (W)"
+      ],
+      "reponse": "le hertz (Hz)",
+      "indice": "Elle compte les vibrations en une seconde.",
+      "explication": "La fréquence s'exprime en hertz (Hz) : 1 Hz = 1 vibration par seconde.",
+      "verification": "Unité SI de la fréquence : le hertz ; m/s est la vitesse, N la force, W la puissance.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-N-012",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un son de fréquence 50 000 Hz est un ultrason.",
+      "reponse": true,
+      "indice": "Compare avec 20 000 Hz.",
+      "explication": "Vrai : 50 000 Hz dépasse 20 000 Hz, la limite haute des sons audibles. Un humain ne l'entend pas.",
+      "verification": "50 000 > 20 000 ; ultrasons = fréquence supérieure à 20 000 Hz.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un infrason est un son dont la fréquence est :",
+      "choix": [
+        "inférieure à 20 Hz",
+        "supérieure à 20 000 Hz",
+        "comprise entre 20 Hz et 20 000 Hz",
+        "égale à 340 Hz"
+      ],
+      "reponse": "inférieure à 20 Hz",
+      "indice": "« Infra » veut dire « en dessous ».",
+      "explication": "Un infrason a une fréquence inférieure à 20 Hz : l'oreille humaine ne l'entend pas.",
+      "verification": "Infrason : f < 20 Hz ; audible : 20 Hz à 20 000 Hz ; ultrason : f > 20 000 Hz. 340 est la vitesse du son en m/s, pas une fréquence.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-N-014",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-PC-31",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Relie chaque signal à son information.",
+      "paires": [
+        [
+          "Une sirène de pompiers",
+          "un véhicule d'urgence arrive"
+        ],
+        [
+          "Un feu rouge",
+          "les voitures doivent s'arrêter"
+        ],
+        [
+          "La sonnerie du collège",
+          "un cours commence ou se termine"
+        ],
+        [
+          "Le faisceau d'un phare",
+          "une côte est proche"
+        ]
+      ],
+      "indice": "Chaque signal, sonore ou lumineux, transporte un message.",
+      "explication": "La sirène (son) annonce un véhicule d'urgence, le feu rouge (lumière) demande de s'arrêter, la sonnerie (son) rythme la journée, le phare (lumière) signale la côte aux bateaux.",
+      "verification": "Le son et la lumière permettent d'émettre et de transporter un signal, donc une information (programme cycle 4). Les quatre associations sont des usages courants sans ambiguïté.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-N-015",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-31",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le son et la lumière peuvent servir à transporter une information.",
+      "reponse": true,
+      "indice": "Pense à une voix qui parle ou à un feu tricolore.",
+      "explication": "Vrai : une voix (son) ou un feu tricolore (lumière) transportent des messages.",
+      "verification": "Programme cycle 4 : le son et la lumière permettent d'émettre et de transporter un signal, donc une information.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-31",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Quel signal est lumineux ?",
+      "enonce": "Lequel de ces signaux transporte son information avec de la lumière ?",
+      "choix": [
+        "Un feu tricolore",
+        "Une sirène de pompiers",
+        "Une sonnerie de téléphone",
+        "Un klaxon"
+      ],
+      "reponse": "Un feu tricolore",
+      "indice": "Les autres se perçoivent avec les oreilles.",
+      "explication": "Le feu tricolore envoie des signaux de lumière (rouge, orange, vert). La sirène, la sonnerie et le klaxon sont des signaux sonores.",
+      "verification": "Feu tricolore : lumière ; sirène, sonnerie, klaxon : son.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-N-017",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Écris la durée, en secondes.",
+      "enonce": "Un orage éclate à 1 700 m de toi. Combien de secondes passent entre l'éclair et le tonnerre (vitesse du son : 340 m/s, lumière considérée comme instantanée) ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "t = d ÷ v.",
+      "explication": [
+        "t = d ÷ v",
+        "t = 1 700 m ÷ 340 m/s",
+        "t = 5 s"
+      ],
+      "verification": "1 700 ÷ 340 = 5 ; contrôle : 340 × 5 = 1 700.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-N-018",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Écoute, puis choisis la distance.",
+      "texteOral": "Un orage gronde. Je compte quatre secondes entre l'éclair et le tonnerre. Le son avance à trois cent quarante mètres par seconde. À quelle distance est l'éclair ?",
+      "langue": "fr",
+      "choix": [
+        "1 360 m",
+        "85 m",
+        "344 m",
+        "4 m"
+      ],
+      "reponse": "1 360 m",
+      "indice": "Distance = vitesse × durée.",
+      "explication": [
+        "d = v × t",
+        "d = 340 m/s × 4 s = 1 360 m"
+      ],
+      "verification": "340 × 4 = 1 360 m. Pièges : 340 ÷ 4 = 85 ; 340 + 4 = 344 ; 4 = la durée seule.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-N-019",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "3E-PC-31",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Écoute, puis choisis la bonne réponse.",
+      "texteOral": "La nuit, un phare envoie des éclats de lumière vers la mer. Que fait le phare pour les bateaux ?",
+      "langue": "fr",
+      "choix": [
+        "Il signale la côte avec de la lumière",
+        "Il fabrique des ultrasons",
+        "Il chauffe l'eau de la mer",
+        "Il envoie des infrasons"
+      ],
+      "reponse": "Il signale la côte avec de la lumière",
+      "indice": "Un phare se voit de loin, même la nuit.",
+      "explication": "Le phare envoie un signal lumineux : les marins savent ainsi qu'une côte ou des rochers sont proches.",
+      "verification": "Usage courant : le phare est un signal lumineux qui transporte une information de position (programme cycle 4 : le signal lumineux transporte une information).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-N-020",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Range ces vitesses, de la plus petite à la plus grande.",
+      "ordre": [
+        "Piéton : 5 km/h",
+        "Voiture : 100 km/h",
+        "Avion de ligne : 900 km/h",
+        "Son dans l'air : 340 m/s",
+        "Lumière : 300 000 km/s"
+      ],
+      "indice": "Convertis 340 m/s en km/h : × 3,6.",
+      "explication": [
+        "340 m/s × 3,6 = 1 224 km/h : plus rapide qu'un avion de ligne",
+        "La lumière (300 000 km/s) est de très loin la plus rapide"
+      ],
+      "verification": "340 × 3,6 = 1 224 km/h > 900 km/h ; 300 000 km/s = 1,08 × 10⁹ km/h. Ordre : 5 < 100 < 900 < 1 224 < 1,08 × 10⁹ km/h.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Écris la distance, en kilomètres.",
+      "enonce": "On compte 6 s entre l'éclair et le tonnerre. À quelle distance est l'orage, en kilomètres ? (Son : 340 m/s ; lumière instantanée.)",
+      "reponse": "2,04",
+      "reponsesAcceptees": [
+        "2,04"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule d'abord en mètres, puis convertis en kilomètres.",
+      "explication": [
+        "d = 340 m/s × 6 s = 2 040 m",
+        "2 040 m = 2,04 km"
+      ],
+      "verification": "340 × 6 = 2 040 m ; 2 040 ÷ 1 000 = 2,04 km.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Écris la profondeur, en mètres.",
+      "enonce": "Un sonar de bateau envoie un son dans l'eau. L'écho du fond revient 4 s plus tard. Le son va à 1 500 m/s dans l'eau. Quelle est la profondeur, en mètres ?",
+      "reponse": "3000",
+      "reponsesAcceptees": [
+        "3000"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le son fait un aller-retour : il parcourt deux fois la profondeur.",
+      "explication": [
+        "Distance totale : 1 500 m/s × 4 s = 6 000 m",
+        "C'est un aller-retour : profondeur = 6 000 m ÷ 2 = 3 000 m"
+      ],
+      "verification": "1 500 × 4 = 6 000 ; 6 000 ÷ 2 = 3 000 m. Erreur classique : répondre 6 000 m (aller-retour oublié).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Choisis la profondeur.",
+      "enonce": "Un sonar reçoit l'écho du fond 2 s après l'émission. Vitesse du son dans l'eau : 1 500 m/s. Quelle est la profondeur ?",
+      "choix": [
+        "1 500 m",
+        "3 000 m",
+        "750 m",
+        "6 000 m"
+      ],
+      "reponse": "1 500 m",
+      "indice": "N'oublie pas que le son va jusqu'au fond puis revient.",
+      "explication": [
+        "Aller-retour : 1 500 × 2 = 3 000 m",
+        "Profondeur : 3 000 ÷ 2 = 1 500 m"
+      ],
+      "verification": "1 500 × 2 = 3 000 ; ÷ 2 = 1 500 m. Pièges : 3 000 (aller-retour oublié), 750 (division par 4), 6 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Écris la distance de la montagne, en mètres.",
+      "enonce": "Tu cries face à une montagne et tu entends l'écho 3 s plus tard. Le son va à 340 m/s dans l'air. À quelle distance est la montagne, en mètres ?",
+      "reponse": "510",
+      "reponsesAcceptees": [
+        "510"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le son va jusqu'à la montagne et revient.",
+      "explication": [
+        "Distance parcourue : 340 × 3 = 1 020 m (aller-retour)",
+        "Distance de la montagne : 1 020 ÷ 2 = 510 m"
+      ],
+      "verification": "340 × 3 = 1 020 ; 1 020 ÷ 2 = 510 m.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Écris la durée, en secondes.",
+      "enonce": "Un sonar est au-dessus d'un fond à 750 m de profondeur. Combien de secondes passent entre l'émission du son et le retour de l'écho (1 500 m/s dans l'eau) ?",
+      "reponse": "1",
+      "reponsesAcceptees": [
+        "1"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule la distance de l'aller-retour, puis divise par la vitesse.",
+      "explication": [
+        "Aller-retour : 750 × 2 = 1 500 m",
+        "t = d ÷ v = 1 500 m ÷ 1 500 m/s = 1 s"
+      ],
+      "verification": "750 × 2 = 1 500 ; 1 500 ÷ 1 500 = 1 s.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-B-006",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans l'espace, on entend l'explosion d'un vaisseau comme dans un film.",
+      "reponse": false,
+      "indice": "Que contient l'espace entre les étoiles ?",
+      "explication": "Faux : l'espace est (presque) vide, le son ne peut pas s'y propager. On ne l'entendrait pas.",
+      "verification": "Le son a besoin d'un milieu matériel ; il ne se propage pas dans le vide (programme cycle 4).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-31",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une fibre optique permet de transmettre des informations (téléphone, internet). Que transporte-t-elle ?",
+      "choix": [
+        "De la lumière",
+        "Du son",
+        "De l'eau",
+        "Du vent"
+      ],
+      "reponse": "De la lumière",
+      "indice": "Optique veut dire « qui concerne la lumière ».",
+      "explication": "Dans une fibre optique, l'information voyage sous forme de signaux lumineux guidés dans un fil de verre ou de plastique.",
+      "verification": "Fibre optique : transmission de signaux lumineux (usage courant, illustre « la lumière transporte une information »).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Écris la durée, en secondes.",
+      "enonce": "La distance Terre-Soleil est d'environ 150 000 000 km. La lumière va à 300 000 km/s. Combien de secondes la lumière du Soleil met-elle pour arriver sur Terre ?",
+      "reponse": "500",
+      "reponsesAcceptees": [
+        "500"
+      ],
+      "clavier": "chiffres",
+      "indice": "t = d ÷ v.",
+      "explication": [
+        "t = d ÷ v",
+        "t = 150 000 000 km ÷ 300 000 km/s = 500 s",
+        "500 s ≈ 8 min 20 s"
+      ],
+      "verification": "150 000 000 ÷ 300 000 = 500 ; 500 = 8 × 60 + 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Écris la durée, en secondes.",
+      "enonce": "La Lune est à environ 384 000 km de la Terre. Combien de secondes la lumière met-elle pour faire ce trajet (300 000 km/s) ?",
+      "reponse": "1,28",
+      "reponsesAcceptees": [
+        "1,28"
+      ],
+      "clavier": "chiffres",
+      "indice": "t = d ÷ v, avec la distance en kilomètres et la vitesse en km/s.",
+      "explication": [
+        "t = 384 000 km ÷ 300 000 km/s",
+        "t = 1,28 s"
+      ],
+      "verification": "384 000 ÷ 300 000 = 384 ÷ 300 = 1,28 ; contrôle : 300 000 × 1,28 = 384 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-B-010",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Écris la distance, en kilomètres.",
+      "enonce": "Quelle distance la lumière parcourt-elle en 1 minute (300 000 km/s), en kilomètres ?",
+      "reponse": "18000000",
+      "reponsesAcceptees": [
+        "18000000"
+      ],
+      "clavier": "chiffres",
+      "indice": "1 minute = 60 secondes.",
+      "explication": [
+        "d = v × t",
+        "d = 300 000 km/s × 60 s = 18 000 000 km"
+      ],
+      "verification": "300 000 × 60 = 18 000 000 km.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-B-011",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une année-lumière est une unité de durée : c'est un an.",
+      "reponse": false,
+      "indice": "Regarde ce que la lumière fait en un an.",
+      "explication": "Faux : l'année-lumière est une unité de distance, celle que la lumière parcourt en un an, soit environ 9,5 × 10¹² km.",
+      "verification": "1 a.l. = 300 000 km/s × 31 557 600 s ≈ 9,47 × 10¹² km (9,46 × 10¹² avec c = 299 792 km/s).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Choisis la durée.",
+      "enonce": "Une étoile est à 8 années-lumière de la Terre. Combien de temps sa lumière met-elle pour nous arriver ?",
+      "choix": [
+        "8 ans",
+        "8 secondes",
+        "8 jours",
+        "8 000 ans"
+      ],
+      "reponse": "8 ans",
+      "indice": "Une année-lumière, c'est la distance que la lumière fait en un an.",
+      "explication": "À 8 années-lumière, la lumière a voyagé pendant 8 ans avant d'arriver sur Terre.",
+      "verification": "Définition : n années-lumière = distance parcourue par la lumière en n ans.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-31",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un message peut être envoyé en code Morse avec des éclairs de lampe de poche ou avec des sons courts et longs.",
+      "reponse": true,
+      "indice": "Le code Morse est une suite de signaux courts et longs.",
+      "explication": "Vrai : la lumière (éclairs) comme le son (bips) peuvent porter le même message codé.",
+      "verification": "Programme cycle 4 : son et lumière peuvent transporter un signal, donc une information ; le code Morse se transmet par lumière ou par son.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Choisis l'explication.",
+      "enonce": "Pendant un orage, pourquoi voit-on l'éclair avant d'entendre le tonnerre ?",
+      "choix": [
+        "La lumière va beaucoup plus vite que le son",
+        "Le son part plus tard que la lumière",
+        "L'éclair est plus fort que le tonnerre",
+        "Le son ne se propage pas dans l'air"
+      ],
+      "reponse": "La lumière va beaucoup plus vite que le son",
+      "indice": "Compare 300 000 km/s et 340 m/s.",
+      "explication": "Éclair et tonnerre naissent au même instant, mais la lumière (300 000 km/s) arrive presque instantanément alors que le son (340 m/s) met plusieurs secondes.",
+      "verification": "300 000 km/s = 300 000 000 m/s, soit près de 900 000 fois 340 m/s (882 353). Les deux signaux partent en même temps.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-B-015",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Complète la phrase.",
+      "texte": "Un son est audible pour l'humain si sa fréquence est comprise entre ___ Hz et ___ Hz.",
+      "etiquettes": [
+        "20",
+        "20 000",
+        "340",
+        "200 000"
+      ],
+      "reponses": [
+        "20",
+        "20 000"
+      ],
+      "indice": "Pense aux sons les plus graves et aux sons les plus aigus que l'oreille humaine peut encore entendre.",
+      "explication": "L'oreille humaine entend les sons de 20 Hz à 20 000 Hz.",
+      "verification": "Domaine audible : 20 Hz à 20 000 Hz. 340 est la vitesse du son en m/s ; 200 000 est hors sujet.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-B-016",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Écris la fréquence, en hertz.",
+      "enonce": "Un diapason fait 880 vibrations en 2 secondes. Quelle est sa fréquence, en hertz ?",
+      "reponse": "440",
+      "reponsesAcceptees": [
+        "440"
+      ],
+      "clavier": "chiffres",
+      "indice": "La fréquence, c'est le nombre de vibrations en 1 seconde.",
+      "explication": [
+        "f = nombre de vibrations ÷ durée",
+        "f = 880 ÷ 2 = 440 Hz"
+      ],
+      "verification": "880 ÷ 2 = 440 Hz (c'est la note « la » du diapason).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une échographie permet de voir un bébé dans le ventre de sa mère. Quels sons utilise-t-elle ?",
+      "choix": [
+        "Des ultrasons",
+        "Des infrasons",
+        "Des sons très graves audibles",
+        "De la lumière visible"
+      ],
+      "reponse": "Des ultrasons",
+      "indice": "Ces sons sont trop aigus pour être entendus.",
+      "explication": "L'échographie envoie des ultrasons (fréquence supérieure à 20 000 Hz) et analyse les échos : on n'entend rien.",
+      "verification": "L'échographie médicale utilise des ultrasons (de l'ordre du mégahertz).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-B-018",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les éléphants communiquent aussi avec des infrasons, que l'oreille humaine n'entend pas.",
+      "reponse": true,
+      "indice": "Infra = en dessous de 20 Hz.",
+      "explication": "Vrai : les éléphants émettent des grondements très graves, en partie infrasonores, qui portent très loin.",
+      "verification": "Fait documenté : les grondements des éléphants comprennent des infrasons (fréquences de l'ordre de 14 à 35 Hz).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Écris la fréquence, en hertz.",
+      "enonce": "Un son a une fréquence de 2,5 kHz (kilohertz). Quelle est sa fréquence, en hertz ?",
+      "reponse": "2500",
+      "reponsesAcceptees": [
+        "2500"
+      ],
+      "clavier": "chiffres",
+      "indice": "« kilo » veut dire mille.",
+      "explication": [
+        "1 kHz = 1 000 Hz",
+        "2,5 kHz = 2,5 × 1 000 Hz = 2 500 Hz"
+      ],
+      "verification": "2,5 × 1 000 = 2 500. Ce son est audible (entre 20 et 20 000 Hz).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-B-020",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 4 « Des signaux pour observer et communiquer », connaissances et compétences associées",
+      "consigne": "Range ces sons, de la fréquence la plus basse à la plus haute.",
+      "ordre": [
+        "5 Hz",
+        "200 Hz",
+        "15 000 Hz",
+        "40 000 Hz"
+      ],
+      "indice": "Compare les nombres en hertz.",
+      "explication": "5 Hz (infrason) < 200 Hz (audible) < 15 000 Hz (audible) < 40 000 Hz (ultrason).",
+      "verification": "5 < 200 < 15 000 < 40 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-F-001",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Ondes et signaux » (Émission et perception d'un son) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 4",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la fréquence, en hertz.",
+      "enonce": "La période d'un signal sonore est T = 0,005 s. Quelle est sa fréquence, en hertz ? (f = 1 ÷ T)",
+      "reponse": "200",
+      "reponsesAcceptees": [
+        "200"
+      ],
+      "clavier": "chiffres",
+      "indice": "f = 1 ÷ T.",
+      "explication": [
+        "f = 1 ÷ T",
+        "f = 1 ÷ 0,005 s = 200 Hz"
+      ],
+      "verification": "1 ÷ 0,005 = 200 ; contrôle : 200 × 0,005 = 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Ondes et signaux » (Émission et perception d'un son) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 4",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la période, en secondes.",
+      "enonce": "Un son a une fréquence de 50 Hz. Quelle est sa période T, en secondes ? (T = 1 ÷ f)",
+      "reponse": "0,02",
+      "reponsesAcceptees": [
+        "0,02"
+      ],
+      "clavier": "chiffres",
+      "indice": "T = 1 ÷ f.",
+      "explication": [
+        "T = 1 ÷ f",
+        "T = 1 ÷ 50 Hz = 0,02 s"
+      ],
+      "verification": "1 ÷ 50 = 0,02 ; contrôle : 50 × 0,02 = 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Ondes et signaux » (Émission et perception d'un son) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 4",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la fréquence.",
+      "enonce": "Un signal sonore a une période T = 2 ms (millisecondes). Quelle est sa fréquence ?",
+      "choix": [
+        "500 Hz",
+        "2 Hz",
+        "0,5 Hz",
+        "2 000 Hz"
+      ],
+      "reponse": "500 Hz",
+      "indice": "Convertis d'abord 2 ms en secondes, puis f = 1 ÷ T.",
+      "explication": [
+        "2 ms = 0,002 s",
+        "f = 1 ÷ 0,002 = 500 Hz"
+      ],
+      "verification": "1 ÷ 0,002 = 500. Pièges : 2 (oublier la conversion), 0,5 (T = 2 s), 2 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Ondes et signaux » (Émission et perception d'un son) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 4",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la période, en millisecondes.",
+      "enonce": "Un son a une fréquence de 250 Hz. Quelle est sa période, en millisecondes (ms) ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule T en secondes, puis convertis : 1 s = 1 000 ms.",
+      "explication": [
+        "T = 1 ÷ 250 = 0,004 s",
+        "0,004 s = 4 ms"
+      ],
+      "verification": "1 ÷ 250 = 0,004 ; 0,004 × 1 000 = 4 ms.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-F-005",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Ondes et signaux » (Émission et perception d'un son) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 4",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un son aigu a une fréquence plus élevée qu'un son grave.",
+      "reponse": true,
+      "indice": "Une note aiguë « vibre » vite.",
+      "explication": "Vrai : plus la fréquence est élevée, plus le son est aigu ; plus elle est basse, plus le son est grave.",
+      "verification": "Programme de 2de : lien entre fréquence et hauteur d'un son.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Ondes et signaux » (Émission et perception d'un son) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 4",
+      "notionSuperieure": "2de",
+      "consigne": "Qu'est-ce qui les distingue ?",
+      "enonce": "Une flûte et une guitare jouent la même note (même fréquence). Pourtant on reconnaît chaque instrument. Qu'est-ce qui les distingue ?",
+      "choix": [
+        "Le timbre (la forme du signal)",
+        "La fréquence",
+        "La période",
+        "La vitesse du son"
+      ],
+      "reponse": "Le timbre (la forme du signal)",
+      "indice": "Fréquence et période sont identiques, puisque la note est la même.",
+      "explication": "Le timbre dépend de la forme du signal sonore : deux instruments peuvent jouer la même note avec des formes de signal différentes.",
+      "verification": "Programme de 2de : lien entre forme du signal et timbre. La vitesse du son dépend du milieu, pas de l'instrument.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-F-007",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Ondes et signaux » (Émission et perception d'un son) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 4",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un son plus fort (d'amplitude plus grande) a forcément une fréquence plus élevée.",
+      "reponse": false,
+      "indice": "Monter le volume change-t-il la note jouée ?",
+      "explication": "Faux : l'amplitude est liée à l'intensité sonore (le son est plus fort), la fréquence à la hauteur (aigu ou grave). Ce sont deux choses indépendantes.",
+      "verification": "Programme de 2de : lien qualitatif entre amplitude, intensité sonore et niveau sonore ; hauteur = fréquence.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-F-008",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Ondes et signaux » (Émission et perception d'un son) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 4",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque grandeur à sa définition.",
+      "paires": [
+        [
+          "Période T",
+          "durée d'un motif du signal, en secondes"
+        ],
+        [
+          "Fréquence f",
+          "nombre de motifs par seconde, en hertz"
+        ],
+        [
+          "Niveau d'intensité sonore",
+          "se mesure en décibels (dB)"
+        ],
+        [
+          "Timbre",
+          "dépend de la forme du signal"
+        ]
+      ],
+      "indice": "T se mesure en secondes, f en hertz (1 Hz = 1 motif par seconde).",
+      "explication": "La période est la durée d'un motif, la fréquence le nombre de motifs par seconde (f = 1 ÷ T), le niveau sonore se mesure en décibels, le timbre dépend de la forme du signal.",
+      "verification": "Programme de 2de, « Ondes et signaux » : période, fréquence, échelle des niveaux d'intensité sonore, timbre.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Ondes et signaux » (Émission et perception d'un son) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 4",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Plus le niveau d'intensité sonore, en décibels (dB), est élevé, plus le son est intense, donc fort.",
+      "reponse": true,
+      "indice": "Un concert très bruyant a un niveau en dB plus élevé qu'une bibliothèque.",
+      "explication": "Vrai : le niveau d'intensité sonore augmente avec l'intensité du son ; un niveau élevé est un son fort.",
+      "verification": "Programme de 2de : exploiter une échelle de niveaux d'intensité sonore (lien qualitatif seulement).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Ondes et signaux » (Vision et image) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 4",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis l'angle de réflexion.",
+      "enonce": "Un rayon lumineux arrive sur un miroir plan avec un angle d'incidence de 35° (mesuré par rapport à la normale au miroir). Quel est l'angle de réflexion ?",
+      "choix": [
+        "35°",
+        "55°",
+        "70°",
+        "145°"
+      ],
+      "reponse": "35°",
+      "indice": "Loi de la réflexion : les deux angles sont égaux.",
+      "explication": "Selon la loi de la réflexion, l'angle de réflexion est égal à l'angle d'incidence : 35°.",
+      "verification": "Lois de Snell-Descartes (réflexion) : angle de réflexion = angle d'incidence = 35°. Pièges : 55° = 90° − 35° ; 70° = 2 × 35° ; 145° = 180° − 35°.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Ondes et signaux » (Vision et image) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 4",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un rayon lumineux passe de l'air dans le verre (indice plus grand que celui de l'air), avec une incidence oblique. Dans le verre, le rayon :",
+      "choix": [
+        "se rapproche de la normale",
+        "s'éloigne de la normale",
+        "n'est pas dévié",
+        "revient en arrière"
+      ],
+      "reponse": "se rapproche de la normale",
+      "indice": "Utilise n₁ × sin θ₁ = n₂ × sin θ₂ : si n₂ est plus grand, sin θ₂ est plus petit.",
+      "explication": "Comme n₂ > n₁, sin θ₂ < sin θ₁ : l'angle θ₂ est plus petit que θ₁, donc le rayon se rapproche de la normale.",
+      "verification": "Loi de Snell-Descartes de la réfraction : n₁ sin θ₁ = n₂ sin θ₂ ; n₂ > n₁ ⇒ θ₂ < θ₁ (angles entre 0° et 90°).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-F-012",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Ondes et signaux » (Vision et image) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 4",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la valeur de sin θ₂.",
+      "enonce": "Un rayon passe de l'air (n₁ = 1) dans un milieu transparent d'indice n₂ = 2, avec un angle d'incidence θ₁ = 30° (sin 30° = 0,5). Quelle est la valeur de sin θ₂ ? (n₁ × sin θ₁ = n₂ × sin θ₂)",
+      "reponse": "0,25",
+      "reponsesAcceptees": [
+        "0,25"
+      ],
+      "clavier": "chiffres",
+      "indice": "Isole sin θ₂ : sin θ₂ = (n₁ × sin θ₁) ÷ n₂.",
+      "explication": [
+        "1 × 0,5 = 2 × sin θ₂",
+        "sin θ₂ = 0,5 ÷ 2 = 0,25"
+      ],
+      "verification": "0,5 ÷ 2 = 0,25.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-F-013",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Ondes et signaux » (Vision et image) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 4",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la valeur de sin θ₂.",
+      "enonce": "Un rayon passe du verre (n₁ = 1,5) dans l'air (n₂ = 1). Son angle d'incidence θ₁ vérifie sin θ₁ = 0,4. Quelle est la valeur de sin θ₂ ? (n₁ × sin θ₁ = n₂ × sin θ₂)",
+      "reponse": "0,6",
+      "reponsesAcceptees": [
+        "0,6"
+      ],
+      "clavier": "chiffres",
+      "indice": "sin θ₂ = (n₁ × sin θ₁) ÷ n₂, avec n₂ = 1.",
+      "explication": [
+        "1,5 × 0,4 = 1 × sin θ₂",
+        "sin θ₂ = 0,6"
+      ],
+      "verification": "1,5 × 0,4 = 0,6 (< 1 : le rayon sort dans l'air).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Ondes et signaux » (Vision et image) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 4",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un faisceau de lumière blanche traverse un prisme. Que se passe-t-il ?",
+      "choix": [
+        "La lumière se décompose en lumières colorées (dispersion)",
+        "La lumière reste blanche",
+        "La lumière devient invisible",
+        "La lumière s'arrête dans le prisme"
+      ],
+      "reponse": "La lumière se décompose en lumières colorées (dispersion)",
+      "indice": "Pense à l'arc-en-ciel.",
+      "explication": "Le prisme dévie différemment chaque couleur : la lumière blanche se disperse en un spectre de lumières colorées.",
+      "verification": "Programme de 2de : dispersion de la lumière blanche par un prisme.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Ondes et signaux » (Vision et image) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 4",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel type de spectre donne un filament d'ampoule à incandescence (un corps chaud) ?",
+      "choix": [
+        "Un spectre continu",
+        "Un spectre de raies",
+        "Un spectre vide",
+        "Une seule raie"
+      ],
+      "reponse": "Un spectre continu",
+      "indice": "Le spectre d'un corps chaud contient toutes les couleurs.",
+      "explication": "Un corps chaud (filament, fer rougi) émet un spectre continu, avec toutes les couleurs.",
+      "verification": "Programme de 2de : spectres d'émission continus d'origine thermique et spectres de raies.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-F-016",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Ondes et signaux » (Vision et image) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 4",
+      "notionSuperieure": "2de",
+      "consigne": "Trie ces sources selon leur spectre.",
+      "bacs": [
+        "Spectre continu",
+        "Spectre de raies"
+      ],
+      "cartes": [
+        {
+          "texte": "Filament d'une ampoule à incandescence",
+          "bac": "Spectre continu"
+        },
+        {
+          "texte": "Barre de fer chauffée au rouge",
+          "bac": "Spectre continu"
+        },
+        {
+          "texte": "Lampe à vapeur de sodium",
+          "bac": "Spectre de raies"
+        },
+        {
+          "texte": "Lampe spectrale à hydrogène",
+          "bac": "Spectre de raies"
+        }
+      ],
+      "indice": "Un corps solide chaud émet toutes les couleurs ; un gaz excité n'émet que quelques raies.",
+      "explication": "Les corps chauds émettent un spectre continu. Les lampes à gaz émettent un spectre de raies colorées sur fond noir.",
+      "verification": "Programme de 2de : spectres continus d'origine thermique (corps chaud) et spectres de raies (gaz excité).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-F-017",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-29",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Ondes et signaux » (Vision et image) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 4",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Des rayons lumineux parallèles à l'axe d'une lentille mince convergente la traversent. Ils convergent :",
+      "choix": [
+        "au foyer image de la lentille",
+        "au centre optique",
+        "au sommet de la lentille",
+        "à l'infini"
+      ],
+      "reponse": "au foyer image de la lentille",
+      "indice": "C'est le point qui définit la distance focale.",
+      "explication": "Une lentille convergente fait converger les rayons parallèles à son axe en un point : le foyer image. Sa distance à la lentille est la distance focale.",
+      "verification": "Programme de 2de : lentille mince convergente, foyers, distance focale.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P12-F-020",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-30",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Ondes et signaux » (Émission et perception d'un son) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 4",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la fréquence, en hertz.",
+      "enonce": "Sur l'écran d'un oscilloscope, on compte 4 motifs identiques en 0,01 s. Quelle est la fréquence du son, en hertz ?",
+      "reponse": "400",
+      "reponsesAcceptees": [
+        "400"
+      ],
+      "clavier": "chiffres",
+      "indice": "La fréquence, c'est le nombre de motifs par seconde.",
+      "explication": [
+        "Période : 0,01 ÷ 4 = 0,0025 s",
+        "f = 1 ÷ 0,0025 = 400 Hz"
+      ],
+      "verification": "0,01 ÷ 4 = 0,0025 ; 1 ÷ 0,0025 = 400 ; contrôle : 4 motifs en 0,01 s → 400 motifs en 1 s.",
+      "statut": "relu"
+    }
+  ]
+}
