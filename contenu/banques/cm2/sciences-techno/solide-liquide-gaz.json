@@ -1,0 +1,1373 @@
+{
+  "plateau": {
+    "id": "cm2-sciences-techno-solide-liquide-gaz",
+    "titre": "Solide, liquide, gaz",
+    "niveau": "cm2",
+    "matiere": "sciences-techno",
+    "attendus": [
+      "CM2-ST-01",
+      "CM2-ST-02",
+      "CM2-ST-03",
+      "CM2-ST-04",
+      "CM2-ST-08",
+      "CM2-ST-09",
+      "CM2-ST-10",
+      "CM2-ST-11"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-ST-P01-N-001",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-01",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Propriétés de la matière »",
+      "consigne": "Range chaque matériau : directement dans la nature, ou fabriqué par l'être humain ?",
+      "indice": "Un matériau fabriqué demande une transformation : on ne le ramasse pas tel quel.",
+      "explication": "La branche, le caillou et le sable existent dans la nature. Le plastique, le verre et le béton sont fabriqués par l'être humain.",
+      "verification": "Naturels : bois (branche), pierre (caillou), sable ; fabriqués : plastique (le plus souvent issu du pétrole), verre (fondu à partir de sable), béton (ciment, sable, graviers, eau).",
+      "statut": "relu",
+      "bacs": [
+        "Dans la nature",
+        "Fabriqué"
+      ],
+      "cartes": [
+        {
+          "texte": "une branche d'arbre",
+          "bac": "Dans la nature"
+        },
+        {
+          "texte": "un caillou",
+          "bac": "Dans la nature"
+        },
+        {
+          "texte": "du sable",
+          "bac": "Dans la nature"
+        },
+        {
+          "texte": "le plastique",
+          "bac": "Fabriqué"
+        },
+        {
+          "texte": "le verre",
+          "bac": "Fabriqué"
+        },
+        {
+          "texte": "le béton",
+          "bac": "Fabriqué"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P01-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-01",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Propriétés de la matière »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le plastique est un matériau…",
+      "indice": "Personne ne ramasse du plastique dans une forêt.",
+      "explication": "Le plastique est fabriqué par l'être humain, le plus souvent à partir de pétrole. On ne le trouve pas tel quel dans la nature.",
+      "verification": "Les matières plastiques sont fabriquées industriellement (le plus souvent à partir du pétrole).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "fabriqué par l'être humain",
+        "directement disponible dans la nature"
+      ],
+      "reponse": "fabriqué par l'être humain"
+    },
+    {
+      "id": "CM2-ST-P01-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-01",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Propriétés de la matière »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le béton est un matériau directement disponible dans la nature.",
+      "indice": "Pour faire du béton, on mélange du ciment, du sable, des graviers et de l'eau.",
+      "explication": "Faux : le béton est fabriqué par l'être humain en mélangeant du ciment, du sable, des graviers et de l'eau.",
+      "verification": "Béton = ciment + sable + graviers + eau, mélangés par l'être humain : matériau fabriqué.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P01-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-02",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Propriétés de la matière »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans quel état physique est l'eau qui coule du robinet ?",
+      "indice": "Remplis un verre, puis un bol : regarde ce qui arrive à sa forme.",
+      "explication": "L'eau du robinet est à l'état liquide : elle coule et prend la forme du récipient.",
+      "verification": "Eau du robinet à température ordinaire (entre 0 °C et 100 °C) : état liquide.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "solide",
+        "liquide",
+        "gazeux"
+      ],
+      "reponse": "liquide"
+    },
+    {
+      "id": "CM2-ST-P01-N-005",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-02",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Propriétés de la matière »",
+      "consigne": "Dans quel état physique est chaque matière ?",
+      "indice": "Un solide garde sa forme ; un liquide coule ; un gaz se répand partout.",
+      "explication": "Le bois et la pierre sont solides. Le lait et l'huile sont liquides. L'air du ballon et la vapeur d'eau sont des gaz.",
+      "verification": "Bois, pierre : solides ; lait, huile : liquides ; air, vapeur d'eau : gaz (à température ordinaire).",
+      "statut": "relu",
+      "bacs": [
+        "Solide",
+        "Liquide",
+        "Gaz"
+      ],
+      "cartes": [
+        {
+          "texte": "le bois",
+          "bac": "Solide"
+        },
+        {
+          "texte": "la pierre",
+          "bac": "Solide"
+        },
+        {
+          "texte": "le lait",
+          "bac": "Liquide"
+        },
+        {
+          "texte": "l'huile",
+          "bac": "Liquide"
+        },
+        {
+          "texte": "l'air d'un ballon gonflé",
+          "bac": "Gaz"
+        },
+        {
+          "texte": "la vapeur d'eau",
+          "bac": "Gaz"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P01-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-02",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Propriétés de la matière »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un liquide a une forme propre.",
+      "indice": "Quand on verse de l'eau dans un verre, puis dans un bol, que devient sa forme ?",
+      "explication": "Faux : un liquide n'a pas de forme propre, il prend la forme de son récipient. Il a un volume propre.",
+      "verification": "Définition du programme : liquide = volume propre et absence de forme propre.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P01-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-02",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Propriétés de la matière »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel état physique a une forme propre et un volume propre ?",
+      "indice": "Un caillou garde la même forme quand on le change de place.",
+      "explication": "Un solide a une forme propre et un volume propre.",
+      "verification": "Définition du programme : solide = forme et volume propres.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "l'état solide",
+        "l'état liquide",
+        "l'état gazeux"
+      ],
+      "reponse": "l'état solide"
+    },
+    {
+      "id": "CM2-ST-P01-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-02",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Propriétés de la matière »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel état physique a un volume propre mais pas de forme propre ?",
+      "indice": "Pense à l'eau qui change de forme selon le récipient mais ne change pas de quantité.",
+      "explication": "Un liquide a un volume propre mais pas de forme propre.",
+      "verification": "Définition du programme : liquide = volume propre et absence de forme propre.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "l'état solide",
+        "l'état liquide",
+        "l'état gazeux"
+      ],
+      "reponse": "l'état liquide"
+    },
+    {
+      "id": "CM2-ST-P01-N-009",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-02",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Propriétés de la matière »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un ballon bien gonflé est vide.",
+      "indice": "Qu'est-ce qui le rend rond et dur ?",
+      "explication": "Faux : le ballon est rempli d'air, qui est un gaz. L'air est de la matière, même si on ne le voit pas.",
+      "verification": "Erreur classique « un gaz n'est rien » : l'air est un mélange de gaz, de la matière.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P01-N-010",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-ST-02",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Propriétés de la matière »",
+      "consigne": "Relie chaque état à sa description.",
+      "indice": "Pour chaque état, demande-toi : a-t-il une forme propre ? un volume propre ?",
+      "explication": "Solide : forme et volume propres. Liquide : volume propre, pas de forme propre. Gaz : ni forme propre ni volume propre.",
+      "verification": "Définitions du programme (colonne fin de cours moyen).",
+      "statut": "relu",
+      "paires": [
+        [
+          "solide",
+          "forme propre et volume propre"
+        ],
+        [
+          "liquide",
+          "volume propre, pas de forme propre"
+        ],
+        [
+          "gaz",
+          "ni forme propre ni volume propre"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P01-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-02",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Propriétés de la matière »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On verse l'eau d'une bouteille dans un grand bol. Que garde l'eau ?",
+      "indice": "La quantité d'eau reste la même ; ce qui change, c'est sa place dans le récipient.",
+      "explication": "L'eau garde son volume (la même quantité) mais change de forme : elle épouse celle du bol.",
+      "verification": "Liquide : volume propre, pas de forme propre.",
+      "statut": "relu",
+      "choix": [
+        "son volume, mais pas sa forme",
+        "sa forme, mais pas son volume",
+        "sa forme et son volume"
+      ],
+      "reponse": "son volume, mais pas sa forme"
+    },
+    {
+      "id": "CM2-ST-P01-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Propriétés de la matière »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un glaçon posé sur une assiette dans une pièce chaude devient…",
+      "indice": "Il se transforme en flaque.",
+      "explication": "Le glaçon fond : il passe de l'état solide à l'état liquide.",
+      "verification": "Eau pure solide au-dessus de 0 °C : elle fond et devient liquide.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "de l'eau liquide",
+        "de la vapeur d'eau",
+        "de la glace plus dure"
+      ],
+      "reponse": "de l'eau liquide"
+    },
+    {
+      "id": "CM2-ST-P01-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Propriétés de la matière »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "On peut refaire de la glace avec l'eau d'un glaçon fondu.",
+      "indice": "Que se passe-t-il quand on remet de l'eau au congélateur ?",
+      "explication": "Vrai : le changement d'état est réversible. L'eau liquide remise au froid redevient de la glace.",
+      "verification": "Réversibilité des changements d'état (programme : « observer des changements d'état physique et leur réversibilité »).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P01-N-014",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Propriétés de la matière »",
+      "consigne": "On chauffe de plus en plus un morceau de glace. Range ses états dans l'ordre.",
+      "indice": "Au départ, la glace est dure. À la fin, l'eau est devenue invisible.",
+      "explication": "La glace (solide) fond en eau (liquide), puis l'eau chauffée se transforme en vapeur d'eau (gaz).",
+      "verification": "Chauffage de l'eau : solide, puis liquide, puis gaz.",
+      "statut": "relu",
+      "ordre": [
+        "de la glace (solide)",
+        "de l'eau (liquide)",
+        "de la vapeur d'eau (gaz)"
+      ]
+    },
+    {
+      "id": "CM2-ST-P01-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Propriétés de la matière »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On met un verre d'eau au congélateur. Après quelques heures, l'eau est…",
+      "indice": "Au congélateur, il fait très froid.",
+      "explication": "L'eau gèle : elle passe de l'état liquide à l'état solide, c'est de la glace.",
+      "verification": "Un congélateur est à environ −18 °C, en dessous de 0 °C : l'eau pure gèle.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "solide",
+        "liquide",
+        "gazeuse"
+      ],
+      "reponse": "solide"
+    },
+    {
+      "id": "CM2-ST-P01-N-016",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-04",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Propriétés de la matière »",
+      "consigne": "Dans quel état se trouve l'eau de chaque exemple ?",
+      "indice": "La neige se tient dans la main ; la pluie mouille ; la vapeur d'eau ne se voit pas.",
+      "explication": "La neige, le glacier et la grêle sont de l'eau solide. La pluie et la rivière sont de l'eau liquide. La vapeur d'eau de l'air est un gaz invisible.",
+      "verification": "États de l'eau dans la nature : glace, neige, grêle (solide) ; pluie, rivière (liquide) ; vapeur d'eau (gaz).",
+      "statut": "relu",
+      "bacs": [
+        "Solide",
+        "Liquide",
+        "Gaz"
+      ],
+      "cartes": [
+        {
+          "texte": "la neige",
+          "bac": "Solide"
+        },
+        {
+          "texte": "un glacier",
+          "bac": "Solide"
+        },
+        {
+          "texte": "la grêle",
+          "bac": "Solide"
+        },
+        {
+          "texte": "la pluie",
+          "bac": "Liquide"
+        },
+        {
+          "texte": "une rivière",
+          "bac": "Liquide"
+        },
+        {
+          "texte": "la vapeur d'eau de l'air",
+          "bac": "Gaz"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P01-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-04",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Propriétés de la matière »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Les nuages sont faits de…",
+      "indice": "La vapeur d'eau, elle, est invisible.",
+      "explication": "Un nuage est fait de minuscules gouttes d'eau liquide (ou de petits cristaux de glace). Ce n'est pas de la vapeur d'eau.",
+      "verification": "Erreur classique de la fiche (CM2-ST-04) : les nuages sont des gouttelettes d'eau liquide ou de glace ; la vapeur d'eau est invisible.",
+      "statut": "relu",
+      "choix": [
+        "minuscules gouttes d'eau",
+        "vapeur d'eau",
+        "fumée"
+      ],
+      "reponse": "minuscules gouttes d'eau"
+    },
+    {
+      "id": "CM2-ST-P01-N-018",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-04",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Propriétés de la matière »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "On peut voir la vapeur d'eau, qui est un gaz.",
+      "indice": "L'air de la pièce contient de la vapeur d'eau : la vois-tu ?",
+      "explication": "Faux : la vapeur d'eau est un gaz invisible. Ce qu'on voit au-dessus d'une casserole, ce sont de petites gouttes d'eau liquide.",
+      "verification": "Vapeur d'eau = eau à l'état gazeux, incolore et invisible.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P01-N-019",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-ST-04",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Propriétés de la matière »",
+      "consigne": "Relie chaque exemple à l'état de l'eau.",
+      "indice": "Pense à la forme de l'eau et à ce qu'on peut en voir.",
+      "explication": "Un glacier est de l'eau solide, la pluie est de l'eau liquide, la vapeur d'eau invisible dans l'air est de l'eau à l'état gazeux.",
+      "verification": "Glacier : glace (solide) ; pluie : gouttes (liquide) ; vapeur d'eau : gaz.",
+      "statut": "relu",
+      "paires": [
+        [
+          "un glacier",
+          "solide"
+        ],
+        [
+          "la pluie",
+          "liquide"
+        ],
+        [
+          "la vapeur d'eau invisible dans l'air",
+          "gaz"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P01-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-04",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Propriétés de la matière »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Sur le miroir de la salle de bains après une douche chaude, la buée est faite de…",
+      "indice": "Passe le doigt sur le miroir : il devient mouillé.",
+      "explication": "La buée est faite de petites gouttes d'eau liquide, formées quand la vapeur d'eau rencontre la surface froide.",
+      "verification": "Buée = fines gouttelettes d'eau liquide (erreur classique : la prendre pour de la vapeur).",
+      "statut": "relu",
+      "choix": [
+        "petites gouttes d'eau liquide",
+        "vapeur d'eau",
+        "petits cristaux de glace"
+      ],
+      "reponse": "petites gouttes d'eau liquide"
+    },
+    {
+      "id": "CM2-ST-P01-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « États et constitution de la matière — Propriétés de la matière » ; au-delà du socle (proposition du PO, fiche CM2 sciences et technologie, § 2)",
+      "consigne": "Quel est le nom du changement d'état ?",
+      "enonce": "De la glace devient de l'eau liquide.",
+      "indice": "Le solide devient liquide.",
+      "explication": "Le passage de l'état solide à l'état liquide s'appelle la fusion.",
+      "verification": "Solide → liquide : fusion.",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "choix": [
+        "la fusion",
+        "la solidification",
+        "la vaporisation",
+        "la condensation"
+      ],
+      "reponse": "la fusion"
+    },
+    {
+      "id": "CM2-ST-P01-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « États et constitution de la matière — Propriétés de la matière » ; au-delà du socle (proposition du PO, fiche CM2 sciences et technologie, § 2)",
+      "consigne": "Quel est le nom du changement d'état ?",
+      "enonce": "De l'eau liquide devient de la glace.",
+      "indice": "Le liquide devient solide.",
+      "explication": "Le passage de l'état liquide à l'état solide s'appelle la solidification.",
+      "verification": "Liquide → solide : solidification.",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "choix": [
+        "la fusion",
+        "la solidification",
+        "la vaporisation",
+        "la condensation"
+      ],
+      "reponse": "la solidification"
+    },
+    {
+      "id": "CM2-ST-P01-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « États et constitution de la matière — Propriétés de la matière » ; au-delà du socle (proposition du PO, fiche CM2 sciences et technologie, § 2)",
+      "consigne": "Quel est le nom du changement d'état ?",
+      "enonce": "De l'eau liquide devient de la vapeur d'eau.",
+      "indice": "Le liquide devient gaz.",
+      "explication": "Le passage de l'état liquide à l'état gazeux s'appelle la vaporisation.",
+      "verification": "Liquide → gaz : vaporisation.",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "choix": [
+        "la fusion",
+        "la solidification",
+        "la vaporisation",
+        "la condensation"
+      ],
+      "reponse": "la vaporisation"
+    },
+    {
+      "id": "CM2-ST-P01-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « États et constitution de la matière — Propriétés de la matière » ; au-delà du socle (proposition du PO, fiche CM2 sciences et technologie, § 2)",
+      "consigne": "Quel est le nom du changement d'état ?",
+      "enonce": "De la vapeur d'eau devient de l'eau liquide.",
+      "indice": "Le gaz devient liquide.",
+      "explication": "Le passage de l'état gazeux à l'état liquide s'appelle la condensation (en physique, on dit aussi liquéfaction).",
+      "verification": "Gaz → liquide : condensation (liquéfaction en physique).",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "choix": [
+        "la fusion",
+        "la solidification",
+        "la vaporisation",
+        "la condensation"
+      ],
+      "reponse": "la condensation"
+    },
+    {
+      "id": "CM2-ST-P01-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-04",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « États et constitution de la matière — Propriétés de la matière » ; au-delà du socle (proposition du PO, fiche CM2 sciences et technologie, § 2)",
+      "consigne": "Quel est le nom du changement d'état ?",
+      "enonce": "De la buée se forme sur une vitre froide.",
+      "indice": "La vapeur d'eau de l'air touche une surface froide.",
+      "explication": "La vapeur d'eau de l'air se transforme en petites gouttes liquides sur la vitre froide : c'est la condensation.",
+      "verification": "Vapeur d'eau (gaz) → gouttes (liquide) : condensation.",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "choix": [
+        "la fusion",
+        "la solidification",
+        "la vaporisation",
+        "la condensation"
+      ],
+      "reponse": "la condensation"
+    },
+    {
+      "id": "CM2-ST-P01-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « États et constitution de la matière — Propriétés de la matière » ; au-delà du socle (proposition du PO, fiche CM2 sciences et technologie, § 2)",
+      "consigne": "Quel est le nom du changement d'état ?",
+      "enonce": "Du linge mouillé sèche sur un fil.",
+      "indice": "L'eau du linge disparaît dans l'air.",
+      "explication": "L'eau liquide du linge passe à l'état de vapeur d'eau dans l'air : c'est une vaporisation (une évaporation).",
+      "verification": "Liquide → gaz : vaporisation.",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "choix": [
+        "la fusion",
+        "la solidification",
+        "la vaporisation",
+        "la condensation"
+      ],
+      "reponse": "la vaporisation"
+    },
+    {
+      "id": "CM2-ST-P01-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « États et constitution de la matière — Propriétés de la matière » ; au-delà du socle (proposition du PO, fiche CM2 sciences et technologie, § 2)",
+      "consigne": "Quel est le nom du changement d'état ?",
+      "enonce": "Un morceau de beurre fond dans une poêle chaude.",
+      "indice": "Le beurre est solide au départ.",
+      "explication": "Le beurre passe de l'état solide à l'état liquide : c'est la fusion.",
+      "verification": "Solide → liquide : fusion.",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "choix": [
+        "la fusion",
+        "la solidification",
+        "la vaporisation",
+        "la condensation"
+      ],
+      "reponse": "la fusion"
+    },
+    {
+      "id": "CM2-ST-P01-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-04",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « États et constitution de la matière — Propriétés de la matière » ; au-delà du socle (proposition du PO, fiche CM2 sciences et technologie, § 2)",
+      "consigne": "Quel est le nom du changement d'état ?",
+      "enonce": "Une flaque d'eau disparaît au soleil.",
+      "indice": "L'eau de la flaque ne s'infiltre pas : elle part dans l'air.",
+      "explication": "L'eau liquide de la flaque devient de la vapeur d'eau dans l'air : c'est une vaporisation (évaporation).",
+      "verification": "Liquide → gaz : vaporisation.",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "choix": [
+        "la fusion",
+        "la solidification",
+        "la vaporisation",
+        "la condensation"
+      ],
+      "reponse": "la vaporisation"
+    },
+    {
+      "id": "CM2-ST-P01-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-04",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « États et constitution de la matière — Propriétés de la matière » ; au-delà du socle (proposition du PO, fiche CM2 sciences et technologie, § 2)",
+      "consigne": "Quel est le nom du changement d'état ?",
+      "enonce": "Des gouttes d'eau apparaissent sur la paroi extérieure d'un verre d'eau glacée.",
+      "indice": "D'où vient cette eau ? Pas de l'intérieur du verre : elle est dans l'air.",
+      "explication": "La vapeur d'eau de l'air se transforme en gouttes liquides au contact du verre froid : c'est la condensation.",
+      "verification": "Vapeur d'eau de l'air (gaz) → gouttes (liquide) : condensation.",
+      "statut": "relu",
+      "choix": [
+        "la fusion",
+        "la solidification",
+        "la vaporisation",
+        "la condensation"
+      ],
+      "reponse": "la condensation"
+    },
+    {
+      "id": "CM2-ST-P01-B-010",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « États et constitution de la matière — Propriétés de la matière » ; au-delà du socle (proposition du PO, fiche CM2 sciences et technologie, § 2)",
+      "consigne": "Relie chaque nom de changement d'état à ce qui se passe.",
+      "indice": "Cherche d'abord l'état de départ, puis l'état d'arrivée.",
+      "explication": "Fusion : solide vers liquide. Solidification : liquide vers solide. Vaporisation : liquide vers gaz. Condensation : gaz vers liquide.",
+      "verification": "Vocabulaire des quatre changements d'état de l'eau.",
+      "statut": "relu",
+      "paires": [
+        [
+          "la fusion",
+          "solide vers liquide"
+        ],
+        [
+          "la solidification",
+          "liquide vers solide"
+        ],
+        [
+          "la vaporisation",
+          "liquide vers gaz"
+        ],
+        [
+          "la condensation",
+          "gaz vers liquide"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P01-B-011",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « États et constitution de la matière — Propriétés de la matière » ; au-delà du socle (proposition du PO, fiche CM2 sciences et technologie, § 2)",
+      "consigne": "Quel changement d'état se produit dans chaque situation ?",
+      "indice": "Pour chaque situation, trouve l'état de départ et l'état d'arrivée.",
+      "explication": "Glaçon et cire qui coulent : fusion. Eau au congélateur : solidification. Linge qui sèche et eau qui bout : vaporisation. Buée : condensation.",
+      "verification": "Glaçon, cire de bougie : solide → liquide ; eau au congélateur : liquide → solide ; linge qui sèche, eau qui bout : liquide → gaz ; buée : gaz → liquide.",
+      "statut": "relu",
+      "bacs": [
+        "Fusion",
+        "Solidification",
+        "Vaporisation",
+        "Condensation"
+      ],
+      "cartes": [
+        {
+          "texte": "un glaçon qui fond",
+          "bac": "Fusion"
+        },
+        {
+          "texte": "la cire d'une bougie qui devient liquide",
+          "bac": "Fusion"
+        },
+        {
+          "texte": "de l'eau mise au congélateur",
+          "bac": "Solidification"
+        },
+        {
+          "texte": "le linge qui sèche",
+          "bac": "Vaporisation"
+        },
+        {
+          "texte": "l'eau d'une casserole qui bout",
+          "bac": "Vaporisation"
+        },
+        {
+          "texte": "la buée sur un miroir froid",
+          "bac": "Condensation"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P01-B-012",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-ST-04",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « États et constitution de la matière — Propriétés de la matière » ; au-delà du socle (proposition du PO, fiche CM2 sciences et technologie, § 2)",
+      "consigne": "Range les étapes du cycle de l'eau dans l'ordre.",
+      "indice": "Tout commence quand le Soleil chauffe la mer.",
+      "explication": "L'eau de la mer s'évapore, la vapeur forme des nuages en se condensant, la pluie ou la neige tombe, puis l'eau revient à la mer par les rivières.",
+      "verification": "Cycle de l'eau : évaporation, condensation en nuages, précipitations, écoulement vers la mer.",
+      "statut": "relu",
+      "ordre": [
+        "Le Soleil chauffe la mer : l'eau s'évapore",
+        "La vapeur d'eau monte et forme des nuages",
+        "La pluie ou la neige tombe",
+        "L'eau coule dans les rivières jusqu'à la mer"
+      ]
+    },
+    {
+      "id": "CM2-ST-P01-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-04",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « États et constitution de la matière — Propriétés de la matière » ; au-delà du socle (proposition du PO, fiche CM2 sciences et technologie, § 2)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans le cycle de l'eau, quel changement d'état forme les gouttelettes d'un nuage ?",
+      "indice": "La vapeur d'eau monte et se refroidit.",
+      "explication": "En montant, la vapeur d'eau se refroidit et se transforme en gouttelettes liquides : c'est la condensation.",
+      "verification": "Nuage : vapeur d'eau (gaz) → gouttelettes (liquide) : condensation.",
+      "statut": "relu",
+      "choix": [
+        "la fusion",
+        "la solidification",
+        "la vaporisation",
+        "la condensation"
+      ],
+      "reponse": "la condensation"
+    },
+    {
+      "id": "CM2-ST-P01-B-014",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « États et constitution de la matière — Propriétés de la matière » ; au-delà du socle (proposition du PO, fiche CM2 sciences et technologie, § 2)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La vaporisation est le passage de l'état liquide à l'état gazeux.",
+      "indice": "Pense à l'eau qui bout dans une casserole.",
+      "explication": "Vrai : la vaporisation est le passage de liquide à gaz, comme l'eau qui bout ou le linge qui sèche.",
+      "verification": "Vaporisation : liquide → gaz.",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P01-B-015",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « États et constitution de la matière — Propriétés de la matière » ; au-delà du socle (proposition du PO, fiche CM2 sciences et technologie, § 2)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La solidification est le passage de l'état gazeux à l'état solide.",
+      "indice": "Quand l'eau gèle, de quel état part-elle ?",
+      "explication": "Faux : la solidification est le passage de l'état liquide à l'état solide, comme l'eau qui gèle.",
+      "verification": "Solidification : liquide → solide.",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P01-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-04",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « États et constitution de la matière — Propriétés de la matière » ; au-delà du socle (proposition du PO, fiche CM2 sciences et technologie, § 2)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Au printemps, la neige d'une montagne se transforme en eau. Quel est ce changement d'état ?",
+      "indice": "La neige est de l'eau solide.",
+      "explication": "La neige (solide) devient de l'eau liquide : c'est la fusion.",
+      "verification": "Neige : eau solide ; eau de fonte : liquide ; solide → liquide : fusion.",
+      "statut": "relu",
+      "choix": [
+        "la fusion",
+        "la solidification",
+        "la vaporisation",
+        "la condensation"
+      ],
+      "reponse": "la fusion"
+    },
+    {
+      "id": "CM2-ST-P01-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « États et constitution de la matière — Propriétés de la matière » ; au-delà du socle (proposition du PO, fiche CM2 sciences et technologie, § 2)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une flaque d'eau se transforme en glace pendant une nuit très froide. Quel est ce changement d'état ?",
+      "indice": "L'eau liquide devient solide.",
+      "explication": "L'eau liquide devient de la glace : c'est la solidification.",
+      "verification": "Liquide → solide : solidification.",
+      "statut": "relu",
+      "choix": [
+        "la fusion",
+        "la solidification",
+        "la vaporisation",
+        "la condensation"
+      ],
+      "reponse": "la solidification"
+    },
+    {
+      "id": "CM2-ST-P01-B-018",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « États et constitution de la matière — Propriétés de la matière » ; au-delà du socle (proposition du PO, fiche CM2 sciences et technologie, § 2)",
+      "consigne": "Complète avec les mots qui conviennent.",
+      "indice": "Un glaçon qui se transforme en eau, c'est le contraire de l'eau qui devient glace.",
+      "explication": "Quand la glace devient de l'eau liquide, c'est la fusion. Quand l'eau liquide devient de la glace, c'est la solidification.",
+      "verification": "Solide → liquide : fusion ; liquide → solide : solidification.",
+      "statut": "relu",
+      "texte": "Quand la glace devient de l'eau liquide, c'est la ___ ; quand l'eau liquide devient de la glace, c'est la ___.",
+      "etiquettes": [
+        "fusion",
+        "solidification",
+        "vaporisation",
+        "condensation"
+      ],
+      "reponses": [
+        "fusion",
+        "solidification"
+      ]
+    },
+    {
+      "id": "CM2-ST-P01-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « États et constitution de la matière — Propriétés de la matière » ; au-delà du socle (proposition du PO, fiche CM2 sciences et technologie, § 2)",
+      "consigne": "Écris le mot qui manque (un seul mot, sans majuscule).",
+      "enonce": "Le passage d'un corps de l'état solide à l'état liquide s'appelle la …",
+      "indice": "Ce mot commence par « f » et il s'applique à la glace qui devient eau.",
+      "explication": "Le passage de l'état solide à l'état liquide s'appelle la fusion.",
+      "verification": "Solide → liquide : fusion.",
+      "statut": "relu",
+      "reponse": "fusion",
+      "reponsesAcceptees": [
+        "fusion",
+        "Fusion"
+      ],
+      "clavier": "lettres"
+    },
+    {
+      "id": "CM2-ST-P01-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-04",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « États et constitution de la matière — Propriétés de la matière » ; au-delà du socle (proposition du PO, fiche CM2 sciences et technologie, § 2)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Au-dessus d'une casserole d'eau qui bout, on voit des volutes blanches. Elles sont faites de…",
+      "indice": "La vapeur d'eau est invisible : ce qu'on voit, c'est autre chose.",
+      "explication": "La vapeur d'eau invisible se refroidit dans l'air et forme de minuscules gouttes d'eau liquide : ce sont elles qu'on voit.",
+      "verification": "Les volutes blanches sont de fines gouttelettes d'eau liquide, formées par condensation de la vapeur d'eau.",
+      "statut": "relu",
+      "choix": [
+        "minuscules gouttes d'eau liquide",
+        "vapeur d'eau invisible",
+        "petits cristaux de glace"
+      ],
+      "reponse": "minuscules gouttes d'eau liquide"
+    },
+    {
+      "id": "CM2-ST-P01-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À quelle température l'eau pure gèle-t-elle, à la pression normale ?",
+      "indice": "C'est la température à laquelle la glace fond aussi.",
+      "explication": "L'eau pure gèle à 0 °C.",
+      "verification": "Température de solidification de l'eau pure sous pression atmosphérique normale : 0 °C.",
+      "statut": "relu",
+      "choix": [
+        "0 °C",
+        "10 °C",
+        "100 °C"
+      ],
+      "reponse": "0 °C"
+    },
+    {
+      "id": "CM2-ST-P01-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À quelle température l'eau pure bout-elle, à la pression normale ?",
+      "indice": "À cette température, de grosses bulles de vapeur montent dans l'eau.",
+      "explication": "L'eau pure bout à 100 °C.",
+      "verification": "Température d'ébullition de l'eau pure sous pression atmosphérique normale : 100 °C.",
+      "statut": "relu",
+      "choix": [
+        "0 °C",
+        "50 °C",
+        "100 °C"
+      ],
+      "reponse": "100 °C"
+    },
+    {
+      "id": "CM2-ST-P01-F-003",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La glace fond à 0 °C.",
+      "indice": "Compare avec la température à laquelle l'eau gèle.",
+      "explication": "Vrai : l'eau pure gèle et la glace fond à la même température, 0 °C.",
+      "verification": "Pour l'eau pure, température de fusion = température de solidification = 0 °C sous pression normale.",
+      "chronoSecondes": 4,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P01-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Écris la température en degrés Celsius (le nombre seulement).",
+      "enonce": "L'eau pure bout à la pression normale. À quelle température, en °C ?",
+      "indice": "Pense à un thermomètre de cuisine plongé dans une casserole d'eau qui bout.",
+      "explication": "L'eau pure bout à 100 °C.",
+      "verification": "Température d'ébullition de l'eau pure : 100 °C à la pression atmosphérique normale.",
+      "statut": "relu",
+      "reponse": "100",
+      "reponsesAcceptees": [
+        "100"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P01-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Écris la température en degrés Celsius (le nombre seulement).",
+      "enonce": "Un glaçon d'eau pure fond à la pression normale. À quelle température, en °C ?",
+      "indice": "L'échelle Celsius a été construite à partir de l'eau qui gèle et de l'eau qui bout.",
+      "explication": "La glace d'eau pure fond à 0 °C.",
+      "verification": "Température de fusion de la glace d'eau pure : 0 °C à la pression normale.",
+      "statut": "relu",
+      "reponse": "0",
+      "reponsesAcceptees": [
+        "0"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P01-F-006",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Range ces températures de la plus basse à la plus haute.",
+      "indice": "Commence par ce qui est le plus froid : le congélateur.",
+      "explication": "Le congélateur est à −18 °C, la glace fond à 0 °C, la classe est à 20 °C environ, l'eau bout à 100 °C.",
+      "verification": "−18 < 0 < 20 < 100.",
+      "statut": "relu",
+      "ordre": [
+        "−18 °C : congélateur",
+        "0 °C : la glace fond",
+        "20 °C : une salle de classe",
+        "100 °C : l'eau bout"
+      ]
+    },
+    {
+      "id": "CM2-ST-P01-F-007",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pendant que la glace fond, la température du mélange eau-glace reste à 0 °C.",
+      "indice": "La chaleur reçue sert à faire fondre la glace.",
+      "explication": "Vrai : pendant le changement d'état de l'eau pure, la température reste constante (c'est un palier de température).",
+      "verification": "Palier de température lors de la fusion d'un corps pur : 0 °C pour l'eau pure sous pression normale.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P01-F-008",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-01",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Cet objet est-il attiré par un aimant ?",
+      "indice": "Les aimants attirent le fer et l'acier, pas les autres matériaux de cette liste.",
+      "explication": "Le fer et l'acier sont attirés par un aimant. Le cuivre, l'aluminium, le bois et le plastique ne le sont pas.",
+      "verification": "Seuls le fer, l'acier (et quelques autres métaux comme le nickel) sont attirés par un aimant ; cuivre, aluminium, bois, plastique : non.",
+      "statut": "relu",
+      "bacs": [
+        "Attiré par un aimant",
+        "Pas attiré"
+      ],
+      "cartes": [
+        {
+          "texte": "un clou en fer",
+          "bac": "Attiré par un aimant"
+        },
+        {
+          "texte": "une vis en acier",
+          "bac": "Attiré par un aimant"
+        },
+        {
+          "texte": "un fil de cuivre",
+          "bac": "Pas attiré"
+        },
+        {
+          "texte": "un morceau d'aluminium",
+          "bac": "Pas attiré"
+        },
+        {
+          "texte": "une règle en bois",
+          "bac": "Pas attiré"
+        },
+        {
+          "texte": "un bouchon en plastique",
+          "bac": "Pas attiré"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P01-F-009",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-01",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Ce matériau conduit-il l'électricité ?",
+      "indice": "Les métaux conduisent l'électricité ; le plastique, le bois sec et le verre non.",
+      "explication": "Le cuivre, le fer et l'aluminium conduisent l'électricité. Le plastique, le bois sec et le verre ne la conduisent pas.",
+      "verification": "Métaux (cuivre, fer, aluminium) : conducteurs ; plastique, bois sec, verre : isolants électriques.",
+      "statut": "relu",
+      "bacs": [
+        "Conduit l'électricité",
+        "Ne conduit pas l'électricité"
+      ],
+      "cartes": [
+        {
+          "texte": "le cuivre",
+          "bac": "Conduit l'électricité"
+        },
+        {
+          "texte": "le fer",
+          "bac": "Conduit l'électricité"
+        },
+        {
+          "texte": "l'aluminium",
+          "bac": "Conduit l'électricité"
+        },
+        {
+          "texte": "le plastique",
+          "bac": "Ne conduit pas l'électricité"
+        },
+        {
+          "texte": "le bois sec",
+          "bac": "Ne conduit pas l'électricité"
+        },
+        {
+          "texte": "le verre",
+          "bac": "Ne conduit pas l'électricité"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P01-F-010",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-01",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Ce matériau conduit-il bien la chaleur ?",
+      "indice": "Une cuillère en métal dans une soupe chaude devient vite chaude ; une cuillère en bois, beaucoup moins.",
+      "explication": "Les métaux conduisent bien la chaleur. Le polystyrène, le bois et la laine la conduisent mal.",
+      "verification": "Cuivre, acier, aluminium : bons conducteurs thermiques ; polystyrène, bois, laine : mauvais conducteurs.",
+      "statut": "relu",
+      "bacs": [
+        "Conduit bien la chaleur",
+        "Conduit mal la chaleur"
+      ],
+      "cartes": [
+        {
+          "texte": "le cuivre",
+          "bac": "Conduit bien la chaleur"
+        },
+        {
+          "texte": "l'acier",
+          "bac": "Conduit bien la chaleur"
+        },
+        {
+          "texte": "l'aluminium",
+          "bac": "Conduit bien la chaleur"
+        },
+        {
+          "texte": "le polystyrène",
+          "bac": "Conduit mal la chaleur"
+        },
+        {
+          "texte": "le bois",
+          "bac": "Conduit mal la chaleur"
+        },
+        {
+          "texte": "la laine",
+          "bac": "Conduit mal la chaleur"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P01-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-09",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Masse et volume »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On verse de l'huile dans de l'eau et on attend. Où se place l'huile ?",
+      "indice": "Compare un verre d'huile et un verre d'eau de même volume sur une balance.",
+      "explication": "L'huile et l'eau ne se mélangent pas (liquides non miscibles) : l'huile reste au-dessus de l'eau.",
+      "verification": "Huile (environ 0,9 g/mL) moins dense que l'eau (1 g/mL) ; liquides non miscibles : l'huile surnage.",
+      "statut": "relu",
+      "choix": [
+        "au-dessus de l'eau",
+        "au-dessous de l'eau",
+        "mélangée à l'eau"
+      ],
+      "reponse": "au-dessus de l'eau"
+    },
+    {
+      "id": "CM2-ST-P01-F-012",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-09",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Mélanges »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'huile et l'eau sont deux liquides non miscibles : ils ne se mélangent pas.",
+      "indice": "Pense à une vinaigrette qu'on laisse reposer.",
+      "explication": "Vrai : l'huile et l'eau forment deux couches séparées, elles ne se mélangent pas.",
+      "verification": "Huile et eau : liquides non miscibles (programme, colonne fin de sixième).",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P01-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-10",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Mélanges »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel gaz est le plus abondant dans l'air ?",
+      "indice": "C'est de loin le gaz le plus présent : plus de la moitié de l'air.",
+      "explication": "L'air contient environ 78 % de diazote et 21 % de dioxygène.",
+      "verification": "Composition de l'air sec : environ 78 % de diazote, 21 % de dioxygène, 1 % d'autres gaz (dont l'argon et le dioxyde de carbone).",
+      "chronoSecondes": 4,
+      "statut": "relu",
+      "choix": [
+        "le diazote",
+        "le dioxygène",
+        "le dioxyde de carbone"
+      ],
+      "reponse": "le diazote"
+    },
+    {
+      "id": "CM2-ST-P01-F-014",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-10",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Mélanges »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Environ un cinquième de l'air est du dioxygène.",
+      "indice": "Un cinquième, c'est 20 sur 100.",
+      "explication": "Vrai : l'air contient environ 21 % de dioxygène, soit à peu près un cinquième.",
+      "verification": "Dioxygène : environ 21 % de l'air, proche de 1/5 (20 %).",
+      "chronoSecondes": 4,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P01-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-10",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Mélanges »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Parmi ces gaz, lequel est un gaz à effet de serre ?",
+      "indice": "On en rejette en brûlant du pétrole, du charbon ou du gaz.",
+      "explication": "Le dioxyde de carbone retient une partie de la chaleur près de la Terre : c'est un gaz à effet de serre.",
+      "verification": "Le dioxyde de carbone (CO₂) est un gaz à effet de serre ; le diazote et le dioxygène n'en sont pas.",
+      "statut": "relu",
+      "choix": [
+        "le dioxyde de carbone",
+        "le diazote",
+        "le dioxygène"
+      ],
+      "reponse": "le dioxyde de carbone"
+    },
+    {
+      "id": "CM2-ST-P01-F-016",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-ST-08",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Masse et volume »",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le nombre de kilogrammes (le nombre seulement).",
+      "enonce": "On prend pour règle : 1 L d'eau pèse 1 kg. Combien pèsent 3 L d'eau, en kg ?",
+      "indice": "La masse est proportionnelle au volume.",
+      "explication": "1 L pèse 1 kg, donc 3 L pèsent 3 × 1 kg = 3 kg.",
+      "verification": "3 × 1 kg = 3 kg (proportionnalité entre masse et volume pour un corps homogène).",
+      "statut": "relu",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P01-F-017",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-10",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Mélanges »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "On peut dissoudre autant de sel qu'on veut dans un verre d'eau.",
+      "indice": "Essaie d'imaginer verser toute une boîte de sel dans un petit verre.",
+      "explication": "Faux : au bout d'un moment, le sel ne se dissout plus et reste au fond. Le mélange est saturé.",
+      "verification": "Saturation : la quantité de solide qu'on peut dissoudre dans un volume d'eau est limitée.",
+      "chronoSecondes": 4,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P01-F-018",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-10",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Mélanges »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On ajoute du sel dans l'eau. À partir d'un moment, le sel ne se dissout plus. On dit que l'eau est…",
+      "indice": "Un verre « plein » de sel dissous.",
+      "explication": "Quand on ne peut plus dissoudre de solide, on dit que le mélange est saturé.",
+      "verification": "Vocabulaire du programme de 6e : saturation d'un mélange solide-eau.",
+      "statut": "relu",
+      "choix": [
+        "saturée",
+        "évaporée",
+        "solidifiée"
+      ],
+      "reponse": "saturée"
+    },
+    {
+      "id": "CM2-ST-P01-F-019",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-11",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Mélanges »",
+      "notionSuperieure": "6e",
+      "consigne": "Change-t-on d'état, ou une nouvelle matière se forme-t-elle ?",
+      "indice": "Après un simple changement d'état, on retrouve la même matière en la refroidissant ou en la chauffant.",
+      "explication": "Le glaçon, le chocolat et l'eau qui bout changent seulement d'état. Le papier qui brûle, le comprimé qui produit des bulles de gaz et le fer qui rouille sont des transformations chimiques : de nouvelles matières se forment.",
+      "verification": "Changement d'état : même matière, état différent (réversible). Transformation chimique : nouvelles matières (cendres, gaz produit, rouille) ; programme de 6e : changement de couleur, production d'un gaz.",
+      "statut": "relu",
+      "bacs": [
+        "Changement d'état",
+        "Transformation chimique"
+      ],
+      "cartes": [
+        {
+          "texte": "un glaçon qui fond",
+          "bac": "Changement d'état"
+        },
+        {
+          "texte": "du chocolat qui fond",
+          "bac": "Changement d'état"
+        },
+        {
+          "texte": "de l'eau qui bout",
+          "bac": "Changement d'état"
+        },
+        {
+          "texte": "du papier qui brûle",
+          "bac": "Transformation chimique"
+        },
+        {
+          "texte": "un comprimé qui produit des bulles dans l'eau",
+          "bac": "Transformation chimique"
+        },
+        {
+          "texte": "un clou de fer qui rouille",
+          "bac": "Transformation chimique"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P01-F-020",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-ST-03",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Relie chaque température à ce qu'elle représente.",
+      "indice": "Pense à l'eau pure : à quelle température gèle-t-elle ? bout-elle ?",
+      "explication": "À 0 °C l'eau pure gèle, à 100 °C elle bout, et dans une pièce chauffée il fait environ 20 °C.",
+      "verification": "Eau pure sous pression normale : 0 °C (gel), 100 °C (ébullition) ; pièce : environ 20 °C.",
+      "statut": "relu",
+      "paires": [
+        [
+          "0 °C",
+          "l'eau pure gèle"
+        ],
+        [
+          "100 °C",
+          "l'eau pure bout"
+        ],
+        [
+          "environ 20 °C",
+          "une pièce chauffée"
+        ]
+      ]
+    }
+  ]
+}

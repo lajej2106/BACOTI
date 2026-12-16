@@ -1,0 +1,1044 @@
+{
+  "plateau": {
+    "id": "cp-emc-attention-danger",
+    "titre": "Attention danger !",
+    "niveau": "cp",
+    "matiere": "emc",
+    "attendus": [
+      "CP-EMC-07"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CP-EMC-P04-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Je vois une prise électrique. Que fais-je ?",
+      "consigneOrale": "Je vois une prise électrique. Que fais-je ? Je mets mon doigt dedans, Je n'y touche pas ou J'y mets un objet ?",
+      "choix": [
+        "🔌 Je mets mon doigt dedans",
+        "✋ Je n'y touche pas",
+        "📎 J'y mets un objet"
+      ],
+      "reponse": "✋ Je n'y touche pas",
+      "indice": "Une prise n'est pas un jouet.",
+      "explication": "On ne touche pas aux prises : le courant peut faire mal.",
+      "verification": "Règle de sécurité à la maison : on ne touche pas aux prises et appareils électriques (le courant peut faire mal) ; comportement attendu : je n'y touche pas, je préviens un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Je peux jouer avec les prises électriques.",
+      "consigneOrale": "Je peux jouer avec les prises électriques.",
+      "reponse": false,
+      "indice": "Une prise n'est pas un jouet.",
+      "explication": "Non : on ne joue jamais avec une prise, elle peut faire mal.",
+      "verification": "Règle de sécurité à la maison : on ne touche pas aux prises et appareils électriques (le courant peut faire mal) ; comportement attendu : je n'y touche pas, je préviens un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Je trouve des médicaments sur la table. Que fais-je ?",
+      "consigneOrale": "Je trouve des médicaments sur la table. Que fais-je ? Je les goûte, Je préviens un adulte ou Je les donne à ma peluche ?",
+      "choix": [
+        "💊 Je les goûte",
+        "🗣️ Je préviens un adulte",
+        "🧸 Je les donne à ma peluche"
+      ],
+      "reponse": "🗣️ Je préviens un adulte",
+      "indice": "Un médicament, c'est pour les malades, avec un adulte.",
+      "explication": "Un enfant ne prend pas de médicament tout seul : je préviens un adulte.",
+      "verification": "Règle de sécurité à la maison : produits ménagers et médicaments ne sont jamais goûtés ni manipulés par un enfant ; on prévient un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-N-004",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Je peux manger des médicaments tout seul.",
+      "consigneOrale": "Je peux manger des médicaments tout seul.",
+      "reponse": false,
+      "indice": "Les médicaments ne sont pas des bonbons.",
+      "explication": "Non : seul un adulte donne les médicaments.",
+      "verification": "Règle de sécurité à la maison : produits ménagers et médicaments ne sont jamais goûtés ni manipulés par un enfant ; on prévient un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Je vois une bouteille de produit ménager sous l'évier. Que fais-je ?",
+      "consigneOrale": "Je vois une bouteille de produit ménager sous l'évier. Que fais-je ? Je la bois, Je n'y touche pas ou Je joue avec ?",
+      "choix": [
+        "Je la bois",
+        "✋ Je n'y touche pas",
+        "Je joue avec"
+      ],
+      "reponse": "✋ Je n'y touche pas",
+      "indice": "Ce produit sert à nettoyer, pas à boire.",
+      "explication": "Les produits ménagers peuvent faire du mal : je n'y touche pas.",
+      "verification": "Règle de sécurité à la maison : produits ménagers et médicaments ne sont jamais goûtés ni manipulés par un enfant ; on prévient un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-N-006",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Je peux toucher ou je ne touche pas ?",
+      "consigneOrale": "Je peux toucher ou je ne touche pas ? Trie chaque carte : Je peux toucher ou Je ne touche pas ?",
+      "bacs": [
+        "Je peux toucher",
+        "Je ne touche pas"
+      ],
+      "cartes": [
+        {
+          "texte": "Mon ours en peluche",
+          "bac": "Je peux toucher"
+        },
+        {
+          "texte": "Une prise électrique",
+          "bac": "Je ne touche pas"
+        },
+        {
+          "texte": "Un livre",
+          "bac": "Je peux toucher"
+        },
+        {
+          "texte": "Des médicaments",
+          "bac": "Je ne touche pas"
+        },
+        {
+          "texte": "Un produit ménager",
+          "bac": "Je ne touche pas"
+        },
+        {
+          "texte": "Mon ballon",
+          "bac": "Je peux toucher"
+        }
+      ],
+      "indice": "Demande-toi : est-ce que ça peut me faire mal ?",
+      "explication": "On peut toucher la peluche, le livre et le ballon. On ne touche pas aux prises, aux médicaments ni aux produits ménagers.",
+      "verification": "Règle de sécurité à la maison : produits ménagers et médicaments ne sont jamais goûtés ni manipulés par un enfant ; on prévient un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Je peux toucher une casserole qui chauffe sur la cuisinière.",
+      "consigneOrale": "Je peux toucher une casserole qui chauffe sur la cuisinière.",
+      "reponse": false,
+      "indice": "Une casserole sur le feu devient très chaude.",
+      "explication": "Non : une casserole qui chauffe brûle, je n'y touche pas.",
+      "verification": "Règle de sécurité à la maison : casserole, four, plaque et feu brûlent ; l'enfant n'y touche pas et prévient un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Où je traverse la rue ?",
+      "consigneOrale": "Où je traverse la rue ? Sur le passage piéton, Entre deux voitures garées ou Dans le virage ?",
+      "choix": [
+        "Sur le passage piéton",
+        "Entre deux voitures garées",
+        "Dans le virage"
+      ],
+      "reponse": "Sur le passage piéton",
+      "indice": "Ce sont de grandes bandes blanches sur la route.",
+      "explication": "On traverse sur le passage piéton : les voitures nous voient et s'arrêtent.",
+      "verification": "Consigne de prudence dans la rue (ne pas aller sur la chaussée, rester avec un adulte, traverser là où les conducteurs voient l'enfant), attendu du BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Je suis dans la rue avec un adulte. Que fais-je ?",
+      "consigneOrale": "Je suis dans la rue avec un adulte. Que fais-je ? Je lui donne la main, Je cours devant ou Je m'éloigne tout seul ?",
+      "choix": [
+        "Je lui donne la main",
+        "Je cours devant",
+        "Je m'éloigne tout seul"
+      ],
+      "reponse": "Je lui donne la main",
+      "indice": "L'adulte doit pouvoir te protéger.",
+      "explication": "Dans la rue, je reste près de l'adulte et je lui donne la main.",
+      "verification": "Consigne de prudence dans la rue (ne pas aller sur la chaussée, rester avec un adulte, traverser là où les conducteurs voient l'enfant), attendu du BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Je peux courir sur la route pour attraper mon ballon.",
+      "consigneOrale": "Je peux courir sur la route pour attraper mon ballon.",
+      "reponse": false,
+      "indice": "Une voiture peut arriver sans que tu la voies.",
+      "explication": "Non : je ne cours pas sur la route, je préviens un adulte.",
+      "verification": "Consigne de prudence dans la rue (ne pas aller sur la chaussée, rester avec un adulte, traverser là où les conducteurs voient l'enfant), attendu du BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Mon ballon roule sur la route. Que fais-je ?",
+      "consigneOrale": "Mon ballon roule sur la route. Que fais-je ? Je cours le chercher, Je préviens un adulte ou Je traverse sans regarder ?",
+      "choix": [
+        "Je cours le chercher",
+        "Je préviens un adulte",
+        "Je traverse sans regarder"
+      ],
+      "reponse": "Je préviens un adulte",
+      "indice": "Un adulte sait comment faire sans danger.",
+      "explication": "Je ne vais pas sur la route : je préviens un adulte, il m'aidera.",
+      "verification": "Consigne de prudence dans la rue (ne pas aller sur la chaussée, rester avec un adulte, traverser là où les conducteurs voient l'enfant), attendu du BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-N-016",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "C'est un danger ou pas ?",
+      "consigneOrale": "C'est un danger ou pas ? Trie chaque carte : Danger ou Pas danger ?",
+      "bacs": [
+        "Danger",
+        "Pas danger"
+      ],
+      "cartes": [
+        {
+          "texte": "Jouer avec une prise",
+          "bac": "Danger"
+        },
+        {
+          "texte": "Jouer avec des cubes",
+          "bac": "Pas danger"
+        },
+        {
+          "texte": "Toucher une casserole chaude",
+          "bac": "Danger"
+        },
+        {
+          "texte": "Lire un livre",
+          "bac": "Pas danger"
+        },
+        {
+          "texte": "Boire un produit ménager",
+          "bac": "Danger"
+        },
+        {
+          "texte": "Dessiner",
+          "bac": "Pas danger"
+        }
+      ],
+      "indice": "Est-ce que ça peut me faire mal ?",
+      "explication": "Prise, casserole chaude et produit ménager peuvent faire mal. Cubes, livre et dessin ne font pas de mal.",
+      "verification": "Règle de sécurité à la maison : casserole, four, plaque et feu brûlent ; l'enfant n'y touche pas et prévient un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-N-017",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Que fait la petite fille ?",
+      "consigneOrale": "Écoute bien. Une petite fille voit des allumettes sur la table de la cuisine. Que fait-elle ? Elle joue avec, Elle prévient un adulte ou Elle les cache dans sa poche ?",
+      "texteOral": "Une petite fille voit des allumettes sur la table de la cuisine. Que fait-elle ?",
+      "langue": "fr",
+      "choix": [
+        "Elle joue avec",
+        "Elle prévient un adulte",
+        "Elle les cache dans sa poche"
+      ],
+      "reponse": "Elle prévient un adulte",
+      "indice": "Ce n'est pas un jouet.",
+      "explication": "Les allumettes ne sont pas des jouets : je n'y touche pas et je les donne à un adulte.",
+      "verification": "Règle de sécurité à la maison : feu, allumettes et briquets restent aux adultes ; l'enfant n'y touche pas et prévient un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Un adulte me dit « Arrête ! » à cause d'un danger. Que fais-je ?",
+      "consigneOrale": "Un adulte me dit « Arrête ! » à cause d'un danger. Que fais-je ? Je m'arrête tout de suite, Je continue ou Je cours plus vite ?",
+      "choix": [
+        "Je m'arrête tout de suite",
+        "Je continue",
+        "Je cours plus vite"
+      ],
+      "reponse": "Je m'arrête tout de suite",
+      "indice": "L'adulte voit un danger que tu ne vois pas.",
+      "explication": "Quand un adulte dit « Arrête ! », je m'arrête tout de suite.",
+      "verification": "Consigne de prudence : on obéit à un adulte qui dit « Arrête ! » devant un danger (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-N-019",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Quand je ne sais pas si c'est dangereux, je demande à un adulte.",
+      "consigneOrale": "Quand je ne sais pas si c'est dangereux, je demande à un adulte.",
+      "reponse": true,
+      "indice": "Un adulte peut t'aider.",
+      "explication": "Oui : dans le doute, je ne touche pas et je demande à un adulte.",
+      "verification": "Règle de sécurité à la maison : on ne touche pas aux prises et appareils électriques (le courant peut faire mal) ; comportement attendu : je n'y touche pas, je préviens un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-N-020",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Que fait l'enfant ?",
+      "consigneOrale": "Écoute bien. Un enfant voit un four allumé. La porte est très chaude. Que fait-il ? Il touche la porte du four, Il s'éloigne et prévient un adulte ou Il met sa main dedans ?",
+      "texteOral": "Un enfant voit un four allumé. La porte est très chaude. Que fait-il ?",
+      "langue": "fr",
+      "choix": [
+        "Il touche la porte du four",
+        "Il s'éloigne et prévient un adulte",
+        "Il met sa main dedans"
+      ],
+      "reponse": "Il s'éloigne et prévient un adulte",
+      "indice": "Un four allumé chauffe beaucoup.",
+      "explication": "Un four allumé brûle : je m'éloigne et je préviens un adulte.",
+      "verification": "Règle de sécurité à la maison : casserole, four, plaque et feu brûlent ; l'enfant n'y touche pas et prévient un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-B-001",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Où est le danger ?",
+      "consigneOrale": "Écoute bien. Dans la cuisine, une casserole chauffe, un chat dort et un enfant joue aux cartes. Où est le danger ? Le chat qui dort, La casserole qui chauffe ou Les cartes ?",
+      "texteOral": "Dans la cuisine, une casserole chauffe, un chat dort et un enfant joue aux cartes. Où est le danger ?",
+      "langue": "fr",
+      "choix": [
+        "Le chat qui dort",
+        "La casserole qui chauffe",
+        "Les cartes"
+      ],
+      "reponse": "La casserole qui chauffe",
+      "indice": "Qu'est-ce qui peut brûler ?",
+      "explication": "La casserole qui chauffe peut brûler : on n'y touche pas.",
+      "verification": "Règle de sécurité à la maison : casserole, four, plaque et feu brûlent ; l'enfant n'y touche pas et prévient un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Dans la cour, je vois du verre cassé par terre. Que fais-je ?",
+      "consigneOrale": "Dans la cour, je vois du verre cassé par terre. Que fais-je ? Je le ramasse, Je n'y touche pas et je préviens un adulte ou Je le lance ?",
+      "choix": [
+        "Je le ramasse",
+        "Je n'y touche pas et je préviens un adulte",
+        "Je le lance"
+      ],
+      "reponse": "Je n'y touche pas et je préviens un adulte",
+      "indice": "Le verre cassé coupe.",
+      "explication": "Le verre coupe : je n'y touche pas et je préviens un adulte.",
+      "verification": "Règle de sécurité à l'école : un objet coupant ne se ramasse pas, on prévient un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-B-004",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Quel est le danger ?",
+      "consigneOrale": "Quel est le danger ? Trie chaque carte : Danger ou Pas danger ?",
+      "bacs": [
+        "Danger",
+        "Pas danger"
+      ],
+      "cartes": [
+        {
+          "texte": "Courir sur un escalier mouillé",
+          "bac": "Danger"
+        },
+        {
+          "texte": "Marcher sur le trottoir",
+          "bac": "Pas danger"
+        },
+        {
+          "texte": "Se pencher à la fenêtre",
+          "bac": "Danger"
+        },
+        {
+          "texte": "Jouer au ballon dans le jardin",
+          "bac": "Pas danger"
+        },
+        {
+          "texte": "Monter sur une chaise près de la fenêtre",
+          "bac": "Danger"
+        },
+        {
+          "texte": "S'asseoir sur le canapé",
+          "bac": "Pas danger"
+        }
+      ],
+      "indice": "Pense à une chute possible.",
+      "explication": "Escalier mouillé, fenêtre et chaise près de la fenêtre font tomber. Trottoir, ballon au jardin et canapé : pas de danger.",
+      "verification": "Règle de sécurité : prévenir les chutes (fenêtre, escalier) ; comportement attendu : je ne monte pas, je ne me penche pas, je préviens un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-B-005",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Quelqu'un sonne à la porte. J'ouvre avant d'avoir prévenu un adulte.",
+      "consigneOrale": "Quelqu'un sonne à la porte. J'ouvre avant d'avoir prévenu un adulte.",
+      "reponse": false,
+      "indice": "Qui doit décider d'ouvrir ?",
+      "explication": "Non : je préviens d'abord un adulte, c'est lui qui décide d'ouvrir.",
+      "verification": "Règle de sécurité à la maison : l'enfant prévient un adulte avant d'ouvrir (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Pourquoi je regarde à gauche et à droite avant de traverser ?",
+      "consigneOrale": "Pourquoi je regarde à gauche et à droite avant de traverser ? Pour chercher un ami, Pour compter les arbres ou Pour voir si une voiture arrive ?",
+      "choix": [
+        "Pour chercher un ami",
+        "Pour compter les arbres",
+        "Pour voir si une voiture arrive"
+      ],
+      "reponse": "Pour voir si une voiture arrive",
+      "indice": "Pense aux voitures.",
+      "explication": "Je regarde des deux côtés pour voir si une voiture arrive.",
+      "verification": "Consigne de prudence dans la rue (ne pas aller sur la chaussée, rester avec un adulte, traverser là où les conducteurs voient l'enfant), attendu du BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-B-008",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Que fait la petite fille ?",
+      "consigneOrale": "Écoute bien. Dans la salle de bains, une petite fille voit une bouteille de produit pour nettoyer, avec un joli bouchon de couleur. Elle a envie de goûter. Que fait-elle ? Elle goûte un tout petit peu, Elle n'y touche pas et prévient un adulte ou Elle verse le produit dans un verre ?",
+      "texteOral": "Dans la salle de bains, une petite fille voit une bouteille de produit pour nettoyer, avec un joli bouchon de couleur. Elle a envie de goûter. Que fait-elle ?",
+      "langue": "fr",
+      "choix": [
+        "Elle goûte un tout petit peu",
+        "Elle n'y touche pas et prévient un adulte",
+        "Elle verse le produit dans un verre"
+      ],
+      "reponse": "Elle n'y touche pas et prévient un adulte",
+      "indice": "Un joli bouchon ne veut pas dire que c'est bon.",
+      "explication": "Un produit pour nettoyer ne se goûte jamais : elle prévient un adulte.",
+      "verification": "Règle de sécurité à la maison : produits ménagers et médicaments ne sont jamais goûtés ni manipulés par un enfant ; on prévient un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-B-009",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Si un produit a une jolie couleur, je peux le goûter.",
+      "consigneOrale": "Si un produit a une jolie couleur, je peux le goûter.",
+      "reponse": false,
+      "indice": "La couleur ne dit pas si c'est bon.",
+      "explication": "Non : la couleur ne change rien, je ne goûte pas.",
+      "verification": "Règle de sécurité à la maison : produits ménagers et médicaments ne sont jamais goûtés ni manipulés par un enfant ; on prévient un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Quand je suis malade, qui me donne mon médicament ?",
+      "consigneOrale": "Quand je suis malade, qui me donne mon médicament ? Mon copain, Un adulte, Moi ou tout seul ?",
+      "choix": [
+        "Mon copain",
+        "Un adulte",
+        "Moi, tout seul"
+      ],
+      "reponse": "Un adulte",
+      "indice": "Il connaît la bonne quantité.",
+      "explication": "Un adulte donne le médicament, en bonne quantité.",
+      "verification": "Règle de sécurité à la maison : produits ménagers et médicaments ne sont jamais goûtés ni manipulés par un enfant ; on prévient un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-B-011",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Je le fais avec un adulte ou tout seul ?",
+      "consigneOrale": "Je le fais avec un adulte ou tout seul ? Trie chaque carte : Avec un adulte ou Je peux seul ?",
+      "bacs": [
+        "Avec un adulte",
+        "Je peux seul"
+      ],
+      "cartes": [
+        {
+          "texte": "Allumer la cuisinière",
+          "bac": "Avec un adulte"
+        },
+        {
+          "texte": "Dessiner",
+          "bac": "Je peux seul"
+        },
+        {
+          "texte": "Prendre un médicament",
+          "bac": "Avec un adulte"
+        },
+        {
+          "texte": "Mettre mes chaussures",
+          "bac": "Je peux seul"
+        },
+        {
+          "texte": "Brancher un appareil",
+          "bac": "Avec un adulte"
+        },
+        {
+          "texte": "Ranger mes jouets",
+          "bac": "Je peux seul"
+        }
+      ],
+      "indice": "Y a-t-il du feu, du courant ou un médicament ?",
+      "explication": "Cuisinière, médicament et appareil électrique : avec un adulte. Dessiner, mettre mes chaussures et ranger : je peux seul.",
+      "verification": "Règle de sécurité à la maison : casserole, four, plaque et feu brûlent ; l'enfant n'y touche pas et prévient un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-B-012",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Que fait la petite fille ?",
+      "consigneOrale": "Écoute bien. Une petite fille veut traverser. Il y a un passage piéton, mais une voiture arrive vite. Que fait-elle ? Elle traverse en courant, Elle traverse derrière la voiture ou Elle attend que la voiture soit arrêtée ?",
+      "texteOral": "Une petite fille veut traverser. Il y a un passage piéton, mais une voiture arrive vite. Que fait-elle ?",
+      "langue": "fr",
+      "choix": [
+        "Elle traverse en courant",
+        "Elle traverse derrière la voiture",
+        "Elle attend que la voiture soit arrêtée"
+      ],
+      "reponse": "Elle attend que la voiture soit arrêtée",
+      "indice": "Mieux vaut attendre que la voiture s'arrête.",
+      "explication": "Elle attend que la voiture soit arrêtée avant de traverser.",
+      "verification": "Consigne de prudence dans la rue (ne pas aller sur la chaussée, rester avec un adulte, traverser là où les conducteurs voient l'enfant), attendu du BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Une prise est cassée et on voit des fils. Que fais-je ?",
+      "consigneOrale": "Une prise est cassée et on voit des fils. Que fais-je ? Je touche les fils, Je n'y touche pas et je préviens un adulte ou Je mets de l'eau dessus ?",
+      "choix": [
+        "Je touche les fils",
+        "Je n'y touche pas et je préviens un adulte",
+        "Je mets de l'eau dessus"
+      ],
+      "reponse": "Je n'y touche pas et je préviens un adulte",
+      "indice": "Les fils peuvent faire mal.",
+      "explication": "Une prise cassée est un danger : je n'y touche pas et je préviens un adulte.",
+      "verification": "Règle de sécurité à la maison : on ne touche pas aux prises et appareils électriques (le courant peut faire mal) ; comportement attendu : je n'y touche pas, je préviens un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-B-014",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Je peux mettre mes doigts mouillés sur une prise.",
+      "consigneOrale": "Je peux mettre mes doigts mouillés sur une prise.",
+      "reponse": false,
+      "indice": "L'eau et le courant ne vont pas ensemble.",
+      "explication": "Non : on ne touche pas aux prises, surtout avec les mains mouillées.",
+      "verification": "Règle de sécurité à la maison : on ne touche pas aux prises et appareils électriques (le courant peut faire mal) ; comportement attendu : je n'y touche pas, je préviens un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-B-015",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Relie chaque danger à ce qu'il peut faire.",
+      "consigneOrale": "Relie chaque danger à ce qu'il peut faire. Relie chaque carte de gauche à sa carte de droite.",
+      "paires": [
+        [
+          "🍳 La casserole chaude",
+          "Elle brûle"
+        ],
+        [
+          "🔌 La prise électrique",
+          "Le courant fait mal"
+        ],
+        [
+          "🚗 La voiture",
+          "Elle roule vite"
+        ]
+      ],
+      "indice": "Pense à ce qui fait mal dans chaque cas.",
+      "explication": "La casserole brûle, la prise fait mal avec le courant, la voiture roule vite.",
+      "verification": "Règle de sécurité à la maison : casserole, four, plaque et feu brûlent ; l'enfant n'y touche pas et prévient un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Mon copain me montre un briquet. Que fais-je ?",
+      "consigneOrale": "Mon copain me montre un briquet. Que fais-je ? Je joue avec lui, Je n'y touche pas et je préviens un adulte ou Je l'allume ?",
+      "choix": [
+        "Je joue avec lui",
+        "Je n'y touche pas et je préviens un adulte",
+        "Je l'allume"
+      ],
+      "reponse": "Je n'y touche pas et je préviens un adulte",
+      "indice": "Ce n'est pas un jouet.",
+      "explication": "Un briquet n'est pas un jouet : je n'y touche pas et je le donne à un adulte.",
+      "verification": "Règle de sécurité à la maison : casserole, four, plaque et feu brûlent ; l'enfant n'y touche pas et prévient un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-B-017",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Quel objet ne faut-il pas toucher ?",
+      "consigneOrale": "Écoute bien. Dans la cabane du jardin, il y a un arrosoir, une pelle et un pot avec un produit pour les plantes. Quel objet ne faut-il pas toucher ? L'arrosoir, La pelle ou Le pot de produit ?",
+      "texteOral": "Dans la cabane du jardin, il y a un arrosoir, une pelle et un pot avec un produit pour les plantes. Quel objet ne faut-il pas toucher ?",
+      "langue": "fr",
+      "choix": [
+        "L'arrosoir",
+        "La pelle",
+        "Le pot de produit"
+      ],
+      "reponse": "Le pot de produit",
+      "indice": "Lequel peut faire du mal si on le touche ?",
+      "explication": "Le pot de produit est dangereux : je n'y touche pas.",
+      "verification": "Règle de sécurité à la maison : produits ménagers et médicaments ne sont jamais goûtés ni manipulés par un enfant ; on prévient un adulte (BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-B-018",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER)",
+      "consigne": "Je peux traverser entre deux voitures garées.",
+      "consigneOrale": "Je peux traverser entre deux voitures garées.",
+      "reponse": false,
+      "indice": "Peut-on voir une voiture qui arrive ?",
+      "explication": "Non : les voitures cachent ce qui arrive. Je traverse sur le passage piéton.",
+      "verification": "Consigne de prudence dans la rue (ne pas aller sur la chaussée, rester avec un adulte, traverser là où les conducteurs voient l'enfant), attendu du BO 2024, CP : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER) ; sécurité routière : securite-routiere.gouv.fr, pages « Attitude à adopter avec un enfant sur la route » et « Transporter un enfant en voiture », consulté le 2026-12-16",
+      "consigne": "Dans la voiture, que fais-je ?",
+      "consigneOrale": "Dans la voiture, que fais-je ? Je m'attache avec ma ceinture ou dans mon siège, Je me lève ou Je détache ma ceinture ?",
+      "choix": [
+        "Je m'attache avec ma ceinture ou dans mon siège",
+        "Je me lève",
+        "Je détache ma ceinture"
+      ],
+      "reponse": "Je m'attache avec ma ceinture ou dans mon siège",
+      "indice": "Pense à la protection en cas de freinage.",
+      "explication": "Dans la voiture, je suis attaché pendant tout le trajet.",
+      "verification": "Sécurité routière : les passagers doivent être attachés (siège adapté ou ceinture) pendant tout le trajet (securite-routiere.gouv.fr, « Transporter un enfant en voiture »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024 (arrêté du 29 mai 2024), programme d'EMC, partie CP « Se reconnaitre comme individu et élève », thème Les règles collectives et l'autonomie : « Identifier les risques et les dangers de son environnement immédiat et adopter un comportement adapté » (APER) ; sécurité routière : securite-routiere.gouv.fr, pages « Attitude à adopter avec un enfant sur la route » et « Transporter un enfant en voiture », consulté le 2026-12-16",
+      "consigne": "Je descends de la voiture. De quel côté je sors ?",
+      "consigneOrale": "Je descends de la voiture. De quel côté je sors ? Côté route, Côté trottoir ou Au milieu de la route ?",
+      "choix": [
+        "Côté route",
+        "Côté trottoir",
+        "Au milieu de la route"
+      ],
+      "reponse": "Côté trottoir",
+      "indice": "Où est-on à l'abri des voitures ?",
+      "explication": "Je sors du côté du trottoir, loin des voitures qui passent.",
+      "verification": "Sécurité routière : l'enfant descend du côté du trottoir, à l'abri de la circulation (securite-routiere.gouv.fr, « Attitude à adopter avec un enfant sur la route »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024, programme d'EMC, partie CE1 « Respecter les autres » : « Identifier les dangers au sein des situations dans lesquelles on se trouve », donner l'alerte (savoir où trouver les numéros d'urgence) ; numéros 15, 17, 18, 112 : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel numéro appelle-t-on pour les pompiers ?",
+      "consigneOrale": "Quel numéro appelle-t-on pour les pompiers ? 15, 17 ou 18 ?",
+      "choix": [
+        "15",
+        "17",
+        "18"
+      ],
+      "reponse": "18",
+      "indice": "Ils éteignent les incendies.",
+      "explication": "Le 18, c'est les pompiers.",
+      "verification": "Source : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16. 18 = pompiers.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024, programme d'EMC, partie CE1 « Respecter les autres » : « Identifier les dangers au sein des situations dans lesquelles on se trouve », donner l'alerte (savoir où trouver les numéros d'urgence) ; numéros 15, 17, 18, 112 : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel numéro appelle-t-on pour le SAMU, une urgence médicale ?",
+      "consigneOrale": "Quel numéro appelle-t-on pour le SAMU, une urgence médicale ? 15, 17 ou 18 ?",
+      "choix": [
+        "15",
+        "17",
+        "18"
+      ],
+      "reponse": "15",
+      "indice": "Ce sont des médecins qui répondent.",
+      "explication": "Le 15, c'est le SAMU : une urgence médicale.",
+      "verification": "Source : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16. 15 = Samu, urgence médicale.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024, programme d'EMC, partie CE1 « Respecter les autres » : « Identifier les dangers au sein des situations dans lesquelles on se trouve », donner l'alerte (savoir où trouver les numéros d'urgence) ; numéros 15, 17, 18, 112 : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel numéro appelle-t-on pour la police ?",
+      "consigneOrale": "Quel numéro appelle-t-on pour la police ? 15, 17 ou 18 ?",
+      "choix": [
+        "15",
+        "17",
+        "18"
+      ],
+      "reponse": "17",
+      "indice": "Ce sont des policiers qui répondent.",
+      "explication": "Le 17, c'est la police.",
+      "verification": "Source : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16. 17 = police.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-F-004",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024, programme d'EMC, partie CE1 « Respecter les autres » : « Identifier les dangers au sein des situations dans lesquelles on se trouve », donner l'alerte (savoir où trouver les numéros d'urgence) ; numéros 15, 17, 18, 112 : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16",
+      "notionSuperieure": "CE1",
+      "consigne": "Relie chaque numéro à qui répond.",
+      "consigneOrale": "Relie chaque numéro à qui répond. Relie chaque carte de gauche à sa carte de droite.",
+      "paires": [
+        [
+          "15",
+          "Le SAMU"
+        ],
+        [
+          "17",
+          "La police"
+        ],
+        [
+          "18",
+          "Les pompiers"
+        ],
+        [
+          "112",
+          "Le numéro d'urgence européen"
+        ]
+      ],
+      "indice": "Pense à qui on appelle pour un incendie, un vol, une urgence médicale.",
+      "explication": "15 : SAMU. 17 : police. 18 : pompiers. 112 : numéro d'urgence européen.",
+      "verification": "Source : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16. 15 Samu, 17 police, 18 pompiers, 112 numéro européen.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-F-005",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024, programme d'EMC, partie CE1 « Respecter les autres » : « Identifier les dangers au sein des situations dans lesquelles on se trouve », donner l'alerte (savoir où trouver les numéros d'urgence) ; numéros 15, 17, 18, 112 : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16",
+      "notionSuperieure": "CE1",
+      "consigne": "Les numéros d'urgence 15, 17 et 18 coûtent de l'argent.",
+      "consigneOrale": "Les numéros d'urgence 15, 17 et 18 coûtent de l'argent.",
+      "reponse": false,
+      "indice": "Ils sont faits pour aider tout le monde.",
+      "explication": "Non : ces appels sont gratuits.",
+      "verification": "Source : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16. Appels gratuits vers le 15, 17, 18 et 112, 24 h/24.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-F-006",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024, programme d'EMC, partie CE1 « Respecter les autres » : « Identifier les dangers au sein des situations dans lesquelles on se trouve », donner l'alerte (savoir où trouver les numéros d'urgence) ; numéros 15, 17, 18, 112 : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16",
+      "notionSuperieure": "CE1",
+      "consigne": "Je peux appeler le 18 pour m'amuser.",
+      "consigneOrale": "Je peux appeler le 18 pour m'amuser.",
+      "reponse": false,
+      "indice": "Les numéros d'urgence servent à demander de l'aide.",
+      "explication": "Non : les numéros d'urgence sont pour de vrais problèmes.",
+      "verification": "Les numéros d'urgence servent aux urgences (service-public.gouv.fr, F33954) ; on ne les appelle pas pour jouer.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024, programme d'EMC, partie CE1 « Respecter les autres » : « Identifier les dangers au sein des situations dans lesquelles on se trouve », donner l'alerte (savoir où trouver les numéros d'urgence) ; numéros 15, 17, 18, 112 : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16",
+      "notionSuperieure": "CE1",
+      "consigne": "Je ne sais pas quel numéro choisir. Lequel couvre l'urgence médicale, la police et les pompiers ?",
+      "consigneOrale": "Je ne sais pas quel numéro choisir. Lequel couvre l'urgence médicale, la police et les pompiers ? 112, 17 ou 15 ?",
+      "choix": [
+        "112",
+        "17",
+        "15"
+      ],
+      "reponse": "112",
+      "indice": "Il fonctionne dans toute l'Europe.",
+      "explication": "Le 112 est le numéro d'urgence européen : il t'oriente vers le bon service.",
+      "verification": "Source : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16. 112 : numéro européen qui oriente vers le bon service.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-F-008",
+      "intensite": "feu",
+      "type": "ecouter",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024, programme d'EMC, partie CE1 « Respecter les autres » : « Identifier les dangers au sein des situations dans lesquelles on se trouve », donner l'alerte (savoir où trouver les numéros d'urgence) ; numéros 15, 17, 18, 112 : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel numéro faut-il faire ?",
+      "consigneOrale": "Écoute bien. Dans un immeuble, il y a beaucoup de fumée et l'alarme sonne. Un adulte dit d'appeler les pompiers. Quel numéro faut-il faire ? 15, 17 ou 18 ?",
+      "texteOral": "Dans un immeuble, il y a beaucoup de fumée et l'alarme sonne. Un adulte dit d'appeler les pompiers. Quel numéro faut-il faire ?",
+      "langue": "fr",
+      "choix": [
+        "15",
+        "17",
+        "18"
+      ],
+      "reponse": "18",
+      "indice": "Qui éteint les incendies ?",
+      "explication": "Pour les pompiers, c'est le 18.",
+      "verification": "Source : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16. 18 = pompiers.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-F-009",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024, programme d'EMC, partie CE1 « Respecter les autres » : « Identifier les dangers au sein des situations dans lesquelles on se trouve », donner l'alerte (savoir où trouver les numéros d'urgence) ; numéros 15, 17, 18, 112 : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16",
+      "notionSuperieure": "CE1",
+      "consigne": "À quel numéro correspond chaque carte ?",
+      "consigneOrale": "À quel numéro correspond chaque carte ? Trie chaque carte : 15, 17 ou 18 ?",
+      "bacs": [
+        "15",
+        "17",
+        "18"
+      ],
+      "cartes": [
+        {
+          "texte": "Le SAMU",
+          "bac": "15"
+        },
+        {
+          "texte": "La police",
+          "bac": "17"
+        },
+        {
+          "texte": "Les pompiers",
+          "bac": "18"
+        },
+        {
+          "texte": "Un vol de vélo",
+          "bac": "17"
+        },
+        {
+          "texte": "Un incendie",
+          "bac": "18"
+        },
+        {
+          "texte": "Une urgence médicale",
+          "bac": "15"
+        }
+      ],
+      "indice": "Retiens : SAMU, police, pompiers.",
+      "explication": "15 : SAMU et urgence médicale. 17 : police et vol. 18 : pompiers et incendie.",
+      "verification": "Source : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16. 15 Samu urgence médicale ; 17 police, infraction comme un vol ; 18 pompiers, incendie.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024, programme d'EMC, partie CE1 « Respecter les autres » : « Identifier les dangers au sein des situations dans lesquelles on se trouve », donner l'alerte (savoir où trouver les numéros d'urgence) ; numéros 15, 17, 18, 112 : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16",
+      "notionSuperieure": "CE1",
+      "consigne": "Je vois un danger et un adulte est près de moi. Qui je préviens ?",
+      "consigneOrale": "Je vois un danger et un adulte est près de moi. Qui je préviens ? Un adulte près de moi, Personne ou Un copain seulement ?",
+      "choix": [
+        "Un adulte près de moi",
+        "Personne",
+        "Un copain seulement"
+      ],
+      "reponse": "Un adulte près de moi",
+      "indice": "Qui peut t'aider le plus vite ?",
+      "explication": "Je préviens d'abord un adulte près de moi.",
+      "verification": "Consigne de prudence : devant un danger, je préviens un adulte (BO 2024, identifier les dangers).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-F-013",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024, programme d'EMC, partie CE1 « Respecter les autres » : « Identifier les dangers au sein des situations dans lesquelles on se trouve », donner l'alerte (savoir où trouver les numéros d'urgence) ; numéros 15, 17, 18, 112 : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16",
+      "notionSuperieure": "CE1",
+      "consigne": "Les numéros d'urgence servent à demander de l'aide.",
+      "consigneOrale": "Les numéros d'urgence servent à demander de l'aide.",
+      "reponse": true,
+      "indice": "C'est écrit dans leur nom.",
+      "explication": "Oui : on les appelle pour demander de l'aide vite.",
+      "verification": "Numéros d'urgence : urgence médicale, infraction, incendie, personne en péril (service-public.gouv.fr, F33954).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024, programme d'EMC, partie CE1 « Respecter les autres » : « Identifier les dangers au sein des situations dans lesquelles on se trouve », donner l'alerte (savoir où trouver les numéros d'urgence) ; numéros 15, 17, 18, 112 : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16",
+      "notionSuperieure": "CE1",
+      "consigne": "Il y a de la fumée qui sort d'une poubelle dans la cour. Qui je préviens ?",
+      "consigneOrale": "Il y a de la fumée qui sort d'une poubelle dans la cour. Qui je préviens ? Un adulte de l'école, Mes copains seulement ou Personne ?",
+      "choix": [
+        "Un adulte de l'école",
+        "Mes copains seulement",
+        "Personne"
+      ],
+      "reponse": "Un adulte de l'école",
+      "indice": "Qui peut agir sans danger ?",
+      "explication": "Je préviens un adulte de l'école, il fera le nécessaire.",
+      "verification": "Consigne de prudence : devant un danger, je préviens un adulte (BO 2024, CP et CE1, identifier les dangers).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-F-016",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024, programme d'EMC, partie CE1 « Respecter les autres » : « Identifier les dangers au sein des situations dans lesquelles on se trouve », donner l'alerte (savoir où trouver les numéros d'urgence) ; numéros 15, 17, 18, 112 : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16",
+      "notionSuperieure": "CE1",
+      "consigne": "Le 17 sert à appeler les pompiers.",
+      "consigneOrale": "Le 17 sert à appeler les pompiers.",
+      "reponse": false,
+      "indice": "Pense à qui répond au 17.",
+      "explication": "Non : le 17, c'est la police. Les pompiers, c'est le 18.",
+      "verification": "Source : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16. 17 = police, 18 = pompiers.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-F-017",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024, programme d'EMC, partie CE1 « Respecter les autres » : « Identifier les dangers au sein des situations dans lesquelles on se trouve », donner l'alerte (savoir où trouver les numéros d'urgence) ; numéros 15, 17, 18, 112 : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16",
+      "notionSuperieure": "CE1",
+      "consigne": "Le 15, c'est le SAMU.",
+      "consigneOrale": "Le 15, c'est le SAMU.",
+      "reponse": true,
+      "indice": "Il aide pour la santé.",
+      "explication": "Oui : le 15 est le SAMU, pour une urgence médicale.",
+      "verification": "Source : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16. 15 = Samu, urgence médicale.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-EMC-P04-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-EMC-07",
+      "source": "BO n° 24 du 13 juin 2024, programme d'EMC, partie CE1 « Respecter les autres » : « Identifier les dangers au sein des situations dans lesquelles on se trouve », donner l'alerte (savoir où trouver les numéros d'urgence) ; numéros 15, 17, 18, 112 : service-public.gouv.fr, « Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? » (F33954), consulté le 2026-12-16",
+      "notionSuperieure": "CE1",
+      "consigne": "Je vois de l'eau par terre près d'une prise électrique. Que fais-je ?",
+      "consigneOrale": "Je vois de l'eau par terre près d'une prise électrique. Que fais-je ? Je préviens un adulte, Je marche dessus pour sécher ou Je joue avec l'eau ?",
+      "choix": [
+        "Je préviens un adulte",
+        "Je marche dessus pour sécher",
+        "Je joue avec l'eau"
+      ],
+      "reponse": "Je préviens un adulte",
+      "indice": "L'eau et le courant ne vont pas ensemble.",
+      "explication": "Eau et prise : danger. Je n'y touche pas et je préviens un adulte.",
+      "verification": "Consigne de prudence : eau près d'une prise = danger, je n'y touche pas et je préviens un adulte (BO 2024, identifier les dangers).",
+      "statut": "relu"
+    }
+  ]
+}
