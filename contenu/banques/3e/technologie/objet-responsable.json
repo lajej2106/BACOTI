@@ -1,0 +1,850 @@
+{
+  "plateau": {
+    "id": "3e-technologie-objet-responsable",
+    "titre": "Choisir un objet responsable",
+    "niveau": "3e",
+    "matiere": "technologie",
+    "attendus": [
+      "3E-TE-05",
+      "3E-TE-08",
+      "3E-TE-15"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-TE-P07-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST » (trois piliers du développement durable, cycle de vie)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quels sont les trois piliers du développement durable ?",
+      "choix": [
+        "environnemental, social, économique",
+        "environnemental, politique, économique",
+        "scientifique, social, économique",
+        "environnemental, social, culturel"
+      ],
+      "reponse": "environnemental, social, économique",
+      "indice": "Un pilier pour la planète, un pour les personnes, un pour l'argent.",
+      "explication": "Le développement durable repose sur trois piliers : environnemental, social et économique.",
+      "verification": "BO 2024 : « les trois piliers du développement durable » ; fiche 3e technologie, erreur classique : environnemental, social, économique.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-N-002",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST » (trois piliers du développement durable, cycle de vie)",
+      "consigne": "Range chaque exigence dans le pilier du développement durable qu'elle respecte.",
+      "bacs": [
+        "Environnemental",
+        "Social",
+        "Économique"
+      ],
+      "cartes": [
+        {
+          "texte": "Éviter la pollution de l'eau",
+          "bac": "Environnemental"
+        },
+        {
+          "texte": "Limiter les déchets produits",
+          "bac": "Environnemental"
+        },
+        {
+          "texte": "Garantir la sécurité des ouvriers à l'usine",
+          "bac": "Social"
+        },
+        {
+          "texte": "Respecter les conditions de travail",
+          "bac": "Social"
+        },
+        {
+          "texte": "Vendre l'objet à un prix que les clients peuvent payer",
+          "bac": "Économique"
+        },
+        {
+          "texte": "Maîtriser le coût de fabrication",
+          "bac": "Économique"
+        }
+      ],
+      "indice": "Planète, personnes, argent : à quel pilier appartient chaque exigence ?",
+      "explication": "Pollution et déchets : environnemental. Sécurité et conditions de travail : social. Prix de vente et coût de fabrication : économique.",
+      "verification": "Trois piliers : environnemental (milieux naturels), social (personnes), économique (coûts, prix).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-N-003",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Matériaux et procédés »",
+      "consigne": "Range les étapes du cycle de vie d'un objet dans l'ordre (le transport n'est pas demandé).",
+      "ordre": [
+        "Extraction",
+        "Traitement",
+        "Fabrication",
+        "Assemblage",
+        "Utilisation",
+        "Fin de vie"
+      ],
+      "indice": "On commence par prendre la matière dans la nature et on finit quand l'objet est jeté ou recyclé.",
+      "explication": "Extraction, traitement, fabrication, assemblage, utilisation, puis fin de vie. Le transport a lieu entre les étapes.",
+      "verification": "BO 2024 : étapes « extraction, traitement, fabrication, assemblage, utilisation, fin de vie, transport » ; transport exclu de l'ordre (fiche, erreur classique).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-N-004",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Matériaux et procédés »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le transport est une étape qui n'a lieu qu'après la fin de vie d'un objet.",
+      "reponse": false,
+      "indice": "Des matières, des pièces et des objets finis voyagent bien avant la fin de vie.",
+      "explication": "Le transport intervient entre les étapes (matière vers l'usine, objet vers le magasin…), pas seulement à la fin.",
+      "verification": "BO 2024 : le transport figure dans les étapes du cycle de vie ; il relie les autres étapes (fiche, erreur classique).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Matériaux et procédés »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans le cycle de vie d'un objet, quelle étape consiste à prélever la matière première dans la nature ?",
+      "choix": [
+        "L'extraction",
+        "L'assemblage",
+        "L'utilisation",
+        "La fin de vie"
+      ],
+      "reponse": "L'extraction",
+      "indice": "C'est la toute première étape : on va chercher le minerai, le bois ou le pétrole.",
+      "explication": "L'extraction est le prélèvement des matières premières dans la nature.",
+      "verification": "BO 2024 : première étape citée du cycle de vie : « extraction ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Matériaux et procédés »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un objet est démonté pour que ses matériaux servent à fabriquer d'autres objets. De quelle étape s'agit-il ?",
+      "choix": [
+        "La fin de vie (recyclage)",
+        "L'extraction",
+        "L'assemblage",
+        "L'utilisation"
+      ],
+      "reponse": "La fin de vie (recyclage)",
+      "indice": "L'objet ne sert plus à son premier usage.",
+      "explication": "Récupérer les matériaux pour en faire de nouveaux objets, c'est recycler : cela se passe à la fin de vie.",
+      "verification": "BO 2024 : étape « fin de vie » ; recyclage des matériaux cité dans les connaissances.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST » (trois piliers du développement durable, cycle de vie)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le développement durable ne tient compte que de l'environnement.",
+      "reponse": false,
+      "indice": "Combien de piliers contient le développement durable ?",
+      "explication": "Il y a trois piliers : environnemental, social et économique. L'environnement n'en est qu'un.",
+      "verification": "BO 2024 : « trois piliers du développement durable » ; fiche, erreur classique : oublier un pilier.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À quoi sert l'indice de réparabilité d'un appareil ?",
+      "choix": [
+        "À indiquer s'il est facile à réparer",
+        "À indiquer son prix de vente",
+        "À indiquer sa vitesse",
+        "À indiquer sa couleur"
+      ],
+      "reponse": "À indiquer s'il est facile à réparer",
+      "indice": "Le mot « réparabilité » contient « réparer ».",
+      "explication": "L'indice de réparabilité informe sur la facilité à réparer l'appareil : il aide à choisir un objet durable.",
+      "verification": "BO 2024 : « L'indice énergétique et l'indice de réparabilité » parmi les critères d'évaluation d'un OST ; définition du mot (réparabilité = facilité à réparer).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-N-009",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "À qualité égale, un appareil avec un indice de réparabilité plus élevé est plus facile à réparer.",
+      "reponse": true,
+      "indice": "Un indice sert à comparer : plus il est haut, plus la qualité mesurée est grande.",
+      "explication": "Plus l'indice de réparabilité est élevé, plus l'appareil est facile à réparer.",
+      "verification": "L'indice de réparabilité est une note : plus elle est haute, plus la réparation est aisée (BO 2024 cite l'indice comme critère).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-N-010",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-TE-08",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Matériaux et procédés »",
+      "consigne": "Relie chaque matériau à une propriété qui le caractérise.",
+      "paires": [
+        [
+          "Cuivre",
+          "Conducteur électrique"
+        ],
+        [
+          "Bois",
+          "Mauvais conducteur de chaleur"
+        ],
+        [
+          "Verre",
+          "Transparent"
+        ],
+        [
+          "Acier",
+          "Attiré par un aimant"
+        ]
+      ],
+      "indice": "Pense à l'objet que tu connais : un fil, un manche de casserole, une vitre, un clou.",
+      "explication": "Le cuivre conduit bien l'électricité, le bois conduit mal la chaleur, le verre laisse passer la lumière, l'acier est attiré par un aimant.",
+      "verification": "BO 2024 : propriétés des principaux matériaux, conductibilités électrique et thermique ; cuivre bon conducteur électrique, bois mauvais conducteur de chaleur, verre transparent, acier (fer) attiré par un aimant, ce que ne font ni le cuivre, ni le bois, ni le verre.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-15",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le choix des matériaux », « Le choix d'une source d'énergie »",
+      "consigne": "Choisis le matériau le mieux adapté.",
+      "enonce": "On fabrique le fil qui doit laisser passer le courant dans un câble. Quel matériau choisir pour ce fil ?",
+      "choix": [
+        "Le cuivre",
+        "Le bois",
+        "Le verre",
+        "La céramique"
+      ],
+      "reponse": "Le cuivre",
+      "indice": "Il faut un matériau qui conduit bien l'électricité.",
+      "explication": "Le cuivre est un très bon conducteur électrique ; bois, verre et céramique sont des isolants.",
+      "verification": "BO 2024 : conductibilité électrique ; cuivre : bon conducteur ; bois, verre, céramique : isolants électriques.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-15",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le choix des matériaux », « Le choix d'une source d'énergie »",
+      "consigne": "Choisis le matériau le mieux adapté.",
+      "enonce": "On fabrique le manche d'une casserole qui ne doit pas brûler la main. Quel matériau choisir ?",
+      "choix": [
+        "Le bois",
+        "Le cuivre",
+        "L'aluminium",
+        "L'acier"
+      ],
+      "reponse": "Le bois",
+      "indice": "Il faut un matériau qui conduit mal la chaleur.",
+      "explication": "Le bois est un isolant thermique ; cuivre, aluminium et acier conduisent bien la chaleur et chaufferaient la main.",
+      "verification": "BO 2024 : conductibilité thermique ; les métaux conduisent bien la chaleur, le bois mal.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-15",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST »",
+      "consigne": "Lis les données (inventées pour l'exercice) puis choisis.",
+      "enonce": "Trois lampes sont proposées. Lampe A : 60 W. Lampe B : 12 W. Lampe C : 9 W. Elles éclairent autant. On veut la lampe qui consomme le moins. Laquelle choisir ?",
+      "choix": [
+        "Lampe A",
+        "Lampe B",
+        "Lampe C"
+      ],
+      "reponse": "Lampe C",
+      "indice": "Compare les puissances : la plus petite consomme le moins.",
+      "explication": "À éclairage égal, la lampe de 9 W consomme le moins d'énergie.",
+      "verification": "9 < 12 < 60 : la lampe C a la plus petite puissance.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST »",
+      "consigne": "Lis les données (inventées pour l'exercice) puis choisis.",
+      "enonce": "Trois bouilloires. A : 20 €, durée de vie 3 ans. B : 45 €, durée de vie 8 ans. C : 30 €, durée de vie 6 ans. Exigences : durée de vie de plus de 5 ans et prix le plus bas. Laquelle choisir ?",
+      "choix": [
+        "Bouilloire A",
+        "Bouilloire B",
+        "Bouilloire C"
+      ],
+      "reponse": "Bouilloire C",
+      "indice": "Élimine d'abord celles qui ne durent pas plus de 5 ans, puis compare les prix.",
+      "explication": "A dure 3 ans : éliminée. Parmi B (45 €) et C (30 €), C est la moins chère.",
+      "verification": "Durée > 5 ans : B (8) et C (6) ; 30 € < 45 € donc C.",
+      "chronoSecondes": 30,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-N-015",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Matériaux et procédés »",
+      "consigne": "Range chaque action au bon moment du cycle de vie.",
+      "bacs": [
+        "Avant l'utilisation",
+        "Pendant l'utilisation",
+        "Fin de vie"
+      ],
+      "cartes": [
+        {
+          "texte": "Extraire le minerai",
+          "bac": "Avant l'utilisation"
+        },
+        {
+          "texte": "Assembler l'objet à l'usine",
+          "bac": "Avant l'utilisation"
+        },
+        {
+          "texte": "Recharger la batterie",
+          "bac": "Pendant l'utilisation"
+        },
+        {
+          "texte": "Réparer l'objet en panne",
+          "bac": "Pendant l'utilisation"
+        },
+        {
+          "texte": "Démonter l'objet pour recycler ses matériaux",
+          "bac": "Fin de vie"
+        },
+        {
+          "texte": "Déposer l'objet à la déchèterie",
+          "bac": "Fin de vie"
+        }
+      ],
+      "indice": "Pose-toi la question : l'objet est-il déjà fabriqué ? Est-il encore utilisé ?",
+      "explication": "Extraction et assemblage ont lieu avant l'utilisation ; recharger et réparer, pendant ; démonter pour recycler et déposer en déchèterie, en fin de vie.",
+      "verification": "BO 2024 : étapes extraction, traitement, fabrication, assemblage (avant), utilisation (pendant), fin de vie (après).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-N-016",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pouvoir réparer un objet permet de le garder plus longtemps.",
+      "reponse": true,
+      "indice": "Que se passe-t-il quand un objet réparable tombe en panne ?",
+      "explication": "Un objet réparable est réparé au lieu d'être jeté : sa durée d'utilisation augmente.",
+      "verification": "BO 2024 : réparabilité et durabilité comme critères ; objet réparé = durée d'utilisation allongée.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST » (trois piliers du développement durable, cycle de vie)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Choisir un objet uniquement parce qu'il est le moins cher suffit pour respecter les trois piliers du développement durable.",
+      "reponse": false,
+      "indice": "Le prix concerne un seul pilier.",
+      "explication": "Le prix relève du pilier économique ; il faut aussi regarder l'impact sur l'environnement et les conditions sociales.",
+      "verification": "BO 2024 : choix argumenté avec le cycle de vie et les trois piliers ; prix = pilier économique seulement.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-N-018",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST » (trois piliers du développement durable, cycle de vie)",
+      "consigne": "Complète avec le bon pilier.",
+      "texte": "Le pilier ___ s'occupe de l'air, de l'eau et du sol. Le pilier ___ s'occupe des conditions de vie des personnes. Le pilier ___ s'occupe des coûts et des prix.",
+      "etiquettes": [
+        "environnemental",
+        "social",
+        "économique",
+        "politique"
+      ],
+      "reponses": [
+        "environnemental",
+        "social",
+        "économique"
+      ],
+      "indice": "Air, eau, sol : pense à la nature. Personnes : à la société. Coûts : à l'argent.",
+      "explication": "Environnemental : air, eau, sol. Social : les personnes. Économique : coûts et prix.",
+      "verification": "BO 2024 : impacts environnementaux (air, eau, sol, santé) ; trois piliers environnemental, social, économique.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un matériau recyclable est un matériau qui…",
+      "choix": [
+        "peut être réutilisé pour fabriquer de nouveaux objets",
+        "ne se casse jamais",
+        "ne coûte rien",
+        "est toujours transparent"
+      ],
+      "reponse": "peut être réutilisé pour fabriquer de nouveaux objets",
+      "indice": "Le préfixe « re » veut dire « de nouveau ».",
+      "explication": "Un matériau recyclable peut être récupéré en fin de vie et servir à fabriquer de nouveaux objets.",
+      "verification": "BO 2024 : recyclabilité parmi les critères ; recyclage des matériaux (définition).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-N-020",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-TE-08",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Matériaux et procédés »",
+      "consigne": "Un vélo en acier : range les étapes de sa vie dans l'ordre (sans le transport).",
+      "ordre": [
+        "Extraction du minerai de fer",
+        "Traitement du minerai en acier",
+        "Fabrication des tubes du cadre",
+        "Assemblage du vélo",
+        "Utilisation du vélo",
+        "Recyclage de l'acier"
+      ],
+      "indice": "Le minerai devient acier avant de devenir des tubes.",
+      "explication": "Minerai extrait, transformé en acier, façonné en tubes, assemblé en vélo, utilisé, puis recyclé en fin de vie.",
+      "verification": "Ordre BO 2024 : extraction, traitement, fabrication, assemblage, utilisation, fin de vie (recyclage).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-15",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le choix des matériaux », « Le choix d'une source d'énergie »",
+      "consigne": "Lis les données (inventées pour l'exercice) puis choisis.",
+      "enonce": "Quatre moteurs. M1 : 30 km/h, 400 g. M2 : 45 km/h, 650 g. M3 : 45 km/h, 500 g. M4 : 60 km/h, 900 g. Exigences : vitesse d'au moins 40 km/h et masse la plus faible possible. Lequel choisir ?",
+      "choix": [
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ],
+      "reponse": "M3",
+      "indice": "Élimine ceux qui sont trop lents, puis compare les masses.",
+      "explication": "M1 est trop lent. Parmi M2, M3 et M4 (au moins 40 km/h), M3 a la masse la plus faible : 500 g.",
+      "verification": "Vitesse ≥ 40 : M2, M3, M4 ; masses 650, 500, 900 : minimum 500 g, M3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-15",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le choix des matériaux », « Le choix d'une source d'énergie »",
+      "consigne": "Lis les données (inventées pour l'exercice) puis choisis.",
+      "enonce": "Quatre batteries. X : 8 h, 35 €. Y : 12 h, 28 €. Z : 12 h, 40 €. W : 6 h, 15 €. Exigences : autonomie d'au moins 10 h et prix de 30 € au plus. Laquelle choisir ?",
+      "choix": [
+        "X",
+        "Y",
+        "Z",
+        "W"
+      ],
+      "reponse": "Y",
+      "indice": "Vérifie les deux exigences pour chaque batterie.",
+      "explication": "Autonomie d'au moins 10 h : Y et Z. Prix d'au plus 30 € : Y (28 €). Seule Y respecte les deux.",
+      "verification": "≥ 10 h : Y, Z ; ≤ 30 € : Y (28 €) ; Z coûte 40 €.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST »",
+      "consigne": "Lis les données (inventées pour l'exercice) puis choisis.",
+      "enonce": "Trois aspirateurs. A : indice de réparabilité 4 sur 10, 150 €. B : 8 sur 10, 180 €. C : 7 sur 10, 140 €. Exigences : indice de réparabilité d'au moins 7 sur 10 et prix le plus bas. Lequel choisir ?",
+      "choix": [
+        "A",
+        "B",
+        "C"
+      ],
+      "reponse": "C",
+      "indice": "Élimine d'abord l'aspirateur dont l'indice est trop bas.",
+      "explication": "A a un indice trop bas. Entre B (180 €) et C (140 €), C est le moins cher.",
+      "verification": "Indice ≥ 7 : B (8) et C (7) ; 140 € < 180 € donc C.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST »",
+      "consigne": "Calcule le coût par année d'utilisation.",
+      "enonce": "Un objet coûte 80 € et dure 10 ans. Combien coûte-t-il par an, en euros ?",
+      "reponse": "8",
+      "reponsesAcceptees": [
+        "8"
+      ],
+      "clavier": "chiffres",
+      "indice": "Divise le prix par le nombre d'années.",
+      "explication": "80 ÷ 10 = 8 : l'objet coûte 8 € par an.",
+      "verification": "80 ÷ 10 = 8.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST »",
+      "consigne": "Calcule le coût par année d'utilisation.",
+      "enonce": "Une gourde coûte 24 € et dure 8 ans. Combien coûte-t-elle par an, en euros ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Divise le prix par le nombre d'années.",
+      "explication": "24 ÷ 8 = 3 : la gourde coûte 3 € par an.",
+      "verification": "24 ÷ 8 = 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST »",
+      "consigne": "Compare le coût par an.",
+      "enonce": "Objet A : 45 € pour 5 ans d'usage. Objet B : 72 € pour 12 ans d'usage. Lequel est le moins cher par an ?",
+      "choix": [
+        "A (9 € par an)",
+        "B (6 € par an)"
+      ],
+      "reponse": "B (6 € par an)",
+      "indice": "Calcule le prix divisé par la durée pour chaque objet.",
+      "explication": "A : 45 ÷ 5 = 9 € par an. B : 72 ÷ 12 = 6 € par an. B est moins cher par an malgré son prix d'achat plus élevé.",
+      "verification": "45 ÷ 5 = 9 ; 72 ÷ 12 = 6 ; 6 < 9.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-B-007",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un objet plus cher à l'achat peut revenir moins cher par année d'utilisation.",
+      "reponse": true,
+      "indice": "Pense à la durée de vie de l'objet.",
+      "explication": "Si l'objet dure beaucoup plus longtemps, son coût par année est plus faible, même avec un prix d'achat plus élevé (80 € sur 10 ans = 8 € par an, contre 30 € sur 3 ans = 10 € par an).",
+      "verification": "80 ÷ 10 = 8 ; 30 ÷ 3 = 10 ; 8 < 10.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-B-008",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un objet recyclable n'a aucun impact sur l'environnement.",
+      "reponse": false,
+      "indice": "Le recyclage concerne une seule étape du cycle de vie.",
+      "explication": "Les autres étapes (extraction, fabrication, transport, utilisation) ont aussi un impact, même si les matériaux sont recyclables.",
+      "verification": "BO 2024 : choix d'un OST selon tout son cycle de vie, pas seulement la fin de vie.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST » (trois piliers du développement durable, cycle de vie)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une usine garantit la sécurité de ses ouvriers et des salaires équitables. Quel pilier du développement durable est respecté ?",
+      "choix": [
+        "Le pilier social",
+        "Le pilier environnemental",
+        "Le pilier économique"
+      ],
+      "reponse": "Le pilier social",
+      "indice": "Il s'agit de la vie des personnes qui fabriquent l'objet.",
+      "explication": "Sécurité et salaires équitables concernent les personnes : c'est le pilier social.",
+      "verification": "Trois piliers : environnemental (milieux naturels), social (personnes), économique (coûts).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La fabrication d'un objet rejette des fumées dans l'atmosphère. Quel milieu est touché ?",
+      "choix": [
+        "L'air",
+        "L'eau",
+        "Le sol"
+      ],
+      "reponse": "L'air",
+      "indice": "Les fumées se répandent dans l'atmosphère.",
+      "explication": "Des fumées rejetées dans l'atmosphère polluent l'air.",
+      "verification": "BO 2024 : impacts environnementaux sur l'air, l'eau, le sol et la santé.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-B-011",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST »",
+      "consigne": "Range chaque impact selon le milieu touché.",
+      "bacs": [
+        "Air",
+        "Eau",
+        "Sol"
+      ],
+      "cartes": [
+        {
+          "texte": "Fumées d'une usine",
+          "bac": "Air"
+        },
+        {
+          "texte": "Gaz d'échappement d'un camion",
+          "bac": "Air"
+        },
+        {
+          "texte": "Produits chimiques rejetés dans une rivière",
+          "bac": "Eau"
+        },
+        {
+          "texte": "Eau de lavage polluée envoyée dans un fleuve",
+          "bac": "Eau"
+        },
+        {
+          "texte": "Déchets enfouis dans une décharge",
+          "bac": "Sol"
+        },
+        {
+          "texte": "Terre creusée par une mine à ciel ouvert",
+          "bac": "Sol"
+        }
+      ],
+      "indice": "Fumées et gaz : l'atmosphère. Rivière, fleuve : l'eau. Décharge, terre : le sol.",
+      "explication": "Fumées et gaz touchent l'air, rejets dans les rivières et fleuves touchent l'eau, déchets enfouis et terre creusée touchent le sol.",
+      "verification": "BO 2024 : impacts environnementaux (air, eau, sol, santé).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-B-012",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST »",
+      "consigne": "Range ces objets du moins cher au plus cher par an d'utilisation.",
+      "ordre": [
+        "S : 100 € pour 20 ans",
+        "Q : 90 € pour 10 ans",
+        "P : 60 € pour 5 ans",
+        "R : 40 € pour 2 ans"
+      ],
+      "indice": "Calcule le prix divisé par le nombre d'années pour chaque objet.",
+      "explication": "S : 5 € par an ; Q : 9 € par an ; P : 12 € par an ; R : 20 € par an.",
+      "verification": "100 ÷ 20 = 5 ; 90 ÷ 10 = 9 ; 60 ÷ 5 = 12 ; 40 ÷ 2 = 20 ; ordre croissant S, Q, P, R.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-B-013",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST »",
+      "consigne": "Relie chaque critère à ce qu'il mesure.",
+      "paires": [
+        [
+          "Indice de réparabilité",
+          "La facilité à réparer l'objet"
+        ],
+        [
+          "Efficacité énergétique",
+          "L'énergie consommée pour rendre le même service"
+        ],
+        [
+          "Durabilité",
+          "La durée pendant laquelle l'objet reste utilisable"
+        ],
+        [
+          "Recyclabilité",
+          "La possibilité de réutiliser ses matériaux"
+        ]
+      ],
+      "indice": "Chaque mot contient un indice sur ce qu'il mesure.",
+      "explication": "Réparabilité : réparer. Efficacité énergétique : énergie consommée. Durabilité : durée d'usage. Recyclabilité : réutilisation des matériaux.",
+      "verification": "BO 2024 : critères « qualité, efficacité énergétique, durabilité, recyclabilité » et indice de réparabilité.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-15",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le choix des matériaux », « Le choix d'une source d'énergie »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Parmi ces sources d'énergie, laquelle est renouvelable ?",
+      "choix": [
+        "Le vent",
+        "Le charbon",
+        "Le pétrole",
+        "Le gaz naturel"
+      ],
+      "reponse": "Le vent",
+      "indice": "Une source renouvelable se reconstitue vite ou ne s'épuise pas.",
+      "explication": "Le vent est une source renouvelable. Charbon, pétrole et gaz naturel sont des ressources fossiles qui s'épuisent.",
+      "verification": "Définition : charbon, pétrole, gaz naturel = énergies fossiles non renouvelables ; vent = renouvelable.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-B-015",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-15",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le choix des matériaux », « Le choix d'une source d'énergie »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le pétrole est une source d'énergie renouvelable.",
+      "reponse": false,
+      "indice": "Il a fallu des millions d'années pour qu'il se forme.",
+      "explication": "Le pétrole est une énergie fossile : il se forme sur des millions d'années, donc il n'est pas renouvelable à l'échelle humaine.",
+      "verification": "Le pétrole est une énergie fossile, non renouvelable.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-15",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Le choix des matériaux », « Le choix d'une source d'énergie »",
+      "consigne": "Lis les données (valeurs usuelles arrondies) puis choisis.",
+      "enonce": "Masse volumique approximative : aluminium 2,7 g/cm³ ; acier 7,8 g/cm³ ; cuivre 9,0 g/cm³. On veut la pièce la plus légère à volume égal. Quel matériau choisir ?",
+      "choix": [
+        "L'aluminium",
+        "L'acier",
+        "Le cuivre"
+      ],
+      "reponse": "L'aluminium",
+      "indice": "À volume égal, la masse volumique la plus faible donne la pièce la plus légère.",
+      "explication": "2,7 est la plus petite valeur : l'aluminium donne la pièce la plus légère.",
+      "verification": "2,7 < 7,8 < 9,0 : aluminium (valeurs usuelles, environ 2,7 ; 7,8 ; 8,9 à 9,0 g/cm³).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-08",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Matériaux et procédés »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi choisir un matériau recyclable pour fabriquer un objet ?",
+      "choix": [
+        "Ses matériaux pourront servir à fabriquer d'autres objets en fin de vie",
+        "Il est forcément plus solide",
+        "Il ne demande aucune énergie pour être fabriqué",
+        "Il est toujours gratuit"
+      ],
+      "reponse": "Ses matériaux pourront servir à fabriquer d'autres objets en fin de vie",
+      "indice": "Pense à l'étape de fin de vie.",
+      "explication": "Un matériau recyclable évite de tout extraire de nouveau : en fin de vie, il devient une nouvelle matière première.",
+      "verification": "BO 2024 : choix du matériau selon contraintes environnementales ; recyclage des matériaux.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-B-018",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-08",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Matériaux et procédés »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un matériau recyclable est forcément très résistant.",
+      "reponse": false,
+      "indice": "Recyclable et résistant sont deux propriétés différentes.",
+      "explication": "La recyclabilité concerne la fin de vie ; la résistance concerne le comportement mécanique. L'une ne garantit pas l'autre.",
+      "verification": "BO 2024 : recyclabilité et propriétés mécaniques sont deux critères distincts.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-TE-15",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Caractériser et choisir un OST »",
+      "consigne": "Lis les données (inventées pour l'exercice) puis choisis.",
+      "enonce": "Quatre lampes. A : 9 W, 1 000 h. B : 10 W, 15 000 h. C : 7 W, 8 000 h. D : 14 W, 20 000 h. Exigences : durée de vie d'au moins 10 000 h et puissance la plus faible. Laquelle choisir ?",
+      "choix": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "reponse": "B",
+      "indice": "Garde celles qui durent assez longtemps, puis compare les puissances.",
+      "explication": "Durée d'au moins 10 000 h : B et D. Entre 10 W et 14 W, B consomme le moins.",
+      "verification": "Durée ≥ 10 000 h : B (15 000) et D (20 000) ; 10 W < 14 W donc B.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-TE-P07-B-020",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-TE-05",
+      "source": "Programme de technologie du cycle 4, arrêté du 9 février 2024, BO n° 9 du 29 février 2024, annexe, « Matériaux et procédés »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pour étudier le cycle de vie d'un objet, il suffit de regarder l'étape d'utilisation.",
+      "reponse": false,
+      "indice": "Le cycle de vie commence bien avant l'achat.",
+      "explication": "Il faut regarder toutes les étapes : extraction, traitement, fabrication, assemblage, utilisation, fin de vie, ainsi que le transport.",
+      "verification": "BO 2024 : étapes du cycle de vie « extraction, traitement, fabrication, assemblage, utilisation, fin de vie, transport ».",
+      "statut": "relu"
+    }
+  ]
+}
