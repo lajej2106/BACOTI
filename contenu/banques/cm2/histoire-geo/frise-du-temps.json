@@ -1,0 +1,1305 @@
+{
+  "plateau": {
+    "id": "cm2-histoire-geo-frise-du-temps",
+    "titre": "Ma frise du temps",
+    "niveau": "cm2",
+    "matiere": "histoire-geo",
+    "attendus": [
+      "CM2-HG-01",
+      "CM2-HG-02",
+      "CM2-HG-03"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-HG-P01-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "L'an 1892 appartient à quel siècle ?",
+      "choix": [
+        "17e siècle",
+        "18e siècle",
+        "19e siècle",
+        "20e siècle"
+      ],
+      "reponse": "19e siècle",
+      "indice": "Prends les deux premiers chiffres de l'année, puis ajoute 1.",
+      "explication": "Le 19e siècle va de l'an 1801 à l'an 1900. L'année 1892 en fait partie.",
+      "verification": "19e siècle = 1801 à 1900 ; 1801 ≤ 1892 ≤ 1900 ; siècle(1892) = (1892 − 1) // 100 + 1 = 19.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "François Ier gagne la bataille de Marignan en 1515. À quel siècle est-ce ?",
+      "choix": [
+        "14e siècle",
+        "15e siècle",
+        "16e siècle",
+        "17e siècle"
+      ],
+      "reponse": "16e siècle",
+      "indice": "Prends les deux premiers chiffres de l'année, puis ajoute 1.",
+      "explication": "Le 16e siècle va de 1501 à 1600. L'an 1515 est donc au 16e siècle, et non au 15e.",
+      "verification": "16e siècle = 1501 à 1600 ; siècle(1515) = (1515 − 1) // 100 + 1 = 16. Marignan : 13-14 septembre 1515 (Universalis, « Marignan, bataille de »).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-N-003",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Début de la Première Guerre mondiale en 1914. Écris en chiffres le numéro du siècle de cette année. Exemple : pour le 5e siècle, écris 5.",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "indice": "Prends les deux premiers chiffres de l'année, puis ajoute 1.",
+      "explication": "Le 20e siècle va de 1901 à 2000. L'année 1914 y est.",
+      "verification": "siècle(1914) = (1914 − 1) // 100 + 1 = 20 ; bornes 1901 à 2000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-N-004",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Début de la Révolution française en 1789. Écris en chiffres le numéro du siècle de cette année. Exemple : pour le 5e siècle, écris 5.",
+      "reponse": "18",
+      "reponsesAcceptees": [
+        "18"
+      ],
+      "clavier": "chiffres",
+      "indice": "Prends les deux premiers chiffres de l'année, puis ajoute 1.",
+      "explication": "Le 18e siècle va de 1701 à 1800. L'année 1789 y est.",
+      "verification": "siècle(1789) = (1789 − 1) // 100 + 1 = 18 ; bornes 1701 à 1800.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-N-005",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Louis XIV devient roi de France en 1643. Écris en chiffres le numéro du siècle de cette année. Exemple : pour le 5e siècle, écris 5.",
+      "reponse": "17",
+      "reponsesAcceptees": [
+        "17"
+      ],
+      "clavier": "chiffres",
+      "indice": "Prends les deux premiers chiffres de l'année, puis ajoute 1.",
+      "explication": "Le 17e siècle va de 1601 à 1700. L'année 1643 y est.",
+      "verification": "siècle(1643) = (1643 − 1) // 100 + 1 = 17 ; bornes 1601 à 1700.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'année 1792 est dans le 17e siècle.",
+      "reponse": false,
+      "indice": "Calcule le siècle de 1792 : prends les deux premiers chiffres de l'année, puis ajoute 1.",
+      "explication": "1792 est dans le 18e siècle (de 1701 à 1800). Le numéro du siècle, c'est les deux premiers chiffres, plus 1.",
+      "verification": "siècle(1792) = (1792 − 1) // 100 + 1 = 18 ; 18e siècle = 1701 à 1800. Erreur classique de la fiche CM2-HG-02.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Combien d'années y a-t-il dans un siècle ?",
+      "choix": [
+        "10 ans",
+        "50 ans",
+        "100 ans",
+        "1000 ans"
+      ],
+      "reponse": "100 ans",
+      "indice": "« Cent » se cache dans centenaire.",
+      "explication": "Un siècle dure 100 ans. Mille ans, c'est un millénaire.",
+      "verification": "1 siècle = 100 ans ; 1 millénaire = 1000 ans (BO 22/2026, 6e, thème introductif : siècle, millénaire).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-03",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La Seconde Guerre mondiale a eu lieu avant la Première Guerre mondiale.",
+      "reponse": false,
+      "indice": "Pense aux années de début de chacune des deux guerres.",
+      "explication": "La Première Guerre mondiale a lieu de 1914 à 1918 ; la Seconde, de 1939 à 1945. La Seconde est donc après la Première.",
+      "verification": "1914-1918 < 1939-1945 (fiche CM2-HG, « Repères vérifiés » ; BO 22/2026, CM2 T4 et T5). Erreur classique de la fiche CM2-HG-17.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-N-009",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67 ; repères datés : BO n° 22 du 28 mai 2026, CM2 thèmes 1, 2, 4 et 5",
+      "consigne": "Range ces événements du plus ancien au plus récent.",
+      "ordre": [
+        "1789 : début de la Révolution française",
+        "1848 : tous les hommes obtiennent le droit de vote",
+        "1905 : séparation des Églises et de l'État",
+        "1914 : début de la Première Guerre mondiale",
+        "1945 : fin de la guerre en Europe"
+      ],
+      "indice": "Compare les années : la plus petite est la plus ancienne.",
+      "explication": "On range les années de la plus petite à la plus grande : 1789, 1848, 1892, 1914, 1945.",
+      "verification": "1789 < 1848 < 1905 < 1914 < 1945 (1789 : Révolution ; 1848 : suffrage universel masculin ; 9 décembre 1905 : séparation des Églises et de l'État ; 1914 : début de la Première Guerre mondiale ; 1945 : 8 mai, capitulation de l'Allemagne nazie ; BO 22/2026, CM2 T1, T2, T4, T5).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-N-010",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-HG-01",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67 ; bornes des grandes périodes : BO n° 22 du 28 mai 2026, cycle 2, « Les grandes périodes de l'histoire »",
+      "consigne": "Range les grandes périodes de l'histoire de la plus ancienne à la plus récente.",
+      "ordre": [
+        "Préhistoire",
+        "Antiquité",
+        "Moyen Âge",
+        "Temps modernes",
+        "Époque contemporaine"
+      ],
+      "indice": "La Préhistoire est avant l'écriture. L'époque contemporaine, c'est la nôtre.",
+      "explication": "Préhistoire, Antiquité, Moyen Âge, Temps modernes, puis époque contemporaine (celle où nous vivons).",
+      "verification": "Par convention, en Europe : Préhistoire (jusqu'à environ 3000 av. J.-C.), Antiquité (environ 3000 av. J.-C. à 476 ap. J.-C.), Moyen Âge (476 à 1492), Temps modernes (1492 à 1789), époque contemporaine (de 1789 à nos jours) : BO n° 22 du 28 mai 2026, cycle 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-01",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67 ; bornes des grandes périodes : BO n° 22 du 28 mai 2026, cycle 2, « Les grandes périodes de l'histoire »",
+      "consigne": "Quelle période de l'histoire commence avec l'invention de l'écriture ?",
+      "choix": [
+        "La Préhistoire",
+        "L'Antiquité",
+        "Le Moyen Âge",
+        "Les Temps modernes"
+      ],
+      "reponse": "L'Antiquité",
+      "indice": "La Préhistoire, c'est le temps d'avant l'écriture.",
+      "explication": "La Préhistoire se termine avec l'invention de l'écriture. Une nouvelle période commence : l'Antiquité.",
+      "verification": "BO 22/2026, cycle 2 : Préhistoire jusqu'à environ 3000 av. J.-C., Antiquité à partir de 3000 av. J.-C. ; 6e : « IVe millénaire avant notre ère : début de l'Antiquité avec la naissance de l'écriture ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-01",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67 ; bornes des grandes périodes : BO n° 22 du 28 mai 2026, cycle 2, « Les grandes périodes de l'histoire »",
+      "consigne": "La Première Guerre mondiale commence en 1914. Dans quelle période de l'histoire est-ce ?",
+      "choix": [
+        "L'Antiquité",
+        "Le Moyen Âge",
+        "Les Temps modernes",
+        "L'époque contemporaine"
+      ],
+      "reponse": "L'époque contemporaine",
+      "indice": "Compare 1914 aux bornes des périodes : 476, 1492 et 1789.",
+      "explication": "1914 est après 1789 : c'est l'époque contemporaine, celle où nous vivons encore.",
+      "verification": "1914 ≥ 1789 : époque contemporaine (de 1789 à nos jours, BO 22/2026, cycle 2).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-01",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67 ; bornes des grandes périodes : BO n° 22 du 28 mai 2026, cycle 2, « Les grandes périodes de l'histoire »",
+      "consigne": "Charlemagne est couronné empereur à Rome en l'an 800. Dans quelle période de l'histoire est-ce ?",
+      "choix": [
+        "L'Antiquité",
+        "Le Moyen Âge",
+        "Les Temps modernes",
+        "L'époque contemporaine"
+      ],
+      "reponse": "Le Moyen Âge",
+      "indice": "Compare 800 aux bornes des périodes : 476, 1492 et 1789.",
+      "explication": "L'an 800 est entre 476 et 1492 : c'est le Moyen Âge.",
+      "verification": "476 ≤ 800 ≤ 1492 : Moyen Âge (BO 22/2026, cycle 2). Couronnement de Charlemagne : 25 décembre 800 (Hérodote ; Larousse, « Charlemagne »).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-01",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67 ; bornes des grandes périodes : BO n° 22 du 28 mai 2026, cycle 2, « Les grandes périodes de l'histoire »",
+      "consigne": "François Ier gagne la bataille de Marignan en 1515. Dans quelle période de l'histoire est-ce ?",
+      "choix": [
+        "L'Antiquité",
+        "Le Moyen Âge",
+        "Les Temps modernes",
+        "L'époque contemporaine"
+      ],
+      "reponse": "Les Temps modernes",
+      "indice": "Compare 1515 aux bornes des périodes : 476, 1492 et 1789.",
+      "explication": "L'an 1515 est entre 1492 et 1789 : ce sont les Temps modernes.",
+      "verification": "1492 ≤ 1515 ≤ 1789 : Temps modernes (BO 22/2026, cycle 2). Marignan : 13-14 septembre 1515 (Universalis).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-01",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67 ; bornes des grandes périodes : BO n° 22 du 28 mai 2026, cycle 2, « Les grandes périodes de l'histoire »",
+      "consigne": "En 52 avant J.-C., Vercingétorix se rend à César à Alésia. Dans quelle période de l'histoire est-ce ?",
+      "choix": [
+        "La Préhistoire",
+        "L'Antiquité",
+        "Le Moyen Âge",
+        "Les Temps modernes"
+      ],
+      "reponse": "L'Antiquité",
+      "indice": "Compare 52 avant J.-C. aux bornes : environ 3000 avant J.-C., 476 après J.-C., 1492.",
+      "explication": "L'an 52 avant J.-C. est entre 3000 avant J.-C. et 476 après J.-C. : c'est l'Antiquité.",
+      "verification": "3000 av. J.-C. ≤ 52 av. J.-C. ≤ 476 ap. J.-C. : Antiquité (BO 22/2026, cycle 2). 52 av. J.-C. : siège d'Alésia, défaite de Vercingétorix (BO 22/2026, CM1 thème 2).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-N-016",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-HG-01",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67 ; bornes des grandes périodes : BO n° 22 du 28 mai 2026, cycle 2, « Les grandes périodes de l'histoire »",
+      "consigne": "Range chaque événement dans sa période de l'histoire.",
+      "bacs": [
+        "Antiquité",
+        "Moyen Âge",
+        "Temps modernes",
+        "Époque contemporaine"
+      ],
+      "cartes": [
+        {
+          "texte": "Alésia, en 52 av. J.-C.",
+          "bac": "Antiquité"
+        },
+        {
+          "texte": "Charlemagne empereur, en 800",
+          "bac": "Moyen Âge"
+        },
+        {
+          "texte": "Jeanne d'Arc à Orléans, en 1429",
+          "bac": "Moyen Âge"
+        },
+        {
+          "texte": "Marignan, en 1515",
+          "bac": "Temps modernes"
+        },
+        {
+          "texte": "Louis XIV devient roi, en 1643",
+          "bac": "Temps modernes"
+        },
+        {
+          "texte": "Napoléon sacré empereur, en 1804",
+          "bac": "Époque contemporaine"
+        }
+      ],
+      "indice": "Compare chaque année aux bornes : 476, 1492 et 1789.",
+      "explication": "Alésia (52 av. J.-C.) : Antiquité. Charlemagne (800) et Jeanne d'Arc (1429) : Moyen Âge. Marignan (1515) et Louis XIV (1643) : Temps modernes. Napoléon (1804) : époque contemporaine.",
+      "verification": "Antiquité jusqu'à 476 ; Moyen Âge 476-1492 ; Temps modernes 1492-1789 ; contemporaine depuis 1789 (BO 22/2026, cycle 2). Jeanne d'Arc : Orléans, 8 mai 1429 (Hérodote) ; Louis XIV : roi en 1643 (Larousse) ; sacre de Napoléon : 2 décembre 1804 (BO 22/2026, CM2 T1).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-N-017",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-HG-03",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Relie chaque date à son événement.",
+      "paires": [
+        [
+          "1914",
+          "Début de la Première Guerre mondiale"
+        ],
+        [
+          "1918",
+          "Armistice du 11 novembre"
+        ],
+        [
+          "1939",
+          "Début de la Seconde Guerre mondiale"
+        ],
+        [
+          "1944",
+          "Débarquement des Alliés en Normandie"
+        ],
+        [
+          "1945",
+          "Capitulation de l'Allemagne nazie"
+        ]
+      ],
+      "indice": "Deux années sont des débuts de guerre, une est un débarquement.",
+      "explication": "1914 : début de la Première Guerre mondiale ; 1918 : armistice ; 1939 : début de la Seconde ; 1944 : débarquement en Normandie ; 1945 : capitulation de l'Allemagne nazie.",
+      "verification": "Fiche CM2-HG, « Repères vérifiés » : 1914-1918 (armistice le 11 novembre 1918), 1939-1945, 6 juin 1944, 8 mai 1945 (BO 22/2026, CM2 T4 et T5).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-N-018",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-HG-03",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Complète avec les bonnes années.",
+      "texte": "La Seconde Guerre mondiale dure de ___ à ___.",
+      "etiquettes": [
+        "1939",
+        "1945",
+        "1914",
+        "1918"
+      ],
+      "reponses": [
+        "1939",
+        "1945"
+      ],
+      "indice": "Cette guerre a lieu après la Première, qui dure de 1914 à 1918.",
+      "explication": "La Seconde Guerre mondiale commence en 1939 et se termine en 1945.",
+      "verification": "1939-1945 (BO 22/2026, CM2 T5) ; 1914-1918 est la Première Guerre mondiale ; 1939 − 1918 = 21.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-N-019",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Combien d'années y a-t-il entre 1914 et 1918 ? Écris le nombre.",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule 1918 − 1914.",
+      "explication": "1918 − 1914 = 4. Il s'est passé 4 ans entre ces deux années.",
+      "verification": "1918 − 1914 = 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Le traité de Rome date de 1957. Les pièces et billets en euros arrivent en 2002. Combien d'années y a-t-il entre les deux ? Écris le nombre.",
+      "reponse": "45",
+      "reponsesAcceptees": [
+        "45"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule 2002 − 1957 : commence par 1957 + 40.",
+      "explication": "2002 − 1957 = 45 : il y a 45 ans entre le traité de Rome et l'arrivée de l'euro dans les poches.",
+      "verification": "2002 − 1957 = 45 ; 1957 : traité de Rome (BO 22/2026, CM2 T6) ; 1er janvier 2002 : pièces et billets en euros (economie.gouv.fr).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "L'an 1900 appartient à quel siècle ?",
+      "choix": [
+        "18e siècle",
+        "19e siècle",
+        "20e siècle",
+        "21e siècle"
+      ],
+      "reponse": "19e siècle",
+      "indice": "Quand commence le 20e siècle ? Pas en 1900 !",
+      "explication": "Le 19e siècle va de 1801 à 1900 : l'an 1900 est la dernière année du 19e siècle. Le 20e siècle commence en 1901.",
+      "verification": "siècle(1900) = (1900 − 1) // 100 + 1 = 19 ; 19e siècle = 1801 à 1900. Cas piège de la fiche CM2-HG-02.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "L'an 1901 appartient à quel siècle ?",
+      "choix": [
+        "18e siècle",
+        "19e siècle",
+        "20e siècle",
+        "21e siècle"
+      ],
+      "reponse": "20e siècle",
+      "indice": "Quelle est la dernière année du 19e siècle ?",
+      "explication": "1900 termine le 19e siècle ; 1901 est la première année du 20e siècle.",
+      "verification": "siècle(1901) = (1901 − 1) // 100 + 1 = 20 ; 20e siècle = 1901 à 2000. Cas piège de la fiche CM2-HG-02.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-B-003",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'année 2000 est la dernière année du 20e siècle.",
+      "reponse": true,
+      "indice": "Le 21e siècle commence en 2001.",
+      "explication": "Le 20e siècle va de 1901 à 2000. L'an 2000 est donc sa dernière année, et le 21e siècle commence en 2001.",
+      "verification": "siècle(2000) = (2000 − 1) // 100 + 1 = 20 ; 20e siècle = 1901 à 2000 ; 21e siècle = 2001 à 2100.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Charlemagne est couronné empereur en l'an 800. À quel siècle est-ce ?",
+      "choix": [
+        "7e siècle",
+        "8e siècle",
+        "9e siècle",
+        "10e siècle"
+      ],
+      "reponse": "8e siècle",
+      "indice": "Attention aux années rondes : 100, 200, 300… dans quel siècle sont-elles ?",
+      "explication": "Le 8e siècle va de 701 à 800 : l'an 800 en est la dernière année.",
+      "verification": "siècle(800) = (800 − 1) // 100 + 1 = 8 ; 8e siècle = 701 à 800. Couronnement : 25 décembre 800 (Hérodote ; Larousse, « Charlemagne »).",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "En 987, Hugues Capet devient roi de France. Écris en chiffres le numéro du siècle de cette année. Exemple : pour le 5e siècle, écris 5.",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pour un nombre à trois chiffres, prends le premier chiffre puis ajoute 1.",
+      "explication": "Le 10e siècle va de 901 à 1000 : l'an 987 en fait partie.",
+      "verification": "siècle(987) = (987 − 1) // 100 + 1 = 10 ; 901 ≤ 987 ≤ 1000. Hugues Capet roi en 987 (Larousse, « Hugues Ier Capet »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "En 1429, Jeanne d'Arc délivre Orléans. Écris en chiffres le numéro du siècle de cette année. Exemple : pour le 5e siècle, écris 5.",
+      "reponse": "15",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres",
+      "indice": "Prends les deux premiers chiffres de l'année, puis ajoute 1.",
+      "explication": "Le 15e siècle va de 1401 à 1500 : l'an 1429 en fait partie.",
+      "verification": "siècle(1429) = (1429 − 1) // 100 + 1 = 15 ; 1401 ≤ 1429 ≤ 1500. Orléans : 8 mai 1429 (Hérodote ; Larousse, « Jeanne d'Arc »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "L'Empire romain d'Occident prend fin en 476 après J.-C. Écris en chiffres le numéro du siècle de cette année. Exemple : pour le 5e siècle, écris 5.",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pour un nombre à trois chiffres, prends le premier chiffre puis ajoute 1.",
+      "explication": "Le 5e siècle va de 401 à 500 : l'an 476 en fait partie.",
+      "verification": "siècle(476) = (476 − 1) // 100 + 1 = 5 ; 401 ≤ 476 ≤ 500. 476 : fin de l'Antiquité (BO 22/2026, cycle 2).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "En quelle année commence le 21e siècle ? Écris l'année.",
+      "reponse": "2001",
+      "reponsesAcceptees": [
+        "2001"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le 20e siècle se termine en 2000.",
+      "explication": "Le 21e siècle commence en 2001 (et non en 2000).",
+      "verification": "21e siècle = 2001 à 2100 ; 100 × (21 − 1) + 1 = 2001.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Le 17e siècle correspond à quelles années ?",
+      "choix": [
+        "de 1600 à 1699",
+        "de 1601 à 1700",
+        "de 1700 à 1799",
+        "de 1701 à 1800"
+      ],
+      "reponse": "de 1601 à 1700",
+      "indice": "Le 1er siècle va de l'an 1 à l'an 100. Continue le calcul.",
+      "explication": "Seize siècles ont passé de l'an 1 à l'an 1600. Le 17e siècle suit : il va de 1601 à 1700.",
+      "verification": "n-ième siècle = de 100 × (n − 1) + 1 à 100 × n ; n = 17 : de 1601 à 1700.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-B-010",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-HG-03",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Range ces huit années de la plus ancienne à la plus récente.",
+      "ordre": [
+        "1789",
+        "1792",
+        "1848",
+        "1870",
+        "1892",
+        "1914",
+        "1945",
+        "1957"
+      ],
+      "indice": "Les cinq premières sont du 18e et du 19e siècle.",
+      "explication": "Du plus ancien au plus récent : 1789, 1792, 1848, 1870, 1892, 1914, 1945, 1957.",
+      "verification": "1789 < 1792 < 1848 < 1870 < 1892 < 1914 < 1945 < 1957 (années seules : comparaison de nombres).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-B-011",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-HG-03",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Range ces événements du plus ancien au plus récent (sans les dates !).",
+      "ordre": [
+        "Prise de la Bastille",
+        "Napoléon Bonaparte sacré empereur",
+        "Lois Ferry sur l'école",
+        "Début de la Première Guerre mondiale",
+        "Appel du général de Gaulle",
+        "Traité de Rome"
+      ],
+      "indice": "Pense aux siècles : certains événements sont du 18e ou du 19e siècle, d'autres du 20e.",
+      "explication": "Bastille (1789), sacre de Napoléon (1804), lois Ferry (1882-1886), début de la Première Guerre mondiale (1914), appel du 18 juin (1940), traité de Rome (1957).",
+      "verification": "14 juillet 1789 ; 2 décembre 1804 ; 1882-1886 : lois Ferry ; 1914 ; 18 juin 1940 ; 1957 (BO 22/2026, CM2 T1, T2, T4, T5, T6). 1789 < 1804 < 1882 < 1914 < 1940 < 1957.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-B-012",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-HG-03",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67 ; bornes des grandes périodes : BO n° 22 du 28 mai 2026, cycle 2, « Les grandes périodes de l'histoire »",
+      "consigne": "Range ces événements du plus ancien au plus récent.",
+      "ordre": [
+        "Vercingétorix se rend à César à Alésia",
+        "Charlemagne est couronné empereur",
+        "Bataille de Marignan",
+        "Louis XIV devient roi de France",
+        "Napoléon Bonaparte est sacré empereur",
+        "Appel du général de Gaulle"
+      ],
+      "indice": "Ils s'étalent sur environ 2 000 ans : commence par les siècles avant J.-C.",
+      "explication": "Alésia (52 av. J.-C.), Charlemagne (800), Marignan (1515), Louis XIV roi (1643), Napoléon sacré (1804), appel du 18 juin (1940).",
+      "verification": "52 av. J.-C. < 800 < 1515 < 1643 < 1804 < 1940 ; Alésia (Hérodote), Charlemagne (Larousse), Marignan (Universalis), Louis XIV (Larousse), sacre (BO 22/2026, CM2 T1), appel du 18 juin 1940 (BO 22/2026, CM2 T5).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-B-013",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Relie chaque événement au siècle où il a lieu.",
+      "paires": [
+        [
+          "Charlemagne empereur (800)",
+          "8e siècle"
+        ],
+        [
+          "Jeanne d'Arc à Orléans (1429)",
+          "15e siècle"
+        ],
+        [
+          "Marignan (1515)",
+          "16e siècle"
+        ],
+        [
+          "Louis XIV devient roi (1643)",
+          "17e siècle"
+        ],
+        [
+          "Sacre de Napoléon (1804)",
+          "19e siècle"
+        ]
+      ],
+      "indice": "Calcule : les deux premiers chiffres de l'année, plus 1.",
+      "explication": "800 : 8e siècle ; 1429 : 15e ; 1515 : 16e ; 1643 : 17e ; 1804 : 19e.",
+      "verification": "siècle(800) = 8 ; siècle(1429) = 15 ; siècle(1515) = 16 ; siècle(1643) = 17 ; siècle(1804) = 19 (formule (an − 1) // 100 + 1).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-B-014",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Complète : de quelle année à quelle année va le 20e siècle ?",
+      "texte": "Le 20e siècle va de ___ à ___.",
+      "etiquettes": [
+        "1900",
+        "1901",
+        "2000",
+        "2001"
+      ],
+      "reponses": [
+        "1901",
+        "2000"
+      ],
+      "indice": "Le 21e siècle commence en 2001.",
+      "explication": "Le 20e siècle va de 1901 à 2000.",
+      "verification": "20e siècle = de 100 × 19 + 1 = 1901 à 100 × 20 = 2000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-B-015",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-HG-03",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "La IIe République commence en 1848 et la séparation des Églises et de l'État a lieu en 1905. Combien d'années y a-t-il entre les deux ? Écris le nombre.",
+      "reponse": "57",
+      "reponsesAcceptees": [
+        "57"
+      ],
+      "clavier": "chiffres",
+      "indice": "Va de 1848 à 1900, puis de 1900 à 1905.",
+      "explication": "1905 − 1848 = 57 ans.",
+      "verification": "1905 − 1848 = 57 (1848 : IIe République, suffrage universel masculin ; 9 décembre 1905 : séparation des Églises et de l'État ; BO 22/2026, CM2 T2).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-B-016",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-HG-03",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "La Première Guerre mondiale commence en 1914. En quelle année tombe le centenaire de son début ? Écris l'année.",
+      "reponse": "2014",
+      "reponsesAcceptees": [
+        "2014"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un centenaire, c'est 100 ans plus tard.",
+      "explication": "1914 + 100 = 2014.",
+      "verification": "1914 + 100 = 2014.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le sacre de Napoléon (1804) et la proclamation de la IIIe République (1870) ont lieu au même siècle.",
+      "reponse": true,
+      "indice": "Calcule le siècle de chacune des deux années.",
+      "explication": "Les deux années sont du 19e siècle (de 1801 à 1900).",
+      "verification": "siècle(1804) = siècle(1870) = 19 ; 2 décembre 1804 (BO 22/2026, CM2 T1) ; 4 septembre 1870 (vie-publique.fr).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-B-018",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les deux guerres mondiales se déroulent toutes les deux au 20e siècle.",
+      "reponse": true,
+      "indice": "Calcule le siècle de 1914 et celui de 1945.",
+      "explication": "1914 et 1945 sont du 20e siècle (de 1901 à 2000).",
+      "verification": "siècle(1914) = siècle(1918) = siècle(1939) = siècle(1945) = 20 (BO 22/2026, CM2 T4 et T5).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-B-019",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Range chaque année dans son siècle.",
+      "bacs": [
+        "19e siècle",
+        "20e siècle"
+      ],
+      "cartes": [
+        {
+          "texte": "1830",
+          "bac": "19e siècle"
+        },
+        {
+          "texte": "1848",
+          "bac": "19e siècle"
+        },
+        {
+          "texte": "1870",
+          "bac": "19e siècle"
+        },
+        {
+          "texte": "1892",
+          "bac": "19e siècle"
+        },
+        {
+          "texte": "1900",
+          "bac": "19e siècle"
+        },
+        {
+          "texte": "1901",
+          "bac": "20e siècle"
+        },
+        {
+          "texte": "1914",
+          "bac": "20e siècle"
+        },
+        {
+          "texte": "1945",
+          "bac": "20e siècle"
+        },
+        {
+          "texte": "1958",
+          "bac": "20e siècle"
+        }
+      ],
+      "indice": "Les années rondes (1900) sont dans le siècle qui finit.",
+      "explication": "1830, 1848, 1870, 1892 et 1900 sont du 19e siècle (1801-1900) ; 1901, 1914, 1945 et 1958 sont du 20e siècle (1901-2000).",
+      "verification": "19e siècle = 1801-1900 ; 20e siècle = 1901-2000 ; 1830, 1848, 1870, 1892, 1900 ≤ 1900 ; 1901, 1914, 1945, 1958 ≥ 1901.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-02",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), compétence « Se repérer dans le temps », p. 67",
+      "consigne": "Quelle année n'est PAS dans le 18e siècle ?",
+      "choix": [
+        "1701",
+        "1750",
+        "1789",
+        "1801"
+      ],
+      "reponse": "1801",
+      "indice": "Le 18e siècle se termine en 1800.",
+      "explication": "Le 18e siècle va de 1701 à 1800 ; 1801 est la première année du 19e siècle.",
+      "verification": "18e siècle = 1701 à 1800 ; 1701, 1750, 1789 dedans ; 1801 > 1800 donc 19e siècle.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-HG-02",
+      "source": "Programme d'histoire-géographie du cycle 3, arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, histoire 6e, thème introductif « Se repérer dans le temps »",
+      "notionSuperieure": "6e",
+      "consigne": "On écrit les siècles en chiffres romains. Comment écrit-on le 16e siècle, celui de l'an 1515 ?",
+      "choix": [
+        "XVe",
+        "XVIe",
+        "XVIIe",
+        "XIVe"
+      ],
+      "reponse": "XVIe",
+      "indice": "X vaut 10, V vaut 5, I vaut 1.",
+      "explication": "1515 est au 16e siècle. En chiffres romains, 16 = X + V + I = XVI, d'où « XVIe siècle ».",
+      "verification": "siècle(1515) = 16 ; 16 = 10 + 5 + 1 = XVI. BO 22/2026, 6e : « Écrire les siècles en caractères romains ».",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-HG-02",
+      "source": "Programme d'histoire-géographie du cycle 3, arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, histoire 6e, thème introductif « Se repérer dans le temps »",
+      "notionSuperieure": "6e",
+      "consigne": "La Révolution française commence en 1789. Écris en chiffres romains le siècle de cette année (exemple : XVe).",
+      "reponse": "XVIIIe",
+      "reponsesAcceptees": [
+        "XVIIIe",
+        "XVIII",
+        "XVIIIE",
+        "xviiie",
+        "xviii",
+        "XVIIIe siècle",
+        "xviiie siècle",
+        "XVIII siècle",
+        "xviii siècle"
+      ],
+      "clavier": "lettres",
+      "indice": "Le siècle de 1789 est le 18e. X vaut 10, V vaut 5, I vaut 1.",
+      "explication": "1789 est au 18e siècle. 18 = 10 + 5 + 3 = XVIII. On écrit donc XVIIIe.",
+      "verification": "siècle(1789) = 18 ; 18 = X + V + III = XVIII (BO 22/2026, 6e, thème introductif).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-HG-02",
+      "source": "Programme d'histoire-géographie du cycle 3, arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, histoire 6e, thème introductif « Se repérer dans le temps »",
+      "notionSuperieure": "6e",
+      "consigne": "Les pièces et billets en euros arrivent en 2002. Écris en chiffres romains le siècle de cette année (exemple : XVe).",
+      "reponse": "XXIe",
+      "reponsesAcceptees": [
+        "XXIe",
+        "XXI",
+        "XXIE",
+        "xxie",
+        "xxi",
+        "XXIe siècle",
+        "xxie siècle",
+        "XXI siècle",
+        "xxi siècle"
+      ],
+      "clavier": "lettres",
+      "indice": "Le siècle de 2002 est le 21e. XX vaut 20.",
+      "explication": "2002 est au 21e siècle (de 2001 à 2100). 21 = XX + I = XXI.",
+      "verification": "siècle(2002) = (2002 − 1) // 100 + 1 = 21 = XXI ; 1er janvier 2002 : pièces et billets en euros (economie.gouv.fr).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-HG-02",
+      "source": "Programme d'histoire-géographie du cycle 3, arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, histoire 6e, thème introductif « Se repérer dans le temps »",
+      "notionSuperieure": "6e",
+      "consigne": "Le IVe siècle correspond à quelles années (après J.-C.) ?",
+      "choix": [
+        "de 301 à 400",
+        "de 300 à 399",
+        "de 400 à 499",
+        "de 401 à 500"
+      ],
+      "reponse": "de 301 à 400",
+      "indice": "Le premier siècle va de l'an 1 à l'an 100.",
+      "explication": "IV = 4. Le 4e siècle va de l'an 301 à l'an 400.",
+      "verification": "n-ième siècle = de 100 × (n − 1) + 1 à 100 × n ; n = 4 : de 301 à 400.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-F-005",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-HG-02",
+      "source": "Programme d'histoire-géographie du cycle 3, arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, histoire 6e, thème introductif « Se repérer dans le temps »",
+      "notionSuperieure": "6e",
+      "consigne": "Complète : où se trouve l'année 1789 ?",
+      "texte": "L'an 1789 est dans le ___ siècle et dans le ___ millénaire.",
+      "etiquettes": [
+        "XVIIIe",
+        "XIXe",
+        "Ier",
+        "IIe",
+        "IIIe"
+      ],
+      "reponses": [
+        "XVIIIe",
+        "IIe"
+      ],
+      "indice": "Le 1er millénaire va de l'an 1 à l'an 1000.",
+      "explication": "1789 est au XVIIIe siècle (1701-1800) et au IIe millénaire (1001-2000).",
+      "verification": "siècle(1789) = 18 = XVIII ; millénaire(1789) = (1789 − 1) // 1000 + 1 = 2 = II (BO 22/2026, 6e, thème introductif : siècle, millénaire).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-HG-02",
+      "source": "Programme d'histoire-géographie du cycle 3, arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, histoire 6e, thème introductif « Se repérer dans le temps »",
+      "notionSuperieure": "6e",
+      "consigne": "Les pièces et billets en euros arrivent en 2002. Dans quel millénaire est-ce ?",
+      "choix": [
+        "Le Ier millénaire",
+        "Le IIe millénaire",
+        "Le IIIe millénaire",
+        "Le IVe millénaire"
+      ],
+      "reponse": "Le IIIe millénaire",
+      "indice": "Le IIe millénaire se termine en l'an 2000.",
+      "explication": "Le IIe millénaire va de 1001 à 2000. Le IIIe millénaire commence en 2001 : 2002 en fait partie.",
+      "verification": "millénaire(2002) = (2002 − 1) // 1000 + 1 = 3 ; 3e millénaire = 2001 à 3000.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-F-007",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-02",
+      "source": "Programme d'histoire-géographie du cycle 3, arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, histoire 6e, thème introductif « Se repérer dans le temps »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un millénaire est une durée de mille ans, soit dix siècles.",
+      "reponse": true,
+      "indice": "Combien de fois cent dans mille ?",
+      "explication": "1 millénaire = 1000 ans = 10 siècles.",
+      "verification": "1000 ÷ 100 = 10 ; lexique du découpage du temps : seconde, minute, heure, jour, semaine, mois, année, siècle, millénaire (BO 22/2026, 6e, thème introductif).",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-F-008",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-HG-01",
+      "source": "Programme d'histoire-géographie du cycle 3, arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, histoire 6e, thème introductif « Se repérer dans le temps »",
+      "notionSuperieure": "6e",
+      "consigne": "Relie chaque repère à sa date.",
+      "paires": [
+        [
+          "Fin de l'Antiquité",
+          "395 ou 476"
+        ],
+        [
+          "Fin du Moyen Âge",
+          "1453 ou 1492"
+        ],
+        [
+          "Fin des Temps modernes",
+          "1789 ou 1815"
+        ],
+        [
+          "Début de l'Antiquité",
+          "Naissance de l'écriture"
+        ]
+      ],
+      "indice": "Pour les fins de période, les historiens ne s'accordent pas toujours : il y a parfois deux dates.",
+      "explication": "Fin de l'Antiquité : 395 ou 476 ; fin du Moyen Âge : 1453 ou 1492 ; fin des Temps modernes : 1789 ou 1815 ; début de l'Antiquité : naissance de l'écriture.",
+      "verification": "BO 22/2026, 6e, thème introductif : « IVe millénaire avant notre ère : début de l'Antiquité avec la naissance de l'écriture » ; « 395/476 » (le BO écrit « av. J.-C. » par coquille : 395 et 476 sont après J.-C., cycle 2 du même BO : 476 ap. J.-C.) ; « 1453/1492 » ; « 1789/1815 ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-HG-01",
+      "source": "Programme d'histoire-géographie du cycle 3, arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, histoire 6e, thème introductif « Se repérer dans le temps »",
+      "notionSuperieure": "6e",
+      "consigne": "Pourquoi donne-t-on deux dates, 1453 ou 1492, pour la fin du Moyen Âge ?",
+      "choix": [
+        "Les historiens ne choisissent pas tous le même événement pour couper le temps",
+        "Une des deux dates est fausse et personne ne sait laquelle",
+        "Le Moyen Âge a eu lieu deux fois",
+        "Les deux années ont été mélangées dans les livres"
+      ],
+      "reponse": "Les historiens ne choisissent pas tous le même événement pour couper le temps",
+      "indice": "Le programme dit que le découpage du temps est « le produit de convention ».",
+      "explication": "Les périodes sont découpées par convention. Certains historiens retiennent 1453 (prise de Constantinople), d'autres 1492 (arrivée de Christophe Colomb en Amérique).",
+      "verification": "BO 22/2026, 6e : « Le découpage du temps historique est le produit de convention et est sujet à débats » ; 1453/1492 : fin du Moyen Âge. Constantinople : 29 mai 1453 (Hérodote) ; Colomb : 12 octobre 1492 (Larousse).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-HG-01",
+      "source": "Programme d'histoire-géographie du cycle 3, arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, histoire 6e, thème introductif « Se repérer dans le temps »",
+      "notionSuperieure": "6e",
+      "consigne": "Quel événement de 1453 est retenu par des historiens pour marquer la fin du Moyen Âge ?",
+      "choix": [
+        "Les Ottomans prennent Constantinople",
+        "Christophe Colomb arrive en Amérique",
+        "La Révolution française commence",
+        "Charlemagne est couronné empereur"
+      ],
+      "reponse": "Les Ottomans prennent Constantinople",
+      "indice": "Colomb, c'est 1492 ; la Révolution, 1789.",
+      "explication": "Le 29 mai 1453, les Ottomans prennent Constantinople. Certains historiens retiennent cette date pour la fin du Moyen Âge.",
+      "verification": "Constantinople prise le 29 mai 1453 (Hérodote) ; Colomb : 1492 ; Révolution : 1789 ; Charlemagne : 800. BO 22/2026, 6e : « 1453/1492 : fin du Moyen Âge ».",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-F-011",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-HG-02",
+      "source": "Programme d'histoire-géographie du cycle 3, arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, histoire 6e, thème introductif « Se repérer dans le temps »",
+      "notionSuperieure": "6e",
+      "consigne": "Relie chaque instrument de mesure du temps à ce qu'il utilise.",
+      "paires": [
+        [
+          "Clepsydre",
+          "Un écoulement d'eau"
+        ],
+        [
+          "Sablier",
+          "Un écoulement de sable"
+        ],
+        [
+          "Horloge solaire",
+          "L'ombre du Soleil"
+        ],
+        [
+          "Horloge à quartz",
+          "Les vibrations d'un cristal"
+        ],
+        [
+          "Horloge atomique",
+          "Les signaux émis par des atomes"
+        ]
+      ],
+      "indice": "Le nom de chaque instrument contient parfois un indice (solaire, quartz, atomique).",
+      "explication": "Clepsydre : l'eau ; sablier : le sable ; horloge solaire : l'ombre du Soleil ; horloge à quartz : un cristal qui vibre ; horloge atomique : les signaux émis par des atomes (le césium).",
+      "verification": "BO 22/2026, 6e, thème introductif : instruments de mesure du temps. Quartz : cristal qui oscille à fréquence stable ; atomique : horloge réglée sur le rayonnement émis par les atomes de césium, la seconde étant définie ainsi depuis 1967 (nrc.canada.ca, « Qu'est-ce qu'une horloge à césium ? » ; Futura-sciences).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-HG-01",
+      "source": "Programme d'histoire-géographie du cycle 3, arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, histoire 6e, thème 1 « Du Paléolithique au Néolithique »",
+      "notionSuperieure": "6e",
+      "consigne": "Au Paléolithique, comment les humains se nourrissent-ils ?",
+      "choix": [
+        "Ils chassent et cueillent",
+        "Ils cultivent des champs et élèvent des animaux",
+        "Ils achètent leur nourriture",
+        "Ils mangent seulement des poissons"
+      ],
+      "reponse": "Ils chassent et cueillent",
+      "indice": "Ce sont des chasseurs-cueilleurs.",
+      "explication": "Au Paléolithique, les humains sont des chasseurs-cueilleurs. L'agriculture et l'élevage arrivent plus tard, au Néolithique.",
+      "verification": "BO 22/2026, 6e, thème 1 : « La vie des hommes et des femmes au Paléolithique : des chasseurs-cueilleurs » ; Néolithique : agriculture et élevage.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-F-013",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CM2-HG-02",
+      "source": "Programme d'histoire-géographie du cycle 3, arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, histoire 6e, thème 1 « Du Paléolithique au Néolithique »",
+      "notionSuperieure": "6e",
+      "consigne": "Range ces repères de la Préhistoire du plus ancien au plus récent.",
+      "ordre": [
+        "Vers 400 000 av. J.-C. : domestication du feu",
+        "Vers 300 000 av. J.-C. : premiers Homo sapiens",
+        "Vers 10 000 av. J.-C. : début du Néolithique",
+        "Vers 3000 av. J.-C. : invention de l'écriture cunéiforme"
+      ],
+      "indice": "Plus le nombre d'années avant J.-C. est grand, plus c'est ancien.",
+      "explication": "Feu (vers 400 000 av. J.-C.), Homo sapiens (vers 300 000 av. J.-C.), début du Néolithique (vers 10 000 av. J.-C.), écriture cunéiforme (vers 3000 av. J.-C.).",
+      "verification": "BO 22/2026, 6e, thème 1 : « Vers 400000 av. J.-C. : domestication du feu » ; « vers 300000 av. J.-C. : traces les plus anciennes des Homo sapiens » ; « vers 10000/9000 av. J.-C. : début du Néolithique » ; thème 2 : « vers 3000 av. J.-C. : invention de l'écriture cunéiforme ». 400000 > 300000 > 10000 > 3000 années avant J.-C.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-F-014",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CM2-HG-02",
+      "source": "Programme d'histoire-géographie du cycle 3, arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, histoire 6e, thème introductif « Se repérer dans le temps »",
+      "notionSuperieure": "6e",
+      "consigne": "Range ces dates de la plus ancienne à la plus récente.",
+      "ordre": [
+        "3000 av. J.-C.",
+        "500 av. J.-C.",
+        "52 av. J.-C.",
+        "476 ap. J.-C."
+      ],
+      "indice": "Avant J.-C., on compte à l'envers : 3000 av. J.-C. est plus ancien que 500 av. J.-C.",
+      "explication": "3000 av. J.-C., 500 av. J.-C., 52 av. J.-C., puis 476 après J.-C.",
+      "verification": "3000 av. J.-C. < 500 av. J.-C. < 52 av. J.-C. < 476 ap. J.-C. (avant J.-C., l'année la plus grande est la plus ancienne).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-HG-02",
+      "source": "Programme d'histoire-géographie du cycle 3, arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, histoire 6e, thème introductif « Se repérer dans le temps »",
+      "notionSuperieure": "6e",
+      "consigne": "La bataille d'Alésia a lieu en 52 avant J.-C. À quel siècle est-ce ?",
+      "choix": [
+        "Le Ier siècle av. J.-C.",
+        "Le Ier siècle ap. J.-C.",
+        "Le IIe siècle av. J.-C.",
+        "Le Ve siècle av. J.-C."
+      ],
+      "reponse": "Le Ier siècle av. J.-C.",
+      "indice": "Avant J.-C., on compte à l'envers : plus on s'approche de l'an 1, plus le numéro du siècle est petit.",
+      "explication": "Le Ier siècle avant J.-C. va de 100 à 1 av. J.-C. : l'an 52 av. J.-C. y est.",
+      "verification": "Ier siècle av. J.-C. = 100 à 1 av. J.-C. ; 100 ≥ 52 ≥ 1. Alésia : septembre 52 av. J.-C. (Hérodote ; Larousse, « Vercingétorix »). BO 22/2026 : 6e, « du Paléolithique au Ier siècle avant J.-C. ».",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-F-016",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-02",
+      "source": "Programme d'histoire-géographie du cycle 3, arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, histoire 6e, thème introductif « Se repérer dans le temps »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le Ve siècle avant J.-C. est plus ancien que le IVe siècle avant J.-C.",
+      "reponse": true,
+      "indice": "Avant J.-C., on compte à l'envers.",
+      "explication": "Le Ve siècle av. J.-C. va de 500 à 401 av. J.-C. ; le IVe, de 400 à 301 av. J.-C. Le Ve est donc plus ancien.",
+      "verification": "Ve siècle av. J.-C. = 500 à 401 av. J.-C. ; IVe = 400 à 301 av. J.-C. ; 401 > 400 donc le Ve est avant.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-F-017",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-HG-01",
+      "source": "Programme d'histoire-géographie du cycle 3, arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, histoire 6e, thème 2 « Des sociétés, des États, des dieux (IVe-Ier millénaire av. J.-C.) »",
+      "notionSuperieure": "6e",
+      "consigne": "Dans quelle région du Proche-Orient apparaissent, vers 3000 avant J.-C., les premières cités-États et l'écriture cunéiforme ?",
+      "choix": [
+        "La Mésopotamie",
+        "La Gaule",
+        "La Scandinavie",
+        "L'Amazonie"
+      ],
+      "reponse": "La Mésopotamie",
+      "indice": "Cette région se trouve au Proche-Orient, près de deux grands fleuves.",
+      "explication": "Vers 3000 av. J.-C., l'écriture cunéiforme et les premières cités-États apparaissent en Mésopotamie.",
+      "verification": "BO 22/2026, 6e, thème 2 : « Vers 3000 av. J.-C. : invention de l'écriture cunéiforme, apparition des premières cités-États en Mésopotamie ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-F-018",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-01",
+      "source": "Programme d'histoire-géographie du cycle 3, arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, histoire 6e, thème 2 « Des sociétés, des États, des dieux (IVe-Ier millénaire av. J.-C.) »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La Mésopotamie est la région située entre le Tigre et l'Euphrate.",
+      "reponse": true,
+      "indice": "Cherche cette région sur une carte du Proche-Orient.",
+      "explication": "Mésopotamie veut dire « entre les fleuves » : le Tigre et l'Euphrate.",
+      "verification": "Mésopotamie : région entre le Tigre et l'Euphrate (Larousse, « Mésopotamie »). BO 22/2026, 6e, thème 2 : localiser la Mésopotamie.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-F-019",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-HG-01",
+      "source": "Programme d'histoire-géographie du cycle 3, arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, histoire 6e, thème introductif « Se repérer dans le temps »",
+      "notionSuperieure": "6e",
+      "consigne": "Cet événement a-t-il lieu avant ou après l'invention de l'écriture ?",
+      "bacs": [
+        "Avant l'écriture",
+        "Après l'écriture"
+      ],
+      "cartes": [
+        {
+          "texte": "La domestication du feu",
+          "bac": "Avant l'écriture"
+        },
+        {
+          "texte": "Les peintures de Lascaux",
+          "bac": "Avant l'écriture"
+        },
+        {
+          "texte": "Les premiers villages du Néolithique",
+          "bac": "Avant l'écriture"
+        },
+        {
+          "texte": "La construction des pyramides de Gizeh",
+          "bac": "Après l'écriture"
+        },
+        {
+          "texte": "Jules César et la guerre des Gaules",
+          "bac": "Après l'écriture"
+        }
+      ],
+      "indice": "L'écriture apparaît vers 3000 avant J.-C.",
+      "explication": "Domestication du feu, Lascaux et premiers villages néolithiques sont avant l'écriture ; les pyramides de Gizeh et la guerre des Gaules, après.",
+      "verification": "Feu : vers 400 000 av. J.-C. ; Lascaux : Paléolithique ; villages néolithiques : après 10 000/9 000 av. J.-C. ; écriture : vers 3000 av. J.-C. ; pyramides de Gizeh : vers 2600 av. J.-C. (Larousse, « Khéops ») ; guerre des Gaules : 58-52 av. J.-C. (BO 22/2026, CM1 thème 2).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P01-F-020",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-HG-01",
+      "source": "Programme d'histoire-géographie du cycle 3, arrêté du 22 avril 2026, BO n° 22 du 28 mai 2026, histoire 6e, thème introductif « Se repérer dans le temps »",
+      "notionSuperieure": "6e",
+      "consigne": "Complète les bornes de l'Antiquité.",
+      "texte": "L'Antiquité commence avec l'invention de ___ et se termine en ___ après J.-C.",
+      "etiquettes": [
+        "l'écriture",
+        "l'agriculture",
+        "476",
+        "1492"
+      ],
+      "reponses": [
+        "l'écriture",
+        "476"
+      ],
+      "indice": "L'Antiquité suit la Préhistoire, qui se termine avec une invention.",
+      "explication": "L'Antiquité commence avec l'invention de l'écriture et se termine en 476 après J.-C.",
+      "verification": "BO 22/2026, 6e : début de l'Antiquité avec la naissance de l'écriture ; cycle 2 : Antiquité jusqu'à 476 ap. J.-C. (la ligne « 395/476 av. J.-C. » du thème introductif de 6e est une coquille).",
+      "statut": "relu"
+    }
+  ]
+}
