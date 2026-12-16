@@ -1,0 +1,1303 @@
+{
+  "plateau": {
+    "id": "cp-maths-nombres-jusqu-a-100",
+    "titre": "Les nombres jusqu'à 100",
+    "niveau": "cp",
+    "matiere": "maths",
+    "attendus": [
+      "CP-MA-01",
+      "CP-MA-02",
+      "CP-MA-03",
+      "CP-MA-04",
+      "CP-MA-05"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CP-MA-P01-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-01",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "consigne": "Combien de cubes en tout ?",
+      "consigneOrale": "Il y a trois barres de dix cubes et quatre cubes tout seuls. Combien y a-t-il de cubes en tout ? Les choix : trente-quatre, quarante-trois, trois cent quatre ou sept.",
+      "enonce": "3 barres de dix cubes et 4 cubes seuls",
+      "choix": [
+        "34",
+        "43",
+        "304",
+        "7"
+      ],
+      "reponse": "34",
+      "indice": "Une barre, c'est dix cubes. Compte d'abord les cubes des barres.",
+      "explication": "Trois barres de dix font 30 cubes. Avec 4 cubes seuls en plus : 30 + 4 = 34.",
+      "verification": "10 + 10 + 10 = 30 ; 30 + 4 = 34. Distracteurs : 43 = dizaines et unités inversées ; 304 = on colle 3, 0, 4 ; 7 = 3 + 4.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-01",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "consigne": "Combien de cubes en tout ?",
+      "consigneOrale": "Il y a cinq barres de dix cubes et deux cubes tout seuls. Combien y a-t-il de cubes en tout ? Les choix : cinquante-deux, vingt-cinq, cinq cent deux ou sept.",
+      "enonce": "5 barres de dix cubes et 2 cubes seuls",
+      "choix": [
+        "52",
+        "25",
+        "502",
+        "7"
+      ],
+      "reponse": "52",
+      "indice": "Compte de dix en dix pour les barres, puis ajoute les cubes seuls.",
+      "explication": "Cinq barres de dix font 50 cubes. Avec 2 cubes seuls : 50 + 2 = 52.",
+      "verification": "10, 20, 30, 40, 50 ; 50 + 2 = 52. Distracteurs : 25 inversé ; 502 collé ; 7 = 5 + 2.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-01",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "consigne": "Combien de pommes ?",
+      "consigneOrale": "Chaque ligne pleine a dix pommes. Combien y a-t-il de pommes en tout ? Les choix : vingt-six, soixante-deux, deux cent six ou huit.",
+      "enonce": "🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎\n🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎\n🍎🍎🍎🍎🍎🍎",
+      "choix": [
+        "26",
+        "62",
+        "206",
+        "8"
+      ],
+      "reponse": "26",
+      "indice": "Les lignes pleines sont des paquets de dix. Compte-les, puis compte les pommes de la dernière ligne.",
+      "explication": "Deux lignes de dix font 20. La dernière ligne a 6 pommes. 20 + 6 = 26.",
+      "verification": "Deux lignes de 10 pommes = 20 ; dernière ligne 6 ; 20 + 6 = 26. Distracteurs : 62 inversé ; 206 collé ; 8 = 2 + 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-N-004",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-01",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "reponse": "45",
+      "reponsesAcceptees": [
+        "45"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris combien il y a de pommes.",
+      "consigneOrale": "Chaque ligne pleine a dix pommes. Écris combien il y a de pommes en tout.",
+      "enonce": "🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎\n🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎\n🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎\n🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎\n🍎🍎🍎🍎🍎",
+      "indice": "Compte de dix en dix les lignes pleines, puis ajoute les pommes de la dernière ligne.",
+      "explication": "Quatre lignes de dix font 40. La dernière ligne a 5 pommes. 40 + 5 = 45.",
+      "verification": "4 lignes de 10 = 40 ; 40 + 5 = 45.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "consigne": "Quel est ce nombre ?",
+      "consigneOrale": "Sept dizaines et quatre unités. Quel est ce nombre ? Les choix : soixante-quatorze, quarante-sept, sept cent quatre ou onze.",
+      "enonce": "7 dizaines et 4 unités",
+      "choix": [
+        "74",
+        "47",
+        "704",
+        "11"
+      ],
+      "reponse": "74",
+      "indice": "Les dizaines s'écrivent à gauche, les unités à droite.",
+      "explication": "7 dizaines, c'est 70, et 4 unités en plus : 70 + 4 = 74. Le chiffre des dizaines est à gauche.",
+      "verification": "7 dizaines = 70 ; 70 + 4 = 74. Distracteurs : 47 inversé ; 704 collé ; 11 = 7 + 4.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-N-006",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "texteOral": "quarante-cinq",
+      "langue": "fr",
+      "choix": [
+        "45",
+        "54",
+        "405",
+        "40"
+      ],
+      "reponse": "45",
+      "consigne": "Écoute, puis touche le nombre.",
+      "consigneOrale": "Écoute bien, puis touche le nombre que tu entends.",
+      "indice": "Le premier mot dit les dizaines : combien de dizaines entends-tu ?",
+      "explication": "« Quarante-cinq » : quarante, c'est 4 dizaines, et cinq unités. On écrit 45.",
+      "verification": "quarante = 40 ; 40 + 5 = 45. Distracteurs : 54 inversé ; 405 collé ; 40 = dizaines seules.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-N-007",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "texteOral": "trente-deux",
+      "langue": "fr",
+      "choix": [
+        "32",
+        "23",
+        "302",
+        "5"
+      ],
+      "reponse": "32",
+      "consigne": "Écoute, puis touche le nombre.",
+      "consigneOrale": "Écoute bien, puis touche le nombre que tu entends.",
+      "indice": "Écoute le premier mot, il te donne les dizaines.",
+      "explication": "« Trente-deux » : trente, c'est 3 dizaines, et deux unités. On écrit 32.",
+      "verification": "trente = 30 ; 30 + 2 = 32. Distracteurs : 23 inversé ; 302 collé ; 5 = 3 + 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-N-008",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "reponse": "72",
+      "reponsesAcceptees": [
+        "72"
+      ],
+      "consigne": "Écris ce nombre en chiffres.",
+      "consigneOrale": "Écris en chiffres le nombre soixante-douze.",
+      "indice": "Soixante-douze commence par soixante : c'est 6 dizaines, puis il y a encore douze.",
+      "explication": "Soixante-douze, c'est 60 + 12 = 72. On l'écrit 72, avec 7 dizaines et 2 unités.",
+      "verification": "60 + 12 = 72 ; erreur classique : écrire 6012 en collant 60 et 12.",
+      "statut": "relu",
+      "clavier": "chiffres",
+      "enonce": "soixante-douze"
+    },
+    {
+      "id": "CP-MA-P01-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "reponse": "58",
+      "reponsesAcceptees": [
+        "58"
+      ],
+      "consigne": "Écris ce nombre en chiffres.",
+      "consigneOrale": "Écris en chiffres le nombre cinquante-huit.",
+      "indice": "Écoute d'abord les dizaines, puis les unités.",
+      "explication": "Cinquante-huit : 50 + 8 = 58, c'est 5 dizaines et 8 unités.",
+      "verification": "50 + 8 = 58 ; erreurs classiques : 508 ou 85.",
+      "statut": "relu",
+      "clavier": "chiffres",
+      "enonce": "cinquante-huit"
+    },
+    {
+      "id": "CP-MA-P01-N-010",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "reponse": "38",
+      "reponsesAcceptees": [
+        "38"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris le nombre en chiffres.",
+      "consigneOrale": "Trois dizaines et huit unités. Écris ce nombre en chiffres.",
+      "enonce": "3 dizaines et 8 unités",
+      "indice": "Les dizaines d'abord, les unités ensuite.",
+      "explication": "3 dizaines, c'est 30. Avec 8 unités : 30 + 8 = 38.",
+      "verification": "30 + 8 = 38.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-N-011",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-04",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "reponse": "vingt et un",
+      "reponsesAcceptees": [
+        "vingt et un",
+        "vingt-et-un"
+      ],
+      "clavier": "lettres",
+      "consigne": "Écris ce nombre en lettres.",
+      "consigneOrale": "Écris le nombre vingt et un en lettres.",
+      "enonce": "21",
+      "indice": "C'est vingt, et encore un. Attention au petit mot « et ».",
+      "explication": "21 s'écrit « vingt et un » (ou « vingt-et-un » avec des traits d'union).",
+      "verification": "Graphie traditionnelle « vingt et un », rectifiée « vingt-et-un » (le programme est rédigé en orthographe rectifiée) ; les deux sont acceptées.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-N-012",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-04",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "reponse": "seize",
+      "reponsesAcceptees": [
+        "seize"
+      ],
+      "clavier": "lettres",
+      "consigne": "Écris ce nombre en lettres.",
+      "consigneOrale": "Écris le nombre seize en lettres.",
+      "enonce": "16",
+      "indice": "Ce mot se termine comme « treize » et « quatorze ».",
+      "explication": "16 s'écrit « seize ».",
+      "verification": "16 = seize (orthographe du dictionnaire).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-N-013",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-04",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "reponse": "trente-cinq",
+      "reponsesAcceptees": [
+        "trente-cinq"
+      ],
+      "clavier": "lettres",
+      "consigne": "Écris ce nombre en lettres.",
+      "consigneOrale": "Écris le nombre trente-cinq en lettres.",
+      "enonce": "35",
+      "indice": "Écris d'abord les dizaines, puis les unités, avec un trait d'union.",
+      "explication": "35 = 30 + 5 : « trente-cinq ».",
+      "verification": "30 = trente, 5 = cinq ; trente-cinq.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-N-014",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CP-MA-04",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "consigne": "Relie chaque nombre à son écriture en lettres.",
+      "consigneOrale": "Relie chaque nombre à son écriture en lettres.",
+      "paires": [
+        [
+          "12",
+          "douze"
+        ],
+        [
+          "15",
+          "quinze"
+        ],
+        [
+          "30",
+          "trente"
+        ],
+        [
+          "44",
+          "quarante-quatre"
+        ]
+      ],
+      "indice": "Regarde la première lettre de chaque mot et le nombre de dizaines.",
+      "explication": "12 = douze, 15 = quinze, 30 = trente, 44 = quarante-quatre (40 + 4).",
+      "verification": "12 douze ; 15 quinze ; 30 trente ; 44 quarante-quatre.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-N-015",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "consigne": "Relie chaque écriture à son nombre.",
+      "consigneOrale": "Relie chaque écriture en dizaines et unités au bon nombre.",
+      "paires": [
+        [
+          "3 dizaines et 5 unités",
+          "35"
+        ],
+        [
+          "5 dizaines et 3 unités",
+          "53"
+        ],
+        [
+          "2 dizaines et 9 unités",
+          "29"
+        ],
+        [
+          "9 dizaines et 2 unités",
+          "92"
+        ]
+      ],
+      "indice": "Les dizaines se mettent à gauche du nombre.",
+      "explication": "30 + 5 = 35 ; 50 + 3 = 53 ; 20 + 9 = 29 ; 90 + 2 = 92.",
+      "verification": "30+5=35 ; 50+3=53 ; 20+9=29 ; 90+2=92 ; les quatre nombres sont distincts.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-N-016",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-05",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vingt-trois et trente-deux, c'est le même nombre. Vrai ou faux ?",
+      "enonce": "23 et 32, c'est le même nombre.",
+      "reponse": false,
+      "indice": "Regarde les dizaines de chacun.",
+      "explication": "Faux : 23 a 2 dizaines et 3 unités ; 32 a 3 dizaines et 2 unités. Ce ne sont pas les mêmes nombres.",
+      "verification": "23 = 20 + 3 ; 32 = 30 + 2 ; 23 ≠ 32.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-05",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "consigne": "Que vaut le chiffre 4 ?",
+      "consigneOrale": "Dans quarante-sept, que vaut le chiffre quatre ? Les choix : quatre dizaines, quatre unités ou sept dizaines.",
+      "enonce": "Dans 47, le chiffre 4 vaut …",
+      "choix": [
+        "4 dizaines",
+        "4 unités",
+        "7 dizaines"
+      ],
+      "reponse": "4 dizaines",
+      "indice": "Le chiffre de gauche compte les dizaines.",
+      "explication": "Dans 47, le 4 est à la place des dizaines : il vaut 4 dizaines, c'est-à-dire 40.",
+      "verification": "47 = 40 + 7 ; le 4 est le chiffre des dizaines (4 dizaines = 40).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-N-018",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-MA-05",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "consigne": "Complète.",
+      "consigneOrale": "Complète : trente-cinq, c'est combien de dizaines et combien d'unités ? Tu peux choisir : trois, cinq ou huit.",
+      "texte": "35 = ___ dizaines et ___ unités",
+      "etiquettes": [
+        "3",
+        "5",
+        "8"
+      ],
+      "reponses": [
+        "3",
+        "5"
+      ],
+      "indice": "Le chiffre de gauche donne les dizaines, celui de droite les unités.",
+      "explication": "35 = 30 + 5 : 3 dizaines et 5 unités.",
+      "verification": "30 + 5 = 35 ; 3 dizaines et 5 unités ; 8 = 3 + 5 (intrus).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-N-019",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-05",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Trois dizaines et neuf unités, c'est quatre-vingt-treize. Vrai ou faux ?",
+      "enonce": "3 dizaines et 9 unités, c'est 93.",
+      "reponse": false,
+      "indice": "Écris les dizaines à gauche.",
+      "explication": "Faux : 3 dizaines et 9 unités font 30 + 9 = 39. 93, c'est 9 dizaines et 3 unités.",
+      "verification": "30 + 9 = 39 ≠ 93.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "consigne": "Quel nombre vient juste après ?",
+      "consigneOrale": "Quel nombre vient juste après trente-neuf ? Les choix : quarante, trente ou quarante-neuf.",
+      "enonce": "… vient juste après 39",
+      "choix": [
+        "40",
+        "30",
+        "49"
+      ],
+      "reponse": "40",
+      "indice": "Compte : trente-sept, trente-huit, trente-neuf, et ensuite ?",
+      "explication": "Après 39, on passe à la dizaine suivante : 40.",
+      "verification": "39 + 1 = 40 ; 30 = dizaine d'avant ; 49 = 39 + 10.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-01",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "consigne": "Quel est ce nombre ?",
+      "consigneOrale": "Deux dizaines et vingt-sept unités. Quel est ce nombre ? Les choix : quarante-sept, deux cent vingt-sept, vingt-neuf ou soixante-quatorze.",
+      "enonce": "2 dizaines et 27 unités",
+      "choix": [
+        "47",
+        "227",
+        "29",
+        "74"
+      ],
+      "reponse": "47",
+      "indice": "Dans 27 unités, il y a encore des dizaines cachées.",
+      "explication": "27 unités, c'est 2 dizaines et 7 unités. En tout : 2 + 2 = 4 dizaines et 7 unités, soit 47.",
+      "verification": "20 + 27 = 47 ; 227 collé ; 29 = 2 + 27 ; 74 inversé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-01",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "consigne": "Quel est ce nombre ?",
+      "consigneOrale": "Quatre dizaines et quinze unités. Quel est ce nombre ? Les choix : cinquante-cinq, quatre cent quinze, dix-neuf ou quarante-cinq.",
+      "enonce": "4 dizaines et 15 unités",
+      "choix": [
+        "55",
+        "415",
+        "19",
+        "45"
+      ],
+      "reponse": "55",
+      "indice": "Avec quinze unités, tu peux faire une dizaine de plus.",
+      "explication": "15 unités, c'est 1 dizaine et 5 unités. En tout 5 dizaines et 5 unités : 55.",
+      "verification": "40 + 15 = 55 ; 415 collé ; 19 = 4 + 15 ; 45 = on oublie la dizaine de 15.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-01",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "reponse": "46",
+      "reponsesAcceptees": [
+        "46"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris le nombre.",
+      "consigneOrale": "Une dizaine et trente-six unités. Écris le nombre en chiffres.",
+      "enonce": "1 dizaine et 36 unités",
+      "indice": "Dans trente-six unités, combien de dizaines peux-tu former ?",
+      "explication": "36 unités, c'est 3 dizaines et 6 unités. Avec la dizaine de départ : 4 dizaines et 6 unités, soit 46.",
+      "verification": "10 + 36 = 46.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-01",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "reponse": "52",
+      "reponsesAcceptees": [
+        "52"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris le nombre.",
+      "consigneOrale": "Trois dizaines et vingt-deux unités. Écris le nombre en chiffres.",
+      "enonce": "3 dizaines et 22 unités",
+      "indice": "Vingt-deux unités, c'est deux dizaines et encore des unités.",
+      "explication": "22 unités = 2 dizaines et 2 unités. Total : 5 dizaines et 2 unités, soit 52.",
+      "verification": "30 + 22 = 52.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "reponse": "38",
+      "reponsesAcceptees": [
+        "38"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris le nombre.",
+      "consigneOrale": "Deux dizaines et dix-huit unités. Écris le nombre en chiffres.",
+      "enonce": "2 dizaines et 18 unités",
+      "indice": "Dix-huit unités, c'est une dizaine et encore des unités.",
+      "explication": "18 unités = 1 dizaine et 8 unités. Total : 3 dizaines et 8 unités, soit 38.",
+      "verification": "20 + 18 = 38.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-B-006",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "texteOral": "soixante-douze",
+      "langue": "fr",
+      "choix": [
+        "72",
+        "62",
+        "82",
+        "6012"
+      ],
+      "reponse": "72",
+      "consigne": "Écoute, puis touche le nombre.",
+      "consigneOrale": "Écoute bien, puis touche le nombre que tu entends.",
+      "indice": "Soixante-douze : pense à soixante et ajoute douze.",
+      "explication": "« Soixante-douze » : 60 + 12 = 72.",
+      "verification": "60 + 12 = 72 ; 62 = 60 + 2 ; 82 = 80 + 2 ; 6012 = 60 collé à 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-B-007",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "texteOral": "quatre-vingt-quinze",
+      "langue": "fr",
+      "choix": [
+        "95",
+        "75",
+        "85",
+        "15"
+      ],
+      "reponse": "95",
+      "consigne": "Écoute, puis touche le nombre.",
+      "consigneOrale": "Écoute bien, puis touche le nombre que tu entends.",
+      "indice": "Quatre-vingt-quinze : pense à quatre-vingts, puis ajoute quinze.",
+      "explication": "« Quatre-vingt-quinze » : 80 + 15 = 95.",
+      "verification": "4 fois 20 = 80 ; 80 + 15 = 95 ; 75 = 60 + 15 ; 85 = 80 + 5 ; 15 = unités seules.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "reponse": "83",
+      "reponsesAcceptees": [
+        "83"
+      ],
+      "consigne": "Écris ce nombre en chiffres.",
+      "consigneOrale": "Écris en chiffres le nombre quatre-vingt-trois.",
+      "indice": "Quatre-vingts, c'est quatre fois vingt. Que reste-t-il à ajouter ?",
+      "explication": "Quatre-vingt-trois : 80 + 3 = 83.",
+      "verification": "4 fois 20 = 80 ; 80 + 3 = 83.",
+      "statut": "relu",
+      "clavier": "chiffres",
+      "enonce": "quatre-vingt-trois"
+    },
+    {
+      "id": "CP-MA-P01-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "reponse": "78",
+      "reponsesAcceptees": [
+        "78"
+      ],
+      "consigne": "Écris ce nombre en chiffres.",
+      "consigneOrale": "Écris en chiffres le nombre soixante-dix-huit.",
+      "indice": "Soixante-dix-huit : soixante, puis dix-huit.",
+      "explication": "Soixante-dix-huit : 60 + 18 = 78.",
+      "verification": "60 + 18 = 78 ; pièges : 68 (60 + 8) ou 6018.",
+      "statut": "relu",
+      "clavier": "chiffres",
+      "enonce": "soixante-dix-huit"
+    },
+    {
+      "id": "CP-MA-P01-B-010",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-04",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "reponse": "soixante-douze",
+      "reponsesAcceptees": [
+        "soixante-douze"
+      ],
+      "clavier": "lettres",
+      "consigne": "Écris ce nombre en lettres.",
+      "consigneOrale": "Écris le nombre soixante-douze en lettres.",
+      "enonce": "72",
+      "indice": "72 = 60 + 12. Écris soixante, un trait d'union, puis douze.",
+      "explication": "72 s'écrit « soixante-douze ».",
+      "verification": "60 = soixante, 12 = douze ; soixante-douze.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-B-011",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-04",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "reponse": "quatre-vingt-onze",
+      "reponsesAcceptees": [
+        "quatre-vingt-onze"
+      ],
+      "clavier": "lettres",
+      "consigne": "Écris ce nombre en lettres.",
+      "consigneOrale": "Écris le nombre quatre-vingt-onze en lettres.",
+      "enonce": "91",
+      "indice": "91 = 80 + 11.",
+      "explication": "91 s'écrit « quatre-vingt-onze » : quatre-vingt (sans s ici), puis onze.",
+      "verification": "80 + 11 = 91 ; « vingt » prend un s seulement s'il termine le nombre (quatre-vingts) ; ici suivi de onze, donc quatre-vingt-onze.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-B-012",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-04",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "reponse": "quatre-vingts",
+      "reponsesAcceptees": [
+        "quatre-vingts"
+      ],
+      "clavier": "lettres",
+      "consigne": "Écris ce nombre en lettres.",
+      "consigneOrale": "Écris le nombre quatre-vingts en lettres.",
+      "enonce": "80",
+      "indice": "Quatre fois vingt : il y a un petit s à la fin quand rien ne suit.",
+      "explication": "80 s'écrit « quatre-vingts », avec un s à la fin.",
+      "verification": "4 fois 20 = 80 ; « quatre-vingts » prend un s car aucun nombre ne le suit.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-B-013",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-04",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "reponse": "soixante et onze",
+      "reponsesAcceptees": [
+        "soixante et onze",
+        "soixante-et-onze"
+      ],
+      "clavier": "lettres",
+      "consigne": "Écris ce nombre en lettres.",
+      "consigneOrale": "Écris le nombre soixante et onze en lettres.",
+      "enonce": "71",
+      "indice": "71 = 60 + 11. Pense au petit mot « et ».",
+      "explication": "71 s'écrit « soixante et onze » (ou « soixante-et-onze » avec des traits d'union).",
+      "verification": "60 + 11 = 71 ; graphies acceptées : « soixante et onze », « soixante-et-onze ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-B-014",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-04",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "reponse": "soixante-six",
+      "reponsesAcceptees": [
+        "soixante-six"
+      ],
+      "clavier": "lettres",
+      "consigne": "Écris ce nombre en lettres.",
+      "consigneOrale": "Écris le nombre soixante-six en lettres.",
+      "enonce": "66",
+      "indice": "Dizaine, trait d'union, unité.",
+      "explication": "66 = 60 + 6 : « soixante-six ».",
+      "verification": "60 + 6 = 66 ; soixante-six.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "consigne": "Quel est ce nombre ?",
+      "consigneOrale": "Quel nombre s'écrit quatre-vingt-dix-sept en chiffres ? Les choix : quatre-vingt-dix-sept, quatre-vingt-sept, soixante-dix-sept ou quarante-sept.",
+      "enonce": "quatre-vingt-dix-sept",
+      "choix": [
+        "97",
+        "87",
+        "77",
+        "47"
+      ],
+      "reponse": "97",
+      "indice": "Quatre-vingts, c'est huit dizaines ; puis il reste dix-sept.",
+      "explication": "80 + 17 = 97.",
+      "verification": "80 + 17 = 97 ; 87 = 80 + 7 ; 77 = 60 + 17 ; 47 = 40 + 7 (intrus).",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-B-016",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CP-MA-04",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "consigne": "Relie chaque nombre à son écriture en lettres.",
+      "consigneOrale": "Relie chaque nombre à son écriture en lettres.",
+      "paires": [
+        [
+          "60",
+          "soixante"
+        ],
+        [
+          "70",
+          "soixante-dix"
+        ],
+        [
+          "75",
+          "soixante-quinze"
+        ],
+        [
+          "80",
+          "quatre-vingts"
+        ],
+        [
+          "90",
+          "quatre-vingt-dix"
+        ]
+      ],
+      "indice": "70 = 60 + 10 ; 90 = 80 + 10.",
+      "explication": "60 soixante ; 70 soixante-dix (60 + 10) ; 75 soixante-quinze (60 + 15) ; 80 quatre-vingts ; 90 quatre-vingt-dix (80 + 10).",
+      "verification": "60+10=70 ; 60+15=75 ; 4 fois 20=80 ; 80+10=90 ; cinq écritures distinctes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-04",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "consigne": "Comment écrit-on ce nombre en lettres ?",
+      "consigneOrale": "Comment écrit-on soixante-quatre en lettres ? Touche la bonne écriture.",
+      "enonce": "64",
+      "choix": [
+        "soixante-quatre",
+        "quarante-six",
+        "soixante-quatorze",
+        "quatre-vingt-quatre"
+      ],
+      "reponse": "soixante-quatre",
+      "indice": "Regarde le chiffre des dizaines, puis celui des unités.",
+      "explication": "64 = 60 + 4 : « soixante-quatre ». 46 = quarante-six ; 74 = soixante-quatorze ; 84 = quatre-vingt-quatre.",
+      "verification": "60 + 4 = 64 ; les trois autres écritures sont 46, 74, 84.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-B-018",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Quatre-vingt-douze s'écrit avec le chiffre neuf, puis le chiffre deux. Vrai ou faux ?",
+      "enonce": "Quatre-vingt-douze s'écrit 92.",
+      "reponse": true,
+      "indice": "Quatre-vingts = 80, puis ajoute douze.",
+      "explication": "Vrai : 80 + 12 = 92.",
+      "verification": "4 fois 20 = 80 ; 80 + 12 = 92.",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-B-019",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-MA-01",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "consigne": "Complète.",
+      "consigneOrale": "Quarante-sept, c'est trois dizaines et combien d'unités ? Tu peux choisir : sept, quatorze, dix-sept ou vingt-sept.",
+      "texte": "47 = 3 dizaines et ___ unités",
+      "etiquettes": [
+        "7",
+        "14",
+        "17",
+        "27"
+      ],
+      "reponses": [
+        "17"
+      ],
+      "indice": "3 dizaines font 30. Combien faut-il ajouter pour arriver à 47 ?",
+      "explication": "3 dizaines = 30 ; 47 − 30 = 17, donc 17 unités.",
+      "verification": "30 + 17 = 47 ; 7 = unités de 47 avec 4 dizaines ; 30 + 14 = 44 ; 30 + 27 = 57.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Les nombres entiers »",
+      "consigne": "Trouve l'intrus.",
+      "consigneOrale": "Trois de ces écritures valent cinquante-deux. Les voici : cinq dizaines et deux unités ; quatre dizaines et douze unités ; trois dizaines et douze unités ; cinquante plus deux. Laquelle ne vaut pas cinquante-deux ?",
+      "enonce": "Laquelle n'est PAS 52 ?",
+      "choix": [
+        "5 dizaines et 2 unités",
+        "4 dizaines et 12 unités",
+        "3 dizaines et 12 unités",
+        "50 + 2"
+      ],
+      "reponse": "3 dizaines et 12 unités",
+      "indice": "Calcule chaque écriture, l'une ne donne pas 52.",
+      "explication": "3 dizaines et 12 unités : 30 + 12 = 42. Les trois autres valent 52.",
+      "verification": "50+2=52 ; 40+12=52 ; 30+12=42 ≠ 52.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-01",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les nombres entiers »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel est ce nombre ?",
+      "consigneOrale": "Trois centaines, quatre dizaines et cinq unités. Quel est ce nombre ? Les choix : trois cent quarante-cinq, trois cent cinquante-quatre, trois mille quarante-cinq ou douze.",
+      "enonce": "3 centaines, 4 dizaines et 5 unités",
+      "choix": [
+        "345",
+        "354",
+        "3045",
+        "12"
+      ],
+      "reponse": "345",
+      "indice": "Une centaine, c'est cent. Écris les centaines à gauche.",
+      "explication": "300 + 40 + 5 = 345.",
+      "verification": "3 fois 100 = 300 ; 300 + 40 + 5 = 345 ; 354 inversé ; 3045 collé ; 12 = 3 + 4 + 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-01",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les nombres entiers »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel est ce nombre ?",
+      "consigneOrale": "Deux centaines et sept unités. Quel est ce nombre ? Les choix : deux cent sept, vingt-sept, deux cent soixante-dix ou neuf.",
+      "enonce": "2 centaines et 7 unités",
+      "choix": [
+        "207",
+        "27",
+        "270",
+        "9"
+      ],
+      "reponse": "207",
+      "indice": "Il n'y a aucune dizaine : que mets-tu à la place des dizaines ?",
+      "explication": "200 + 7 = 207. Il y a zéro dizaine : on écrit 0 au milieu.",
+      "verification": "200 + 7 = 207 ; 27 oublie les centaines ; 270 = 200 + 70 ; 9 = 2 + 7.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les nombres entiers »",
+      "notionSuperieure": "CE1",
+      "reponse": "503",
+      "reponsesAcceptees": [
+        "503"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris le nombre.",
+      "consigneOrale": "Cinq centaines, zéro dizaine et trois unités. Écris le nombre en chiffres.",
+      "enonce": "5 centaines, 0 dizaine et 3 unités",
+      "indice": "Centaines, dizaines, unités : trois chiffres, de gauche à droite.",
+      "explication": "500 + 0 + 3 = 503.",
+      "verification": "500 + 3 = 503.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les nombres entiers »",
+      "notionSuperieure": "CE1",
+      "reponse": "428",
+      "reponsesAcceptees": [
+        "428"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris le nombre.",
+      "consigneOrale": "Quatre centaines, deux dizaines et huit unités. Écris le nombre en chiffres.",
+      "enonce": "4 centaines, 2 dizaines et 8 unités",
+      "indice": "Écris les trois chiffres, des centaines vers les unités.",
+      "explication": "400 + 20 + 8 = 428.",
+      "verification": "400 + 20 + 8 = 428.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les nombres entiers »",
+      "notionSuperieure": "CE1",
+      "reponse": "864",
+      "reponsesAcceptees": [
+        "864"
+      ],
+      "clavier": "chiffres",
+      "consigne": "Écris le nombre.",
+      "consigneOrale": "Huit cents plus soixante plus quatre. Écris le nombre en chiffres.",
+      "enonce": "800 + 60 + 4",
+      "indice": "Un chiffre pour les centaines, un pour les dizaines, un pour les unités.",
+      "explication": "800 + 60 + 4 = 864.",
+      "verification": "800 + 60 + 4 = 864.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-F-006",
+      "intensite": "feu",
+      "type": "ecouter",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les nombres entiers »",
+      "notionSuperieure": "CE1",
+      "texteOral": "trois cent douze",
+      "langue": "fr",
+      "choix": [
+        "312",
+        "3012",
+        "132",
+        "302"
+      ],
+      "reponse": "312",
+      "consigne": "Écoute, puis touche le nombre.",
+      "consigneOrale": "Écoute bien, puis touche le nombre que tu entends.",
+      "indice": "Écoute le premier mot : combien de centaines ?",
+      "explication": "« Trois cent douze » : 300 + 12 = 312.",
+      "verification": "300 + 12 = 312 ; 3012 collé ; 132 et 302 intrus.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-F-007",
+      "intensite": "feu",
+      "type": "ecouter",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les nombres entiers »",
+      "notionSuperieure": "CE1",
+      "texteOral": "six cent cinquante",
+      "langue": "fr",
+      "choix": [
+        "650",
+        "6050",
+        "560",
+        "605"
+      ],
+      "reponse": "650",
+      "consigne": "Écoute, puis touche le nombre.",
+      "consigneOrale": "Écoute bien, puis touche le nombre que tu entends.",
+      "indice": "Six centaines, puis les dizaines.",
+      "explication": "« Six cent cinquante » : 600 + 50 = 650.",
+      "verification": "600 + 50 = 650 ; 6050 collé ; 560 inversé ; 605 = 600 + 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-01",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les nombres entiers »",
+      "notionSuperieure": "CE1",
+      "consigne": "Complète.",
+      "consigneOrale": "Une centaine, c'est combien de dizaines ? Les choix : dix, cent ou un.",
+      "enonce": "1 centaine = … dizaines",
+      "choix": [
+        "10",
+        "100",
+        "1"
+      ],
+      "reponse": "10",
+      "indice": "Compte de dix en dix jusqu'à cent.",
+      "explication": "10, 20, 30, 40, 50, 60, 70, 80, 90, 100 : dix paquets de dix. Une centaine, c'est 10 dizaines.",
+      "verification": "dix dizaines : 10 + 10 + … (dix fois) = 100.",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-05",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les nombres entiers »",
+      "notionSuperieure": "CE1",
+      "consigne": "Que vaut le chiffre 6 ?",
+      "consigneOrale": "Dans quatre cent soixante-cinq, que vaut le chiffre six ? Les choix : six dizaines, six unités ou six centaines.",
+      "enonce": "Dans 465, le chiffre 6 vaut …",
+      "choix": [
+        "6 dizaines",
+        "6 unités",
+        "6 centaines"
+      ],
+      "reponse": "6 dizaines",
+      "indice": "Compte les places de droite à gauche : unités, dizaines, centaines.",
+      "explication": "Dans 465, le 6 est au milieu : c'est le chiffre des dizaines. Il vaut 6 dizaines, soit 60.",
+      "verification": "465 = 400 + 60 + 5.",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-05",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les nombres entiers »",
+      "notionSuperieure": "CE1",
+      "consigne": "Que vaut le chiffre 8 ?",
+      "consigneOrale": "Dans huit cent soixante-deux, que vaut le chiffre huit ? Les choix : huit centaines, huit dizaines ou huit unités.",
+      "enonce": "Dans 862, le chiffre 8 vaut …",
+      "choix": [
+        "8 centaines",
+        "8 dizaines",
+        "8 unités"
+      ],
+      "reponse": "8 centaines",
+      "indice": "Le chiffre le plus à gauche a la plus grande valeur.",
+      "explication": "Dans 862, le 8 est à gauche : c'est le chiffre des centaines. Il vaut 8 centaines, soit 800.",
+      "verification": "862 = 800 + 60 + 2.",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les nombres entiers »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel est ce nombre ?",
+      "consigneOrale": "Trois cents plus quarante plus deux. Quel est ce nombre ? Les choix : trois cent quarante-deux, trois mille quarante-deux, quatre cent trente-deux ou quarante-cinq.",
+      "enonce": "300 + 40 + 2",
+      "choix": [
+        "342",
+        "3042",
+        "432",
+        "45"
+      ],
+      "reponse": "342",
+      "indice": "Les centaines à gauche, puis les dizaines, puis les unités.",
+      "explication": "300 + 40 + 2 = 342.",
+      "verification": "300 + 40 + 2 = 342 ; 3042 collé ; 432 inversé ; 45 = 3 + 40 + 2.",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les nombres entiers »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel est ce nombre ?",
+      "consigneOrale": "Sept cents plus cinq. Quel est ce nombre ? Les choix : sept cent cinq, soixante-quinze, sept cent cinquante ou sept mille cinq.",
+      "enonce": "700 + 5",
+      "choix": [
+        "705",
+        "75",
+        "750",
+        "7005"
+      ],
+      "reponse": "705",
+      "indice": "Il n'y a pas de dizaine. Que mets-tu au milieu ?",
+      "explication": "700 + 5 = 705 : on écrit 0 à la place des dizaines.",
+      "verification": "700 + 5 = 705 ; 75 oublie une centaine ; 750 = 700 + 50 ; 7005 = 7 000 + 5.",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-04",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les nombres entiers »",
+      "notionSuperieure": "CE1",
+      "consigne": "Comment écrit-on 300 en lettres ?",
+      "consigneOrale": "Touche l'écriture en lettres de trois cents.",
+      "enonce": "300",
+      "choix": [
+        "trois cents",
+        "trente",
+        "trois mille",
+        "trois dizaines"
+      ],
+      "reponse": "trois cents",
+      "indice": "300, c'est 3 centaines.",
+      "explication": "300 s'écrit « trois cents » : 3 centaines.",
+      "verification": "3 fois 100 = 300 ; trente = 30 ; trois dizaines = 30 ; trois mille = 3 000 ; « cent » prend un s quand il est multiplié et qu'aucun nombre ne le suit.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les nombres entiers »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel est ce nombre ?",
+      "consigneOrale": "Quel nombre s'écrit quatre cent six en chiffres ? Les choix : quatre cent six, quatre cent soixante, quatre mille six ou quarante-six.",
+      "enonce": "quatre cent six",
+      "choix": [
+        "406",
+        "460",
+        "4006",
+        "46"
+      ],
+      "reponse": "406",
+      "indice": "Dans « quatre cent six », entends-tu des dizaines ?",
+      "explication": "400 + 6 = 406 : pas de dizaine, donc un 0 au milieu.",
+      "verification": "400 + 6 = 406 ; 460 = 400 + 60 ; 4006 collé ; 46 oublie les centaines.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-F-015",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CP-MA-01",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les nombres entiers »",
+      "notionSuperieure": "CE1",
+      "consigne": "Relie chaque écriture à son nombre.",
+      "consigneOrale": "Relie chaque écriture à son nombre.",
+      "paires": [
+        [
+          "4 centaines",
+          "400"
+        ],
+        [
+          "5 dizaines",
+          "50"
+        ],
+        [
+          "6 unités",
+          "6"
+        ],
+        [
+          "2 centaines et 1 dizaine",
+          "210"
+        ]
+      ],
+      "indice": "Une centaine vaut cent, une dizaine vaut dix.",
+      "explication": "4 centaines = 400 ; 5 dizaines = 50 ; 6 unités = 6 ; 2 centaines et 1 dizaine = 200 + 10 = 210.",
+      "verification": "4 fois 100=400 ; 5 fois 10=50 ; 6 ; 200+10=210.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-F-016",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CP-MA-03",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les nombres entiers »",
+      "notionSuperieure": "CE1",
+      "consigne": "Relie chaque nombre à son écriture.",
+      "consigneOrale": "Relie chaque nombre à son écriture en centaines, dizaines et unités.",
+      "paires": [
+        [
+          "250",
+          "2 centaines et 5 dizaines"
+        ],
+        [
+          "205",
+          "2 centaines et 5 unités"
+        ],
+        [
+          "520",
+          "5 centaines et 2 dizaines"
+        ],
+        [
+          "502",
+          "5 centaines et 2 unités"
+        ]
+      ],
+      "indice": "Regarde si le 5 est au milieu ou à droite.",
+      "explication": "250 = 200 + 50 ; 205 = 200 + 5 ; 520 = 500 + 20 ; 502 = 500 + 2.",
+      "verification": "200+50=250 ; 200+5=205 ; 500+20=520 ; 500+2=502 ; quatre nombres distincts.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-F-017",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-05",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les nombres entiers »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans cent, il y a dix unités. Vrai ou faux ?",
+      "enonce": "Dans 100, il y a 10 unités.",
+      "reponse": false,
+      "indice": "Une unité vaut un. Combien de un dans cent ?",
+      "explication": "Faux : dans 100, il y a 10 dizaines, ou 100 unités, mais pas 10 unités.",
+      "verification": "100 = 100 fois 1 = 10 fois 10.",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-F-018",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-05",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les nombres entiers »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans six cent quarante, il y a six centaines. Vrai ou faux ?",
+      "enonce": "Le nombre 640 a 6 centaines.",
+      "reponse": true,
+      "indice": "Regarde le chiffre le plus à gauche.",
+      "explication": "Vrai : 640 = 600 + 40. Le chiffre 6 est celui des centaines.",
+      "verification": "640 = 6 fois 100 + 4 fois 10.",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-F-019",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les nombres entiers »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Après neuf cent quatre-vingt-dix-neuf, on dit mille. Vrai ou faux ?",
+      "enonce": "Après 999, on dit mille.",
+      "reponse": true,
+      "indice": "Ajoute un à 999.",
+      "explication": "Vrai : 999 + 1 = 1000, on dit « mille ».",
+      "verification": "999 + 1 = 1000.",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P01-F-020",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-MA-05",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Les nombres entiers »",
+      "notionSuperieure": "CE1",
+      "consigne": "Complète.",
+      "consigneOrale": "Sept cent quatre-vingt-six, c'est combien de centaines, de dizaines et d'unités ? Tu peux choisir : sept, huit, six ou soixante-dix-huit.",
+      "texte": "786 = ___ centaines, ___ dizaines et ___ unités",
+      "etiquettes": [
+        "7",
+        "8",
+        "6",
+        "78"
+      ],
+      "reponses": [
+        "7",
+        "8",
+        "6"
+      ],
+      "indice": "Lis le nombre de gauche à droite : centaines, dizaines, unités.",
+      "explication": "786 = 700 + 80 + 6 : 7 centaines, 8 dizaines, 6 unités.",
+      "verification": "700 + 80 + 6 = 786 ; 78 = nombre de dizaines en tout (intrus).",
+      "statut": "relu"
+    }
+  ]
+}

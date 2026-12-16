@@ -1,0 +1,1201 @@
+{
+  "plateau": {
+    "id": "cp-maths-rangs-suites",
+    "titre": "Rangs et suites",
+    "niveau": "cp",
+    "matiere": "maths",
+    "attendus": [
+      "CP-MA-02",
+      "CP-MA-08",
+      "CP-MA-09"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CP-MA-P03-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives)",
+      "consigne": "Quel nombre vient après ? On compte de deux en deux.",
+      "consigneOrale": "Quel nombre vient après ? On compte de deux en deux. Les choix : sept, huit ou dix.",
+      "enonce": "2, 4, 6, …",
+      "choix": [
+        "7",
+        "8",
+        "10"
+      ],
+      "reponse": "8",
+      "indice": "On saute un nombre à chaque fois : on ajoute deux.",
+      "explication": "De deux en deux : 6 + 2 = 8.",
+      "verification": "6 + 2 = 8 ; la suite est 2, 4, 6, 8.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-N-002",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives)",
+      "consigne": "On compte de dix en dix. Écris le nombre qui manque.",
+      "consigneOrale": "On compte de dix en dix : trente, quarante, cinquante, et après ? Écris le nombre.",
+      "enonce": "30, 40, 50, …",
+      "reponse": "60",
+      "reponsesAcceptees": [
+        "60"
+      ],
+      "clavier": "chiffres",
+      "indice": "Chaque fois, on ajoute une dizaine : le chiffre des dizaines grandit de un.",
+      "explication": "De dix en dix : 50 + 10 = 60.",
+      "verification": "50 + 10 = 60.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-N-003",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives)",
+      "consigne": "On compte de un en un. Mets les nombres qui manquent.",
+      "consigneOrale": "On compte de un en un. Mets les deux nombres qui manquent dans les trous.",
+      "texte": "14, 15, ___, 17, ___, 19",
+      "etiquettes": [
+        "16",
+        "18",
+        "20",
+        "13"
+      ],
+      "reponses": [
+        "16",
+        "18"
+      ],
+      "indice": "Entre deux nombres qui se suivent, on ajoute un.",
+      "explication": "15 + 1 = 16 et 17 + 1 = 18.",
+      "verification": "14, 15, 16, 17, 18, 19 : chaque nombre est le précédent plus 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-N-004",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives)",
+      "consigne": "Range les mots : premier, deuxième, troisième…",
+      "consigneOrale": "Range les mots du premier au cinquième.",
+      "ordre": [
+        "premier",
+        "deuxième",
+        "troisième",
+        "quatrième",
+        "cinquième"
+      ],
+      "indice": "Commence par celui qui est devant tout le monde.",
+      "explication": "Dans l'ordre : premier, deuxième, troisième, quatrième, cinquième.",
+      "verification": "Ordinaux 1 à 5 dans l'ordre croissant.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives)",
+      "consigne": "On compte à rebours. Quel nombre vient après ?",
+      "consigneOrale": "On compte à rebours. Quel nombre vient après ? Les choix : cinq, six ou huit.",
+      "enonce": "9, 8, 7, …",
+      "choix": [
+        "5",
+        "6",
+        "8"
+      ],
+      "reponse": "6",
+      "indice": "À rebours, les nombres deviennent plus petits : on enlève un.",
+      "explication": "À rebours : 7 − 1 = 6.",
+      "verification": "9, 8, 7, 6 : on enlève 1 à chaque pas.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-N-006",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives)",
+      "consigne": "On compte de deux en deux. Écris le nombre qui manque.",
+      "consigneOrale": "On compte de deux en deux : douze, quatorze, seize, et après ? Écris le nombre.",
+      "enonce": "12, 14, 16, …",
+      "reponse": "18",
+      "reponsesAcceptees": [
+        "18"
+      ],
+      "clavier": "chiffres",
+      "indice": "Ajoute deux au dernier nombre.",
+      "explication": "16 + 2 = 18.",
+      "verification": "16 + 2 = 18.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans la file, je suis le troisième. Il y a deux personnes devant moi. Vrai ou faux ?",
+      "enonce": "Je suis le troisième de la file : il y a 2 personnes devant moi.",
+      "reponse": true,
+      "indice": "Devant le troisième, il y a le premier et le deuxième.",
+      "explication": "Vrai : devant le troisième, il y a le premier et le deuxième, donc 2 personnes.",
+      "verification": "Rang 3 : 3 − 1 = 2 personnes devant.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives)",
+      "consigne": "Combien de personnes sont devant Bacoti ?",
+      "consigneOrale": "Dans la file, Bacoti est le quatrième. Combien de personnes sont devant lui ? Les choix : trois, quatre ou cinq.",
+      "enonce": "Bacoti est le quatrième de la file.",
+      "choix": [
+        "3",
+        "4",
+        "5"
+      ],
+      "reponse": "3",
+      "indice": "Les personnes devant lui sont le premier, le deuxième… jusqu'à celui juste avant lui.",
+      "explication": "Devant le quatrième, il y a le premier, le deuxième et le troisième : 3 personnes.",
+      "verification": "Rang 4 : 4 − 1 = 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-09",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives)",
+      "consigne": "Quel est le prochain dessin ?",
+      "consigneOrale": "Regarde la suite : pomme, banane, pomme, banane, pomme. Quel est le prochain dessin ? Les choix : pomme, banane ou raisin.",
+      "enonce": "🍎🍌🍎🍌🍎 …",
+      "choix": [
+        "🍎",
+        "🍌",
+        "🍇"
+      ],
+      "reponse": "🍌",
+      "indice": "Cherche le petit groupe de deux dessins qui revient.",
+      "explication": "Le motif est pomme, banane. Après la pomme, vient la banane.",
+      "verification": "Motif de 2 éléments ABABA : l'élément suivant est B.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-09",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives)",
+      "consigne": "La suite A B C A B C A B C … continue. Quelle est la septième lettre ?",
+      "consigneOrale": "La suite A, B, C, A, B, C, A, B, C continue. Quelle est la septième lettre ? Les choix : A, B ou C.",
+      "enonce": "A B C A B C A B C …",
+      "choix": [
+        "A",
+        "B",
+        "C"
+      ],
+      "reponse": "A",
+      "indice": "Compte les lettres une par une : le motif A B C revient tous les trois.",
+      "explication": "1 A, 2 B, 3 C, 4 A, 5 B, 6 C, 7 A. La septième lettre est A.",
+      "verification": "7 = 3 + 3 + 1, donc la 7e lettre est la 1re du motif : A.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-09",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives)",
+      "consigne": "La suite A B A B A B … continue. Quelle est la dix-neuvième lettre ?",
+      "consigneOrale": "La suite A, B, A, B, A, B continue. Quelle est la dix-neuvième lettre ? Les choix : A ou B.",
+      "enonce": "A B A B A B …",
+      "choix": [
+        "A",
+        "B"
+      ],
+      "reponse": "A",
+      "indice": "Les lettres A sont aux places un, trois, cinq… Regarde si dix-neuf est dans cette liste.",
+      "explication": "A est aux rangs impairs (1, 3, 5…). 19 est impair : la lettre est A.",
+      "verification": "Motif de 2 : 19 = 2 × 9 + 1, donc 1re lettre du motif : A. Exemple de l'annexe 4 (ABAB…, 19e lettre).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-N-012",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives)",
+      "consigne": "Complète avec le bon mot.",
+      "consigneOrale": "Complète les phrases avec les bons mots dans les trous.",
+      "texte": "Après le premier vient le ___. Après le deuxième vient le ___.",
+      "etiquettes": [
+        "deuxième",
+        "troisième",
+        "quatrième",
+        "sixième"
+      ],
+      "reponses": [
+        "deuxième",
+        "troisième"
+      ],
+      "indice": "Dans une file, on passe au rang suivant.",
+      "explication": "Après le premier vient le deuxième ; après le deuxième vient le troisième.",
+      "verification": "Ordinaux 1er → 2e, 2e → 3e.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-N-013",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives)",
+      "consigne": "On compte de dix en dix. Écris le nombre qui manque.",
+      "consigneOrale": "On compte de dix en dix : sept, dix-sept, vingt-sept, et après ? Écris le nombre.",
+      "enonce": "7, 17, 27, …",
+      "reponse": "37",
+      "reponsesAcceptees": [
+        "37"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le chiffre des unités ne change pas. Quel chiffre grandit ?",
+      "explication": "De dix en dix : 27 + 10 = 37.",
+      "verification": "27 + 10 = 37.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives)",
+      "consigne": "On compte de deux en deux. Quel nombre vient après ?",
+      "consigneOrale": "On compte de deux en deux. Quel nombre vient après ? Les choix : seize, dix-sept ou dix-huit.",
+      "enonce": "11, 13, 15, …",
+      "choix": [
+        "16",
+        "17",
+        "18"
+      ],
+      "reponse": "17",
+      "indice": "Ajoute deux au dernier nombre.",
+      "explication": "15 + 2 = 17.",
+      "verification": "15 + 2 = 17.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-N-015",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives)",
+      "consigne": "Remets la suite dans l'ordre, de dix en dix.",
+      "consigneOrale": "Remets les nombres dans l'ordre, quand on compte de dix en dix.",
+      "ordre": [
+        "40",
+        "50",
+        "60",
+        "70",
+        "80"
+      ],
+      "indice": "On commence par le plus petit et on ajoute dix à chaque fois.",
+      "explication": "40, 50, 60, 70, 80 : on ajoute 10 à chaque nombre.",
+      "verification": "40 + 10 = 50, 50 + 10 = 60, 60 + 10 = 70, 70 + 10 = 80.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-N-016",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Quand on compte de dix en dix, on dit trente-six, quarante-six, cinquante-six, soixante-six. Vrai ou faux ?",
+      "enonce": "De dix en dix : 36, 46, 56, 66.",
+      "reponse": true,
+      "indice": "Vérifie si le chiffre des unités reste le même et si les dizaines grandissent de un.",
+      "explication": "Vrai : on ajoute 10 à chaque fois, 36 + 10 = 46, 46 + 10 = 56, 56 + 10 = 66.",
+      "verification": "36 + 10 = 46 ; 46 + 10 = 56 ; 56 + 10 = 66.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Quand on compte de dix en dix, on dit vingt-cinq, trente-cinq, quarante-cinq, cinquante-six. Vrai ou faux ?",
+      "enonce": "De dix en dix : 25, 35, 45, 56.",
+      "reponse": false,
+      "indice": "Regarde le dernier nombre : garde-t-il le chiffre des unités ?",
+      "explication": "Faux : après 45, on dit 55 (45 + 10), pas 56.",
+      "verification": "45 + 10 = 55 ≠ 56.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives)",
+      "consigne": "Quel est mon rang ?",
+      "consigneOrale": "Il y a cinq personnes devant moi. Quel est mon rang ? Les choix : cinquième, sixième ou septième.",
+      "enonce": "5 personnes sont devant moi.",
+      "choix": [
+        "cinquième",
+        "sixième",
+        "septième"
+      ],
+      "reponse": "sixième",
+      "indice": "Compte les cinq personnes devant, puis ajoute-toi.",
+      "explication": "5 personnes devant, plus moi : je suis la sixième.",
+      "verification": "5 + 1 = 6 : sixième.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-N-019",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives)",
+      "consigne": "On compte à rebours. Écris le nombre qui manque.",
+      "consigneOrale": "On compte à rebours : quinze, quatorze, treize, et après ? Écris le nombre.",
+      "enonce": "15, 14, 13, …",
+      "reponse": "12",
+      "reponsesAcceptees": [
+        "12"
+      ],
+      "clavier": "chiffres",
+      "indice": "À rebours, on enlève un à chaque fois.",
+      "explication": "13 − 1 = 12.",
+      "verification": "13 − 1 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives)",
+      "consigne": "Écris combien de personnes sont devant moi.",
+      "consigneOrale": "Dans la file, je suis le septième. Combien de personnes sont devant moi ? Écris le nombre.",
+      "enonce": "Je suis le 7e de la file.",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Devant moi, il y a tous les rangs avant le mien.",
+      "explication": "Devant le septième, il y a six personnes.",
+      "verification": "7 − 1 = 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 3), au-delà du texte du programme",
+      "consigne": "On compte de cinq en cinq. Écris le nombre qui manque.",
+      "consigneOrale": "On compte de cinq en cinq : trente-cinq, quarante, quarante-cinq, et après ? Écris le nombre.",
+      "enonce": "35, 40, 45, …",
+      "reponse": "50",
+      "reponsesAcceptees": [
+        "50"
+      ],
+      "clavier": "chiffres",
+      "indice": "Ajoute cinq au dernier nombre.",
+      "explication": "45 + 5 = 50.",
+      "verification": "45 + 5 = 50.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 3), au-delà du texte du programme",
+      "consigne": "On compte de cinq en cinq. Quel nombre vient après ?",
+      "consigneOrale": "On compte de cinq en cinq. Quel nombre vient après ? Les choix : soixante-six, soixante-dix ou soixante-quinze.",
+      "enonce": "55, 60, 65, …",
+      "choix": [
+        "66",
+        "70",
+        "75"
+      ],
+      "reponse": "70",
+      "indice": "Un pas de cinq : 65 + 5.",
+      "explication": "65 + 5 = 70.",
+      "verification": "65 + 5 = 70.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 3), au-delà du texte du programme",
+      "consigne": "On compte à rebours de dix en dix. Écris le nombre qui manque.",
+      "consigneOrale": "On compte à rebours de dix en dix : quatre-vingt-trois, soixante-treize, soixante-trois, et après ? Écris le nombre.",
+      "enonce": "83, 73, 63, …",
+      "reponse": "53",
+      "reponsesAcceptees": [
+        "53"
+      ],
+      "clavier": "chiffres",
+      "indice": "À rebours, on enlève une dizaine : un seul chiffre change.",
+      "explication": "63 − 10 = 53.",
+      "verification": "63 − 10 = 53 (exemple de la fiche : 83, 73, 63…).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 3), au-delà du texte du programme",
+      "consigne": "On compte à rebours de dix en dix. Quel nombre vient après ?",
+      "consigneOrale": "On compte à rebours de dix en dix. Quel nombre vient après ? Les choix : cinquante et un, soixante ou soixante et un.",
+      "enonce": "91, 81, 71, …",
+      "choix": [
+        "51",
+        "60",
+        "61"
+      ],
+      "reponse": "61",
+      "indice": "Enlève dix : seul le chiffre des dizaines change.",
+      "explication": "71 − 10 = 61.",
+      "verification": "71 − 10 = 61.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-B-005",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 3), au-delà du texte du programme",
+      "consigne": "On compte de cinq en cinq. Mets les nombres qui manquent.",
+      "consigneOrale": "On compte de cinq en cinq. Mets les deux nombres qui manquent dans les trous.",
+      "texte": "20, ___, 30, ___, 40",
+      "etiquettes": [
+        "25",
+        "35",
+        "24",
+        "36"
+      ],
+      "reponses": [
+        "25",
+        "35"
+      ],
+      "indice": "Entre 20 et 30, il y a un nombre qui tombe pile à mi-chemin.",
+      "explication": "20 + 5 = 25 ; 30 + 5 = 35.",
+      "verification": "20, 25, 30, 35, 40 : on ajoute 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-09",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 3), au-delà du texte du programme",
+      "consigne": "La suite A B C A B C … continue. Quelle est la vingtième lettre ?",
+      "consigneOrale": "La suite A, B, C, A, B, C continue. Quelle est la vingtième lettre ? Les choix : A, B ou C.",
+      "enonce": "A B C A B C …",
+      "choix": [
+        "A",
+        "B",
+        "C"
+      ],
+      "reponse": "B",
+      "indice": "Le motif revient tous les trois. Cherche le plus grand nombre de trois en trois qui reste avant vingt : dix-huit.",
+      "explication": "Après 18 lettres (6 motifs complets), la 19e est A et la 20e est B.",
+      "verification": "20 = 3 × 6 + 2 : 2e lettre du motif ABC = B.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-09",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 3), au-delà du texte du programme",
+      "consigne": "La suite A B C D A B C D … continue. Quelle est la vingtième lettre ?",
+      "consigneOrale": "La suite A, B, C, D, A, B, C, D continue. Quelle est la vingtième lettre ? Les choix : A, B, C ou D.",
+      "enonce": "A B C D A B C D …",
+      "choix": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "reponse": "D",
+      "indice": "Le motif revient tous les quatre : la quatrième lettre tombe aux rangs quatre, huit, douze…",
+      "explication": "20 = 4 × 5 : cinq motifs complets, la 20e lettre est la dernière du motif : D.",
+      "verification": "20 = 4 × 5 + 0 : dernière lettre du motif ABCD = D.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-09",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 3), au-delà du texte du programme",
+      "consigne": "La suite A A B A A B … continue. Quelle est la vingtième lettre ?",
+      "consigneOrale": "La suite A, A, B, A, A, B continue. Quelle est la vingtième lettre ? Les choix : A ou B.",
+      "enonce": "A A B A A B …",
+      "choix": [
+        "A",
+        "B"
+      ],
+      "reponse": "A",
+      "indice": "Le motif A A B revient tous les trois. La lettre B tombe aux rangs trois, six, neuf…",
+      "explication": "Les B sont aux rangs 3, 6, 9… (multiples de 3). 20 n'en est pas un : c'est A (2e lettre du motif).",
+      "verification": "20 = 3 × 6 + 2 : 2e lettre du motif AAB = A.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 3), au-delà du texte du programme",
+      "consigne": "Combien de personnes sont devant moi ?",
+      "consigneOrale": "Dans une file de vingt personnes, je suis le dix-septième. Combien de personnes sont devant moi ? Les choix : quinze, seize ou dix-sept.",
+      "enonce": "Je suis le 17e dans la file de 20.",
+      "choix": [
+        "15",
+        "16",
+        "17"
+      ],
+      "reponse": "16",
+      "indice": "Devant moi, il y a tous les rangs avant le mien.",
+      "explication": "Devant le dix-septième, il y a seize personnes.",
+      "verification": "17 − 1 = 16.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-B-010",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 3), au-delà du texte du programme",
+      "consigne": "Écris combien de personnes sont devant moi.",
+      "consigneOrale": "Dans la file, je suis le dix-neuvième. Combien de personnes sont devant moi ? Écris le nombre.",
+      "enonce": "Je suis le 19e de la file.",
+      "reponse": "18",
+      "reponsesAcceptees": [
+        "18"
+      ],
+      "clavier": "chiffres",
+      "indice": "Devant moi, il y a une personne de moins que mon rang.",
+      "explication": "Devant le dix-neuvième, il y a dix-huit personnes.",
+      "verification": "19 − 1 = 18.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 3), au-delà du texte du programme",
+      "consigne": "Quel est mon rang ?",
+      "consigneOrale": "Il y a treize personnes devant moi. Quel est mon rang ? Les choix : treizième, quatorzième ou quinzième.",
+      "enonce": "13 personnes sont devant moi.",
+      "choix": [
+        "treizième",
+        "quatorzième",
+        "quinzième"
+      ],
+      "reponse": "quatorzième",
+      "indice": "Compte les treize personnes devant, puis ajoute-toi.",
+      "explication": "13 personnes devant, plus moi : le quatorzième.",
+      "verification": "13 + 1 = 14 : quatorzième.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 3), au-delà du texte du programme",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans la file, je suis le douzième. Il y a onze personnes devant moi. Vrai ou faux ?",
+      "enonce": "Je suis le 12e : il y a 11 personnes devant moi.",
+      "reponse": true,
+      "indice": "Enlève un au rang pour trouver combien de personnes sont devant.",
+      "explication": "Vrai : 12 − 1 = 11.",
+      "verification": "12 − 1 = 11.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 3), au-delà du texte du programme",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans la file, je suis le dix-huitième. Il y a dix-huit personnes devant moi. Vrai ou faux ?",
+      "enonce": "Je suis le 18e : il y a 18 personnes devant moi.",
+      "reponse": false,
+      "indice": "Devant moi, je ne compte pas ma propre place.",
+      "explication": "Faux : il y en a 17, car 18 − 1 = 17.",
+      "verification": "18 − 1 = 17 ≠ 18.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-B-014",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 3), au-delà du texte du programme",
+      "consigne": "On compte à rebours. Écris le nombre qui manque.",
+      "consigneOrale": "On compte à rebours : soixante et un, soixante, et après ? Écris le nombre.",
+      "enonce": "61, 60, …",
+      "reponse": "59",
+      "reponsesAcceptees": [
+        "59"
+      ],
+      "clavier": "chiffres",
+      "indice": "Après la dizaine entière, on change de dizaine.",
+      "explication": "60 − 1 = 59.",
+      "verification": "60 − 1 = 59.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-B-015",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 3), au-delà du texte du programme",
+      "consigne": "Remets la suite dans l'ordre, de cinq en cinq.",
+      "consigneOrale": "Remets les nombres dans l'ordre, quand on compte de cinq en cinq.",
+      "ordre": [
+        "65",
+        "70",
+        "75",
+        "80",
+        "85"
+      ],
+      "indice": "On commence par le plus petit et on ajoute cinq à chaque fois.",
+      "explication": "65, 70, 75, 80, 85 : on ajoute 5 à chaque nombre.",
+      "verification": "65 + 5 = 70 ; 70 + 5 = 75 ; 75 + 5 = 80 ; 80 + 5 = 85.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-B-016",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 3), au-delà du texte du programme",
+      "consigne": "Range dans l'ordre où l'on compte à rebours de dix en dix.",
+      "consigneOrale": "Range les nombres dans l'ordre où l'on compte à rebours de dix en dix, en partant du plus grand.",
+      "ordre": [
+        "94",
+        "84",
+        "74",
+        "64",
+        "54"
+      ],
+      "indice": "À rebours, on part du plus grand nombre.",
+      "explication": "94, 84, 74, 64, 54 : on enlève 10 à chaque fois.",
+      "verification": "94 − 10 = 84 ; 84 − 10 = 74 ; 74 − 10 = 64 ; 64 − 10 = 54.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-B-017",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 3), au-delà du texte du programme",
+      "consigne": "On compte à rebours de dix en dix. Mets les nombres qui manquent.",
+      "consigneOrale": "On compte à rebours de dix en dix. Mets les deux nombres qui manquent dans les trous.",
+      "texte": "96, ___, 76, ___, 56",
+      "etiquettes": [
+        "86",
+        "66",
+        "87",
+        "65"
+      ],
+      "reponses": [
+        "86",
+        "66"
+      ],
+      "indice": "À rebours, enlève une dizaine : seul le chiffre des dizaines change.",
+      "explication": "96 − 10 = 86 ; 76 − 10 = 66.",
+      "verification": "96, 86, 76, 66, 56 : on enlève 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-09",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 3), au-delà du texte du programme",
+      "consigne": "La suite continue. Quel est le vingtième dessin ?",
+      "consigneOrale": "La suite est : rond rouge, rond rouge, rond bleu, rond vert, et le motif revient. Quel est le vingtième rond ? Les choix : rouge, bleu ou vert.",
+      "enonce": "🔴🔴🔵🟢🔴🔴🔵🟢 …",
+      "choix": [
+        "🔴",
+        "🔵",
+        "🟢"
+      ],
+      "reponse": "🟢",
+      "indice": "Le motif a quatre dessins. Cherche si vingt tombe à la fin d'un motif.",
+      "explication": "20 = 4 × 5 : la 20e place est la dernière du motif : 🟢.",
+      "verification": "20 = 4 × 5 + 0 : 4e élément du motif 🔴🔴🔵🟢 = 🟢.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 3), au-delà du texte du programme",
+      "consigne": "Quel nombre est faux dans la suite ? On compte de cinq en cinq.",
+      "consigneOrale": "On compte de cinq en cinq : vingt-cinq, trente, trente-six, quarante, quarante-cinq. Lequel est faux ? Les choix : trente, trente-six ou quarante.",
+      "enonce": "25, 30, 36, 40, 45",
+      "choix": [
+        "30",
+        "36",
+        "40"
+      ],
+      "reponse": "36",
+      "indice": "Après trente, on doit tomber sur un nombre qui finit par cinq ou zéro.",
+      "explication": "30 + 5 = 35, pas 36.",
+      "verification": "25, 30, 35, 40, 45 : 36 est intrus.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-B-020",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-02",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », Les nombres entiers (compter de un en un, de deux en deux, de dix en dix ; nombres ordinaux jusqu'à vingtième ; ordinaux dans des suites répétitives) — prolongement du niveau Bouillant retenu par la fiche d'attendus (docs/produit/attendus/cp-maths.md, plateau 3), au-delà du texte du programme",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Quand on compte à rebours de dix en dix à partir de cinquante-sept, on dit quarante-sept, trente-sept, vingt-sept. Vrai ou faux ?",
+      "enonce": "57, 47, 37, 27.",
+      "reponse": true,
+      "indice": "Enlève dix à chaque fois : seul le chiffre des dizaines change.",
+      "explication": "Vrai : 57 − 10 = 47, 47 − 10 = 37, 37 − 10 = 27.",
+      "verification": "57 − 10 = 47 ; 47 − 10 = 37 ; 37 − 10 = 27.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres ordinaux jusqu'à cent ; suites évolutives)",
+      "notionSuperieure": "CE1",
+      "consigne": "Comment dit-on le rang 30 ?",
+      "consigneOrale": "Comment dit-on le rang trente ? Les choix : vingtième, trentième ou quarantième.",
+      "enonce": "30e",
+      "choix": [
+        "vingtième",
+        "trentième",
+        "quarantième"
+      ],
+      "reponse": "trentième",
+      "indice": "Le mot garde le début du nombre : trente.",
+      "explication": "Le rang 30 se dit « trentième ».",
+      "verification": "30 → trentième.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres ordinaux jusqu'à cent ; suites évolutives)",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel est le rang du dernier d'une file de cent personnes ?",
+      "consigneOrale": "Dans une file de cent personnes, quel est le rang de la dernière personne ? Les choix : quatre-vingt-dixième, quatre-vingt-dix-neuvième ou centième.",
+      "enonce": "Une file de 100 personnes.",
+      "choix": [
+        "quatre-vingt-dixième",
+        "quatre-vingt-dix-neuvième",
+        "centième"
+      ],
+      "reponse": "centième",
+      "indice": "Le dernier a le même rang que le nombre de personnes.",
+      "explication": "100 personnes : la dernière est la centième.",
+      "verification": "Rang 100 = centième.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres ordinaux jusqu'à cent ; suites évolutives)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien de personnes sont devant moi ?",
+      "consigneOrale": "Je suis le quarantième de la file. Combien de personnes sont devant moi ? Les choix : trente-neuf, quarante ou quarante et un.",
+      "enonce": "Je suis le 40e de la file.",
+      "choix": [
+        "39",
+        "40",
+        "41"
+      ],
+      "reponse": "39",
+      "indice": "Devant moi, il y a une personne de moins que mon rang.",
+      "explication": "Devant le quarantième, il y a trente-neuf personnes.",
+      "verification": "40 − 1 = 39.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres ordinaux jusqu'à cent ; suites évolutives)",
+      "notionSuperieure": "CE1",
+      "consigne": "Écris combien de personnes sont devant moi.",
+      "consigneOrale": "Je suis le cinquante-troisième de la file. Combien de personnes sont devant moi ? Écris le nombre.",
+      "enonce": "Je suis le 53e de la file.",
+      "reponse": "52",
+      "reponsesAcceptees": [
+        "52"
+      ],
+      "clavier": "chiffres",
+      "indice": "Enlève un au rang.",
+      "explication": "Devant le cinquante-troisième, il y a cinquante-deux personnes.",
+      "verification": "53 − 1 = 52.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres ordinaux jusqu'à cent ; suites évolutives)",
+      "notionSuperieure": "CE1",
+      "consigne": "Écris combien de personnes sont devant moi.",
+      "consigneOrale": "Je suis le soixante-deuxième de la file. Combien de personnes sont devant moi ? Écris le nombre.",
+      "enonce": "Je suis le 62e de la file.",
+      "reponse": "61",
+      "reponsesAcceptees": [
+        "61"
+      ],
+      "clavier": "chiffres",
+      "indice": "Enlève un au rang.",
+      "explication": "Devant le soixante-deuxième, il y a soixante et une personnes.",
+      "verification": "62 − 1 = 61.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-F-006",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres ordinaux jusqu'à cent ; suites évolutives)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Je suis le quatre-vingt-dixième. Il y a quatre-vingt-neuf personnes devant moi. Vrai ou faux ?",
+      "enonce": "Je suis le 90e : il y a 89 personnes devant moi.",
+      "reponse": true,
+      "indice": "Enlève un au rang.",
+      "explication": "Vrai : 90 − 1 = 89.",
+      "verification": "90 − 1 = 89.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-F-007",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres ordinaux jusqu'à cent ; suites évolutives)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Le soixante-dixième vient juste après le soixante-neuvième. Vrai ou faux ?",
+      "enonce": "Le 70e vient juste après le 69e.",
+      "reponse": true,
+      "indice": "Ajoute un à soixante-neuf.",
+      "explication": "Vrai : 69 + 1 = 70.",
+      "verification": "69 + 1 = 70.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-F-008",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres ordinaux jusqu'à cent ; suites évolutives)",
+      "notionSuperieure": "CE1",
+      "consigne": "Range les rangs du plus petit au plus grand.",
+      "consigneOrale": "Range les mots du plus petit rang au plus grand rang.",
+      "ordre": [
+        "vingtième",
+        "trentième",
+        "quarantième",
+        "cinquantième",
+        "soixantième"
+      ],
+      "indice": "Pense aux nombres vingt, trente, quarante…",
+      "explication": "20e, 30e, 40e, 50e, 60e.",
+      "verification": "20 < 30 < 40 < 50 < 60.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-F-009",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres ordinaux jusqu'à cent ; suites évolutives)",
+      "notionSuperieure": "CE1",
+      "consigne": "Range les rangs du plus petit au plus grand.",
+      "consigneOrale": "Range les mots du plus petit rang au plus grand rang.",
+      "ordre": [
+        "dix-neuvième",
+        "vingtième",
+        "trentième",
+        "cinquantième",
+        "centième"
+      ],
+      "indice": "Traduis chaque mot en nombre.",
+      "explication": "19e, 20e, 30e, 50e, 100e.",
+      "verification": "19 < 20 < 30 < 50 < 100.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-F-010",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-MA-09",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres ordinaux jusqu'à cent ; suites évolutives)",
+      "notionSuperieure": "CE1",
+      "consigne": "Une suite où l'on ajoute 1, puis 2, puis 3… Mets les nombres qui manquent.",
+      "consigneOrale": "Dans cette suite, on ajoute un, puis deux, puis trois, puis quatre, et ainsi de suite. Mets les deux nombres qui manquent.",
+      "texte": "1, 2, 4, 7, 11, ___, 22, ___",
+      "etiquettes": [
+        "16",
+        "29",
+        "15",
+        "28"
+      ],
+      "reponses": [
+        "16",
+        "29"
+      ],
+      "indice": "Regarde de combien on avance à chaque pas : un, deux, trois… de plus à chaque fois.",
+      "explication": "On ajoute 1, 2, 3, 4, 5, 6, 7 : 11 + 5 = 16 ; 22 + 7 = 29.",
+      "verification": "1+1=2 ; 2+2=4 ; 4+3=7 ; 7+4=11 ; 11+5=16 ; 16+6=22 ; 22+7=29.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-F-011",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-09",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres ordinaux jusqu'à cent ; suites évolutives)",
+      "notionSuperieure": "CE1",
+      "consigne": "On ajoute 1, puis 2, puis 3… Écris le nombre qui suit.",
+      "consigneOrale": "On ajoute un, puis deux, puis trois, et ainsi de suite : un, deux, quatre, sept, onze, seize. Quel nombre vient après ? Écris-le.",
+      "enonce": "1, 2, 4, 7, 11, 16, …",
+      "reponse": "22",
+      "reponsesAcceptees": [
+        "22"
+      ],
+      "clavier": "chiffres",
+      "indice": "Les pas sont 1, 2, 3, 4, 5. Quel est le pas suivant ?",
+      "explication": "Le dernier pas était 5 (11 → 16) ; le suivant est 6 : 16 + 6 = 22.",
+      "verification": "16 + 6 = 22.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-F-012",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-09",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres ordinaux jusqu'à cent ; suites évolutives)",
+      "notionSuperieure": "CE1",
+      "consigne": "On ajoute 1, puis 2, puis 3… Écris le nombre qui suit.",
+      "consigneOrale": "On ajoute un, puis deux, puis trois, et ainsi de suite : deux, trois, cinq, huit, douze. Quel nombre vient après ? Écris-le.",
+      "enonce": "2, 3, 5, 8, 12, …",
+      "reponse": "17",
+      "reponsesAcceptees": [
+        "17"
+      ],
+      "clavier": "chiffres",
+      "indice": "Les pas sont 1, 2, 3, 4. Quel est le pas suivant ?",
+      "explication": "Le pas suivant est 5 : 12 + 5 = 17.",
+      "verification": "2+1=3 ; 3+2=5 ; 5+3=8 ; 8+4=12 ; 12+5=17.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-09",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres ordinaux jusqu'à cent ; suites évolutives)",
+      "notionSuperieure": "CE1",
+      "consigne": "On ajoute 2, puis 3, puis 4… Quel nombre vient après ?",
+      "consigneOrale": "On ajoute deux, puis trois, puis quatre, et ainsi de suite : un, trois, six, dix. Quel nombre vient après ? Les choix : quatorze, quinze ou seize.",
+      "enonce": "1, 3, 6, 10, …",
+      "choix": [
+        "14",
+        "15",
+        "16"
+      ],
+      "reponse": "15",
+      "indice": "Les pas sont 2, 3, 4. Quel est le pas suivant ?",
+      "explication": "Le pas suivant est 5 : 10 + 5 = 15.",
+      "verification": "1+2=3 ; 3+3=6 ; 6+4=10 ; 10+5=15.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-09",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres ordinaux jusqu'à cent ; suites évolutives)",
+      "notionSuperieure": "CE1",
+      "consigne": "On ajoute 1, puis 2, puis 3… Quel nombre vient après ?",
+      "consigneOrale": "On ajoute un, puis deux, puis trois, et ainsi de suite : dix, onze, treize, seize. Quel nombre vient après ? Les choix : dix-neuf, vingt ou vingt et un.",
+      "enonce": "10, 11, 13, 16, …",
+      "choix": [
+        "19",
+        "20",
+        "21"
+      ],
+      "reponse": "20",
+      "indice": "Les pas sont 1, 2, 3. Quel est le pas suivant ?",
+      "explication": "Le pas suivant est 4 : 16 + 4 = 20.",
+      "verification": "10+1=11 ; 11+2=13 ; 13+3=16 ; 16+4=20.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-F-015",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-09",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres ordinaux jusqu'à cent ; suites évolutives)",
+      "notionSuperieure": "CE1",
+      "consigne": "On ajoute 1, puis 2, puis 3… Écris le nombre qui suit.",
+      "consigneOrale": "On ajoute un, puis deux, puis trois, et ainsi de suite : cinq, six, huit, onze, quinze. Quel nombre vient après ? Écris-le.",
+      "enonce": "5, 6, 8, 11, 15, …",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "indice": "Les pas sont 1, 2, 3, 4. Quel est le pas suivant ?",
+      "explication": "Le pas suivant est 5 : 15 + 5 = 20.",
+      "verification": "5+1=6 ; 6+2=8 ; 8+3=11 ; 11+4=15 ; 15+5=20.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-F-016",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-09",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres ordinaux jusqu'à cent ; suites évolutives)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans la suite un, deux, quatre, sept, onze, on ajoute un, puis deux, puis trois, puis quatre. Vrai ou faux ?",
+      "enonce": "1, 2, 4, 7, 11 : on ajoute 1, puis 2, puis 3, puis 4.",
+      "reponse": true,
+      "indice": "Calcule la différence entre deux nombres qui se suivent.",
+      "explication": "Vrai : 2 − 1 = 1 ; 4 − 2 = 2 ; 7 − 4 = 3 ; 11 − 7 = 4.",
+      "verification": "Écarts : 1, 2, 3, 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-F-017",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-09",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres ordinaux jusqu'à cent ; suites évolutives)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans la suite trois, quatre, six, neuf, on ajoute toujours deux. Vrai ou faux ?",
+      "enonce": "3, 4, 6, 9 : on ajoute toujours 2.",
+      "reponse": false,
+      "indice": "Calcule la différence entre trois et quatre.",
+      "explication": "Faux : de 3 à 4, on ajoute 1 ; puis 2 ; puis 3.",
+      "verification": "Écarts : 1, 2, 3, qui ne sont pas tous égaux à 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-F-018",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-09",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres ordinaux jusqu'à cent ; suites évolutives)",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel nombre manque ? On ajoute 1, puis 2, puis 3…",
+      "consigneOrale": "On ajoute un, puis deux, puis trois, et ainsi de suite : un, deux, quatre, un nombre qui manque, onze. Quel est le nombre qui manque ? Les choix : six, sept ou huit.",
+      "enonce": "1, 2, 4, …, 11",
+      "choix": [
+        "6",
+        "7",
+        "8"
+      ],
+      "reponse": "7",
+      "indice": "De 4 au nombre qui manque, on ajoute trois.",
+      "explication": "4 + 3 = 7, puis 7 + 4 = 11.",
+      "verification": "1+1=2 ; 2+2=4 ; 4+3=7 ; 7+4=11.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-F-019",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CP-MA-09",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres ordinaux jusqu'à cent ; suites évolutives)",
+      "notionSuperieure": "CE1",
+      "consigne": "Remets la suite dans l'ordre : on ajoute 1, puis 2, puis 3…",
+      "consigneOrale": "Remets les nombres dans l'ordre de la suite : on ajoute un, puis deux, puis trois, et ainsi de suite.",
+      "ordre": [
+        "1",
+        "2",
+        "4",
+        "7",
+        "11",
+        "16"
+      ],
+      "indice": "Le premier nombre est le plus petit, et les pas grandissent.",
+      "explication": "1, 2, 4, 7, 11, 16 : on ajoute 1, 2, 3, 4, 5.",
+      "verification": "1+1=2 ; 2+2=4 ; 4+3=7 ; 7+4=11 ; 11+5=16.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P03-F-020",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-08",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », Les nombres entiers (nombres ordinaux jusqu'à cent ; suites évolutives)",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel rang vient juste après le quatre-vingt-neuvième ?",
+      "consigneOrale": "Quel rang vient juste après le quatre-vingt-neuvième ? Les choix : quatre-vingtième, quatre-vingt-dixième ou centième.",
+      "enonce": "89e, puis …",
+      "choix": [
+        "quatre-vingtième",
+        "quatre-vingt-dixième",
+        "centième"
+      ],
+      "reponse": "quatre-vingt-dixième",
+      "indice": "Ajoute un à quatre-vingt-neuf.",
+      "explication": "89 + 1 = 90 : le quatre-vingt-dixième.",
+      "verification": "89 + 1 = 90 → quatre-vingt-dixième.",
+      "statut": "relu"
+    }
+  ]
+}
