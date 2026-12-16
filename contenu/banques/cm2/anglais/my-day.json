@@ -1,0 +1,1321 @@
+{
+  "plateau": {
+    "id": "cm2-anglais-my-day",
+    "titre": "My day",
+    "niveau": "cm2",
+    "matiere": "anglais",
+    "attendus": [
+      "CM2-AN-06",
+      "CM2-AN-07",
+      "CM2-AN-10",
+      "CM2-AN-16"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-AN-P03-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7-9 et p. 14 (« wake up, go to school, have lunch » ; « eat, drink, sleep, wash » ; « At two o'clock/in the morning/every day »)",
+      "consigne": "Quel verbe anglais veut dire « se réveiller » ?",
+      "indice": "Pense à « se lever du lit » : on ouvre les yeux.",
+      "explication": "« wake up » = se réveiller. « sleep » = dormir, « eat » = manger, « wash » = laver.",
+      "verification": "wake up = se réveiller (AFA CM2 p. 7-9) ; sleep = dormir ; eat = manger ; wash = laver.",
+      "chronoSecondes": 20,
+      "choix": [
+        "wake up",
+        "sleep",
+        "eat",
+        "wash"
+      ],
+      "reponse": "wake up",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7-9 et p. 14 (« wake up, go to school, have lunch » ; « eat, drink, sleep, wash » ; « At two o'clock/in the morning/every day »)",
+      "consigne": "Que veut dire « have lunch » ?",
+      "indice": "Le « lunch » est un repas du milieu de la journée.",
+      "explication": "« have lunch » = prendre le repas de midi, déjeuner.",
+      "verification": "have lunch = déjeuner (AFA CM2 p. 7-9) ; breakfast = petit déjeuner.",
+      "chronoSecondes": 20,
+      "choix": [
+        "déjeuner (repas de midi)",
+        "prendre le petit déjeuner",
+        "se laver",
+        "dormir"
+      ],
+      "reponse": "déjeuner (repas de midi)",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-N-003",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7-9 et p. 14 (« wake up, go to school, have lunch » ; « eat, drink, sleep, wash » ; « At two o'clock/in the morning/every day »)",
+      "consigne": "Relie chaque verbe anglais à son sens en français.",
+      "indice": "Commence par le verbe que tu connais le mieux.",
+      "explication": "eat = manger, drink = boire, sleep = dormir, wash = laver.",
+      "verification": "eat, drink, sleep, wash : AFA CM2 p. 7-9.",
+      "paires": [
+        [
+          "eat",
+          "manger"
+        ],
+        [
+          "drink",
+          "boire"
+        ],
+        [
+          "sleep",
+          "dormir"
+        ],
+        [
+          "wash",
+          "laver"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-N-004",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7-9 et p. 14 (« wake up, go to school, have lunch » ; « eat, drink, sleep, wash » ; « At two o'clock/in the morning/every day »)",
+      "consigne": "Écoute. À quelle heure va-t-il à l'école ?",
+      "indice": "Écoute le nombre juste avant « o'clock ».",
+      "explication": "La phrase dit « eight o'clock » : il va à l'école à 8 heures.",
+      "verification": "eight o'clock = 8:00 ; seven = 7, nine = 9, six = 6.",
+      "texteOral": "I go to school at eight o'clock.",
+      "langue": "en",
+      "choix": [
+        "8:00",
+        "7:00",
+        "9:00",
+        "6:00"
+      ],
+      "reponse": "8:00",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-N-005",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7-9 et p. 14 (« wake up, go to school, have lunch » ; « eat, drink, sleep, wash » ; « At two o'clock/in the morning/every day »)",
+      "consigne": "Écoute. Que fait cet enfant à midi ?",
+      "indice": "« lunch » est le repas de midi.",
+      "explication": "« I have lunch at twelve o'clock » : il déjeune à midi.",
+      "verification": "have lunch = déjeuner ; twelve o'clock = 12:00 ; every day = tous les jours.",
+      "texteOral": "I have lunch at twelve o'clock every day.",
+      "langue": "en",
+      "choix": [
+        "Il déjeune.",
+        "Il dort.",
+        "Il va à l'école.",
+        "Il se lave."
+      ],
+      "reponse": "Il déjeune.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-N-006",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7-9 et p. 14 (« wake up, go to school, have lunch » ; « eat, drink, sleep, wash » ; « At two o'clock/in the morning/every day »)",
+      "consigne": "Range les moments de la journée, du matin à la nuit.",
+      "indice": "Le soleil se lève, puis se couche.",
+      "explication": "Dans l'ordre : in the morning (le matin), in the afternoon (l'après-midi), in the evening (le soir), at night (la nuit).",
+      "verification": "morning = matin ; afternoon = après-midi ; evening = soir ; night = nuit (AFA CM2 p. 14).",
+      "ordre": [
+        "in the morning",
+        "in the afternoon",
+        "in the evening",
+        "at night"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-N-007",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7-9 et p. 14 (« wake up, go to school, have lunch » ; « eat, drink, sleep, wash » ; « At two o'clock/in the morning/every day »)",
+      "consigne": "Complète les phrases avec le bon verbe.",
+      "enonce": "Je vais à l'école à huit heures. Je déjeune à midi.",
+      "indice": "Un verbe pour « aller », un verbe pour « déjeuner ».",
+      "explication": "« I go to school » = je vais à l'école ; « I have lunch » = je déjeune.",
+      "verification": "go to school, have lunch : AFA CM2 p. 7-9.",
+      "texte": "I ___ to school at eight o'clock. I ___ lunch at twelve o'clock.",
+      "etiquettes": [
+        "go",
+        "have",
+        "wash",
+        "sleep"
+      ],
+      "reponses": [
+        "go",
+        "have"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, p. 7-9 et p. 14 (« wake up, go to school, have lunch » ; « eat, drink, sleep, wash » ; « At two o'clock/in the morning/every day »)",
+      "consigne": "Vrai ou faux ? « in the morning » veut dire « le matin ».",
+      "indice": "Pense à « good morning ».",
+      "explication": "Vrai : « morning » = matin, donc « in the morning » = le matin.",
+      "verification": "Good morning = bonjour (le matin) ; in the morning = le matin (AFA CM2 p. 14).",
+      "chronoSecondes": 20,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Écrire » p. 30 (« I have/he has, you play, she plays, I go/he goes »)",
+      "consigne": "Choisis la bonne forme : « She ___ to school at eight. »",
+      "indice": "Avec « she », le verbe prend un -s ou -es.",
+      "explication": "À la 3e personne du singulier (he, she, it), « go » devient « goes ».",
+      "verification": "I go / he goes (AFA CM2 « Écrire » p. 30).",
+      "chronoSecondes": 20,
+      "choix": [
+        "goes",
+        "go",
+        "going",
+        "gos"
+      ],
+      "reponse": "goes",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-N-010",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-AN-07",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Écrire » p. 30 (« exprimer la date du jour (Monday, December 5th) ») et « Parler en continu » p. 17 (« exprimer des repères temporels très simples (now, today, yesterday, tomorrow) », « Friday, November 25th »)",
+      "consigne": "Complète la date : lundi 5 décembre.",
+      "indice": "Le jour d'abord, puis le mois. Les deux s'écrivent avec une majuscule.",
+      "explication": "« Monday 5th December » : lundi 5 décembre. Jours et mois prennent une majuscule en anglais.",
+      "verification": "Monday = lundi ; December = décembre (AFA CM2 « Écrire » p. 30 : Monday, December 5th).",
+      "texte": "Today is ___ 5th ___.",
+      "etiquettes": [
+        "Monday",
+        "December",
+        "Friday",
+        "June"
+      ],
+      "reponses": [
+        "Monday",
+        "December"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-07",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Écrire » p. 30 (« exprimer la date du jour (Monday, December 5th) ») et « Parler en continu » p. 17 (« exprimer des repères temporels très simples (now, today, yesterday, tomorrow) », « Friday, November 25th »)",
+      "consigne": "Quel jour vient après « Monday » ?",
+      "indice": "La semaine commence par lundi.",
+      "explication": "Après Monday (lundi) vient Tuesday (mardi).",
+      "verification": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
+      "chronoSecondes": 20,
+      "choix": [
+        "Tuesday",
+        "Wednesday",
+        "Sunday",
+        "Thursday"
+      ],
+      "reponse": "Tuesday",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-N-012",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-AN-07",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Écrire » p. 30 (« exprimer la date du jour (Monday, December 5th) ») et « Parler en continu » p. 17 (« exprimer des repères temporels très simples (now, today, yesterday, tomorrow) », « Friday, November 25th »)",
+      "consigne": "Range les jours d'école, du lundi au vendredi.",
+      "indice": "Le premier est « Monday », le dernier « Friday ».",
+      "explication": "Monday, Tuesday, Wednesday, Thursday, Friday.",
+      "verification": "Ordre de la semaine : lundi, mardi, mercredi, jeudi, vendredi.",
+      "ordre": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-N-013",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-AN-07",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Écrire » p. 30 (« exprimer la date du jour (Monday, December 5th) ») et « Parler en continu » p. 17 (« exprimer des repères temporels très simples (now, today, yesterday, tomorrow) », « Friday, November 25th »)",
+      "consigne": "Écris en anglais le jour qui vient après « Friday ».",
+      "indice": "C'est le premier jour du week-end, avec une majuscule.",
+      "explication": "Après Friday (vendredi) vient Saturday (samedi).",
+      "verification": "vendredi → samedi = Saturday.",
+      "clavier": "lettres",
+      "reponse": "Saturday",
+      "reponsesAcceptees": [
+        "Saturday",
+        "saturday"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-07",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Écrire » p. 30 (« exprimer la date du jour (Monday, December 5th) ») et « Parler en continu » p. 17 (« exprimer des repères temporels très simples (now, today, yesterday, tomorrow) », « Friday, November 25th »)",
+      "consigne": "Quel jour est écrit correctement ?",
+      "indice": "Il y a un « d » muet : on ne l'entend pas.",
+      "explication": "Wednesday s'écrit avec un « d » après le « e » : Wed-nes-day (« Wensday » à l'oreille).",
+      "verification": "Orthographe : Wednesday, avec un « d » muet.",
+      "chronoSecondes": 20,
+      "choix": [
+        "Wednesday",
+        "Wensday",
+        "Wendsday",
+        "Wedensday"
+      ],
+      "reponse": "Wednesday",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-N-015",
+      "intensite": "normal",
+      "type": "corriger",
+      "attendu": "CM2-AN-07",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Écrire » p. 30 (« exprimer la date du jour (Monday, December 5th) ») et « Parler en continu » p. 17 (« exprimer des repères temporels très simples (now, today, yesterday, tomorrow) », « Friday, November 25th »)",
+      "consigne": "Touche les deux mots mal écrits et corrige-les.",
+      "indice": "En anglais, les jours prennent une majuscule.",
+      "explication": "On écrit Monday et Tuesday avec une majuscule, contrairement au français.",
+      "verification": "Majuscule aux jours de la semaine en anglais (fiche § 4).",
+      "texte": "Today is monday. Tomorrow is tuesday.",
+      "fautes": [
+        {
+          "faux": "monday",
+          "correct": "Monday",
+          "choix": [
+            "Monday",
+            "MONDAY",
+            "Mundey"
+          ]
+        },
+        {
+          "faux": "tuesday",
+          "correct": "Tuesday",
+          "choix": [
+            "Tuesday",
+            "TUESDAY",
+            "Tusday"
+          ]
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-N-016",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-AN-07",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Écrire » p. 30 (« exprimer la date du jour (Monday, December 5th) ») et « Parler en continu » p. 17 (« exprimer des repères temporels très simples (now, today, yesterday, tomorrow) », « Friday, November 25th »)",
+      "consigne": "Relie chaque mois anglais à son mois en français.",
+      "indice": "Quelques mois se ressemblent beaucoup.",
+      "explication": "January = janvier, February = février, March = mars, June = juin, August = août.",
+      "verification": "Mois : January, February, March, April, May, June, July, August, September, October, November, December.",
+      "paires": [
+        [
+          "January",
+          "janvier"
+        ],
+        [
+          "February",
+          "février"
+        ],
+        [
+          "March",
+          "mars"
+        ],
+        [
+          "June",
+          "juin"
+        ],
+        [
+          "August",
+          "août"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-07",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Écrire » p. 30 (« exprimer la date du jour (Monday, December 5th) ») et « Parler en continu » p. 17 (« exprimer des repères temporels très simples (now, today, yesterday, tomorrow) », « Friday, November 25th »)",
+      "consigne": "Quel mois vient juste après « April » ?",
+      "indice": "C'est le mois du 1er mai.",
+      "explication": "Après April (avril) vient May (mai).",
+      "verification": "avril → mai = May.",
+      "chronoSecondes": 20,
+      "choix": [
+        "May",
+        "March",
+        "June",
+        "August"
+      ],
+      "reponse": "May",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-N-018",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CM2-AN-07",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Écrire » p. 30 (« exprimer la date du jour (Monday, December 5th) ») et « Parler en continu » p. 17 (« exprimer des repères temporels très simples (now, today, yesterday, tomorrow) », « Friday, November 25th »)",
+      "consigne": "Écoute. Quand est son anniversaire ?",
+      "indice": "Fais bien la différence entre « June » et « July ».",
+      "explication": "La phrase dit « July » : juillet.",
+      "verification": "July = juillet ; June = juin ; August = août ; May = mai.",
+      "texteOral": "My birthday is in July.",
+      "langue": "en",
+      "choix": [
+        "en juillet",
+        "en juin",
+        "en août",
+        "en mai"
+      ],
+      "reponse": "en juillet",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-N-019",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CM2-AN-07",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Écrire » p. 30 (« exprimer la date du jour (Monday, December 5th) ») et « Parler en continu » p. 17 (« exprimer des repères temporels très simples (now, today, yesterday, tomorrow) », « Friday, November 25th »)",
+      "consigne": "Écoute. Quel jour sommes-nous aujourd'hui ?",
+      "indice": "« Yesterday » veut dire « hier ».",
+      "explication": "Hier c'était dimanche, donc aujourd'hui c'est lundi (Monday).",
+      "verification": "yesterday = hier, today = aujourd'hui ; Sunday = dimanche ; Monday = lundi.",
+      "texteOral": "Yesterday was Sunday. Today is Monday.",
+      "langue": "en",
+      "choix": [
+        "lundi",
+        "dimanche",
+        "mardi",
+        "samedi"
+      ],
+      "reponse": "lundi",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-AN-07",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1, « Écrire » p. 30 (« exprimer la date du jour (Monday, December 5th) ») et « Parler en continu » p. 17 (« exprimer des repères temporels très simples (now, today, yesterday, tomorrow) », « Friday, November 25th »)",
+      "consigne": "Que veut dire « yesterday » ?",
+      "indice": "Ce n'est ni aujourd'hui ni le futur.",
+      "explication": "« yesterday » = hier ; « today » = aujourd'hui ; « tomorrow » = demain ; « now » = maintenant.",
+      "verification": "now, today, yesterday, tomorrow (AFA CM2 p. 17).",
+      "chronoSecondes": 20,
+      "choix": [
+        "hier",
+        "aujourd'hui",
+        "demain",
+        "maintenant"
+      ],
+      "reponse": "hier",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 14 (« At half past one, at midday, at six thirty, at twenty to one » ; « After lunch, before the break » ; fréquence)",
+      "consigne": "Quelle heure est-il : « half past one » ?",
+      "indice": "« half » = la moitié d'une heure. Attention : ce n'est pas deux heures.",
+      "explication": "« half past one » = une heure et demie : 1:30.",
+      "verification": "half = 30 min ; 1 h + 30 min = 1:30 (AFA CM2 p. 14).",
+      "chronoSecondes": 20,
+      "choix": [
+        "1:30",
+        "2:30",
+        "1:15",
+        "12:30"
+      ],
+      "reponse": "1:30",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 14 (« At half past one, at midday, at six thirty, at twenty to one » ; « After lunch, before the break » ; fréquence)",
+      "consigne": "Quelle heure est-il : « quarter to nine » ?",
+      "indice": "« to » = moins ; un « quarter » est un quart d'heure.",
+      "explication": "« quarter to nine » = neuf heures moins le quart : 8:45.",
+      "verification": "9:00 − 0:15 = 8:45.",
+      "chronoSecondes": 20,
+      "choix": [
+        "8:45",
+        "9:15",
+        "9:45",
+        "8:15"
+      ],
+      "reponse": "8:45",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 14 (« At half past one, at midday, at six thirty, at twenty to one » ; « After lunch, before the break » ; fréquence)",
+      "consigne": "Quelle heure est-il : « quarter past three » ?",
+      "indice": "« past » = après l'heure pleine.",
+      "explication": "« quarter past three » = trois heures et quart : 3:15.",
+      "verification": "3:00 + 0:15 = 3:15.",
+      "chronoSecondes": 20,
+      "choix": [
+        "3:15",
+        "2:45",
+        "3:45",
+        "4:15"
+      ],
+      "reponse": "3:15",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-004",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 14 (« At half past one, at midday, at six thirty, at twenty to one » ; « After lunch, before the break » ; fréquence)",
+      "consigne": "Écoute. À quelle heure l'école commence-t-elle ?",
+      "indice": "« half past » = et demie.",
+      "explication": "« half past eight » = huit heures et demie : 8:30.",
+      "verification": "8:00 + 0:30 = 8:30.",
+      "texteOral": "School starts at half past eight.",
+      "langue": "en",
+      "choix": [
+        "8:30",
+        "8:15",
+        "9:30",
+        "8:45"
+      ],
+      "reponse": "8:30",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-005",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 14 (« At half past one, at midday, at six thirty, at twenty to one » ; « After lunch, before the break » ; fréquence)",
+      "consigne": "Écoute. À quelle heure déjeunent-ils ?",
+      "indice": "Deux nombres : l'heure, puis les minutes.",
+      "explication": "« twelve thirty » = 12:30 (midi et demi).",
+      "verification": "twelve thirty = 12:30 (AFA CM2 p. 14 : « six thirty »).",
+      "texteOral": "We have lunch at twelve thirty.",
+      "langue": "en",
+      "choix": [
+        "12:30",
+        "12:15",
+        "12:45",
+        "1:30"
+      ],
+      "reponse": "12:30",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-006",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 14 (« At half past one, at midday, at six thirty, at twenty to one » ; « After lunch, before the break » ; fréquence)",
+      "consigne": "Écoute. À quelle heure part le bus ?",
+      "indice": "« to » veut dire « moins ».",
+      "explication": "« twenty to one » = une heure moins vingt : 12:40.",
+      "verification": "1:00 − 0:20 = 12:40 (AFA CM2 p. 14 : « at twenty to one »).",
+      "texteOral": "The bus leaves at twenty to one.",
+      "langue": "en",
+      "choix": [
+        "12:40",
+        "1:20",
+        "12:20",
+        "1:40"
+      ],
+      "reponse": "12:40",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-007",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 14 (« At half past one, at midday, at six thirty, at twenty to one » ; « After lunch, before the break » ; fréquence)",
+      "consigne": "Relie chaque heure écrite en anglais à l'heure en chiffres.",
+      "indice": "Cherche d'abord « o'clock » et « half ».",
+      "explication": "seven o'clock = 7:00 ; half past six = 6:30 ; quarter past six = 6:15 ; quarter to seven = 6:45 ; twenty to seven = 6:40.",
+      "verification": "7:00 ; 6:30 ; 6:15 ; 7:00 − 0:15 = 6:45 ; 7:00 − 0:20 = 6:40.",
+      "paires": [
+        [
+          "seven o'clock",
+          "7:00"
+        ],
+        [
+          "half past six",
+          "6:30"
+        ],
+        [
+          "quarter past six",
+          "6:15"
+        ],
+        [
+          "quarter to seven",
+          "6:45"
+        ],
+        [
+          "twenty to seven",
+          "6:40"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 14 (« At half past one, at midday, at six thirty, at twenty to one » ; « After lunch, before the break » ; fréquence)",
+      "consigne": "Écris en anglais le nombre qui manque pour dire 3:30 : « half past ___ ».",
+      "indice": "C'est le nombre de l'heure, pas celui des minutes.",
+      "explication": "3:30 se dit « half past three ».",
+      "verification": "3:30 = half past three.",
+      "clavier": "lettres",
+      "reponse": "three",
+      "reponsesAcceptees": [
+        "three",
+        "Three"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-009",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 14 (« At half past one, at midday, at six thirty, at twenty to one » ; « After lunch, before the break » ; fréquence)",
+      "consigne": "Complète pour dire 7:30 (sept heures et demie).",
+      "indice": "Un mot pour « et demie ».",
+      "explication": "7:30 se dit « half past seven ».",
+      "verification": "half past seven = 7:30 ; quarter past = 7:15 ; twenty past = 7:20.",
+      "texte": "The film starts at ___ past seven.",
+      "etiquettes": [
+        "half",
+        "quarter",
+        "twenty",
+        "o'clock"
+      ],
+      "reponses": [
+        "half"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-010",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 14 (« At half past one, at midday, at six thirty, at twenty to one » ; « After lunch, before the break » ; fréquence)",
+      "consigne": "Range ces heures du matin, de la plus tôt à la plus tard.",
+      "indice": "Compare d'abord les heures, puis les minutes.",
+      "explication": "7:00 (seven o'clock), 8:30 (half past eight), 9:45 (quarter to ten), 11:00 (eleven o'clock).",
+      "verification": "7:00 < 8:30 < 9:45 < 11:00.",
+      "ordre": [
+        "at seven o'clock",
+        "at half past eight",
+        "at quarter to ten",
+        "at eleven o'clock"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 14 (« At half past one, at midday, at six thirty, at twenty to one » ; « After lunch, before the break » ; fréquence)",
+      "consigne": "Que veut dire « always » dans « I always have breakfast » ?",
+      "indice": "On le fait tous les jours, sans exception.",
+      "explication": "« always » = toujours. « never » = jamais.",
+      "verification": "always = toujours (adverbe de fréquence, AFA CM2 p. 14).",
+      "chronoSecondes": 20,
+      "choix": [
+        "toujours",
+        "jamais",
+        "parfois",
+        "hier"
+      ],
+      "reponse": "toujours",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 14 (« At half past one, at midday, at six thirty, at twenty to one » ; « After lunch, before the break » ; fréquence)",
+      "consigne": "Vrai ou faux ? « I never have lunch at school » veut dire « Je ne déjeune jamais à l'école ».",
+      "indice": "« never » est le contraire de « always ».",
+      "explication": "Vrai : « never » = jamais.",
+      "verification": "never = jamais (fréquence, AFA CM2 p. 14).",
+      "chronoSecondes": 20,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-06",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 14 (« At half past one, at midday, at six thirty, at twenty to one » ; « After lunch, before the break » ; fréquence)",
+      "consigne": "Que veut dire « After lunch, we play » ?",
+      "indice": "« after » est le contraire de « before ».",
+      "explication": "« After lunch » = après le déjeuner : on joue après le repas de midi.",
+      "verification": "after = après ; before = avant (AFA CM2 p. 14 : « After lunch, before the break »).",
+      "chronoSecondes": 20,
+      "choix": [
+        "Après le déjeuner, nous jouons.",
+        "Avant le déjeuner, nous jouons.",
+        "Sans déjeuner, nous jouons.",
+        "Pendant la nuit, nous jouons."
+      ],
+      "reponse": "Après le déjeuner, nous jouons.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonnes A1+ et A2, p. 14 (« Présent d'une gamme plus large de verbes : I sell, He fixes, You watch »)",
+      "consigne": "Choisis la bonne forme : « He ___ TV every evening. »",
+      "indice": "Avec « he », on ajoute -s ou -es. Après « ch », c'est -es.",
+      "explication": "« watch » finit par -ch : à la 3e personne, on écrit « watches ».",
+      "verification": "I watch / he watches (AFA CM2 p. 14 : « You watch », « He fixes »).",
+      "chronoSecondes": 20,
+      "choix": [
+        "watches",
+        "watch",
+        "watchs",
+        "watchies"
+      ],
+      "reponse": "watches",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-07",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, « Parler en continu » p. 17 (« Next Monday, in June, in 1945 ») et « Comprendre des textes courts » p. 7 (nombres ordinaux et dates : « the 2nd of June, the first »)",
+      "consigne": "Que veut dire « the 2nd of June » ?",
+      "indice": "« 2nd » est un nombre ordinal : c'est « deuxième ».",
+      "explication": "« the 2nd of June » = le 2 juin.",
+      "verification": "2nd = second ; June = juin (AFA CM2 p. 7).",
+      "chronoSecondes": 20,
+      "choix": [
+        "le 2 juin",
+        "le 2 juillet",
+        "le 6 janvier",
+        "le 12 juin"
+      ],
+      "reponse": "le 2 juin",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-016",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CM2-AN-07",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, « Parler en continu » p. 17 (« Next Monday, in June, in 1945 ») et « Comprendre des textes courts » p. 7 (nombres ordinaux et dates : « the 2nd of June, the first »)",
+      "consigne": "Écoute. Quelle est la date de l'anniversaire ?",
+      "indice": "« third » (3e) ne se dit pas comme « thirty » (30).",
+      "explication": "« the third of March » = le 3 mars.",
+      "verification": "third = 3e ; March = mars.",
+      "texteOral": "My birthday is on the third of March.",
+      "langue": "en",
+      "choix": [
+        "le 3 mars",
+        "le 13 mars",
+        "le 3 mai",
+        "le 30 mars"
+      ],
+      "reponse": "le 3 mars",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-017",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-AN-07",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, « Parler en continu » p. 17 (« Next Monday, in June, in 1945 ») et « Comprendre des textes courts » p. 7 (nombres ordinaux et dates : « the 2nd of June, the first »)",
+      "consigne": "Écris en anglais le mois qui vient juste après « May ».",
+      "indice": "Il a quatre lettres, commence par « J » et finit par « e ».",
+      "explication": "Après May (mai) vient June (juin).",
+      "verification": "mai → juin = June.",
+      "clavier": "lettres",
+      "reponse": "June",
+      "reponsesAcceptees": [
+        "June",
+        "june"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-018",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-AN-07",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, « Parler en continu » p. 17 (« Next Monday, in June, in 1945 ») et « Comprendre des textes courts » p. 7 (nombres ordinaux et dates : « the 2nd of June, the first »)",
+      "consigne": "Relie chaque nombre ordinal écrit en lettres à son écriture en chiffres.",
+      "indice": "Les ordinaux finissent par -st, -nd, -rd ou -th.",
+      "explication": "first = 1st, second = 2nd, third = 3rd, fifth = 5th, twelfth = 12th.",
+      "verification": "Ordinaux : 1st, 2nd, 3rd, puis -th (AFA CM2 p. 7).",
+      "paires": [
+        [
+          "first",
+          "1st"
+        ],
+        [
+          "second",
+          "2nd"
+        ],
+        [
+          "third",
+          "3rd"
+        ],
+        [
+          "fifth",
+          "5th"
+        ],
+        [
+          "twelfth",
+          "12th"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-07",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, « Parler en continu » p. 17 (« Next Monday, in June, in 1945 ») et « Comprendre des textes courts » p. 7 (nombres ordinaux et dates : « the 2nd of June, the first »)",
+      "consigne": "Quelle date est bien écrite ?",
+      "indice": "Regarde les majuscules du jour et du mois.",
+      "explication": "En anglais, le jour et le mois prennent une majuscule : « It is Monday 5th December. »",
+      "verification": "Majuscules aux jours et aux mois ; forme britannique jour + nombre + mois (fiche, AN-07).",
+      "chronoSecondes": 20,
+      "choix": [
+        "It is Monday 5th December.",
+        "It is monday 5th december.",
+        "It is Monday 5th december.",
+        "It is 5th Monday December."
+      ],
+      "reponse": "It is Monday 5th December.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-07",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A1+, « Parler en continu » p. 17 (« Next Monday, in June, in 1945 ») et « Comprendre des textes courts » p. 7 (nombres ordinaux et dates : « the 2nd of June, the first »)",
+      "consigne": "Que veut dire « Next Friday » ?",
+      "indice": "« next » regarde vers l'avenir.",
+      "explication": "« Next Friday » = vendredi prochain.",
+      "verification": "Next Monday = lundi prochain (AFA CM2 p. 17).",
+      "chronoSecondes": 20,
+      "choix": [
+        "vendredi prochain",
+        "vendredi dernier",
+        "tous les vendredis"
+      ],
+      "reponse": "vendredi prochain",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-021",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A2, p. 19 (« utiliser le présent et le prétérit ainsi que le futur à l'aide de will et de be going to »)",
+      "consigne": "Choisis la bonne forme : « Yesterday, I ___ to school by bus. »",
+      "indice": "« Yesterday » parle du passé. Le verbe « go » est irrégulier.",
+      "explication": "Le passé de « go » est « went ».",
+      "verification": "go → went (AFA CM2 A2 p. 19 : prétérit).",
+      "chronoSecondes": 20,
+      "choix": [
+        "went",
+        "go",
+        "goed",
+        "going"
+      ],
+      "reponse": "went",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-022",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A2, p. 19 (« utiliser le présent et le prétérit ainsi que le futur à l'aide de will et de be going to »)",
+      "consigne": "Choisis la bonne forme : « Yesterday, my cousin ___ to my house. »",
+      "indice": "Le verbe « come » est irrégulier au passé.",
+      "explication": "Le passé de « come » est « came ».",
+      "verification": "come → came (AFA CM2 A2 p. 19).",
+      "chronoSecondes": 20,
+      "choix": [
+        "came",
+        "comed",
+        "comes",
+        "coming"
+      ],
+      "reponse": "came",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-023",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A2, p. 19 (« utiliser le présent et le prétérit ainsi que le futur à l'aide de will et de be going to »)",
+      "consigne": "Choisis la bonne forme : « Yesterday, I ___ my homework. »",
+      "indice": "Le verbe « do » est irrégulier au passé.",
+      "explication": "Le passé de « do » est « did ».",
+      "verification": "do → did (AFA CM2 A2 p. 19).",
+      "chronoSecondes": 20,
+      "choix": [
+        "did",
+        "do",
+        "doed",
+        "does"
+      ],
+      "reponse": "did",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-024",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A2, p. 19 (« utiliser le présent et le prétérit ainsi que le futur à l'aide de will et de be going to »)",
+      "consigne": "Vrai ou faux ? « Yesterday, she watched TV » parle du passé.",
+      "indice": "Regarde la fin du verbe : -ed.",
+      "explication": "Vrai : la marque -ed indique le passé, et « yesterday » aussi.",
+      "verification": "-ed = marque du passé (AFA CM2 A2 p. 19).",
+      "chronoSecondes": 20,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-025",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A2, p. 19 (« utiliser le présent et le prétérit ainsi que le futur à l'aide de will et de be going to »)",
+      "consigne": "Choisis la bonne forme : « Yesterday, she ___ football. »",
+      "indice": "Verbe régulier : on ajoute la marque du passé.",
+      "explication": "« play » + -ed = « played ».",
+      "verification": "play → played (marque -ed, AFA CM2 A2 p. 19).",
+      "chronoSecondes": 20,
+      "choix": [
+        "played",
+        "play",
+        "plays",
+        "playing"
+      ],
+      "reponse": "played",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-026",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A2, p. 19 (« utiliser le présent et le prétérit ainsi que le futur à l'aide de will et de be going to »)",
+      "consigne": "Quelle phrase parle d'hier ?",
+      "indice": "Cherche le verbe au passé.",
+      "explication": "« came » est le passé de « come » : « I came home at six yesterday » raconte hier.",
+      "verification": "came = passé de come ; les autres phrases sont au présent.",
+      "chronoSecondes": 20,
+      "choix": [
+        "I came home at six yesterday.",
+        "I wake up at seven every day.",
+        "I am washing my hands now.",
+        "I have lunch at twelve."
+      ],
+      "reponse": "I came home at six yesterday.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-027",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A2, p. 19 (« décrire une action en cours de déroulement en utilisant le présent en be + V-ing »)",
+      "consigne": "Choisis la bonne forme : « Right now, he ___ his hands. »",
+      "indice": "« Right now » : l'action est en train de se faire.",
+      "explication": "Pour une action en cours, on utilise be + V-ing : « is washing ».",
+      "verification": "Présent en be + V-ing pour une action en cours (AFA CM2 A2 p. 19).",
+      "chronoSecondes": 20,
+      "choix": [
+        "is washing",
+        "washes",
+        "washed",
+        "wash"
+      ],
+      "reponse": "is washing",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-028",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-AN-16",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A2, « Parler en continu » p. 17 (« Employer quelques connecteurs logiques (and, but, because) »)",
+      "consigne": "Complète : « I go to bed early ___ I am tired. »",
+      "indice": "La deuxième partie donne la raison de la première.",
+      "explication": "« because » = parce que : il explique la cause. Je me couche tôt parce que je suis fatigué.",
+      "verification": "because = cause (AFA CM2 A2 p. 17) ; « so » est de 6e.",
+      "chronoSecondes": 20,
+      "choix": [
+        "because",
+        "so",
+        "or"
+      ],
+      "reponse": "because",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-029",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A2, p. 19 (« utiliser le présent et le prétérit ainsi que le futur à l'aide de will et de be going to »)",
+      "consigne": "Écoute. Quand est-il allé au cinéma ?",
+      "indice": "Le premier mot de la phrase dit quand.",
+      "explication": "« Yesterday » = hier. « went » est le passé de « go ».",
+      "verification": "yesterday = hier ; went = passé de go (AFA CM2 A2 p. 19).",
+      "texteOral": "Yesterday I went to the cinema with my brother.",
+      "langue": "en",
+      "choix": [
+        "hier",
+        "demain",
+        "aujourd'hui",
+        "tous les jours"
+      ],
+      "reponse": "hier",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-B-030",
+      "intensite": "bouillant",
+      "type": "corriger",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de CM2 – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, colonne A2, p. 19 (« utiliser le présent et le prétérit ainsi que le futur à l'aide de will et de be going to »)",
+      "consigne": "Hier : touche les deux verbes qui ne sont pas au passé et corrige-les.",
+      "indice": "Les deux verbes sont irréguliers : go et come.",
+      "explication": "Après « yesterday », go → went et come → came.",
+      "verification": "go → went ; come → came (AFA CM2 A2 p. 19).",
+      "texte": "Yesterday I go to school and I come home at five.",
+      "fautes": [
+        {
+          "faux": "go",
+          "correct": "went",
+          "choix": [
+            "went",
+            "goed",
+            "goes"
+          ]
+        },
+        {
+          "faux": "come",
+          "correct": "came",
+          "choix": [
+            "came",
+            "comed",
+            "comes"
+          ]
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-F-001",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire » p. 10 (« la marque -ed et quelques verbes irréguliers très usuels tels que was, went, did, came », puis « sold, saw, read ») et p. 17 (choix entre présent simple et présent en be + V-ing)",
+      "notionSuperieure": "6e",
+      "consigne": "Relie chaque verbe à sa forme du passé.",
+      "indice": "Ces verbes sont irréguliers : il faut les connaître.",
+      "explication": "go → went, come → came, do → did, see → saw, sell → sold.",
+      "verification": "went, did, came ; sold, saw (AFA 6e p. 10).",
+      "paires": [
+        [
+          "go",
+          "went"
+        ],
+        [
+          "come",
+          "came"
+        ],
+        [
+          "do",
+          "did"
+        ],
+        [
+          "see",
+          "saw"
+        ],
+        [
+          "sell",
+          "sold"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-F-002",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire » p. 10 (« la marque -ed et quelques verbes irréguliers très usuels tels que was, went, did, came », puis « sold, saw, read ») et p. 17 (choix entre présent simple et présent en be + V-ing)",
+      "notionSuperieure": "6e",
+      "consigne": "Complète le récit d'hier avec le passé des verbes.",
+      "enonce": "Hier, j'ai vu mes amis au parc, puis je suis rentré.",
+      "indice": "Les deux verbes sont irréguliers : « see » et « go ».",
+      "explication": "« saw » est le passé de « see » ; « went » est le passé de « go ».",
+      "verification": "see → saw ; go → went (AFA 6e p. 10).",
+      "texte": "Yesterday I ___ my friends in the park and then I ___ home.",
+      "etiquettes": [
+        "saw",
+        "went",
+        "see",
+        "go"
+      ],
+      "reponses": [
+        "saw",
+        "went"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire » p. 10 (« la marque -ed et quelques verbes irréguliers très usuels tels que was, went, did, came », puis « sold, saw, read ») et p. 17 (choix entre présent simple et présent en be + V-ing)",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne forme : « Every day, my sister ___ up at seven. »",
+      "indice": "« Every day » : une habitude. Elle est à la 3e personne.",
+      "explication": "Une habitude se dit au présent simple, avec -s : « wakes up ».",
+      "verification": "Habitude : présent simple (AFA 6e p. 17) ; she wakes.",
+      "chronoSecondes": 20,
+      "choix": [
+        "wakes",
+        "is waking",
+        "wake",
+        "waking"
+      ],
+      "reponse": "wakes",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-F-004",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire » p. 10 (« la marque -ed et quelques verbes irréguliers très usuels tels que was, went, did, came », puis « sold, saw, read ») et p. 17 (choix entre présent simple et présent en be + V-ing)",
+      "notionSuperieure": "6e",
+      "consigne": "Range chaque phrase : habitude de tous les jours ou action en cours ?",
+      "indice": "Cherche « every day », « look » ou « now ».",
+      "explication": "Habitude : présent simple. Action en cours : be + V-ing.",
+      "verification": "Présent simple / be + V-ing (AFA 6e p. 17).",
+      "bacs": [
+        "présent simple (habitude)",
+        "be + V-ing (en cours)"
+      ],
+      "cartes": [
+        {
+          "texte": "I go to school every day.",
+          "bac": "présent simple (habitude)"
+        },
+        {
+          "texte": "She has lunch at twelve every day.",
+          "bac": "présent simple (habitude)"
+        },
+        {
+          "texte": "Look! I am eating my lunch.",
+          "bac": "be + V-ing (en cours)"
+        },
+        {
+          "texte": "He is sleeping now.",
+          "bac": "be + V-ing (en cours)"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-F-005",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire » p. 10 (« la marque -ed et quelques verbes irréguliers très usuels tels que was, went, did, came », puis « sold, saw, read ») et p. 17 (choix entre présent simple et présent en be + V-ing)",
+      "notionSuperieure": "6e",
+      "consigne": "Complète : d'habitude et aujourd'hui.",
+      "enonce": "Tous les jours, je vais à l'école, mais aujourd'hui je vais au parc.",
+      "indice": "Le premier trou est une habitude, le second est « aujourd'hui, en ce moment ».",
+      "explication": "« Every day I go » (présent simple) ; « today I am going » (be + V-ing).",
+      "verification": "Présent simple pour l'habitude, be + V-ing pour l'action en cours (AFA 6e p. 17).",
+      "texte": "Every day I ___ to school, but today I ___ to the park.",
+      "etiquettes": [
+        "go",
+        "am going",
+        "goes",
+        "going"
+      ],
+      "reponses": [
+        "go",
+        "am going"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-AN-16",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire » p. 10 (connecteurs de cause et de conséquence : because, so)",
+      "notionSuperieure": "6e",
+      "consigne": "Complète : « I am tired, ___ I go to bed early. »",
+      "indice": "La deuxième partie est la conséquence de la première.",
+      "explication": "« so » = donc, alors : il exprime la conséquence.",
+      "verification": "so = conséquence (AFA 6e p. 10).",
+      "chronoSecondes": 20,
+      "choix": [
+        "so",
+        "because",
+        "or"
+      ],
+      "reponse": "so",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-F-007",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-AN-16",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire » p. 10 (connecteurs de cause et de conséquence : because, so)",
+      "notionSuperieure": "6e",
+      "consigne": "Complète avec « because » ou « so ».",
+      "enonce": "J'aime le lundi parce que je vois mes amis. Il est tard, alors je me couche.",
+      "indice": "Parce que = cause ; alors = conséquence.",
+      "explication": "« because » donne la cause ; « so » donne la conséquence.",
+      "verification": "because / so (AFA 6e p. 10).",
+      "texte": "I like Mondays ___ I see my friends. It is late, ___ I go to bed.",
+      "etiquettes": [
+        "because",
+        "so",
+        "or"
+      ],
+      "reponses": [
+        "because",
+        "so"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire » p. 10 (« la marque -ed et quelques verbes irréguliers très usuels tels que was, went, did, came », puis « sold, saw, read ») et p. 17 (choix entre présent simple et présent en be + V-ing)",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne forme : « Yesterday, he ___ a book. »",
+      "indice": "Ce verbe s'écrit pareil au présent et au passé.",
+      "explication": "Le passé de « read » s'écrit « read » (on le prononce comme « red »).",
+      "verification": "read → read (AFA 6e p. 10).",
+      "chronoSecondes": 20,
+      "choix": [
+        "read",
+        "readed",
+        "reads",
+        "reading"
+      ],
+      "reponse": "read",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire » p. 10 (« la marque -ed et quelques verbes irréguliers très usuels tels que was, went, did, came », puis « sold, saw, read ») et p. 17 (choix entre présent simple et présent en be + V-ing)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ? « I sold my bike » veut dire « Je vends mon vélo ».",
+      "indice": "« sold » est une forme irrégulière.",
+      "explication": "Faux : « sold » est le passé de « sell » : j'ai vendu mon vélo.",
+      "verification": "sell → sold (AFA 6e p. 10).",
+      "chronoSecondes": 20,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-AN-P03-F-010",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-AN-10",
+      "source": "Attendus de fin d'année de 6e – anglais, eduscol (fichier du 11 janv. 2024), d'après le programme du cycle 3, BO n° 31 du 30 juillet 2020, « Lire » p. 10 (« la marque -ed et quelques verbes irréguliers très usuels tels que was, went, did, came », puis « sold, saw, read ») et p. 17 (choix entre présent simple et présent en be + V-ing)",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le passé du verbe « see » (voir).",
+      "indice": "C'est un verbe irrégulier : on ne dit pas « seed ».",
+      "explication": "Le passé de « see » est « saw ».",
+      "verification": "see → saw (AFA 6e p. 10).",
+      "clavier": "lettres",
+      "reponse": "saw",
+      "reponsesAcceptees": [
+        "saw",
+        "Saw"
+      ],
+      "statut": "relu"
+    }
+  ]
+}
