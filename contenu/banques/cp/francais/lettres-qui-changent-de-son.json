@@ -1,0 +1,1474 @@
+{
+  "plateau": {
+    "id": "cp-francais-lettres-qui-changent-de-son",
+    "titre": "Les lettres qui changent de son",
+    "niveau": "cp",
+    "matiere": "francais",
+    "attendus": [
+      "CP-FR-23",
+      "CP-FR-24"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CP-FR-P04-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "La lettre c de « cadeau » fait quel son ?",
+      "consigneOrale": "Dans le mot cadeau, la lettre c fait quel son ? Premier choix : comme au début de coq. Deuxième choix : comme au début de souris.",
+      "enonce": "cadeau",
+      "choix": [
+        "comme au début de coq",
+        "comme au début de souris"
+      ],
+      "reponse": "comme au début de coq",
+      "indice": "Regarde la lettre qui vient juste après le c.",
+      "explication": "Devant a, o ou u, la lettre c fait le même son qu'au début de « coq ».",
+      "verification": "Règle : c devant a, o, u = son de coq ; c devant e, i = son de souris. cadeau : c + a.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "La lettre c de « citron » fait quel son ?",
+      "consigneOrale": "Dans le mot citron, la lettre c fait quel son ? Premier choix : comme au début de coq. Deuxième choix : comme au début de souris.",
+      "enonce": "citron",
+      "choix": [
+        "comme au début de coq",
+        "comme au début de souris"
+      ],
+      "reponse": "comme au début de souris",
+      "indice": "Regarde la lettre qui vient juste après le c.",
+      "explication": "Devant e ou i, la lettre c fait le même son qu'au début de « souris ».",
+      "verification": "Règle : c devant a, o, u = son de coq ; c devant e, i = son de souris. citron : c + i.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-N-003",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Le c fait-il le son de « coq » ou de « souris » ?",
+      "consigneOrale": "Écoute chaque mot dans ta tête, puis mets-le dans la bonne boîte. Les boîtes : c comme coq, c comme souris.",
+      "bacs": [
+        "c comme coq",
+        "c comme souris"
+      ],
+      "cartes": [
+        {
+          "texte": "carte",
+          "bac": "c comme coq"
+        },
+        {
+          "texte": "cerise",
+          "bac": "c comme souris"
+        },
+        {
+          "texte": "cochon",
+          "bac": "c comme coq"
+        },
+        {
+          "texte": "cinéma",
+          "bac": "c comme souris"
+        },
+        {
+          "texte": "cube",
+          "bac": "c comme coq"
+        },
+        {
+          "texte": "cirque",
+          "bac": "c comme souris"
+        }
+      ],
+      "indice": "Regarde la lettre qui suit le c : a, o, u d'un côté, e, i de l'autre.",
+      "explication": "Devant a, o, u, le c fait le son de « coq ». Devant e, i, il fait le son de « souris ».",
+      "verification": "carte (c+a), cochon (c+o), cube (c+u) : coq ; cerise (c+e), cinéma (c+i), cirque (c+i) : souris.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-N-004",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans le mot cerise, la lettre c fait le même son qu'au début de souris. Vrai ou faux ?",
+      "enonce": "Dans « cerise », le c fait le même son qu'au début de « souris ».",
+      "reponse": true,
+      "indice": "Regarde la lettre après le c.",
+      "explication": "Le c est devant e : il fait le son de « souris ».",
+      "verification": "Règle : c devant e = son de souris ; cerise : c + e.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-N-005",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans le mot café, la lettre c fait le même son qu'au début de citron. Vrai ou faux ?",
+      "enonce": "Dans « café », le c fait le même son qu'au début de « citron ».",
+      "reponse": false,
+      "indice": "Regarde la lettre après le c.",
+      "explication": "Dans « café », le c est devant a : il fait le son de « coq », pas celui de « citron ».",
+      "verification": "Règle : c devant a = son de coq ; citron : c + i = son de souris ; donc faux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "La lettre g de « girafe » fait quel son ?",
+      "consigneOrale": "Dans le mot girafe, la lettre g fait quel son ? Premier choix : comme au début de gâteau. Deuxième choix : comme au début de jaune.",
+      "enonce": "girafe",
+      "choix": [
+        "comme au début de gâteau",
+        "comme au début de jaune"
+      ],
+      "reponse": "comme au début de jaune",
+      "indice": "Regarde la lettre qui vient juste après le g.",
+      "explication": "Devant e ou i, la lettre g fait le même son qu'au début de « jaune ».",
+      "verification": "Règle : g devant a, o, u = son de gâteau ; g devant e, i = son de jaune. girafe : g + i.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "La lettre g de « gorille » fait quel son ?",
+      "consigneOrale": "Dans le mot gorille, la lettre g fait quel son ? Premier choix : comme au début de gâteau. Deuxième choix : comme au début de jaune.",
+      "enonce": "gorille",
+      "choix": [
+        "comme au début de gâteau",
+        "comme au début de jaune"
+      ],
+      "reponse": "comme au début de gâteau",
+      "indice": "Regarde la lettre qui vient juste après le g.",
+      "explication": "Devant a, o ou u, la lettre g fait le même son qu'au début de « gâteau ».",
+      "verification": "Règle : g devant a, o, u = son de gâteau ; g devant e, i = son de jaune. gorille : g + o.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-N-008",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Le g fait-il le son de « gâteau » ou de « jaune » ?",
+      "consigneOrale": "Écoute chaque mot dans ta tête, puis mets-le dans la bonne boîte. Les boîtes : g comme gâteau, g comme jaune.",
+      "bacs": [
+        "g comme gâteau",
+        "g comme jaune"
+      ],
+      "cartes": [
+        {
+          "texte": "gomme",
+          "bac": "g comme gâteau"
+        },
+        {
+          "texte": "genou",
+          "bac": "g comme jaune"
+        },
+        {
+          "texte": "gilet",
+          "bac": "g comme jaune"
+        },
+        {
+          "texte": "gare",
+          "bac": "g comme gâteau"
+        },
+        {
+          "texte": "gant",
+          "bac": "g comme gâteau"
+        },
+        {
+          "texte": "girafe",
+          "bac": "g comme jaune"
+        }
+      ],
+      "indice": "Regarde la lettre qui suit le g : a, o d'un côté, e, i de l'autre.",
+      "explication": "Devant a, o, u, le g fait le son de « gâteau ». Devant e, i, il fait le son de « jaune ».",
+      "verification": "gomme (g+o), gare (g+a), gant (g+a) : gâteau ; genou (g+e), gilet (g+i), girafe (g+i) : jaune.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "La lettre s de « rose » fait quel son ?",
+      "consigneOrale": "Dans le mot rose, la lettre s fait quel son ? Premier choix : comme au début de soleil. Deuxième choix : comme au début de zèbre.",
+      "enonce": "rose",
+      "choix": [
+        "comme au début de soleil",
+        "comme au début de zèbre"
+      ],
+      "reponse": "comme au début de zèbre",
+      "indice": "Le s est entre deux voyelles.",
+      "explication": "Le s entre deux voyelles fait le son de « zèbre ».",
+      "verification": "Règle : s entre deux voyelles = son de zèbre ; rose : o + s + e.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "La lettre s de « sirop » fait quel son ?",
+      "consigneOrale": "Dans le mot sirop, la lettre s fait quel son ? Premier choix : comme au début de soleil. Deuxième choix : comme au début de zèbre.",
+      "enonce": "sirop",
+      "choix": [
+        "comme au début de soleil",
+        "comme au début de zèbre"
+      ],
+      "reponse": "comme au début de soleil",
+      "indice": "Où est le s dans le mot ? Au début.",
+      "explication": "Au début d'un mot, la lettre s fait le son de « soleil ».",
+      "verification": "Règle : s au début d'un mot = son de soleil ; sirop commence par s.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-N-011",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Le s fait-il le son de « soleil » ou de « zèbre » ?",
+      "consigneOrale": "Écoute chaque mot dans ta tête, puis mets-le dans la bonne boîte. Les boîtes : s comme soleil, s comme zèbre.",
+      "bacs": [
+        "s comme soleil",
+        "s comme zèbre"
+      ],
+      "cartes": [
+        {
+          "texte": "sac",
+          "bac": "s comme soleil"
+        },
+        {
+          "texte": "rose",
+          "bac": "s comme zèbre"
+        },
+        {
+          "texte": "singe",
+          "bac": "s comme soleil"
+        },
+        {
+          "texte": "maison",
+          "bac": "s comme zèbre"
+        },
+        {
+          "texte": "sirop",
+          "bac": "s comme soleil"
+        },
+        {
+          "texte": "oiseau",
+          "bac": "s comme zèbre"
+        }
+      ],
+      "indice": "Le s est-il au début du mot, ou entre deux voyelles ?",
+      "explication": "Au début d'un mot, le s fait le son de « soleil ». Entre deux voyelles, il fait le son de « zèbre ».",
+      "verification": "sac, singe, sirop : s au début ; rose (o-s-e), maison (i-s-o), oiseau (i-s-e) : s entre deux voyelles = son de zèbre.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-N-012",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Quelle lettre manque : m ou n ?",
+      "consigneOrale": "Il manque une lettre dans le mot. Choisis m ou n.",
+      "enonce": "On l'allume le soir pour y voir clair.",
+      "texte": "la___pe",
+      "etiquettes": [
+        "m",
+        "n"
+      ],
+      "reponses": [
+        "m"
+      ],
+      "indice": "Regarde la lettre qui vient après le trou.",
+      "explication": "Devant la lettre p, on écrit m : lampe.",
+      "verification": "Règle : m devant m, b, p ; lampe : m devant p.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-N-013",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Quelle lettre manque : m ou n ?",
+      "consigneOrale": "Il manque une lettre dans le mot. Choisis m ou n.",
+      "enonce": "Il éteint les feux.",
+      "texte": "po___pier",
+      "etiquettes": [
+        "m",
+        "n"
+      ],
+      "reponses": [
+        "m"
+      ],
+      "indice": "Regarde la lettre qui vient après le trou.",
+      "explication": "Devant la lettre p, on écrit m : pompier.",
+      "verification": "Règle : m devant m, b, p ; pompier : m devant p.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-N-014",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Quelle lettre manque : m ou n ?",
+      "consigneOrale": "Il manque une lettre dans le mot. Choisis m ou n.",
+      "enonce": "On s'assoit dessus dans le parc.",
+      "texte": "ba___c",
+      "etiquettes": [
+        "m",
+        "n"
+      ],
+      "reponses": [
+        "n"
+      ],
+      "indice": "Regarde la lettre après le trou : ce n'est ni m, ni b, ni p.",
+      "explication": "Devant la lettre c, on écrit n : banc.",
+      "verification": "Règle : m devant m, b, p, sinon n ; banc : n devant c.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-N-015",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Quelle lettre manque : m ou n ?",
+      "consigneOrale": "Il manque une lettre dans le mot. Choisis m ou n.",
+      "enonce": "Elle va du genou au pied.",
+      "texte": "ja___be",
+      "etiquettes": [
+        "m",
+        "n"
+      ],
+      "reponses": [
+        "m"
+      ],
+      "indice": "Regarde la lettre qui vient après le trou.",
+      "explication": "Devant la lettre b, on écrit m : jambe.",
+      "verification": "Règle : m devant m, b, p ; jambe : m devant b.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-N-016",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Quelle lettre manque : m ou n ?",
+      "consigneOrale": "Sur le dessin, il y a une pomme. Il manque une lettre dans le mot pomme. Choisis m ou n.",
+      "enonce": "🍎",
+      "texte": "po___me",
+      "etiquettes": [
+        "m",
+        "n"
+      ],
+      "reponses": [
+        "m"
+      ],
+      "indice": "Regarde la lettre qui vient après le trou.",
+      "explication": "Devant un autre m, on écrit m : pomme.",
+      "verification": "Règle : m devant m, b, p ; pomme : m devant m.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-N-017",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CP-FR-23",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Relie chaque lettre à son accent.",
+      "consigneOrale": "Relie chaque lettre avec le nom de son accent.",
+      "paires": [
+        [
+          "é",
+          "accent aigu"
+        ],
+        [
+          "è",
+          "accent grave"
+        ],
+        [
+          "ê",
+          "accent circonflexe"
+        ]
+      ],
+      "indice": "L'accent aigu monte, l'accent grave descend, le circonflexe a un petit toit.",
+      "explication": "é a l'accent aigu, è a l'accent grave, ê a l'accent circonflexe.",
+      "verification": "Noms des accents : aigu (é), grave (è, à, ù), circonflexe (â, ê, î, ô, û).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-23",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Comment s'appelle l'accent des e de « été » ?",
+      "consigneOrale": "Dans le mot été, il y a un petit signe sur chaque lettre e. Comment s'appelle cet accent ? Choix : l'accent aigu, l'accent grave ou l'accent circonflexe.",
+      "enonce": "été",
+      "choix": [
+        "l'accent aigu",
+        "l'accent grave",
+        "l'accent circonflexe"
+      ],
+      "reponse": "l'accent aigu",
+      "indice": "Regarde la direction du petit trait : il monte ou il descend ?",
+      "explication": "Dans « été », le petit trait monte vers la droite : c'est l'accent aigu.",
+      "verification": "é = e avec accent aigu ; été = é + t + é.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-N-019",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-FR-23",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Quel accent y a-t-il dans chaque mot ?",
+      "consigneOrale": "Regarde l'accent de chaque mot, puis mets le mot dans la bonne boîte. Les boîtes : accent aigu, accent grave, accent circonflexe.",
+      "bacs": [
+        "accent aigu",
+        "accent grave",
+        "accent circonflexe"
+      ],
+      "cartes": [
+        {
+          "texte": "bébé",
+          "bac": "accent aigu"
+        },
+        {
+          "texte": "père",
+          "bac": "accent grave"
+        },
+        {
+          "texte": "forêt",
+          "bac": "accent circonflexe"
+        },
+        {
+          "texte": "café",
+          "bac": "accent aigu"
+        },
+        {
+          "texte": "mère",
+          "bac": "accent grave"
+        },
+        {
+          "texte": "fête",
+          "bac": "accent circonflexe"
+        }
+      ],
+      "indice": "Aigu : le trait monte. Grave : il descend. Circonflexe : un petit toit.",
+      "explication": "bébé et café ont un accent aigu (é), père et mère un accent grave (è), forêt et fête un accent circonflexe (ê).",
+      "verification": "bébé, café : é ; père, mère : è ; forêt, fête : ê.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-N-020",
+      "intensite": "normal",
+      "type": "corriger",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Touche le mot mal écrit, puis corrige-le.",
+      "consigneOrale": "Bacoti lit la phrase. Un mot est mal écrit. Touche-le, puis choisis la bonne écriture.",
+      "texte": "Le gorille mange une kerise.",
+      "fautes": [
+        {
+          "faux": "kerise",
+          "correct": "cerise",
+          "choix": [
+            "cerise",
+            "serise"
+          ]
+        }
+      ],
+      "indice": "Devant la lettre e, le son de « souris » s'écrit avec c.",
+      "explication": "On écrit « cerise » : c devant e fait le son de « souris ».",
+      "verification": "Orthographe : cerise (c + e) ; « kerise » et « serise » sont fautifs.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-B-001",
+      "intensite": "bouillant",
+      "type": "dictee",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale » ; niveau Bouillant : proposition du PO (fiche cp-francais, « Au-delà »)",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "jambe",
+      "reponse": "jambe",
+      "reponsesAcceptees": [
+        "jambe"
+      ],
+      "indice": "Pense à la lettre qui s'écrit avant b.",
+      "explication": "« jambe » s'écrit avec m devant b.",
+      "verification": "Règle : m devant m, b, p ; jambe = jam-be.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-B-002",
+      "intensite": "bouillant",
+      "type": "dictee",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale » ; niveau Bouillant : proposition du PO (fiche cp-francais, « Au-delà »)",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "pompier",
+      "reponse": "pompier",
+      "reponsesAcceptees": [
+        "pompier"
+      ],
+      "indice": "Pense à la lettre qui s'écrit avant p.",
+      "explication": "« pompier » s'écrit avec m devant p.",
+      "verification": "Règle : m devant m, b, p ; pompier = pom-pier.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-B-003",
+      "intensite": "bouillant",
+      "type": "dictee",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale » ; niveau Bouillant : proposition du PO (fiche cp-francais, « Au-delà »)",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "girafe",
+      "reponse": "girafe",
+      "reponsesAcceptees": [
+        "girafe"
+      ],
+      "indice": "Quelle lettre fait le son du début de « jaune » devant i ?",
+      "explication": "Le son de « jaune » devant i s'écrit avec g : girafe.",
+      "verification": "Règle : g devant i = son de jaune ; girafe = gi-ra-fe.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-B-004",
+      "intensite": "bouillant",
+      "type": "dictee",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale » ; niveau Bouillant : proposition du PO (fiche cp-francais, « Au-delà »)",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "cerise",
+      "reponse": "cerise",
+      "reponsesAcceptees": [
+        "cerise"
+      ],
+      "indice": "Quelle lettre écrit le son de « souris » devant e ?",
+      "explication": "Le son de « souris » devant e s'écrit avec c : cerise.",
+      "verification": "Règle : c devant e = son de souris ; cerise = ce-ri-se.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-B-005",
+      "intensite": "bouillant",
+      "type": "dictee",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale » ; niveau Bouillant : proposition du PO (fiche cp-francais, « Au-delà »)",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "citron",
+      "reponse": "citron",
+      "reponsesAcceptees": [
+        "citron"
+      ],
+      "indice": "Quelle lettre écrit le son de « souris » devant i ?",
+      "explication": "Le son de « souris » devant i s'écrit avec c : citron.",
+      "verification": "Règle : c devant i = son de souris ; citron = ci-tron.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-B-006",
+      "intensite": "bouillant",
+      "type": "dictee",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale » ; niveau Bouillant : proposition du PO (fiche cp-francais, « Au-delà »)",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "timbre",
+      "reponse": "timbre",
+      "reponsesAcceptees": [
+        "timbre"
+      ],
+      "indice": "Pense à la lettre qui s'écrit avant b.",
+      "explication": "« timbre » s'écrit avec m devant b.",
+      "verification": "Règle : m devant m, b, p ; timbre = tim-bre.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-B-007",
+      "intensite": "bouillant",
+      "type": "dictee",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale » ; niveau Bouillant : proposition du PO (fiche cp-francais, « Au-delà »)",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "chambre",
+      "reponse": "chambre",
+      "reponsesAcceptees": [
+        "chambre"
+      ],
+      "indice": "Pense à la lettre qui s'écrit avant b.",
+      "explication": "« chambre » s'écrit avec m devant b.",
+      "verification": "Règle : m devant m, b, p ; chambre = cham-bre.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-B-008",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale » ; niveau Bouillant : proposition du PO (fiche cp-francais, « Au-delà »)",
+      "consigne": "Quelle lettre manque : m ou n ?",
+      "consigneOrale": "Il manque une lettre dans le mot. Choisis m ou n.",
+      "enonce": "Un instrument de musique qu'on souffle.",
+      "texte": "tro___pette",
+      "etiquettes": [
+        "m",
+        "n"
+      ],
+      "reponses": [
+        "m"
+      ],
+      "indice": "Regarde la lettre qui vient après le trou.",
+      "explication": "Devant p, on écrit m : trompette.",
+      "verification": "Règle : m devant m, b, p ; trompette : m devant p.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-B-009",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale » ; niveau Bouillant : proposition du PO (fiche cp-francais, « Au-delà »)",
+      "consigne": "Quelle lettre manque : m ou n ?",
+      "consigneOrale": "Il manque une lettre dans le mot. Choisis m ou n.",
+      "enonce": "Il gagne la course.",
+      "texte": "cha___pion",
+      "etiquettes": [
+        "m",
+        "n"
+      ],
+      "reponses": [
+        "m"
+      ],
+      "indice": "Regarde la lettre qui vient après le trou.",
+      "explication": "Devant p, on écrit m : champion.",
+      "verification": "Règle : m devant m, b, p ; champion : m devant p.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-B-010",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale » ; niveau Bouillant : proposition du PO (fiche cp-francais, « Au-delà »)",
+      "consigne": "Quelle lettre manque : m ou n ?",
+      "consigneOrale": "Il manque une lettre dans le mot. Choisis m ou n.",
+      "enonce": "On la visse pour avoir de la lumière.",
+      "texte": "a___poule",
+      "etiquettes": [
+        "m",
+        "n"
+      ],
+      "reponses": [
+        "m"
+      ],
+      "indice": "Regarde la lettre qui vient après le trou.",
+      "explication": "Devant p, on écrit m : ampoule.",
+      "verification": "Règle : m devant m, b, p ; ampoule : m devant p.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-B-011",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale » ; niveau Bouillant : proposition du PO (fiche cp-francais, « Au-delà »)",
+      "consigne": "Quelle lettre manque : m ou n ?",
+      "consigneOrale": "Il manque une lettre dans le mot. Choisis m ou n.",
+      "enonce": "Une grande plante que mange le panda.",
+      "texte": "ba___bou",
+      "etiquettes": [
+        "m",
+        "n"
+      ],
+      "reponses": [
+        "m"
+      ],
+      "indice": "Regarde la lettre qui vient après le trou.",
+      "explication": "Devant b, on écrit m : bambou.",
+      "verification": "Règle : m devant m, b, p ; bambou : m devant b.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-B-012",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale » ; niveau Bouillant : proposition du PO (fiche cp-francais, « Au-delà »)",
+      "consigne": "Quelle lettre manque : m ou n ?",
+      "consigneOrale": "Il manque une lettre dans le mot. Choisis m ou n.",
+      "enonce": "Il est entre la poitrine et les jambes.",
+      "texte": "ve___tre",
+      "etiquettes": [
+        "m",
+        "n"
+      ],
+      "reponses": [
+        "n"
+      ],
+      "indice": "Regarde la lettre après le trou : ce n'est ni m, ni b, ni p.",
+      "explication": "Devant t, on écrit n : ventre.",
+      "verification": "Règle : m devant m, b, p, sinon n ; ventre : n devant t.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-B-013",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale » ; niveau Bouillant : proposition du PO (fiche cp-francais, « Au-delà »)",
+      "consigne": "Quelle lettre manque : m ou n ?",
+      "consigneOrale": "Il manque une lettre dans le mot. Choisis m ou n.",
+      "enonce": "Un groupe de copains.",
+      "texte": "ba___de",
+      "etiquettes": [
+        "m",
+        "n"
+      ],
+      "reponses": [
+        "n"
+      ],
+      "indice": "Regarde la lettre après le trou : ce n'est ni m, ni b, ni p.",
+      "explication": "Devant d, on écrit n : bande.",
+      "verification": "Règle : m devant m, b, p, sinon n ; bande : n devant d.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale » ; niveau Bouillant : proposition du PO (fiche cp-francais, « Au-delà »)",
+      "consigne": "Dans quel mot le c fait le son de « souris » ?",
+      "consigneOrale": "Dans quel mot la lettre c fait le même son qu'au début de souris ? Choix : cerise, carotte ou cochon.",
+      "choix": [
+        "cerise",
+        "carotte",
+        "cochon"
+      ],
+      "reponse": "cerise",
+      "indice": "Regarde la lettre qui suit le c dans chaque mot.",
+      "explication": "Dans « cerise », le c est devant e : il fait le son de « souris ».",
+      "verification": "carotte (c+a) et cochon (c+o) : son de coq ; cerise (c+e) : son de souris.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale » ; niveau Bouillant : proposition du PO (fiche cp-francais, « Au-delà »)",
+      "consigne": "Dans quel mot le g fait le son de « jaune » ?",
+      "consigneOrale": "Dans quel mot la lettre g fait le même son qu'au début de jaune ? Choix : girafe, gorille, gare ou gomme.",
+      "choix": [
+        "girafe",
+        "gorille",
+        "gare",
+        "gomme"
+      ],
+      "reponse": "girafe",
+      "indice": "Regarde la lettre qui suit le g dans chaque mot.",
+      "explication": "Dans « girafe », le g est devant i : il fait le son de « jaune ».",
+      "verification": "gorille (g+o), gare (g+a), gomme (g+o) : son de gâteau ; girafe (g+i) : son de jaune.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-B-016",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale » ; niveau Bouillant : proposition du PO (fiche cp-francais, « Au-delà »)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Devant la lettre b, on écrit m, comme dans jambe. Vrai ou faux ?",
+      "enonce": "Devant la lettre b, on écrit m, comme dans « jambe ».",
+      "reponse": true,
+      "indice": "Pense aux mots « jambe », « timbre », « chambre ».",
+      "explication": "On écrit m devant b : jambe.",
+      "verification": "Règle : m devant m, b, p ; jambe = m devant b.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale » ; niveau Bouillant : proposition du PO (fiche cp-francais, « Au-delà »)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Devant la lettre p, on écrit n. Vrai ou faux ?",
+      "enonce": "Devant la lettre p, on écrit n.",
+      "reponse": false,
+      "indice": "Pense au mot « lampe » : quelle lettre y a-t-il avant p ?",
+      "explication": "Devant p, on écrit m : « lampe ».",
+      "verification": "Règle : m devant m, b, p ; lampe, pompier. Énoncé faux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-B-018",
+      "intensite": "bouillant",
+      "type": "corriger",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale » ; niveau Bouillant : proposition du PO (fiche cp-francais, « Au-delà »)",
+      "consigne": "Touche le mot mal écrit, puis corrige-le.",
+      "consigneOrale": "Bacoti lit la phrase. Un mot est mal écrit. Touche-le, puis choisis la bonne écriture.",
+      "texte": "Le ponpier monte sur l'échelle.",
+      "fautes": [
+        {
+          "faux": "ponpier",
+          "correct": "pompier",
+          "choix": [
+            "pompier",
+            "pomier"
+          ]
+        }
+      ],
+      "indice": "Quelle lettre écrit-on avant p ?",
+      "explication": "On écrit « pompier » : m devant p.",
+      "verification": "Règle : m devant m, b, p ; pompier.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-B-019",
+      "intensite": "bouillant",
+      "type": "corriger",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale » ; niveau Bouillant : proposition du PO (fiche cp-francais, « Au-delà »)",
+      "consigne": "Touche le mot mal écrit, puis corrige-le.",
+      "consigneOrale": "Bacoti lit la phrase. Un mot est mal écrit. Touche-le, puis choisis la bonne écriture.",
+      "texte": "La janbe de mon ami est cassée.",
+      "fautes": [
+        {
+          "faux": "janbe",
+          "correct": "jambe",
+          "choix": [
+            "jambe",
+            "jame"
+          ]
+        }
+      ],
+      "indice": "Quelle lettre écrit-on avant b ?",
+      "explication": "On écrit « jambe » : m devant b.",
+      "verification": "Règle : m devant m, b, p ; jambe.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-B-020",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale » ; niveau Bouillant : proposition du PO (fiche cp-francais, « Au-delà »)",
+      "consigne": "Quel son fait le c ou le g ?",
+      "consigneOrale": "Écoute chaque mot dans ta tête, puis mets-le dans la bonne boîte. Les boîtes : c comme coq, c comme souris, g comme gâteau, g comme jaune.",
+      "bacs": [
+        "c comme coq",
+        "c comme souris",
+        "g comme gâteau",
+        "g comme jaune"
+      ],
+      "cartes": [
+        {
+          "texte": "cube",
+          "bac": "c comme coq"
+        },
+        {
+          "texte": "cinéma",
+          "bac": "c comme souris"
+        },
+        {
+          "texte": "gomme",
+          "bac": "g comme gâteau"
+        },
+        {
+          "texte": "gilet",
+          "bac": "g comme jaune"
+        },
+        {
+          "texte": "cirque",
+          "bac": "c comme souris"
+        },
+        {
+          "texte": "gant",
+          "bac": "g comme gâteau"
+        },
+        {
+          "texte": "cadeau",
+          "bac": "c comme coq"
+        },
+        {
+          "texte": "genou",
+          "bac": "g comme jaune"
+        }
+      ],
+      "indice": "Regarde la lettre après le c ou le g : e, i d'un côté, a, o, u de l'autre.",
+      "explication": "Devant e, i, c fait le son de « souris » et g le son de « jaune ». Devant a, o, u, c fait le son de « coq » et g celui de « gâteau ».",
+      "verification": "cube, cadeau (c+u, c+a) : coq ; cinéma, cirque (c+i) : souris ; gomme, gant (g+o, g+a) : gâteau ; gilet, genou (g+i, g+e) : jaune.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-F-001",
+      "intensite": "feu",
+      "type": "ecouter",
+      "attendu": "CP-FR-01",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Lecture — identifier les mots » et « Orthographe lexicale » (notion de CE1)",
+      "notionSuperieure": "CE1",
+      "consigne": "Écoute le mot. Comment s'écrit-il ?",
+      "consigneOrale": "Écoute le mot, puis choisis comment il s'écrit.",
+      "texteOral": "montagne",
+      "langue": "fr",
+      "choix": [
+        "montagne",
+        "montanne",
+        "montaine"
+      ],
+      "reponse": "montagne",
+      "indice": "Le son de « agneau » s'écrit avec deux lettres.",
+      "explication": "Le son qu'on entend dans « agneau » s'écrit « gn » : montagne.",
+      "verification": "Orthographe : montagne (gn).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-F-002",
+      "intensite": "feu",
+      "type": "dictee",
+      "attendu": "CP-FR-01",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Lecture — identifier les mots » et « Orthographe lexicale » (notion de CE1)",
+      "notionSuperieure": "CE1",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "champignon",
+      "reponse": "champignon",
+      "reponsesAcceptees": [
+        "champignon"
+      ],
+      "indice": "Il y a un son qui s'écrit avec deux lettres, comme dans « agneau ».",
+      "explication": "« champignon » s'écrit cham-pi-gnon : ch, m devant p, gn.",
+      "verification": "Orthographe : champignon = cham-pi-gnon (m devant p, gn).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-F-003",
+      "intensite": "feu",
+      "type": "ecouter",
+      "attendu": "CP-FR-01",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Lecture — identifier les mots » et « Orthographe lexicale » (notion de CE1)",
+      "notionSuperieure": "CE1",
+      "consigne": "Écoute le mot. Comment s'écrit-il ?",
+      "consigneOrale": "Écoute le mot, puis choisis comment il s'écrit.",
+      "texteOral": "coquille",
+      "langue": "fr",
+      "choix": [
+        "coquille",
+        "coquile",
+        "coquiyle"
+      ],
+      "reponse": "coquille",
+      "indice": "Pense à la façon dont s'écrit la fin du mot « fille ».",
+      "explication": "Le son qu'on entend à la fin de « coquille » s'écrit « ille ».",
+      "verification": "Orthographe : coquille (ill + e).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-F-004",
+      "intensite": "feu",
+      "type": "dictee",
+      "attendu": "CP-FR-01",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Lecture — identifier les mots » et « Orthographe lexicale » (notion de CE1)",
+      "notionSuperieure": "CE1",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "famille",
+      "reponse": "famille",
+      "reponsesAcceptees": [
+        "famille"
+      ],
+      "indice": "Pense à la façon dont s'écrit la fin du mot « fille ».",
+      "explication": "« famille » s'écrit fa-mi-lle : on entend « ille » à la fin.",
+      "verification": "Orthographe : famille (ill + e).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-F-005",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-FR-01",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Lecture — identifier les mots » et « Orthographe lexicale » (notion de CE1)",
+      "notionSuperieure": "CE1",
+      "consigne": "Quelles lettres manquent ?",
+      "consigneOrale": "Il manque des lettres dans le mot. Choisis les bonnes lettres. Premier choix : e, i, n. Deuxième choix : o, i, n. Troisième choix : a, i, n.",
+      "enonce": "Il tient le pantalon.",
+      "texte": "ce___ture",
+      "etiquettes": [
+        "ein",
+        "oin",
+        "ain"
+      ],
+      "reponses": [
+        "ein"
+      ],
+      "indice": "Dis le mot lentement : le son du milieu s'écrit avec trois lettres.",
+      "explication": "On écrit « ceinture » : le son du milieu s'écrit « ein ».",
+      "verification": "Orthographe : ceinture (ein).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-F-006",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-FR-01",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Lecture — identifier les mots » et « Orthographe lexicale » (notion de CE1)",
+      "notionSuperieure": "CE1",
+      "consigne": "Quelles lettres manquent ?",
+      "consigneOrale": "Il manque des lettres dans le mot. Choisis les bonnes lettres. Premier choix : o, i, n. Deuxième choix : e, i, n. Troisième choix : a, i, n.",
+      "enonce": "Le contraire de près.",
+      "texte": "l___",
+      "etiquettes": [
+        "oin",
+        "ein",
+        "ain"
+      ],
+      "reponses": [
+        "oin"
+      ],
+      "indice": "Ce mot est tout petit ; la fin s'écrit avec trois lettres.",
+      "explication": "On écrit « loin » : le son « oin ».",
+      "verification": "Orthographe : loin (oin).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-F-007",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-FR-01",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Lecture — identifier les mots » et « Orthographe lexicale » (notion de CE1)",
+      "notionSuperieure": "CE1",
+      "consigne": "Quelles lettres manquent ?",
+      "consigneOrale": "Il manque des lettres dans le mot. Choisis les bonnes lettres. Premier choix : e, i, n. Deuxième choix : o, i, n. Troisième choix : a, i, n.",
+      "enonce": "Il sert à arrêter le vélo.",
+      "texte": "fr___",
+      "etiquettes": [
+        "ein",
+        "oin",
+        "ain"
+      ],
+      "reponses": [
+        "ein"
+      ],
+      "indice": "Dis le mot lentement : le son de la fin s'écrit avec trois lettres.",
+      "explication": "On écrit « frein » : le son « ein ».",
+      "verification": "Orthographe : frein (ein).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-F-008",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-FR-01",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Lecture — identifier les mots » et « Orthographe lexicale » (notion de CE1)",
+      "notionSuperieure": "CE1",
+      "consigne": "Quelles lettres manquent ?",
+      "consigneOrale": "Il manque des lettres dans le mot. Choisis les bonnes lettres. Premier choix : g, n. Deuxième choix : n, g. Troisième choix : i, l, l.",
+      "enonce": "Elle est très haute.",
+      "texte": "monta___e",
+      "etiquettes": [
+        "gn",
+        "ng",
+        "ill"
+      ],
+      "reponses": [
+        "gn"
+      ],
+      "indice": "Dis le mot lentement et écoute le son juste avant la dernière lettre.",
+      "explication": "On écrit « montagne » avec les deux lettres « gn ».",
+      "verification": "Orthographe : montagne (gn).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-F-009",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-FR-01",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Lecture — identifier les mots » et « Orthographe lexicale » (notion de CE1)",
+      "notionSuperieure": "CE1",
+      "consigne": "Quelles lettres manquent ?",
+      "consigneOrale": "Il manque des lettres dans le mot. Choisis les bonnes lettres. Premier choix : i, l, l. Deuxième choix : g, n. Troisième choix : l, l.",
+      "enonce": "Papa, maman et les enfants.",
+      "texte": "fam___e",
+      "etiquettes": [
+        "ill",
+        "gn",
+        "ll"
+      ],
+      "reponses": [
+        "ill"
+      ],
+      "indice": "Dis le mot lentement et écoute le son juste avant la dernière lettre.",
+      "explication": "On écrit « famille » avec trois lettres « ill ».",
+      "verification": "Orthographe : famille (ill).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-F-010",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Lecture — identifier les mots » et « Orthographe lexicale » (notion de CE1)",
+      "notionSuperieure": "CE1",
+      "consigne": "Le s fait-il le son de « soleil » ou de « zèbre » ?",
+      "consigneOrale": "Écoute chaque mot dans ta tête, puis mets-le dans la bonne boîte. Les boîtes : s comme soleil, s comme zèbre.",
+      "bacs": [
+        "s comme soleil",
+        "s comme zèbre"
+      ],
+      "cartes": [
+        {
+          "texte": "sourire",
+          "bac": "s comme soleil"
+        },
+        {
+          "texte": "chemise",
+          "bac": "s comme zèbre"
+        },
+        {
+          "texte": "poisson",
+          "bac": "s comme soleil"
+        },
+        {
+          "texte": "cousin",
+          "bac": "s comme zèbre"
+        },
+        {
+          "texte": "sable",
+          "bac": "s comme soleil"
+        },
+        {
+          "texte": "maison",
+          "bac": "s comme zèbre"
+        },
+        {
+          "texte": "sirop",
+          "bac": "s comme soleil"
+        },
+        {
+          "texte": "oiseau",
+          "bac": "s comme zèbre"
+        }
+      ],
+      "indice": "Un s entre deux voyelles fait le son de « zèbre » ; deux s font le son de « soleil ».",
+      "explication": "Entre deux voyelles, un seul s fait le son de « zèbre » ; au début ou doublé (ss), il fait le son de « soleil ».",
+      "verification": "sourire, sable, sirop : s au début ; poisson : ss = son de soleil ; chemise (i-s-e), cousin (u-s-i), maison (i-s-o), oiseau (i-s-e) : un s entre deux voyelles = son de zèbre.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-F-011",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Lecture — identifier les mots » et « Orthographe lexicale » (notion de CE1)",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel son fait le c ou le g ?",
+      "consigneOrale": "Écoute chaque mot dans ta tête, puis mets-le dans la bonne boîte. Les boîtes : c comme coq, c comme souris, g comme gâteau, g comme jaune.",
+      "bacs": [
+        "c comme coq",
+        "c comme souris",
+        "g comme gâteau",
+        "g comme jaune"
+      ],
+      "cartes": [
+        {
+          "texte": "carotte",
+          "bac": "c comme coq"
+        },
+        {
+          "texte": "cerf",
+          "bac": "c comme souris"
+        },
+        {
+          "texte": "gorille",
+          "bac": "g comme gâteau"
+        },
+        {
+          "texte": "légume",
+          "bac": "g comme gâteau"
+        },
+        {
+          "texte": "magie",
+          "bac": "g comme jaune"
+        },
+        {
+          "texte": "ciel",
+          "bac": "c comme souris"
+        },
+        {
+          "texte": "cube",
+          "bac": "c comme coq"
+        },
+        {
+          "texte": "image",
+          "bac": "g comme jaune"
+        }
+      ],
+      "indice": "Regarde la lettre après le c ou le g : a, o, u d'un côté, e, i de l'autre.",
+      "explication": "Devant a, o, u : c = coq, g = gâteau. Devant e, i : c = souris, g = jaune.",
+      "verification": "carotte (c+a), cube (c+u) ; cerf (c+e), ciel (c+i) ; gorille (g+o), légume (g+u) ; magie (g+i), image (g+e). Chaque mot n'a qu'un c ou un g qui compte.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-F-012",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CP-FR-01",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Lecture — identifier les mots » et « Orthographe lexicale » (notion de CE1)",
+      "notionSuperieure": "CE1",
+      "consigne": "Quelles lettres font le son du mot ?",
+      "consigneOrale": "Écoute chaque mot, puis mets-le dans la boîte qui montre comment s'écrit son son. Les boîtes : g, n ; i, l, l ; o, i, n ou e, i, n.",
+      "bacs": [
+        "gn",
+        "ill",
+        "oin ou ein"
+      ],
+      "cartes": [
+        {
+          "texte": "montagne",
+          "bac": "gn"
+        },
+        {
+          "texte": "famille",
+          "bac": "ill"
+        },
+        {
+          "texte": "coin",
+          "bac": "oin ou ein"
+        },
+        {
+          "texte": "peinture",
+          "bac": "oin ou ein"
+        },
+        {
+          "texte": "ligne",
+          "bac": "gn"
+        },
+        {
+          "texte": "fille",
+          "bac": "ill"
+        },
+        {
+          "texte": "champignon",
+          "bac": "gn"
+        },
+        {
+          "texte": "ceinture",
+          "bac": "oin ou ein"
+        }
+      ],
+      "indice": "Repère le son : « agneau », « fille », ou un son comme dans « loin ».",
+      "explication": "montagne, ligne, champignon : « gn » ; famille, fille : « ill » ; coin, peinture, ceinture : « oin » ou « ein ».",
+      "verification": "Orthographe : montagne, ligne, champignon (gn) ; famille, fille (ill) ; coin (oin), peinture, ceinture (ein).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-F-013",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Lecture — identifier les mots » et « Orthographe lexicale » (notion de CE1)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans poison et dans poisson, la lettre s fait le même son. Vrai ou faux ?",
+      "enonce": "« poison » et « poisson » ont le même son pour la lettre s.",
+      "reponse": false,
+      "indice": "Écoute les deux mots : poison, poisson.",
+      "explication": "Dans « poison », le s fait le son de « zèbre » ; dans « poisson », ss fait le son de « soleil ».",
+      "verification": "Règle : s entre voyelles = son de zèbre (poison) ; ss = son de soleil (poisson) ; donc faux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Lecture — identifier les mots » et « Orthographe lexicale » (notion de CE1)",
+      "notionSuperieure": "CE1",
+      "consigne": "Dans quel mot le s fait-il le son de « zèbre » ?",
+      "consigneOrale": "Dans quel mot la lettre s fait-elle le même son qu'au début de zèbre ? Choix : cousin ou coussin.",
+      "choix": [
+        "cousin",
+        "coussin"
+      ],
+      "reponse": "cousin",
+      "indice": "Écoute bien le milieu de chaque mot.",
+      "explication": "Dans « cousin », un seul s entre deux voyelles fait le son de « zèbre ». Dans « coussin », ss fait le son de « soleil ».",
+      "verification": "Règle : s entre voyelles = son de zèbre (cousin) ; ss = son de soleil (coussin).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-F-015",
+      "intensite": "feu",
+      "type": "dictee",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Lecture — identifier les mots » et « Orthographe lexicale » (notion de CE1)",
+      "notionSuperieure": "CE1",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "coussin",
+      "reponse": "coussin",
+      "reponsesAcceptees": [
+        "coussin"
+      ],
+      "indice": "Quel son entends-tu au milieu : « soleil » ou « zèbre » ?",
+      "explication": "« coussin » s'écrit avec deux s : le son de « soleil » entre deux voyelles.",
+      "verification": "Règle : ss entre deux voyelles = son de soleil ; coussin = cou-ssin.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-F-016",
+      "intensite": "feu",
+      "type": "ecouter",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Lecture — identifier les mots » et « Orthographe lexicale » (notion de CE1)",
+      "notionSuperieure": "CE1",
+      "consigne": "Écoute le mot. Comment s'écrit-il ?",
+      "consigneOrale": "Écoute le mot, puis choisis comment il s'écrit.",
+      "texteOral": "cousin",
+      "langue": "fr",
+      "choix": [
+        "cousin",
+        "coussin",
+        "couzin"
+      ],
+      "reponse": "cousin",
+      "indice": "Au milieu, entends-tu « soleil » ou « zèbre » ?",
+      "explication": "Le son « zèbre » entre deux voyelles s'écrit avec un seul s : cousin.",
+      "verification": "Règle : s entre deux voyelles = son de zèbre ; cousin.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-F-017",
+      "intensite": "feu",
+      "type": "corriger",
+      "attendu": "CP-FR-24",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Lecture — identifier les mots » et « Orthographe lexicale » (notion de CE1)",
+      "notionSuperieure": "CE1",
+      "consigne": "Touche le mot mal écrit, puis corrige-le.",
+      "consigneOrale": "Bacoti lit la phrase. Un mot est mal écrit. Touche-le, puis choisis la bonne écriture.",
+      "texte": "Mon cousin dort sur un coucin.",
+      "fautes": [
+        {
+          "faux": "coucin",
+          "correct": "coussin",
+          "choix": [
+            "coussin",
+            "cousin"
+          ]
+        }
+      ],
+      "indice": "Quel son entends-tu au milieu du mot : celui de « soleil » ?",
+      "explication": "On écrit « coussin » avec deux s pour le son de « soleil ».",
+      "verification": "Règle : ss entre deux voyelles = son de soleil ; coussin.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-F-018",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CP-FR-01",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Lecture — identifier les mots » et « Orthographe lexicale » (notion de CE1)",
+      "notionSuperieure": "CE1",
+      "consigne": "Relie le mot aux lettres de son son.",
+      "consigneOrale": "Relie chaque mot avec les lettres qui font son son.",
+      "paires": [
+        [
+          "montagne",
+          "gn"
+        ],
+        [
+          "famille",
+          "ill"
+        ],
+        [
+          "coin",
+          "oin"
+        ],
+        [
+          "peinture",
+          "ein"
+        ]
+      ],
+      "indice": "Dis chaque mot lentement et cherche le son qui t'aide à choisir.",
+      "explication": "montagne : gn ; famille : ill ; coin : oin ; peinture : ein.",
+      "verification": "Orthographe : montagne (gn), famille (ill), coin (oin), peinture (ein).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-F-019",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-FR-01",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Lecture — identifier les mots » et « Orthographe lexicale » (notion de CE1)",
+      "notionSuperieure": "CE1",
+      "consigne": "Colle les morceaux. Écris le mot.",
+      "consigneOrale": "Colle les morceaux pour faire un mot, puis écris le mot.",
+      "enonce": "mon + ta + gne",
+      "reponse": "montagne",
+      "reponsesAcceptees": [
+        "montagne"
+      ],
+      "clavier": "lettres",
+      "indice": "Dis les morceaux l'un après l'autre, vite.",
+      "explication": "Les morceaux font le mot « montagne ».",
+      "verification": "Encodage : mon + ta + gne = montagne.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P04-F-020",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-FR-01",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Lecture — identifier les mots » et « Orthographe lexicale » (notion de CE1)",
+      "notionSuperieure": "CE1",
+      "consigne": "Colle les morceaux. Écris le mot.",
+      "consigneOrale": "Colle les morceaux pour faire un mot, puis écris le mot.",
+      "enonce": "fa + mi + lle",
+      "reponse": "famille",
+      "reponsesAcceptees": [
+        "famille"
+      ],
+      "clavier": "lettres",
+      "indice": "Dis les morceaux l'un après l'autre, vite.",
+      "explication": "Les morceaux font le mot « famille ».",
+      "verification": "Encodage : fa + mi + lle = famille.",
+      "statut": "relu"
+    }
+  ]
+}

@@ -1,0 +1,1184 @@
+{
+  "plateau": {
+    "id": "cm2-maths-nombres-decimaux",
+    "titre": "Nombres décimaux",
+    "niveau": "cm2",
+    "matiere": "maths",
+    "attendus": [
+      "CM2-MA-18",
+      "CM2-MA-19",
+      "CM2-MA-20",
+      "CM2-MA-21",
+      "CM2-MA-22",
+      "CM2-MA-23",
+      "CM2-MA-25",
+      "CM2-MA-27"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-MA-P04-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-18",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "1 dixième, c'est combien de centièmes ?",
+      "choix": [
+        "10 centièmes",
+        "100 centièmes",
+        "1 centième",
+        "1 000 centièmes"
+      ],
+      "reponse": "10 centièmes",
+      "indice": "Coupe un dixième en parts égales : combien de centièmes faut-il pour le refaire ?",
+      "explication": "Un dixième est découpé en 10 centièmes : 1/10 = 10/100.",
+      "verification": "1/10 = 10/100.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-N-002",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-18",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le nombre qui manque.",
+      "enonce": "1 unité = … millièmes",
+      "reponse": "1000",
+      "reponsesAcceptees": [
+        "1000"
+      ],
+      "clavier": "chiffres",
+      "indice": "Une unité vaut 10 dixièmes, un dixième vaut 10 centièmes, un centième vaut 10 millièmes.",
+      "explication": [
+        "1 unité = 10 dixièmes.",
+        "1 dixième = 10 centièmes, donc 1 unité = 100 centièmes.",
+        "1 centième = 10 millièmes, donc 1 unité = 1 000 millièmes."
+      ],
+      "verification": "10 × 10 × 10 = 1 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-18",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "1/100 se lit « un dixième ».",
+      "reponse": false,
+      "indice": "Regarde le dénominateur : 10 donne des dixièmes, mais ici ?",
+      "explication": "Faux : 1/100 se lit « un centième ». « Un dixième » s'écrit 1/10.",
+      "verification": "Dénominateur 100 = centièmes ; 10 = dixièmes.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-18",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne écriture.",
+      "enonce": "125/100 = ?",
+      "choix": [
+        "1 + 2/10 + 5/100",
+        "1 + 2/100 + 5/100",
+        "1 + 5/10 + 2/100",
+        "12 + 5/100"
+      ],
+      "reponse": "1 + 2/10 + 5/100",
+      "indice": "100 centièmes font 1 unité. Il reste 25 centièmes : combien de dixièmes entiers y a-t-il dedans ?",
+      "explication": [
+        "125/100 = 100/100 + 25/100 = 1 + 25/100.",
+        "25 centièmes = 20 centièmes + 5 centièmes = 2 dixièmes + 5 centièmes.",
+        "Donc 125/100 = 1 + 2/10 + 5/100."
+      ],
+      "verification": "1 + 0,2 + 0,05 = 1,25 = 125/100.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-N-005",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-18",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le nombre qui manque.",
+      "enonce": "47/10 = 4 + …/10",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "clavier": "chiffres",
+      "indice": "4 unités valent combien de dixièmes ? Retire-les à 47 dixièmes.",
+      "explication": "4 unités = 40 dixièmes. 47 − 40 = 7, donc 47/10 = 4 + 7/10.",
+      "verification": "4 + 7/10 = 40/10 + 7/10 = 47/10.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-20",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis l'écriture à virgule.",
+      "enonce": "35/10 s'écrit avec une virgule :",
+      "choix": [
+        "3,5",
+        "35",
+        "0,35",
+        "3,05"
+      ],
+      "reponse": "3,5",
+      "indice": "Combien d'unités entières dans 35 dixièmes ? Que reste-t-il ?",
+      "explication": "35 dixièmes = 30 dixièmes + 5 dixièmes = 3 unités + 5 dixièmes = 3,5.",
+      "verification": "35 ÷ 10 = 3,5.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-N-007",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-20",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris avec une virgule.",
+      "enonce": "7/100",
+      "reponse": "0,07",
+      "reponsesAcceptees": [
+        "0,07"
+      ],
+      "clavier": "chiffres",
+      "indice": "7 centièmes : il n'y a aucune unité et aucun dixième.",
+      "explication": "7 centièmes = 0 unité, 0 dixième et 7 centièmes : 0,07.",
+      "verification": "7 ÷ 100 = 0,07.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-N-008",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-20",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris avec une virgule.",
+      "enonce": "408/1000",
+      "reponse": "0,408",
+      "reponsesAcceptees": [
+        "0,408"
+      ],
+      "clavier": "chiffres",
+      "indice": "408 millièmes : le dernier chiffre du nombre à virgule est le chiffre des millièmes.",
+      "explication": "408 millièmes = 4 dixièmes, 0 centième et 8 millièmes : 0,408.",
+      "verification": "408 ÷ 1 000 = 0,408.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-N-009",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-20",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "3 + 4/10 + 5/100 = 3,45",
+      "reponse": true,
+      "indice": "Place chaque morceau : unités, dixièmes, centièmes.",
+      "explication": "Vrai : 3 unités, 4 dixièmes et 5 centièmes s'écrivent 3,45.",
+      "verification": "3 + 0,4 + 0,05 = 3,45.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-20",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne lecture.",
+      "enonce": "Comment lit-on 6,07 ?",
+      "choix": [
+        "six unités sept centièmes",
+        "six unités sept dixièmes",
+        "six unités soixante-dix centièmes",
+        "soixante-sept centièmes"
+      ],
+      "reponse": "six unités sept centièmes",
+      "indice": "Après la virgule : un zéro en première place (les dixièmes), puis un 7. Quelle place a le 7 ?",
+      "explication": "Dans 6,07 : 6 unités, 0 dixième, 7 centièmes. Cela se lit « six unités sept centièmes ».",
+      "verification": "6,07 = 6 + 0/10 + 7/100.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-19",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis le bon signe.",
+      "enonce": "3/10 … 25/100",
+      "choix": [
+        ">",
+        "<",
+        "="
+      ],
+      "reponse": ">",
+      "indice": "Écris 3/10 en centièmes pour comparer avec 25/100.",
+      "explication": "3/10 = 30/100. Et 30 centièmes sont plus que 25 centièmes. Donc 3/10 > 25/100.",
+      "verification": "3/10 = 30/100 ; 30/100 > 25/100.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-N-012",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-23",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "3,8 > 3,45",
+      "reponse": true,
+      "indice": "Compare d'abord les unités, puis les dixièmes. Ne compare pas 8 et 45.",
+      "explication": "Vrai : même nombre d'unités (3), puis 8 dixièmes > 4 dixièmes. Donc 3,8 > 3,45.",
+      "verification": "3,80 > 3,45.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-21",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Lis la demi-droite graduée.",
+      "enonce": "Une demi-droite est graduée de 0 à 2. Entre deux entiers, il y a 10 intervalles égaux. Le point A est à la 3e graduation après 1. Quel nombre repère A ?",
+      "choix": [
+        "1,3",
+        "0,3",
+        "1,03",
+        "3,1"
+      ],
+      "reponse": "1,3",
+      "indice": "Chaque intervalle vaut un dixième. Pars de 1 et avance de 3 intervalles.",
+      "explication": "Un intervalle = 1 dixième. À partir de 1, 3 intervalles : 1 + 3/10 = 1,3.",
+      "verification": "1 + 0,1 × 3 = 1,3.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-21",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Lis la demi-droite graduée.",
+      "enonce": "Entre 4 et 5, on trace 100 intervalles égaux. Le point B est à la 25e graduation après 4. Quel nombre repère B ?",
+      "choix": [
+        "4,25",
+        "4,025",
+        "4,52",
+        "4,5"
+      ],
+      "reponse": "4,25",
+      "indice": "Chaque intervalle vaut un centième. Combien font 25 centièmes ?",
+      "explication": "100 intervalles entre 4 et 5 : chacun vaut 1 centième. 25 centièmes = 0,25. Donc B repère 4,25.",
+      "verification": "4 + 25/100 = 4,25.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-N-015",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-22",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Donne la partie entière.",
+      "enonce": "Quelle est la partie entière de 48,73 ?",
+      "reponse": "48",
+      "reponsesAcceptees": [
+        "48"
+      ],
+      "clavier": "chiffres",
+      "indice": "La partie entière est ce qui est écrit avant la virgule.",
+      "explication": "La partie entière de 48,73 est 48 : c'est le nombre d'unités entières.",
+      "verification": "48 ≤ 48,73 < 49.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-22",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis l'arrondi à l'entier.",
+      "enonce": "Quel est l'arrondi à l'entier de 5,78 ?",
+      "choix": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "reponse": "6",
+      "indice": "Entre quels entiers est 5,78 ? Duquel est-il le plus proche ?",
+      "explication": "5,78 est entre 5 et 6. Il est plus près de 6 (0,22 d'écart) que de 5 (0,78 d'écart). L'arrondi est 6.",
+      "verification": "6 − 5,78 = 0,22 ; 5,78 − 5 = 0,78.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-N-017",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-22",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Arrondis à l'entier.",
+      "enonce": "Arrondis 37,49 à l'entier.",
+      "reponse": "37",
+      "reponsesAcceptees": [
+        "37"
+      ],
+      "clavier": "chiffres",
+      "indice": "Regarde seulement le chiffre des dixièmes : est-il 5 ou plus ?",
+      "explication": "Le chiffre des dixièmes est 4 : on garde la partie entière. L'arrondi est 37.",
+      "verification": "37,49 − 37 = 0,49 < 0,5.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-23",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis le bon encadrement.",
+      "enonce": "Quel encadrement est juste pour 12,6 ?",
+      "choix": [
+        "12 < 12,6 < 13",
+        "13 < 12,6 < 14",
+        "11 < 12,6 < 12",
+        "126 < 12,6 < 127"
+      ],
+      "reponse": "12 < 12,6 < 13",
+      "indice": "Les deux entiers sont consécutifs : l'un est la partie entière.",
+      "explication": "12,6 a pour partie entière 12 et il est avant 13. Donc 12 < 12,6 < 13.",
+      "verification": "12 < 12,6 < 13 ; les autres encadrements sont faux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-N-019",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-MA-23",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Range ces nombres du plus petit au plus grand.",
+      "ordre": [
+        "0,9",
+        "2,04",
+        "2,4",
+        "2,5"
+      ],
+      "indice": "Compare d'abord la partie entière, puis les dixièmes, puis les centièmes.",
+      "explication": [
+        "0,9 est le seul sans unité : le plus petit.",
+        "2,04 : 0 dixième ; 2,4 : 4 dixièmes ; 2,5 : 5 dixièmes.",
+        "Ordre : 0,9 < 2,04 < 2,4 < 2,5."
+      ],
+      "verification": "0,90 < 2,04 < 2,40 < 2,50.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-23",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis le bon nombre.",
+      "enonce": "Quel nombre est compris entre 3,4 et 3,5 ?",
+      "choix": [
+        "3,45",
+        "3,05",
+        "3,55",
+        "3,6"
+      ],
+      "reponse": "3,45",
+      "indice": "Écris 3,4 et 3,5 avec deux décimales pour voir ce qu'il y a entre.",
+      "explication": "3,4 = 3,40 et 3,5 = 3,50. 3,45 est entre les deux. 3,05 est trop petit ; 3,55 et 3,6 sont trop grands.",
+      "verification": "3,40 < 3,45 < 3,50.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-23",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis le plus grand nombre.",
+      "enonce": "4,592 ; 4,71 ; 4,6 ; 4,59",
+      "choix": [
+        "4,592",
+        "4,71",
+        "4,6",
+        "4,59"
+      ],
+      "reponse": "4,71",
+      "indice": "Ne compare pas 592 et 71. Regarde d'abord les dixièmes.",
+      "explication": "Même partie entière (4). Dixièmes : 5, 7, 6, 5. Le plus grand chiffre des dixièmes est 7 : 4,71 est le plus grand.",
+      "verification": "4,710 > 4,600 > 4,592 > 4,590.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-B-002",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-23",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "12,09 > 12,6",
+      "reponse": false,
+      "indice": "Compare les dixièmes : 0 et 6.",
+      "explication": "Faux : 12,09 a 0 dixième et 12,6 a 6 dixièmes. Donc 12,09 < 12,6.",
+      "verification": "12,09 < 12,60.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-B-003",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-23",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "0,5 = 0,50 = 0,500",
+      "reponse": true,
+      "indice": "Combien de centièmes et de millièmes dans 5 dixièmes ?",
+      "explication": "Vrai : 5 dixièmes = 50 centièmes = 500 millièmes. Un zéro à la fin de la partie décimale ne change pas la valeur.",
+      "verification": "5/10 = 50/100 = 500/1000.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-23",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis l'encadrement entre deux dixièmes consécutifs.",
+      "enonce": "Encadre 3,47 entre deux dixièmes qui se suivent.",
+      "choix": [
+        "3,4 < 3,47 < 3,5",
+        "3,3 < 3,47 < 3,4",
+        "3,5 < 3,47 < 3,6",
+        "3,7 < 3,47 < 3,8"
+      ],
+      "reponse": "3,4 < 3,47 < 3,5",
+      "indice": "Le chiffre des dixièmes de 3,47 donne le dixième juste en dessous.",
+      "explication": "3,47 a 4 dixièmes. Il est entre 3,4 (4 dixièmes) et 3,5 (5 dixièmes).",
+      "verification": "3,4 < 3,47 < 3,5.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-23",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Complète l'encadrement au centième.",
+      "enonce": "Encadre 6,382 entre deux centièmes qui se suivent : 6,38 < 6,382 < …",
+      "reponse": "6,39",
+      "reponsesAcceptees": [
+        "6,39"
+      ],
+      "clavier": "chiffres",
+      "indice": "Les deux centièmes se suivent : 6,38 et celui d'après.",
+      "explication": "Entre deux centièmes consécutifs : 6,38 et 6,39. 6,382 est entre eux.",
+      "verification": "6,380 < 6,382 < 6,390.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-23",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis l'encadrement au centième (deux centièmes consécutifs).",
+      "enonce": "Encadre 9,208 entre deux centièmes qui se suivent.",
+      "choix": [
+        "9,20 < 9,208 < 9,21",
+        "9,21 < 9,208 < 9,22",
+        "9,19 < 9,208 < 9,20",
+        "9,28 < 9,208 < 9,29"
+      ],
+      "reponse": "9,20 < 9,208 < 9,21",
+      "indice": "Garde deux chiffres après la virgule pour la borne du bas.",
+      "explication": "9,208 : deux premiers chiffres après la virgule : 20. Il est entre 9,20 et 9,21.",
+      "verification": "9,200 < 9,208 < 9,210.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-B-007",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-MA-23",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Range du plus petit au plus grand.",
+      "ordre": [
+        "4,05",
+        "4,055",
+        "4,5",
+        "4,505",
+        "4,55"
+      ],
+      "indice": "Écris-les tous avec trois décimales pour comparer.",
+      "explication": [
+        "Avec trois décimales : 4,050 ; 4,055 ; 4,500 ; 4,505 ; 4,550.",
+        "Ordre : 4,05 < 4,055 < 4,5 < 4,505 < 4,55."
+      ],
+      "verification": "4,050 < 4,055 < 4,500 < 4,505 < 4,550.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-B-008",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-MA-19",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Range du plus grand au plus petit.",
+      "ordre": [
+        "3,2",
+        "31/10",
+        "3,09",
+        "3 + 5/100",
+        "32/100"
+      ],
+      "indice": "Passe tout en écriture à virgule, puis compare.",
+      "explication": [
+        "3,2 ; 31/10 = 3,1 ; 3,09 ; 3 + 5/100 = 3,05 ; 32/100 = 0,32.",
+        "Du plus grand au plus petit : 3,2 ; 3,1 ; 3,09 ; 3,05 ; 0,32."
+      ],
+      "verification": "3,20 > 3,10 > 3,09 > 3,05 > 0,32.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-19",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis le bon signe.",
+      "enonce": "607/1000 … 67/100",
+      "choix": [
+        "<",
+        ">",
+        "="
+      ],
+      "reponse": "<",
+      "indice": "Écris 67/100 en millièmes.",
+      "explication": "67/100 = 670/1000. 607 millièmes sont moins que 670 millièmes. Donc 607/1000 < 67/100.",
+      "verification": "67/100 = 670/1000 > 607/1000.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-18",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "3 dixièmes et 25 centièmes valent :",
+      "choix": [
+        "0,55",
+        "0,28",
+        "3,25",
+        "0,325"
+      ],
+      "reponse": "0,55",
+      "indice": "Transforme les dixièmes en centièmes avant d'additionner.",
+      "explication": "3 dixièmes = 30 centièmes. 30 centièmes + 25 centièmes = 55 centièmes = 0,55.",
+      "verification": "0,3 + 0,25 = 0,55.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-B-011",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-20",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris avec une virgule.",
+      "enonce": "2 + 3/10 + 4/1000",
+      "reponse": "2,304",
+      "reponsesAcceptees": [
+        "2,304"
+      ],
+      "clavier": "chiffres",
+      "indice": "Il n'y a pas de centièmes : quel chiffre à cette place ?",
+      "explication": "2 unités, 3 dixièmes, 0 centième, 4 millièmes : 2,304.",
+      "verification": "2 + 0,3 + 0,004 = 2,304.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-18",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne décomposition.",
+      "enonce": "7,305 = ?",
+      "choix": [
+        "7 + 3/10 + 5/1000",
+        "7 + 3/10 + 5/100",
+        "7 + 3/100 + 5/1000",
+        "7 + 35/100"
+      ],
+      "reponse": "7 + 3/10 + 5/1000",
+      "indice": "Repère la place de chaque chiffre après la virgule : dixièmes, centièmes, millièmes.",
+      "explication": "Dans 7,305 : 3 dixièmes, 0 centième, 5 millièmes. Donc 7 + 3/10 + 5/1000.",
+      "verification": "7 + 0,3 + 0,005 = 7,305.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-21",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Lis la demi-droite graduée.",
+      "enonce": "Entre 0,45 et 0,46, on trace 10 intervalles égaux. Le point D est à la 7e graduation après 0,45. Quel nombre repère D ?",
+      "choix": [
+        "0,457",
+        "0,47",
+        "0,4507",
+        "0,0457"
+      ],
+      "reponse": "0,457",
+      "indice": "Entre 0,45 et 0,46, il y a un centième : chaque intervalle en vaut le dixième.",
+      "explication": "Un centième coupé en 10 donne des millièmes. 7 millièmes après 0,45 : 0,450 + 0,007 = 0,457.",
+      "verification": "0,45 + 7/1000 = 0,457.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-21",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Repère le point par une fraction décimale.",
+      "enonce": "De 0 à 1, il y a 100 intervalles égaux. Le point E est à la 27e graduation. Quelle fraction repère E ?",
+      "choix": [
+        "27/100",
+        "27/10",
+        "27/1000",
+        "127/100"
+      ],
+      "reponse": "27/100",
+      "indice": "Un intervalle vaut un centième. Combien d'intervalles faut-il parcourir ?",
+      "explication": "Chaque intervalle vaut 1/100. Au bout de 27 intervalles : 27/100.",
+      "verification": "27 × 1/100 = 27/100 = 0,27.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-B-015",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-21",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Trouve le nombre.",
+      "enonce": "Le point M est au milieu entre 2,4 et 2,5. Quel nombre repère M ?",
+      "reponse": "2,45",
+      "reponsesAcceptees": [
+        "2,45"
+      ],
+      "clavier": "chiffres",
+      "indice": "Écris 2,4 et 2,5 avec deux décimales. Quel nombre est juste au milieu ?",
+      "explication": "2,4 = 2,40 et 2,5 = 2,50 : le milieu est 2,45.",
+      "verification": "(2,40 + 2,50) ÷ 2 = 2,45.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-22",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis l'arrondi à l'entier.",
+      "enonce": "Quel est l'arrondi à l'entier de 99,6 ?",
+      "choix": [
+        "100",
+        "99",
+        "101",
+        "90"
+      ],
+      "reponse": "100",
+      "indice": "Entre quels entiers est 99,6 ? Duquel est-il le plus proche ?",
+      "explication": "99,6 est entre 99 et 100, plus près de 100. L'arrondi est 100.",
+      "verification": "100 − 99,6 = 0,4 ; 99,6 − 99 = 0,6.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-B-017",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-22",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Donne la partie entière.",
+      "enonce": "Quelle est la partie entière de 0,999 ?",
+      "reponse": "0",
+      "reponsesAcceptees": [
+        "0"
+      ],
+      "clavier": "chiffres",
+      "indice": "Combien d'unités entières dans 0,999 ? Il lui manque un millième pour atteindre 1.",
+      "explication": "0,999 est plus petit que 1 : il n'a aucune unité entière. Sa partie entière est 0.",
+      "verification": "0 ≤ 0,999 < 1.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-B-018",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-22",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La partie entière de 7,99 est 8.",
+      "reponse": false,
+      "indice": "La partie entière est le nombre d'unités entières, sans arrondir.",
+      "explication": "Faux : la partie entière est 7. Le nombre arrondi à l'entier serait 8, mais ce n'est pas la même chose.",
+      "verification": "7 ≤ 7,99 < 8.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-23",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis le bon nombre.",
+      "enonce": "Quel nombre est compris entre 2,35 et 2,36 ?",
+      "choix": [
+        "2,355",
+        "2,4",
+        "2,305",
+        "2,365"
+      ],
+      "reponse": "2,355",
+      "indice": "Écris 2,35 et 2,36 avec trois décimales.",
+      "explication": "2,35 = 2,350 et 2,36 = 2,360. 2,355 est entre les deux.",
+      "verification": "2,350 < 2,355 < 2,360.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-B-020",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-MA-23",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres décimaux (p. 10), BO n° 16 du 17 avril 2025",
+      "consigne": "Range du plus grand au plus petit.",
+      "ordre": [
+        "0,77",
+        "0,707",
+        "0,7",
+        "0,077",
+        "0,07"
+      ],
+      "indice": "Écris-les tous avec trois décimales.",
+      "explication": [
+        "Avec trois décimales : 0,770 ; 0,707 ; 0,700 ; 0,077 ; 0,070.",
+        "Du plus grand au plus petit : 0,77 ; 0,707 ; 0,7 ; 0,077 ; 0,07."
+      ],
+      "verification": "0,770 > 0,707 > 0,700 > 0,077 > 0,070.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-22",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis l'arrondi au dixième.",
+      "enonce": "Quel est l'arrondi au dixième de 4,36 ?",
+      "choix": [
+        "4,4",
+        "4,3",
+        "4,5",
+        "4"
+      ],
+      "reponse": "4,4",
+      "indice": "Regarde le chiffre des centièmes : est-il 5 ou plus ?",
+      "explication": "Le chiffre des centièmes est 6 : on ajoute 1 au chiffre des dixièmes (3 devient 4). L'arrondi est 4,4.",
+      "verification": "4,36 est entre 4,3 et 4,4 ; 4,4 − 4,36 = 0,04 ; 4,36 − 4,3 = 0,06.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-22",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "consigne": "Arrondis au centième.",
+      "enonce": "Arrondis 7,846 au centième.",
+      "reponse": "7,85",
+      "reponsesAcceptees": [
+        "7,85"
+      ],
+      "clavier": "chiffres",
+      "indice": "Regarde le chiffre des millièmes : est-il 5 ou plus ?",
+      "explication": "Le chiffre des millièmes est 6 : on ajoute 1 au chiffre des centièmes (4 devient 5). L'arrondi est 7,85.",
+      "verification": "7,84 < 7,846 < 7,85 ; 7,85 − 7,846 = 0,004 ; 7,846 − 7,84 = 0,006.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-22",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis l'arrondi au dixième.",
+      "enonce": "Quel est l'arrondi au dixième de 12,95 ?",
+      "choix": [
+        "13,0",
+        "12,9",
+        "13,5",
+        "12,0"
+      ],
+      "reponse": "13,0",
+      "indice": "Le chiffre des centièmes est 5 : que se passe-t-il pour les dixièmes, puis pour les unités ?",
+      "explication": "12,95 est au milieu de 12,9 et 13,0. On arrondit vers le haut : 13,0 (9 dixièmes + 1 dixième = 1 unité).",
+      "verification": "12,9 < 12,95 < 13,0 ; règle : chiffre 5 ou plus, on arrondit au dixième supérieur.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-22",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "consigne": "Arrondis au centième.",
+      "enonce": "Arrondis 0,0749 au centième.",
+      "reponse": "0,07",
+      "reponsesAcceptees": [
+        "0,07"
+      ],
+      "clavier": "chiffres",
+      "indice": "Regarde le chiffre des millièmes de 0,0749.",
+      "explication": "Le chiffre des millièmes est 4 : on garde le chiffre des centièmes (7). L'arrondi est 0,07.",
+      "verification": "0,07 < 0,0749 < 0,08 ; 0,0749 − 0,07 = 0,0049 < 0,005.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-F-005",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-22",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'arrondi au dixième de 5,449 est 5,5.",
+      "reponse": false,
+      "indice": "Pour arrondir au dixième, quel chiffre doit-on regarder ?",
+      "explication": "Faux : le chiffre des centièmes est 4, donc on garde 5,4. On ne peut pas arrondir en cascade (5,449 → 5,45 → 5,5).",
+      "verification": "5,4 < 5,449 < 5,5 ; 5,449 − 5,4 = 0,049 < 0,05.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-22",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis l'arrondi au centième.",
+      "enonce": "Quel est l'arrondi au centième de 1/3 ? (1 ÷ 3 = 0,3333…)",
+      "choix": [
+        "0,33",
+        "0,34",
+        "0,3",
+        "0,03"
+      ],
+      "reponse": "0,33",
+      "indice": "Garde deux chiffres après la virgule, puis regarde le suivant.",
+      "explication": "1 ÷ 3 = 0,3333… Le chiffre des millièmes est 3 (moins de 5) : l'arrondi au centième est 0,33.",
+      "verification": "0,33 < 0,3333… < 0,34 ; 0,3333 − 0,33 = 0,0033 < 0,005.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-F-007",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-22",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "consigne": "Arrondis au dixième.",
+      "enonce": "Arrondis 2/3 au dixième. (2 ÷ 3 = 0,6666…)",
+      "reponse": "0,7",
+      "reponsesAcceptees": [
+        "0,7"
+      ],
+      "clavier": "chiffres",
+      "indice": "Regarde le chiffre des centièmes de 0,6666…",
+      "explication": "2 ÷ 3 = 0,6666… Le chiffre des centièmes est 6 : on ajoute 1 au chiffre des dixièmes. L'arrondi au dixième est 0,7.",
+      "verification": "0,6 < 0,6666… < 0,7 ; 0,7 − 0,6666 = 0,0334 < 0,6666 − 0,6 = 0,0666.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-27",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis le bon résultat.",
+      "enonce": "0,1 × 50 = ?",
+      "choix": [
+        "5",
+        "500",
+        "0,5",
+        "50"
+      ],
+      "reponse": "5",
+      "indice": "Multiplier par 0,1, c'est prendre un dixième de 50.",
+      "explication": "Multiplier par 0,1, c'est diviser par 10. 50 ÷ 10 = 5.",
+      "verification": "0,1 × 50 = 50 ÷ 10 = 5.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-F-009",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-27",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "0,01 × 700",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "clavier": "chiffres",
+      "indice": "0,01, c'est un centième : multiplier par 0,01 revient à une division.",
+      "explication": "Multiplier par 0,01, c'est diviser par 100. 700 ÷ 100 = 7.",
+      "verification": "0,01 × 700 = 7.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-F-010",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-27",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "8 × 0,1",
+      "reponse": "0,8",
+      "reponsesAcceptees": [
+        "0,8"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un dixième de 8, c'est 8 divisé par combien ?",
+      "explication": "8 × 0,1 = 8 ÷ 10 = 0,8.",
+      "verification": "8 × 1/10 = 8/10 = 0,8.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-27",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis le bon résultat.",
+      "enonce": "4,5 × 0,1 = ?",
+      "choix": [
+        "0,45",
+        "45",
+        "0,045",
+        "4,6"
+      ],
+      "reponse": "0,45",
+      "indice": "Multiplier par 0,1, c'est diviser par 10 : la valeur devient dix fois plus petite.",
+      "explication": "4,5 × 0,1 = 4,5 ÷ 10 = 0,45.",
+      "verification": "4,5 ÷ 10 = 0,45.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-F-012",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-27",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Multiplier un nombre par 0,01, c'est le diviser par 100.",
+      "reponse": true,
+      "indice": "0,01 = 1/100. Prendre un centième d'un nombre, c'est faire quoi ?",
+      "explication": "Vrai : 0,01 = 1/100, donc × 0,01 revient à ÷ 100.",
+      "verification": "0,01 × 300 = 3 = 300 ÷ 100.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-F-013",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-27",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "60 × 0,1 est plus grand que 60.",
+      "reponse": false,
+      "indice": "0,1 est plus petit que 1. Que fait-on avec un facteur plus petit que 1 ?",
+      "explication": "Faux : 60 × 0,1 = 6, qui est plus petit que 60.",
+      "verification": "60 × 0,1 = 6 < 60.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-F-014",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-27",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "0,001 × 2500",
+      "reponse": "2,5",
+      "reponsesAcceptees": [
+        "2,5"
+      ],
+      "clavier": "chiffres",
+      "indice": "0,001 est un millième : multiplier par 0,001, c'est diviser par combien ?",
+      "explication": "Multiplier par 0,001, c'est diviser par 1 000. 2 500 ÷ 1 000 = 2,5.",
+      "verification": "2,5 × 1 000 = 2 500.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-25",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres décimaux et pourcentages (p. 14-15), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis le bon pourcentage.",
+      "enonce": "0,25 = … %",
+      "choix": [
+        "25 %",
+        "2,5 %",
+        "250 %",
+        "0,25 %"
+      ],
+      "reponse": "25 %",
+      "indice": "Un pourcentage est une fraction de dénominateur 100.",
+      "explication": "0,25 = 25/100 = 25 %.",
+      "verification": "25 % = 25/100 = 0,25.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-F-016",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-25",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres décimaux et pourcentages (p. 14-15), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis l'écriture à virgule.",
+      "enonce": "7 % s'écrit :",
+      "choix": [
+        "0,07",
+        "0,7",
+        "7",
+        "0,007"
+      ],
+      "reponse": "0,07",
+      "indice": "7 % veut dire 7 sur 100 : quelle place a le 7 ?",
+      "explication": "7 % = 7/100 = 0,07.",
+      "verification": "7/100 = 7 ÷ 100 = 0,07.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-F-017",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-25",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres décimaux et pourcentages (p. 14-15), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le pourcentage (sans le signe %).",
+      "enonce": "0,6 = … %",
+      "reponse": "60",
+      "reponsesAcceptees": [
+        "60"
+      ],
+      "clavier": "chiffres",
+      "indice": "Écris 0,6 en centièmes : combien de centièmes ?",
+      "explication": "0,6 = 6/10 = 60/100 = 60 %.",
+      "verification": "60/100 = 0,6.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-F-018",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-25",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres décimaux et pourcentages (p. 14-15), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "0,3 = 3 %",
+      "reponse": false,
+      "indice": "Écris 0,3 en centièmes.",
+      "explication": "Faux : 0,3 = 3/10 = 30/100 = 30 %. 3 % = 0,03.",
+      "verification": "0,3 = 30/100 = 30 % ; 3 % = 0,03.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-27",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis le bon résultat.",
+      "enonce": "0,01 × 3,4 = ?",
+      "choix": [
+        "0,034",
+        "0,34",
+        "0,0034",
+        "34"
+      ],
+      "reponse": "0,034",
+      "indice": "Multiplier par 0,01, c'est diviser par 100 : la virgule se déplace de deux rangs.",
+      "explication": "0,01 × 3,4 = 3,4 ÷ 100 = 0,034.",
+      "verification": "0,034 × 100 = 3,4.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P04-F-020",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CM2-MA-27",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule, puis range du plus petit au plus grand résultat.",
+      "ordre": [
+        "0,1 × 5",
+        "0,01 × 250",
+        "0,1 × 30",
+        "0,001 × 4000"
+      ],
+      "indice": "Calcule chaque produit : × 0,1, × 0,01, × 0,001 reviennent à ÷ 10, ÷ 100, ÷ 1 000.",
+      "explication": [
+        "0,1 × 5 = 0,5 ; 0,01 × 250 = 2,5 ; 0,1 × 30 = 3 ; 0,001 × 4000 = 4.",
+        "Ordre croissant : 0,5 < 2,5 < 3 < 4."
+      ],
+      "verification": "5 ÷ 10 = 0,5 ; 250 ÷ 100 = 2,5 ; 30 ÷ 10 = 3 ; 4 000 ÷ 1 000 = 4.",
+      "statut": "relu"
+    }
+  ]
+}
