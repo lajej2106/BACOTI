@@ -1,0 +1,890 @@
+{
+  "plateau": {
+    "id": "3e-histoire-geo-france-union-europeenne",
+    "titre": "La France et l'Union européenne",
+    "niveau": "3e",
+    "matiere": "histoire-geo",
+    "attendus": [
+      "3E-HG-17",
+      "3E-HG-18"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-HG-P09-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Choisis le bon nombre.",
+      "enonce": "Combien d'États membres compte l'Union européenne aujourd'hui ?",
+      "choix": [
+        "25",
+        "27",
+        "28",
+        "30"
+      ],
+      "reponse": "27",
+      "indice": "Pense au Brexit : l'Union comptait 28 États avant 2020.",
+      "explication": "L'Union européenne compte 27 États membres depuis la sortie du Royaume-Uni, le 31 janvier 2020 (la Croatie, entrée en 2013, était le 28e).",
+      "verification": "27 États membres (liste officielle de l'UE) ; 28 avant le 31 janvier 2020.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La Suisse est un État membre de l'Union européenne.",
+      "reponse": false,
+      "indice": "La Suisse est voisine de la France, mais voisin ne veut pas dire membre.",
+      "explication": "Faux : la Suisse n'est pas membre de l'Union européenne. Elle a conclu des accords avec elle.",
+      "verification": "Liste des 27 États membres : la Suisse n'y figure pas.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-N-003",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Relie chaque État à sa capitale.",
+      "paires": [
+        [
+          "Allemagne",
+          "Berlin"
+        ],
+        [
+          "Espagne",
+          "Madrid"
+        ],
+        [
+          "Italie",
+          "Rome"
+        ],
+        [
+          "Portugal",
+          "Lisbonne"
+        ],
+        [
+          "Pologne",
+          "Varsovie"
+        ]
+      ],
+      "indice": "Pense à l'ordre des pays sur une carte, du Portugal à la Pologne.",
+      "explication": "Berlin est la capitale de l'Allemagne, Madrid de l'Espagne, Rome de l'Italie, Lisbonne du Portugal et Varsovie de la Pologne.",
+      "verification": "Capitales des États membres de l'UE : Berlin, Madrid, Rome, Lisbonne, Varsovie.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Choisis la ville.",
+      "enonce": "Quelle ville est le siège officiel du Parlement européen ?",
+      "choix": [
+        "Bruxelles",
+        "Strasbourg",
+        "Luxembourg",
+        "Francfort"
+      ],
+      "reponse": "Strasbourg",
+      "indice": "C'est une ville française, au bord du Rhin.",
+      "explication": "Le siège officiel du Parlement européen est Strasbourg, où ont lieu les sessions plénières. Une partie du travail se fait aussi à Bruxelles.",
+      "verification": "Siège du Parlement européen : Strasbourg (traités européens).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-N-005",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Place chaque pays dans le bon bac.",
+      "bacs": [
+        "Membre de l'UE",
+        "Pas membre de l'UE"
+      ],
+      "cartes": [
+        {
+          "texte": "Allemagne",
+          "bac": "Membre de l'UE"
+        },
+        {
+          "texte": "Italie",
+          "bac": "Membre de l'UE"
+        },
+        {
+          "texte": "Pologne",
+          "bac": "Membre de l'UE"
+        },
+        {
+          "texte": "Suisse",
+          "bac": "Pas membre de l'UE"
+        },
+        {
+          "texte": "Norvège",
+          "bac": "Pas membre de l'UE"
+        },
+        {
+          "texte": "Royaume-Uni",
+          "bac": "Pas membre de l'UE"
+        }
+      ],
+      "indice": "Un pays peut être européen sans faire partie de l'Union.",
+      "explication": "L'Allemagne, l'Italie et la Pologne sont membres de l'UE. La Suisse, la Norvège et le Royaume-Uni (sorti en 2020) ne le sont pas.",
+      "verification": "Liste des 27 États membres : Allemagne, Italie et Pologne y figurent ; Suisse, Norvège et Royaume-Uni non.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le Royaume-Uni a quitté l'Union européenne en 2020.",
+      "reponse": true,
+      "indice": "On parle du « Brexit ».",
+      "explication": "Vrai : après le référendum de 2016, le Royaume-Uni est sorti de l'Union européenne le 31 janvier 2020.",
+      "verification": "Brexit : référendum du 23 juin 2016, sortie effective le 31 janvier 2020.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-N-007",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Écris le nom de la capitale.",
+      "enonce": "Quelle est la capitale de l'Autriche ?",
+      "reponse": "Vienne",
+      "reponsesAcceptees": [
+        "Vienne",
+        "vienne"
+      ],
+      "clavier": "lettres",
+      "indice": "Elle est traversée par le Danube et on y parle allemand.",
+      "explication": "La capitale de l'Autriche est Vienne.",
+      "verification": "Autriche : capitale Vienne.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Choisis la ville.",
+      "enonce": "Dans quelle ville se trouve la Banque centrale européenne, qui s'occupe de l'euro ?",
+      "choix": [
+        "Paris",
+        "Bruxelles",
+        "Francfort",
+        "Luxembourg"
+      ],
+      "reponse": "Francfort",
+      "indice": "C'est une grande ville financière d'Allemagne.",
+      "explication": "La Banque centrale européenne a son siège à Francfort-sur-le-Main, en Allemagne.",
+      "verification": "Siège de la BCE : Francfort-sur-le-Main.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-N-009",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Relie chaque institution à la ville de son siège officiel.",
+      "paires": [
+        [
+          "Commission européenne",
+          "Bruxelles"
+        ],
+        [
+          "Parlement européen",
+          "Strasbourg"
+        ],
+        [
+          "Cour de justice de l'UE",
+          "Luxembourg"
+        ],
+        [
+          "Banque centrale européenne",
+          "Francfort"
+        ]
+      ],
+      "indice": "Une de ces villes est aussi un petit État.",
+      "explication": "La Commission est à Bruxelles, le Parlement à Strasbourg, la Cour de justice à Luxembourg et la Banque centrale européenne à Francfort.",
+      "verification": "Sièges officiels : Commission, Bruxelles ; Parlement, Strasbourg ; Cour de justice, Luxembourg ; BCE, Francfort.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-N-010",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La France est le pays de l'Union européenne qui a la plus grande superficie.",
+      "reponse": true,
+      "indice": "Compare avec l'Espagne, le deuxième.",
+      "explication": "Vrai : la France (environ 550 000 km² pour la métropole) est plus étendue que l'Espagne (environ 506 000 km²).",
+      "verification": "France métropolitaine environ 551 700 km² ; Espagne environ 506 000 km² ; la France est le plus vaste État de l'UE.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Choisis la réponse.",
+      "enonce": "Quelle monnaie est utilisée dans la plupart des États de l'Union européenne ?",
+      "choix": [
+        "La livre sterling",
+        "Le franc suisse",
+        "L'euro",
+        "Le dollar"
+      ],
+      "reponse": "L'euro",
+      "indice": "Ce sont des pièces et des billets que tu utilises en France.",
+      "explication": "L'euro est la monnaie commune de la plupart des États de l'Union européenne, dont la France. Tous ne l'utilisent pas (la Suède garde la couronne).",
+      "verification": "Zone euro : la France en fait partie ; la Suède et la Pologne gardent leur monnaie.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Choisis le pays.",
+      "enonce": "Parmi ces voisins de la France métropolitaine, lequel n'est pas dans l'Union européenne ?",
+      "choix": [
+        "Belgique",
+        "Espagne",
+        "Suisse",
+        "Italie"
+      ],
+      "reponse": "Suisse",
+      "indice": "Trois sont membres de l'UE ; un seul est resté à l'écart.",
+      "explication": "La Belgique, l'Espagne et l'Italie sont membres de l'UE. La Suisse n'en fait pas partie.",
+      "verification": "Voisins de la France métropolitaine membres de l'UE : Belgique, Luxembourg, Allemagne, Italie, Espagne ; la Suisse, Monaco et Andorre n'en font pas partie.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-N-013",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Range ces territoires du plus petit au plus grand.",
+      "enonce": "Du plus petit au plus grand territoire.",
+      "ordre": [
+        "Commune",
+        "Département",
+        "Région",
+        "France",
+        "Union européenne"
+      ],
+      "indice": "Une commune est dans un département.",
+      "explication": "On passe de la commune au département, à la région, au pays, puis à l'Union européenne, qui rassemble 27 États.",
+      "verification": "Emboîtement des échelles : commune, département, région, État, Union européenne.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-N-014",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le drapeau européen porte 27 étoiles, une pour chaque État membre.",
+      "reponse": false,
+      "indice": "Compte les étoiles sur un drapeau : il n'y en a pas autant que d'États.",
+      "explication": "Faux : le drapeau européen a douze étoiles dorées en cercle sur fond bleu. Ce nombre ne change pas quand un État entre dans l'Union.",
+      "verification": "Drapeau de l'UE : 12 étoiles dorées sur fond bleu, nombre fixe.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Choisis la bonne définition.",
+      "enonce": "Qu'est-ce qu'une région transfrontalière ?",
+      "choix": [
+        "Un espace de part et d'autre d'une frontière, dont les habitants ont des liens (travail, transports, loisirs)",
+        "Une région qui n'a aucune frontière",
+        "Une région dont la frontière est fermée",
+        "Une région située au bord de la mer"
+      ],
+      "reponse": "Un espace de part et d'autre d'une frontière, dont les habitants ont des liens (travail, transports, loisirs)",
+      "indice": "Le mot « trans » veut dire « à travers ».",
+      "explication": "Une région transfrontalière s'étend des deux côtés d'une frontière : des habitants vont travailler, étudier ou faire leurs achats de l'autre côté.",
+      "verification": "Programme de 3e : « une région transfrontalière » ; exemple : Lille-Courtrai-Tournai.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-N-016",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Relie chaque État à sa capitale.",
+      "paires": [
+        [
+          "Belgique",
+          "Bruxelles"
+        ],
+        [
+          "Irlande",
+          "Dublin"
+        ],
+        [
+          "Suède",
+          "Stockholm"
+        ],
+        [
+          "Danemark",
+          "Copenhague"
+        ],
+        [
+          "Finlande",
+          "Helsinki"
+        ]
+      ],
+      "indice": "Quatre de ces pays sont au nord de l'Europe.",
+      "explication": "Bruxelles est la capitale de la Belgique, Dublin de l'Irlande, Stockholm de la Suède, Copenhague du Danemark et Helsinki de la Finlande.",
+      "verification": "Capitales : Bruxelles, Dublin, Stockholm, Copenhague, Helsinki.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La France est le deuxième État le plus peuplé de l'Union européenne, après l'Allemagne.",
+      "reponse": true,
+      "indice": "L'Allemagne compte environ 83 millions d'habitants.",
+      "explication": "Vrai : la France compte environ 68 millions d'habitants, derrière l'Allemagne (environ 83 millions) et devant l'Italie (environ 59 millions).",
+      "verification": "Population 2024 : Allemagne environ 83 M, France environ 68 M, Italie environ 59 M (Eurostat).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-N-018",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « La France et l'Europe dans le monde » (p. 91)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le français est parlé sur plusieurs continents.",
+      "reponse": true,
+      "indice": "Pense à l'Afrique, à l'Amérique du Nord et à l'Europe.",
+      "explication": "Vrai : on parle français en Europe, en Afrique, en Amérique et ailleurs. C'est un moyen d'influence culturelle de la France.",
+      "verification": "La Francophonie réunit des États sur plusieurs continents (Organisation internationale de la Francophonie).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-HG-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « La France et l'Europe dans le monde » (p. 91)",
+      "consigne": "Choisis le lieu.",
+      "enonce": "Les fusées européennes Ariane partent d'un centre spatial situé où ?",
+      "choix": [
+        "En Corse",
+        "En Guyane",
+        "À La Réunion",
+        "En Bretagne"
+      ],
+      "reponse": "En Guyane",
+      "indice": "C'est un territoire français d'Amérique du Sud, près de l'équateur.",
+      "explication": "Le Centre spatial guyanais, à Kourou, en Guyane, lance les fusées Ariane. C'est un atout de la France et de l'Europe dans le monde.",
+      "verification": "Centre spatial guyanais : Kourou, Guyane (Amérique du Sud).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-N-020",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-HG-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « La France et l'Europe dans le monde » (p. 91)",
+      "consigne": "Place chaque exemple dans le bon bac.",
+      "bacs": [
+        "Influence culturelle",
+        "Influence économique"
+      ],
+      "cartes": [
+        {
+          "texte": "Le festival de Cannes",
+          "bac": "Influence culturelle"
+        },
+        {
+          "texte": "Le musée du Louvre",
+          "bac": "Influence culturelle"
+        },
+        {
+          "texte": "La langue française enseignée dans le monde",
+          "bac": "Influence culturelle"
+        },
+        {
+          "texte": "Renault vend des voitures dans le monde",
+          "bac": "Influence économique"
+        },
+        {
+          "texte": "L'Oréal vend des produits dans le monde",
+          "bac": "Influence économique"
+        },
+        {
+          "texte": "TotalEnergies travaille dans de nombreux pays",
+          "bac": "Influence économique"
+        }
+      ],
+      "indice": "La culture touche les arts et la langue ; l'économie touche les entreprises et le commerce.",
+      "explication": "Cannes, le Louvre et la langue française font rayonner la culture de la France. Renault, L'Oréal et TotalEnergies sont des entreprises qui vendent ou travaillent dans le monde entier.",
+      "verification": "Entreprises : Renault, L'Oréal, TotalEnergies ; culture : festival de Cannes, Louvre, langue française.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À quoi sert surtout le FEDER, un fonds européen ?",
+      "choix": [
+        "À aider des régions à financer des projets (routes, entreprises, recherche…) pour réduire les écarts entre territoires",
+        "À payer les professeurs de chaque pays",
+        "À fabriquer les billets d'euro",
+        "À défendre les frontières de l'Union"
+      ],
+      "reponse": "À aider des régions à financer des projets (routes, entreprises, recherche…) pour réduire les écarts entre territoires",
+      "indice": "FEDER veut dire « Fonds européen de développement régional ».",
+      "explication": "Le FEDER (Fonds européen de développement régional) finance des projets dans les régions de l'Union pour réduire les inégalités entre territoires.",
+      "verification": "FEDER = Fonds européen de développement régional (politique de cohésion de l'UE).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-B-002",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « La France et l'Europe dans le monde » (p. 91)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La France fait partie du G7, groupe de grandes puissances économiques.",
+      "reponse": true,
+      "indice": "Le G7 réunit des États comme le Japon, l'Italie et le Canada.",
+      "explication": "Vrai : la France, l'Allemagne, l'Italie, le Royaume-Uni, le Canada, les États-Unis et le Japon forment le G7.",
+      "verification": "G7 : Allemagne, Canada, États-Unis, France, Italie, Japon, Royaume-Uni.",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « La France et l'Europe dans le monde » (p. 91)",
+      "consigne": "Choisis le nombre.",
+      "enonce": "Combien d'États sont membres permanents du Conseil de sécurité de l'ONU ?",
+      "choix": [
+        "3",
+        "5",
+        "10",
+        "15"
+      ],
+      "reponse": "5",
+      "indice": "La France est l'un d'eux, avec les États-Unis, la Chine, la Russie et le Royaume-Uni.",
+      "explication": "Cinq États sont membres permanents : les États-Unis, la Russie, la Chine, le Royaume-Uni et la France. Ils disposent d'un droit de veto.",
+      "verification": "Conseil de sécurité : 5 membres permanents et 10 membres non permanents, soit 15 au total.",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-B-004",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-HG-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « La France et l'Europe dans le monde » (p. 91)",
+      "consigne": "Place chaque État dans le bon bac.",
+      "bacs": [
+        "Membre permanent du Conseil de sécurité",
+        "Pas membre permanent"
+      ],
+      "cartes": [
+        {
+          "texte": "États-Unis",
+          "bac": "Membre permanent du Conseil de sécurité"
+        },
+        {
+          "texte": "Russie",
+          "bac": "Membre permanent du Conseil de sécurité"
+        },
+        {
+          "texte": "Royaume-Uni",
+          "bac": "Membre permanent du Conseil de sécurité"
+        },
+        {
+          "texte": "Allemagne",
+          "bac": "Pas membre permanent"
+        },
+        {
+          "texte": "Japon",
+          "bac": "Pas membre permanent"
+        },
+        {
+          "texte": "Inde",
+          "bac": "Pas membre permanent"
+        }
+      ],
+      "indice": "La France partage ce statut avec quatre autres États, dont la Chine.",
+      "explication": "Les États-Unis, la Russie et le Royaume-Uni sont membres permanents (comme la France et la Chine). L'Allemagne, le Japon et l'Inde ne le sont pas.",
+      "verification": "Membres permanents : États-Unis, Russie, Chine, Royaume-Uni, France.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « La France et l'Europe dans le monde » (p. 91)",
+      "consigne": "Choisis la bonne définition.",
+      "enonce": "Qu'est-ce que la zone économique exclusive (ZEE) d'un État ?",
+      "choix": [
+        "Un espace maritime jusqu'à 200 milles marins (370 km) des côtes, où l'État exploite les ressources",
+        "Une zone où les bateaux étrangers sont interdits",
+        "Un port réservé aux marchandises",
+        "Une région qui ne dépend d'aucun État"
+      ],
+      "reponse": "Un espace maritime jusqu'à 200 milles marins (370 km) des côtes, où l'État exploite les ressources",
+      "indice": "Elle s'étend en mer à partir des côtes.",
+      "explication": "La ZEE s'étend jusqu'à 200 milles marins (environ 370 km) des côtes. L'État y exploite les ressources (pêche, pétrole, gaz…), mais les navires étrangers peuvent y passer.",
+      "verification": "Convention des Nations unies sur le droit de la mer (1982) : ZEE jusqu'à 200 milles marins, soit environ 370 km.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-B-006",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « La France et l'Europe dans le monde » (p. 91)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Grâce à l'outre-mer, la France possède la deuxième plus grande ZEE du monde.",
+      "reponse": true,
+      "indice": "Les territoires d'outre-mer sont dans trois océans.",
+      "explication": "Vrai : la ZEE française, très étendue grâce aux territoires d'outre-mer, est la deuxième du monde après celle des États-Unis.",
+      "verification": "France : deuxième ZEE mondiale après les États-Unis (environ 10 à 11 millions de km², selon les sources officielles).",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Choisis le territoire.",
+      "enonce": "Lequel de ces territoires français fait partie de l'Union européenne ?",
+      "choix": [
+        "La Polynésie française",
+        "La Nouvelle-Calédonie",
+        "La Réunion",
+        "Wallis-et-Futuna"
+      ],
+      "reponse": "La Réunion",
+      "indice": "Un seul de ces territoires est un département et une région, comme la Guyane ou la Martinique.",
+      "explication": "La Réunion est une région ultrapériphérique de l'UE, loin de l'Europe. Les trois autres sont des pays et territoires d'outre-mer associés à l'UE sans en faire partie.",
+      "verification": "Régions ultrapériphériques françaises : Guadeloupe, Martinique, Guyane, La Réunion, Mayotte, Saint-Martin ; Polynésie, Nouvelle-Calédonie et Wallis-et-Futuna : PTOM.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-B-008",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La Guyane fait partie de l'Union européenne alors qu'elle est en Amérique du Sud.",
+      "reponse": true,
+      "indice": "Les billets d'euro y circulent.",
+      "explication": "Vrai : la Guyane est un département et une région française, donc un territoire de l'UE, en Amérique du Sud.",
+      "verification": "Guyane : région ultrapériphérique de l'UE (Amérique du Sud, frontières avec le Brésil et le Suriname).",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « La France et l'Europe dans le monde » (p. 91)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que rassemble la Francophonie ?",
+      "choix": [
+        "Des États et des gouvernements qui ont le français en partage",
+        "Les États de l'Union européenne",
+        "Les États qui utilisent l'euro",
+        "Les États du G7"
+      ],
+      "reponse": "Des États et des gouvernements qui ont le français en partage",
+      "indice": "Le mot contient « franco », comme français.",
+      "explication": "L'Organisation internationale de la Francophonie rassemble des États et des gouvernements qui ont en commun l'usage du français ou y sont attachés.",
+      "verification": "OIF : organisation d'États et de gouvernements ayant le français en partage.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-B-010",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Tous les États de l'Union européenne utilisent l'euro.",
+      "reponse": false,
+      "indice": "Pense à la Suède ou à la Pologne.",
+      "explication": "Faux : plusieurs États de l'UE, comme la Suède, le Danemark ou la Pologne, gardent leur propre monnaie.",
+      "verification": "Suède : couronne suédoise ; Danemark : couronne danoise ; Pologne : zloty.",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Choisis le pays.",
+      "enonce": "Parmi ces États de l'UE, lequel n'a pas adopté l'euro ?",
+      "choix": [
+        "Suède",
+        "Allemagne",
+        "Espagne",
+        "Irlande"
+      ],
+      "reponse": "Suède",
+      "indice": "C'est un pays du nord de l'Europe.",
+      "explication": "La Suède a gardé sa couronne. L'Allemagne, l'Espagne et l'Irlande utilisent l'euro.",
+      "verification": "Suède : couronne ; Allemagne, Espagne, Irlande : euro.",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Choisis la bonne définition.",
+      "enonce": "Qu'est-ce que l'espace Schengen ?",
+      "choix": [
+        "Un espace où l'on circule sans contrôle aux frontières entre les États qui en font partie",
+        "Un espace où tous les États ont la même monnaie",
+        "Une zone militaire commune",
+        "Un parlement qui vote les lois européennes"
+      ],
+      "reponse": "Un espace où l'on circule sans contrôle aux frontières entre les États qui en font partie",
+      "indice": "Il concerne la circulation des personnes, pas la monnaie.",
+      "explication": "Dans l'espace Schengen, on passe d'un État à l'autre sans contrôle systématique aux frontières. Il ne se confond ni avec l'UE ni avec la zone euro.",
+      "verification": "Espace Schengen : libre circulation des personnes ; la France en est membre.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-B-013",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-HG-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « La France et l'Europe dans le monde » (p. 91)",
+      "consigne": "Complète la phrase avec les bons mots.",
+      "texte": "La France est membre ___ du Conseil de sécurité de l'ONU et dispose d'un droit de ___.",
+      "etiquettes": [
+        "permanent",
+        "temporaire",
+        "veto",
+        "asile"
+      ],
+      "reponses": [
+        "permanent",
+        "veto"
+      ],
+      "indice": "Le premier mot dit que ce statut ne dure pas qu'un temps limité.",
+      "explication": "La France est membre permanent du Conseil de sécurité de l'ONU, avec un droit de veto.",
+      "verification": "Charte de l'ONU, article 23 : cinq membres permanents, dont la France ; droit de veto.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-B-014",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Range ces États dans l'ordre de leur entrée dans l'Union européenne.",
+      "enonce": "Du plus ancien au plus récent.",
+      "ordre": [
+        "Grèce",
+        "Espagne",
+        "Suède",
+        "Pologne",
+        "Croatie"
+      ],
+      "indice": "Les élargissements ont d'abord touché le sud, puis le nord, puis l'est de l'Europe.",
+      "explication": "La Grèce entre en 1981, l'Espagne en 1986, la Suède en 1995, la Pologne en 2004 et la Croatie en 2013.",
+      "verification": "Adhésions : Grèce 1981, Espagne 1986, Suède 1995, Pologne 2004, Croatie 2013.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-B-015",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Range ces États de l'UE du moins peuplé au plus peuplé.",
+      "enonce": "Du moins peuplé au plus peuplé.",
+      "ordre": [
+        "Malte",
+        "Luxembourg",
+        "Chypre",
+        "Estonie",
+        "Lettonie"
+      ],
+      "indice": "Ces cinq États ont tous moins de deux millions d'habitants.",
+      "explication": "Malte (environ 0,6 million) a moins d'habitants que le Luxembourg (environ 0,7 million), puis viennent Chypre (environ 1 million), l'Estonie (environ 1,4 million) et la Lettonie (environ 1,9 million).",
+      "verification": "Population au 1er janvier 2025 (Eurostat, tps00001, ordre de grandeur) : Malte 0,57 M ; Luxembourg 0,68 M ; Chypre 0,98 M ; Estonie 1,37 M ; Lettonie 1,86 M.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Choisis la ville.",
+      "enonce": "Quelle est la capitale de la Slovénie ?",
+      "choix": [
+        "Bratislava",
+        "Zagreb",
+        "Ljubljana",
+        "Sofia"
+      ],
+      "reponse": "Ljubljana",
+      "indice": "Ne confonds pas avec Bratislava, la capitale de la Slovaquie.",
+      "explication": "La capitale de la Slovénie est Ljubljana. Bratislava est celle de la Slovaquie, Zagreb de la Croatie et Sofia de la Bulgarie.",
+      "verification": "Slovénie : Ljubljana ; Slovaquie : Bratislava ; Croatie : Zagreb ; Bulgarie : Sofia.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-B-017",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Relie chaque État à sa capitale.",
+      "paires": [
+        [
+          "Slovaquie",
+          "Bratislava"
+        ],
+        [
+          "Croatie",
+          "Zagreb"
+        ],
+        [
+          "Bulgarie",
+          "Sofia"
+        ],
+        [
+          "Lituanie",
+          "Vilnius"
+        ],
+        [
+          "Roumanie",
+          "Bucarest"
+        ],
+        [
+          "Lettonie",
+          "Riga"
+        ]
+      ],
+      "indice": "Quatre de ces pays sont au bord de la mer Baltique ou de la mer Noire.",
+      "explication": "Bratislava est la capitale de la Slovaquie, Zagreb de la Croatie, Sofia de la Bulgarie, Vilnius de la Lituanie, Bucarest de la Roumanie et Riga de la Lettonie.",
+      "verification": "Capitales : Bratislava, Zagreb, Sofia, Vilnius, Bucarest, Riga.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-B-018",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Écris le nom de la capitale.",
+      "enonce": "Quelle est la capitale de la Hongrie ?",
+      "reponse": "Budapest",
+      "reponsesAcceptees": [
+        "Budapest",
+        "budapest"
+      ],
+      "clavier": "lettres",
+      "indice": "Elle est traversée par le Danube.",
+      "explication": "La capitale de la Hongrie est Budapest.",
+      "verification": "Hongrie : capitale Budapest.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Choisis le pays.",
+      "enonce": "L'Eurométropole Lille–Courtrai–Tournai est une région transfrontalière entre la France et quel pays ?",
+      "choix": [
+        "La Belgique",
+        "L'Allemagne",
+        "La Suisse",
+        "L'Espagne"
+      ],
+      "reponse": "La Belgique",
+      "indice": "Courtrai et Tournai sont des villes de ce pays voisin du Nord.",
+      "explication": "L'Eurométropole Lille-Kortrijk-Tournai s'étend des deux côtés de la frontière franco-belge.",
+      "verification": "Eurométropole Lille-Kortrijk-Tournai : groupement de coopération franco-belge (2008).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P09-B-020",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 3 « L'Union européenne, un nouveau territoire de référence et d'appartenance » (p. 91)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les députés du Parlement européen sont élus par les citoyens des États membres.",
+      "reponse": true,
+      "indice": "Les citoyens votent tous les cinq ans.",
+      "explication": "Vrai : depuis 1979, les citoyens de l'Union élisent directement le Parlement européen, tous les cinq ans.",
+      "verification": "Élection du Parlement européen au suffrage universel direct depuis 1979, mandat de 5 ans.",
+      "chronoSecondes": 10,
+      "statut": "relu"
+    }
+  ]
+}
