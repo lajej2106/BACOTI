@@ -1,0 +1,1188 @@
+{
+  "plateau": {
+    "id": "3e-maths-statistiques-probabilites",
+    "titre": "Statistiques et probabilités",
+    "niveau": "3e",
+    "matiere": "maths",
+    "attendus": [
+      "3E-MA-14",
+      "3E-MA-15",
+      "3E-MA-16",
+      "3E-MA-17",
+      "3E-MA-18",
+      "3E-MA-40"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-MA-P07-N-001",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-40",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la moyenne.",
+      "enonce": "Quelle est la moyenne de la série 4 ; 8 ; 12 ; 16 ; 10 ?",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "calcul",
+      "indice": "Additionne toutes les valeurs, puis divise par le nombre de valeurs.",
+      "explication": "On additionne les 5 valeurs (50), puis on divise par 5 : la moyenne est 10.",
+      "verification": "4 + 8 + 12 + 16 + 10 = 50 ; 50 ÷ 5 = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-N-002",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-15",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule l'étendue.",
+      "enonce": "Quelle est l'étendue de la série 12 ; 7 ; 15 ; 9 ?",
+      "reponse": "8",
+      "reponsesAcceptees": [
+        "8"
+      ],
+      "clavier": "calcul",
+      "indice": "L'étendue compare la plus grande et la plus petite valeur, pas la première et la dernière.",
+      "explication": "La plus grande valeur est 15, la plus petite est 7 : l'étendue est 15 − 7 = 8.",
+      "verification": "max = 15, min = 7 ; 15 − 7 = 8.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-40",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la médiane.",
+      "enonce": "Quelle est la médiane de la série 4 ; 9 ; 2 ; 11 ; 6 ?",
+      "choix": [
+        "2",
+        "6",
+        "6,4",
+        "9"
+      ],
+      "reponse": "6",
+      "indice": "Commence par ranger les valeurs dans l'ordre croissant.",
+      "explication": "Rangée, la série est 2 ; 4 ; 6 ; 9 ; 11. Il y a 5 valeurs : la médiane est la 3e, soit 6. (6,4 est la moyenne.)",
+      "verification": "Rangée : 2 ; 4 ; 6 ; 9 ; 11, 3e valeur sur 5 = 6 ; moyenne = 32 ÷ 5 = 6,4 ; la 3e valeur de la série non rangée est 2.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-N-004",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-40",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la médiane.",
+      "enonce": "Série de 6 valeurs : 3 ; 5 ; 8 ; 10 ; 12 ; 20. Quand l'effectif est pair, la médiane est la moyenne des deux valeurs du milieu. Quelle est la médiane ?",
+      "reponse": "9",
+      "reponsesAcceptees": [
+        "9"
+      ],
+      "clavier": "calcul",
+      "indice": "Repère les deux valeurs du milieu (3e et 4e), puis calcule leur moyenne.",
+      "explication": "Les deux valeurs du milieu sont 8 et 10 ; leur moyenne est (8 + 10) ÷ 2 = 9.",
+      "verification": "6 valeurs déjà rangées : 3e = 8, 4e = 10 ; (8 + 10) ÷ 2 = 9.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-16",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis l'effectif total.",
+      "enonce": "Notes d'une classe : la note 12 a été obtenue par 3 élèves, la note 14 par 5 élèves, la note 15 par 2 élèves. Quel est l'effectif total ?",
+      "choix": [
+        "10",
+        "3",
+        "41",
+        "5"
+      ],
+      "reponse": "10",
+      "indice": "L'effectif total est le nombre d'élèves, pas la somme des notes.",
+      "explication": "On additionne les effectifs : 3 + 5 + 2 = 10 élèves. (41 est la somme des trois notes, qui ne répond pas à la question.)",
+      "verification": "3 + 5 + 2 = 10 ; 12 + 14 + 15 = 41 (piège).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-N-006",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-16",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la fréquence en pourcentage.",
+      "enonce": "Dans une classe de 24 élèves, 6 portent des lunettes. Quelle est la fréquence des élèves à lunettes, en pourcentage ?",
+      "reponse": "25",
+      "reponsesAcceptees": [
+        "25"
+      ],
+      "clavier": "calcul",
+      "indice": "Fréquence = effectif ÷ effectif total.",
+      "explication": "La fréquence est 6 ÷ 24 = 1/4 = 0,25, soit 25 %.",
+      "verification": "6 ÷ 24 = 0,25 = 25 %.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-40",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La moyenne de la série 2 ; 4 ; 9 est 5.",
+      "reponse": true,
+      "indice": "Additionne les valeurs puis divise par 3.",
+      "explication": "2 + 4 + 9 = 15 et 15 ÷ 3 = 5 : c'est vrai.",
+      "verification": "15 ÷ 3 = 5.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-15",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'étendue de la série 5 ; 9 ; 14 ; 3 est 9.",
+      "reponse": false,
+      "indice": "Cherche la plus grande valeur et la plus petite.",
+      "explication": "La plus grande valeur est 14, la plus petite est 3 : l'étendue est 14 − 3 = 11, pas 9.",
+      "verification": "14 − 3 = 11 ≠ 9.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-17",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Donne la probabilité sous forme irréductible.",
+      "enonce": "Une urne contient 3 boules rouges, 5 vertes et 2 jaunes, indiscernables au toucher. On tire une boule au hasard. Quelle est la probabilité d'obtenir une boule verte ?",
+      "choix": [
+        "1/2",
+        "1/5",
+        "5/3",
+        "3/10"
+      ],
+      "reponse": "1/2",
+      "indice": "Nombre de cas favorables sur nombre de cas possibles, puis simplifie.",
+      "explication": "Il y a 5 boules vertes sur 10 boules : 5/10 = 1/2.",
+      "verification": "3 + 5 + 2 = 10 boules ; 5/10 = 1/2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-N-010",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-17",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Donne la probabilité (fraction irréductible ou nombre décimal).",
+      "enonce": "On lance un dé équilibré à 6 faces. Quelle est la probabilité d'obtenir un nombre pair ? Réponds par une fraction irréductible ou un nombre décimal.",
+      "reponse": "1/2",
+      "reponsesAcceptees": [
+        "1/2",
+        "0,5"
+      ],
+      "clavier": "calcul",
+      "indice": "Combien de faces portent un nombre pair ?",
+      "explication": "Les faces paires sont 2, 4, 6 : 3 cas sur 6, soit 3/6 = 1/2.",
+      "verification": "3/6 = 1/2 = 0,5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-N-011",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-17",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Donne la probabilité (fraction irréductible).",
+      "enonce": "On lance un dé équilibré à 6 faces. Quelle est la probabilité d'obtenir 5 ? Réponds par une fraction irréductible.",
+      "reponse": "1/6",
+      "reponsesAcceptees": [
+        "1/6"
+      ],
+      "clavier": "calcul",
+      "indice": "Une seule face porte le 5.",
+      "explication": "Un cas favorable sur 6 cas possibles : 1/6.",
+      "verification": "1 cas sur 6 ; 1/6 est déjà irréductible.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-17",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Donne la probabilité sous forme irréductible.",
+      "enonce": "On lance un dé équilibré à 6 faces. Quelle est la probabilité d'obtenir un multiple de 3 ?",
+      "choix": [
+        "1/3",
+        "1/2",
+        "1/6",
+        "2/3"
+      ],
+      "reponse": "1/3",
+      "indice": "Quels nombres de 1 à 6 sont des multiples de 3 ?",
+      "explication": "Les multiples de 3 sont 3 et 6 : 2 cas sur 6, soit 2/6 = 1/3.",
+      "verification": "2/6 = 1/3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-N-013",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-MA-40",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Range chaque phrase dans la bonne case : étendue, médiane ou moyenne.",
+      "bacs": [
+        "Étendue",
+        "Médiane",
+        "Moyenne"
+      ],
+      "cartes": [
+        {
+          "texte": "Plus grande valeur − plus petite valeur",
+          "bac": "Étendue"
+        },
+        {
+          "texte": "Mesure l'écart entre les valeurs extrêmes",
+          "bac": "Étendue"
+        },
+        {
+          "texte": "Somme des valeurs divisée par l'effectif total",
+          "bac": "Moyenne"
+        },
+        {
+          "texte": "On additionne toutes les valeurs",
+          "bac": "Moyenne"
+        },
+        {
+          "texte": "La moitié des valeurs lui sont inférieures ou égales",
+          "bac": "Médiane"
+        },
+        {
+          "texte": "Pour 7 valeurs rangées, c'est la 4e valeur",
+          "bac": "Médiane"
+        }
+      ],
+      "indice": "Pense à la façon de la calculer.",
+      "explication": "L'étendue utilise la plus grande et la plus petite valeur, la moyenne utilise la somme, la médiane partage la série rangée en deux groupes de même effectif.",
+      "verification": "Définitions du cycle 4 : étendue = max − min ; moyenne = somme ÷ effectif ; médiane = valeur qui partage la série ordonnée en deux groupes de même effectif.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-N-014",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-MA-17",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Une probabilité est un nombre entre 0 et 1. Classe chaque nombre.",
+      "bacs": [
+        "Peut être une probabilité",
+        "Ne peut pas être une probabilité"
+      ],
+      "cartes": [
+        {
+          "texte": "0,3",
+          "bac": "Peut être une probabilité"
+        },
+        {
+          "texte": "5/4",
+          "bac": "Ne peut pas être une probabilité"
+        },
+        {
+          "texte": "−0,2",
+          "bac": "Ne peut pas être une probabilité"
+        },
+        {
+          "texte": "1",
+          "bac": "Peut être une probabilité"
+        },
+        {
+          "texte": "7/10",
+          "bac": "Peut être une probabilité"
+        },
+        {
+          "texte": "3/2",
+          "bac": "Ne peut pas être une probabilité"
+        }
+      ],
+      "indice": "Une probabilité n'est jamais négative ni plus grande que 1.",
+      "explication": "0,3, 1 et 7/10 sont compris entre 0 et 1. 5/4 = 1,25 et 3/2 = 1,5 dépassent 1, et −0,2 est négatif.",
+      "verification": "5/4 = 1,25 > 1 ; 3/2 = 1,5 > 1 ; −0,2 < 0 ; 0 ≤ 0,3 ; 7/10 = 0,7 ≤ 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-N-015",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-MA-40",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Range la série 9 ; 2 ; 7 ; 4 ; 11 dans l'ordre croissant.",
+      "ordre": [
+        "2",
+        "4",
+        "7",
+        "9",
+        "11"
+      ],
+      "indice": "Cherche la plus petite valeur, puis la suivante.",
+      "explication": "Dans l'ordre croissant : 2 ; 4 ; 7 ; 9 ; 11. La médiane est alors la 3e valeur, 7.",
+      "verification": "2 < 4 < 7 < 9 < 11 ; les 5 valeurs 9, 2, 7, 4, 11 sont toutes présentes.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-N-016",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-MA-17",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Range ces événements du moins probable au plus probable (dé équilibré à 6 faces).",
+      "ordre": [
+        "Obtenir 7",
+        "Obtenir 6",
+        "Obtenir un nombre pair",
+        "Obtenir un nombre inférieur à 7"
+      ],
+      "indice": "Calcule la probabilité de chaque événement.",
+      "explication": "Obtenir 7 est impossible (0), obtenir 6 a la probabilité 1/6, un nombre pair 3/6 = 1/2, un nombre inférieur à 7 est certain (1).",
+      "verification": "P = 0 ; 1/6 ; 1/2 ; 6/6 = 1, et 0 < 1/6 < 1/2 < 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-18",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis le bon nombre.",
+      "enonce": "On lance 1 000 fois une pièce équilibrée. Plus on lance, plus la fréquence de « face » se rapproche de la probabilité d'obtenir face. Quelle est cette probabilité ?",
+      "choix": [
+        "0,5",
+        "0,25",
+        "1",
+        "0,1"
+      ],
+      "reponse": "0,5",
+      "indice": "Une pièce équilibrée a deux faces qui ont autant de chances d'apparaître.",
+      "explication": "La probabilité de face est 1/2 = 0,5 ; la fréquence observée se stabilise autour de 0,5 quand le nombre de lancers est grand.",
+      "verification": "Deux issues équiprobables : 1/2 = 0,5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-N-018",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-18",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Si on lance 10 fois une pièce équilibrée, on obtient toujours exactement 5 fois face.",
+      "reponse": false,
+      "indice": "Pense à ce qui se passe sur un petit nombre de lancers.",
+      "explication": "Sur peu de lancers, la fréquence peut être éloignée de 0,5. Elle se stabilise seulement quand le nombre de lancers devient grand.",
+      "verification": "Le programme parle de stabilisation des fréquences pour un grand nombre d'expériences, pas d'un résultat exact à chaque série.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-14",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Lis l'histogramme décrit.",
+      "enonce": "Un histogramme a des classes de même amplitude 10, et la hauteur de chaque barre est l'effectif : [0 ; 10[ : 4 ; [10 ; 20[ : 9 ; [20 ; 30[ : 7. Quelle classe contient le plus de valeurs ?",
+      "choix": [
+        "[0 ; 10[",
+        "[10 ; 20[",
+        "[20 ; 30["
+      ],
+      "reponse": "[10 ; 20[",
+      "indice": "La barre la plus haute est celle de la classe qui contient le plus de valeurs.",
+      "explication": "La barre la plus haute est 9, celle de [10 ; 20[.",
+      "verification": "9 > 7 > 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-14",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Lis le tableau.",
+      "enonce": "Tailles des élèves d'une classe (classes de même amplitude 10 cm) : [150 ; 160[ : 5 élèves ; [160 ; 170[ : 11 élèves ; [170 ; 180[ : 4 élèves. Combien d'élèves mesurent moins de 170 cm ?",
+      "reponse": "16",
+      "reponsesAcceptees": [
+        "16"
+      ],
+      "clavier": "calcul",
+      "indice": "Quelles classes sont entièrement en dessous de 170 cm ?",
+      "explication": "Il faut additionner les classes [150 ; 160[ et [160 ; 170[ : 5 + 11 = 16 élèves.",
+      "verification": "5 + 11 = 16 (la classe [170 ; 180[ commence à 170 cm).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-40",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Retrouve la valeur manquante.",
+      "enonce": "Cinq notes : 12 ; 15 ; 9 ; x ; 14. La moyenne est 12. Quelle est la valeur de x ?",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "calcul",
+      "indice": "La somme des 5 notes vaut 5 fois la moyenne.",
+      "explication": "Somme = 5 × 12 = 60. Les quatre notes connues font 12 + 15 + 9 + 14 = 50, donc x = 60 − 50 = 10.",
+      "verification": "5 × 12 = 60 ; 12 + 15 + 9 + 14 = 50 ; x = 10 ; contrôle : (50 + 10) ÷ 5 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-16",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la moyenne (virgule pour les décimaux).",
+      "enonce": "Note 8 : 2 élèves ; note 12 : 5 élèves ; note 15 : 3 élèves. Quelle est la moyenne de la classe ?",
+      "reponse": "12,1",
+      "reponsesAcceptees": [
+        "12,1"
+      ],
+      "clavier": "calcul",
+      "indice": "Multiplie chaque note par son effectif avant d'additionner.",
+      "explication": "8 × 2 + 12 × 5 + 15 × 3 = 16 + 60 + 45 = 121, divisé par 10 élèves : 12,1.",
+      "verification": "16 + 60 + 45 = 121 ; 2 + 5 + 3 = 10 ; 121 ÷ 10 = 12,1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-40",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Donne la médiane.",
+      "enonce": "Pointures de 20 élèves : 36 : 3 élèves ; 37 : 5 ; 38 : 6 ; 39 : 4 ; 40 : 2. Quand l'effectif est pair, la médiane est la moyenne des deux valeurs du milieu (10e et 11e). Quelle est la médiane ?",
+      "reponse": "38",
+      "reponsesAcceptees": [
+        "38"
+      ],
+      "clavier": "calcul",
+      "indice": "Cumule les effectifs pour repérer la 10e et la 11e valeur.",
+      "explication": "Effectifs cumulés : 3, 8, 14. Les 9e à 14e valeurs valent 38, donc les 10e et 11e aussi : la médiane est 38.",
+      "verification": "3 + 5 + 6 + 4 + 2 = 20 ; 3 + 5 = 8 < 10 ; 3 + 5 + 6 = 14 ≥ 11 ; (38 + 38) ÷ 2 = 38.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-40",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Donne la médiane (virgule pour les décimaux).",
+      "enonce": "Série : 12 ; 7 ; 15 ; 9 ; 20 ; 4. Quand l'effectif est pair, la médiane est la moyenne des deux valeurs du milieu. Quelle est la médiane ?",
+      "reponse": "10,5",
+      "reponsesAcceptees": [
+        "10,5"
+      ],
+      "clavier": "calcul",
+      "indice": "Range d'abord la série.",
+      "explication": "Rangée : 4 ; 7 ; 9 ; 12 ; 15 ; 20. Les valeurs du milieu sont 9 et 12 : (9 + 12) ÷ 2 = 10,5.",
+      "verification": "(9 + 12) ÷ 2 = 21 ÷ 2 = 10,5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-15",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Compare les deux séries.",
+      "enonce": "Série A : 10 ; 10 ; 10 ; 10. Série B : 2 ; 8 ; 12 ; 18. Quelle affirmation est vraie ?",
+      "choix": [
+        "Même moyenne et même étendue",
+        "Même moyenne mais étendues différentes",
+        "Même étendue mais moyennes différentes",
+        "Ni la même moyenne ni la même étendue"
+      ],
+      "reponse": "Même moyenne mais étendues différentes",
+      "indice": "Calcule la moyenne et l'étendue de chaque série.",
+      "explication": "Moyenne de A : 10 ; moyenne de B : 40 ÷ 4 = 10. Étendue de A : 0 ; étendue de B : 18 − 2 = 16. La moyenne seule ne dit pas si les valeurs sont dispersées.",
+      "verification": "A : 40 ÷ 4 = 10, 10 − 10 = 0 ; B : 2 + 8 + 12 + 18 = 40, 40 ÷ 4 = 10, 18 − 2 = 16.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-16",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la fréquence en pourcentage.",
+      "enonce": "Sur 40 élèves, 14 viennent à vélo. Quelle est la fréquence des élèves venant à vélo, en pourcentage ?",
+      "reponse": "35",
+      "reponsesAcceptees": [
+        "35"
+      ],
+      "clavier": "calcul",
+      "indice": "Divise l'effectif par l'effectif total.",
+      "explication": "14 ÷ 40 = 0,35, soit 35 %.",
+      "verification": "14 ÷ 40 = 0,35 = 35 %.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-16",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Donne la fréquence (fraction irréductible ou nombre décimal).",
+      "enonce": "Sur 30 élèves, 18 sont demi-pensionnaires. Quelle est leur fréquence ? Réponds par une fraction irréductible ou un nombre décimal.",
+      "reponse": "3/5",
+      "reponsesAcceptees": [
+        "3/5",
+        "0,6"
+      ],
+      "clavier": "calcul",
+      "indice": "Écris 18/30 puis simplifie par le plus grand diviseur commun.",
+      "explication": "18/30 = 3/5 en divisant par 6.",
+      "verification": "18 ÷ 6 = 3 ; 30 ÷ 6 = 5 ; 3/5 = 0,6.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-14",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Interprète l'histogramme décrit.",
+      "enonce": "Un histogramme a des classes de même amplitude 5 ; hauteur = effectif : [0 ; 5[ : 6 ; [5 ; 10[ : 14 ; [10 ; 15[ : 10 ; [15 ; 20[ : 10. Quelle est la fréquence de la classe [5 ; 10[ ?",
+      "choix": [
+        "35 %",
+        "14 %",
+        "25 %",
+        "40 %"
+      ],
+      "reponse": "35 %",
+      "indice": "Calcule d'abord l'effectif total.",
+      "explication": "Effectif total : 6 + 14 + 10 + 10 = 40. Fréquence : 14 ÷ 40 = 0,35 = 35 %.",
+      "verification": "6 + 14 + 10 + 10 = 40 ; 14 ÷ 40 = 0,35 ; 25 % = 10/40 (autre classe).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-17",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Donne la probabilité (fraction irréductible).",
+      "enonce": "Une urne contient 4 boules rouges, 3 bleues et 5 vertes. On tire une boule au hasard. Quelle est la probabilité de ne pas obtenir une boule rouge ? Réponds par une fraction irréductible.",
+      "reponse": "2/3",
+      "reponsesAcceptees": [
+        "2/3"
+      ],
+      "clavier": "calcul",
+      "indice": "Utilise l'événement contraire : 1 − P(rouge).",
+      "explication": "P(rouge) = 4/12 = 1/3, donc P(pas rouge) = 1 − 1/3 = 2/3 (ou 8 boules sur 12 : 8/12 = 2/3).",
+      "verification": "4 + 3 + 5 = 12 ; 8/12 = 2/3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-B-010",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-17",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Donne la probabilité (fraction irréductible).",
+      "enonce": "On lance deux dés équilibrés à 6 faces et on additionne les résultats. Quelle est la probabilité d'obtenir une somme égale à 7 ? Réponds par une fraction irréductible.",
+      "reponse": "1/6",
+      "reponsesAcceptees": [
+        "1/6"
+      ],
+      "clavier": "calcul",
+      "indice": "Dresse le tableau à double entrée : 36 cases, toutes équiprobables.",
+      "explication": "La somme 7 apparaît dans 6 cases : (1,6) (2,5) (3,4) (4,3) (5,2) (6,1). Donc 6/36 = 1/6.",
+      "verification": "6 couples sur 6 × 6 = 36 ; 6/36 = 1/6.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-B-011",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-17",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Donne la probabilité (fraction irréductible).",
+      "enonce": "On lance deux dés équilibrés à 6 faces et on additionne les résultats. Quelle est la probabilité d'obtenir une somme égale à 9 ? Réponds par une fraction irréductible.",
+      "reponse": "1/9",
+      "reponsesAcceptees": [
+        "1/9"
+      ],
+      "clavier": "calcul",
+      "indice": "Cherche les couples dont la somme vaut 9 dans le tableau à double entrée.",
+      "explication": "Couples : (3,6) (4,5) (5,4) (6,3), soit 4 cas sur 36 : 4/36 = 1/9.",
+      "verification": "4 couples ; 4/36 = 1/9.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-B-012",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-17",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Donne la probabilité (fraction irréductible).",
+      "enonce": "On lance deux dés équilibrés à 6 faces. Quelle est la probabilité d'obtenir au moins un 6 ? Réponds par une fraction irréductible (pense à l'événement contraire).",
+      "reponse": "11/36",
+      "reponsesAcceptees": [
+        "11/36"
+      ],
+      "clavier": "calcul",
+      "indice": "Compte les cas où il n'y a aucun 6.",
+      "explication": "Aucun 6 : 5 × 5 = 25 cas sur 36. Au moins un 6 : 36 − 25 = 11 cas, soit 11/36.",
+      "verification": "36 − 25 = 11 ; 11/36 est irréductible (11 est premier et ne divise pas 36).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-B-013",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-17",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Donne la probabilité (fraction irréductible).",
+      "enonce": "Une urne contient 1 boule bleue et 2 boules violettes. On tire une boule, on la remet, puis on en tire une seconde. Quelle est la probabilité d'obtenir 2 boules violettes ? Réponds par une fraction irréductible.",
+      "reponse": "4/9",
+      "reponsesAcceptees": [
+        "4/9"
+      ],
+      "clavier": "calcul",
+      "indice": "Avec remise, il y a 3 × 3 = 9 couples possibles.",
+      "explication": "Les 2 violettes peuvent sortir de 2 × 2 = 4 façons sur 9 couples possibles : 4/9.",
+      "verification": "2 × 2 = 4 ; 3 × 3 = 9 ; 4/9 (et non 2/3 + 2/3).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-B-014",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-17",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Donne la probabilité (fraction irréductible).",
+      "enonce": "Une urne contient 3 boules rouges et 2 noires. On tire une boule, on la remet, puis on en tire une seconde. Quelle est la probabilité d'obtenir 2 boules de la même couleur ? Réponds par une fraction irréductible.",
+      "reponse": "13/25",
+      "reponsesAcceptees": [
+        "13/25"
+      ],
+      "clavier": "calcul",
+      "indice": "Compte séparément « 2 rouges » et « 2 noires » dans le tableau de 5 × 5 cases.",
+      "explication": "2 rouges : 3 × 3 = 9 cas ; 2 noires : 2 × 2 = 4 cas ; total 13 cas sur 25 : 13/25.",
+      "verification": "9 + 4 = 13 ; 5 × 5 = 25 ; 13 est premier, donc la fraction est irréductible.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-B-015",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-17",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Donne la probabilité (fraction irréductible ou nombre décimal).",
+      "enonce": "On lance une pièce équilibrée deux fois. Quelle est la probabilité d'obtenir au moins une fois pile ? Réponds par une fraction irréductible ou un nombre décimal.",
+      "reponse": "3/4",
+      "reponsesAcceptees": [
+        "3/4",
+        "0,75"
+      ],
+      "clavier": "calcul",
+      "indice": "Compte les cas où l'on n'obtient jamais pile.",
+      "explication": "Il y a 4 issues : PP, PF, FP, FF. Seule FF n'a pas de pile : 3 cas sur 4, soit 3/4.",
+      "verification": "1 − 1/4 = 3/4 = 0,75.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-18",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la meilleure estimation.",
+      "enonce": "Un dé truqué est lancé 5 000 fois et donne 1 250 fois le 6. Quelle estimation de la probabilité d'obtenir un 6 avec ce dé est la plus raisonnable ?",
+      "choix": [
+        "0,25",
+        "0,2",
+        "1/6",
+        "0,125"
+      ],
+      "reponse": "0,25",
+      "indice": "Calcule la fréquence observée du 6.",
+      "explication": "La fréquence est 1 250 ÷ 5 000 = 0,25. Pour un grand nombre de lancers, elle est proche de la probabilité. (1/6 serait la probabilité d'un dé équilibré.)",
+      "verification": "1 250 ÷ 5 000 = 0,25.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-18",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un événement de probabilité 0,3 se produit toujours exactement 3 fois sur 10 expériences.",
+      "reponse": false,
+      "indice": "Pense à la différence entre une probabilité et un résultat observé.",
+      "explication": "La probabilité décrit ce qui se passe en moyenne sur un grand nombre d’expériences, pas sur chaque série de 10.",
+      "verification": "Stabilisation des fréquences : seulement pour de grands nombres d'expériences.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-B-018",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-MA-17",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Les issues sont-elles équiprobables ?",
+      "bacs": [
+        "Équiprobables",
+        "Pas équiprobables"
+      ],
+      "cartes": [
+        {
+          "texte": "Numéro obtenu avec un dé équilibré à 6 faces",
+          "bac": "Équiprobables"
+        },
+        {
+          "texte": "Pile ou face avec une pièce équilibrée",
+          "bac": "Équiprobables"
+        },
+        {
+          "texte": "Numéro d'une boule tirée parmi 10 boules numérotées de 1 à 10, indiscernables",
+          "bac": "Équiprobables"
+        },
+        {
+          "texte": "Somme obtenue avec deux dés équilibrés",
+          "bac": "Pas équiprobables"
+        },
+        {
+          "texte": "Rouge ou noire dans une urne de 1 rouge et 9 noires",
+          "bac": "Pas équiprobables"
+        },
+        {
+          "texte": "Nombre de piles obtenus en 2 lancers (0, 1 ou 2)",
+          "bac": "Pas équiprobables"
+        }
+      ],
+      "indice": "Les issues sont équiprobables si chacune a la même probabilité.",
+      "explication": "La somme 7 est plus probable (6/36) que la somme 2 (1/36). Dans l'urne 1 rouge / 9 noires, rouge a 1/10 de chances. Avec 2 lancers : 0 pile 1/4, 1 pile 1/2, 2 piles 1/4.",
+      "verification": "Somme de deux dés : 6/36 pour 7 et 1/36 pour 2 ; urne : 1/10 et 9/10 ; piles sur 2 lancers : 1/4, 2/4, 1/4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-B-019",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-MA-40",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Remets dans l'ordre les étapes pour calculer la médiane d'une série de 6 valeurs.",
+      "ordre": [
+        "Ranger les valeurs dans l'ordre croissant",
+        "Repérer la 3e et la 4e valeur",
+        "Calculer la moyenne de ces deux valeurs",
+        "Conclure : cette moyenne est la médiane"
+      ],
+      "indice": "Il faut ranger avant de repérer le milieu.",
+      "explication": "On range la série, on repère les deux valeurs du milieu (la 3e et la 4e pour 6 valeurs), on calcule leur moyenne : c'est la médiane.",
+      "verification": "Effectif pair 6 : médiane = moyenne de la 3e et de la 4e valeur de la série rangée.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-B-020",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-MA-15",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Range ces séries de la plus petite à la plus grande étendue.",
+      "ordre": [
+        "5 ; 5 ; 5",
+        "3 ; 4 ; 6",
+        "2 ; 9 ; 4",
+        "1 ; 10"
+      ],
+      "indice": "Calcule l'étendue de chaque série : max − min.",
+      "explication": "Étendues : 0, 3, 7 et 9.",
+      "verification": "5 − 5 = 0 ; 6 − 3 = 3 ; 9 − 2 = 7 ; 10 − 1 = 9.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-F-001",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-16",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), partie « Statistiques et probabilités » (copie annotée de l'académie de Bordeaux, juin 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule l'écart type.",
+      "enonce": "L'écart type est la racine carrée de la moyenne des carrés des écarts à la moyenne. Série : 2 ; 4 ; 4 ; 4 ; 5 ; 5 ; 7 ; 9. Quel est son écart type ?",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "calcul",
+      "indice": "Calcule d'abord la moyenne, puis les écarts à la moyenne, élevés au carré.",
+      "explication": "Moyenne : 40 ÷ 8 = 5. Carrés des écarts : 9 ; 1 ; 1 ; 1 ; 0 ; 0 ; 4 ; 16, somme 32. Moyenne des carrés : 32 ÷ 8 = 4. Racine : 2.",
+      "verification": "2+4+4+4+5+5+7+9 = 40 ; 40/8 = 5 ; 9+1+1+1+0+0+4+16 = 32 ; 32/8 = 4 ; √4 = 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-16",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), partie « Statistiques et probabilités » (copie annotée de l'académie de Bordeaux, juin 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule l'écart type.",
+      "enonce": "L'écart type est la racine carrée de la moyenne des carrés des écarts à la moyenne. Série : 3 ; 3 ; 9 ; 9. Quel est son écart type ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "calcul",
+      "indice": "Calcule la moyenne : chaque valeur est à la même distance d'elle.",
+      "explication": "Moyenne : 24 ÷ 4 = 6. Chaque valeur est à 3 de la moyenne, carrés 9 ; moyenne des carrés 9 ; racine 3.",
+      "verification": "3+3+9+9 = 24 ; 24/4 = 6 ; écarts ±3 ; (9+9+9+9)/4 = 9 ; √9 = 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-16",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), partie « Statistiques et probabilités » (copie annotée de l'académie de Bordeaux, juin 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Compare la dispersion.",
+      "enonce": "Quelle série a l'écart type le plus petit ?",
+      "choix": [
+        "5 ; 5 ; 5 ; 5",
+        "4 ; 6 ; 4 ; 6",
+        "1 ; 9 ; 1 ; 9",
+        "0 ; 10 ; 0 ; 10"
+      ],
+      "reponse": "5 ; 5 ; 5 ; 5",
+      "indice": "L'écart type mesure à quel point les valeurs s'éloignent de la moyenne.",
+      "explication": "Les quatre séries ont pour moyenne 5. La première a toutes ses valeurs égales à la moyenne : écart type 0. Les autres valent 1, 4 et 5.",
+      "verification": "Moyennes toutes 5 ; écarts ±0, ±1, ±4, ±5 donc écarts types 0, 1, 4, 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-F-004",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-16",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), partie « Statistiques et probabilités » (copie annotée de l'académie de Bordeaux, juin 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Si on ajoute 10 à chaque valeur d'une série, sa moyenne augmente de 10.",
+      "reponse": true,
+      "indice": "Écris la moyenne comme somme ÷ effectif.",
+      "explication": "Chaque valeur augmente de 10 : la somme augmente de 10 × n, donc la moyenne augmente de 10 (linéarité de la moyenne).",
+      "verification": "Somme/n + 10n/n = moyenne + 10 ; exemple : 2 ; 4 de moyenne 3 devient 12 ; 14 de moyenne 13.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-16",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), partie « Statistiques et probabilités » (copie annotée de l'académie de Bordeaux, juin 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Applique la linéarité de la moyenne.",
+      "enonce": "Une série a pour moyenne 12. On multiplie chaque valeur par 3, puis on ajoute 2. Quelle est la nouvelle moyenne ?",
+      "reponse": "38",
+      "reponsesAcceptees": [
+        "38"
+      ],
+      "clavier": "calcul",
+      "indice": "La moyenne subit la même transformation que les valeurs.",
+      "explication": "12 × 3 + 2 = 38.",
+      "verification": "Linéarité de la moyenne : m' = 3 × 12 + 2 = 38.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-F-006",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-14",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), partie « Statistiques et probabilités » (copie annotée de l'académie de Bordeaux, juin 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la moyenne par classes.",
+      "enonce": "Classes de même amplitude, valeurs réparties uniformément dans chaque classe (on prend le centre) : [0 ; 10[ : 4 valeurs ; [10 ; 20[ : 6 ; [20 ; 30[ : 10. Quelle est la moyenne ?",
+      "reponse": "18",
+      "reponsesAcceptees": [
+        "18"
+      ],
+      "clavier": "calcul",
+      "indice": "Multiplie le centre de chaque classe par son effectif.",
+      "explication": "Centres : 5, 15, 25. 5 × 4 + 15 × 6 + 25 × 10 = 20 + 90 + 250 = 360 ; 360 ÷ 20 = 18.",
+      "verification": "4 + 6 + 10 = 20 ; 20 + 90 + 250 = 360 ; 360/20 = 18.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-F-007",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-14",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), partie « Statistiques et probabilités » (copie annotée de l'académie de Bordeaux, juin 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la moyenne par classes.",
+      "enonce": "Tailles en cm (centre de classe) : [150 ; 160[ : 4 élèves ; [160 ; 170[ : 6 ; [170 ; 180[ : 10. Quelle est la taille moyenne estimée ?",
+      "reponse": "168",
+      "reponsesAcceptees": [
+        "168"
+      ],
+      "clavier": "calcul",
+      "indice": "Utilise les centres 155, 165 et 175.",
+      "explication": "155 × 4 + 165 × 6 + 175 × 10 = 620 + 990 + 1 750 = 3 360 ; 3 360 ÷ 20 = 168.",
+      "verification": "620 + 990 + 1750 = 3360 ; 3360/20 = 168.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-16",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), partie « Statistiques et probabilités » (copie annotée de l'académie de Bordeaux, juin 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Trouve la classe médiane.",
+      "enonce": "Classes de même amplitude 5, effectifs : [0 ; 5[ : 8 ; [5 ; 10[ : 10 ; [10 ; 15[ : 15 ; [15 ; 20[ : 7. Quelle classe contient la médiane ?",
+      "choix": [
+        "[0 ; 5[",
+        "[5 ; 10[",
+        "[10 ; 15[",
+        "[15 ; 20["
+      ],
+      "reponse": "[10 ; 15[",
+      "indice": "Cumule les effectifs jusqu'à dépasser la moitié de l'effectif total.",
+      "explication": "Effectif total 40, médiane entre les 20e et 21e valeurs. Effectifs cumulés : 8 ; 18 ; 33 ; 40. Les 19e à 33e valeurs sont dans [10 ; 15[.",
+      "verification": "8 + 10 + 15 + 7 = 40 ; 18 < 20 ≤ 33.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-16",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), partie « Statistiques et probabilités » (copie annotée de l'académie de Bordeaux, juin 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Trouve la classe médiane.",
+      "enonce": "Classes de même amplitude 20, effectifs : [0 ; 20[ : 7 ; [20 ; 40[ : 12 ; [40 ; 60[ : 9 ; [60 ; 80[ : 5. Quelle classe contient la médiane ?",
+      "choix": [
+        "[0 ; 20[",
+        "[20 ; 40[",
+        "[40 ; 60[",
+        "[60 ; 80["
+      ],
+      "reponse": "[20 ; 40[",
+      "indice": "L'effectif total est impair : la médiane est la valeur du milieu.",
+      "explication": "Effectif total 33 : la médiane est la 17e valeur. Cumuls : 7 ; 19 ; 28 ; 33. La 17e valeur est dans [20 ; 40[ (8e à 19e).",
+      "verification": "7 + 12 + 9 + 5 = 33 ; (33 + 1) ÷ 2 = 17 ; 7 < 17 ≤ 19.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-F-010",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-16",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), partie « Statistiques et probabilités » (copie annotée de l'académie de Bordeaux, juin 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule une fréquence conditionnelle (en pourcentage).",
+      "enonce": "Dans un collège de 100 élèves : 30 filles sont demi-pensionnaires et 20 filles sont externes ; 35 garçons sont demi-pensionnaires et 15 garçons sont externes. Parmi les filles, quel pourcentage est demi-pensionnaire ?",
+      "reponse": "60",
+      "reponsesAcceptees": [
+        "60"
+      ],
+      "clavier": "calcul",
+      "indice": "L'ensemble de référence est « les filles », pas les 100 élèves.",
+      "explication": "Il y a 30 + 20 = 50 filles ; 30 sont demi-pensionnaires : 30 ÷ 50 = 0,6, soit 60 %.",
+      "verification": "30/50 = 3/5 = 0,6 = 60 %.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-F-011",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-16",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), partie « Statistiques et probabilités » (copie annotée de l'académie de Bordeaux, juin 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule une fréquence marginale (en pourcentage).",
+      "enonce": "Dans un collège de 100 élèves : 30 filles sont demi-pensionnaires et 20 filles sont externes ; 35 garçons sont demi-pensionnaires et 15 garçons sont externes. Sur l'ensemble des élèves, quel pourcentage est demi-pensionnaire ?",
+      "reponse": "65",
+      "reponsesAcceptees": [
+        "65"
+      ],
+      "clavier": "calcul",
+      "indice": "Additionne les demi-pensionnaires filles et garçons.",
+      "explication": "30 + 35 = 65 demi-pensionnaires sur 100 élèves : 65 %.",
+      "verification": "65/100 = 0,65 = 65 % = 13/20.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-16",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), partie « Statistiques et probabilités » (copie annotée de l'académie de Bordeaux, juin 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis le bon ensemble de référence.",
+      "enonce": "Dans un collège de 100 élèves : 30 filles sont demi-pensionnaires et 20 filles sont externes ; 35 garçons sont demi-pensionnaires et 15 garçons sont externes. Parmi les garçons, quel pourcentage est externe ?",
+      "choix": [
+        "30 %",
+        "15 %",
+        "43 %",
+        "70 %"
+      ],
+      "reponse": "30 %",
+      "indice": "Les garçons sont ton ensemble de référence : combien y en a-t-il ?",
+      "explication": "Il y a 35 + 15 = 50 garçons, dont 15 externes : 15 ÷ 50 = 30 %. (15 % est la part des garçons externes dans tout le collège.)",
+      "verification": "15/50 = 0,3 ; 15/100 = 0,15 ; 15/35 ≈ 0,43 (mauvaise référence : 35 est le nombre de garçons demi-pensionnaires) ; 35/50 = 0,7.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-F-013",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-16",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), partie « Statistiques et probabilités » (copie annotée de l'académie de Bordeaux, juin 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Complète le tableau croisé.",
+      "enonce": "Dans un groupe de 80 élèves, 30 sont des filles et 50 des garçons. En tout, 50 élèves pratiquent un sport, dont 18 filles. Combien de garçons pratiquent un sport ?",
+      "reponse": "32",
+      "reponsesAcceptees": [
+        "32"
+      ],
+      "clavier": "calcul",
+      "indice": "Retrouve d'abord le nombre total de sportifs, puis retire les filles.",
+      "explication": "50 sportifs au total, dont 18 filles : 50 − 18 = 32 garçons sportifs (32 ≤ 50 garçons, c'est cohérent).",
+      "verification": "50 − 18 = 32 ; 32 ≤ 50.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-F-014",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-17",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), partie « Statistiques et probabilités » (copie annotée de l'académie de Bordeaux, juin 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Donne la probabilité conditionnelle (fraction irréductible).",
+      "enonce": "Collège de 100 élèves : 30 filles demi-pensionnaires, 20 filles externes, 35 garçons demi-pensionnaires, 15 garçons externes. On choisit un élève au hasard. Sachant qu'il est demi-pensionnaire, quelle est la probabilité que ce soit une fille ? Réponds par une fraction irréductible.",
+      "reponse": "6/13",
+      "reponsesAcceptees": [
+        "6/13"
+      ],
+      "clavier": "calcul",
+      "indice": "Le nombre de cas possibles se réduit aux demi-pensionnaires.",
+      "explication": "On se limite aux 65 demi-pensionnaires, dont 30 filles : 30/65 = 6/13.",
+      "verification": "30 + 35 = 65 ; 30/65 = 6/13 en divisant par 5 ; 13 est premier.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-F-015",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-17",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), partie « Statistiques et probabilités » (copie annotée de l'académie de Bordeaux, juin 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Donne la probabilité (fraction irréductible).",
+      "enonce": "Une urne contient 4 boules rouges et 6 bleues. On tire deux boules l'une après l'autre, sans remise. Avec un arbre pondéré, quelle est la probabilité de tirer 2 boules rouges ? Réponds par une fraction irréductible.",
+      "reponse": "2/15",
+      "reponsesAcceptees": [
+        "2/15"
+      ],
+      "clavier": "calcul",
+      "indice": "Au 2e tirage, il reste 9 boules, dont 3 rouges.",
+      "explication": "On multiplie les probabilités des branches : 4/10 × 3/9 = 12/90 = 2/15.",
+      "verification": "4/10 × 3/9 = 12/90 = 2/15 (÷ 6).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-F-016",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-17",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), partie « Statistiques et probabilités » (copie annotée de l'académie de Bordeaux, juin 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Donne la probabilité (fraction irréductible).",
+      "enonce": "On lance une pièce équilibrée 3 fois. Quelle est la probabilité d'obtenir exactement une fois face ? Réponds par une fraction irréductible.",
+      "reponse": "3/8",
+      "reponsesAcceptees": [
+        "3/8"
+      ],
+      "clavier": "calcul",
+      "indice": "Dénombre les 8 résultats possibles (arbre à 3 niveaux) puis ceux qui ont un seul face.",
+      "explication": "Il y a 2 × 2 × 2 = 8 résultats équiprobables ; un seul face : FPP, PFP, PPF, soit 3 cas : 3/8.",
+      "verification": "8 issues ; 3 favorables ; 3/8 = 0,375.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-F-017",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-17",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), partie « Statistiques et probabilités » (copie annotée de l'académie de Bordeaux, juin 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Donne la probabilité (fraction irréductible).",
+      "enonce": "Une urne contient 4 boules rouges et 6 bleues. On tire deux boules l'une après l'autre, sans remise. Quelle est la probabilité d'obtenir 2 boules de la même couleur ? Réponds par une fraction irréductible.",
+      "reponse": "7/15",
+      "reponsesAcceptees": [
+        "7/15"
+      ],
+      "clavier": "calcul",
+      "indice": "Additionne la probabilité « 2 rouges » et celle « 2 bleues ».",
+      "explication": "2 rouges : 4/10 × 3/9 = 12/90. 2 bleues : 6/10 × 5/9 = 30/90. Total : 42/90 = 7/15.",
+      "verification": "12/90 + 30/90 = 42/90 = 7/15 (÷ 6).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-F-018",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-17",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), partie « Statistiques et probabilités » (copie annotée de l'académie de Bordeaux, juin 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule P(A ∪ B) (décimal avec une virgule).",
+      "enonce": "Deux événements A et B vérifient P(A) = 0,5 ; P(B) = 0,4 et P(A ∩ B) = 0,2. On sait que P(A ∪ B) + P(A ∩ B) = P(A) + P(B). Calcule P(A ∪ B).",
+      "reponse": "0,7",
+      "reponsesAcceptees": [
+        "0,7"
+      ],
+      "clavier": "calcul",
+      "indice": "Isole P(A ∪ B) dans la relation donnée.",
+      "explication": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B) = 0,5 + 0,4 − 0,2 = 0,7.",
+      "verification": "0,9 − 0,2 = 0,7.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P07-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-17",
+      "source": "Programme de mathématiques de 2de générale et technologique (arrêté du 26 fév. 2026, BO n° 14 du 2 avril 2026), partie « Statistiques et probabilités » (copie annotée de l'académie de Bordeaux, juin 2026)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne probabilité.",
+      "enonce": "Sur 1 000 personnes, 20 sont malades. Parmi les malades, 18 ont un test positif. Parmi les 980 non malades, 49 ont un test positif. On choisit une personne au hasard : sachant que son test est positif, quelle est la probabilité qu'elle soit malade ?",
+      "choix": [
+        "18/67",
+        "18/20",
+        "18/1000",
+        "20/1000"
+      ],
+      "reponse": "18/67",
+      "indice": "Combien de personnes au total ont un test positif ?",
+      "explication": "Tests positifs : 18 + 49 = 67. Parmi eux, 18 sont malades : 18/67 (≈ 0,27). Il ne faut pas confondre avec « test positif sachant malade » (18/20 = 0,9).",
+      "verification": "18 + 49 = 67 ; 18/67 irréductible (67 premier) ; 18/20 = 0,9 est la probabilité inverse.",
+      "statut": "relu"
+    }
+  ]
+}
