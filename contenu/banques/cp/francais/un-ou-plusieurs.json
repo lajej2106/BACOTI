@@ -1,0 +1,1591 @@
+{
+  "plateau": {
+    "id": "cp-francais-un-ou-plusieurs",
+    "titre": "Un ou plusieurs, garçon ou fille",
+    "niveau": "cp",
+    "matiere": "francais",
+    "attendus": [
+      "CP-FR-28",
+      "CP-FR-29",
+      "CP-FR-30",
+      "CP-FR-31",
+      "CP-FR-32"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CP-FR-P07-N-001",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-FR-29",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Trie les mots : « un » ou « une » ?",
+      "consigneOrale": "Pour chaque mot, choisis le petit mot qui va devant : un ou une.",
+      "bacs": [
+        "un",
+        "une"
+      ],
+      "cartes": [
+        {
+          "texte": "🐱 chat",
+          "bac": "un"
+        },
+        {
+          "texte": "🐶 chien",
+          "bac": "un"
+        },
+        {
+          "texte": "⚽ ballon",
+          "bac": "un"
+        },
+        {
+          "texte": "🦁 lion",
+          "bac": "un"
+        },
+        {
+          "texte": "🌙 lune",
+          "bac": "une"
+        },
+        {
+          "texte": "🌸 fleur",
+          "bac": "une"
+        },
+        {
+          "texte": "🪑 chaise",
+          "bac": "une"
+        },
+        {
+          "texte": "🏠 maison",
+          "bac": "une"
+        }
+      ],
+      "indice": "Dis le petit mot devant le nom à voix haute et écoute : ça sonne juste ou pas ?",
+      "explication": "On dit un chat, un chien, un ballon, un lion. On dit une lune, une fleur, une chaise, une maison. « Un » va avec les mots comme « un garçon », « une » avec les mots comme « une fille ».",
+      "verification": "chat, chien, ballon, lion : noms masculins (un) ; lune, fleur, chaise, maison : noms féminins (une).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-N-002",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-FR-30",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Un seul ou plusieurs ?",
+      "consigneOrale": "Regarde chaque carte. S'il y en a un seul, touche « un seul ». S'il y en a plusieurs, touche « plusieurs ».",
+      "bacs": [
+        "un seul",
+        "plusieurs"
+      ],
+      "cartes": [
+        {
+          "texte": "🐱 le chat",
+          "bac": "un seul"
+        },
+        {
+          "texte": "🌸 la fleur",
+          "bac": "un seul"
+        },
+        {
+          "texte": "⚽ un ballon",
+          "bac": "un seul"
+        },
+        {
+          "texte": "🐱🐱🐱 les chats",
+          "bac": "plusieurs"
+        },
+        {
+          "texte": "🌸🌸🌸 les fleurs",
+          "bac": "plusieurs"
+        },
+        {
+          "texte": "⚽⚽⚽ des ballons",
+          "bac": "plusieurs"
+        }
+      ],
+      "indice": "Compte les images de chaque carte.",
+      "explication": "Avec « le », « la » et « un », il y en a un seul. Avec « les » et « des », il y en a plusieurs.",
+      "verification": "le, la, un : déterminants singuliers ; les, des : déterminants pluriels (nombre : un seul / plusieurs).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-29",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Quel petit mot va devant fleur ?",
+      "consigneOrale": "Quel petit mot va devant fleur ? Choisis : un ou une.",
+      "enonce": "🌸 ___ fleur",
+      "choix": [
+        "une",
+        "un"
+      ],
+      "reponse": "une",
+      "indice": "Dis « un fleur » puis « une fleur » : lequel est juste ?",
+      "explication": "On dit « une fleur », comme « une fille ». « Un fleur » n'existe pas.",
+      "verification": "fleur : nom féminin, donc déterminant « une ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-N-004",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-FR-29",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Complète avec le bon petit mot.",
+      "consigneOrale": "Il manque un petit mot devant lune. Choisis : un, une ou des.",
+      "texte": "Dans le ciel, ___ lune brille.",
+      "etiquettes": [
+        "une",
+        "un",
+        "des"
+      ],
+      "reponses": [
+        "une"
+      ],
+      "indice": "Il n'y a pas plusieurs lunes ici. Lune est un mot « comme fille ».",
+      "explication": "On dit « une lune » : lune est un nom féminin singulier.",
+      "verification": "lune : nom féminin singulier ; « un lune » faux (genre), « des lune » faux (nombre).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-30",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Il y a plusieurs ballons. Quel petit mot va devant ?",
+      "consigneOrale": "Il y a plusieurs ballons. Quel petit mot va devant ballons ? Choisis : un, une ou des.",
+      "enonce": "⚽⚽⚽ ___ ballons",
+      "choix": [
+        "des",
+        "un",
+        "une"
+      ],
+      "reponse": "des",
+      "indice": "Quand il y en a plusieurs, on ne dit ni « un » ni « une ».",
+      "explication": "Pour plusieurs ballons, on dit « des ballons ». « Un » et « une » servent quand il y en a un seul.",
+      "verification": "des : déterminant pluriel ; un / une : déterminants singuliers.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-30",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Quel groupe de mots est bien écrit ?",
+      "consigneOrale": "Il y a plusieurs chats. Regarde bien les groupes de mots à l'écran, puis touche celui qui est bien écrit.",
+      "enonce": "🐱🐱🐱 Il y a plusieurs chats.",
+      "choix": [
+        "des chats",
+        "des chat",
+        "un chats"
+      ],
+      "reponse": "des chats",
+      "indice": "Quand il y en a plusieurs, le nom change à la fin.",
+      "explication": "Pour plusieurs chats, on écrit « des chats » : le nom prend un « s » à la fin.",
+      "verification": "Pluriel du nom : on ajoute -s (des chats) ; « des chat » = oubli de la marque du pluriel ; « un chats » mélange singulier et pluriel.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-29",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Quel groupe de mots est bien écrit ?",
+      "consigneOrale": "Regarde bien les groupes de mots, puis touche celui qui est bien écrit.",
+      "enonce": "🌙",
+      "choix": [
+        "une lune",
+        "un lune"
+      ],
+      "reponse": "une lune",
+      "indice": "Dis les deux groupes à voix haute : lequel sonne juste ?",
+      "explication": "On écrit « une lune » : lune va avec « une », comme « une fille ».",
+      "verification": "lune : nom féminin (dictionnaire : lune n.f.) ; déterminant « une ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-N-008",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-FR-29",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Complète avec « la » ou « le ».",
+      "consigneOrale": "Il manque un petit mot devant fille et devant garçon. Choisis parmi : la, le ou les.",
+      "texte": "___ fille et ___ garçon jouent.",
+      "etiquettes": [
+        "la",
+        "le",
+        "les"
+      ],
+      "reponses": [
+        "la",
+        "le"
+      ],
+      "indice": "« La » va avec une fille, « le » avec un garçon.",
+      "explication": "On dit « la fille » et « le garçon ». « Les » sert pour plusieurs.",
+      "verification": "fille : nom féminin (la) ; garçon : nom masculin (le) ; « les » est un déterminant pluriel.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-28",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Grammaire — classes de mots »",
+      "consigne": "Quel mot remplace « la fille » ?",
+      "consigneOrale": "Quel mot peut remplacer la fille ? Choisis : il, elle ou nous.",
+      "enonce": "La fille court. ___ court.",
+      "choix": [
+        "elle",
+        "il",
+        "nous"
+      ],
+      "reponse": "elle",
+      "indice": "Pour une fille, on ne dit pas comme pour un garçon.",
+      "explication": "Pour parler d'une fille, on dit « elle ». « La fille court » devient « Elle court ».",
+      "verification": "elle : pronom personnel féminin singulier (3e personne) ; il : masculin ; nous : 1re personne du pluriel.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-28",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Grammaire — classes de mots »",
+      "consigne": "Quel mot dit ce que fait le chat ?",
+      "consigneOrale": "Quel mot dit ce que fait le chat ? Choisis : dort, rouge ou table.",
+      "enonce": "🐱 Le chat ___",
+      "choix": [
+        "dort",
+        "rouge",
+        "table"
+      ],
+      "reponse": "dort",
+      "indice": "Cherche le mot qui dit une action.",
+      "explication": "« Le chat dort » : « dort » dit ce que fait le chat.",
+      "verification": "dort : verbe (action) qui s'associe au sujet « le chat » ; rouge : adjectif ; table : nom.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-N-011",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-FR-28",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Grammaire — classes de mots »",
+      "consigne": "Trie : des choses ou des actions ?",
+      "consigneOrale": "Trie les mots. Touche « des choses » pour un animal ou un objet, et « des actions » pour ce qu'on peut faire.",
+      "bacs": [
+        "des choses",
+        "des actions"
+      ],
+      "cartes": [
+        {
+          "texte": "🐱 chat",
+          "bac": "des choses"
+        },
+        {
+          "texte": "🪑 chaise",
+          "bac": "des choses"
+        },
+        {
+          "texte": "🌸 fleur",
+          "bac": "des choses"
+        },
+        {
+          "texte": "🌙 lune",
+          "bac": "des choses"
+        },
+        {
+          "texte": "courir",
+          "bac": "des actions"
+        },
+        {
+          "texte": "manger",
+          "bac": "des actions"
+        },
+        {
+          "texte": "dormir",
+          "bac": "des actions"
+        },
+        {
+          "texte": "sauter",
+          "bac": "des actions"
+        }
+      ],
+      "indice": "Demande-toi : est-ce qu'on peut le faire ?",
+      "explication": "Chat, chaise, fleur et lune sont des choses ou des animaux. Courir, manger, dormir et sauter sont des actions.",
+      "verification": "Corpus par classe de mots : noms (chat, chaise, fleur, lune) et verbes à l'infinitif (courir, manger, dormir, sauter).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-N-012",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-FR-29",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Trie les mots : « un » ou « une » ?",
+      "consigneOrale": "Pour chaque mot, choisis le petit mot qui va devant : un ou une.",
+      "bacs": [
+        "un",
+        "une"
+      ],
+      "cartes": [
+        {
+          "texte": "🚲 vélo",
+          "bac": "un"
+        },
+        {
+          "texte": "🖊️ stylo",
+          "bac": "un"
+        },
+        {
+          "texte": "🎂 gâteau",
+          "bac": "un"
+        },
+        {
+          "texte": "🍎 pomme",
+          "bac": "une"
+        },
+        {
+          "texte": "👗 robe",
+          "bac": "une"
+        },
+        {
+          "texte": "🚗 voiture",
+          "bac": "une"
+        }
+      ],
+      "indice": "Dis le petit mot devant le nom à voix haute : « un pomme » ou « une pomme » ?",
+      "explication": "On dit un vélo, un stylo, un gâteau et une pomme, une robe, une voiture.",
+      "verification": "vélo, stylo, gâteau : noms masculins ; pomme, robe, voiture : noms féminins (dictionnaire).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-31",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Quel groupe de mots est bien écrit ?",
+      "consigneOrale": "Regarde bien les groupes de mots, puis touche celui qui est bien écrit.",
+      "enonce": "🐱",
+      "choix": [
+        "un petit chat",
+        "une petite chat",
+        "un petite chat"
+      ],
+      "reponse": "un petit chat",
+      "indice": "Les trois mots doivent aller ensemble : comme « un garçon ».",
+      "explication": "Le chat est un mot qui va avec « un ». « Petit » reste donc comme pour un garçon : « un petit chat ».",
+      "verification": "chat : nom masculin singulier ; déterminant et adjectif s'accordent : un (m.) petit (m.) chat.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-N-014",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-FR-31",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Complète avec « petit » ou « petite ».",
+      "consigneOrale": "Il manque un mot qui dit comment est le chat, et un autre pour la souris. Choisis parmi : petit ou petite.",
+      "texte": "Un ___ chat et une ___ souris.",
+      "etiquettes": [
+        "petit",
+        "petite"
+      ],
+      "reponses": [
+        "petit",
+        "petite"
+      ],
+      "indice": "Un chat va avec un mot « comme un garçon », une souris avec un mot « comme une fille ».",
+      "explication": "« Un petit chat » (comme un garçon) et « une petite souris » (comme une fille).",
+      "verification": "chat : masculin, souris : féminin ; l'adjectif prend un -e au féminin (petit, petite).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-30",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Un seul ou plusieurs chats ?",
+      "consigneOrale": "Écoute la phrase : les chats dorment. Y a-t-il un seul chat ou plusieurs chats ?",
+      "enonce": "« Les chats dorment. »",
+      "choix": [
+        "plusieurs chats",
+        "un seul chat"
+      ],
+      "reponse": "plusieurs chats",
+      "indice": "Regarde le petit mot devant « chats ».",
+      "explication": "Avec « les », il y a plusieurs chats.",
+      "verification": "« les » est un déterminant pluriel : plusieurs chats.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-30",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Quel groupe de mots dit « plusieurs livres » ?",
+      "consigneOrale": "Quel groupe de mots dit qu'il y a plusieurs livres ? Regarde bien les groupes de mots, puis touche le bon.",
+      "enonce": "📚",
+      "choix": [
+        "des livres",
+        "un livre",
+        "le livre"
+      ],
+      "reponse": "des livres",
+      "indice": "Cherche le groupe qui parle de plusieurs livres.",
+      "explication": "« Des livres » veut dire plusieurs livres. « Un livre » et « le livre » parlent d'un seul.",
+      "verification": "des : pluriel ; un, le : singulier.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-N-017",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-FR-30",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Un seul ou plusieurs ?",
+      "consigneOrale": "Regarde chaque carte. S'il y en a un seul, touche « un seul ». S'il y en a plusieurs, touche « plusieurs ».",
+      "bacs": [
+        "un seul",
+        "plusieurs"
+      ],
+      "cartes": [
+        {
+          "texte": "🐰 le lapin",
+          "bac": "un seul"
+        },
+        {
+          "texte": "👗 une robe",
+          "bac": "un seul"
+        },
+        {
+          "texte": "🚆 un train",
+          "bac": "un seul"
+        },
+        {
+          "texte": "🐰🐰🐰 les lapins",
+          "bac": "plusieurs"
+        },
+        {
+          "texte": "👗👗👗 des robes",
+          "bac": "plusieurs"
+        },
+        {
+          "texte": "🚆🚆🚆 des trains",
+          "bac": "plusieurs"
+        }
+      ],
+      "indice": "Regarde le petit mot devant le nom : « le », « une », « un » ou « les », « des » ?",
+      "explication": "Un seul avec le, une, un. Plusieurs avec les, des.",
+      "verification": "le, une, un : singulier ; les, des : pluriel ; le nom prend -s au pluriel.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-N-018",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-FR-30",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Complète avec « le » ou « les ».",
+      "consigneOrale": "Il manque un petit mot au début de la phrase, et un autre au milieu. Regarde bien les mots à l'écran, puis touche le bon.",
+      "texte": "___ chats dorment et ___ chat joue.",
+      "etiquettes": [
+        "les",
+        "le",
+        "la"
+      ],
+      "reponses": [
+        "les",
+        "le"
+      ],
+      "indice": "Regarde la fin du nom : « chats » ou « chat » ?",
+      "explication": "« Les chats » (plusieurs) et « le chat » (un seul).",
+      "verification": "chats : pluriel, déterminant « les » ; chat : singulier masculin, déterminant « le » (« la » faux : chat est masculin).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-28",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Grammaire — classes de mots »",
+      "consigne": "Quel mot dit comment est la maison ?",
+      "consigneOrale": "Dans une petite maison, quel mot dit comment est la maison ? Choisis : petite, une ou maison.",
+      "enonce": "🏠 une petite maison",
+      "choix": [
+        "petite",
+        "une",
+        "maison"
+      ],
+      "reponse": "petite",
+      "indice": "Cherche le mot qui décrit la maison.",
+      "explication": "« Petite » dit comment est la maison. « Une » est le petit mot devant, « maison » est la chose.",
+      "verification": "petite : adjectif ; une : déterminant ; maison : nom.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-N-020",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-FR-29",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Complète avec le bon petit mot.",
+      "consigneOrale": "Il manque un petit mot devant chat et un devant souris. Choisis : un, une ou des.",
+      "texte": "___ chat et ___ souris.",
+      "etiquettes": [
+        "un",
+        "une",
+        "des"
+      ],
+      "reponses": [
+        "un",
+        "une"
+      ],
+      "indice": "« Un » va avec un garçon et « une » avec une fille.",
+      "explication": "On dit « un chat » et « une souris ».",
+      "verification": "chat : nom masculin singulier (un) ; souris : nom féminin singulier (une).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-B-001",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CP-FR-31",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Un seul ou plusieurs ?",
+      "consigneOrale": "Regarde chaque carte. S'il y en a un seul, touche « un seul ». S'il y en a plusieurs, touche « plusieurs ».",
+      "bacs": [
+        "un seul",
+        "plusieurs"
+      ],
+      "cartes": [
+        {
+          "texte": "🌳 le grand arbre",
+          "bac": "un seul"
+        },
+        {
+          "texte": "🌸 la petite fleur",
+          "bac": "un seul"
+        },
+        {
+          "texte": "⚽ le joli ballon",
+          "bac": "un seul"
+        },
+        {
+          "texte": "🌳🌳🌳 les grands arbres",
+          "bac": "plusieurs"
+        },
+        {
+          "texte": "🌸🌸🌸 les petites fleurs",
+          "bac": "plusieurs"
+        },
+        {
+          "texte": "⚽⚽⚽ les jolis ballons",
+          "bac": "plusieurs"
+        }
+      ],
+      "indice": "Regarde le petit mot devant : « le », « la » ou « les ».",
+      "explication": "Avec « le » et « la », il y en a un seul. Avec « les », il y en a plusieurs, et tous les mots du groupe changent.",
+      "verification": "le, la : singuliers ; les : pluriel ; dans les groupes pluriels, nom et adjectif prennent -s (grands arbres, petites fleurs, jolis ballons).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-FR-31",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Quel groupe de mots est bien écrit ?",
+      "consigneOrale": "Il y a plusieurs petits chats. Regarde bien les groupes de mots, puis touche celui qui est bien écrit.",
+      "enonce": "🐱🐱🐱 plusieurs petits chats",
+      "choix": [
+        "les petits chats",
+        "les petit chats",
+        "les petits chat"
+      ],
+      "reponse": "les petits chats",
+      "indice": "Regarde la fin de chaque mot : tous les mots du groupe doivent dire « plusieurs ».",
+      "explication": "Dans « les petits chats », « petits » et « chats » prennent un « s » : il y a plusieurs petits chats.",
+      "verification": "Règle d'accord en nombre : l'adjectif et le nom prennent la marque du pluriel -s (les petits chats).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-FR-31",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Quel groupe de mots est bien écrit ?",
+      "consigneOrale": "Il y a plusieurs grands arbres. Regarde bien les groupes de mots, puis touche celui qui est bien écrit.",
+      "enonce": "🌳🌳🌳 plusieurs grands arbres",
+      "choix": [
+        "les grands arbres",
+        "les grand arbres",
+        "les grands arbre"
+      ],
+      "reponse": "les grands arbres",
+      "indice": "Regarde la fin de chaque mot.",
+      "explication": "« Grands » et « arbres » prennent un « s » parce qu'il y a plusieurs arbres.",
+      "verification": "Accord en nombre : adjectif et nom au pluriel prennent -s (les grands arbres).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-FR-31",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Quel groupe de mots est bien écrit ?",
+      "consigneOrale": "Il y a plusieurs jolis ballons. Regarde bien les groupes de mots, puis touche celui qui est bien écrit.",
+      "enonce": "⚽⚽⚽ plusieurs jolis ballons",
+      "choix": [
+        "les jolis ballons",
+        "les joli ballons",
+        "les jolis ballon"
+      ],
+      "reponse": "les jolis ballons",
+      "indice": "Regarde la fin de chaque mot.",
+      "explication": "Dans « les jolis ballons », « jolis » et « ballons » prennent un « s ».",
+      "verification": "Accord en nombre : les jolis ballons (joli + s ; ballon + s).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-B-005",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-FR-31",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Complète avec le bon mot.",
+      "consigneOrale": "Il y a plusieurs chats, et ils sont petits. Il manque un mot qui dit comment ils sont. Regarde bien les mots à l'écran, puis touche le bon.",
+      "texte": "Les ___ chats dorment.",
+      "etiquettes": [
+        "petits",
+        "petit",
+        "petite"
+      ],
+      "reponses": [
+        "petits"
+      ],
+      "indice": "Il y a plusieurs chats : le mot qui dit comment ils sont doit le montrer aussi.",
+      "explication": "« Les petits chats » : le mot « petits » prend un « s » comme « chats ».",
+      "verification": "Accord de l'adjectif en nombre (pluriel : -s) et en genre (chat est masculin : pas de -e).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-B-006",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-FR-30",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Complète avec « chat » ou « chats ».",
+      "consigneOrale": "Il manque un mot après petits. Il y a plusieurs animaux qui dorment. Regarde bien les mots à l'écran, puis touche le bon.",
+      "texte": "Les petits ___ dorment.",
+      "etiquettes": [
+        "chats",
+        "chat",
+        "chien"
+      ],
+      "reponses": [
+        "chats"
+      ],
+      "indice": "Regarde « les » : on parle de plusieurs.",
+      "explication": "Après « les petits », il faut un nom au pluriel : « chats ».",
+      "verification": "Accord en nombre : les petits chats (nom pluriel en -s).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-B-007",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-FR-29",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Complète avec « un » ou « une ».",
+      "consigneOrale": "Il manque un petit mot devant arbre et devant école. Choisis : un, une ou des.",
+      "texte": "___ arbre et ___ école.",
+      "etiquettes": [
+        "un",
+        "une",
+        "des"
+      ],
+      "reponses": [
+        "un",
+        "une"
+      ],
+      "indice": "Dis « un arbre » et « une arbre » : écoute bien.",
+      "explication": "On dit « un arbre » et « une école ».",
+      "verification": "arbre : nom masculin ; école : nom féminin (dictionnaire).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-FR-28",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Grammaire — classes de mots »",
+      "consigne": "Quel mot remplace « les chiens » ?",
+      "consigneOrale": "Quel mot peut remplacer les chiens ? Regarde bien les mots à l'écran, puis touche le bon.",
+      "enonce": "Les chiens courent. ___ courent.",
+      "choix": [
+        "ils",
+        "il",
+        "elle"
+      ],
+      "reponse": "ils",
+      "indice": "Il y a plusieurs chiens, pas un seul.",
+      "explication": "Pour parler de plusieurs chiens, on dit « ils ». « Les chiens courent » devient « Ils courent ».",
+      "verification": "ils : pronom personnel sujet masculin pluriel (3e personne) ; il : masculin singulier ; elle : féminin singulier.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-FR-28",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Grammaire — classes de mots »",
+      "consigne": "Quel mot remplace « les fleurs » ?",
+      "consigneOrale": "Quel mot peut remplacer les fleurs ? Regarde bien les mots à l'écran, puis touche le bon.",
+      "enonce": "Les fleurs poussent. ___ poussent.",
+      "choix": [
+        "elles",
+        "ils",
+        "elle"
+      ],
+      "reponse": "elles",
+      "indice": "Il y a plusieurs fleurs, et « fleur » est un mot « comme une fille ».",
+      "explication": "Pour parler de plusieurs fleurs, on dit « elles ».",
+      "verification": "elles : pronom personnel sujet féminin pluriel ; ils : masculin pluriel ; elle : féminin singulier.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-B-010",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CP-FR-28",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Grammaire — classes de mots »",
+      "consigne": "Trie les mots en trois groupes.",
+      "consigneOrale": "Trie les mots en trois groupes : les choses et les animaux, les actions, et les mots qui disent comment c'est.",
+      "bacs": [
+        "une chose ou un animal",
+        "une action",
+        "comment c'est"
+      ],
+      "cartes": [
+        {
+          "texte": "🐱 chat",
+          "bac": "une chose ou un animal"
+        },
+        {
+          "texte": "🪑 chaise",
+          "bac": "une chose ou un animal"
+        },
+        {
+          "texte": "courir",
+          "bac": "une action"
+        },
+        {
+          "texte": "manger",
+          "bac": "une action"
+        },
+        {
+          "texte": "lire",
+          "bac": "une action"
+        },
+        {
+          "texte": "petit",
+          "bac": "comment c'est"
+        },
+        {
+          "texte": "joli",
+          "bac": "comment c'est"
+        },
+        {
+          "texte": "grand",
+          "bac": "comment c'est"
+        }
+      ],
+      "indice": "Demande-toi : est-ce qu'on peut le faire ? ou est-ce qu'on peut dire « il est ___ » ?",
+      "explication": "Chat et chaise sont des choses ou des animaux. Courir, manger et lire sont des actions. Petit, joli et grand disent comment c'est.",
+      "verification": "Corpus par classe de mots : noms (chat, chaise), verbes à l'infinitif (courir, manger, lire), adjectifs (petit, joli, grand).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-B-011",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CP-FR-29",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Trie : « un », « une » ou « des » ?",
+      "consigneOrale": "Pour chaque mot, choisis le petit mot qui va devant : un, une ou des.",
+      "bacs": [
+        "un",
+        "une",
+        "des"
+      ],
+      "cartes": [
+        {
+          "texte": "🐱 chat",
+          "bac": "un"
+        },
+        {
+          "texte": "🚲 vélo",
+          "bac": "un"
+        },
+        {
+          "texte": "🌸 fleur",
+          "bac": "une"
+        },
+        {
+          "texte": "🐢 tortue",
+          "bac": "une"
+        },
+        {
+          "texte": "📚 livres",
+          "bac": "des"
+        },
+        {
+          "texte": "🍎🍎🍎 pommes",
+          "bac": "des"
+        }
+      ],
+      "indice": "Regarde la fin du mot : y a-t-il un « s » ? Puis choisis entre « un » et « une ».",
+      "explication": "Un chat, un vélo ; une fleur, une tortue ; des livres, des pommes (le « s » dit « plusieurs »).",
+      "verification": "chat, vélo : noms masculins singuliers ; fleur, tortue : féminins singuliers ; livres, pommes : noms pluriels (-s).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-B-012",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CP-FR-29",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Trie les mots : « un » ou « une » ?",
+      "consigneOrale": "Pour chaque mot, choisis le petit mot qui va devant : un ou une. Attention, ces mots commencent par une voyelle.",
+      "bacs": [
+        "un",
+        "une"
+      ],
+      "cartes": [
+        {
+          "texte": "🐻 ours",
+          "bac": "un"
+        },
+        {
+          "texte": "🌳 arbre",
+          "bac": "un"
+        },
+        {
+          "texte": "✈️ avion",
+          "bac": "un"
+        },
+        {
+          "texte": "🐌 escargot",
+          "bac": "un"
+        },
+        {
+          "texte": "⭐ étoile",
+          "bac": "une"
+        },
+        {
+          "texte": "🏫 école",
+          "bac": "une"
+        },
+        {
+          "texte": "🕷️ araignée",
+          "bac": "une"
+        },
+        {
+          "texte": "🐝 abeille",
+          "bac": "une"
+        }
+      ],
+      "indice": "Dis le petit mot devant le nom à voix haute : « un araignée » ou « une araignée » ?",
+      "explication": "On dit un ours, un arbre, un avion, un escargot ; une étoile, une école, une araignée, une abeille.",
+      "verification": "ours, arbre, avion, escargot : noms masculins ; étoile, école, araignée, abeille : noms féminins (dictionnaire).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-FR-29",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Quel petit mot va devant étoile ?",
+      "consigneOrale": "Quel petit mot va devant étoile ? Choisis : un ou une.",
+      "enonce": "⭐ ___ étoile",
+      "choix": [
+        "une",
+        "un"
+      ],
+      "reponse": "une",
+      "indice": "Dis « un étoile » puis « une étoile » : lequel est juste ?",
+      "explication": "On dit « une étoile ».",
+      "verification": "étoile : nom féminin (dictionnaire : étoile n.f.) ; déterminant « une ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-FR-29",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Quel groupe de mots est mal écrit ?",
+      "consigneOrale": "Un seul de ces groupes de mots est mal écrit. Lequel ? Regarde bien les groupes de mots à l'écran, puis touche celui qui est mal écrit.",
+      "choix": [
+        "un fleur",
+        "une lune",
+        "des chats"
+      ],
+      "reponse": "un fleur",
+      "indice": "Dis chaque groupe à voix haute : un seul sonne faux.",
+      "explication": "« Un fleur » est mal écrit : on dit « une fleur ».",
+      "verification": "fleur : nom féminin → une fleur ; une lune (f.) et des chats (pluriel) sont corrects.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-FR-31",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Quel groupe de mots est bien écrit ?",
+      "consigneOrale": "Regarde bien les groupes de mots, puis touche celui qui est bien écrit.",
+      "enonce": "👧",
+      "choix": [
+        "une petite fille",
+        "un petite fille",
+        "une petit fille"
+      ],
+      "reponse": "une petite fille",
+      "indice": "Une fille : les trois mots vont ensemble, comme pour une fille.",
+      "explication": "On écrit « une petite fille » : « une » et « petite » vont avec le mot « fille ».",
+      "verification": "fille : nom féminin singulier ; déterminant une (f.), adjectif petite (f. : petit + e).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-B-016",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-FR-31",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Complète avec « petite » ou « petit ».",
+      "consigneOrale": "Il manque un mot qui dit comment est la tortue, et un autre pour le lapin. Choisis parmi : petite ou petit.",
+      "texte": "Une ___ tortue et un ___ lapin.",
+      "etiquettes": [
+        "petite",
+        "petit"
+      ],
+      "reponses": [
+        "petite",
+        "petit"
+      ],
+      "indice": "Une tortue va avec un mot « comme une fille », un lapin avec un mot « comme un garçon ».",
+      "explication": "« Une petite tortue » et « un petit lapin ».",
+      "verification": "tortue : féminin → petite ; lapin : masculin → petit.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-FR-29",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Quel mot va avec « un » ?",
+      "consigneOrale": "Quel mot va avec un ? Choisis : lit, lune ou fleur.",
+      "choix": [
+        "lit",
+        "lune",
+        "fleur"
+      ],
+      "reponse": "lit",
+      "indice": "Dis « un lit », « un lune », « un fleur » : un seul sonne juste.",
+      "explication": "On dit « un lit », mais « une lune » et « une fleur ».",
+      "verification": "lit : nom masculin (un lit) ; lune et fleur : noms féminins.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-FR-29",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Quel mot va avec « une » ?",
+      "consigneOrale": "Quel mot va avec une ? Choisis : chaise, vélo ou stylo.",
+      "choix": [
+        "chaise",
+        "vélo",
+        "stylo"
+      ],
+      "reponse": "chaise",
+      "indice": "Dis « une chaise », « une vélo », « une stylo » : un seul sonne juste.",
+      "explication": "On dit « une chaise », mais « un vélo » et « un stylo ».",
+      "verification": "chaise : nom féminin (une chaise) ; vélo, stylo : noms masculins.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-FR-30",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Que veut dire « chats » ?",
+      "consigneOrale": "Regarde bien la fin du mot chats à l'écran. De combien de chats parle-t-on ? Choisis : plusieurs chats ou un seul chat.",
+      "enonce": "chats",
+      "choix": [
+        "plusieurs chats",
+        "un seul chat"
+      ],
+      "reponse": "plusieurs chats",
+      "indice": "Regarde la fin du mot.",
+      "explication": "Le « s » à la fin de « chats » dit qu'il y a plusieurs chats.",
+      "verification": "Marque du pluriel du nom : -s (chat → chats).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-B-020",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-FR-31",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "consigne": "Complète avec « les », « le » ou « la ».",
+      "consigneOrale": "Il manque un petit mot au début de la phrase. Regarde bien les mots à l'écran, puis touche le bon.",
+      "texte": "___ grands arbres bougent.",
+      "etiquettes": [
+        "les",
+        "le",
+        "la"
+      ],
+      "reponses": [
+        "les"
+      ],
+      "indice": "Regarde la fin de « arbres » : il y en a plusieurs.",
+      "explication": "On écrit « les grands arbres » : « les » pour plusieurs.",
+      "verification": "les : déterminant pluriel ; le, la : singuliers (grands, arbres : pluriels en -s).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-28",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Grammaire — classes de mots »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel mot est le verbe ?",
+      "consigneOrale": "Dans la phrase Le chat dort, quel mot est le verbe, le mot qui dit l'action ? Choisis : le, chat ou dort.",
+      "enonce": "Le chat dort.",
+      "choix": [
+        "dort",
+        "chat",
+        "le"
+      ],
+      "reponse": "dort",
+      "indice": "Le verbe dit ce que fait le chat.",
+      "explication": "« Dort » est le verbe : il dit l'action.",
+      "verification": "Classes de mots (CE1) : verbe = mot qui dit l'action ; chat = nom commun ; le = déterminant.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-28",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Grammaire — classes de mots »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel mot est le nom ?",
+      "consigneOrale": "Dans la phrase La lune brille, quel mot est le nom ? Choisis : la, lune ou brille.",
+      "enonce": "La lune brille.",
+      "choix": [
+        "lune",
+        "brille",
+        "la"
+      ],
+      "reponse": "lune",
+      "indice": "Le nom dit qui ou quoi : une chose, un animal ou une personne.",
+      "explication": "« Lune » est le nom : c'est la chose dont on parle.",
+      "verification": "lune : nom commun ; la : déterminant ; brille : verbe.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-28",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Grammaire — classes de mots »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel mot est l'adjectif ?",
+      "consigneOrale": "Dans le groupe un petit chien, quel mot dit comment est le chien ? Choisis : un, petit ou chien.",
+      "enonce": "un petit chien",
+      "choix": [
+        "petit",
+        "chien",
+        "un"
+      ],
+      "reponse": "petit",
+      "indice": "L'adjectif dit comment est le nom.",
+      "explication": "« Petit » est l'adjectif : il dit comment est le chien.",
+      "verification": "petit : adjectif ; chien : nom commun ; un : déterminant.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-28",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Grammaire — classes de mots »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel mot est le déterminant ?",
+      "consigneOrale": "Dans le groupe une fleur rouge, quel est le petit mot placé devant le nom ? Choisis : une, fleur ou rouge.",
+      "enonce": "une fleur rouge",
+      "choix": [
+        "une",
+        "fleur",
+        "rouge"
+      ],
+      "reponse": "une",
+      "indice": "Le déterminant est le petit mot devant le nom.",
+      "explication": "« Une » est le déterminant : il est devant le nom « fleur ».",
+      "verification": "une : déterminant ; fleur : nom commun ; rouge : adjectif.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-F-005",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CP-FR-28",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Grammaire — classes de mots »",
+      "notionSuperieure": "CE1",
+      "consigne": "Trie les mots par sorte de mot.",
+      "consigneOrale": "Trie les mots : touche le groupe où va chaque mot. Les groupes sont : déterminant, nom, adjectif et verbe.",
+      "bacs": [
+        "déterminant",
+        "nom",
+        "adjectif",
+        "verbe"
+      ],
+      "cartes": [
+        {
+          "texte": "un",
+          "bac": "déterminant"
+        },
+        {
+          "texte": "une",
+          "bac": "déterminant"
+        },
+        {
+          "texte": "chat",
+          "bac": "nom"
+        },
+        {
+          "texte": "lune",
+          "bac": "nom"
+        },
+        {
+          "texte": "petit",
+          "bac": "adjectif"
+        },
+        {
+          "texte": "joli",
+          "bac": "adjectif"
+        },
+        {
+          "texte": "dort",
+          "bac": "verbe"
+        },
+        {
+          "texte": "mange",
+          "bac": "verbe"
+        }
+      ],
+      "indice": "Le déterminant est le petit mot devant le nom. Le verbe dit l'action.",
+      "explication": "Un et une sont des déterminants ; chat et lune des noms ; petit et joli des adjectifs ; dort et mange des verbes.",
+      "verification": "Classes de mots du CE1 : déterminant, nom commun, adjectif, verbe.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-F-006",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CP-FR-28",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Grammaire — classes de mots »",
+      "notionSuperieure": "CE1",
+      "consigne": "Trie les mots par sorte de mot.",
+      "consigneOrale": "Trie les mots : touche le groupe où va chaque mot. Les groupes sont : déterminant, nom, adjectif et verbe.",
+      "bacs": [
+        "déterminant",
+        "nom",
+        "adjectif",
+        "verbe"
+      ],
+      "cartes": [
+        {
+          "texte": "des",
+          "bac": "déterminant"
+        },
+        {
+          "texte": "la",
+          "bac": "déterminant"
+        },
+        {
+          "texte": "fleur",
+          "bac": "nom"
+        },
+        {
+          "texte": "garçon",
+          "bac": "nom"
+        },
+        {
+          "texte": "rouge",
+          "bac": "adjectif"
+        },
+        {
+          "texte": "grand",
+          "bac": "adjectif"
+        },
+        {
+          "texte": "chante",
+          "bac": "verbe"
+        },
+        {
+          "texte": "saute",
+          "bac": "verbe"
+        }
+      ],
+      "indice": "Demande-toi : est-ce un petit mot devant le nom, une chose, un mot qui décrit, ou une action ?",
+      "explication": "Des et la sont des déterminants ; fleur et garçon des noms ; rouge et grand des adjectifs ; chante et saute des verbes.",
+      "verification": "Classes de mots du CE1 : déterminant (des, la), nom commun (fleur, garçon), adjectif (rouge, grand), verbe (chante, saute).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-32",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel est le groupe sujet ?",
+      "consigneOrale": "Dans la phrase Les chats dorment sur le lit, qui fait l'action ? Choisis : les chats, dorment ou sur le lit.",
+      "enonce": "Les chats dorment sur le lit.",
+      "choix": [
+        "Les chats",
+        "dorment",
+        "sur le lit"
+      ],
+      "reponse": "Les chats",
+      "indice": "Demande-toi : qui dort ?",
+      "explication": "Ce sont « les chats » qui dorment : « les chats » est le groupe sujet.",
+      "verification": "Groupe sujet (CE1) : ce qui répond à « qui est-ce qui dort ? » ; dorment = verbe ; sur le lit = complément.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-32",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel est le groupe sujet ?",
+      "consigneOrale": "Dans la phrase Le petit chien mange son os, qui fait l'action ? Choisis : le petit chien, mange ou son os.",
+      "enonce": "Le petit chien mange son os.",
+      "choix": [
+        "Le petit chien",
+        "mange",
+        "son os"
+      ],
+      "reponse": "Le petit chien",
+      "indice": "Demande-toi : qui mange ?",
+      "explication": "C'est « le petit chien » qui mange : c'est le groupe sujet.",
+      "verification": "Groupe sujet : « le petit chien » (qui est-ce qui mange ?) ; mange = verbe ; son os = complément.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-F-009",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-FR-32",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis la bonne forme du verbe.",
+      "consigneOrale": "Il y a plusieurs chats dans le jardin. Il manque le verbe. Regarde bien les mots à l'écran, puis touche le bon.",
+      "texte": "Les chats ___ dans le jardin.",
+      "etiquettes": [
+        "jouent",
+        "joue"
+      ],
+      "reponses": [
+        "jouent"
+      ],
+      "indice": "Il y a plusieurs chats : le verbe doit le montrer aussi.",
+      "explication": "Avec « les chats », on écrit « jouent » : le verbe prend « ent » quand il y en a plusieurs.",
+      "verification": "Sujet à la 3e personne du pluriel : terminaison -ent (les chats jouent).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-F-010",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-FR-32",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis la bonne forme du verbe.",
+      "consigneOrale": "Il y a un seul chien. Il manque le verbe. Regarde bien les mots à l'écran, puis touche le bon.",
+      "texte": "Le chien ___ sa balle.",
+      "etiquettes": [
+        "regarde",
+        "regardent"
+      ],
+      "reponses": [
+        "regarde"
+      ],
+      "indice": "Il n'y a qu'un chien : le verbe n'a pas besoin de « ent ».",
+      "explication": "Avec « le chien », on écrit « regarde » (un seul).",
+      "verification": "Sujet à la 3e personne du singulier : terminaison -e (le chien regarde).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-F-011",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-FR-32",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis les bonnes formes du verbe.",
+      "consigneOrale": "Il y a un seul garçon, et plusieurs filles. Il manque un verbe à chaque trou. Regarde bien les mots à l'écran, puis touche le bon.",
+      "texte": "Le garçon ___ et les filles ___.",
+      "etiquettes": [
+        "chante",
+        "chantent"
+      ],
+      "reponses": [
+        "chante",
+        "chantent"
+      ],
+      "indice": "Compte les personnes qui chantent à chaque fois.",
+      "explication": "« Le garçon chante » (un seul) et « les filles chantent » (plusieurs).",
+      "verification": "Singulier : chante (-e) ; pluriel : chantent (-ent).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-31",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel groupe de mots est bien écrit ?",
+      "consigneOrale": "Il y a plusieurs petites fleurs. Regarde bien les groupes de mots, puis touche celui qui est bien écrit.",
+      "enonce": "🌸🌸🌸 plusieurs petites fleurs",
+      "choix": [
+        "les petites fleurs",
+        "les petits fleurs",
+        "les petite fleurs"
+      ],
+      "reponse": "les petites fleurs",
+      "indice": "Fleur est un mot « comme une fille », et il y en a plusieurs.",
+      "explication": "On écrit « les petites fleurs » : « petites » prend le « e » (comme une fille) et le « s » (plusieurs).",
+      "verification": "Accord en genre et en nombre : fleur (f. pl.) → petite + s = petites ; fleur + s = fleurs.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-31",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel groupe de mots est bien écrit ?",
+      "consigneOrale": "Il y a plusieurs grandes maisons. Regarde bien les groupes de mots, puis touche celui qui est bien écrit.",
+      "enonce": "🏠🏠🏠 plusieurs grandes maisons",
+      "choix": [
+        "les grandes maisons",
+        "les grands maisons",
+        "les grande maisons"
+      ],
+      "reponse": "les grandes maisons",
+      "indice": "Maison est un mot « comme une fille », et il y en a plusieurs.",
+      "explication": "On écrit « les grandes maisons » : « grandes » prend le « e » et le « s ».",
+      "verification": "Accord en genre et en nombre : maison (f.) → grande ; pluriel → grandes ; maisons.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-31",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel groupe de mots est bien écrit ?",
+      "consigneOrale": "Il y a plusieurs chats noirs. Regarde bien les groupes de mots, puis touche celui qui est bien écrit.",
+      "enonce": "🐱🐱🐱 plusieurs chats noirs",
+      "choix": [
+        "des chats noirs",
+        "des chats noir",
+        "des chat noirs"
+      ],
+      "reponse": "des chats noirs",
+      "indice": "Regarde la fin de chaque mot : tous disent « plusieurs ».",
+      "explication": "On écrit « des chats noirs » : « chats » et « noirs » prennent un « s ».",
+      "verification": "Accord en nombre dans le groupe nominal : nom et adjectif au pluriel prennent -s (des chats noirs).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-F-015",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-FR-31",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "notionSuperieure": "CE1",
+      "consigne": "Complète avec le bon mot.",
+      "consigneOrale": "Il manque un mot qui dit comment sont les fleurs. Regarde bien les mots à l'écran, puis touche le bon.",
+      "texte": "Les ___ fleurs sentent bon.",
+      "etiquettes": [
+        "petites",
+        "petits",
+        "petite"
+      ],
+      "reponses": [
+        "petites"
+      ],
+      "indice": "Fleurs : un mot « comme une fille », et il y en a plusieurs.",
+      "explication": "On écrit « les petites fleurs ».",
+      "verification": "Accord de l'adjectif en genre (féminin : -e) et en nombre (pluriel : -s) avec fleurs.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-F-016",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-FR-31",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "notionSuperieure": "CE1",
+      "consigne": "Complète avec le bon mot.",
+      "consigneOrale": "Il manque un mot qui dit comment est la table. Regarde bien les mots à l'écran, puis touche le bon.",
+      "texte": "Une ___ table.",
+      "etiquettes": [
+        "grande",
+        "grand",
+        "grands"
+      ],
+      "reponses": [
+        "grande"
+      ],
+      "indice": "Table est un mot « comme une fille », et il n'y en a qu'une.",
+      "explication": "On écrit « une grande table ».",
+      "verification": "table : nom féminin singulier → adjectif au féminin singulier : grande.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-F-017",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-28",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Grammaire — classes de mots »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel mot remplace « les filles » ?",
+      "consigneOrale": "Quel mot peut remplacer les filles ? Regarde bien les mots à l'écran, puis touche le bon.",
+      "enonce": "Les filles lisent. ___ lisent.",
+      "choix": [
+        "elles",
+        "ils",
+        "elle"
+      ],
+      "reponse": "elles",
+      "indice": "Il y a plusieurs filles.",
+      "explication": "« Elles » remplace « les filles » : c'est le pronom personnel féminin pluriel.",
+      "verification": "elles : pronom personnel sujet féminin pluriel ; ils : masculin pluriel ; elle : féminin singulier.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-F-018",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-28",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Grammaire — classes de mots »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel mot remplace « le garçon » ?",
+      "consigneOrale": "Quel mot peut remplacer le garçon ? Regarde bien les mots à l'écran, puis touche le bon.",
+      "enonce": "Le garçon lit. ___ lit.",
+      "choix": [
+        "il",
+        "elle",
+        "ils"
+      ],
+      "reponse": "il",
+      "indice": "Il n'y a qu'un garçon.",
+      "explication": "« Il » remplace « le garçon » : c'est le pronom personnel masculin singulier.",
+      "verification": "il : pronom personnel sujet masculin singulier ; elle : féminin ; ils : pluriel.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-28",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Grammaire — classes de mots »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel mot est l'adjectif ?",
+      "consigneOrale": "Dans le groupe les grandes maisons, quel mot dit comment sont les maisons ? Choisis : les, grandes ou maisons.",
+      "enonce": "les grandes maisons",
+      "choix": [
+        "grandes",
+        "maisons",
+        "les"
+      ],
+      "reponse": "grandes",
+      "indice": "L'adjectif dit comment sont les maisons.",
+      "explication": "« Grandes » est l'adjectif : il dit comment sont les maisons.",
+      "verification": "grandes : adjectif ; maisons : nom commun ; les : déterminant.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P07-F-020",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CP-FR-31",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe grammaticale »",
+      "notionSuperieure": "CE1",
+      "consigne": "Bien écrit ou pas bien écrit ?",
+      "consigneOrale": "Regarde chaque groupe de mots. Touche « bien écrit » s'il est juste, et « pas bien écrit » s'il y a une erreur.",
+      "bacs": [
+        "bien écrit",
+        "pas bien écrit"
+      ],
+      "cartes": [
+        {
+          "texte": "les petits chats",
+          "bac": "bien écrit"
+        },
+        {
+          "texte": "une grande maison",
+          "bac": "bien écrit"
+        },
+        {
+          "texte": "des fleurs rouges",
+          "bac": "bien écrit"
+        },
+        {
+          "texte": "les petit chats",
+          "bac": "pas bien écrit"
+        },
+        {
+          "texte": "un grande maison",
+          "bac": "pas bien écrit"
+        },
+        {
+          "texte": "des fleurs rouge",
+          "bac": "pas bien écrit"
+        }
+      ],
+      "indice": "Vérifie que chaque mot du groupe va avec le nom, en un seul ou plusieurs, comme un garçon ou comme une fille.",
+      "explication": "« Les petits chats », « une grande maison » et « des fleurs rouges » sont justes. Les autres ont un mot qui ne s'accorde pas.",
+      "verification": "Accords dans le groupe nominal : petits (m. pl.), grande (f. sg.), rouges (f. pl.) ; erreurs : petit sans s, un grande (maison est féminin), rouge sans s.",
+      "statut": "relu"
+    }
+  ]
+}
