@@ -1,0 +1,873 @@
+{
+  "plateau": {
+    "id": "3e-svt-methode-brevet",
+    "titre": "Méthode brevet : lire un document, construire une réponse",
+    "niveau": "3e",
+    "matiere": "svt",
+    "attendus": [
+      "3E-SVT-27",
+      "3E-SVT-28",
+      "3E-SVT-29"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-SVT-P12-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Lis le document, puis choisis la bonne réponse.",
+      "enonce": "Données inventées pour s'entraîner. Document : fréquence cardiaque d'un élève en battements par minute. Au repos : 70. Après 2 minutes de course : 150. Après 5 minutes de repos : 85. Quelle est la fréquence cardiaque après 2 minutes de course ?",
+      "indice": "Repère la ligne « course » dans le document.",
+      "explication": "La valeur donnée après 2 minutes de course est 150 battements par minute.",
+      "verification": "Lecture du document : course = 150 ; 70 est la valeur au repos, 85 celle après 5 min de repos, 2 est une durée.",
+      "statut": "relu",
+      "choix": [
+        "70 battements par minute",
+        "85 battements par minute",
+        "150 battements par minute",
+        "2 battements par minute"
+      ],
+      "reponse": "150 battements par minute"
+    },
+    {
+      "id": "3E-SVT-P12-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Lis le document, puis choisis la bonne réponse.",
+      "enonce": "Données inventées pour s'entraîner. Document : fréquence cardiaque d'un élève en battements par minute. Au repos : 70. Après 2 minutes de course : 150. De combien la fréquence cardiaque a-t-elle augmenté entre le repos et la course ?",
+      "indice": "Pour une augmentation, on fait valeur d'arrivée moins valeur de départ.",
+      "explication": "150 − 70 = 80 : la fréquence cardiaque a augmenté de 80 battements par minute.",
+      "verification": "150 − 70 = 80 ; 220 = 150 + 70 (somme, erreur) ; 70 et 150 sont des valeurs lues, pas une variation.",
+      "statut": "relu",
+      "choix": [
+        "70 battements par minute",
+        "80 battements par minute",
+        "150 battements par minute",
+        "220 battements par minute"
+      ],
+      "reponse": "80 battements par minute"
+    },
+    {
+      "id": "3E-SVT-P12-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Lis le tableau, puis choisis la bonne réponse.",
+      "enonce": "Données inventées pour s'entraîner. Tableau : température moyenne d'une ville par mois. Janvier : 4 °C. Avril : 12 °C. Juillet : 24 °C. Octobre : 13 °C. Quel mois est le plus chaud ?",
+      "indice": "Cherche la plus grande des quatre températures.",
+      "explication": "24 °C est la valeur la plus élevée : c'est juillet.",
+      "verification": "Comparaison : 4 < 12 < 13 < 24 ; 24 correspond à juillet.",
+      "statut": "relu",
+      "choix": [
+        "Janvier",
+        "Avril",
+        "Juillet",
+        "Octobre"
+      ],
+      "reponse": "Juillet"
+    },
+    {
+      "id": "3E-SVT-P12-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Lis le tableau, puis choisis la bonne réponse.",
+      "enonce": "Données inventées pour s'entraîner. Tableau : pluie tombée dans une ville, en millimètres. Janvier : 60. Avril : 45. Juillet : 20. Octobre : 70. Quel mois est le plus pluvieux ?",
+      "indice": "Le mois le plus pluvieux a la plus grande quantité de pluie.",
+      "explication": "70 mm est la plus grande valeur : c'est octobre.",
+      "verification": "Comparaison : 20 < 45 < 60 < 70 ; 70 correspond à octobre.",
+      "statut": "relu",
+      "choix": [
+        "Janvier",
+        "Avril",
+        "Juillet",
+        "Octobre"
+      ],
+      "reponse": "Octobre"
+    },
+    {
+      "id": "3E-SVT-P12-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-27",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 107-108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Lis l'expérience, puis choisis la bonne réponse.",
+      "enonce": "Données inventées pour s'entraîner. Expérience : deux pots de haricots, A et B, ont la même terre, la même quantité d'eau et la même température. Le pot A est placé à la lumière, le pot B dans un placard sans lumière. Quel facteur change entre A et B ?",
+      "indice": "Relis ce qui est dit être identique dans les deux pots.",
+      "explication": "Eau, terre et température sont les mêmes ; seule la lumière diffère. C'est le facteur testé.",
+      "verification": "Énoncé : eau, terre, température identiques ; A à la lumière, B sans lumière : un seul facteur change.",
+      "statut": "relu",
+      "choix": [
+        "La quantité d'eau",
+        "La lumière",
+        "La température",
+        "La terre"
+      ],
+      "reponse": "La lumière"
+    },
+    {
+      "id": "3E-SVT-P12-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-27",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 107-108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un élève observe que des haricots poussent moins bien dans un placard. Parmi ces phrases, laquelle est une hypothèse à tester ?",
+      "indice": "Une hypothèse est une explication possible, que l'on peut vérifier par une expérience.",
+      "explication": "Une hypothèse est une explication proposée avant de tester. Une mesure est un résultat, et les deux autres phrases sont une connaissance et un conseil.",
+      "verification": "Démarche scientifique (C4 p. 107-108) : problème, hypothèse, expérience, résultats, conclusion. Les trois autres phrases ne sont pas des explications à tester.",
+      "statut": "relu",
+      "choix": [
+        "Le pot A mesure 12 cm après 10 jours.",
+        "Peut-être que la lumière est nécessaire à la croissance du haricot.",
+        "Le haricot est une plante à fleurs.",
+        "Il faut arroser les plantes."
+      ],
+      "reponse": "Peut-être que la lumière est nécessaire à la croissance du haricot."
+    },
+    {
+      "id": "3E-SVT-P12-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-27",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 107-108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans une expérience sur des haricots, le pot A garde toutes les conditions normales : lumière, eau, terre. Le pot B est privé de lumière. À quoi sert le pot A, appelé pot témoin ?",
+      "indice": "Le mot « témoin » parle de ce à quoi on compare.",
+      "explication": "Le témoin garde les conditions normales : on le compare au pot modifié pour savoir si le facteur changé a un effet.",
+      "verification": "Définition du témoin en démarche expérimentale : lot de comparaison où le facteur testé n'est pas modifié.",
+      "statut": "relu",
+      "choix": [
+        "À comparer avec le pot dont on a changé un seul facteur",
+        "À donner de l'eau en plus au pot B",
+        "À remplacer le pot B s'il meurt",
+        "À mesurer la température de la pièce"
+      ],
+      "reponse": "À comparer avec le pot dont on a changé un seul facteur"
+    },
+    {
+      "id": "3E-SVT-P12-N-008",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-SVT-27",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 107-108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Remets les étapes d'une démarche scientifique dans l'ordre.",
+      "indice": "On ne peut pas conclure avant d'avoir les résultats.",
+      "explication": "On part d'un problème, on propose une explication, on la teste, on regarde les résultats, puis on conclut.",
+      "verification": "Démarche scientifique (C4 p. 107-108) : formuler un problème, proposer des hypothèses, concevoir une expérience, interpréter les résultats et conclure.",
+      "statut": "relu",
+      "ordre": [
+        "Poser un problème",
+        "Proposer une hypothèse",
+        "Réaliser une expérience",
+        "Observer les résultats",
+        "Conclure"
+      ]
+    },
+    {
+      "id": "3E-SVT-P12-N-009",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Remets dans l'ordre les étapes pour lire un tableau.",
+      "indice": "On commence par savoir de quoi parle le tableau.",
+      "explication": "On lit d'abord le titre et les unités, puis on relève les valeurs, on les compare et on conclut avec des chiffres.",
+      "verification": "Méthode d'exploitation d'un document (C4 p. 108 : lire et exploiter des données) : identifier, relever, comparer, conclure.",
+      "statut": "relu",
+      "ordre": [
+        "Lire le titre du tableau",
+        "Repérer ce que mesure chaque colonne et son unité",
+        "Relever les valeurs utiles",
+        "Comparer les valeurs",
+        "Conclure en citant les chiffres"
+      ]
+    },
+    {
+      "id": "3E-SVT-P12-N-010",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Complète la phrase-réponse avec le bon mot.",
+      "enonce": "Données inventées pour s'entraîner. Document : fréquence cardiaque d'un élève en battements par minute. Au repos : 70. Après 2 minutes de course : 150.",
+      "indice": "Compare 70 et 150.",
+      "explication": "150 est plus grand que 70 : la fréquence cardiaque augmente.",
+      "verification": "150 > 70 donc augmentation de 80 battements par minute.",
+      "statut": "relu",
+      "texte": "D'après le document, la fréquence cardiaque passe de 70 à 150 battements par minute : elle ___ pendant la course.",
+      "etiquettes": [
+        "augmente",
+        "diminue",
+        "reste stable"
+      ],
+      "reponses": [
+        "augmente"
+      ]
+    },
+    {
+      "id": "3E-SVT-P12-N-011",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Complète la phrase-réponse avec les bonnes informations.",
+      "enonce": "Données inventées pour s'entraîner. Tableau : température moyenne d'une ville par mois. Janvier : 4 °C. Avril : 12 °C. Juillet : 24 °C. Octobre : 13 °C.",
+      "indice": "Un mois pour le premier trou, un nombre pour le second.",
+      "explication": "La plus haute température du tableau est 24 °C, en juillet.",
+      "verification": "Maximum du tableau : 24 °C (juillet) ; 4 °C est le minimum (janvier).",
+      "statut": "relu",
+      "texte": "En ___, la température moyenne est la plus élevée : ___ °C.",
+      "etiquettes": [
+        "janvier",
+        "juillet",
+        "24",
+        "4"
+      ],
+      "reponses": [
+        "juillet",
+        "24"
+      ]
+    },
+    {
+      "id": "3E-SVT-P12-N-012",
+      "intensite": "normal",
+      "type": "corriger",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Cette réponse contient une erreur. Touche-la, puis corrige-la.",
+      "enonce": "Données inventées pour s'entraîner. Document : fréquence cardiaque d'un élève en battements par minute. Au repos : 70. Après 2 minutes de course : 150. Question : décris l'effet de la course.",
+      "indice": "Compare les deux valeurs citées dans la réponse.",
+      "explication": "La fréquence passe de 70 à 150 : elle augmente.",
+      "verification": "150 > 70 donc « augmente » ; « diminue » contredit les chiffres cités.",
+      "statut": "relu",
+      "texte": "D'après le document, la fréquence cardiaque diminue pendant la course : elle passe de 70 à 150 battements par minute.",
+      "fautes": [
+        {
+          "faux": "diminue",
+          "correct": "augmente",
+          "choix": [
+            "augmente",
+            "diminue",
+            "disparaît"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P12-N-013",
+      "intensite": "normal",
+      "type": "corriger",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Cette réponse contient une erreur. Touche-la, puis corrige-la.",
+      "enonce": "Données inventées pour s'entraîner. Tableau : température moyenne d'une ville par mois. Janvier : 4 °C. Avril : 12 °C. Juillet : 24 °C. Octobre : 13 °C. Question : quel est le mois le plus chaud ?",
+      "indice": "À quel mois correspond 24 °C dans le tableau ?",
+      "explication": "24 °C est la valeur de juillet ; janvier est à 4 °C.",
+      "verification": "Tableau : juillet = 24 °C, janvier = 4 °C.",
+      "statut": "relu",
+      "texte": "D'après le tableau, le mois le plus chaud est janvier avec 24 °C.",
+      "fautes": [
+        {
+          "faux": "janvier",
+          "correct": "juillet",
+          "choix": [
+            "juillet",
+            "janvier",
+            "avril"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P12-N-014",
+      "intensite": "normal",
+      "type": "corriger",
+      "attendu": "3E-SVT-27",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 107-108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Cette conclusion contient une erreur. Touche-la, puis corrige-la.",
+      "enonce": "Données inventées pour s'entraîner. Résultats : après 10 jours, le haricot du pot A (à la lumière) mesure 12 cm ; celui du pot B (sans lumière) mesure 4 cm. Les autres conditions sont identiques.",
+      "indice": "Un haricot qui pousse moins sans lumière : la lumière lui sert-elle ?",
+      "explication": "Le haricot sans lumière pousse moins (4 cm contre 12 cm) : la lumière est nécessaire à sa croissance.",
+      "verification": "12 cm > 4 cm, seul facteur différent : la lumière ; elle favorise la croissance.",
+      "statut": "relu",
+      "texte": "Le pot B reste petit car il est sans lumière, donc la lumière est inutile pour la plante.",
+      "fautes": [
+        {
+          "faux": "inutile",
+          "correct": "nécessaire",
+          "choix": [
+            "nécessaire",
+            "inutile",
+            "dangereuse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P12-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Lis le document, puis choisis la bonne réponse.",
+      "enonce": "Données inventées pour s'entraîner. Document : masse sèche d'une jeune plante. Jour 0 : 2 g. Jour 30 : 10 g. De combien de grammes la masse a-t-elle augmenté ?",
+      "indice": "Fais valeur d'arrivée moins valeur de départ.",
+      "explication": "10 − 2 = 8 : la masse a augmenté de 8 g.",
+      "verification": "10 − 2 = 8 ; 12 = 10 + 2 (somme, erreur).",
+      "statut": "relu",
+      "choix": [
+        "2 g",
+        "8 g",
+        "10 g",
+        "12 g"
+      ],
+      "reponse": "8 g"
+    },
+    {
+      "id": "3E-SVT-P12-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-29",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Laquelle de ces phrases est un savoir scientifique, et non une opinion ?",
+      "indice": "Un savoir peut se vérifier par des observations ou des expériences ; un goût, non.",
+      "explication": "Les antibiotiques agissent sur les bactéries, pas sur les virus : c'est un fait vérifié. Les autres phrases expriment des goûts.",
+      "verification": "Programme C4 p. 114 (antibiotiques) et p. 108 (distinguer opinion et savoir scientifique).",
+      "statut": "relu",
+      "choix": [
+        "Les antibiotiques n'agissent pas sur les virus.",
+        "Les légumes, c'est dégoûtant.",
+        "Le printemps est la plus belle saison.",
+        "Les chats sont mieux que les chiens."
+      ],
+      "reponse": "Les antibiotiques n'agissent pas sur les virus."
+    },
+    {
+      "id": "3E-SVT-P12-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-29",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pour défendre la vaccination, quel est l'argument scientifique ?",
+      "indice": "Un argument scientifique explique par un mécanisme, pas par la mode ou le nombre.",
+      "explication": "L'argument scientifique explique comment le vaccin agit : il prépare la mémoire du système immunitaire. Les autres phrases sont des avis ou des habitudes.",
+      "verification": "Programme C4 p. 114 (vaccination, réactions immunitaires) ; p. 108 (fonder ses choix sur des arguments scientifiques).",
+      "statut": "relu",
+      "choix": [
+        "Le vaccin prépare la mémoire immunitaire avant la rencontre avec le microbe.",
+        "Mon voisin dit que ça marche.",
+        "C'est à la mode.",
+        "Tout le monde le fait."
+      ],
+      "reponse": "Le vaccin prépare la mémoire immunitaire avant la rencontre avec le microbe."
+    },
+    {
+      "id": "3E-SVT-P12-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Données inventées pour s'entraîner. Graphique : en abscisse (axe horizontal), le temps en minutes ; en ordonnée (axe vertical), la fréquence cardiaque en battements par minute. Que lit-on sur l'axe vertical ?",
+      "indice": "Relis ce que dit le texte pour l'ordonnée.",
+      "explication": "L'ordonnée (axe vertical) donne la fréquence cardiaque ; le temps est en abscisse (axe horizontal).",
+      "verification": "Énoncé : abscisse = temps, ordonnée = fréquence cardiaque.",
+      "statut": "relu",
+      "choix": [
+        "Le temps",
+        "La fréquence cardiaque",
+        "Le nom de l'élève",
+        "La distance courue"
+      ],
+      "reponse": "La fréquence cardiaque"
+    },
+    {
+      "id": "3E-SVT-P12-N-019",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-SVT-27",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 107-108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Remets le raisonnement dans l'ordre.",
+      "enonce": "Données inventées pour s'entraîner. Résultats : après 10 jours, le haricot du pot A (à la lumière) mesure 12 cm ; celui du pot B (sans lumière) mesure 4 cm. Les autres conditions sont identiques.",
+      "indice": "On lit, on compare, puis on conclut.",
+      "explication": "D'abord les données, ensuite le facteur qui diffère, enfin la conclusion.",
+      "verification": "Raisonnement : relevé (12 > 4), identification du facteur testé, conclusion limitée à ce facteur.",
+      "statut": "relu",
+      "ordre": [
+        "Je lis : le pot A mesure 12 cm et le pot B 4 cm.",
+        "Je constate que seule la lumière diffère entre les deux pots.",
+        "J'en déduis que la lumière influence la croissance du haricot."
+      ]
+    },
+    {
+      "id": "3E-SVT-P12-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Lis le document, puis choisis la bonne réponse.",
+      "enonce": "Données inventées pour s'entraîner. Document : sur 20 graines placées à 5 °C, 0 ont germé. Sur 20 graines placées à 20 °C, 18 ont germé. Quel pourcentage de graines a germé à 20 °C ?",
+      "indice": "Un pourcentage se calcule sur 100 : ici, la part de 18 sur 20.",
+      "explication": "18 graines sur 20 : 18 ÷ 20 = 0,9, soit 90 %.",
+      "verification": "18 ÷ 20 = 0,90 = 90 % ; 18 % confond nombre et pourcentage ; 80 % = 16 sur 20.",
+      "statut": "relu",
+      "choix": [
+        "18 %",
+        "80 %",
+        "90 %",
+        "9 %"
+      ],
+      "reponse": "90 %"
+    },
+    {
+      "id": "3E-SVT-P12-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Lis le document, puis choisis la bonne réponse.",
+      "enonce": "Données inventées pour s'entraîner. Document : teneur de l'air en dioxyde de carbone (ppm). Année 1960 : 317. Année 1990 : 354. Année 2020 : 414. Que s'est-il passé entre 1990 et 2020 ?",
+      "indice": "Utilise seulement les deux années demandées : 1990 et 2020.",
+      "explication": "414 − 354 = 60 : la teneur a augmenté de 60 ppm entre 1990 et 2020.",
+      "verification": "414 − 354 = 60 ; 97 = 414 − 317 (de 1960 à 2020) ; 414 est la valeur finale.",
+      "statut": "relu",
+      "choix": [
+        "Elle a diminué de 60 ppm",
+        "Elle a augmenté de 60 ppm",
+        "Elle a augmenté de 97 ppm",
+        "Elle a augmenté de 414 ppm"
+      ],
+      "reponse": "Elle a augmenté de 60 ppm"
+    },
+    {
+      "id": "3E-SVT-P12-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Lis les documents, puis choisis la bonne réponse.",
+      "enonce": "Données inventées pour s'entraîner. Document 1 : fréquence cardiaque d'un sportif au repos : 60 battements par minute ; à l'effort : 170. Document 2 : après l'arrêt de l'effort, 3 minutes plus tard : 90 ; 10 minutes plus tard : 62. Que peut-on déduire de ces documents ?",
+      "indice": "Compare 170, 90, 62 et la valeur de repos 60.",
+      "explication": "170 puis 90 puis 62 : la fréquence diminue peu à peu ; à 3 minutes, 90 est encore plus grand que 60.",
+      "verification": "170 > 90 > 62 > 60 ; 90 ≠ 60 à 3 min ; 62 < 90 donc la 4e proposition est fausse.",
+      "statut": "relu",
+      "choix": [
+        "Elle est revenue à 60 dès la 3e minute.",
+        "Elle redescend peu à peu mais n'est pas revenue à 60 après 3 minutes.",
+        "Elle continue de monter après l'arrêt de l'effort.",
+        "Elle est plus élevée après 10 minutes qu'après 3 minutes."
+      ],
+      "reponse": "Elle redescend peu à peu mais n'est pas revenue à 60 après 3 minutes."
+    },
+    {
+      "id": "3E-SVT-P12-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-27",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 107-108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Lis l'expérience, puis choisis la bonne réponse.",
+      "enonce": "Données inventées pour s'entraîner. Digestion in vitro, 20 minutes à 37 °C. Tube A : amidon, eau et enzyme digestive ; l'eau iodée reste orangée. Tube B : amidon et eau, sans enzyme ; l'eau iodée devient bleu-noir. (L'eau iodée devient bleu-noir en présence d'amidon.) Que conclure de la comparaison des tubes A et B ?",
+      "indice": "Quel facteur diffère entre A et B ? Regarde ensuite la couleur.",
+      "explication": "Seule l'enzyme diffère. Avec elle, plus d'amidon (orangé) ; sans elle, l'amidon reste (bleu-noir) : l'enzyme le fait disparaître.",
+      "verification": "Test à l'eau iodée : bleu-noir = amidon présent. A sans amidon, B avec amidon ; enzyme = seul facteur différent.",
+      "statut": "relu",
+      "choix": [
+        "L'enzyme fait disparaître l'amidon.",
+        "L'enzyme fabrique de l'amidon.",
+        "L'eau iodée détruit l'amidon.",
+        "L'amidon est absent du tube B."
+      ],
+      "reponse": "L'enzyme fait disparaître l'amidon."
+    },
+    {
+      "id": "3E-SVT-P12-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-27",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 107-108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Lis l'expérience, puis choisis la bonne réponse.",
+      "enonce": "Données inventées pour s'entraîner. Digestion in vitro, 20 minutes. Tube A : amidon, eau et enzyme à 37 °C ; l'eau iodée reste orangée. Tube C : amidon, eau et enzyme à 4 °C ; l'eau iodée devient bleu-noir. (L'eau iodée devient bleu-noir en présence d'amidon.) Que conclure de la comparaison des tubes A et C ?",
+      "indice": "Quel est le seul facteur qui change entre A et C ?",
+      "explication": "Seule la température change. À 4 °C l'amidon reste (bleu-noir) : la température influence l'action de l'enzyme.",
+      "verification": "C : bleu-noir = amidon présent ; A : orangé = amidon absent ; seul facteur différent : la température.",
+      "statut": "relu",
+      "choix": [
+        "À 4 °C, l'enzyme n'a pas fait disparaître l'amidon dans cette expérience.",
+        "L'enzyme agit mieux à 4 °C qu'à 37 °C.",
+        "Il n'y a pas d'amidon dans le tube C.",
+        "La température ne change rien."
+      ],
+      "reponse": "À 4 °C, l'enzyme n'a pas fait disparaître l'amidon dans cette expérience."
+    },
+    {
+      "id": "3E-SVT-P12-B-005",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-SVT-27",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 107-108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Remets le raisonnement dans l'ordre.",
+      "enonce": "Données inventées pour s'entraîner. Après 20 minutes à 37 °C. Tube A : amidon, eau, enzyme. Tube B : amidon, eau, sans enzyme. (L'eau iodée devient bleu-noir en présence d'amidon.)",
+      "indice": "Les résultats d'abord, la conclusion à la fin.",
+      "explication": "On donne les résultats, on repère le facteur qui change, puis on conclut.",
+      "verification": "Raisonnement : résultats (A orangée, B bleu-noir), facteur différent, conclusion ; un seul ordre possible.",
+      "statut": "relu",
+      "ordre": [
+        "L'eau iodée est orangée dans le tube A et bleu-noir dans le tube B.",
+        "Seule la présence de l'enzyme change entre A et B.",
+        "L'enzyme est donc responsable de la disparition de l'amidon."
+      ]
+    },
+    {
+      "id": "3E-SVT-P12-B-006",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Remets le raisonnement dans l'ordre.",
+      "enonce": "Données inventées pour s'entraîner. Papillons sur un tronc devenu noir par la pollution : la forme sombre est plus difficile à repérer par les oiseaux que la forme claire.",
+      "indice": "Une forme devient plus fréquente parce qu'elle survit mieux.",
+      "explication": "La forme sombre, moins mangée, se reproduit davantage : sa fréquence augmente de génération en génération (sélection naturelle).",
+      "verification": "Programme C4 p. 112 : sélection naturelle, maintien des formes aptes à se reproduire. Chronologie : départ, cause, effet, résultat.",
+      "statut": "relu",
+      "ordre": [
+        "Au départ, 10 % des papillons sont sombres.",
+        "Les oiseaux mangent plus souvent les papillons clairs, bien visibles.",
+        "Les papillons sombres survivent et se reproduisent davantage.",
+        "Après plusieurs générations, 70 % des papillons sont sombres."
+      ]
+    },
+    {
+      "id": "3E-SVT-P12-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Lis les documents, puis choisis la bonne réponse.",
+      "enonce": "Données inventées pour s'entraîner. Deux séismes de même magnitude 7 et de même profondeur. Région X : 40 victimes. Région Y : 4 000 victimes. Que peut-on déduire ?",
+      "indice": "Ce qui est identique, ce sont les caractéristiques du séisme.",
+      "explication": "Même séisme (même aléa), bilans très différents : la vulnérabilité (constructions, préparation) n'est pas la même.",
+      "verification": "Programme C4 p. 109-110 : aléa, vulnérabilité, risque. Magnitude identique donnée ; les bilans diffèrent donc par la vulnérabilité.",
+      "statut": "relu",
+      "choix": [
+        "La magnitude est plus grande dans la région Y.",
+        "L'aléa est le même, mais la vulnérabilité des deux régions n'est pas la même.",
+        "Les deux régions ont la même vulnérabilité.",
+        "Le séisme n'a pas eu lieu dans la région X."
+      ],
+      "reponse": "L'aléa est le même, mais la vulnérabilité des deux régions n'est pas la même."
+    },
+    {
+      "id": "3E-SVT-P12-B-008",
+      "intensite": "bouillant",
+      "type": "corriger",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Cette réponse contient deux erreurs. Touche-les, puis corrige-les.",
+      "enonce": "Données inventées pour s'entraîner. Document : teneur de l'air en dioxyde de carbone. Année 1990 : 354 ppm. Année 2020 : 414 ppm. Question : décris l'évolution entre 1990 et 2020.",
+      "indice": "Compare 354 et 414 : laquelle est la plus grande ?",
+      "explication": "414 est plus grand que 354 : la teneur augmente de 60 ppm, soit 60 ppm de plus.",
+      "verification": "414 − 354 = 60 > 0 : augmentation, « plus ».",
+      "statut": "relu",
+      "texte": "D'après le document, la teneur en dioxyde de carbone diminue entre 1990 et 2020 : elle passe de 354 à 414 ppm, soit 60 ppm de moins.",
+      "fautes": [
+        {
+          "faux": "diminue",
+          "correct": "augmente",
+          "choix": [
+            "augmente",
+            "diminue",
+            "reste stable"
+          ]
+        },
+        {
+          "faux": "moins",
+          "correct": "plus",
+          "choix": [
+            "plus",
+            "moins",
+            "autant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P12-B-009",
+      "intensite": "bouillant",
+      "type": "corriger",
+      "attendu": "3E-SVT-27",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 107-108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Cette conclusion contient une erreur. Touche-la, puis corrige-la.",
+      "enonce": "Données inventées pour s'entraîner. Tube B : amidon et eau, sans enzyme. Après 20 minutes à 37 °C, l'eau iodée devient bleu-noir. (L'eau iodée devient bleu-noir en présence d'amidon.)",
+      "indice": "Que colore l'eau iodée en bleu-noir ?",
+      "explication": "Le bleu-noir signale la présence d'amidon : il reste de l'amidon dans le tube B.",
+      "verification": "Test à l'eau iodée : bleu-noir = amidon présent.",
+      "statut": "relu",
+      "texte": "Le tube B devient bleu-noir, donc l'amidon est absent.",
+      "fautes": [
+        {
+          "faux": "absent",
+          "correct": "présent",
+          "choix": [
+            "présent",
+            "absent",
+            "digéré"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P12-B-010",
+      "intensite": "bouillant",
+      "type": "corriger",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Ce calcul contient une erreur. Touche-la, puis corrige-la.",
+      "enonce": "Données inventées pour s'entraîner. Document : sur 20 graines placées à 20 °C, 15 ont germé. Question : quel est le pourcentage de graines germées ?",
+      "indice": "Calcule 15 ÷ 20 puis passe en pourcentage.",
+      "explication": "15 ÷ 20 = 0,75, soit 75 %.",
+      "verification": "15 ÷ 20 = 0,75 = 75 % ; 50 % serait 10 graines sur 20.",
+      "statut": "relu",
+      "texte": "Sur 20 graines, 15 ont germé : cela fait 50 % de germination.",
+      "fautes": [
+        {
+          "faux": "50",
+          "correct": "75",
+          "choix": [
+            "75",
+            "50",
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P12-B-011",
+      "intensite": "bouillant",
+      "type": "corriger",
+      "attendu": "3E-SVT-29",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Cette réponse contient deux erreurs. Touche-les, puis corrige-les.",
+      "enonce": "Question : explique pourquoi un antibiotique n'est pas utile contre une maladie due à un virus.",
+      "indice": "Sur quels microbes agissent les antibiotiques ? Cherche une maladie due à un tel microbe.",
+      "explication": "Les antibiotiques détruisent les bactéries ; ils sont inutiles contre les virus (grippe, varicelle…).",
+      "verification": "Programme C4 p. 114 (antibiotiques) ; tuberculose : Mycobacterium tuberculosis (bactérie), traitée par antibiotiques ; varicelle : virus ; « la » reste correct devant « tuberculose ».",
+      "statut": "relu",
+      "texte": "Les antibiotiques détruisent les virus ; ils ne servent donc à rien contre les bactéries.",
+      "fautes": [
+        {
+          "faux": "virus",
+          "correct": "bactéries",
+          "choix": [
+            "bactéries",
+            "virus",
+            "cellules"
+          ]
+        },
+        {
+          "faux": "bactéries",
+          "correct": "virus",
+          "choix": [
+            "virus",
+            "bactéries",
+            "champignons"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P12-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Lis le tableau, puis choisis la bonne réponse.",
+      "enonce": "Données inventées pour s'entraîner. Tableau : nombre de couples d'oiseaux sur une île. Année 2000 : 120. Année 2005 : 180. Année 2010 : 260. Année 2015 : 260. Quelle est l'allure de la courbe correspondante ?",
+      "indice": "Regarde si les valeurs changent entre 2010 et 2015.",
+      "explication": "120, 180, 260 : la courbe monte ; 260 puis 260 : elle reste horizontale.",
+      "verification": "120 < 180 < 260 = 260.",
+      "statut": "relu",
+      "choix": [
+        "Elle monte de 2000 à 2010, puis reste horizontale jusqu'à 2015.",
+        "Elle descend de 2000 à 2010.",
+        "Elle monte sans arrêt jusqu'en 2015.",
+        "Elle est horizontale, puis elle monte."
+      ],
+      "reponse": "Elle monte de 2000 à 2010, puis reste horizontale jusqu'à 2015."
+    },
+    {
+      "id": "3E-SVT-P12-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Lis le document, puis choisis la bonne réponse.",
+      "enonce": "Données inventées pour s'entraîner. Document : une population d'oiseaux passe de 200 individus à 250 individus en 5 ans. Quelle est l'augmentation en pourcentage ?",
+      "indice": "Calcule d'abord l'augmentation, puis compare-la à la valeur de départ.",
+      "explication": "Augmentation : 250 − 200 = 50. Part du départ : 50 ÷ 200 = 0,25, soit 25 %.",
+      "verification": "(250 − 200) ÷ 200 = 0,25 = 25 % ; 125 % = 250 ÷ 200 (rapport, pas augmentation) ; 20 % = 50 ÷ 250.",
+      "statut": "relu",
+      "choix": [
+        "20 %",
+        "25 %",
+        "50 %",
+        "125 %"
+      ],
+      "reponse": "25 %"
+    },
+    {
+      "id": "3E-SVT-P12-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-29",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une personne dit : « J'ai bu cette tisane et mon rhume a disparu, donc elle soigne. » Pourquoi n'est-ce pas une preuve scientifique ?",
+      "indice": "Que se serait-il passé sans la tisane ? Il faudrait un groupe témoin.",
+      "explication": "Un rhume guérit le plus souvent seul ; sans groupe de comparaison (témoin), on ne peut pas attribuer la guérison à la tisane.",
+      "verification": "Rhume : maladie virale bénigne qui guérit généralement spontanément ; preuve = comparaison avec un témoin (C4 p. 107-108).",
+      "statut": "relu",
+      "choix": [
+        "Un seul cas sans comparaison ne permet pas de savoir si le rhume aurait disparu tout seul.",
+        "Parce que les tisanes sont toujours dangereuses.",
+        "Parce qu'un rhume ne guérit jamais seul.",
+        "Parce qu'il faut croire la personne."
+      ],
+      "reponse": "Un seul cas sans comparaison ne permet pas de savoir si le rhume aurait disparu tout seul."
+    },
+    {
+      "id": "3E-SVT-P12-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-27",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 107-108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Lis l'expérience, puis choisis la bonne réponse.",
+      "enonce": "On veut tester l'effet de la température sur la germination de graines de haricot, avec trois lots placés à 5 °C, 20 °C et 35 °C. Que doit-on garder identique dans les trois lots ?",
+      "indice": "Un seul facteur doit changer : celui que l'on teste.",
+      "explication": "Seule la température change. Tout le reste doit être identique, sinon on ne saurait pas quel facteur explique les différences.",
+      "verification": "Principe expérimental (C4 p. 107-108) : un seul facteur varie, les autres sont maintenus constants.",
+      "statut": "relu",
+      "choix": [
+        "L'espèce de graines, la quantité d'eau et la lumière",
+        "La température seulement",
+        "Rien : on change tout pour avoir plus de résultats",
+        "La température et la quantité d'eau"
+      ],
+      "reponse": "L'espèce de graines, la quantité d'eau et la lumière"
+    },
+    {
+      "id": "3E-SVT-P12-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-27",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 107-108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Lis l'expérience, puis choisis la bonne réponse.",
+      "enonce": "Données inventées pour s'entraîner. Pot A : haricots, à la lumière, 50 mL d'eau. Pot B : lentilles, dans le noir, 50 mL d'eau. Les haricots sont plus grands que les lentilles. Peut-on conclure que la lumière favorise la croissance ?",
+      "indice": "Combien de facteurs changent entre A et B ?",
+      "explication": "Deux facteurs changent (espèce et lumière) : la différence de taille peut venir de l'un ou de l'autre.",
+      "verification": "Condition de validité : un seul facteur varie ; ici 2 (espèce, lumière).",
+      "statut": "relu",
+      "choix": [
+        "Non : l'espèce et la lumière diffèrent, on ne peut pas savoir laquelle explique la différence.",
+        "Oui : le pot A reçoit de la lumière.",
+        "Oui : les deux pots ont la même eau.",
+        "Non : il faut plus d'eau dans le pot B."
+      ],
+      "reponse": "Non : l'espèce et la lumière diffèrent, on ne peut pas savoir laquelle explique la différence."
+    },
+    {
+      "id": "3E-SVT-P12-B-017",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Remets dans l'ordre les étapes de la réponse.",
+      "enonce": "Données inventées pour s'entraîner. Document : masse sèche d'une plante. Jour 0 : 2 g. Jour 30 : 10 g. Question : montre que la plante a grandi.",
+      "indice": "On a besoin des deux valeurs avant de calculer.",
+      "explication": "On relève départ et arrivée, on calcule la différence, puis on conclut en citant le résultat.",
+      "verification": "10 − 2 = 8 g ; démarche : relever, calculer, conclure.",
+      "statut": "relu",
+      "ordre": [
+        "Relever les deux valeurs : 2 g au jour 0 et 10 g au jour 30.",
+        "Calculer la différence : 10 − 2 = 8 g.",
+        "Conclure : la masse a augmenté de 8 g."
+      ]
+    },
+    {
+      "id": "3E-SVT-P12-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Lis les documents, puis choisis la bonne réponse.",
+      "enonce": "Données inventées pour s'entraîner. Document 1 : fréquence cardiaque d'un élève : 70 au repos, 150 à l'effort. Document 2 : fréquence respiratoire (mouvements par minute) : 15 au repos, 40 à l'effort. Quelle conclusion met les deux documents en relation ?",
+      "indice": "Compare les deux valeurs de chaque document, puis relie les deux.",
+      "explication": "70 → 150 et 15 → 40 : les deux augmentent. Le cœur et les poumons apportent plus de dioxygène aux muscles qui travaillent.",
+      "verification": "150 > 70 et 40 > 15 ; programme C4 p. 113 : systèmes respiratoire et cardiovasculaire lors d'un effort.",
+      "statut": "relu",
+      "choix": [
+        "À l'effort, le cœur et la respiration accélèrent : les muscles reçoivent plus de dioxygène.",
+        "À l'effort, le cœur accélère et la respiration ralentit.",
+        "À l'effort, le cœur ralentit et la respiration accélère.",
+        "À l'effort, rien ne change."
+      ],
+      "reponse": "À l'effort, le cœur et la respiration accélèrent : les muscles reçoivent plus de dioxygène."
+    },
+    {
+      "id": "3E-SVT-P12-B-019",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-SVT-27",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 107-108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Complète la phrase-réponse avec les bons mots.",
+      "enonce": "Données inventées pour s'entraîner. Tube B : amidon et eau, sans enzyme, 20 minutes à 37 °C. L'eau iodée devient bleu-noir. (L'eau iodée devient bleu-noir en présence d'amidon.)",
+      "indice": "Que signale le bleu-noir ? Et que fait l'enzyme dans le tube A ?",
+      "explication": "Le bleu-noir signale que l'amidon est présent sans enzyme ; l'enzyme est donc nécessaire pour le faire disparaître.",
+      "verification": "Bleu-noir = amidon présent (B, sans enzyme) ; A avec enzyme : orangé, amidon absent.",
+      "statut": "relu",
+      "texte": "Dans le tube B, l'eau iodée devient bleu-noir : l'amidon est ___ ; l'enzyme est donc ___ à sa disparition.",
+      "etiquettes": [
+        "présent",
+        "absent",
+        "nécessaire",
+        "inutile"
+      ],
+      "reponses": [
+        "présent",
+        "nécessaire"
+      ]
+    },
+    {
+      "id": "3E-SVT-P12-B-020",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-SVT-28",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Compétences travaillées », p. 108 ; Inspection générale, Évolutions de l'épreuve de sciences du DNB, 2026, p. 10",
+      "consigne": "Complète la phrase-réponse avec les bons calculs.",
+      "enonce": "Données inventées pour s'entraîner. Document : masse sèche d'une plante. Jour 0 : 2 g. Jour 30 : 10 g.",
+      "indice": "Un quotient pour le premier trou (10 ÷ 2), une différence pour le second (10 − 2).",
+      "explication": "10 ÷ 2 = 5 : la masse est multipliée par 5 ; 10 − 2 = 8 : elle augmente de 8 g.",
+      "verification": "10 ÷ 2 = 5 ; 10 − 2 = 8 ; 12 = 10 + 2 et 4 sont des intrus.",
+      "statut": "relu",
+      "texte": "D'après le document, la masse a été multipliée par ___, soit une augmentation de ___ g.",
+      "etiquettes": [
+        "5",
+        "8",
+        "12",
+        "4"
+      ],
+      "reponses": [
+        "5",
+        "8"
+      ]
+    }
+  ]
+}
