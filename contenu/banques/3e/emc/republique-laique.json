@@ -1,0 +1,750 @@
+{
+  "plateau": {
+    "id": "3e-emc-republique-laique",
+    "titre": "Une République laïque et qui évolue",
+    "niveau": "3e",
+    "matiere": "emc",
+    "attendus": ["3E-EMC-06", "3E-EMC-07"]
+  },
+  "exercices": [
+    {
+      "id": "3E-EMC-P03-N-001", "intensite": "normal", "type": "qcm", "attendu": "3E-EMC-06",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Selon l'article 1er de la Constitution, la France est une République…",
+      "choix": ["indivisible, laïque, démocratique et sociale", "fédérale, laïque, démocratique et sociale", "indivisible, religieuse, démocratique et sociale", "indivisible, laïque, militaire et sociale"],
+      "reponse": "indivisible, laïque, démocratique et sociale",
+      "indice": "Quatre adjectifs : un seul des quatre choix les donne tous les quatre correctement.",
+      "explication": "L'article 1er dit : « La France est une République indivisible, laïque, démocratique et sociale. »",
+      "verification": "Constitution, art. 1er, alinéa 1 : « La France est une République indivisible, laïque, démocratique et sociale. »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-N-002", "intensite": "normal", "type": "trous", "attendu": "3E-EMC-06",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Complète l'article 1er de la Constitution.",
+      "texte": "La France est une République indivisible, ___, démocratique et ___.",
+      "etiquettes": ["laïque", "sociale", "militaire", "royale"],
+      "reponses": ["laïque", "sociale"],
+      "indice": "Le premier mot concerne la place des religions, le second la solidarité.",
+      "explication": "La République est indivisible, laïque, démocratique et sociale.",
+      "verification": "Constitution, art. 1er, alinéa 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-N-003", "intensite": "normal", "type": "vrai-faux", "attendu": "3E-EMC-06",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans une République laïque, l'autorité politique est indépendante des autorités religieuses.",
+      "reponse": true,
+      "indice": "Pense à la séparation entre ceux qui gouvernent et ceux qui dirigent les religions.",
+      "explication": "Vrai : c'est le sens de « laïque » : l'État et les autorités religieuses sont indépendants l'un de l'autre.",
+      "verification": "Programme d'EMC de 3e, thème 1 : la Constitution « affirme que la République est laïque, ce qui signifie que l'autorité politique est indépendante des autorités religieuses ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-N-004", "intensite": "normal", "type": "vrai-faux", "attendu": "3E-EMC-06",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La laïcité interdit de croire en Dieu.",
+      "reponse": false,
+      "indice": "Relis l'article 1er : la République « respecte… »",
+      "explication": "Faux : la République respecte toutes les croyances. Chacun est libre de croire, de ne pas croire ou de changer de croyance.",
+      "verification": "Constitution, art. 1er, alinéa 1, 3e phrase : « Elle respecte toutes les croyances. »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-N-005", "intensite": "normal", "type": "qcm", "attendu": "3E-EMC-06",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que signifie « la République est laïque » ?",
+      "choix": ["L'autorité politique est indépendante des autorités religieuses", "Toutes les religions sont interdites", "L'État choisit la religion de ses citoyens", "Les chefs religieux votent les lois"],
+      "reponse": "L'autorité politique est indépendante des autorités religieuses",
+      "indice": "La laïcité sépare le pouvoir politique et le pouvoir religieux, sans rien interdire à personne.",
+      "explication": "La République laïque est indépendante des religions : l'État ne dépend d'aucune autorité religieuse, et chacun est libre de croire ou non.",
+      "verification": "Programme d'EMC de 3e, thème 1 : « l'autorité politique est indépendante des autorités religieuses » ; Constitution, art. 1er.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-N-006", "intensite": "normal", "type": "qcm", "attendu": "3E-EMC-06",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "D'après l'article 1er de la Constitution, la République respecte…",
+      "choix": ["une seule religion", "toutes les croyances", "seulement les religions les plus pratiquées", "aucune croyance"],
+      "reponse": "toutes les croyances",
+      "indice": "C'est la troisième phrase de l'article 1er.",
+      "explication": "La Constitution dit : « Elle respecte toutes les croyances. » La République ne privilégie aucune croyance.",
+      "verification": "Constitution, art. 1er, alinéa 1, 3e phrase : « Elle respecte toutes les croyances. »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-N-007", "intensite": "normal", "type": "vrai-faux", "attendu": "3E-EMC-06",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans une République laïque, les autorités religieuses peuvent participer au débat public, dans les limites fixées par la loi.",
+      "reponse": true,
+      "indice": "Être indépendant de l'État ne veut pas dire se taire.",
+      "explication": "Vrai : les autorités religieuses peuvent s'exprimer dans le débat public, comme d'autres, dans les limites fixées par la loi.",
+      "verification": "Programme d'EMC de 3e, thème 1 : « Toutefois, ces dernières peuvent participer au débat public dans les limites fixées par la loi. »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-N-008", "intensite": "normal", "type": "vrai-faux", "attendu": "3E-EMC-06",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une République laïque suit les règles d'une religion officielle pour faire ses lois.",
+      "reponse": false,
+      "indice": "Relis le sens de « laïque » : indépendance de l'autorité politique.",
+      "explication": "Faux : les lois sont votées par le Parlement, sans dépendre d'une religion. La République est laïque.",
+      "verification": "Constitution, art. 1er (République laïque) ; programme d'EMC de 3e, thème 1 (indépendance de l'autorité politique et des autorités religieuses).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-N-009", "intensite": "normal", "type": "qcm", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La Constitution de 1958 a été modifiée plusieurs fois. Qu'est-ce que cela montre selon le programme ?",
+      "choix": ["Le caractère évolutif de la République française", "Que la Constitution n'a aucune valeur", "Que la République a changé de régime à chaque révision", "Que la Constitution n'est plus appliquée"],
+      "reponse": "Le caractère évolutif de la République française",
+      "indice": "Un texte modifié plusieurs fois est un texte qui vit avec son temps.",
+      "explication": "Les révisions successives montrent que la République évolue tout en gardant la même Constitution.",
+      "verification": "Programme d'EMC de 3e, thème 1 : « depuis 1958, [la Constitution] a été l'objet de plusieurs modifications qui témoignent du caractère évolutif de la République française ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-N-010", "intensite": "normal", "type": "qcm", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "En quelle année l'élection du président de la République au suffrage universel direct a-t-elle été adoptée ?",
+      "choix": ["1958", "1962", "1999", "2000"],
+      "reponse": "1962",
+      "indice": "C'est quatre ans après la Constitution de la Ve République.",
+      "explication": "C'est en 1962 que les Français ont décidé d'élire directement leur président. Avant, il était élu par un collège d'élus.",
+      "verification": "Programme d'EMC de 3e, thème 1 : « élection du président au suffrage universel direct (1962) » ; loi n° 62-1292 du 6 novembre 1962.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-N-011", "intensite": "normal", "type": "qcm", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "En quelle année le mandat du président de la République est-il passé de sept ans à cinq ans (le quinquennat) ?",
+      "choix": ["1958", "1962", "2000", "2008"],
+      "reponse": "2000",
+      "indice": "C'est un changement récent, au passage au XXIe siècle.",
+      "explication": "Le quinquennat a été adopté en 2000 : depuis, le président est élu pour cinq ans.",
+      "verification": "Programme d'EMC de 3e, thème 1 : « quinquennat (2000) » ; loi constitutionnelle n° 2000-964 du 2 octobre 2000 ; Constitution, art. 6 : « élu pour cinq ans ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-N-012", "intensite": "normal", "type": "qcm", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La révision de 1999, appelée la parité, a inscrit dans la Constitution…",
+      "choix": ["l'égal accès des femmes et des hommes aux mandats électoraux et aux fonctions électives", "le droit de vote à 16 ans", "l'élection du président au suffrage universel direct", "la limitation à deux mandats du président"],
+      "reponse": "l'égal accès des femmes et des hommes aux mandats électoraux et aux fonctions électives",
+      "indice": "Parité : autant de femmes que d'hommes parmi les élus.",
+      "explication": "La parité vise l'égal accès des femmes et des hommes aux mandats électoraux et aux fonctions électives.",
+      "verification": "Programme d'EMC de 3e, thème 1 : « parité (1999) » ; loi constitutionnelle n° 99-569 du 8 juillet 1999 ; Constitution, art. 3 et 4 modifiés en 1999 ; depuis 2008, art. 1er, alinéa 2 : « La loi favorise l'égal accès des femmes et des hommes aux mandats électoraux et fonctions électives, ainsi qu'aux responsabilités professionnelles et sociales. »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-N-013", "intensite": "normal", "type": "qcm", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La révision de 2003 a ajouté à l'article 1er de la Constitution que l'organisation de la République est…",
+      "choix": ["décentralisée", "militaire", "héréditaire", "supprimée"],
+      "reponse": "décentralisée",
+      "indice": "Les communes, les départements et les régions reçoivent plus de pouvoirs.",
+      "explication": "Depuis 2003, la Constitution dit que l'organisation de la République est décentralisée : les collectivités locales ont plus de pouvoirs.",
+      "verification": "Programme d'EMC de 3e, thème 1 : « décentralisation (2003) » ; loi constitutionnelle n° 2003-276 du 28 mars 2003 ; Constitution, art. 1er, alinéa 1, dernière phrase : « Son organisation est décentralisée. »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-N-014", "intensite": "normal", "type": "qcm", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle liberté a été inscrite dans la Constitution le 8 mars 2024 ?",
+      "choix": ["La liberté garantie à la femme de recourir à l'interruption volontaire de grossesse (IVG)", "La liberté de manifester", "La liberté de la presse", "Le droit de vote des étrangers"],
+      "reponse": "La liberté garantie à la femme de recourir à l'interruption volontaire de grossesse (IVG)",
+      "indice": "Elle figure à l'article 34 de la Constitution.",
+      "explication": "Le 8 mars 2024, la Constitution a été révisée : l'article 34 dit que la loi détermine les conditions de la liberté de recourir à l'IVG.",
+      "verification": "Constitution, art. 34 : « La loi détermine les conditions dans lesquelles s'exerce la liberté garantie à la femme d'avoir recours à une interruption volontaire de grossesse » ; loi constitutionnelle n° 2024-200 du 8 mars 2024.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-N-015", "intensite": "normal", "type": "ranger", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Remets les révisions de la Constitution dans l'ordre chronologique.",
+      "ordre": [
+        "1962 : le président est élu au suffrage universel direct",
+        "1999 : la parité entre femmes et hommes aux mandats électoraux",
+        "2000 : le quinquennat remplace le septennat",
+        "2003 : l'organisation de la République est décentralisée",
+        "2008 : une grande réforme modernise les institutions",
+        "2024 : la liberté de recourir à l'IVG entre dans la Constitution"
+      ],
+      "indice": "Les dates sont écrites : place-les de la plus ancienne à la plus récente.",
+      "explication": "Ordre : 1962, 1999, 2000, 2003, 2008, puis 2024.",
+      "verification": "Programme d'EMC de 3e, thème 1 (1962, 1999, 2000, 2003, 2008) ; lois constitutionnelles n° 99-569 du 8 juillet 1999, n° 2000-964 du 2 octobre 2000, n° 2003-276 du 28 mars 2003, n° 2008-724 du 23 juillet 2008, n° 2024-200 du 8 mars 2024.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-N-016", "intensite": "normal", "type": "paires", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Relie chaque année à ce qui change dans la Constitution.",
+      "paires": [
+        ["1962", "Le président est élu par tous les électeurs"],
+        ["1999", "La parité femmes-hommes aux mandats électoraux"],
+        ["2000", "Le quinquennat"],
+        ["2024", "La liberté de recourir à l'IVG"]
+      ],
+      "indice": "Commence par 2024, la révision la plus récente.",
+      "explication": "1962 : élection directe du président ; 1999 : parité ; 2000 : quinquennat ; 2024 : IVG.",
+      "verification": "Programme d'EMC de 3e, thème 1 ; lois constitutionnelles de 1999, 2000 et 2024 (références dans N-015) ; loi n° 62-1292 du 6 novembre 1962.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-N-017", "intensite": "normal", "type": "paires", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Relie chaque année à la révision correspondante.",
+      "paires": [
+        ["1962", "Élection directe du président"],
+        ["2000", "Quinquennat"],
+        ["2003", "Décentralisation"],
+        ["2008", "Grande réforme des institutions"]
+      ],
+      "indice": "Une seule de ces révisions date de 1962 : c'est la plus ancienne.",
+      "explication": "1962 : élection directe ; 2000 : quinquennat ; 2003 : décentralisation ; 2008 : grande réforme des institutions.",
+      "verification": "Programme d'EMC de 3e, thème 1 : liste des révisions (1962, 2000, 2003, 2008).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-N-018", "intensite": "normal", "type": "vrai-faux", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le Conseil constitutionnel a été créé en 1971.",
+      "reponse": false,
+      "indice": "Cherche depuis quand la Constitution de la Ve République prévoit cette institution.",
+      "explication": "Faux : le Conseil constitutionnel existe depuis 1958. C'est à partir de 1971 que son importance grandit.",
+      "verification": "Constitution du 4 octobre 1958, titre VII (Conseil constitutionnel) ; programme d'EMC de 3e, thème 1 : « importance accrue du Conseil constitutionnel (à partir de 1971) ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-N-019", "intensite": "normal", "type": "vrai-faux", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Depuis 1958, la Constitution n'a jamais été modifiée.",
+      "reponse": false,
+      "indice": "Pense à la parité, au quinquennat, à l'IVG…",
+      "explication": "Faux : elle a été révisée plusieurs fois (1962, 1999, 2000, 2003, 2008, 2024…).",
+      "verification": "Programme d'EMC de 3e, thème 1 : « depuis 1958, [la Constitution] a été l'objet de plusieurs modifications ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-N-020", "intensite": "normal", "type": "trier", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Range chaque révision selon ce qu'elle change.",
+      "bacs": ["Le président", "L'égalité et les libertés", "Le territoire"],
+      "cartes": [
+        { "texte": "Élection au suffrage universel direct (1962)", "bac": "Le président" },
+        { "texte": "Quinquennat (2000)", "bac": "Le président" },
+        { "texte": "Parité femmes-hommes aux mandats électoraux (1999)", "bac": "L'égalité et les libertés" },
+        { "texte": "Liberté de recourir à l'IVG (2024)", "bac": "L'égalité et les libertés" },
+        { "texte": "Organisation décentralisée de la République (2003)", "bac": "Le territoire" }
+      ],
+      "indice": "La décentralisation donne des pouvoirs aux communes, départements et régions.",
+      "explication": "1962 et 2000 concernent le président ; 1999 et 2024 concernent l'égalité et les libertés ; 2003 concerne l'organisation du territoire.",
+      "verification": "Programme d'EMC de 3e, thème 1 ; lois constitutionnelles de 1999, 2000, 2003 et 2024 ; loi du 6 novembre 1962.",
+      "statut": "relu"
+    },
+
+    {
+      "id": "3E-EMC-P03-B-002", "intensite": "bouillant", "type": "vrai-faux", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, art. 89",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une loi peut être modifiée par une autre loi, mais réviser la Constitution demande une procédure particulière.",
+      "reponse": true,
+      "indice": "L'article 89 fixe la procédure de révision de la Constitution.",
+      "explication": "Vrai : la Constitution ne se modifie pas comme une loi ordinaire. L'article 89 prévoit une procédure spéciale.",
+      "verification": "Constitution, art. 89 : initiative, vote des deux assemblées en termes identiques, puis référendum ou Congrès (majorité des trois cinquièmes).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-B-003", "intensite": "bouillant", "type": "vrai-faux", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La décision du Conseil constitutionnel de 1971 est une révision de la Constitution.",
+      "reponse": false,
+      "indice": "Une décision du Conseil juge un texte : elle ne change pas la Constitution.",
+      "explication": "Faux : c'est une décision de justice constitutionnelle. Elle a accru l'importance du Conseil, mais n'a pas révisé la Constitution.",
+      "verification": "Décision n° 71-44 DC du 16 juillet 1971 (Conseil constitutionnel) ; programme d'EMC de 3e : « importance accrue du Conseil constitutionnel (à partir de 1971) ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-B-004", "intensite": "bouillant", "type": "qcm", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Par sa décision de 1971, le Conseil constitutionnel a reconnu une valeur constitutionnelle…",
+      "choix": ["au préambule de la Constitution, qui renvoie à la Déclaration de 1789 et au préambule de 1946", "à la Déclaration universelle des droits de l'homme de 1948", "à tous les décrets du Gouvernement", "à la loi de 1905"],
+      "reponse": "au préambule de la Constitution, qui renvoie à la Déclaration de 1789 et au préambule de 1946",
+      "indice": "Le préambule renvoie à deux textes plus anciens, de 1789 et de 1946.",
+      "explication": "Depuis 1971, le Conseil vérifie aussi que les lois respectent les droits et libertés du préambule (Déclaration de 1789, préambule de 1946).",
+      "verification": "Décision n° 71-44 DC du 16 juillet 1971 (liberté d'association) : le préambule de la Constitution de 1958 renvoie à la Déclaration de 1789 et au préambule de 1946.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-B-005", "intensite": "bouillant", "type": "qcm", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, art. 89",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qui a l'initiative de la révision de la Constitution ?",
+      "choix": ["Le président de la République, sur proposition du Premier ministre, et les membres du Parlement", "Les citoyens, par pétition", "Le Conseil constitutionnel seul", "Le président du Sénat seul"],
+      "reponse": "Le président de la République, sur proposition du Premier ministre, et les membres du Parlement",
+      "indice": "Deux sources possibles : le sommet de l'exécutif et les parlementaires.",
+      "explication": "L'initiative appartient au président (sur proposition du Premier ministre) et aux membres du Parlement.",
+      "verification": "Constitution, art. 89, alinéa 1 : « L'initiative de la révision de la Constitution appartient concurremment au Président de la République sur proposition du Premier ministre et aux membres du Parlement. »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-B-006", "intensite": "bouillant", "type": "qcm", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, art. 89",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un projet de révision, voté par les deux assemblées en termes identiques, peut devenir définitif de deux façons. Lesquelles ?",
+      "choix": ["Par référendum, ou par le Parlement réuni en Congrès à la majorité des trois cinquièmes", "Par un décret du Premier ministre, ou par la signature du président du Sénat", "Par un avis du Conseil constitutionnel, ou par un sondage", "Par le seul vote de l'Assemblée nationale, ou par le seul vote du Sénat"],
+      "reponse": "Par référendum, ou par le Parlement réuni en Congrès à la majorité des trois cinquièmes",
+      "indice": "Soit tous les électeurs votent, soit les députés et sénateurs se réunissent ensemble.",
+      "explication": "La révision est approuvée par référendum, ou par le Parlement réuni en Congrès (majorité des trois cinquièmes des suffrages exprimés).",
+      "verification": "Constitution, art. 89, alinéas 2 et 3 : approbation par référendum ; le président peut soumettre le projet au Parlement convoqué en Congrès, qui l'approuve à la majorité des trois cinquièmes des suffrages exprimés (Conseil constitutionnel, « Peut-on modifier la Constitution ? »).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-B-007", "intensite": "bouillant", "type": "trous", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, art. 89",
+      "consigne": "Complète.",
+      "texte": "Les députés et les sénateurs réunis ensemble forment le ___ ; il peut approuver une révision à la majorité des ___ cinquièmes des suffrages exprimés.",
+      "etiquettes": ["Congrès", "Conseil d'État", "trois", "deux", "quatre"],
+      "reponses": ["Congrès", "trois"],
+      "indice": "Le premier mot désigne la réunion de l'Assemblée nationale et du Sénat ; le second est un nombre.",
+      "explication": "Le Congrès réunit députés et sénateurs ; il approuve une révision à la majorité des trois cinquièmes des suffrages exprimés.",
+      "verification": "Constitution, art. 89, alinéa 3 (Congrès, trois cinquièmes des suffrages exprimés).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-B-008", "intensite": "bouillant", "type": "vrai-faux", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, art. 89",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La révision de 2024 sur l'IVG a été approuvée par le Parlement réuni en Congrès, à Versailles.",
+      "reponse": true,
+      "indice": "Pense à la façon dont presque toutes les révisions de la Ve République ont été adoptées.",
+      "explication": "Vrai : le 4 mars 2024, députés et sénateurs réunis en Congrès à Versailles ont approuvé la révision, promulguée le 8 mars 2024.",
+      "verification": "Loi constitutionnelle n° 2024-200 du 8 mars 2024 ; Congrès du 4 mars 2024 ; Constitution, art. 89, alinéa 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-B-009", "intensite": "bouillant", "type": "vrai-faux", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'élection du président au suffrage universel direct a été adoptée par référendum en 1962.",
+      "reponse": true,
+      "indice": "Le peuple a lui-même décidé de pouvoir élire le président.",
+      "explication": "Vrai : le référendum du 28 octobre 1962 a approuvé l'élection du président au suffrage universel direct.",
+      "verification": "Référendum du 28 octobre 1962 ; loi n° 62-1292 du 6 novembre 1962 relative à l'élection du Président de la République au suffrage universel.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-B-010", "intensite": "bouillant", "type": "qcm", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Comment le quinquennat a-t-il été adopté ?",
+      "choix": ["Par référendum, en septembre 2000", "Par un décret du président en 2000", "Par une décision du Conseil constitutionnel en 1971", "Par une loi ordinaire en 1958"],
+      "reponse": "Par référendum, en septembre 2000",
+      "indice": "Les électeurs ont été consultés par un oui ou un non.",
+      "explication": "Les électeurs ont approuvé le quinquennat par référendum le 24 septembre 2000 ; la loi constitutionnelle est datée du 2 octobre 2000.",
+      "verification": "Loi constitutionnelle n° 2000-964 du 2 octobre 2000, adoptée par référendum du 24 septembre 2000.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-B-011", "intensite": "bouillant", "type": "qcm", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, art. 61",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle révision de 1974 a renforcé le rôle du Conseil constitutionnel ?",
+      "choix": ["Soixante députés ou soixante sénateurs peuvent le saisir", "Les citoyens peuvent le saisir directement", "Il peut dissoudre l'Assemblée nationale", "Il nomme le Premier ministre"],
+      "reponse": "Soixante députés ou soixante sénateurs peuvent le saisir",
+      "indice": "Avant 1974, seules quelques autorités pouvaient le saisir. La révision a ouvert la porte à des parlementaires.",
+      "explication": "Depuis 1974, soixante députés ou soixante sénateurs peuvent saisir le Conseil avant la promulgation d'une loi.",
+      "verification": "Loi constitutionnelle n° 74-904 du 29 octobre 1974 ; Constitution, art. 61, alinéa 2 : « soixante députés ou soixante sénateurs ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-B-012", "intensite": "bouillant", "type": "qcm", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, art. 61-1",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle nouveauté de la révision de 2008 permet à un citoyen, lors d'un procès, de contester une loi ?",
+      "choix": ["La question prioritaire de constitutionnalité (QPC)", "Le quinquennat", "La motion de censure", "Le droit de dissolution"],
+      "reponse": "La question prioritaire de constitutionnalité (QPC)",
+      "indice": "Son nom commence par « question ».",
+      "explication": "Depuis 2010, grâce à la révision de 2008, une personne peut soulever une QPC pendant un procès.",
+      "verification": "Loi constitutionnelle n° 2008-724 du 23 juillet 2008 ; Constitution, art. 61-1 (QPC, en application depuis le 1er mars 2010).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-B-013", "intensite": "bouillant", "type": "qcm", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, art. 71-1",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle institution a été inscrite dans la Constitution par la révision de 2008 ?",
+      "choix": ["Le Défenseur des droits", "Le Conseil constitutionnel", "Le Sénat", "L'Assemblée nationale"],
+      "reponse": "Le Défenseur des droits",
+      "indice": "Les trois autres figuraient déjà dans la Constitution de 1958.",
+      "explication": "Le Défenseur des droits a été inscrit dans la Constitution en 2008 ; le Sénat, l'Assemblée nationale et le Conseil constitutionnel existent depuis 1958.",
+      "verification": "Loi constitutionnelle n° 2008-724 du 23 juillet 2008 ; Constitution, art. 71-1 (Défenseur des droits) ; art. 24 et titre VII (assemblées, Conseil constitutionnel, déjà en 1958).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-B-014", "intensite": "bouillant", "type": "vrai-faux", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, art. 66-1",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'interdiction de la peine de mort est inscrite dans la Constitution depuis 2007.",
+      "reponse": true,
+      "indice": "La peine de mort est abolie par la loi depuis 1981 : la question est de savoir quand cela est entré dans la Constitution.",
+      "explication": "Vrai : la loi constitutionnelle du 23 février 2007 a ajouté l'article 66-1 : « Nul ne peut être condamné à la peine de mort. »",
+      "verification": "Loi constitutionnelle n° 2007-239 du 23 février 2007 ; Constitution, art. 66-1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-B-015", "intensite": "bouillant", "type": "ranger", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Remets ces événements dans l'ordre chronologique.",
+      "ordre": [
+        "1958 : la Constitution de la Ve République est adoptée",
+        "1962 : le président est élu au suffrage universel direct",
+        "1974 : soixante députés ou sénateurs peuvent saisir le Conseil constitutionnel",
+        "2000 : le quinquennat remplace le septennat",
+        "2008 : la question prioritaire de constitutionnalité est créée",
+        "2024 : l'IVG entre dans la Constitution"
+      ],
+      "indice": "Les dates sont dans les phrases : de la plus ancienne à la plus récente.",
+      "explication": "Ordre : 1958, 1962, 1974, 2000, 2008, 2024.",
+      "verification": "Constitution du 4 octobre 1958 ; lois du 6 novembre 1962, constitutionnelle n° 74-904 du 29 octobre 1974, n° 2000-964 du 2 octobre 2000, n° 2008-724 du 23 juillet 2008, n° 2024-200 du 8 mars 2024.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-B-016", "intensite": "bouillant", "type": "paires", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Relie chaque année à ce qui s'est passé.",
+      "paires": [
+        ["1971", "Décision du Conseil constitutionnel (pas une révision)"],
+        ["1974", "Saisine ouverte à soixante parlementaires"],
+        ["2007", "Interdiction de la peine de mort dans la Constitution"],
+        ["2008", "Création de la QPC"]
+      ],
+      "indice": "Une seule de ces dates n'est pas une révision de la Constitution : c'est la plus ancienne.",
+      "explication": "1971 : décision du Conseil ; 1974 : saisine par 60 parlementaires ; 2007 : peine de mort ; 2008 : QPC.",
+      "verification": "Décision n° 71-44 DC du 16 juillet 1971 ; lois constitutionnelles n° 74-904 du 29 octobre 1974, n° 2007-239 du 23 février 2007, n° 2008-724 du 23 juillet 2008.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-B-017", "intensite": "bouillant", "type": "trier", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Quels textes ou décisions sont des révisions de la Constitution ?",
+      "bacs": ["Révision de la Constitution", "Pas une révision"],
+      "cartes": [
+        { "texte": "Loi constitutionnelle du 8 mars 2024 (IVG)", "bac": "Révision de la Constitution" },
+        { "texte": "Loi constitutionnelle du 2 octobre 2000 (quinquennat)", "bac": "Révision de la Constitution" },
+        { "texte": "Loi constitutionnelle du 28 mars 2003 (décentralisation)", "bac": "Révision de la Constitution" },
+        { "texte": "Décision du Conseil constitutionnel du 16 juillet 1971", "bac": "Pas une révision" },
+        { "texte": "Loi Veil du 17 janvier 1975", "bac": "Pas une révision" },
+        { "texte": "Loi du 17 mai 2013 sur le mariage pour tous", "bac": "Pas une révision" }
+      ],
+      "indice": "Le mot « constitutionnelle » dans le titre d'une loi est un bon signe.",
+      "explication": "Les lois constitutionnelles révisent la Constitution. Une décision du Conseil ou une loi ordinaire ne la modifient pas.",
+      "verification": "Constitution, art. 89 ; lois constitutionnelles n° 2024-200, n° 2000-964, n° 2003-276 ; décision n° 71-44 DC ; loi n° 75-17 du 17 janvier 1975 ; loi n° 2013-404 du 17 mai 2013 (lois ordinaires).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-B-018", "intensite": "bouillant", "type": "vrai-faux", "attendu": "3E-EMC-07",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, art. 89",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une loi ordinaire suffit pour modifier la Constitution.",
+      "reponse": false,
+      "indice": "Relis la procédure de l'article 89.",
+      "explication": "Faux : la révision suit l'article 89 : vote des deux assemblées en termes identiques, puis référendum ou Congrès.",
+      "verification": "Constitution, art. 89 (procédure de révision).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-B-019", "intensite": "bouillant", "type": "qcm", "attendu": "3E-EMC-06",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Selon l'article 1er, la France assure l'égalité devant la loi de tous les citoyens, sans distinction…",
+      "choix": ["d'origine, de race ou de religion", "de fortune ou de diplôme", "d'âge ou de métier", "de domicile ou de langue"],
+      "reponse": "d'origine, de race ou de religion",
+      "indice": "Relis la deuxième phrase de l'article 1er.",
+      "explication": "L'article 1er garantit l'égalité devant la loi sans distinction d'origine, de race ou de religion.",
+      "verification": "Constitution, art. 1er, alinéa 1, 2e phrase : « Elle assure l'égalité devant la loi de tous les citoyens sans distinction d'origine, de race ou de religion. »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-B-020", "intensite": "bouillant", "type": "vrai-faux", "attendu": "3E-EMC-06",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 3e, thème 1 « Les règles du jeu démocratique » ; Constitution du 4 octobre 1958, texte en vigueur",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La devise « Liberté, Égalité, Fraternité » est inscrite à l'article 2 de la Constitution.",
+      "reponse": true,
+      "indice": "L'article 2 parle aussi de la langue et du drapeau.",
+      "explication": "Vrai : l'article 2 donne le français comme langue, le drapeau tricolore et la devise de la République.",
+      "verification": "Constitution, art. 2 : « La devise de la République est « Liberté, Égalité, Fraternité ». »",
+      "statut": "relu"
+    },
+
+    {
+      "id": "3E-EMC-P03-F-001", "intensite": "feu", "type": "qcm", "attendu": "3E-EMC-06", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Choisis.",
+      "enonce": "En quelle année a été votée la loi de séparation des Églises et de l'État ?",
+      "choix": ["1789", "1905", "1946", "1958"],
+      "reponse": "1905",
+      "indice": "C'est avant la Seconde Guerre mondiale.",
+      "explication": "La loi du 9 décembre 1905 sépare les Églises et l'État.",
+      "verification": "Loi du 9 décembre 1905 concernant la séparation des Églises et de l'État (programme d'EMC de 2de, thème 1).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-F-002", "intensite": "feu", "type": "trous", "attendu": "3E-EMC-06", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Complète l'article 2 de la loi de 1905.",
+      "texte": "La République ne ___, ne ___ ni ne subventionne aucun culte.",
+      "etiquettes": ["reconnaît", "salarie", "interdit", "critique"],
+      "reponses": ["reconnaît", "salarie"],
+      "indice": "Elle ne donne ni statut officiel ni salaire à un culte.",
+      "explication": "Selon la loi de 1905, la République ne reconnaît, ne salarie ni ne subventionne aucun culte.",
+      "verification": "Loi du 9 décembre 1905, art. 2 ; programme d'EMC de 2de, thème 1 : « l'État ne reconnait, ne salarie, ni ne subventionne aucun culte ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-F-003", "intensite": "feu", "type": "vrai-faux", "attendu": "3E-EMC-06", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La laïcité est la même chose que l'athéisme.",
+      "reponse": false,
+      "indice": "L'athéisme est un point de vue personnel ; la laïcité est un principe de l'État.",
+      "explication": "Faux : l'athéisme est le fait de ne pas croire en Dieu. La laïcité laisse chacun libre de croire ou de ne pas croire.",
+      "verification": "Programme d'EMC de 2de, thème 1 : « la laïcité n'est pas l'athéisme ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-F-004", "intensite": "feu", "type": "qcm", "attendu": "3E-EMC-06", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Choisis.",
+      "enonce": "Selon l'article 1er de la loi de 1905, la République assure…",
+      "choix": ["la liberté de conscience", "une religion obligatoire", "le financement des cultes", "l'interdiction des cultes"],
+      "reponse": "la liberté de conscience",
+      "indice": "Chacun est libre de ses convictions.",
+      "explication": "La République assure la liberté de conscience et garantit le libre exercice des cultes, dans l'intérêt de l'ordre public.",
+      "verification": "Loi du 9 décembre 1905, art. 1er : « La République assure la liberté de conscience. Elle garantit le libre exercice des cultes sous les seules restrictions édictées ci-après dans l'intérêt de l'ordre public. »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-F-005", "intensite": "feu", "type": "vrai-faux", "attendu": "3E-EMC-06", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans l'exercice de ses fonctions, un agent public (par exemple une professeure de l'école publique) doit rester neutre et ne pas exprimer ses croyances.",
+      "reponse": true,
+      "indice": "Le service public traite tout le monde de la même façon.",
+      "explication": "Vrai : la neutralité s'impose aux agents publics dans leur service.",
+      "verification": "Programme d'EMC de 2de, thème 1 : « neutralité des agents publics, distinction agents / usagers ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-F-006", "intensite": "feu", "type": "trier", "attendu": "3E-EMC-06", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Qui doit rester neutre dans le service public ?",
+      "bacs": ["Doit rester neutre", "N'est pas tenu à la neutralité (en règle générale)"],
+      "cartes": [
+        { "texte": "Une professeure de l'école publique, en classe", "bac": "Doit rester neutre" },
+        { "texte": "Un agent d'accueil de la mairie, à son guichet", "bac": "Doit rester neutre" },
+        { "texte": "Une infirmière de l'hôpital public, en service", "bac": "Doit rester neutre" },
+        { "texte": "Un habitant qui vient faire une démarche à la mairie", "bac": "N'est pas tenu à la neutralité (en règle générale)" },
+        { "texte": "Un patient venu consulter à l'hôpital public", "bac": "N'est pas tenu à la neutralité (en règle générale)" }
+      ],
+      "indice": "Distingue ceux qui travaillent pour le service public de ceux qui l'utilisent.",
+      "explication": "La neutralité s'impose aux agents publics ; les usagers, en règle générale, ne sont pas soumis à cette obligation. Les élèves de l'école publique ont une règle propre : la loi de 2004 interdit d'y porter des signes manifestant ostensiblement une appartenance religieuse.",
+      "verification": "Programme d'EMC de 2de, thème 1 : « neutralité des agents publics, distinction agents / usagers ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-F-007", "intensite": "feu", "type": "qcm", "attendu": "3E-EMC-07", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Choisis.",
+      "enonce": "La loi Neuwirth (1967) a autorisé…",
+      "choix": ["la contraception", "l'interruption volontaire de grossesse", "le mariage pour tous", "le divorce par consentement mutuel"],
+      "reponse": "la contraception",
+      "indice": "Elle précède la loi Veil de quelques années.",
+      "explication": "La loi du 28 décembre 1967, dite loi Neuwirth, a autorisé la contraception.",
+      "verification": "Loi n° 67-1176 du 28 décembre 1967 (régulation des naissances) ; programme d'EMC de 2de, thème 1 : nouveaux droits depuis les années 1960.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-F-008", "intensite": "feu", "type": "vrai-faux", "attendu": "3E-EMC-07", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le mariage entre deux personnes de même sexe est autorisé en France par la loi du 17 mai 2013.",
+      "reponse": true,
+      "indice": "On l'appelle aussi « mariage pour tous ».",
+      "explication": "Vrai : la loi du 17 mai 2013 ouvre le mariage aux couples de personnes de même sexe.",
+      "verification": "Loi n° 2013-404 du 17 mai 2013 ouvrant le mariage aux couples de personnes de même sexe ; programme d'EMC de 3e (loi de 2013) et de 2de (nouveaux droits).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-F-009", "intensite": "feu", "type": "qcm", "attendu": "3E-EMC-07", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Choisis.",
+      "enonce": "La loi de bioéthique du 2 août 2021 a ouvert la procréation médicalement assistée (PMA)…",
+      "choix": ["aux couples de femmes et aux femmes seules", "seulement aux couples mariés", "seulement aux couples d'un homme et d'une femme", "à personne"],
+      "reponse": "aux couples de femmes et aux femmes seules",
+      "indice": "La loi a élargi l'accès à la PMA, qui était réservé auparavant à certains couples.",
+      "explication": "Depuis 2021, la PMA est ouverte aux couples de femmes et aux femmes seules, en plus des couples d'un homme et d'une femme.",
+      "verification": "Loi n° 2021-1017 du 2 août 2021 relative à la bioéthique ; programme d'EMC de 2de, thème 1 (procréation médicalement assistée).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-F-010", "intensite": "feu", "type": "ranger", "attendu": "3E-EMC-07", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Remets ces nouveaux droits dans l'ordre chronologique.",
+      "ordre": [
+        "1967 : la loi Neuwirth autorise la contraception",
+        "1975 : la loi Veil dépénalise l'IVG sous conditions",
+        "2013 : la loi ouvre le mariage aux couples de même sexe",
+        "2021 : la loi de bioéthique ouvre la PMA aux couples de femmes et aux femmes seules"
+      ],
+      "indice": "Les années sont écrites dans les phrases.",
+      "explication": "Ordre : 1967, 1975, 2013, 2021.",
+      "verification": "Lois n° 67-1176 du 28 décembre 1967, n° 75-17 du 17 janvier 1975, n° 2013-404 du 17 mai 2013, n° 2021-1017 du 2 août 2021.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-F-011", "intensite": "feu", "type": "paires", "attendu": "3E-EMC-07", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Relie chaque loi au droit qu'elle crée.",
+      "paires": [
+        ["Loi Neuwirth (1967)", "Contraception"],
+        ["Loi Veil (1975)", "IVG"],
+        ["Loi du 17 mai 2013", "Mariage pour les couples de même sexe"],
+        ["Loi de bioéthique (2021)", "PMA pour les couples de femmes et les femmes seules"]
+      ],
+      "indice": "Loi Veil : retrouve la ministre de la Santé de 1975.",
+      "explication": "Chaque loi a créé un droit nouveau : contraception (1967), IVG (1975), mariage de personnes de même sexe (2013), PMA élargie (2021).",
+      "verification": "Lois n° 67-1176, n° 75-17, n° 2013-404, n° 2021-1017.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-F-012", "intensite": "feu", "type": "vrai-faux", "attendu": "3E-EMC-06", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La loi de séparation des Églises et de l'État date de la Ve République.",
+      "reponse": false,
+      "indice": "La Ve République commence en 1958.",
+      "explication": "Faux : elle date de 1905, bien avant la Ve République (1958).",
+      "verification": "Loi du 9 décembre 1905 ; Constitution du 4 octobre 1958 (début de la Ve République).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-F-013", "intensite": "feu", "type": "vrai-faux", "attendu": "3E-EMC-06", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La loi de 1905 interdit aux citoyens de pratiquer une religion.",
+      "reponse": false,
+      "indice": "Relis l'article 1er de la loi de 1905 : « libre exercice des cultes ».",
+      "explication": "Faux : elle garantit le libre exercice des cultes, sous les seules restrictions de l'ordre public.",
+      "verification": "Loi du 9 décembre 1905, art. 1er.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-F-014", "intensite": "feu", "type": "trous", "attendu": "3E-EMC-06", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Complète.",
+      "texte": "La laïcité n'est pas l'___ : elle garantit à chacun la liberté de croire ou de ne pas croire.",
+      "etiquettes": ["athéisme", "pacifisme", "patriotisme"],
+      "reponses": ["athéisme"],
+      "indice": "Ce mot désigne le fait de ne pas croire en Dieu.",
+      "explication": "La laïcité n'impose ni de croire ni de ne pas croire : elle garantit la liberté de conscience.",
+      "verification": "Programme d'EMC de 2de, thème 1 : « la laïcité n'est pas l'athéisme ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-F-015", "intensite": "feu", "type": "trier", "attendu": "3E-EMC-07", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "À quelle période chaque droit a-t-il été reconnu par la loi ?",
+      "bacs": ["Années 1960 et 1970", "Années 2010 et 2020"],
+      "cartes": [
+        { "texte": "Contraception (loi Neuwirth)", "bac": "Années 1960 et 1970" },
+        { "texte": "IVG (loi Veil)", "bac": "Années 1960 et 1970" },
+        { "texte": "Mariage pour les couples de même sexe", "bac": "Années 2010 et 2020" },
+        { "texte": "PMA pour les couples de femmes et les femmes seules", "bac": "Années 2010 et 2020" }
+      ],
+      "indice": "Pense à l'ordre des lois : 1967, 1975, 2013, 2021.",
+      "explication": "Neuwirth (1967) et Veil (1975) sont des années 1960-1970 ; le mariage (2013) et la PMA (2021) sont plus récents.",
+      "verification": "Lois n° 67-1176, n° 75-17, n° 2013-404, n° 2021-1017.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-F-016", "intensite": "feu", "type": "qcm", "attendu": "3E-EMC-06", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Choisis.",
+      "enonce": "À quoi sert la neutralité des agents publics ?",
+      "choix": ["À traiter chaque usager de la même façon, quelles que soient ses croyances", "À interdire aux usagers de croire", "À imposer une religion aux usagers", "À empêcher les agents d'avoir des convictions"],
+      "reponse": "À traiter chaque usager de la même façon, quelles que soient ses croyances",
+      "indice": "Pense à l'égalité de tous devant le service public.",
+      "explication": "La neutralité garantit l'égalité : l'agent traite chacun de la même façon, sans tenir compte de ses croyances.",
+      "verification": "Programme d'EMC de 2de, thème 1 : « neutralité des agents publics, distinction agents / usagers » ; Constitution, art. 1er (égalité sans distinction de religion).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-F-017", "intensite": "feu", "type": "qcm", "attendu": "3E-EMC-07", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité » ; Livret d'accompagnement eduscol EMC 3e, 2026, p. 7-8",
+      "consigne": "Choisis.",
+      "enonce": "La loi Veil du 17 janvier 1975 a d'abord été adoptée pour une durée de…",
+      "choix": ["cinq ans, à titre expérimental", "un an", "dix ans", "sans limite de durée"],
+      "reponse": "cinq ans, à titre expérimental",
+      "indice": "C'était une période d'essai.",
+      "explication": "La loi de 1975 a dépénalisé l'IVG sous conditions pour cinq ans, à titre expérimental.",
+      "verification": "Livret eduscol EMC 3e 2026, p. 7-8 (loi du 17 janvier 1975, cinq ans à titre expérimental).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-F-018", "intensite": "feu", "type": "vrai-faux", "attendu": "3E-EMC-06", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Selon la loi de 1905, la République garantit le libre exercice des cultes, sous les seules restrictions de l'ordre public.",
+      "reponse": true,
+      "indice": "La loi sépare l'État des Églises mais protège la liberté de pratiquer.",
+      "explication": "Vrai : c'est l'article 1er de la loi de 1905.",
+      "verification": "Loi du 9 décembre 1905, art. 1er.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-F-019", "intensite": "feu", "type": "qcm", "attendu": "3E-EMC-07", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Choisis.",
+      "enonce": "Les lois Neuwirth (1967), Veil (1975), du 17 mai 2013 et de bioéthique (2021) ont toutes été…",
+      "choix": ["votées par le Parlement", "adoptées par référendum", "décidées par le président seul", "écrites par le Conseil constitutionnel"],
+      "reponse": "votées par le Parlement",
+      "indice": "Qui vote la loi ?",
+      "explication": "Ce sont des lois ordinaires, votées par le Parlement (Assemblée nationale et Sénat).",
+      "verification": "Constitution, art. 24 : « Le Parlement vote la loi. » ; lois n° 67-1176, n° 75-17, n° 2013-404, n° 2021-1017.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-EMC-P03-F-020", "intensite": "feu", "type": "ranger", "attendu": "3E-EMC-07", "notionSuperieure": "2de",
+      "source": "Programme d'EMC (arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024), 2de, thème 1 « Droits, libertés et responsabilité »",
+      "consigne": "Remets ces événements dans l'ordre chronologique.",
+      "ordre": [
+        "1905 : la loi sépare les Églises et l'État",
+        "1958 : la Constitution de la Ve République est adoptée",
+        "1975 : la loi Veil dépénalise l'IVG sous conditions",
+        "2024 : l'IVG entre dans la Constitution"
+      ],
+      "indice": "Les années sont écrites dans les phrases.",
+      "explication": "Ordre : 1905, 1958, 1975, 2024.",
+      "verification": "Loi du 9 décembre 1905 ; Constitution du 4 octobre 1958 ; loi n° 75-17 du 17 janvier 1975 ; loi constitutionnelle n° 2024-200 du 8 mars 2024.",
+      "statut": "relu"
+    }
+  ]
+}
