@@ -1,0 +1,1249 @@
+{
+  "plateau": {
+    "id": "cm2-sciences-techno-ca-bouge",
+    "titre": "Ça bouge ! Mouvement et énergie",
+    "niveau": "cm2",
+    "matiere": "sciences-techno",
+    "attendus": [
+      "CM2-ST-12",
+      "CM2-ST-13",
+      "CM2-ST-14",
+      "CM2-ST-15",
+      "CM2-ST-17"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-ST-P03-N-001",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-12",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "consigne": "Range chaque mouvement dans le bon bac.",
+      "indice": "Rectiligne : le trajet est une ligne droite. Circulaire : le trajet est un cercle ou un arc de cercle.",
+      "explication": "Un trajet en ligne droite est rectiligne ; un trajet qui fait un cercle (manège, aiguille, grande roue) est circulaire.",
+      "verification": "Mouvement rectiligne = trajectoire droite ; circulaire = trajectoire en cercle.",
+      "statut": "relu",
+      "bacs": [
+        "Rectiligne",
+        "Circulaire"
+      ],
+      "cartes": [
+        {
+          "texte": "Une voiture sur une route toute droite",
+          "bac": "Rectiligne"
+        },
+        {
+          "texte": "Un manège qui tourne",
+          "bac": "Circulaire"
+        },
+        {
+          "texte": "La pointe de l'aiguille des secondes d'une horloge",
+          "bac": "Circulaire"
+        },
+        {
+          "texte": "Une bille qui roule droit sur une table",
+          "bac": "Rectiligne"
+        },
+        {
+          "texte": "Une pierre qui tombe tout droit",
+          "bac": "Rectiligne"
+        },
+        {
+          "texte": "Une grande roue qui tourne",
+          "bac": "Circulaire"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P03-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-12",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La pointe de l'aiguille des secondes d'une horloge fait des tours. Quel est son mouvement ?",
+      "indice": "Dessine le chemin de la pointe : droit ou rond ?",
+      "explication": "La pointe de l'aiguille suit un cercle : son mouvement est circulaire.",
+      "verification": "Trajectoire en cercle = mouvement circulaire.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "rectiligne",
+        "circulaire",
+        "immobile"
+      ],
+      "reponse": "circulaire"
+    },
+    {
+      "id": "CM2-ST-P03-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-12",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une balle qui tombe tout droit vers le sol a un mouvement rectiligne.",
+      "indice": "Quelle forme a son trajet ?",
+      "explication": "Vrai : elle suit une ligne droite verticale, son mouvement est rectiligne.",
+      "verification": "Trajectoire droite = rectiligne.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P03-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-12",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pour décrire le mouvement d'un objet, il faut toujours préciser…",
+      "indice": "Le mouvement dépend de l'endroit d'où on regarde.",
+      "explication": "Un mouvement se décrit depuis un point de vue : il faut dire par rapport à quoi on observe.",
+      "verification": "Programme : observer et identifier le mouvement en précisant le point de vue.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "le point de vue de l'observateur",
+        "la couleur de l'objet",
+        "la matière de l'objet"
+      ],
+      "reponse": "le point de vue de l'observateur"
+    },
+    {
+      "id": "CM2-ST-P03-N-005",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-12",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Du point de vue de la cour de récréation, le Soleil se déplace dans le ciel au cours de la journée.",
+      "indice": "Regarde où se trouve le Soleil le matin, puis le soir.",
+      "explication": "Vrai : vu de la cour, le Soleil décrit une courbe dans le ciel.",
+      "verification": "Exemple cité par le programme : le Soleil décrit une courbe dans le ciel du point de vue de la cour.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P03-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-13",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel outil sert à mesurer la distance parcourue par une bille sur une table ?",
+      "indice": "On mesure une longueur.",
+      "explication": "Une distance se mesure avec un outil de longueur, comme le mètre ruban ; le chronomètre mesure une durée et la balance une masse.",
+      "verification": "Distance : mètre, règle ; durée : chronomètre ; masse : balance.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "un mètre ruban",
+        "un chronomètre",
+        "une balance"
+      ],
+      "reponse": "un mètre ruban"
+    },
+    {
+      "id": "CM2-ST-P03-N-007",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-ST-13",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "consigne": "Calcule la distance, en centimètres.",
+      "enonce": "Une bille part de la marque 20 cm d'une règle et s'arrête à la marque 85 cm. Quelle distance a-t-elle parcourue, en cm ?",
+      "indice": "Soustrais la marque de départ à la marque d'arrivée.",
+      "explication": "85 − 20 = 65 : la bille a parcouru 65 cm.",
+      "verification": "85 − 20 = 65.",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "reponse": "65",
+      "reponsesAcceptees": [
+        "65"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-N-008",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-ST-14",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "consigne": "Calcule la durée, en minutes.",
+      "enonce": "Un escargot robot part à 9 h 45 et arrive à 10 h 20. Combien de temps a-t-il roulé, en minutes ?",
+      "indice": "De 9 h 45 à 10 h, combien de minutes ? Puis de 10 h à 10 h 20.",
+      "explication": "De 9 h 45 à 10 h il y a 15 min, puis 20 min jusqu'à 10 h 20 : 15 + 20 = 35 min.",
+      "verification": "15 + 20 = 35.",
+      "statut": "relu",
+      "reponse": "35",
+      "reponsesAcceptees": [
+        "35"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-14",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une durée, c'est…",
+      "indice": "Une durée se calcule avec un départ et une arrivée.",
+      "explication": "Une durée est l'intervalle entre deux instants : départ et arrivée.",
+      "verification": "Programme : durée = intervalle entre deux instants.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "le temps écoulé entre deux instants",
+        "l'heure de départ seulement",
+        "la longueur du trajet"
+      ],
+      "reponse": "le temps écoulé entre deux instants"
+    },
+    {
+      "id": "CM2-ST-P03-N-010",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-ST-14",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "consigne": "Calcule la durée, en minutes.",
+      "enonce": "Une balade commence à 14 h 10 et finit à 14 h 55. Quelle est sa durée, en minutes ?",
+      "indice": "Les deux heures sont dans la même heure : soustrais les minutes.",
+      "explication": "55 − 10 = 45 : la balade dure 45 min.",
+      "verification": "55 − 10 = 45.",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "reponse": "45",
+      "reponsesAcceptees": [
+        "45"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-N-011",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-ST-15",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "consigne": "Convertis en mètres.",
+      "enonce": "3 km = … m",
+      "indice": "1 km = 1 000 m.",
+      "explication": "1 km = 1 000 m, donc 3 km = 3 × 1 000 = 3 000 m.",
+      "verification": "3 × 1 000 = 3 000.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": "3000",
+      "reponsesAcceptees": [
+        "3000"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-N-012",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-ST-15",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "consigne": "Convertis en kilomètres.",
+      "enonce": "4 000 m = … km",
+      "indice": "1 000 m font 1 km.",
+      "explication": "4 000 ÷ 1 000 = 4 : 4 000 m = 4 km.",
+      "verification": "4 000 ÷ 1 000 = 4.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-N-013",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-ST-15",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "consigne": "Convertis en minutes.",
+      "enonce": "1 h 30 min = … min",
+      "indice": "1 heure = 60 minutes, pas 100.",
+      "explication": "1 h = 60 min, donc 1 h 30 min = 60 + 30 = 90 min.",
+      "verification": "60 + 30 = 90.",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "reponse": "90",
+      "reponsesAcceptees": [
+        "90"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-N-014",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-ST-15",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "consigne": "Convertis en secondes.",
+      "enonce": "2 min = … s",
+      "indice": "1 minute = 60 secondes.",
+      "explication": "1 min = 60 s, donc 2 min = 2 × 60 = 120 s.",
+      "verification": "2 × 60 = 120.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": "120",
+      "reponsesAcceptees": [
+        "120"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-N-015",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-ST-15",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "consigne": "Complète avec les bons nombres.",
+      "indice": "Une heure n'a pas 100 minutes.",
+      "explication": "1 km = 1 000 m et 1 h = 60 min.",
+      "verification": "1 km = 1 000 m ; 1 h = 60 min.",
+      "statut": "relu",
+      "texte": "1 km = ___ m et 1 h = ___ min",
+      "etiquettes": [
+        "1000",
+        "60",
+        "100",
+        "3600"
+      ],
+      "reponses": [
+        "1000",
+        "60"
+      ]
+    },
+    {
+      "id": "CM2-ST-P03-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-17",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Comment s'appelle l'énergie liée au mouvement d'un objet ?",
+      "indice": "Plus un objet va vite, plus il en a.",
+      "explication": "L'énergie cinétique est l'énergie liée au mouvement.",
+      "verification": "Programme : énergie cinétique (liée au mouvement).",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "l'énergie cinétique",
+        "l'énergie de pesanteur",
+        "l'énergie électrique"
+      ],
+      "reponse": "l'énergie cinétique"
+    },
+    {
+      "id": "CM2-ST-P03-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-17",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une éolienne tourne grâce au vent. Quelle énergie est produite ?",
+      "indice": "L'éolienne ne fabrique pas le vent : elle utilise son mouvement.",
+      "explication": "L'énergie cinétique du vent est convertie en énergie électrique.",
+      "verification": "Programme : éolienne, énergie cinétique convertie en énergie électrique.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "de l'énergie électrique",
+        "de l'énergie de pesanteur",
+        "aucune énergie"
+      ],
+      "reponse": "de l'énergie électrique"
+    },
+    {
+      "id": "CM2-ST-P03-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-17",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "L'eau immobile retenue tout en haut d'un barrage possède de l'énergie…",
+      "indice": "Cette énergie dépend de l'altitude.",
+      "explication": "L'eau en altitude possède de l'énergie de pesanteur, qui dépend de la hauteur.",
+      "verification": "Programme : énergie de pesanteur dépendant de l'altitude.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "de pesanteur",
+        "électrique",
+        "cinétique"
+      ],
+      "reponse": "de pesanteur"
+    },
+    {
+      "id": "CM2-ST-P03-N-019",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-17",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une centrale hydro-électrique produit de l'électricité grâce à l'eau.",
+      "indice": "L'eau qui descend fait tourner une turbine.",
+      "explication": "Vrai : l'eau qui descend fait tourner une turbine qui produit de l'énergie électrique.",
+      "verification": "Programme : centrale hydro-électrique citée en exemple.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P03-N-020",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-ST-17",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "consigne": "Relie chaque énergie à sa situation.",
+      "indice": "Cinétique = mouvement ; pesanteur = altitude.",
+      "explication": "Le vélo en mouvement a de l'énergie cinétique, la pierre en hauteur de l'énergie de pesanteur, le courant de l'énergie électrique.",
+      "verification": "Cinétique : mouvement ; pesanteur : altitude ; électrique : courant.",
+      "statut": "relu",
+      "paires": [
+        [
+          "énergie de pesanteur",
+          "une pierre en haut d'une falaise"
+        ],
+        [
+          "énergie cinétique",
+          "un vélo lancé à toute vitesse"
+        ],
+        [
+          "énergie électrique",
+          "le courant qui allume une lampe"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P03-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-12",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement » (prolongement proposé par le PO)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un voyageur est assis dans un train qui roule. Par rapport au siège du train, le voyageur est…",
+      "indice": "Le voyageur change-t-il de place sur son siège ?",
+      "explication": "Par rapport au siège, le voyageur ne bouge pas : il est immobile.",
+      "verification": "Le mouvement dépend du point de vue : immobile par rapport au train.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "immobile",
+        "en mouvement",
+        "en rotation"
+      ],
+      "reponse": "immobile"
+    },
+    {
+      "id": "CM2-ST-P03-B-002",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-12",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement » (prolongement proposé par le PO)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un voyageur assis dans un train en marche est immobile du point de vue du quai.",
+      "indice": "Le quai voit passer le train.",
+      "explication": "Faux : vu du quai, le voyageur avance avec le train.",
+      "verification": "Du point de vue du quai, le voyageur est en mouvement.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P03-B-003",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-ST-12",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement » (prolongement proposé par le PO)",
+      "consigne": "Un train roule. Range chaque description dans le bon bac.",
+      "indice": "Demande-toi : est-ce que la distance entre les deux change ?",
+      "explication": "Si la distance entre l'objet et le point de vue change, l'objet est en mouvement ; sinon il est immobile.",
+      "verification": "Relativité du mouvement : tout dépend du point de vue.",
+      "statut": "relu",
+      "bacs": [
+        "Immobile",
+        "En mouvement"
+      ],
+      "cartes": [
+        {
+          "texte": "Le voyageur, du point de vue de son siège",
+          "bac": "Immobile"
+        },
+        {
+          "texte": "Le voyageur, du point de vue du quai",
+          "bac": "En mouvement"
+        },
+        {
+          "texte": "Un poteau du quai, du point de vue du quai",
+          "bac": "Immobile"
+        },
+        {
+          "texte": "Un poteau du quai, du point de vue du voyageur",
+          "bac": "En mouvement"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P03-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-15",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement » (prolongement proposé par le PO)",
+      "consigne": "Convertis en minutes.",
+      "enonce": "1 h 15 min = … min",
+      "indice": "1 h = 60 min.",
+      "explication": "60 + 15 = 75 : 1 h 15 min = 75 min.",
+      "verification": "60 + 15 = 75.",
+      "statut": "relu",
+      "reponse": "75",
+      "reponsesAcceptees": [
+        "75"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-15",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement » (prolongement proposé par le PO)",
+      "consigne": "Convertis en secondes.",
+      "enonce": "3 min 20 s = … s",
+      "indice": "3 min = 3 × 60 s.",
+      "explication": "3 × 60 = 180, puis 180 + 20 = 200 : 3 min 20 s = 200 s.",
+      "verification": "3 × 60 + 20 = 200.",
+      "statut": "relu",
+      "reponse": "200",
+      "reponsesAcceptees": [
+        "200"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-15",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement » (prolongement proposé par le PO)",
+      "consigne": "Convertis en minutes.",
+      "enonce": "2 h 05 min = … min",
+      "indice": "2 h = 2 × 60 min.",
+      "explication": "2 × 60 = 120, puis 120 + 5 = 125 : 2 h 05 min = 125 min.",
+      "verification": "2 × 60 + 5 = 125.",
+      "statut": "relu",
+      "reponse": "125",
+      "reponsesAcceptees": [
+        "125"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-15",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement » (prolongement proposé par le PO)",
+      "consigne": "Convertis en secondes.",
+      "enonce": "2 min 30 s = … s",
+      "indice": "2 min = 120 s.",
+      "explication": "2 × 60 = 120, puis 120 + 30 = 150 : 2 min 30 s = 150 s.",
+      "verification": "2 × 60 + 30 = 150.",
+      "statut": "relu",
+      "reponse": "150",
+      "reponsesAcceptees": [
+        "150"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-14",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement » (prolongement proposé par le PO)",
+      "consigne": "Calcule la durée, en minutes.",
+      "enonce": "Un trajet commence à 8 h 40 et finit à 10 h 15. Quelle est sa durée, en minutes ?",
+      "indice": "Passe par 9 h 40 puis par 10 h.",
+      "explication": "De 8 h 40 à 9 h 40 : 60 min ; jusqu'à 10 h : 20 min ; jusqu'à 10 h 15 : 15 min ; 60 + 20 + 15 = 95 min.",
+      "verification": "60 + 20 + 15 = 95.",
+      "statut": "relu",
+      "reponse": "95",
+      "reponsesAcceptees": [
+        "95"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-14",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement » (prolongement proposé par le PO)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un cycliste part à 10 h 50 et arrive à 11 h 25. Quelle est la durée de son trajet ?",
+      "indice": "Compte d'abord jusqu'à 11 h.",
+      "explication": "De 10 h 50 à 11 h : 10 min ; puis 25 min jusqu'à 11 h 25 ; 10 + 25 = 35 min.",
+      "verification": "10 + 25 = 35.",
+      "statut": "relu",
+      "choix": [
+        "25 min",
+        "35 min",
+        "75 min",
+        "40 min"
+      ],
+      "reponse": "35 min"
+    },
+    {
+      "id": "CM2-ST-P03-B-010",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-15",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement » (prolongement proposé par le PO)",
+      "consigne": "Convertis en mètres.",
+      "enonce": "2,5 km = … m",
+      "indice": "2,5 km = 2 km et 500 m.",
+      "explication": "2,5 × 1 000 = 2 500 : 2,5 km = 2 500 m.",
+      "verification": "2,5 × 1 000 = 2 500.",
+      "statut": "relu",
+      "reponse": "2500",
+      "reponsesAcceptees": [
+        "2500"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-B-011",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-15",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement » (prolongement proposé par le PO)",
+      "consigne": "Convertis en kilomètres.",
+      "enonce": "750 m = … km (écris avec une virgule)",
+      "indice": "750 m, c'est les trois quarts de 1 000 m.",
+      "explication": "750 ÷ 1 000 = 0,75 : 750 m = 0,75 km.",
+      "verification": "750 ÷ 1 000 = 0,75.",
+      "statut": "relu",
+      "reponse": "0,75",
+      "reponsesAcceptees": [
+        "0,75"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-B-012",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-15",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement » (prolongement proposé par le PO)",
+      "consigne": "Convertis en mètres.",
+      "enonce": "1 km 200 m = … m",
+      "indice": "1 km = 1 000 m.",
+      "explication": "1 000 + 200 = 1 200 : 1 km 200 m = 1 200 m.",
+      "verification": "1 000 + 200 = 1 200.",
+      "statut": "relu",
+      "reponse": "1200",
+      "reponsesAcceptees": [
+        "1200"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-15",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement » (prolongement proposé par le PO)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "3,2 km, c'est…",
+      "indice": "Multiplie par 1 000.",
+      "explication": "3,2 × 1 000 = 3 200 : 3,2 km = 3 200 m.",
+      "verification": "3,2 × 1 000 = 3 200.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "320 m",
+        "3 200 m",
+        "32 m",
+        "3 020 m"
+      ],
+      "reponse": "3 200 m"
+    },
+    {
+      "id": "CM2-ST-P03-B-014",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-ST-17",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie » (prolongement proposé par le PO)",
+      "consigne": "Range les formes d'énergie d'un barrage, de l'eau retenue jusqu'au courant.",
+      "indice": "L'eau est d'abord en hauteur, puis elle descend.",
+      "explication": "L'eau en altitude (pesanteur) descend et prend de la vitesse (cinétique) pour faire tourner la turbine, qui produit l'énergie électrique.",
+      "verification": "Programme : énergie de pesanteur convertie en énergie cinétique, puis en énergie électrique.",
+      "statut": "relu",
+      "ordre": [
+        "énergie de pesanteur de l'eau retenue en haut",
+        "énergie cinétique de l'eau qui descend et fait tourner la turbine",
+        "énergie électrique produite"
+      ]
+    },
+    {
+      "id": "CM2-ST-P03-B-016",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-17",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie » (prolongement proposé par le PO)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Plus l'eau d'un barrage est retenue haut, plus elle possède d'énergie de pesanteur.",
+      "indice": "Cette énergie dépend de l'altitude.",
+      "explication": "Vrai : l'énergie de pesanteur augmente avec l'altitude.",
+      "verification": "Programme : énergie de pesanteur dépendant de l'altitude.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P03-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-17",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie » (prolongement proposé par le PO)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans un barrage, l'eau qui tombe fait tourner une turbine. L'énergie de pesanteur de l'eau est d'abord convertie en énergie…",
+      "indice": "L'eau qui tombe est en mouvement.",
+      "explication": "L'eau qui descend est en mouvement : son énergie de pesanteur est convertie en énergie cinétique.",
+      "verification": "Programme : énergie de pesanteur convertie en énergie cinétique.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "cinétique",
+        "électrique",
+        "de pesanteur"
+      ],
+      "reponse": "cinétique"
+    },
+    {
+      "id": "CM2-ST-P03-B-018",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-ST-15",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement » (prolongement proposé par le PO)",
+      "consigne": "Relie les durées égales.",
+      "indice": "Convertis chaque heure en 60 minutes.",
+      "explication": "1 h 30 = 90 min ; 2 h = 120 min ; 1 h 20 = 80 min ; 3 h 15 = 180 + 15 = 195 min.",
+      "verification": "60 + 30 = 90 ; 2 × 60 = 120 ; 60 + 20 = 80 ; 3 × 60 + 15 = 195.",
+      "statut": "relu",
+      "paires": [
+        [
+          "1 h 30 min",
+          "90 min"
+        ],
+        [
+          "2 h",
+          "120 min"
+        ],
+        [
+          "1 h 20 min",
+          "80 min"
+        ],
+        [
+          "3 h 15 min",
+          "195 min"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P03-B-019",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-ST-12",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement » (prolongement proposé par le PO)",
+      "consigne": "Complète la phrase.",
+      "indice": "Le point de vue change la réponse.",
+      "explication": "Par rapport au train, le voyageur ne bouge pas ; par rapport au quai, il avance : il est en mouvement.",
+      "verification": "Relativité du mouvement.",
+      "statut": "relu",
+      "texte": "Un voyageur assis dans un train est ___ par rapport au train, mais en ___ par rapport au quai.",
+      "etiquettes": [
+        "immobile",
+        "mouvement",
+        "pesanteur",
+        "rectiligne"
+      ],
+      "reponses": [
+        "immobile",
+        "mouvement"
+      ]
+    },
+    {
+      "id": "CM2-ST-P03-B-020",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-15",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matière, mouvement, énergie, information — Différents types de mouvement » (prolongement proposé par le PO)",
+      "consigne": "Convertis en secondes.",
+      "enonce": "4 min 05 s = … s",
+      "indice": "4 min = 240 s.",
+      "explication": "4 × 60 = 240, puis 240 + 5 = 245 : 4 min 05 s = 245 s.",
+      "verification": "4 × 60 + 5 = 245.",
+      "statut": "relu",
+      "reponse": "245",
+      "reponsesAcceptees": [
+        "245"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-13",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Comment calcule-t-on la vitesse d'un objet qui roule régulièrement ?",
+      "indice": "Une vitesse en km/h dit combien de kilomètres on fait en 1 heure.",
+      "explication": "La vitesse d'un mouvement uniforme est la distance parcourue divisée par la durée.",
+      "verification": "Vitesse = distance ÷ durée.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "la distance ÷ la durée",
+        "la distance × la durée",
+        "la durée ÷ la distance"
+      ],
+      "reponse": "la distance ÷ la durée"
+    },
+    {
+      "id": "CM2-ST-P03-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-ST-13",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "notionSuperieure": "6e",
+      "consigne": "Calcule la vitesse, en km/h.",
+      "enonce": "Une voiture parcourt 120 km en 2 h à vitesse régulière. Quelle est sa vitesse, en km/h ?",
+      "indice": "Divise la distance par la durée.",
+      "explication": "120 ÷ 2 = 60 : la voiture roule à 60 km/h.",
+      "verification": "120 ÷ 2 = 60.",
+      "statut": "relu",
+      "reponse": "60",
+      "reponsesAcceptees": [
+        "60"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-ST-13",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "notionSuperieure": "6e",
+      "consigne": "Calcule la vitesse, en km/h.",
+      "enonce": "Un train parcourt 150 km en 3 h à vitesse régulière. Quelle est sa vitesse, en km/h ?",
+      "indice": "Divise la distance par la durée.",
+      "explication": "150 ÷ 3 = 50 : le train roule à 50 km/h.",
+      "verification": "150 ÷ 3 = 50.",
+      "statut": "relu",
+      "reponse": "50",
+      "reponsesAcceptees": [
+        "50"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-ST-13",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "notionSuperieure": "6e",
+      "consigne": "Calcule la vitesse, en m/s.",
+      "enonce": "Un coureur parcourt 300 m en 60 s à vitesse régulière. Quelle est sa vitesse, en m/s ?",
+      "indice": "Divise la distance par la durée.",
+      "explication": "300 ÷ 60 = 5 : le coureur va à 5 m/s.",
+      "verification": "300 ÷ 60 = 5.",
+      "statut": "relu",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-ST-14",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "notionSuperieure": "6e",
+      "consigne": "Calcule la distance, en km.",
+      "enonce": "Une voiture roule à 80 km/h pendant 3 h, à vitesse régulière. Quelle distance parcourt-elle, en km ?",
+      "indice": "Chaque heure, elle fait 80 km.",
+      "explication": "80 × 3 = 240 : elle parcourt 240 km.",
+      "verification": "80 × 3 = 240.",
+      "statut": "relu",
+      "reponse": "240",
+      "reponsesAcceptees": [
+        "240"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-13",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un cycliste parcourt 36 km en 2 h à vitesse régulière. Quelle est sa vitesse ?",
+      "indice": "Divise 36 par 2.",
+      "explication": "36 ÷ 2 = 18 : sa vitesse est 18 km/h.",
+      "verification": "36 ÷ 2 = 18.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "72 km/h",
+        "18 km/h",
+        "34 km/h",
+        "38 km/h"
+      ],
+      "reponse": "18 km/h"
+    },
+    {
+      "id": "CM2-ST-P03-F-007",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-13",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans un mouvement uniforme, la vitesse reste la même tout au long du trajet.",
+      "indice": "Uniforme veut dire « qui ne change pas ».",
+      "explication": "Vrai : un mouvement uniforme a une vitesse constante.",
+      "verification": "Mouvement uniforme = vitesse constante.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P03-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-12",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une année correspond au temps que met la Terre pour…",
+      "indice": "Pense à l'anniversaire : une fois par an.",
+      "explication": "Une année est la durée d'une révolution de la Terre autour du Soleil.",
+      "verification": "Programme (6e) : année = révolution de la Terre autour du Soleil.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "faire un tour autour du Soleil",
+        "faire un tour sur elle-même",
+        "faire un tour autour de la Lune"
+      ],
+      "reponse": "faire un tour autour du Soleil"
+    },
+    {
+      "id": "CM2-ST-P03-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-12",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un jour correspond au temps que met la Terre pour…",
+      "indice": "La Terre tourne autour de l'axe qui passe par les pôles.",
+      "explication": "Un jour est la durée d'une rotation de la Terre autour de son axe, d'environ 24 h.",
+      "verification": "Programme (6e) : jour = rotation de la Terre autour de l'axe des pôles.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "faire un tour sur elle-même",
+        "faire un tour autour du Soleil",
+        "faire un tour autour de la Lune"
+      ],
+      "reponse": "faire un tour sur elle-même"
+    },
+    {
+      "id": "CM2-ST-P03-F-010",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-12",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La Terre fait un tour sur elle-même en un jour environ.",
+      "indice": "Pense au jour et à la nuit.",
+      "explication": "Vrai : un tour sur elle-même dure environ 24 heures.",
+      "verification": "Rotation de la Terre ≈ 24 h.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P03-F-011",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-17",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "notionSuperieure": "6e",
+      "consigne": "Range chaque situation dans le bon bac d'énergie.",
+      "indice": "Chimique : stockée dans une matière ; thermique : chaleur ; lumineuse : lumière.",
+      "explication": "Une pile et un carburant stockent de l'énergie chimique ; la chaleur est de l'énergie thermique ; la lumière est de l'énergie lumineuse.",
+      "verification": "Formes d'énergie du programme de 6e : chimique, thermique, lumineuse.",
+      "statut": "relu",
+      "bacs": [
+        "Énergie chimique",
+        "Énergie thermique",
+        "Énergie lumineuse"
+      ],
+      "cartes": [
+        {
+          "texte": "Ce que contient une pile",
+          "bac": "Énergie chimique"
+        },
+        {
+          "texte": "Le carburant d'une voiture",
+          "bac": "Énergie chimique"
+        },
+        {
+          "texte": "La chaleur d'un radiateur",
+          "bac": "Énergie thermique"
+        },
+        {
+          "texte": "La chaleur d'une bouilloire",
+          "bac": "Énergie thermique"
+        },
+        {
+          "texte": "La lumière du Soleil",
+          "bac": "Énergie lumineuse"
+        },
+        {
+          "texte": "La lumière d'une lampe allumée",
+          "bac": "Énergie lumineuse"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P03-F-012",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-ST-17",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "notionSuperieure": "6e",
+      "consigne": "Relie chaque objet à sa conversion d'énergie.",
+      "indice": "Cherche d'abord ce que l'objet reçoit, puis ce qu'il donne.",
+      "explication": "Le panneau solaire reçoit la lumière et donne de l'électricité ; le moteur donne du mouvement ; l'éolienne reçoit le mouvement du vent ; le radiateur donne de la chaleur.",
+      "verification": "Conversions : chaîne énergétique de 6e.",
+      "statut": "relu",
+      "paires": [
+        [
+          "un panneau solaire",
+          "lumineuse → électrique"
+        ],
+        [
+          "un moteur électrique",
+          "électrique → cinétique"
+        ],
+        [
+          "une éolienne",
+          "cinétique → électrique"
+        ],
+        [
+          "un radiateur électrique",
+          "électrique → thermique"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P03-F-013",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CM2-ST-17",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "notionSuperieure": "6e",
+      "consigne": "Range la chaîne d'énergie d'une lampe alimentée par un panneau solaire.",
+      "indice": "Suis le trajet de l'énergie, du Soleil à la lampe.",
+      "explication": "La lumière du Soleil est convertie en électricité par le panneau, puis l'électricité est convertie en lumière par la lampe.",
+      "verification": "Chaîne énergétique : lumineuse → électrique → lumineuse.",
+      "statut": "relu",
+      "ordre": [
+        "énergie lumineuse du Soleil",
+        "énergie électrique du panneau solaire",
+        "énergie lumineuse de la lampe"
+      ]
+    },
+    {
+      "id": "CM2-ST-P03-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-17",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle ressource est renouvelable à l'échelle de la vie humaine ?",
+      "indice": "Elle ne s'épuise pas quand on l'utilise.",
+      "explication": "Le vent, le Soleil, l'eau et le bois sont renouvelables ; le pétrole, le charbon et l'uranium ne le sont pas.",
+      "verification": "Programme (6e) : ressources renouvelables ou non (Soleil, vent, eau, bois / pétrole, charbon, uranium).",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "le vent",
+        "le pétrole",
+        "le charbon",
+        "l'uranium"
+      ],
+      "reponse": "le vent"
+    },
+    {
+      "id": "CM2-ST-P03-F-015",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-17",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "notionSuperieure": "6e",
+      "consigne": "Range chaque ressource dans le bon bac.",
+      "indice": "Une ressource non renouvelable ne se reforme pas à l'échelle d'une vie humaine.",
+      "explication": "Le vent, le Soleil et l'eau se renouvellent ; le pétrole, le charbon et l'uranium ne se reforment pas à notre échelle.",
+      "verification": "Programme (6e).",
+      "statut": "relu",
+      "bacs": [
+        "Renouvelable",
+        "Non renouvelable"
+      ],
+      "cartes": [
+        {
+          "texte": "le vent",
+          "bac": "Renouvelable"
+        },
+        {
+          "texte": "le Soleil",
+          "bac": "Renouvelable"
+        },
+        {
+          "texte": "l'eau d'une rivière",
+          "bac": "Renouvelable"
+        },
+        {
+          "texte": "le pétrole",
+          "bac": "Non renouvelable"
+        },
+        {
+          "texte": "le charbon",
+          "bac": "Non renouvelable"
+        },
+        {
+          "texte": "l'uranium",
+          "bac": "Non renouvelable"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P03-F-016",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-17",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le charbon est une ressource renouvelable à l'échelle de la vie humaine.",
+      "indice": "Combien de temps faut-il pour qu'il se reforme ?",
+      "explication": "Faux : le charbon met des millions d'années à se former ; on le consomme bien plus vite.",
+      "verification": "Charbon = ressource non renouvelable.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P03-F-017",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-17",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle forme d'énergie est stockée dans une pile ?",
+      "indice": "La pile contient des produits qui réagissent.",
+      "explication": "Une pile stocke de l'énergie chimique, convertie ensuite en énergie électrique.",
+      "verification": "Programme (6e) : énergie chimique.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "l'énergie chimique",
+        "l'énergie cinétique",
+        "l'énergie de pesanteur"
+      ],
+      "reponse": "l'énergie chimique"
+    },
+    {
+      "id": "CM2-ST-P03-F-018",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-ST-13",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "notionSuperieure": "6e",
+      "consigne": "Calcule la vitesse, en km/h.",
+      "enonce": "Un bus parcourt 100 km en 4 h à vitesse régulière. Quelle est sa vitesse, en km/h ?",
+      "indice": "Divise la distance par la durée.",
+      "explication": "100 ÷ 4 = 25 : le bus roule à 25 km/h.",
+      "verification": "100 ÷ 4 = 25.",
+      "statut": "relu",
+      "reponse": "25",
+      "reponsesAcceptees": [
+        "25"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-F-019",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-ST-13",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "notionSuperieure": "6e",
+      "consigne": "Calcule la vitesse, en m/s.",
+      "enonce": "Une balle parcourt 12 m en 4 s à vitesse régulière. Quelle est sa vitesse, en m/s ?",
+      "indice": "Divise la distance par la durée.",
+      "explication": "12 ÷ 4 = 3 : la balle va à 3 m/s.",
+      "verification": "12 ÷ 4 = 3.",
+      "statut": "relu",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P03-F-020",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-13",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Différents types de mouvement »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le coureur A fait 100 m en 20 s, le coureur B fait 60 m en 10 s (vitesses régulières). Lequel va le plus vite ?",
+      "indice": "Calcule la vitesse de chacun en m/s.",
+      "explication": "A : 100 ÷ 20 = 5 m/s ; B : 60 ÷ 10 = 6 m/s. B va plus vite.",
+      "verification": "100 ÷ 20 = 5 ; 60 ÷ 10 = 6.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "le coureur A",
+        "le coureur B",
+        "ils vont à la même vitesse"
+      ],
+      "reponse": "le coureur B"
+    }
+  ]
+}

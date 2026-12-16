@@ -1,0 +1,1242 @@
+{
+  "plateau": {
+    "id": "cm2-sciences-techno-programme-le-robot",
+    "titre": "Programme le robot",
+    "niveau": "cm2",
+    "matiere": "sciences-techno",
+    "attendus": [
+      "CM2-ST-60",
+      "CM2-ST-61",
+      "CM2-ST-62",
+      "CM2-ST-63",
+      "CM2-ST-64"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-ST-P11-N-001",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-ST-60",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Range les étapes de l'éclairage public intelligent dans l'ordre où l'information circule.",
+      "indice": "Tout commence par ce qui repère un passant ; la lampe est la dernière à agir.",
+      "explication": "Le détecteur de présence repère le passant, le boîtier de contrôle reçoit l'information, le relais de commande donne l'ordre et la lampe s'allume.",
+      "verification": "Chaîne d'information et d'action de l'exemple du programme (CM2-ST-60) : détecteur de présence, boîtier de contrôle, relais de commande d'éclairage, puis la lampe.",
+      "statut": "relu",
+      "ordre": [
+        "Le détecteur de présence repère un passant",
+        "Le boîtier de contrôle reçoit l'information",
+        "Le relais de commande reçoit l'ordre d'allumer",
+        "La lampe s'allume"
+      ]
+    },
+    {
+      "id": "CM2-ST-P11-N-002",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-ST-60",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Range ce qui se passe quand tu t'approches d'une porte automatique.",
+      "indice": "La porte ne bouge qu'après avoir détecté quelqu'un et décidé d'agir.",
+      "explication": "Le capteur détecte la personne, l'unité de commande reçoit l'information et décide, puis le moteur ouvre la porte.",
+      "verification": "Chaîne capteur, unité de commande, actionneur (détecter, décider, agir) appliquée à une porte automatique, comme l'exemple de l'éclairage public (CM2-ST-60).",
+      "statut": "relu",
+      "ordre": [
+        "Le capteur détecte une personne",
+        "L'unité de commande reçoit l'information",
+        "Elle donne l'ordre au moteur",
+        "Le moteur ouvre la porte"
+      ]
+    },
+    {
+      "id": "CM2-ST-P11-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-60",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans l'éclairage public intelligent, quel élément repère qu'un passant arrive ?",
+      "indice": "Son nom dit ce qu'il fait : il détecte.",
+      "explication": "Le détecteur de présence repère le passant. Le boîtier de contrôle décide, le relais commande et la lampe éclaire.",
+      "verification": "Exemple du programme (CM2-ST-60) : détecteur de présence, boîtier de contrôle, relais de commande d'éclairage ; seul le détecteur observe l'extérieur.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "le détecteur de présence",
+        "le boîtier de contrôle",
+        "le relais de commande",
+        "la lampe"
+      ],
+      "reponse": "le détecteur de présence"
+    },
+    {
+      "id": "CM2-ST-P11-N-004",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-61",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Un robot reçoit des informations avec ses capteurs et agit avec ses actionneurs. Range chaque élément.",
+      "indice": "Un capteur « sent » ce qui se passe ; un actionneur fait bouger, sonner ou briller.",
+      "explication": "Les capteurs (distance, lumière, contact) détectent. Le moteur et le buzzer agissent : ce sont des actionneurs.",
+      "verification": "CM2-ST-61 : le moteur électrique est un actionneur ; un capteur détecte une information ; un buzzer produit un son, donc agit.",
+      "statut": "relu",
+      "bacs": [
+        "Capteur",
+        "Actionneur"
+      ],
+      "cartes": [
+        {
+          "texte": "Capteur de distance",
+          "bac": "Capteur"
+        },
+        {
+          "texte": "Moteur d'une roue",
+          "bac": "Actionneur"
+        },
+        {
+          "texte": "Capteur de lumière",
+          "bac": "Capteur"
+        },
+        {
+          "texte": "Buzzer qui fait « bip »",
+          "bac": "Actionneur"
+        },
+        {
+          "texte": "Capteur de contact",
+          "bac": "Capteur"
+        },
+        {
+          "texte": "Lampe qui s'allume",
+          "bac": "Actionneur"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P11-N-005",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-61",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Sur un robot aspirateur, range chaque élément : capteur ou actionneur ?",
+      "indice": "Demande-toi : est-ce qu'il observe, ou est-ce qu'il fait bouger quelque chose ?",
+      "explication": "Le capteur d'obstacle et le capteur de chute observent. Le moteur des roues et le moteur de la brosse font agir le robot.",
+      "verification": "CM2-ST-61 : capteur = détecte ; actionneur (moteur électrique, etc.) = fait agir. Chaque élément cité est classé selon ce rôle.",
+      "statut": "relu",
+      "bacs": [
+        "Capteur",
+        "Actionneur"
+      ],
+      "cartes": [
+        {
+          "texte": "Capteur d'obstacle",
+          "bac": "Capteur"
+        },
+        {
+          "texte": "Moteur des roues",
+          "bac": "Actionneur"
+        },
+        {
+          "texte": "Capteur de chute (repère une marche)",
+          "bac": "Capteur"
+        },
+        {
+          "texte": "Moteur de la brosse",
+          "bac": "Actionneur"
+        },
+        {
+          "texte": "Haut-parleur qui joue un son",
+          "bac": "Actionneur"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P11-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-61",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel élément d'un robot est un actionneur ?",
+      "indice": "Un actionneur fait agir le robot : il le déplace, le fait sonner ou le fait briller.",
+      "explication": "Le moteur est un actionneur : il fait tourner les roues. Les trois autres éléments détectent, ce sont des capteurs.",
+      "verification": "CM2-ST-61 cite le moteur électrique comme actionneur ; capteur de distance, microphone et capteur de lumière détectent.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "le moteur",
+        "le capteur de distance",
+        "le microphone",
+        "le capteur de lumière"
+      ],
+      "reponse": "le moteur"
+    },
+    {
+      "id": "CM2-ST-P11-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-61",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le moteur qui fait avancer le robot est un capteur.",
+      "indice": "Le moteur détecte-t-il quelque chose, ou fait-il bouger le robot ?",
+      "explication": "Faux : le moteur est un actionneur, il fait avancer le robot. C'est le capteur qui détecte.",
+      "verification": "Erreur classique de la fiche (CM2-ST-61) : « le moteur détecte l'obstacle » est faux ; le moteur est un actionneur.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P11-N-008",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-ST-62",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Range les blocs dans le bon ordre pour que le robot atteigne la case demandée.",
+      "enonce": "Grille de 5 colonnes (numérotées de 1 à 5, de gauche à droite) et 5 lignes (numérotées de 1 à 5, de bas en haut). Le robot est sur la case colonne 1, ligne 1 et regarde vers le haut de la grille. Avancer = une case dans la direction où il regarde ; « Tourner » = un quart de tour sur place, du point de vue du robot. Le robot doit s'arrêter successivement, après chaque déplacement, sur : colonne 1, ligne 3 ; puis colonne 4, ligne 3.",
+      "indice": "Regarde dans quel sens le robot doit aller en premier, puis où il doit tourner.",
+      "explication": [
+        "Le robot part de la colonne 1, ligne 1, il regarde vers le haut de la grille.",
+        "Avancer de 2 cases : colonne 1, ligne 3",
+        "Tourner à droite : le robot regarde vers la droite de la grille",
+        "Avancer de 3 cases : colonne 4, ligne 3",
+        "Il s'arrête sur la colonne 4, ligne 3 : c'est la seule façon de ranger ces blocs pour suivre ce trajet."
+      ],
+      "verification": "Trajet refait : Avancer de 2 cases : colonne 1, ligne 3 ; Tourner à droite : le robot regarde vers la droite de la grille ; Avancer de 3 cases : colonne 4, ligne 3. Les 6 ordres possibles ont été essayés : un seul suit ce trajet sans sortir de la grille.",
+      "statut": "relu",
+      "ordre": [
+        "Avancer de 2 cases",
+        "Tourner à droite",
+        "Avancer de 3 cases"
+      ]
+    },
+    {
+      "id": "CM2-ST-P11-N-009",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-ST-61",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Relie chaque capteur à ce qu'il détecte.",
+      "indice": "Le nom du capteur indique ce qu'il surveille.",
+      "explication": "Le capteur de distance repère un obstacle, celui de lumière mesure la clarté, le microphone capte les sons, le capteur de température sent la chaleur.",
+      "verification": "Rôle usuel de chaque capteur d'un robot programmable (CM2-ST-61) ; les quatre détections sont distinctes.",
+      "statut": "relu",
+      "paires": [
+        [
+          "Capteur de distance",
+          "Un obstacle devant le robot"
+        ],
+        [
+          "Capteur de lumière",
+          "La clarté autour du robot"
+        ],
+        [
+          "Microphone",
+          "Les sons"
+        ],
+        [
+          "Capteur de température",
+          "La chaleur"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P11-N-010",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-ST-61",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Relie chaque actionneur à ce qu'il fait.",
+      "indice": "Pense à ce que tu vois ou entends quand il fonctionne.",
+      "explication": "Le moteur fait tourner une roue, le buzzer fait un bip, la lampe éclaire.",
+      "verification": "CM2-ST-61 : actionneurs d'un objet programmable (moteur électrique, etc.) ; chaque rôle est distinct.",
+      "statut": "relu",
+      "paires": [
+        [
+          "Moteur",
+          "Fait tourner une roue"
+        ],
+        [
+          "Buzzer",
+          "Fait un bip"
+        ],
+        [
+          "Lampe",
+          "Éclaire"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P11-N-011",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-ST-61",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Complète la phrase avec les bons mots.",
+      "indice": "Le premier mot détecte, le second agit.",
+      "explication": "Un capteur détecte une information ; un actionneur (comme un moteur) fait agir le robot.",
+      "verification": "Définitions de CM2-ST-61 : capteur = détecte ; actionneur = agit ; « programme » et « pile » ne conviennent à aucun des deux trous.",
+      "statut": "relu",
+      "texte": "Le ___ détecte une information ; l'___ fait agir le robot.",
+      "etiquettes": [
+        "capteur",
+        "actionneur",
+        "programme",
+        "pile"
+      ],
+      "reponses": [
+        "capteur",
+        "actionneur"
+      ]
+    },
+    {
+      "id": "CM2-ST-P11-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-62",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Où le robot arrive-t-il à la fin du programme ?",
+      "enonce": "Grille de 5 colonnes (numérotées de 1 à 5, de gauche à droite) et 5 lignes (numérotées de 1 à 5, de bas en haut). Le robot est sur la case colonne 1, ligne 1 et regarde vers le haut de la grille. Avancer = une case dans la direction où il regarde ; « Tourner » = un quart de tour sur place, du point de vue du robot. Programme : Avancer de 2 cases ; Tourner à droite ; Avancer de 3 cases. Sur quelle case le robot s'arrête-t-il ?",
+      "indice": "Suis le robot bloc par bloc : note sa case et la direction où il regarde après chaque bloc.",
+      "explication": [
+        "Le robot part de la colonne 1, ligne 1, il regarde vers le haut de la grille.",
+        "Avancer de 2 cases : colonne 1, ligne 3",
+        "Tourner à droite : le robot regarde vers la droite de la grille",
+        "Avancer de 3 cases : colonne 4, ligne 3",
+        "Il s'arrête donc sur la colonne 4, ligne 3."
+      ],
+      "verification": "Trajet refait pas à pas : Avancer de 2 cases : colonne 1, ligne 3 ; Tourner à droite : le robot regarde vers la droite de la grille ; Avancer de 3 cases : colonne 4, ligne 3. Arrivée : colonne 4, ligne 3.",
+      "statut": "relu",
+      "choix": [
+        "colonne 4, ligne 3",
+        "colonne 4, ligne 1",
+        "colonne 1, ligne 3",
+        "colonne 4, ligne 4"
+      ],
+      "reponse": "colonne 4, ligne 3"
+    },
+    {
+      "id": "CM2-ST-P11-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-62",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Où le robot arrive-t-il à la fin du programme ?",
+      "enonce": "Grille de 5 colonnes (numérotées de 1 à 5, de gauche à droite) et 5 lignes (numérotées de 1 à 5, de bas en haut). Le robot est sur la case colonne 2, ligne 1 et regarde vers le haut de la grille. Avancer = une case dans la direction où il regarde ; « Tourner » = un quart de tour sur place, du point de vue du robot. Programme : Avancer de 3 cases ; Tourner à gauche ; Avancer d'1 case. Sur quelle case le robot s'arrête-t-il ?",
+      "indice": "Suis le robot bloc par bloc : note sa case et la direction où il regarde après chaque bloc.",
+      "explication": [
+        "Le robot part de la colonne 2, ligne 1, il regarde vers le haut de la grille.",
+        "Avancer de 3 cases : colonne 2, ligne 4",
+        "Tourner à gauche : le robot regarde vers la gauche de la grille",
+        "Avancer d'1 case : colonne 1, ligne 4",
+        "Il s'arrête donc sur la colonne 1, ligne 4."
+      ],
+      "verification": "Trajet refait pas à pas : Avancer de 3 cases : colonne 2, ligne 4 ; Tourner à gauche : le robot regarde vers la gauche de la grille ; Avancer d'1 case : colonne 1, ligne 4. Arrivée : colonne 1, ligne 4.",
+      "statut": "relu",
+      "choix": [
+        "colonne 3, ligne 4",
+        "colonne 1, ligne 1",
+        "colonne 2, ligne 4",
+        "colonne 1, ligne 4"
+      ],
+      "reponse": "colonne 1, ligne 4"
+    },
+    {
+      "id": "CM2-ST-P11-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-62",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Où le robot arrive-t-il à la fin du programme ?",
+      "enonce": "Grille de 5 colonnes (numérotées de 1 à 5, de gauche à droite) et 5 lignes (numérotées de 1 à 5, de bas en haut). Le robot est sur la case colonne 1, ligne 5 et regarde vers la droite de la grille. Avancer = une case dans la direction où il regarde ; « Tourner » = un quart de tour sur place, du point de vue du robot. Programme : Avancer de 2 cases ; Tourner à droite ; Avancer de 2 cases. Sur quelle case le robot s'arrête-t-il ?",
+      "indice": "Suis le robot bloc par bloc : note sa case et la direction où il regarde après chaque bloc.",
+      "explication": [
+        "Le robot part de la colonne 1, ligne 5, il regarde vers la droite de la grille.",
+        "Avancer de 2 cases : colonne 3, ligne 5",
+        "Tourner à droite : le robot regarde vers le bas de la grille",
+        "Avancer de 2 cases : colonne 3, ligne 3",
+        "Il s'arrête donc sur la colonne 3, ligne 3."
+      ],
+      "verification": "Trajet refait pas à pas : Avancer de 2 cases : colonne 3, ligne 5 ; Tourner à droite : le robot regarde vers le bas de la grille ; Avancer de 2 cases : colonne 3, ligne 3. Arrivée : colonne 3, ligne 3.",
+      "statut": "relu",
+      "choix": [
+        "colonne 3, ligne 5",
+        "colonne 4, ligne 3",
+        "colonne 3, ligne 3",
+        "colonne 1, ligne 3"
+      ],
+      "reponse": "colonne 3, ligne 3"
+    },
+    {
+      "id": "CM2-ST-P11-N-015",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-ST-62",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Range les blocs dans le bon ordre pour que le robot atteigne la case demandée.",
+      "enonce": "Grille de 5 colonnes (numérotées de 1 à 5, de gauche à droite) et 5 lignes (numérotées de 1 à 5, de bas en haut). Le robot est sur la case colonne 1, ligne 1 et regarde vers le haut de la grille. Avancer = une case dans la direction où il regarde ; « Tourner » = un quart de tour sur place, du point de vue du robot. Le robot doit s'arrêter successivement, après chaque déplacement, sur : colonne 1, ligne 2 ; puis colonne 5, ligne 2 ; puis colonne 5, ligne 5.",
+      "indice": "Regarde dans quel sens le robot doit aller en premier, puis où il doit tourner.",
+      "explication": [
+        "Le robot part de la colonne 1, ligne 1, il regarde vers le haut de la grille.",
+        "Avancer d'1 case : colonne 1, ligne 2",
+        "Tourner à droite : le robot regarde vers la droite de la grille",
+        "Avancer de 4 cases : colonne 5, ligne 2",
+        "Tourner à gauche : le robot regarde vers le haut de la grille",
+        "Avancer de 3 cases : colonne 5, ligne 5",
+        "Il s'arrête sur la colonne 5, ligne 5 : c'est la seule façon de ranger ces blocs pour suivre ce trajet."
+      ],
+      "verification": "Trajet refait : Avancer d'1 case : colonne 1, ligne 2 ; Tourner à droite : le robot regarde vers la droite de la grille ; Avancer de 4 cases : colonne 5, ligne 2 ; Tourner à gauche : le robot regarde vers le haut de la grille ; Avancer de 3 cases : colonne 5, ligne 5. Les 120 ordres possibles ont été essayés : un seul suit ce trajet sans sortir de la grille.",
+      "statut": "relu",
+      "ordre": [
+        "Avancer d'1 case",
+        "Tourner à droite",
+        "Avancer de 4 cases",
+        "Tourner à gauche",
+        "Avancer de 3 cases"
+      ]
+    },
+    {
+      "id": "CM2-ST-P11-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-63",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Quelle phrase décrit le programme ?",
+      "enonce": "Programme : Avancer de 3 cases ; Tourner à gauche ; Avancer de 2 cases.",
+      "indice": "Lis les blocs dans l'ordre, de haut en bas, sans rien changer.",
+      "explication": "Le programme dit : avancer de 3 cases, tourner à gauche, puis avancer de 2 cases.",
+      "verification": "Traduction mot à mot des trois blocs, dans l'ordre : Avancer de 3 cases ; Tourner à gauche ; Avancer de 2 cases. Les autres phrases changent un nombre, un sens de rotation ou l'ordre.",
+      "statut": "relu",
+      "choix": [
+        "Il avance de 3 cases, tourne à gauche, puis avance de 2 cases",
+        "Il avance de 3 cases, tourne à droite, puis avance de 2 cases",
+        "Il avance de 2 cases, tourne à gauche, puis avance de 3 cases",
+        "Il tourne à gauche, puis avance de 5 cases"
+      ],
+      "reponse": "Il avance de 3 cases, tourne à gauche, puis avance de 2 cases"
+    },
+    {
+      "id": "CM2-ST-P11-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-63",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le robot regarde vers le bas de la grille. Il exécute le bloc « Tourner à droite ». Vers quel côté de la grille regarde-t-il ensuite ?",
+      "indice": "Mets-toi à sa place : imagine que tu marches vers le bas de la page et que tu tournes à ta droite.",
+      "explication": "Quand on marche vers le bas de la page, sa droite est du côté gauche de la page. Le robot regarde donc vers la gauche de la grille.",
+      "verification": "Orientation : haut (nord), droite (est), bas (sud), gauche (ouest). Un quart de tour à droite depuis le bas donne la gauche (bas → gauche), erreur classique de la fiche (CM2-ST-63).",
+      "statut": "relu",
+      "choix": [
+        "vers la gauche de la grille",
+        "vers la droite de la grille",
+        "vers le haut de la grille",
+        "vers le bas de la grille"
+      ],
+      "reponse": "vers la gauche de la grille"
+    },
+    {
+      "id": "CM2-ST-P11-N-018",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-63",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le robot regarde vers le haut de la grille. Après « Tourner à gauche », il regarde vers la gauche de la grille.",
+      "indice": "Vers le haut, la gauche du robot est la gauche de la grille.",
+      "explication": "Vrai : quand le robot regarde vers le haut, sa gauche est aussi la gauche de la grille.",
+      "verification": "Haut = nord ; un quart de tour à gauche donne l'ouest, c'est-à-dire la gauche de la grille.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P11-N-019",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-ST-62",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Écris un nombre.",
+      "enonce": "Programme : Avancer de 3 cases ; Tourner à droite ; Avancer de 2 cases ; Tourner à gauche ; Avancer d'1 case. Au total, de combien de cases le robot avance-t-il ?",
+      "indice": "Les rotations ne font pas avancer : additionne seulement les blocs « Avancer ».",
+      "explication": "Il avance de 3, puis de 2, puis de 1 case : 3 + 2 + 1 = 6 cases. Les tourner ne comptent pas.",
+      "verification": "Calcul refait : 3 + 2 + 1 = 6.",
+      "statut": "relu",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P11-N-020",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-64",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Grille de 5 colonnes (numérotées de 1 à 5, de gauche à droite) et 5 lignes (numérotées de 1 à 5, de bas en haut). Le robot est sur la case colonne 1, ligne 1 et regarde vers le haut de la grille. Avancer = une case dans la direction où il regarde ; « Tourner » = un quart de tour sur place, du point de vue du robot. Un mur occupe la case colonne 1, ligne 3 : le robot ne doit pas y passer. Programme : Avancer de 4 cases. Ce programme fait passer le robot sur le mur.",
+      "indice": "Compte les cases une par une depuis le départ, en montant.",
+      "explication": [
+        "Le robot monte : ligne 2, puis ligne 3 : il est sur le mur.",
+        "Vrai : ce programme ne convient pas, il faut contourner le mur."
+      ],
+      "verification": "Trajet refait : Avancer de 4 cases : colonne 1, ligne 5. Il traverse la colonne 1, ligne 3, qui est le mur : vrai.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P11-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-62",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Où le robot arrive-t-il à la fin du programme ?",
+      "enonce": "Grille de 5 colonnes (numérotées de 1 à 5, de gauche à droite) et 5 lignes (numérotées de 1 à 5, de bas en haut). Le robot est sur la case colonne 1, ligne 1 et regarde vers le haut de la grille. Avancer = une case dans la direction où il regarde ; « Tourner » = un quart de tour sur place, du point de vue du robot. Programme : Répéter 3 fois : (Avancer d'1 case ; Tourner à droite ; Avancer d'1 case ; Tourner à gauche). Sur quelle case le robot s'arrête-t-il ?",
+      "indice": "Suis le robot bloc par bloc : note sa case et la direction où il regarde après chaque bloc.",
+      "explication": [
+        "Le robot part de la colonne 1, ligne 1, il regarde vers le haut de la grille.",
+        "Avancer d'1 case : colonne 1, ligne 2",
+        "Tourner à droite : le robot regarde vers la droite de la grille",
+        "Avancer d'1 case : colonne 2, ligne 2",
+        "Tourner à gauche : le robot regarde vers le haut de la grille",
+        "Avancer d'1 case : colonne 2, ligne 3",
+        "Tourner à droite : le robot regarde vers la droite de la grille",
+        "Avancer d'1 case : colonne 3, ligne 3",
+        "Tourner à gauche : le robot regarde vers le haut de la grille",
+        "Avancer d'1 case : colonne 3, ligne 4",
+        "Tourner à droite : le robot regarde vers la droite de la grille",
+        "Avancer d'1 case : colonne 4, ligne 4",
+        "Tourner à gauche : le robot regarde vers le haut de la grille",
+        "Il s'arrête donc sur la colonne 4, ligne 4."
+      ],
+      "verification": "Trajet refait pas à pas : Avancer d'1 case : colonne 1, ligne 2 ; Tourner à droite : le robot regarde vers la droite de la grille ; Avancer d'1 case : colonne 2, ligne 2 ; Tourner à gauche : le robot regarde vers le haut de la grille ; Avancer d'1 case : colonne 2, ligne 3 ; Tourner à droite : le robot regarde vers la droite de la grille ; Avancer d'1 case : colonne 3, ligne 3 ; Tourner à gauche : le robot regarde vers le haut de la grille ; Avancer d'1 case : colonne 3, ligne 4 ; Tourner à droite : le robot regarde vers la droite de la grille ; Avancer d'1 case : colonne 4, ligne 4 ; Tourner à gauche : le robot regarde vers le haut de la grille. Arrivée : colonne 4, ligne 4.",
+      "statut": "relu",
+      "choix": [
+        "colonne 4, ligne 4",
+        "colonne 1, ligne 1",
+        "colonne 5, ligne 5",
+        "colonne 3, ligne 3"
+      ],
+      "reponse": "colonne 4, ligne 4"
+    },
+    {
+      "id": "CM2-ST-P11-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-62",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Où le robot arrive-t-il à la fin du programme ?",
+      "enonce": "Grille de 5 colonnes (numérotées de 1 à 5, de gauche à droite) et 5 lignes (numérotées de 1 à 5, de bas en haut). Le robot est sur la case colonne 2, ligne 2 et regarde vers la droite de la grille. Avancer = une case dans la direction où il regarde ; « Tourner » = un quart de tour sur place, du point de vue du robot. Programme : Répéter 4 fois : (Avancer d'1 case ; Tourner à droite). Sur quelle case le robot s'arrête-t-il ?",
+      "indice": "Suis le robot bloc par bloc : note sa case et la direction où il regarde après chaque bloc.",
+      "explication": [
+        "Le robot part de la colonne 2, ligne 2, il regarde vers la droite de la grille.",
+        "Avancer d'1 case : colonne 3, ligne 2",
+        "Tourner à droite : le robot regarde vers le bas de la grille",
+        "Avancer d'1 case : colonne 3, ligne 1",
+        "Tourner à droite : le robot regarde vers la gauche de la grille",
+        "Avancer d'1 case : colonne 2, ligne 1",
+        "Tourner à droite : le robot regarde vers le haut de la grille",
+        "Avancer d'1 case : colonne 2, ligne 2",
+        "Tourner à droite : le robot regarde vers la droite de la grille",
+        "Il s'arrête donc sur la colonne 2, ligne 2."
+      ],
+      "verification": "Trajet refait pas à pas : Avancer d'1 case : colonne 3, ligne 2 ; Tourner à droite : le robot regarde vers le bas de la grille ; Avancer d'1 case : colonne 3, ligne 1 ; Tourner à droite : le robot regarde vers la gauche de la grille ; Avancer d'1 case : colonne 2, ligne 1 ; Tourner à droite : le robot regarde vers le haut de la grille ; Avancer d'1 case : colonne 2, ligne 2 ; Tourner à droite : le robot regarde vers la droite de la grille. Arrivée : colonne 2, ligne 2.",
+      "statut": "relu",
+      "choix": [
+        "colonne 3, ligne 2",
+        "colonne 2, ligne 1",
+        "colonne 2, ligne 2"
+      ],
+      "reponse": "colonne 2, ligne 2"
+    },
+    {
+      "id": "CM2-ST-P11-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-62",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Où le robot arrive-t-il à la fin du programme ?",
+      "enonce": "Grille de 5 colonnes (numérotées de 1 à 5, de gauche à droite) et 5 lignes (numérotées de 1 à 5, de bas en haut). Le robot est sur la case colonne 5, ligne 1 et regarde vers le haut de la grille. Avancer = une case dans la direction où il regarde ; « Tourner » = un quart de tour sur place, du point de vue du robot. Programme : Répéter 2 fois : (Avancer de 2 cases ; Tourner à gauche ; Avancer d'1 case ; Tourner à droite) ; Tourner à gauche ; Avancer d'1 case. Sur quelle case le robot s'arrête-t-il ?",
+      "indice": "Suis le robot bloc par bloc : note sa case et la direction où il regarde après chaque bloc.",
+      "explication": [
+        "Le robot part de la colonne 5, ligne 1, il regarde vers le haut de la grille.",
+        "Avancer de 2 cases : colonne 5, ligne 3",
+        "Tourner à gauche : le robot regarde vers la gauche de la grille",
+        "Avancer d'1 case : colonne 4, ligne 3",
+        "Tourner à droite : le robot regarde vers le haut de la grille",
+        "Avancer de 2 cases : colonne 4, ligne 5",
+        "Tourner à gauche : le robot regarde vers la gauche de la grille",
+        "Avancer d'1 case : colonne 3, ligne 5",
+        "Tourner à droite : le robot regarde vers le haut de la grille",
+        "Tourner à gauche : le robot regarde vers la gauche de la grille",
+        "Avancer d'1 case : colonne 2, ligne 5",
+        "Il s'arrête donc sur la colonne 2, ligne 5."
+      ],
+      "verification": "Trajet refait pas à pas : Avancer de 2 cases : colonne 5, ligne 3 ; Tourner à gauche : le robot regarde vers la gauche de la grille ; Avancer d'1 case : colonne 4, ligne 3 ; Tourner à droite : le robot regarde vers le haut de la grille ; Avancer de 2 cases : colonne 4, ligne 5 ; Tourner à gauche : le robot regarde vers la gauche de la grille ; Avancer d'1 case : colonne 3, ligne 5 ; Tourner à droite : le robot regarde vers le haut de la grille ; Tourner à gauche : le robot regarde vers la gauche de la grille ; Avancer d'1 case : colonne 2, ligne 5. Arrivée : colonne 2, ligne 5.",
+      "statut": "relu",
+      "choix": [
+        "colonne 3, ligne 5",
+        "colonne 3, ligne 3",
+        "colonne 2, ligne 5",
+        "colonne 4, ligne 1"
+      ],
+      "reponse": "colonne 2, ligne 5"
+    },
+    {
+      "id": "CM2-ST-P11-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-62",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Quel programme est le plus court ?",
+      "enonce": "Grille de 5 colonnes (numérotées de 1 à 5, de gauche à droite) et 5 lignes (numérotées de 1 à 5, de bas en haut). Le robot est sur la case colonne 1, ligne 1 et regarde vers le haut de la grille. Avancer = une case dans la direction où il regarde ; « Tourner » = un quart de tour sur place, du point de vue du robot. Il doit monter en escalier (trois fois « une case en haut, une case à droite »). Ces trois programmes font exactement le même trajet. Pour mesurer la longueur d'un programme, on compte chaque bloc écrit, y compris le bloc « Répéter » et les blocs qu'il contient (écrits une seule fois).",
+      "indice": "Cherche une suite de blocs qui revient plusieurs fois : une boucle « Répéter » évite de la réécrire.",
+      "explication": "Le programme « Répéter 3 fois : (Avancer d'1 case ; Tourner à droite ; Avancer d'1 case ; Tourner à gauche) » utilise 5 blocs ; les autres en utilisent 9 et 12. La boucle évite de réécrire la même suite.",
+      "verification": "Trajet des trois programmes refait : même suite de cases (colonne 1, ligne 1 ; colonne 1, ligne 2 ; colonne 2, ligne 2 ; colonne 2, ligne 3 ; colonne 3, ligne 3 ; colonne 3, ligne 4 ; colonne 4, ligne 4). Nombre de blocs : 5, 9, 12 ; le plus petit (5) est unique.",
+      "statut": "relu",
+      "choix": [
+        "Répéter 3 fois : (Avancer d'1 case ; Tourner à droite ; Avancer d'1 case ; Tourner à gauche)",
+        "Avancer d'1 case ; Tourner à droite ; Avancer d'1 case ; Tourner à gauche ; Répéter 2 fois : (Avancer d'1 case ; Tourner à droite ; Avancer d'1 case ; Tourner à gauche)",
+        "Avancer d'1 case ; Tourner à droite ; Avancer d'1 case ; Tourner à gauche ; Avancer d'1 case ; Tourner à droite ; Avancer d'1 case ; Tourner à gauche ; Avancer d'1 case ; Tourner à droite ; Avancer d'1 case ; Tourner à gauche"
+      ],
+      "reponse": "Répéter 3 fois : (Avancer d'1 case ; Tourner à droite ; Avancer d'1 case ; Tourner à gauche)"
+    },
+    {
+      "id": "CM2-ST-P11-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-62",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Quel programme est le plus court ?",
+      "enonce": "Grille de 5 colonnes (numérotées de 1 à 5, de gauche à droite) et 5 lignes (numérotées de 1 à 5, de bas en haut). Le robot est sur la case colonne 1, ligne 1 et regarde vers le haut de la grille. Avancer = une case dans la direction où il regarde ; « Tourner » = un quart de tour sur place, du point de vue du robot. Il doit faire le tour d'un carré de 3 cases de côté et revenir à son point de départ. Ces trois programmes font exactement le même trajet. Pour mesurer la longueur d'un programme, on compte chaque bloc écrit, y compris le bloc « Répéter » et les blocs qu'il contient (écrits une seule fois).",
+      "indice": "Cherche une suite de blocs qui revient plusieurs fois : une boucle « Répéter » évite de la réécrire.",
+      "explication": "Le programme « Répéter 4 fois : (Avancer de 3 cases ; Tourner à droite) » utilise 3 blocs ; les autres en utilisent 5 et 8. La boucle évite de réécrire la même suite.",
+      "verification": "Trajet des trois programmes refait : même suite de cases (colonne 1, ligne 1 ; colonne 1, ligne 2 ; colonne 1, ligne 3 ; colonne 1, ligne 4 ; colonne 2, ligne 4 ; colonne 3, ligne 4 ; colonne 4, ligne 4 ; colonne 4, ligne 3 ; colonne 4, ligne 2 ; colonne 4, ligne 1 ; colonne 3, ligne 1 ; colonne 2, ligne 1 ; colonne 1, ligne 1). Nombre de blocs : 3, 5, 8 ; le plus petit (3) est unique.",
+      "statut": "relu",
+      "choix": [
+        "Répéter 2 fois : (Avancer de 3 cases ; Tourner à droite ; Avancer de 3 cases ; Tourner à droite)",
+        "Avancer de 3 cases ; Tourner à droite ; Avancer de 3 cases ; Tourner à droite ; Avancer de 3 cases ; Tourner à droite ; Avancer de 3 cases ; Tourner à droite",
+        "Répéter 4 fois : (Avancer de 3 cases ; Tourner à droite)"
+      ],
+      "reponse": "Répéter 4 fois : (Avancer de 3 cases ; Tourner à droite)"
+    },
+    {
+      "id": "CM2-ST-P11-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-64",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Quel programme amène le robot sur la case demandée sans toucher le mur ?",
+      "enonce": "Grille de 5 colonnes (numérotées de 1 à 5, de gauche à droite) et 5 lignes (numérotées de 1 à 5, de bas en haut). Le robot est sur la case colonne 1, ligne 1 et regarde vers le haut de la grille. Avancer = une case dans la direction où il regarde ; « Tourner » = un quart de tour sur place, du point de vue du robot. Un mur occupe la case colonne 1, ligne 3 : le robot ne doit pas y passer. Le robot doit s'arrêter sur la colonne 3, ligne 3.",
+      "indice": "Essaie chaque programme sur la grille : un mur touché ou une mauvaise arrivée le rend faux.",
+      "explication": [
+        "« Avancer de 2 cases ; Tourner à droite ; Avancer de 2 cases » : passe sur le mur.",
+        "« Tourner à droite ; Avancer de 2 cases ; Tourner à gauche ; Avancer de 2 cases » : arrive sur la colonne 3, ligne 3 sans toucher le mur.",
+        "« Avancer d'1 case ; Tourner à droite ; Avancer de 2 cases ; Tourner à droite ; Avancer d'1 case » : arrive sur la colonne 3, ligne 1 au lieu de la colonne 3, ligne 3."
+      ],
+      "verification": "Avancer de 2 cases ; Tourner à droite ; Avancer de 2 cases → Avancer de 2 cases : colonne 1, ligne 3, Tourner à droite : le robot regarde vers la droite de la grille, Avancer de 2 cases : colonne 3, ligne 3 ; passe sur le mur || Tourner à droite ; Avancer de 2 cases ; Tourner à gauche ; Avancer de 2 cases → Tourner à droite : le robot regarde vers la droite de la grille, Avancer de 2 cases : colonne 3, ligne 1, Tourner à gauche : le robot regarde vers le haut de la grille, Avancer de 2 cases : colonne 3, ligne 3 ; juste || Avancer d'1 case ; Tourner à droite ; Avancer de 2 cases ; Tourner à droite ; Avancer d'1 case → Avancer d'1 case : colonne 1, ligne 2, Tourner à droite : le robot regarde vers la droite de la grille, Avancer de 2 cases : colonne 3, ligne 2, Tourner à droite : le robot regarde vers le bas de la grille, Avancer d'1 case : colonne 3, ligne 1 ; arrive sur la colonne 3, ligne 1 au lieu de la colonne 3, ligne 3",
+      "statut": "relu",
+      "choix": [
+        "Avancer de 2 cases ; Tourner à droite ; Avancer de 2 cases",
+        "Tourner à droite ; Avancer de 2 cases ; Tourner à gauche ; Avancer de 2 cases",
+        "Avancer d'1 case ; Tourner à droite ; Avancer de 2 cases ; Tourner à droite ; Avancer d'1 case"
+      ],
+      "reponse": "Tourner à droite ; Avancer de 2 cases ; Tourner à gauche ; Avancer de 2 cases"
+    },
+    {
+      "id": "CM2-ST-P11-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-64",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Quel programme amène le robot sur la case demandée sans toucher le mur ?",
+      "enonce": "Grille de 5 colonnes (numérotées de 1 à 5, de gauche à droite) et 5 lignes (numérotées de 1 à 5, de bas en haut). Le robot est sur la case colonne 5, ligne 1 et regarde vers le haut de la grille. Avancer = une case dans la direction où il regarde ; « Tourner » = un quart de tour sur place, du point de vue du robot. Un mur occupe la case colonne 5, ligne 3 : le robot ne doit pas y passer. Le robot doit s'arrêter sur la colonne 3, ligne 4.",
+      "indice": "Essaie chaque programme sur la grille : un mur touché ou une mauvaise arrivée le rend faux.",
+      "explication": [
+        "« Avancer de 3 cases ; Tourner à gauche ; Avancer de 2 cases » : passe sur le mur.",
+        "« Tourner à gauche ; Avancer de 2 cases ; Tourner à droite ; Avancer de 3 cases » : arrive sur la colonne 3, ligne 4 sans toucher le mur.",
+        "« Tourner à gauche ; Avancer de 2 cases ; Tourner à droite ; Avancer de 2 cases ; Tourner à gauche ; Avancer d'1 case » : arrive sur la colonne 2, ligne 3 au lieu de la colonne 3, ligne 4."
+      ],
+      "verification": "Avancer de 3 cases ; Tourner à gauche ; Avancer de 2 cases → Avancer de 3 cases : colonne 5, ligne 4, Tourner à gauche : le robot regarde vers la gauche de la grille, Avancer de 2 cases : colonne 3, ligne 4 ; passe sur le mur || Tourner à gauche ; Avancer de 2 cases ; Tourner à droite ; Avancer de 3 cases → Tourner à gauche : le robot regarde vers la gauche de la grille, Avancer de 2 cases : colonne 3, ligne 1, Tourner à droite : le robot regarde vers le haut de la grille, Avancer de 3 cases : colonne 3, ligne 4 ; juste || Tourner à gauche ; Avancer de 2 cases ; Tourner à droite ; Avancer de 2 cases ; Tourner à gauche ; Avancer d'1 case → Tourner à gauche : le robot regarde vers la gauche de la grille, Avancer de 2 cases : colonne 3, ligne 1, Tourner à droite : le robot regarde vers le haut de la grille, Avancer de 2 cases : colonne 3, ligne 3, Tourner à gauche : le robot regarde vers la gauche de la grille, Avancer d'1 case : colonne 2, ligne 3 ; arrive sur la colonne 2, ligne 3 au lieu de la colonne 3, ligne 4",
+      "statut": "relu",
+      "choix": [
+        "Tourner à gauche ; Avancer de 2 cases ; Tourner à droite ; Avancer de 3 cases",
+        "Tourner à gauche ; Avancer de 2 cases ; Tourner à droite ; Avancer de 2 cases ; Tourner à gauche ; Avancer d'1 case",
+        "Avancer de 3 cases ; Tourner à gauche ; Avancer de 2 cases"
+      ],
+      "reponse": "Tourner à gauche ; Avancer de 2 cases ; Tourner à droite ; Avancer de 3 cases"
+    },
+    {
+      "id": "CM2-ST-P11-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-64",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Quel programme amène le robot sur la case demandée sans toucher le mur ?",
+      "enonce": "Grille de 5 colonnes (numérotées de 1 à 5, de gauche à droite) et 5 lignes (numérotées de 1 à 5, de bas en haut). Le robot est sur la case colonne 3, ligne 1 et regarde vers le haut de la grille. Avancer = une case dans la direction où il regarde ; « Tourner » = un quart de tour sur place, du point de vue du robot. Un mur occupe les cases colonne 3, ligne 2 et colonne 4, ligne 2 : le robot ne doit pas y passer. Le robot doit s'arrêter sur la colonne 5, ligne 4.",
+      "indice": "Essaie chaque programme sur la grille : un mur touché ou une mauvaise arrivée le rend faux.",
+      "explication": [
+        "« Avancer de 3 cases ; Tourner à droite ; Avancer de 2 cases » : passe sur le mur.",
+        "« Tourner à gauche ; Avancer d'1 case ; Tourner à droite ; Avancer de 3 cases ; Tourner à droite ; Avancer de 2 cases ; Tourner à gauche » : arrive sur la colonne 4, ligne 4 au lieu de la colonne 5, ligne 4.",
+        "« Tourner à droite ; Avancer de 2 cases ; Tourner à gauche ; Avancer de 3 cases » : arrive sur la colonne 5, ligne 4 sans toucher le mur."
+      ],
+      "verification": "Avancer de 3 cases ; Tourner à droite ; Avancer de 2 cases → Avancer de 3 cases : colonne 3, ligne 4, Tourner à droite : le robot regarde vers la droite de la grille, Avancer de 2 cases : colonne 5, ligne 4 ; passe sur le mur || Tourner à gauche ; Avancer d'1 case ; Tourner à droite ; Avancer de 3 cases ; Tourner à droite ; Avancer de 2 cases ; Tourner à gauche → Tourner à gauche : le robot regarde vers la gauche de la grille, Avancer d'1 case : colonne 2, ligne 1, Tourner à droite : le robot regarde vers le haut de la grille, Avancer de 3 cases : colonne 2, ligne 4, Tourner à droite : le robot regarde vers la droite de la grille, Avancer de 2 cases : colonne 4, ligne 4, Tourner à gauche : le robot regarde vers le haut de la grille ; arrive sur la colonne 4, ligne 4 au lieu de la colonne 5, ligne 4 || Tourner à droite ; Avancer de 2 cases ; Tourner à gauche ; Avancer de 3 cases → Tourner à droite : le robot regarde vers la droite de la grille, Avancer de 2 cases : colonne 5, ligne 1, Tourner à gauche : le robot regarde vers le haut de la grille, Avancer de 3 cases : colonne 5, ligne 4 ; juste",
+      "statut": "relu",
+      "choix": [
+        "Tourner à droite ; Avancer de 2 cases ; Tourner à gauche ; Avancer de 3 cases",
+        "Avancer de 3 cases ; Tourner à droite ; Avancer de 2 cases",
+        "Tourner à gauche ; Avancer d'1 case ; Tourner à droite ; Avancer de 3 cases ; Tourner à droite ; Avancer de 2 cases ; Tourner à gauche"
+      ],
+      "reponse": "Tourner à droite ; Avancer de 2 cases ; Tourner à gauche ; Avancer de 3 cases"
+    },
+    {
+      "id": "CM2-ST-P11-B-009",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-64",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Grille de 5 colonnes (numérotées de 1 à 5, de gauche à droite) et 5 lignes (numérotées de 1 à 5, de bas en haut). Le robot est sur la case colonne 1, ligne 1 et regarde vers le haut de la grille. Avancer = une case dans la direction où il regarde ; « Tourner » = un quart de tour sur place, du point de vue du robot. Un mur occupe la case colonne 2, ligne 3 : le robot ne doit pas y passer. Programme : Avancer de 2 cases ; Tourner à droite ; Avancer de 2 cases. Ce programme fait passer le robot sur le mur.",
+      "indice": "Note chaque case traversée, pas seulement la case d'arrivée.",
+      "explication": [
+        "Avancer de 2 cases : colonne 1, ligne 3",
+        "Tourner à droite : le robot regarde vers la droite de la grille",
+        "Avancer de 2 cases : colonne 3, ligne 3",
+        "Le robot traverse le mur : vrai."
+      ],
+      "verification": "Cases traversées : colonne 1, ligne 1 ; colonne 1, ligne 2 ; colonne 1, ligne 3 ; colonne 2, ligne 3 ; colonne 3, ligne 3. Mur : colonne 2, ligne 3. Réponse : vrai.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P11-B-010",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-64",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Grille de 5 colonnes (numérotées de 1 à 5, de gauche à droite) et 5 lignes (numérotées de 1 à 5, de bas en haut). Le robot est sur la case colonne 1, ligne 1 et regarde vers la droite de la grille. Avancer = une case dans la direction où il regarde ; « Tourner » = un quart de tour sur place, du point de vue du robot. Un mur occupe la case colonne 3, ligne 2 : le robot ne doit pas y passer. Programme : Avancer de 3 cases ; Tourner à gauche ; Avancer de 2 cases. Ce programme fait passer le robot sur le mur.",
+      "indice": "Note chaque case traversée, pas seulement la case d'arrivée.",
+      "explication": [
+        "Avancer de 3 cases : colonne 4, ligne 1",
+        "Tourner à gauche : le robot regarde vers le haut de la grille",
+        "Avancer de 2 cases : colonne 4, ligne 3",
+        "Le robot ne traverse jamais le mur : faux."
+      ],
+      "verification": "Cases traversées : colonne 1, ligne 1 ; colonne 2, ligne 1 ; colonne 3, ligne 1 ; colonne 4, ligne 1 ; colonne 4, ligne 2 ; colonne 4, ligne 3. Mur : colonne 3, ligne 2. Réponse : faux.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P11-B-011",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-ST-62",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Complète le programme pour que le robot arrive sur la case demandée.",
+      "enonce": "Grille de 5 colonnes (numérotées de 1 à 5, de gauche à droite) et 5 lignes (numérotées de 1 à 5, de bas en haut). Le robot est sur la case colonne 1, ligne 1 et regarde vers la droite de la grille. Avancer = une case dans la direction où il regarde ; « Tourner » = un quart de tour sur place, du point de vue du robot. Le robot doit s'arrêter sur la colonne 5, ligne 1.",
+      "indice": "Compte de combien de cases le robot avance à chaque tour de boucle.",
+      "explication": "Avec 2 tours de boucle, le robot arrive sur la colonne 5, ligne 1 (2 blocs exécutés).",
+      "verification": "Pour 2 tours : Avancer de 2 cases : colonne 3, ligne 1 ; Avancer de 2 cases : colonne 5, ligne 1. Pour les autres nombres proposés, l'arrivée est : 1 tour → colonne 3, ligne 1, 3 tours → colonne 7, ligne 1, 4 tours → colonne 9, ligne 1.",
+      "statut": "relu",
+      "texte": "Répéter ___ fois : (Avancer de 2 cases)",
+      "etiquettes": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "reponses": [
+        "2"
+      ]
+    },
+    {
+      "id": "CM2-ST-P11-B-012",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-ST-62",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Complète le programme pour que le robot arrive sur la case demandée.",
+      "enonce": "Grille de 5 colonnes (numérotées de 1 à 5, de gauche à droite) et 5 lignes (numérotées de 1 à 5, de bas en haut). Le robot est sur la case colonne 1, ligne 1 et regarde vers le haut de la grille. Avancer = une case dans la direction où il regarde ; « Tourner » = un quart de tour sur place, du point de vue du robot. Le robot doit s'arrêter sur la colonne 4, ligne 4.",
+      "indice": "Compte de combien de cases le robot avance à chaque tour de boucle.",
+      "explication": "Avec 3 tours de boucle, le robot arrive sur la colonne 4, ligne 4 (12 blocs exécutés).",
+      "verification": "Pour 3 tours : Avancer d'1 case : colonne 1, ligne 2 ; Tourner à droite : le robot regarde vers la droite de la grille ; Avancer d'1 case : colonne 2, ligne 2 ; Tourner à gauche : le robot regarde vers le haut de la grille ; Avancer d'1 case : colonne 2, ligne 3 ; Tourner à droite : le robot regarde vers la droite de la grille ; Avancer d'1 case : colonne 3, ligne 3 ; Tourner à gauche : le robot regarde vers le haut de la grille ; Avancer d'1 case : colonne 3, ligne 4 ; Tourner à droite : le robot regarde vers la droite de la grille ; Avancer d'1 case : colonne 4, ligne 4 ; Tourner à gauche : le robot regarde vers le haut de la grille. Pour les autres nombres proposés, l'arrivée est : 2 tours → colonne 3, ligne 3, 4 tours → colonne 5, ligne 5, 5 tours → colonne 6, ligne 6.",
+      "statut": "relu",
+      "texte": "Répéter ___ fois : (Avancer d'1 case ; Tourner à droite ; Avancer d'1 case ; Tourner à gauche)",
+      "etiquettes": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "reponses": [
+        "3"
+      ]
+    },
+    {
+      "id": "CM2-ST-P11-B-013",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-62",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Écris un nombre.",
+      "enonce": "Grille de 5 colonnes (numérotées de 1 à 5, de gauche à droite) et 5 lignes (numérotées de 1 à 5, de bas en haut). Le robot est sur la case colonne 1, ligne 1 et regarde vers le haut de la grille. Avancer = une case dans la direction où il regarde ; « Tourner » = un quart de tour sur place, du point de vue du robot. Programme : Répéter 2 fois : (Avancer de 2 cases ; Tourner à droite ; Avancer d'1 case ; Tourner à gauche). Dans quelle colonne le robot s'arrête-t-il ?",
+      "indice": "Seuls les déplacements vers la droite ou la gauche changent la colonne.",
+      "explication": [
+        "Avancer de 2 cases : colonne 1, ligne 3",
+        "Tourner à droite : le robot regarde vers la droite de la grille",
+        "Avancer d'1 case : colonne 2, ligne 3",
+        "Tourner à gauche : le robot regarde vers le haut de la grille",
+        "… et ainsi de suite pendant 2 tours.",
+        "Il s'arrête sur la colonne 3, ligne 5 : colonne 3."
+      ],
+      "verification": "Trajet refait (2 tours) : Avancer de 2 cases : colonne 1, ligne 3 ; Tourner à droite : le robot regarde vers la droite de la grille ; Avancer d'1 case : colonne 2, ligne 3 ; Tourner à gauche : le robot regarde vers le haut de la grille ; Avancer de 2 cases : colonne 2, ligne 5 ; Tourner à droite : le robot regarde vers la droite de la grille ; Avancer d'1 case : colonne 3, ligne 5 ; Tourner à gauche : le robot regarde vers le haut de la grille. Arrivée : colonne 3, ligne 5.",
+      "statut": "relu",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P11-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-63",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le robot regarde vers la gauche de la grille. Il exécute « Tourner à droite », puis « Tourner à droite » encore une fois. Vers quel côté de la grille regarde-t-il ?",
+      "indice": "Deux quarts de tour dans le même sens font un demi-tour.",
+      "explication": "Un premier quart de tour à droite depuis la gauche le fait regarder vers le haut, le second vers la droite de la grille.",
+      "verification": "Orientation : gauche (ouest) → droite du robot : haut (nord) → droite du robot : droite (est). Deux quarts de tour = demi-tour.",
+      "statut": "relu",
+      "choix": [
+        "vers la droite de la grille",
+        "vers la gauche de la grille",
+        "vers le haut de la grille",
+        "vers le bas de la grille"
+      ],
+      "reponse": "vers la droite de la grille"
+    },
+    {
+      "id": "CM2-ST-P11-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-63",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le robot regarde vers le bas de la grille. Il exécute : « Tourner à gauche », puis « Avancer de 2 cases ». Dans quelle direction de la grille avance-t-il ?",
+      "indice": "Mets-toi à sa place : quand tu marches vers le bas de la page, de quel côté de la page est ta gauche ?",
+      "explication": "Vers le bas de la grille, la gauche du robot est la droite de la grille. Il avance donc vers la droite.",
+      "verification": "Bas (sud) → un quart de tour à gauche donne l'est, la droite de la grille (erreur classique de la fiche, CM2-ST-63).",
+      "statut": "relu",
+      "choix": [
+        "vers la droite de la grille",
+        "vers la gauche de la grille",
+        "vers le haut de la grille",
+        "vers le bas de la grille"
+      ],
+      "reponse": "vers la droite de la grille"
+    },
+    {
+      "id": "CM2-ST-P11-B-016",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-ST-60",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Range ce qui se passe quand un robot s'arrête devant un mur.",
+      "indice": "Le robot doit d'abord détecter, puis la carte décide, puis le moteur agit.",
+      "explication": "Le capteur de distance détecte le mur, la carte reçoit l'information et applique le programme, puis le moteur s'arrête.",
+      "verification": "Chaîne d'information et d'action : capteur (détecte), carte programmée (décide), actionneur (agit) ; CM2-ST-60 et CM2-ST-61.",
+      "statut": "relu",
+      "ordre": [
+        "Le capteur de distance détecte le mur",
+        "La carte reçoit l'information",
+        "Le programme décide d'arrêter le robot",
+        "Le moteur s'arrête"
+      ]
+    },
+    {
+      "id": "CM2-ST-P11-B-017",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-ST-62",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Range les blocs dans le bon ordre pour que le robot atteigne la case demandée.",
+      "enonce": "Grille de 5 colonnes (numérotées de 1 à 5, de gauche à droite) et 5 lignes (numérotées de 1 à 5, de bas en haut). Le robot est sur la case colonne 1, ligne 5 et regarde vers le bas de la grille. Avancer = une case dans la direction où il regarde ; « Tourner » = un quart de tour sur place, du point de vue du robot. Le robot doit s'arrêter successivement, après chaque déplacement, sur : colonne 1, ligne 3 ; puis colonne 5, ligne 3 ; puis colonne 5, ligne 2.",
+      "indice": "Regarde dans quel sens le robot doit aller en premier, puis où il doit tourner.",
+      "explication": [
+        "Le robot part de la colonne 1, ligne 5, il regarde vers le bas de la grille.",
+        "Avancer de 2 cases : colonne 1, ligne 3",
+        "Tourner à gauche : le robot regarde vers la droite de la grille",
+        "Avancer de 4 cases : colonne 5, ligne 3",
+        "Tourner à droite : le robot regarde vers le bas de la grille",
+        "Avancer d'1 case : colonne 5, ligne 2",
+        "Il s'arrête sur la colonne 5, ligne 2 : c'est la seule façon de ranger ces blocs pour suivre ce trajet."
+      ],
+      "verification": "Trajet refait : Avancer de 2 cases : colonne 1, ligne 3 ; Tourner à gauche : le robot regarde vers la droite de la grille ; Avancer de 4 cases : colonne 5, ligne 3 ; Tourner à droite : le robot regarde vers le bas de la grille ; Avancer d'1 case : colonne 5, ligne 2. Les 120 ordres possibles ont été essayés : un seul suit ce trajet sans sortir de la grille.",
+      "statut": "relu",
+      "ordre": [
+        "Avancer de 2 cases",
+        "Tourner à gauche",
+        "Avancer de 4 cases",
+        "Tourner à droite",
+        "Avancer d'1 case"
+      ]
+    },
+    {
+      "id": "CM2-ST-P11-B-018",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-ST-61",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Pour chaque élément d'un robot, dis si c'est un capteur ou un actionneur.",
+      "indice": "Pour chacun, demande-toi : il reçoit une information du monde, ou il agit sur le monde ?",
+      "explication": "Le microphone, le capteur de couleur, le capteur de température et le capteur de distance détectent. Le moteur, le buzzer, la lampe et le haut-parleur agissent.",
+      "verification": "CM2-ST-61 : capteur = détecte une information ; actionneur = moteur électrique, etc. ; lampe, buzzer et haut-parleur produisent de la lumière ou du son.",
+      "statut": "relu",
+      "bacs": [
+        "Capteur",
+        "Actionneur"
+      ],
+      "cartes": [
+        {
+          "texte": "Microphone",
+          "bac": "Capteur"
+        },
+        {
+          "texte": "Moteur",
+          "bac": "Actionneur"
+        },
+        {
+          "texte": "Capteur de couleur",
+          "bac": "Capteur"
+        },
+        {
+          "texte": "Buzzer",
+          "bac": "Actionneur"
+        },
+        {
+          "texte": "Capteur de température",
+          "bac": "Capteur"
+        },
+        {
+          "texte": "Lampe",
+          "bac": "Actionneur"
+        },
+        {
+          "texte": "Capteur de distance",
+          "bac": "Capteur"
+        },
+        {
+          "texte": "Haut-parleur",
+          "bac": "Actionneur"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P11-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-61",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un robot doit suivre une ligne noire dessinée sur un sol clair. Quel capteur l'aide à voir si le sol est clair ou foncé ?",
+      "indice": "Il doit distinguer le clair du foncé.",
+      "explication": "Un capteur de lumière (ou de couleur) distingue le sol clair du sol foncé. Le moteur est un actionneur et le buzzer fait du bruit.",
+      "verification": "Un robot suiveur de ligne lit le sol avec un capteur de lumière ; moteur et buzzer sont des actionneurs (CM2-ST-61) ; le capteur de température ne voit pas la couleur.",
+      "statut": "relu",
+      "choix": [
+        "un capteur de lumière",
+        "un capteur de température",
+        "un moteur",
+        "un buzzer"
+      ],
+      "reponse": "un capteur de lumière"
+    },
+    {
+      "id": "CM2-ST-P11-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-64",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Matériaux et objets techniques — Programmation d'objets techniques »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un élève compare deux programmes pour le même trajet. Le robot arrive au bon endroit avec les deux, mais l'un utilise 12 blocs et l'autre 5 blocs avec une boucle « Répéter ». Que peut-on dire ?",
+      "indice": "Les deux programmes réussissent : cherche ce qui les distingue.",
+      "explication": "Les deux programmes sont justes. Le programme à 5 blocs est plus court et plus simple à relire grâce à la boucle.",
+      "verification": "Critique d'un programme (CM2-ST-64) : un trajet correct est atteint par les deux ; la boucle évite de répéter les mêmes blocs, donc 5 blocs < 12 blocs.",
+      "statut": "relu",
+      "choix": [
+        "Les deux sont justes, le plus court est celui avec la boucle",
+        "Le programme de 12 blocs est faux",
+        "Le programme de 5 blocs est faux",
+        "Une boucle fait aller le robot plus vite"
+      ],
+      "reponse": "Les deux sont justes, le plus court est celui avec la boucle"
+    },
+    {
+      "id": "CM2-ST-P11-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-60",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matériaux et objets techniques — Transmission de l'information »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un feu tricolore transmet une information au conducteur grâce à un signal…",
+      "indice": "Le conducteur la voit.",
+      "explication": "Le feu tricolore transmet l'information par des lumières de couleurs : c'est un signal lumineux.",
+      "verification": "Signaux sonore, lumineux, électrique (programme, partie Transmission de l'information, colonne fin de sixième) ; le feu tricolore émet de la lumière.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "lumineux",
+        "sonore",
+        "électrique"
+      ],
+      "reponse": "lumineux"
+    },
+    {
+      "id": "CM2-ST-P11-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-60",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matériaux et objets techniques — Transmission de l'information »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La sonnerie qui annonce la fin de la récréation transmet une information par un signal…",
+      "indice": "Tu l'entends.",
+      "explication": "La sonnerie se transmet par le son : c'est un signal sonore.",
+      "verification": "Signal sonore = information transportée par un son (sonnerie).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "sonore",
+        "lumineux",
+        "électrique"
+      ],
+      "reponse": "sonore"
+    },
+    {
+      "id": "CM2-ST-P11-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-60",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matériaux et objets techniques — Transmission de l'information »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans un robot, le capteur de distance transmet son information à la carte par un fil. Quel signal circule dans ce fil ?",
+      "indice": "Dans un fil de cuivre, ce qui circule, c'est le courant.",
+      "explication": "Dans les fils d'un robot, l'information circule sous forme de signal électrique.",
+      "verification": "Signal électrique = information transportée par un courant électrique dans un fil ; il circule dans les fils entre capteur et carte.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "électrique",
+        "sonore",
+        "lumineux"
+      ],
+      "reponse": "électrique"
+    },
+    {
+      "id": "CM2-ST-P11-F-004",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-60",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matériaux et objets techniques — Transmission de l'information »",
+      "notionSuperieure": "6e",
+      "consigne": "Range chaque exemple : signal sonore ou signal lumineux ?",
+      "indice": "Je l'entends ou je le vois ?",
+      "explication": "La sirène, le klaxon et l'alarme se font entendre : signaux sonores. Le feu rouge, le gyrophare et le clignotant se voient : signaux lumineux.",
+      "verification": "Chaque exemple est classé selon le sens qu'il sollicite : ouïe (sonore) ou vue (lumineux).",
+      "statut": "relu",
+      "bacs": [
+        "Signal sonore",
+        "Signal lumineux"
+      ],
+      "cartes": [
+        {
+          "texte": "Sirène de pompiers",
+          "bac": "Signal sonore"
+        },
+        {
+          "texte": "Feu rouge",
+          "bac": "Signal lumineux"
+        },
+        {
+          "texte": "Klaxon",
+          "bac": "Signal sonore"
+        },
+        {
+          "texte": "Gyrophare",
+          "bac": "Signal lumineux"
+        },
+        {
+          "texte": "Clignotant de voiture",
+          "bac": "Signal lumineux"
+        },
+        {
+          "texte": "Alarme d'incendie",
+          "bac": "Signal sonore"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P11-F-005",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-ST-60",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matériaux et objets techniques — Transmission de l'information »",
+      "notionSuperieure": "6e",
+      "consigne": "Relie chaque situation au signal utilisé.",
+      "indice": "Entendre ou voir ?",
+      "explication": "Le phare de vélo clignote : signal lumineux. Le réveil sonne : signal sonore. Le capteur qui parle à la carte : signal électrique.",
+      "verification": "Trois signaux du programme : lumineux (vue), sonore (ouïe), électrique (courant dans un fil).",
+      "statut": "relu",
+      "paires": [
+        [
+          "Un phare de vélo qui clignote",
+          "Signal lumineux"
+        ],
+        [
+          "Un réveil qui sonne",
+          "Signal sonore"
+        ],
+        [
+          "Un capteur qui informe la carte par un fil",
+          "Signal électrique"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P11-F-007",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-60",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matériaux et objets techniques — Transmission de l'information »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un signal sonore peut transmettre une information à quelqu'un qui ne regarde pas dans la bonne direction.",
+      "indice": "Pour entendre un bruit, faut-il regarder la source ?",
+      "explication": "Vrai : on entend un son sans regarder l'objet qui le produit, contrairement à un signal lumineux.",
+      "verification": "Propriété du son : il s'entend sans qu'on regarde la source.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P11-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-60",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matériaux et objets techniques — Transmission de l'information »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un robot fait « bip » quand son capteur de distance détecte un mur. Le bip est un signal…",
+      "indice": "Un bip se… ?",
+      "explication": "Le bip est un son : c'est un signal sonore, transmis par le buzzer.",
+      "verification": "Un buzzer produit un son : signal sonore.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "sonore",
+        "lumineux",
+        "électrique"
+      ],
+      "reponse": "sonore"
+    },
+    {
+      "id": "CM2-ST-P11-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-60",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matériaux et objets techniques — Transmission de l'information »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une diode du robot clignote pour dire « batterie faible ». Quel signal envoie-t-elle ?",
+      "indice": "Elle brille puis s'éteint.",
+      "explication": "La diode clignote : elle transmet l'information par la lumière, c'est un signal lumineux.",
+      "verification": "Une diode qui s'allume et s'éteint émet de la lumière : signal lumineux.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "lumineux",
+        "sonore",
+        "électrique"
+      ],
+      "reponse": "lumineux"
+    },
+    {
+      "id": "CM2-ST-P11-F-017",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CM2-ST-60",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matériaux et objets techniques — Transmission de l'information »",
+      "notionSuperieure": "6e",
+      "consigne": "Range le trajet de l'information dans un robot qui s'arrête devant un mur.",
+      "indice": "L'information part du capteur et finit au moteur.",
+      "explication": "Le capteur envoie un signal électrique à la carte, qui décide ; la carte envoie ensuite un ordre au moteur, qui s'arrête.",
+      "verification": "Chaîne capteur → signal électrique → carte → ordre → moteur ; les signaux circulent dans des fils (signal électrique).",
+      "statut": "relu",
+      "ordre": [
+        "Le capteur détecte le mur",
+        "Un signal électrique part vers la carte",
+        "La carte décide de s'arrêter",
+        "La carte envoie l'ordre au moteur"
+      ]
+    },
+    {
+      "id": "CM2-ST-P11-F-018",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-60",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matériaux et objets techniques — Transmission de l'information »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un signal lumineux est utile quand il y a beaucoup de bruit. Pourquoi ?",
+      "indice": "Dans le bruit, que ne peut-on plus faire ?",
+      "explication": "Dans le bruit, on n'entend plus un signal sonore ; un signal lumineux, lui, se voit quand même.",
+      "verification": "Un signal sonore peut être couvert par le bruit ; la lumière reste visible.",
+      "statut": "relu",
+      "choix": [
+        "Le bruit ne gêne pas la vue d'une lumière",
+        "La lumière fait du bruit",
+        "Le bruit éteint la lumière",
+        "Le bruit rend la lumière plus forte"
+      ],
+      "reponse": "Le bruit ne gêne pas la vue d'une lumière"
+    },
+    {
+      "id": "CM2-ST-P11-F-019",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-60",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matériaux et objets techniques — Transmission de l'information »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un robot transmet toujours ses informations par des signaux lumineux.",
+      "indice": "Pense au fil entre le capteur et la carte, au buzzer.",
+      "explication": "Faux : un robot utilise plusieurs signaux : électriques dans ses fils, sonores avec le buzzer, lumineux avec ses diodes.",
+      "verification": "Les trois types de signaux existent ; « toujours » rend l'affirmation fausse.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P11-F-020",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-60",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matériaux et objets techniques — Transmission de l'information »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans un robot, le signal qui voyage dans les fils entre le capteur et la carte est un signal électrique.",
+      "indice": "Dans un fil, que circule-t-il ?",
+      "explication": "Vrai : dans les fils, l'information circule sous forme de signal électrique.",
+      "verification": "Signal électrique = information portée par un courant dans un fil.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    }
+  ]
+}

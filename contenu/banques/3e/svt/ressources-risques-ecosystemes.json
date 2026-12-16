@@ -1,0 +1,1240 @@
+{
+  "plateau": {
+    "id": "3e-svt-ressources-risques-ecosystemes",
+    "titre": "Ressources, risques et écosystèmes",
+    "niveau": "3e",
+    "matiere": "svt",
+    "attendus": [
+      "3E-SVT-06",
+      "3E-SVT-07",
+      "3E-SVT-08"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-SVT-P03-N-001",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-06",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 109-110",
+      "consigne": "Range chaque risque : naturel ou lié aux activités humaines ?",
+      "indice": "Demande-toi si le phénomène se produirait sans aucune intervention de l'être humain.",
+      "explication": "Séismes, éruptions et cyclones sont des phénomènes naturels ; pollution de l'air, marée noire et pollution chimique viennent d'activités humaines.",
+      "verification": "Programme : risques naturels (séismes, cyclones, inondations) et risques liés aux activités humaines (pollution, réchauffement…).",
+      "statut": "relu",
+      "bacs": [
+        "Risque naturel",
+        "Risque lié aux activités humaines"
+      ],
+      "cartes": [
+        {
+          "texte": "Séisme",
+          "bac": "Risque naturel"
+        },
+        {
+          "texte": "Éruption volcanique",
+          "bac": "Risque naturel"
+        },
+        {
+          "texte": "Cyclone",
+          "bac": "Risque naturel"
+        },
+        {
+          "texte": "Pollution de l'air par des usines",
+          "bac": "Risque lié aux activités humaines"
+        },
+        {
+          "texte": "Marée noire après un accident de pétrolier",
+          "bac": "Risque lié aux activités humaines"
+        },
+        {
+          "texte": "Pollution d'une rivière par des produits chimiques",
+          "bac": "Risque lié aux activités humaines"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P03-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-06",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 109-110",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "En SVT, un aléa est…",
+      "indice": "L'aléa, c'est la menace elle-même, pas ses conséquences.",
+      "explication": "L'aléa est le phénomène dangereux possible ; les personnes et les biens exposés sont les enjeux ; le risque combine l'aléa et la vulnérabilité des enjeux.",
+      "verification": "Notions d'aléas, de vulnérabilité et de risque (C4 p. 110).",
+      "statut": "relu",
+      "choix": [
+        "un phénomène dangereux qui peut se produire (séisme, cyclone…)",
+        "l'ensemble des dégâts d'une catastrophe",
+        "le nombre de personnes qui habitent une région",
+        "une mesure pour se protéger d'un danger"
+      ],
+      "reponse": "un phénomène dangereux qui peut se produire (séisme, cyclone…)"
+    },
+    {
+      "id": "3E-SVT-P03-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-06",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 109-110",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La vulnérabilité d'une région face à un aléa, c'est…",
+      "indice": "Deux régions peuvent subir le même phénomène et ne pas être touchées pareil.",
+      "explication": "La vulnérabilité mesure à quel point les enjeux (personnes, bâtiments, réseaux) peuvent être endommagés par l'aléa.",
+      "verification": "Notions d'aléas, de vulnérabilité et de risque (C4 p. 110).",
+      "statut": "relu",
+      "choix": [
+        "la sensibilité des personnes et des biens exposés à cet aléa",
+        "la force du phénomène naturel",
+        "la probabilité que le phénomène se produise",
+        "la liste des mesures de prévention"
+      ],
+      "reponse": "la sensibilité des personnes et des biens exposés à cet aléa"
+    },
+    {
+      "id": "3E-SVT-P03-N-004",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-06",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 109-110",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le risque dépend à la fois de l'aléa et de la vulnérabilité des personnes et des biens exposés.",
+      "indice": "Un danger sans personne ni bien à toucher est-il un gros risque ?",
+      "explication": "Le risque combine l'aléa et la vulnérabilité (avec les enjeux exposés).",
+      "verification": "Notions d'aléas, de vulnérabilité et de risque (C4 p. 110).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P03-N-005",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-06",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 109-110",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un séisme puissant en plein désert, sans habitant, est un risque majeur.",
+      "indice": "Qui ou quoi peut être touché dans ce désert ?",
+      "explication": "L'aléa est fort mais il n'y a presque aucun enjeu : le risque est faible.",
+      "verification": "Risque = aléa combiné à la vulnérabilité des enjeux ; sans enjeux, risque faible (fiche, erreurs classiques).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-P03-N-006",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-06",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 109-110",
+      "consigne": "Range chaque mesure : prévention, protection ou adaptation ?",
+      "indice": "Prévention : éviter ou prévoir. Protection : un ouvrage qui arrête le danger. Adaptation : on s'arrange pour mieux le supporter.",
+      "explication": "Interdire et cartographier = prévenir ; digue et filets = protéger par un ouvrage ; horaires décalés et cultures résistantes = s'adapter à un climat qui change.",
+      "verification": "Mesures de prévention, protection, adaptation (C4 p. 109-110).",
+      "statut": "relu",
+      "bacs": [
+        "Prévention",
+        "Protection",
+        "Adaptation"
+      ],
+      "cartes": [
+        {
+          "texte": "Interdire de construire en zone inondable",
+          "bac": "Prévention"
+        },
+        {
+          "texte": "Établir une carte des zones à risque",
+          "bac": "Prévention"
+        },
+        {
+          "texte": "Construire une digue le long du fleuve",
+          "bac": "Protection"
+        },
+        {
+          "texte": "Installer des filets pare-blocs sur une falaise",
+          "bac": "Protection"
+        },
+        {
+          "texte": "Décaler les horaires de travail pendant les canicules",
+          "bac": "Adaptation"
+        },
+        {
+          "texte": "Cultiver des variétés résistantes à la sécheresse",
+          "bac": "Adaptation"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P03-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-06",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 109-110",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une digue construite le long d'un fleuve est une mesure de…",
+      "indice": "C'est un ouvrage qui retient l'eau.",
+      "explication": "Une digue est un ouvrage qui protège les habitations des crues.",
+      "verification": "Mesures de protection contre les inondations (C4 p. 109-110).",
+      "statut": "relu",
+      "choix": [
+        "protection",
+        "prévision météorologique",
+        "atténuation du réchauffement",
+        "adaptation des cultures"
+      ],
+      "reponse": "protection"
+    },
+    {
+      "id": "3E-SVT-P03-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-06",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 109-110",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle mesure ATTÉNUE le réchauffement climatique ?",
+      "indice": "Atténuer, c'est agir sur la cause.",
+      "explication": "Réduire les gaz à effet de serre limite le réchauffement ; les autres mesures aident à se protéger ou à s'adapter à ses conséquences.",
+      "verification": "Prévention, protection, adaptation ou atténuation (C4 p. 109-110).",
+      "statut": "relu",
+      "choix": [
+        "Réduire les émissions de gaz à effet de serre",
+        "Construire une digue côtière",
+        "Surélever les maisons en bord de mer",
+        "Prévoir des abris contre les cyclones"
+      ],
+      "reponse": "Réduire les émissions de gaz à effet de serre"
+    },
+    {
+      "id": "3E-SVT-P03-N-009",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-06",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 109-110",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "On sait prévoir avec précision le jour et l'heure d'un futur séisme.",
+      "indice": "Pense à la différence avec la météo d'un cyclone.",
+      "explication": "Les séismes ne sont pas prévisibles à court terme ; on agit par la prévention (cartes, normes de construction).",
+      "verification": "Fait scientifique établi : pas de prévision fiable de la date d'un séisme.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-P03-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-07",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Laquelle de ces ressources est renouvelable à l'échelle humaine ?",
+      "indice": "Trois d'entre elles ont mis des millions d'années à se former.",
+      "explication": "Le vent se renouvelle sans cesse ; pétrole, charbon et gaz naturel sont des énergies fossiles, formées en millions d'années.",
+      "verification": "Ressources naturelles et gestion (C4 p. 110).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "L'énergie du vent",
+        "Le pétrole",
+        "Le charbon",
+        "Le gaz naturel"
+      ],
+      "reponse": "L'énergie du vent"
+    },
+    {
+      "id": "3E-SVT-P03-N-011",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-07",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Range chaque ressource : renouvelable ou non renouvelable à l'échelle humaine ?",
+      "indice": "Demande-toi si la nature en fabrique aussi vite qu'on en consomme.",
+      "explication": "Vent, Soleil et forêt gérée se renouvellent à l'échelle d'une vie ; pétrole, charbon et minerais mettent des millions d'années à se former.",
+      "verification": "Ressources énergétiques, minérales et vivantes (C4 p. 110).",
+      "statut": "relu",
+      "bacs": [
+        "Renouvelable",
+        "Non renouvelable"
+      ],
+      "cartes": [
+        {
+          "texte": "Énergie du vent",
+          "bac": "Renouvelable"
+        },
+        {
+          "texte": "Énergie du Soleil",
+          "bac": "Renouvelable"
+        },
+        {
+          "texte": "Bois d'une forêt gérée durablement",
+          "bac": "Renouvelable"
+        },
+        {
+          "texte": "Pétrole",
+          "bac": "Non renouvelable"
+        },
+        {
+          "texte": "Charbon",
+          "bac": "Non renouvelable"
+        },
+        {
+          "texte": "Minerai de fer",
+          "bac": "Non renouvelable"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P03-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-07",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi dit-on que le pétrole est une ressource non renouvelable ?",
+      "indice": "Compare la durée de formation et la durée de consommation.",
+      "explication": "Le pétrole vient de la transformation de matière vivante sur des millions d'années ; on le consomme en quelques décennies.",
+      "verification": "Ressource fossile non renouvelable (C4 p. 110).",
+      "statut": "relu",
+      "choix": [
+        "Il se forme en millions d'années, bien plus lentement qu'on le consomme",
+        "Il est interdit d'en fabriquer",
+        "Il n'existe que dans un seul pays",
+        "Il brûle et ne peut jamais être transporté"
+      ],
+      "reponse": "Il se forme en millions d'années, bien plus lentement qu'on le consomme"
+    },
+    {
+      "id": "3E-SVT-P03-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-07",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La plus grande partie de l'eau de la Terre est de l'eau salée.",
+      "indice": "Pense aux océans.",
+      "explication": "Les océans contiennent environ 97 % de l'eau de la Terre ; l'eau douce est une petite part.",
+      "verification": "Fait établi : eau salée environ 97 % de l'eau terrestre.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P03-N-014",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-SVT-07",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Calcule puis tape le nombre.",
+      "enonce": "Les réserves d'une ressource sont de 600 unités. On en consomme 20 par an, toujours autant. Au bout de combien d'années seront-elles épuisées ?",
+      "indice": "Divise les réserves par la consommation annuelle.",
+      "explication": "600 ÷ 20 = 30 : elles seront épuisées en 30 ans.",
+      "verification": "600 ÷ 20 = 30.",
+      "statut": "relu",
+      "reponse": "30",
+      "reponsesAcceptees": [
+        "30"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-SVT-P03-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-07",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Les ressources halieutiques sont…",
+      "indice": "Le mot vient du grec et parle de pêche.",
+      "explication": "Les ressources halieutiques sont les ressources vivantes de la pêche (poissons, crustacés, coquillages).",
+      "verification": "Ressources halieutiques citées par le programme (C4 p. 110).",
+      "statut": "relu",
+      "choix": [
+        "les poissons et autres animaux marins pêchés",
+        "les minerais extraits du sol",
+        "les arbres des forêts",
+        "l'eau des nappes souterraines"
+      ],
+      "reponse": "les poissons et autres animaux marins pêchés"
+    },
+    {
+      "id": "3E-SVT-P03-N-016",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-07",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pêcher chaque année plus de poissons que ceux qui naissent fait baisser le stock : c'est la surpêche.",
+      "indice": "Compare ce qu'on retire à ce que la nature remplace.",
+      "explication": "Quand on prélève plus que le renouvellement, le stock diminue.",
+      "verification": "Définition de la surpêche : prélèvement supérieur au renouvellement naturel.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P03-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-08",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un écosystème, c'est…",
+      "indice": "Il y a le lieu ET ceux qui y vivent.",
+      "explication": "Un écosystème associe un milieu de vie et les êtres vivants qui y vivent, en relation entre eux et avec le milieu.",
+      "verification": "Fonctionnement des écosystèmes (C4 p. 110).",
+      "statut": "relu",
+      "choix": [
+        "un milieu et l'ensemble des êtres vivants qui y vivent et interagissent",
+        "seulement l'ensemble des animaux d'un lieu",
+        "seulement le sol et l'eau d'un lieu",
+        "un parc créé par l'être humain"
+      ],
+      "reponse": "un milieu et l'ensemble des êtres vivants qui y vivent et interagissent"
+    },
+    {
+      "id": "3E-SVT-P03-N-018",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-SVT-08",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Relie chaque activité humaine à son effet sur le milieu.",
+      "indice": "Pense à ce que chaque activité retire ou ajoute au milieu.",
+      "explication": "Chaque activité modifie le milieu : habitat détruit, circulation bloquée, sol bétonné, stock réduit, excès de nutriments.",
+      "verification": "Impacts des activités humaines sur les écosystèmes (C4 p. 110).",
+      "statut": "relu",
+      "paires": [
+        [
+          "Déforestation",
+          "Perte d'habitat pour de nombreuses espèces"
+        ],
+        [
+          "Barrage sur une rivière",
+          "Obstacle pour les poissons migrateurs"
+        ],
+        [
+          "Urbanisation",
+          "Sols imperméabilisés"
+        ],
+        [
+          "Surpêche",
+          "Baisse du stock de poissons"
+        ],
+        [
+          "Rejets d'engrais dans une rivière",
+          "Prolifération d'algues"
+        ]
+      ]
+    },
+    {
+      "id": "3E-SVT-P03-N-019",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-08",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Cet effet est-il bénéfique ou nuisible pour la biodiversité ?",
+      "indice": "Demande-toi si les espèces locales y gagnent des abris ou y perdent leur milieu.",
+      "explication": "Haies, réserves et traitement de l'eau aident la biodiversité ; déchets, espèces invasives et destruction de zones humides la menacent.",
+      "verification": "Bénéfices et nuisances des activités humaines (C4 p. 110).",
+      "statut": "relu",
+      "bacs": [
+        "Bénéfique",
+        "Nuisible"
+      ],
+      "cartes": [
+        {
+          "texte": "Planter des haies",
+          "bac": "Bénéfique"
+        },
+        {
+          "texte": "Créer une réserve naturelle",
+          "bac": "Bénéfique"
+        },
+        {
+          "texte": "Traiter les eaux usées",
+          "bac": "Bénéfique"
+        },
+        {
+          "texte": "Déverser des déchets dans une rivière",
+          "bac": "Nuisible"
+        },
+        {
+          "texte": "Introduire une espèce invasive",
+          "bac": "Nuisible"
+        },
+        {
+          "texte": "Détruire une zone humide",
+          "bac": "Nuisible"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P03-N-020",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-SVT-08",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Complète la phrase avec les bons mots.",
+      "indice": "Où vivent les espèces ? Que mesure le nombre d'espèces ?",
+      "explication": "Sans leur milieu de vie (habitat), les espèces disparaissent ou partent : la biodiversité diminue.",
+      "verification": "Impact d'une activité humaine sur un écosystème (C4 p. 110).",
+      "statut": "relu",
+      "texte": "Détruire une forêt supprime l'___ de nombreuses espèces, ce qui fait baisser la ___.",
+      "etiquettes": [
+        "habitat",
+        "biodiversité",
+        "température",
+        "vitesse du vent"
+      ],
+      "reponses": [
+        "habitat",
+        "biodiversité"
+      ]
+    },
+    {
+      "id": "3E-SVT-P03-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-06",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 109-110",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Même séisme de magnitude 7. Région A : 10 000 habitants, bâtiments parasismiques. Région B : 2 millions d'habitants, bâtiments fragiles. Le risque est…",
+      "indice": "L'aléa est identique : cherche ce qui change.",
+      "explication": "À aléa égal, plus d'enjeux exposés et plus de vulnérabilité donnent un risque plus élevé.",
+      "verification": "Risque = aléa combiné à la vulnérabilité des enjeux (C4 p. 110).",
+      "statut": "relu",
+      "choix": [
+        "plus élevé en B, car les enjeux et la vulnérabilité sont plus grands",
+        "identique, car l'aléa est le même",
+        "plus élevé en A, car il y a moins d'habitants",
+        "nul dans les deux régions"
+      ],
+      "reponse": "plus élevé en B, car les enjeux et la vulnérabilité sont plus grands"
+    },
+    {
+      "id": "3E-SVT-P03-B-002",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-06",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 109-110",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Deux régions soumises au même aléa peuvent avoir des risques très différents.",
+      "indice": "Pense aux bâtiments, à la densité d'habitants, à l'alerte.",
+      "explication": "Le risque dépend aussi de la vulnérabilité et des enjeux.",
+      "verification": "Notions d'aléas, de vulnérabilité et de risque (C4 p. 110).",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P03-B-003",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-SVT-06",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 109-110",
+      "consigne": "Remets dans l'ordre la gestion d'une crue.",
+      "indice": "On prévoit, puis on alerte, puis on met à l'abri, avant de tirer les leçons.",
+      "explication": "La prévision précède l'alerte et l'évacuation ; le bilan sert à améliorer la prévention.",
+      "verification": "Prévision et mesures de prévention (C4 p. 109-110).",
+      "statut": "relu",
+      "ordre": [
+        "Surveillance et prévision de la crue",
+        "Alerte donnée à la population",
+        "Mise à l'abri ou évacuation",
+        "Passage de la crue",
+        "Retour d'expérience pour mieux se protéger"
+      ]
+    },
+    {
+      "id": "3E-SVT-P03-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-06",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 109-110",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle mesure réduit la vulnérabilité d'une ville face aux séismes ?",
+      "indice": "On ne peut pas agir sur le séisme lui-même.",
+      "explication": "Des bâtiments conçus pour résister réduisent les dégâts : la vulnérabilité baisse, même si l'aléa reste le même.",
+      "verification": "Vulnérabilité et mesures de prévention (C4 p. 110).",
+      "statut": "relu",
+      "choix": [
+        "Imposer des normes de construction parasismiques",
+        "Empêcher les séismes de se produire",
+        "Interdire à la population de sortir",
+        "Prévoir la date exacte du prochain séisme"
+      ],
+      "reponse": "Imposer des normes de construction parasismiques"
+    },
+    {
+      "id": "3E-SVT-P03-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-06",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 109-110",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pays A : inondation forte, digues et alertes, 10 victimes. Pays B : même inondation, ni digues ni alerte, 1 000 victimes. Quelle conclusion tirer de ces données ?",
+      "indice": "L'aléa est le même dans les deux pays.",
+      "explication": "À aléa identique, les bilans diffèrent à cause de la vulnérabilité (digues, alertes).",
+      "verification": "Lecture de données et notion de vulnérabilité (C4 p. 110).",
+      "statut": "relu",
+      "choix": [
+        "La vulnérabilité de B est plus grande que celle de A",
+        "L'aléa est plus fort en B",
+        "Le risque est le même dans les deux pays",
+        "Les digues provoquent les inondations"
+      ],
+      "reponse": "La vulnérabilité de B est plus grande que celle de A"
+    },
+    {
+      "id": "3E-SVT-P03-B-006",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-SVT-06",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 109-110",
+      "consigne": "Mesure qui réduit les causes du réchauffement (atténuation) ou qui aide à en supporter les conséquences (adaptation) ?",
+      "indice": "Atténuer, c'est émettre moins ; s'adapter, c'est mieux vivre avec.",
+      "explication": "Isoler, utiliser le solaire et quitter le charbon réduisent les émissions ; surélever, cultures résistantes et salles fraîches aident à supporter les effets.",
+      "verification": "Atténuation et adaptation (C4 p. 109-110).",
+      "statut": "relu",
+      "bacs": [
+        "Atténuation",
+        "Adaptation"
+      ],
+      "cartes": [
+        {
+          "texte": "Isoler les logements",
+          "bac": "Atténuation"
+        },
+        {
+          "texte": "Développer l'énergie solaire",
+          "bac": "Atténuation"
+        },
+        {
+          "texte": "Réduire le chauffage au charbon",
+          "bac": "Atténuation"
+        },
+        {
+          "texte": "Surélever les maisons côtières",
+          "bac": "Adaptation"
+        },
+        {
+          "texte": "Cultiver des variétés résistantes à la sécheresse",
+          "bac": "Adaptation"
+        },
+        {
+          "texte": "Ouvrir des salles fraîches pendant les canicules",
+          "bac": "Adaptation"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P03-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-07",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Calcule puis tape le nombre.",
+      "enonce": "Un stock de 50000 tonnes de poissons se renouvelle de 10000 tonnes par an. On en pêche 15000 tonnes par an. Combien de tonnes restera-t-il après 2 ans (modèle simplifié, rien d'autre ne change) ?",
+      "indice": "Calcule la variation du stock en un an : renouvellement moins pêche.",
+      "explication": "Chaque année : +10000 − 15000 = −5000 t. Après 2 ans : 50000 − 10000 = 40000 t.",
+      "verification": "50000 + 2 × (10000 − 15000) = 40000.",
+      "statut": "relu",
+      "reponse": "40000",
+      "reponsesAcceptees": [
+        "40000"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-SVT-P03-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-07",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Calcule puis tape le nombre.",
+      "enonce": "Un stock de poissons se renouvelle de 10000 tonnes par an. Quelle quantité maximale peut-on pêcher chaque année sans faire baisser le stock ?",
+      "indice": "Le stock ne baisse pas si on ne retire que ce qui est renouvelé.",
+      "explication": "Au maximum la quantité renouvelée : 10000 tonnes par an.",
+      "verification": "Prélèvement ≤ renouvellement : 10000 t/an.",
+      "statut": "relu",
+      "reponse": "10000",
+      "reponsesAcceptees": [
+        "10000"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-SVT-P03-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-07",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi dit-on que le sol est une ressource non renouvelable à l'échelle humaine ?",
+      "indice": "Compare la vitesse de formation et la vitesse de destruction.",
+      "explication": "La formation d'un sol est extrêmement lente ; l'érosion ou le bétonnage peuvent le faire disparaître vite.",
+      "verification": "Sol cité comme ressource à gérer (C4 p. 110) ; FAO : environ 1 000 ans pour former quelques centimètres de sol.",
+      "statut": "relu",
+      "choix": [
+        "Il faut environ mille ans pour former quelques centimètres de sol, alors qu'il peut être détruit en peu de temps",
+        "Le sol n'existe qu'en montagne",
+        "Le sol disparaît dès qu'il pleut",
+        "Il se reforme en une saison"
+      ],
+      "reponse": "Il faut environ mille ans pour former quelques centimètres de sol, alors qu'il peut être détruit en peu de temps"
+    },
+    {
+      "id": "3E-SVT-P03-B-010",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-07",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'eau douce représente la majeure partie de l'eau de la Terre.",
+      "indice": "Pense à la quantité d'eau dans les océans.",
+      "explication": "L'eau douce représente moins de 3 % de l'eau terrestre.",
+      "verification": "Océans environ 97 % d'eau salée, eau douce environ 2,5 à 3 %.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-P03-B-011",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-07",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Calcule puis tape le nombre.",
+      "enonce": "Une personne consomme 150 litres d'eau par jour. Combien de litres consomment 4 personnes en 2 jours ?",
+      "indice": "Multiplie le nombre de personnes, le nombre de jours et la consommation.",
+      "explication": "150 × 4 × 2 = 1 200 litres.",
+      "verification": "150 × 4 = 600 ; 600 × 2 = 1200.",
+      "statut": "relu",
+      "reponse": "1200",
+      "reponsesAcceptees": [
+        "1200"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-SVT-P03-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-07",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle mesure aide à reconstituer un stock de poissons ?",
+      "indice": "Il faut laisser aux poissons le temps de se reproduire.",
+      "explication": "Limiter les prises et protéger les périodes de reproduction permet au stock de se reconstituer.",
+      "verification": "Choix de gestion des ressources halieutiques (C4 p. 110).",
+      "statut": "relu",
+      "choix": [
+        "Fixer des quotas de pêche et des périodes d'interdiction",
+        "Pêcher davantage pour vendre plus",
+        "Utiliser des filets à mailles plus fines",
+        "Supprimer toute règle de pêche"
+      ],
+      "reponse": "Fixer des quotas de pêche et des périodes d'interdiction"
+    },
+    {
+      "id": "3E-SVT-P03-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-07",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une ressource renouvelable peut s'épuiser si on l'exploite plus vite qu'elle ne se renouvelle.",
+      "indice": "Renouvelable ne veut pas dire illimité.",
+      "explication": "Le bois ou le poisson sont renouvelables, mais surexploités ils disparaissent.",
+      "verification": "Gestion des ressources à différentes échelles (C4 p. 110).",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P03-B-014",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-SVT-06",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 109-110",
+      "consigne": "Relie chaque terme à sa définition.",
+      "indice": "Commence par l'aléa : la menace.",
+      "explication": "Aléa = menace ; enjeu = ce qu'on peut perdre ; vulnérabilité = fragilité ; risque = ce que leur rencontre peut causer.",
+      "verification": "Notions d'aléas, de vulnérabilité et de risque (C4 p. 110).",
+      "statut": "relu",
+      "paires": [
+        [
+          "Aléa",
+          "Phénomène dangereux possible"
+        ],
+        [
+          "Enjeu",
+          "Ce qui peut être touché (personnes, biens)"
+        ],
+        [
+          "Vulnérabilité",
+          "Sensibilité des enjeux à l'aléa"
+        ],
+        [
+          "Risque",
+          "Conséquences possibles de l'aléa sur des enjeux vulnérables"
+        ]
+      ]
+    },
+    {
+      "id": "3E-SVT-P03-B-015",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-SVT-08",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Remets dans l'ordre les étapes de l'eutrophisation d'une rivière.",
+      "indice": "L'engrais est l'origine ; le manque de dioxygène est la conséquence finale.",
+      "explication": "Excès de nutriments, algues, décomposition qui consomme le dioxygène, mortalité des poissons.",
+      "verification": "Enchaînement connu de l'eutrophisation.",
+      "statut": "relu",
+      "ordre": [
+        "Les cultures reçoivent trop d'engrais",
+        "La pluie entraîne les engrais vers la rivière",
+        "Les algues prolifèrent",
+        "Les algues meurent et leur décomposition consomme du dioxygène",
+        "Les poissons manquent de dioxygène et meurent"
+      ]
+    },
+    {
+      "id": "3E-SVT-P03-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-08",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le mercure est très peu présent dans l'eau, mais abondant chez les grands poissons prédateurs. Pourquoi ?",
+      "indice": "Un prédateur mange beaucoup de proies.",
+      "explication": "Le mercure n'est pas éliminé : il se concentre de proie en prédateur et atteint de fortes teneurs en haut de la chaîne.",
+      "verification": "Bioaccumulation d'un polluant persistant (impacts sur les écosystèmes, C4 p. 110).",
+      "statut": "relu",
+      "choix": [
+        "Il s'accumule le long de la chaîne alimentaire",
+        "Les grands poissons en fabriquent",
+        "Il se trouve seulement en haute mer",
+        "Il est détruit par les petits poissons"
+      ],
+      "reponse": "Il s'accumule le long de la chaîne alimentaire"
+    },
+    {
+      "id": "3E-SVT-P03-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-08",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi des haies dans un paysage agricole favorisent-elles la biodiversité ?",
+      "indice": "Pense aux oiseaux et aux insectes.",
+      "explication": "Les haies sont un habitat et une source de nourriture pour de nombreuses espèces.",
+      "verification": "Bénéfices pour la biodiversité (C4 p. 110).",
+      "statut": "relu",
+      "choix": [
+        "Elles offrent abri et nourriture à de nombreuses espèces",
+        "Elles empêchent toute culture",
+        "Elles attirent uniquement les espèces nuisibles",
+        "Elles remplacent l'eau de pluie"
+      ],
+      "reponse": "Elles offrent abri et nourriture à de nombreuses espèces"
+    },
+    {
+      "id": "3E-SVT-P03-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-08",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une espèce introduite par l'être humain devient « invasive » quand…",
+      "indice": "Le mot « invasive » indique l'effet sur le milieu.",
+      "explication": "Sans prédateurs ni concurrents, l'espèce prolifère et fait régresser les espèces locales.",
+      "verification": "Impacts des activités humaines sur la biodiversité (C4 p. 110).",
+      "statut": "relu",
+      "choix": [
+        "elle se multiplie fortement et menace les espèces locales",
+        "elle meurt dans le nouveau milieu",
+        "elle ne se reproduit pas",
+        "elle est protégée par la loi"
+      ],
+      "reponse": "elle se multiplie fortement et menace les espèces locales"
+    },
+    {
+      "id": "3E-SVT-P03-B-019",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-SVT-08",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 110",
+      "consigne": "Complète avec les bons mots.",
+      "indice": "L'eau ne peut plus pénétrer le sol : où va-t-elle ?",
+      "explication": "Moins d'infiltration, plus de ruissellement : le risque d'inondation augmente.",
+      "verification": "Lien activités humaines et risques (C4 p. 109-110).",
+      "statut": "relu",
+      "texte": "Quand le sol est imperméabilisé par des routes et des parkings, l'eau de pluie s'infiltre moins : elle ruisselle plus vite, ce qui ___ le risque d'___.",
+      "etiquettes": [
+        "augmente",
+        "inondation",
+        "diminue",
+        "sécheresse"
+      ],
+      "reponses": [
+        "augmente",
+        "inondation"
+      ]
+    },
+    {
+      "id": "3E-SVT-P03-B-020",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-06",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l'environnement et l'action humaine », p. 109-110",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un risque peut exister sans aucun aléa.",
+      "indice": "Le risque combine plusieurs éléments, dont un est indispensable.",
+      "explication": "Sans aléa, il n'y a pas de risque : c'est l'aléa qui expose les enjeux à un danger.",
+      "verification": "Risque = aléa × vulnérabilité (sens du programme).",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-P03-F-001",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "3E-SVT-07",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Géosciences et dynamique des paysages »",
+      "notionSuperieure": "2de",
+      "consigne": "Remets dans l'ordre le trajet d'un grain de roche, de la montagne à la plaine.",
+      "indice": "Avant d'arracher un grain, la roche doit être attaquée ; le dépôt est la dernière étape.",
+      "explication": "La roche s'altère, des particules sont arrachées, transportées, puis déposées.",
+      "verification": "Altération, érosion, transport, sédimentation (2de, Géosciences).",
+      "statut": "relu",
+      "ordre": [
+        "Altération de la roche",
+        "Arrachement des particules (érosion)",
+        "Transport par l'eau",
+        "Dépôt des particules (sédimentation)"
+      ]
+    },
+    {
+      "id": "3E-SVT-P03-F-002",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-SVT-07",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Géosciences et dynamique des paysages »",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque terme à sa définition.",
+      "indice": "Chaque mot nomme une étape différente.",
+      "explication": "L'altération prépare la roche, l'érosion arrache, le transport déplace, la sédimentation dépose.",
+      "verification": "Géosciences et dynamique des paysages (2de).",
+      "statut": "relu",
+      "paires": [
+        [
+          "Altération",
+          "Dégradation de la roche en place"
+        ],
+        [
+          "Érosion",
+          "Arrachement de particules par l'eau, le vent ou la glace"
+        ],
+        [
+          "Transport",
+          "Déplacement des particules"
+        ],
+        [
+          "Sédimentation",
+          "Dépôt des particules en couches"
+        ]
+      ]
+    },
+    {
+      "id": "3E-SVT-P03-F-003",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-07",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Géosciences et dynamique des paysages »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un sol nu sur une pente est plus exposé à l'érosion qu'un sol couvert de végétation.",
+      "indice": "Les racines retiennent le sol.",
+      "explication": "La végétation protège le sol de la pluie et le retient.",
+      "verification": "Érosion et couvert végétal (2de, Géosciences).",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P03-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-07",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Géosciences et dynamique des paysages »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle pratique agricole limite l'érosion des sols ?",
+      "indice": "Il faut retenir la terre et ralentir l'eau.",
+      "explication": "Les haies et le couvert végétal ralentissent l'eau et retiennent le sol.",
+      "verification": "Protection des sols (2de, Géosciences ; C4 p. 110).",
+      "statut": "relu",
+      "choix": [
+        "Garder des haies et un sol couvert",
+        "Labourer dans le sens de la pente",
+        "Laisser le sol nu pendant l'hiver",
+        "Arracher les haies"
+      ],
+      "reponse": "Garder des haies et un sol couvert"
+    },
+    {
+      "id": "3E-SVT-P03-F-005",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-SVT-07",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Géosciences et dynamique des paysages »",
+      "notionSuperieure": "2de",
+      "consigne": "Cette pratique augmente-t-elle ou limite-t-elle l'érosion ?",
+      "indice": "Ce qui découvre le sol l'expose ; ce qui le retient le protège.",
+      "explication": "Labour dans la pente, déforestation et sol nu favorisent le ruissellement ; haies, couvert et terrasses le freinent.",
+      "verification": "Érosion et pratiques agricoles (2de, Géosciences).",
+      "statut": "relu",
+      "bacs": [
+        "Augmente l'érosion",
+        "Limite l'érosion"
+      ],
+      "cartes": [
+        {
+          "texte": "Labour dans le sens de la pente",
+          "bac": "Augmente l'érosion"
+        },
+        {
+          "texte": "Déforestation d'un versant",
+          "bac": "Augmente l'érosion"
+        },
+        {
+          "texte": "Sol laissé nu en hiver",
+          "bac": "Augmente l'érosion"
+        },
+        {
+          "texte": "Haies en bordure des champs",
+          "bac": "Limite l'érosion"
+        },
+        {
+          "texte": "Couvert végétal entre deux cultures",
+          "bac": "Limite l'érosion"
+        },
+        {
+          "texte": "Terrasses sur les pentes",
+          "bac": "Limite l'érosion"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P03-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-07",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Géosciences et dynamique des paysages »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Les particules transportées par un cours d'eau se déposent surtout quand…",
+      "indice": "Un courant rapide porte plus de particules.",
+      "explication": "Quand le courant ralentit, il ne peut plus porter les particules, qui se déposent.",
+      "verification": "Sédimentation (2de, Géosciences).",
+      "statut": "relu",
+      "choix": [
+        "la vitesse du courant diminue",
+        "la vitesse du courant augmente",
+        "l'eau devient plus froide",
+        "le fond du cours d'eau est plus étroit"
+      ],
+      "reponse": "la vitesse du courant diminue"
+    },
+    {
+      "id": "3E-SVT-P03-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-08",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agrosystèmes et développement durable »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un agrosystème est…",
+      "indice": "Le préfixe « agro » vient de l'agriculture.",
+      "explication": "Champs, vergers et prairies cultivées sont des écosystèmes gérés pour produire.",
+      "verification": "Agrosystèmes (2de).",
+      "statut": "relu",
+      "choix": [
+        "un écosystème modifié par l'être humain pour produire des aliments ou d'autres ressources",
+        "une forêt sans aucune intervention humaine",
+        "un parc naturel protégé",
+        "un laboratoire de recherche"
+      ],
+      "reponse": "un écosystème modifié par l'être humain pour produire des aliments ou d'autres ressources"
+    },
+    {
+      "id": "3E-SVT-P03-F-008",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-SVT-07",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agrosystèmes et développement durable »",
+      "notionSuperieure": "2de",
+      "consigne": "Cet élément est-il un intrant apporté ou une exportation de biomasse ?",
+      "indice": "L'agriculteur apporte les uns et emporte les autres.",
+      "explication": "Engrais, pesticides et eau sont ajoutés ; récolte, fruits et foin sortent du champ.",
+      "verification": "Intrants et exportation de biomasse (2de, Agrosystèmes).",
+      "statut": "relu",
+      "bacs": [
+        "Intrant (apporté)",
+        "Exportation de biomasse (emportée)"
+      ],
+      "cartes": [
+        {
+          "texte": "Engrais",
+          "bac": "Intrant (apporté)"
+        },
+        {
+          "texte": "Pesticides",
+          "bac": "Intrant (apporté)"
+        },
+        {
+          "texte": "Eau d'irrigation",
+          "bac": "Intrant (apporté)"
+        },
+        {
+          "texte": "Récolte de blé",
+          "bac": "Exportation de biomasse (emportée)"
+        },
+        {
+          "texte": "Fruits ramassés",
+          "bac": "Exportation de biomasse (emportée)"
+        },
+        {
+          "texte": "Foin emporté",
+          "bac": "Exportation de biomasse (emportée)"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P03-F-009",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-SVT-07",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agrosystèmes et développement durable »",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule puis tape le nombre.",
+      "enonce": "On récolte 12 tonnes de blé sur 3 hectares. Quel est le rendement en tonnes par hectare ?",
+      "indice": "Rendement = production ÷ surface.",
+      "explication": "12 ÷ 3 = 4 tonnes par hectare.",
+      "verification": "12 ÷ 3 = 4.",
+      "statut": "relu",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-SVT-P03-F-010",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-SVT-07",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agrosystèmes et développement durable »",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule puis tape le nombre.",
+      "enonce": "Un rendement de 7 tonnes par hectare est obtenu sur 4 hectares. Quelle quantité est récoltée en tonnes ?",
+      "indice": "Production = rendement × surface.",
+      "explication": "7 × 4 = 28 tonnes.",
+      "verification": "7 × 4 = 28.",
+      "statut": "relu",
+      "reponse": "28",
+      "reponsesAcceptees": [
+        "28"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-SVT-P03-F-011",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-08",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agrosystèmes et développement durable »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans un agrosystème, l'exportation de biomasse appauvrit le sol en éléments minéraux, ce qui explique l'apport d'engrais.",
+      "indice": "Ce qui est récolté part du champ avec ses éléments minéraux.",
+      "explication": "Les récoltes emportent des éléments minéraux ; l'engrais les compense.",
+      "verification": "Exportation de biomasse et intrants (2de, Agrosystèmes).",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P03-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-08",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agrosystèmes et développement durable »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi un champ cultivé a-t-il moins d'espèces qu'une forêt ?",
+      "indice": "Qui choisit les plantes présentes dans un champ ?",
+      "explication": "Dans un agrosystème l'être humain limite le nombre d'espèces : la biodiversité est plus faible.",
+      "verification": "Agrosystèmes (2de).",
+      "statut": "relu",
+      "choix": [
+        "L'être humain sélectionne une ou quelques espèces cultivées et élimine les autres",
+        "Le sol d'un champ ne contient jamais d'eau",
+        "La lumière n'arrive pas dans un champ",
+        "Les champs sont plus vieux que les forêts"
+      ],
+      "reponse": "L'être humain sélectionne une ou quelques espèces cultivées et élimine les autres"
+    },
+    {
+      "id": "3E-SVT-P03-F-013",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "3E-SVT-08",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agrosystèmes et développement durable »",
+      "notionSuperieure": "2de",
+      "consigne": "Complète avec les bons mots.",
+      "indice": "Ce qu'on apporte ; ce qui sort avec la récolte.",
+      "explication": "Les intrants sont ce que l'agriculteur apporte ; la récolte emporte de la biomasse hors du champ : c'est une exportation.",
+      "verification": "Intrants et exportation (2de, Agrosystèmes).",
+      "statut": "relu",
+      "texte": "Dans un agrosystème, les engrais, les pesticides et l'eau d'irrigation sont des ___ apportés, alors que la récolte est une ___ de biomasse.",
+      "etiquettes": [
+        "intrants",
+        "exportation",
+        "importation",
+        "décomposeurs"
+      ],
+      "reponses": [
+        "intrants",
+        "exportation"
+      ]
+    },
+    {
+      "id": "3E-SVT-P03-F-014",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-08",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agrosystèmes et développement durable »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une forêt naturelle a besoin d'intrants apportés par l'être humain pour fonctionner.",
+      "indice": "Qui fertilise une forêt ?",
+      "explication": "Un écosystème naturel recycle sa matière sur place, sans apport humain.",
+      "verification": "Différence écosystème naturel / agrosystème (2de).",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-P03-F-015",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-08",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Agrosystèmes et développement durable »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Augmenter le rendement avec beaucoup d'intrants peut polluer les eaux.",
+      "indice": "L'excès d'engrais ne reste pas dans le champ.",
+      "explication": "Des engrais et pesticides entraînés par la pluie peuvent polluer rivières et nappes.",
+      "verification": "Agrosystèmes et développement durable (2de).",
+      "statut": "relu",
+      "reponse": true
+    }
+  ]
+}

@@ -1,0 +1,1264 @@
+{
+  "plateau": {
+    "id": "3e-physique-chimie-melanges-solutions-air",
+    "titre": "Mélanges, solutions et air",
+    "niveau": "3e",
+    "matiere": "physique-chimie",
+    "attendus": [
+      "3E-PC-04"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-PC-P02-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne définition.",
+      "enonce": "Qu'est-ce qu'un corps pur ?",
+      "choix": [
+        "Un corps constitué d'une seule espèce chimique",
+        "Un corps constitué de plusieurs espèces chimiques",
+        "Un liquide transparent",
+        "Un produit vendu « pur » en magasin"
+      ],
+      "reponse": "Un corps constitué d'une seule espèce chimique",
+      "indice": "Compte le nombre d'espèces chimiques différentes.",
+      "explication": "Un corps pur ne contient qu'une seule espèce chimique (exemples : l'eau distillée, le dioxygène). Un mélange en contient au moins deux.",
+      "verification": "Définition du corps pur et du mélange (thème 1 du cycle 4). Les mentions « pur » du commerce ne sont pas la définition du physicien.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'eau salée est un mélange.",
+      "reponse": true,
+      "indice": "Cherche combien d'espèces chimiques il y a dans l'eau salée.",
+      "explication": "L'eau salée contient de l'eau et du sel (deux espèces chimiques) : c'est un mélange.",
+      "verification": "Eau + chlorure de sodium dissous = 2 espèces chimiques, donc un mélange.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-N-003",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Classe chaque cas : corps pur ou mélange.",
+      "enonce": "Corps pur ou mélange ?",
+      "bacs": [
+        "Corps pur",
+        "Mélange"
+      ],
+      "cartes": [
+        {
+          "texte": "l'eau distillée",
+          "bac": "Corps pur"
+        },
+        {
+          "texte": "le dioxygène",
+          "bac": "Corps pur"
+        },
+        {
+          "texte": "le diazote",
+          "bac": "Corps pur"
+        },
+        {
+          "texte": "l'air",
+          "bac": "Mélange"
+        },
+        {
+          "texte": "le jus d'orange",
+          "bac": "Mélange"
+        },
+        {
+          "texte": "le café",
+          "bac": "Mélange"
+        }
+      ],
+      "indice": "Un corps pur n'a qu'une seule espèce chimique.",
+      "explication": "Eau distillée (H₂O), dioxygène (O₂) et diazote (N₂) : une seule espèce. L'air, le jus d'orange et le café contiennent plusieurs espèces.",
+      "verification": "L'air = N₂ + O₂ + autres gaz ; jus et café = eau + de nombreuses espèces dissoutes.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne proposition.",
+      "enonce": "Quel gaz est le plus abondant dans l'air ?",
+      "choix": [
+        "Le diazote (environ 78 %)",
+        "Le dioxygène (environ 78 %)",
+        "Le dioxyde de carbone (environ 78 %)",
+        "Le dihydrogène (environ 78 %)"
+      ],
+      "reponse": "Le diazote (environ 78 %)",
+      "indice": "Ce n'est pas le gaz que l'on respire.",
+      "explication": "L'air contient environ 78 % de diazote et 21 % de dioxygène (en volume).",
+      "verification": "Composition de l'air : ≈ 78 % N₂, ≈ 21 % O₂, ≈ 1 % autres gaz. Erreur classique : croire que l'air est surtout du dioxygène.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-N-005",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'air est un corps pur.",
+      "reponse": false,
+      "indice": "Combien de gaz différents contient l'air ?",
+      "explication": "L'air est un mélange de gaz (diazote, dioxygène, argon…), pas un corps pur.",
+      "verification": "Au moins deux espèces chimiques (N₂ et O₂) : mélange.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis le bon mot.",
+      "enonce": "On dissout du sucre dans de l'eau. Quel est le solvant ?",
+      "choix": [
+        "L'eau",
+        "Le sucre",
+        "L'eau sucrée",
+        "Le verre"
+      ],
+      "reponse": "L'eau",
+      "indice": "Le solvant est le liquide qui dissout.",
+      "explication": "Le sucre est le soluté (ce qui est dissous), l'eau est le solvant (ce qui dissout) ; l'eau sucrée est la solution.",
+      "verification": "Vocabulaire : soluté + solvant = solution.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-N-007",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Associe chaque mot à sa définition.",
+      "enonce": "Relie chaque mot à sa définition.",
+      "paires": [
+        [
+          "soluté",
+          "substance qui est dissoute"
+        ],
+        [
+          "solvant",
+          "liquide qui dissout"
+        ],
+        [
+          "solution",
+          "mélange obtenu après dissolution"
+        ]
+      ],
+      "indice": "Le soluté disparaît dans le solvant.",
+      "explication": "Le soluté est dissous dans le solvant ; ensemble ils forment la solution.",
+      "verification": "Vocabulaire de la dissolution, cycle 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne proposition.",
+      "enonce": "On verse de l'huile dans de l'eau. Que dit-on de ces deux liquides ?",
+      "choix": [
+        "Ils sont non miscibles",
+        "Ils sont miscibles",
+        "Ils sont solubles",
+        "Ils sont purs"
+      ],
+      "reponse": "Ils sont non miscibles",
+      "indice": "Ils ne se mélangent pas : on voit deux couches.",
+      "explication": "Deux liquides qui ne se mélangent pas en une seule phase sont non miscibles : l'huile et l'eau.",
+      "verification": "Huile et eau : deux phases visibles, donc non miscibles.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-N-009",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'eau et le sirop de menthe sont miscibles.",
+      "reponse": true,
+      "indice": "Quand on remue, voit-on encore deux couches ?",
+      "explication": "Eau et sirop forment un mélange homogène : ils sont miscibles.",
+      "verification": "Sirop dans l'eau : une seule phase visible.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-N-010",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Range chaque liquide : se mélange-t-il à l'eau ?",
+      "enonce": "Ce liquide est-il miscible avec l'eau ?",
+      "bacs": [
+        "Miscible avec l'eau",
+        "Non miscible avec l'eau"
+      ],
+      "cartes": [
+        {
+          "texte": "le vinaigre blanc",
+          "bac": "Miscible avec l'eau"
+        },
+        {
+          "texte": "l'alcool (éthanol)",
+          "bac": "Miscible avec l'eau"
+        },
+        {
+          "texte": "l'huile de tournesol",
+          "bac": "Non miscible avec l'eau"
+        },
+        {
+          "texte": "l'essence",
+          "bac": "Non miscible avec l'eau"
+        }
+      ],
+      "indice": "Pense à la vinaigrette et aux nappes d'essence sur l'eau.",
+      "explication": "Vinaigre et éthanol se mélangent à l'eau ; huile et essence forment une couche séparée.",
+      "verification": "Éthanol et vinaigre (eau + acide éthanoïque) : miscibles avec l'eau ; huile et essence : non miscibles.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis le bon exemple.",
+      "enonce": "Lequel de ces mélanges est hétérogène ?",
+      "choix": [
+        "Eau et sable",
+        "Eau et sucre dissous",
+        "Eau et sel dissous",
+        "L'air"
+      ],
+      "reponse": "Eau et sable",
+      "indice": "Dans un mélange hétérogène, on distingue les constituants à l'œil nu.",
+      "explication": "Dans l'eau et le sable, on voit encore le sable : mélange hétérogène.",
+      "verification": "Sucre et sel dissous : une seule phase ; air : une seule phase gazeuse.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-N-012",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans un mélange homogène, on ne distingue pas les constituants à l'œil nu.",
+      "reponse": true,
+      "indice": "« Homogène » veut dire « d'aspect uniforme ».",
+      "explication": "Un mélange homogène a un aspect uniforme : une seule phase visible.",
+      "verification": "Définition d'un mélange homogène.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-N-013",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Classe chaque mélange.",
+      "enonce": "Ce mélange est-il homogène ou hétérogène ?",
+      "bacs": [
+        "Homogène",
+        "Hétérogène"
+      ],
+      "cartes": [
+        {
+          "texte": "l'eau sucrée",
+          "bac": "Homogène"
+        },
+        {
+          "texte": "l'eau salée",
+          "bac": "Homogène"
+        },
+        {
+          "texte": "l'air",
+          "bac": "Homogène"
+        },
+        {
+          "texte": "l'eau et l'huile",
+          "bac": "Hétérogène"
+        },
+        {
+          "texte": "l'eau et le sable",
+          "bac": "Hétérogène"
+        }
+      ],
+      "indice": "Regarde si tu vois plusieurs phases.",
+      "explication": "Les solutions et l'air sont d'aspect uniforme ; l'huile et le sable se voient dans l'eau.",
+      "verification": "Classement par observation : une phase = homogène.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne définition.",
+      "enonce": "Qu'est-ce qu'une espèce chimique ?",
+      "choix": [
+        "Un ensemble d'entités identiques (molécules, atomes ou ions), comme l'eau ou le sucre",
+        "Un animal ou une plante rare",
+        "Un mélange de plusieurs corps",
+        "Une couleur"
+      ],
+      "reponse": "Un ensemble d'entités identiques (molécules, atomes ou ions), comme l'eau ou le sucre",
+      "indice": "Pense à « eau » ou « sucre » : chacun est une espèce.",
+      "explication": "Une espèce chimique est un ensemble d'entités identiques, par exemple l'eau (molécules H₂O).",
+      "verification": "Définition du cycle 4, thème 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-N-015",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le sucre est soluble dans l'eau.",
+      "reponse": true,
+      "indice": "Soluble : peut se dissoudre.",
+      "explication": "Le sucre se dissout dans l'eau : il est soluble.",
+      "verification": "Observation courante : sucre dans le thé.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-N-016",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le sable est soluble dans l'eau.",
+      "reponse": false,
+      "indice": "Que voit-on au fond du verre ?",
+      "explication": "Le sable ne se dissout pas : il est insoluble dans l'eau.",
+      "verification": "Le sable reste visible au fond : insoluble.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne proposition.",
+      "enonce": "Quel pourcentage environ du volume de l'air est du dioxygène ?",
+      "choix": [
+        "21 %",
+        "78 %",
+        "1 %",
+        "50 %"
+      ],
+      "reponse": "21 %",
+      "indice": "C'est le gaz que l'on respire, mais pas le plus abondant.",
+      "explication": "L'air contient environ 21 % de dioxygène, 78 % de diazote et 1 % d'autres gaz.",
+      "verification": "≈ 21 % de dioxygène en volume.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-N-018",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Associe chaque gaz à sa part dans l'air.",
+      "enonce": "Relie chaque gaz à sa proportion approximative dans l'air.",
+      "paires": [
+        [
+          "le diazote",
+          "environ 78 %"
+        ],
+        [
+          "le dioxygène",
+          "environ 21 %"
+        ],
+        [
+          "les autres gaz",
+          "environ 1 %"
+        ]
+      ],
+      "indice": "Le gaz que l'on respire n'est pas le plus abondant.",
+      "explication": "Diazote ≈ 78 %, dioxygène ≈ 21 %, autres gaz ≈ 1 %.",
+      "verification": "78 + 21 + 1 = 100 %.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne proposition.",
+      "enonce": "Sur l'étiquette d'une eau minérale, on lit : calcium, magnésium, sodium dissous. Cette eau est…",
+      "choix": [
+        "un mélange",
+        "un corps pur",
+        "un gaz",
+        "un solide"
+      ],
+      "reponse": "un mélange",
+      "indice": "Combien d'espèces chimiques sont indiquées ?",
+      "explication": "Elle contient de l'eau et des sels dissous : plusieurs espèces chimiques, donc un mélange.",
+      "verification": "Eau + ions dissous = plusieurs espèces : mélange.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne proposition.",
+      "enonce": "On dissout du sel dans de l'eau. Qu'obtient-on ?",
+      "choix": [
+        "Un mélange homogène (une solution)",
+        "Un corps pur",
+        "Un mélange hétérogène",
+        "Un gaz"
+      ],
+      "reponse": "Un mélange homogène (une solution)",
+      "indice": "Voit-on encore des grains de sel ?",
+      "explication": "Le sel dissous n'est plus visible : on obtient une solution, mélange homogène.",
+      "verification": "Eau + sel dissous = une phase, plusieurs espèces.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "L'étiquette d'un jus de fruit indique « 100 % pur jus ». Est-ce un corps pur ?",
+      "choix": [
+        "Non : c'est un mélange de nombreuses espèces chimiques",
+        "Oui : « pur » veut dire corps pur",
+        "Oui : le jus ne contient que de l'eau",
+        "Non : c'est un solide"
+      ],
+      "reponse": "Non : c'est un mélange de nombreuses espèces chimiques",
+      "indice": "« Pur » dans le commerce n'a pas le sens du chimiste.",
+      "explication": "Un jus contient de l'eau, des sucres, des acides… : c'est un mélange, même sans additif.",
+      "verification": "Corps pur = une seule espèce chimique.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-B-002",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un mélange homogène est forcément un corps pur.",
+      "reponse": false,
+      "indice": "Pense à l'eau salée.",
+      "explication": "L'eau salée est homogène mais contient deux espèces : c'est un mélange.",
+      "verification": "Contre-exemple : eau salée.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-B-003",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'eau liquide et la glace sont la même espèce chimique.",
+      "reponse": true,
+      "indice": "Les molécules changent-elles quand l'eau gèle ?",
+      "explication": "Ce sont les mêmes molécules H₂O, dans deux états différents.",
+      "verification": "Un changement d'état ne change pas l'espèce chimique.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Calcule.",
+      "enonce": "Une pièce contient 100 L d'air. Quel est environ le volume de dioxygène ?",
+      "choix": [
+        "21 L",
+        "78 L",
+        "1 L",
+        "79 L"
+      ],
+      "reponse": "21 L",
+      "indice": "Utilise la proportion de dioxygène dans l'air.",
+      "explication": "21 % de 100 L = 0,21 × 100 = 21 L.",
+      "verification": "0,21 × 100 = 21.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Calcule.",
+      "enonce": "On dispose de 50 L d'air. Quel est environ le volume de diazote ?",
+      "choix": [
+        "39 L",
+        "10,5 L",
+        "50 L",
+        "78 L"
+      ],
+      "reponse": "39 L",
+      "indice": "Prends 78 % de 50 L.",
+      "explication": "78 % de 50 L = 0,78 × 50 = 39 L.",
+      "verification": "0,78 × 50 = 39. Piège : 0,21 × 50 = 10,5 (dioxygène).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-B-006",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans l'air, il y a plus de dioxygène que de diazote.",
+      "reponse": false,
+      "indice": "Compare 21 % et 78 %.",
+      "explication": "Il y a environ 78 % de diazote et 21 % de dioxygène.",
+      "verification": "78 > 21.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On laisse s'évaporer toute l'eau d'une eau salée. Que reste-t-il ?",
+      "choix": [
+        "Du sel",
+        "Rien",
+        "De l'huile",
+        "Du sable"
+      ],
+      "reponse": "Du sel",
+      "indice": "Le sel ne s'évapore pas avec l'eau.",
+      "explication": "L'eau s'évapore ; le sel dissous reste : il n'avait pas disparu.",
+      "verification": "Évaporation d'une solution de sel : dépôt de sel.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-B-008",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Quand le sucre est dissous dans l'eau, il n'existe plus.",
+      "reponse": false,
+      "indice": "Peut-on retrouver le sucre ?",
+      "explication": "Le sucre est toujours là (goût, évaporation) : il est dissous.",
+      "verification": "Le sucre se retrouve par évaporation.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-B-009",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Classe chaque cas.",
+      "enonce": "Corps pur ou mélange ?",
+      "bacs": [
+        "Corps pur",
+        "Mélange"
+      ],
+      "cartes": [
+        {
+          "texte": "le dioxyde de carbone",
+          "bac": "Corps pur"
+        },
+        {
+          "texte": "l'eau distillée",
+          "bac": "Corps pur"
+        },
+        {
+          "texte": "le dihydrogène",
+          "bac": "Corps pur"
+        },
+        {
+          "texte": "l'eau du robinet",
+          "bac": "Mélange"
+        },
+        {
+          "texte": "l'acier",
+          "bac": "Mélange"
+        },
+        {
+          "texte": "le laiton",
+          "bac": "Mélange"
+        }
+      ],
+      "indice": "L'acier et le laiton sont des alliages.",
+      "explication": "Acier (fer + carbone) et laiton (cuivre + zinc) sont des mélanges ; l'eau du robinet contient des sels dissous.",
+      "verification": "Alliages = mélanges de métaux.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne proposition.",
+      "enonce": "Qu'est-ce qu'une solution saturée ?",
+      "choix": [
+        "Une solution où l'on ne peut plus dissoudre de soluté",
+        "Une solution très chaude",
+        "Une solution sans soluté",
+        "Une solution de deux liquides non miscibles"
+      ],
+      "reponse": "Une solution où l'on ne peut plus dissoudre de soluté",
+      "indice": "Le soluté ajouté reste au fond.",
+      "explication": "Quand la solubilité maximale est atteinte, le soluté supplémentaire ne se dissout plus.",
+      "verification": "Définition de la saturation.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Calcule.",
+      "enonce": "On peut dissoudre au maximum 300 g de la substance X (fictive) par litre d'eau. On verse 50 g de X dans 100 mL d'eau. Que se passe-t-il ?",
+      "choix": [
+        "La solution est saturée et il reste 20 g non dissous",
+        "Tout est dissous et la solution n'est pas saturée",
+        "Il reste 50 g non dissous",
+        "Il reste 30 g non dissous"
+      ],
+      "reponse": "La solution est saturée et il reste 20 g non dissous",
+      "indice": "Convertis 100 mL en litres.",
+      "explication": "100 mL = 0,1 L, donc au plus 300 × 0,1 = 30 g dissous ; 50 − 30 = 20 g restent.",
+      "verification": "300 × 0,1 = 30 ; 50 − 30 = 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Calcule.",
+      "enonce": "On peut dissoudre au maximum 40 g de la substance Y (fictive) par litre d'eau. On verse 15 g de Y dans 0,5 L d'eau. Que se passe-t-il ?",
+      "choix": [
+        "Tout est dissous et la solution n'est pas saturée",
+        "La solution est saturée et il reste 5 g",
+        "Il reste 15 g non dissous",
+        "La solution est saturée sans reste"
+      ],
+      "reponse": "Tout est dissous et la solution n'est pas saturée",
+      "indice": "Calcule la masse maximale dans 0,5 L.",
+      "explication": "Maximum : 40 × 0,5 = 20 g ; 15 g < 20 g : tout se dissout.",
+      "verification": "40 × 0,5 = 20 ; 15 < 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En général, un solide se dissout davantage dans de l'eau chaude que dans de l'eau froide.",
+      "reponse": true,
+      "indice": "Pense au sucre dans le thé chaud ou froid.",
+      "explication": "En général, la solubilité d'un solide augmente avec la température.",
+      "verification": "Règle générale, quelques exceptions existent.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-B-014",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Associe chaque observation à sa conclusion.",
+      "enonce": "Relie chaque observation à ce qu'on peut en conclure.",
+      "paires": [
+        [
+          "L'huile reste au-dessus de l'eau",
+          "non miscibles"
+        ],
+        [
+          "Le sirop se mélange à l'eau",
+          "miscibles"
+        ],
+        [
+          "Le sel disparaît dans l'eau",
+          "soluble"
+        ],
+        [
+          "Le sable reste au fond de l'eau",
+          "insoluble"
+        ]
+      ],
+      "indice": "Miscible concerne deux liquides ; soluble un solide dans un liquide.",
+      "explication": "Deux liquides qui ne se mélangent pas sont non miscibles ; un solide qui se dissout est soluble, sinon insoluble.",
+      "verification": "Vocabulaire miscibilité et solubilité.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On laisse reposer une vinaigrette (huile et vinaigre). Que voit-on ?",
+      "choix": [
+        "Deux couches séparées",
+        "Une seule couche uniforme",
+        "Un solide au fond",
+        "Des bulles de gaz"
+      ],
+      "reponse": "Deux couches séparées",
+      "indice": "L'huile n'est pas miscible avec le vinaigre.",
+      "explication": "Huile et vinaigre sont non miscibles : l'huile flotte au-dessus.",
+      "verification": "Mélange hétérogène.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-B-016",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les bulles d'une boisson gazeuse sont du dioxyde de carbone qui était dissous.",
+      "reponse": true,
+      "indice": "Que s'échappe-t-il à l'ouverture ?",
+      "explication": "Le dioxyde de carbone dissous s'échappe sous forme de bulles.",
+      "verification": "Gaz dissous dans un liquide.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Les poissons respirent le dioxygène dissous dans l'eau. Cela montre que…",
+      "choix": [
+        "un gaz peut se dissoudre dans un liquide",
+        "l'eau est un corps pur",
+        "l'eau ne contient aucun gaz",
+        "les poissons respirent le diazote"
+      ],
+      "reponse": "un gaz peut se dissoudre dans un liquide",
+      "indice": "De quoi vivent les poissons ?",
+      "explication": "Le dioxygène de l'air est dissous dans l'eau : un gaz peut être un soluté.",
+      "verification": "Fait de biologie/chimie courant.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Compte.",
+      "enonce": "Un mélange contient de l'eau, du sel et du sable. Quel est le nombre minimal d'espèces chimiques ?",
+      "choix": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "reponse": "3",
+      "indice": "Une espèce par constituant.",
+      "explication": "Eau, sel, sable : au moins 3 espèces.",
+      "verification": "3 constituants distincts.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-B-019",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un liquide transparent est forcément un corps pur.",
+      "reponse": false,
+      "indice": "Pense à l'eau salée.",
+      "explication": "L'eau salée est transparente mais c'est un mélange.",
+      "verification": "Contre-exemple : eau salée.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne proposition.",
+      "enonce": "Après le diazote et le dioxygène, quel gaz est le plus abondant dans l'air ?",
+      "choix": [
+        "L'argon",
+        "Le dioxyde de carbone",
+        "L'hélium",
+        "Le dihydrogène"
+      ],
+      "reponse": "L'argon",
+      "indice": "Il fait partie des « autres gaz », environ 1 %.",
+      "explication": "L'argon représente environ 0,9 % de l'air.",
+      "verification": "Argon ≈ 0,93 % ; CO₂ ≈ 0,04 %.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (concentration en masse, dissolution, dilution) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 1",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la concentration.",
+      "enonce": "On dissout 10 g de sel dans de l'eau pour obtenir 0,5 L de solution. Quelle est la concentration en masse ?",
+      "choix": [
+        "20 g/L",
+        "5 g/L",
+        "0,05 g/L",
+        "10 g/L"
+      ],
+      "reponse": "20 g/L",
+      "indice": "Cm = m ÷ V.",
+      "explication": "Cm = 10 g ÷ 0,5 L = 20 g/L.",
+      "verification": "10 ÷ 0,5 = 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (concentration en masse, dissolution, dilution) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 1",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la concentration.",
+      "enonce": "On dissout 5 g de sucre pour obtenir 250 mL de solution. Quelle est la concentration en masse ?",
+      "choix": [
+        "20 g/L",
+        "1,25 g/L",
+        "0,02 g/L",
+        "50 g/L"
+      ],
+      "reponse": "20 g/L",
+      "indice": "Convertis 250 mL en litres.",
+      "explication": "250 mL = 0,25 L ; Cm = 5 ÷ 0,25 = 20 g/L.",
+      "verification": "5 ÷ 0,25 = 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (concentration en masse, dissolution, dilution) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 1",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la masse.",
+      "enonce": "Une solution a une concentration de 30 g/L. Quelle masse de soluté dans 0,2 L ?",
+      "choix": [
+        "6 g",
+        "150 g",
+        "30,2 g",
+        "0,007 g"
+      ],
+      "reponse": "6 g",
+      "indice": "m = Cm × V.",
+      "explication": "m = 30 × 0,2 = 6 g.",
+      "verification": "30 × 0,2 = 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (concentration en masse, dissolution, dilution) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 1",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule le volume.",
+      "enonce": "On dispose de 12 g de soluté. On veut une solution à 40 g/L. Quel volume de solution ?",
+      "choix": [
+        "0,3 L",
+        "3,3 L",
+        "480 L",
+        "30 mL"
+      ],
+      "reponse": "0,3 L",
+      "indice": "V = m ÷ Cm.",
+      "explication": "V = 12 ÷ 40 = 0,3 L.",
+      "verification": "12 ÷ 40 = 0,3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (concentration en masse, dissolution, dilution) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 1",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la masse.",
+      "enonce": "Le sérum physiologique contient 9 g/L de sel. Quelle masse de sel dans 500 mL ?",
+      "choix": [
+        "4,5 g",
+        "9 g",
+        "18 g",
+        "4 500 g"
+      ],
+      "reponse": "4,5 g",
+      "indice": "500 mL = 0,5 L.",
+      "explication": "m = 9 × 0,5 = 4,5 g.",
+      "verification": "9 × 0,5 = 4,5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (concentration en masse, dissolution, dilution) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 1",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la concentration.",
+      "enonce": "On dissout 20 g de soluté pour obtenir 400 mL de solution. Quelle est la concentration en masse ?",
+      "choix": [
+        "50 g/L",
+        "0,05 g/L",
+        "8 000 g/L",
+        "20 g/L"
+      ],
+      "reponse": "50 g/L",
+      "indice": "Convertis 400 mL en litres.",
+      "explication": "400 mL = 0,4 L ; Cm = 20 ÷ 0,4 = 50 g/L.",
+      "verification": "20 ÷ 0,4 = 50.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-F-007",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (concentration en masse, dissolution, dilution) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 1",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'unité usuelle de la concentration en masse est le g/L.",
+      "reponse": true,
+      "indice": "Masse divisée par volume.",
+      "explication": "Cm s'exprime en g/L.",
+      "verification": "Cm = m/V.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-F-008",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (concentration en masse, dissolution, dilution) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 1",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La concentration en masse se calcule en multipliant la masse de soluté par le volume de solution.",
+      "reponse": false,
+      "indice": "Une concentration est un rapport.",
+      "explication": "On divise : Cm = m ÷ V.",
+      "verification": "Cm = m/V.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (concentration en masse, dissolution, dilution) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 1",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule le facteur de dilution.",
+      "enonce": "Une solution mère à 100 g/L est diluée pour obtenir une solution fille à 25 g/L. Quel est le facteur de dilution ?",
+      "choix": [
+        "4",
+        "0,25",
+        "75",
+        "2 500"
+      ],
+      "reponse": "4",
+      "indice": "F = Cm mère ÷ Cm fille.",
+      "explication": "F = 100 ÷ 25 = 4.",
+      "verification": "100 ÷ 25 = 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (concentration en masse, dissolution, dilution) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 1",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule le facteur de dilution.",
+      "enonce": "Une solution à 90 g/L est diluée en une solution à 30 g/L. Quel est le facteur de dilution ?",
+      "choix": [
+        "3",
+        "60",
+        "0,33",
+        "120"
+      ],
+      "reponse": "3",
+      "indice": "Divise la plus grande concentration par la plus petite.",
+      "explication": "F = 90 ÷ 30 = 3.",
+      "verification": "90 ÷ 30 = 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (concentration en masse, dissolution, dilution) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 1",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule le volume à prélever.",
+      "enonce": "On veut 100 mL de solution fille diluée 5 fois. Quel volume de solution mère prélever ?",
+      "choix": [
+        "20 mL",
+        "500 mL",
+        "5 mL",
+        "80 mL"
+      ],
+      "reponse": "20 mL",
+      "indice": "V mère = V fille ÷ F.",
+      "explication": "V = 100 ÷ 5 = 20 mL.",
+      "verification": "100 ÷ 5 = 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (concentration en masse, dissolution, dilution) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 1",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la concentration.",
+      "enonce": "On prélève 10 mL d'une solution à 50 g/L et on complète avec de l'eau jusqu'à 100 mL. Quelle est la concentration finale ?",
+      "choix": [
+        "5 g/L",
+        "500 g/L",
+        "40 g/L",
+        "50 g/L"
+      ],
+      "reponse": "5 g/L",
+      "indice": "Le volume est multiplié par 10.",
+      "explication": "F = 100 ÷ 10 = 10 ; Cm = 50 ÷ 10 = 5 g/L.",
+      "verification": "50 ÷ 10 = 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (concentration en masse, dissolution, dilution) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 1",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la masse.",
+      "enonce": "On prélève 10 mL d'une solution à 50 g/L. Quelle masse de soluté contient le prélèvement ?",
+      "choix": [
+        "0,5 g",
+        "5 g",
+        "500 g",
+        "0,05 g"
+      ],
+      "reponse": "0,5 g",
+      "indice": "10 mL = 0,010 L.",
+      "explication": "m = 50 × 0,010 = 0,5 g.",
+      "verification": "50 × 0,01 = 0,5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-F-014",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (concentration en masse, dissolution, dilution) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 1",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Lors d'une dilution, la masse de soluté contenue dans le prélèvement ne change pas.",
+      "reponse": true,
+      "indice": "On ajoute seulement de l'eau.",
+      "explication": "On ajoute du solvant : la masse de soluté reste la même.",
+      "verification": "Conservation du soluté.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-F-015",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (concentration en masse, dissolution, dilution) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 1",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Diluer une solution augmente sa concentration en masse.",
+      "reponse": false,
+      "indice": "On ajoute de l'eau.",
+      "explication": "Diluer, c'est ajouter du solvant : la concentration diminue.",
+      "verification": "Même masse, plus de volume.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-F-016",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (concentration en masse, dissolution, dilution) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 1",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans une solution saturée, la concentration est la concentration maximale possible à cette température.",
+      "reponse": true,
+      "indice": "Le soluté ne peut plus se dissoudre.",
+      "explication": "Une solution saturée a atteint sa limite de solubilité.",
+      "verification": "Définition.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-F-017",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (concentration en masse, dissolution, dilution) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 1",
+      "notionSuperieure": "2de",
+      "consigne": "Classe chaque action.",
+      "enonce": "Dissolution ou dilution ?",
+      "bacs": [
+        "Dissolution",
+        "Dilution"
+      ],
+      "cartes": [
+        {
+          "texte": "On verse de l'eau dans la solution pour baisser sa concentration",
+          "bac": "Dilution"
+        },
+        {
+          "texte": "On met du sel solide dans l'eau pour obtenir de l'eau salée",
+          "bac": "Dissolution"
+        },
+        {
+          "texte": "On prélève 10 mL puis on complète à 100 mL avec de l'eau",
+          "bac": "Dilution"
+        },
+        {
+          "texte": "On agite du sucre en poudre dans l'eau",
+          "bac": "Dissolution"
+        },
+        {
+          "texte": "On calcule un facteur F = 5",
+          "bac": "Dilution"
+        },
+        {
+          "texte": "On pèse le soluté solide avant de le dissoudre",
+          "bac": "Dissolution"
+        }
+      ],
+      "indice": "La dissolution part d'un solide.",
+      "explication": "Dissolution : soluté + solvant. Dilution : solution mère + solvant.",
+      "verification": "Définitions.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-F-018",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (concentration en masse, dissolution, dilution) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 1",
+      "notionSuperieure": "2de",
+      "consigne": "Associe chaque grandeur à son unité.",
+      "enonce": "Relie chaque grandeur à son unité.",
+      "paires": [
+        [
+          "concentration en masse",
+          "g/L"
+        ],
+        [
+          "facteur de dilution",
+          "sans unité"
+        ],
+        [
+          "masse de soluté",
+          "g"
+        ],
+        [
+          "volume de solution",
+          "L"
+        ]
+      ],
+      "indice": "Le facteur est un rapport de deux grandeurs identiques.",
+      "explication": "F = Cm mère ÷ Cm fille : sans unité.",
+      "verification": "Unités usuelles.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (concentration en masse, dissolution, dilution) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 1",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la masse.",
+      "enonce": "On veut préparer 250 mL de solution à 8 g/L par dissolution. Quelle masse de soluté peser ?",
+      "choix": [
+        "2 g",
+        "32 g",
+        "0,03 g",
+        "8,25 g"
+      ],
+      "reponse": "2 g",
+      "indice": "Convertis 250 mL en litres.",
+      "explication": "m = 8 × 0,25 = 2 g.",
+      "verification": "8 × 0,25 = 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P02-F-020",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-04",
+      "source": "Programme de physique-chimie de 2de, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (concentration en masse, dissolution, dilution) ; prolonge le programme du cycle 4, BO n° 31 du 30 juillet 2020, thème 1",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la concentration.",
+      "enonce": "On dilue 5 fois une solution à 40 g/L, puis on dilue encore le résultat 2 fois. Quelle est la concentration finale ?",
+      "choix": [
+        "4 g/L",
+        "16 g/L",
+        "20 g/L",
+        "8 g/L"
+      ],
+      "reponse": "4 g/L",
+      "indice": "Les facteurs se multiplient.",
+      "explication": "F total = 5 × 2 = 10 ; 40 ÷ 10 = 4 g/L.",
+      "verification": "40 ÷ 5 = 8 ; 8 ÷ 2 = 4.",
+      "statut": "relu"
+    }
+  ]
+}

@@ -1,0 +1,1244 @@
+{
+  "plateau": {
+    "id": "3e-anglais-bigger-better-best",
+    "titre": "Bigger, better, the best : comparer et décrire",
+    "niveau": "3e",
+    "matiere": "anglais",
+    "attendus": [
+      "3E-AN-14",
+      "3E-AN-15",
+      "3E-AN-16"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-AN-P05-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-14",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 19 et p. 34 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la forme juste.",
+      "enonce": "Tom is 1.70 m and Max is 1.70 m. Tom is ___ tall as Max.",
+      "indice": "Deux personnes de même taille : on compare avec as + adjectif + as.",
+      "explication": "Pour dire que deux choses sont égales, on écrit as + adjectif + as : Tom is as tall as Max.",
+      "verification": "Comparatif d'égalité : as + adjectif + as ; than sert au comparatif de supériorité.",
+      "chronoSecondes": 15,
+      "choix": [
+        "as",
+        "than",
+        "more",
+        "that"
+      ],
+      "reponse": "as",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-N-002",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-AN-16",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 30-31 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris la forme du génitif. Exemple : the dog of Tom = Tom's dog.",
+      "enonce": "It is the bike of my sister. → It is ___ bike.",
+      "indice": "On ajoute 's au possesseur, et il passe avant l'objet possédé.",
+      "explication": "Le génitif se forme avec le possesseur + 's : my sister's bike (le vélo de ma sœur).",
+      "verification": "Génitif singulier : possesseur + 's + nom (my sister's bike).",
+      "reponse": "my sister's",
+      "reponsesAcceptees": [
+        "my sister's",
+        "My sister's",
+        "my sister’s",
+        "My sister’s"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-N-003",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-AN-14",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 19 et p. 34 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le comparatif de l'adjectif entre parenthèses.",
+      "enonce": "My English is ___ than last year. (good)",
+      "indice": "Good est irrégulier : on ne dit pas « gooder ».",
+      "explication": "Le comparatif irrégulier de good est better (my English is better than last year).",
+      "verification": "good → better → best (comparatif et superlatif irréguliers).",
+      "reponse": "better",
+      "reponsesAcceptees": [
+        "better",
+        "Better"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-N-004",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-AN-14",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 19 et p. 34 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le comparatif de l'adjectif entre parenthèses.",
+      "enonce": "This phone is ___ than that one. (expensive)",
+      "indice": "Expensive est un adjectif long (trois syllabes) : pas de -er.",
+      "explication": "Les adjectifs longs prennent more devant eux : more expensive than.",
+      "verification": "Adjectif de trois syllabes : more + adjectif + than (more expensive than).",
+      "reponse": "more expensive",
+      "reponsesAcceptees": [
+        "more expensive",
+        "More expensive"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-14",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 19 et p. 34 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la forme juste.",
+      "enonce": "This film is ___ than the book.",
+      "indice": "Interesting est un adjectif long : on ajoute un mot devant, pas de -er.",
+      "explication": "Pour un adjectif long, on utilise more + adjectif : more interesting than.",
+      "verification": "Adjectif long (plusieurs syllabes) : more interesting ; interestinger n'existe pas ; most = superlatif.",
+      "chronoSecondes": 15,
+      "choix": [
+        "more interesting",
+        "interestinger",
+        "most interesting",
+        "more interestinger"
+      ],
+      "reponse": "more interesting",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-14",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 19 et p. 34 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis le mot juste.",
+      "enonce": "She is taller ___ me.",
+      "indice": "Le mot qui suit un comparatif de supériorité ne ressemble pas à « that ».",
+      "explication": "Après un comparatif de supériorité, on emploie than : taller than me.",
+      "verification": "Comparatif de supériorité : adjectif + -er + than ; that, then et as sont faux ici.",
+      "chronoSecondes": 15,
+      "choix": [
+        "than",
+        "that",
+        "then",
+        "as"
+      ],
+      "reponse": "than",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-N-007",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-AN-14",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 19 et p. 34 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Relie chaque adjectif à son comparatif.",
+      "indice": "Deux sont irréguliers, trois suivent une règle d'orthographe (consonne doublée ou -y devenu -ier), un prend more.",
+      "explication": "good → better et bad → worse sont irréguliers ; big → bigger (consonne doublée) ; easy → easier et funny → funnier (-y devient -ier) ; beautiful est long : more beautiful.",
+      "verification": "good/better ; bad/worse ; big/bigger ; easy/easier ; beautiful/more beautiful ; funny/funnier.",
+      "paires": [
+        [
+          "good",
+          "better"
+        ],
+        [
+          "bad",
+          "worse"
+        ],
+        [
+          "big",
+          "bigger"
+        ],
+        [
+          "easy",
+          "easier"
+        ],
+        [
+          "beautiful",
+          "more beautiful"
+        ],
+        [
+          "funny",
+          "funnier"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-14",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 19 et p. 34 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« more big » est la bonne forme pour comparer big.",
+      "indice": "Big est un adjectif court : une seule syllabe.",
+      "explication": "Faux : un adjectif court prend -er (big → bigger). On réserve more aux adjectifs longs.",
+      "verification": "Adjectif d'une syllabe : consonne doublée + -er (bigger).",
+      "chronoSecondes": 15,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-N-009",
+      "intensite": "normal",
+      "type": "corriger",
+      "attendu": "3E-AN-14",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 19 et p. 34 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Touche les deux mots faux et choisis la bonne correction.",
+      "indice": "Un mot après taller et un comparatif irrégulier sont faux.",
+      "explication": "Après un comparatif, on met than. Le comparatif de good est better (jamais gooder).",
+      "verification": "taller than me ; good → better.",
+      "texte": "My brother is taller that me and he is gooder at football.",
+      "fautes": [
+        {
+          "faux": "that",
+          "correct": "than",
+          "choix": [
+            "than",
+            "then",
+            "as"
+          ]
+        },
+        {
+          "faux": "gooder",
+          "correct": "better",
+          "choix": [
+            "better",
+            "more good",
+            "best"
+          ]
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-N-010",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-AN-14",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 19 et p. 34 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Place les bons mots. Sens : une souris est plus petite qu'un éléphant, et un éléphant est plus grand qu'une souris.",
+      "indice": "Deux adjectifs courts : on ajoute -er.",
+      "explication": "small → smaller et big → bigger (consonne doublée) ; more small et more big sont faux.",
+      "verification": "small → smaller ; big → bigger ; smallest est un superlatif.",
+      "texte": "A mouse is ___ than an elephant, and an elephant is ___ than a mouse.",
+      "etiquettes": [
+        "smaller",
+        "bigger",
+        "more small",
+        "more big",
+        "smallest"
+      ],
+      "reponses": [
+        "smaller",
+        "bigger"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-N-011",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-AN-14",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 19 et p. 34 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le superlatif de l'adjectif entre parenthèses.",
+      "enonce": "It's the ___ film of the year. (good)",
+      "indice": "Après the, le superlatif de good est irrégulier.",
+      "explication": "Le superlatif de good est best : the best film (pas « the most good »).",
+      "verification": "good → better → best.",
+      "reponse": "best",
+      "reponsesAcceptees": [
+        "best",
+        "Best"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-14",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 19 et p. 34 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la forme juste.",
+      "enonce": "It is the ___ expensive restaurant in town.",
+      "indice": "Expensive est un adjectif long : le superlatif utilise the most.",
+      "explication": "Superlatif d'un adjectif long : the most + adjectif (the most expensive).",
+      "verification": "the most expensive ; more = comparatif ; much et mostly ne conviennent pas.",
+      "chronoSecondes": 15,
+      "choix": [
+        "most",
+        "more",
+        "much",
+        "mostly"
+      ],
+      "reponse": "most",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-N-013",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-AN-15",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 30 ; p. 6 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Classe chaque nom : on dit much ou many devant lui ?",
+      "indice": "Peut-on compter ce nom (one, two, three) ? Au pluriel, on utilise many.",
+      "explication": "Many va avec un nom dénombrable au pluriel (many friends) ; much va avec un nom indénombrable (much money, much homework).",
+      "verification": "money, water, homework : indénombrables → much ; friends, books, apples : dénombrables → many.",
+      "bacs": [
+        "much",
+        "many"
+      ],
+      "cartes": [
+        {
+          "texte": "money",
+          "bac": "much"
+        },
+        {
+          "texte": "friends",
+          "bac": "many"
+        },
+        {
+          "texte": "water",
+          "bac": "much"
+        },
+        {
+          "texte": "books",
+          "bac": "many"
+        },
+        {
+          "texte": "homework",
+          "bac": "much"
+        },
+        {
+          "texte": "apples",
+          "bac": "many"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-15",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 30 ; p. 6 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis le mot juste.",
+      "enonce": "There aren't ___ chairs in this room.",
+      "indice": "Chairs est un nom pluriel que l'on peut compter.",
+      "explication": "Chairs est dénombrable au pluriel : many chairs (much s'emploie avec un indénombrable).",
+      "verification": "many + nom dénombrable pluriel ; a / an exigent un nom singulier.",
+      "chronoSecondes": 15,
+      "choix": [
+        "many",
+        "much",
+        "a",
+        "an"
+      ],
+      "reponse": "many",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-N-015",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-15",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 30 ; p. 6 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« I need some advices » est correct.",
+      "indice": "Pense à information : ce nom ne prend jamais de -s.",
+      "explication": "Faux : advice est indénombrable en anglais, il n'a pas de pluriel. On dit some advice (a piece of advice).",
+      "verification": "advice, information : indénombrables, invariables.",
+      "chronoSecondes": 15,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-15",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 30 ; p. 6 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis le mot juste.",
+      "enonce": "I'd like ___ egg, please.",
+      "indice": "Egg commence par un son voyelle.",
+      "explication": "On emploie an devant un son voyelle : an egg ; a devant un son consonne ; these et many ne vont pas avec un nom singulier.",
+      "verification": "a + consonne / an + voyelle ; egg est singulier.",
+      "chronoSecondes": 15,
+      "choix": [
+        "a",
+        "an",
+        "these",
+        "many"
+      ],
+      "reponse": "an",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-N-017",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-AN-15",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 30 ; p. 6 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Place les bons mots. Sens : le stylo que je tiens ici est bleu, et les stylos là-bas, sur l'étagère, sont rouges.",
+      "indice": "Proche ou loin ? Singulier ou pluriel ?",
+      "explication": "This (singulier, proche) ; those (pluriel, éloigné) : this pen, those pens.",
+      "verification": "this = singulier proche ; that = singulier éloigné ; these = pluriel proche ; those = pluriel éloigné.",
+      "texte": "___ pen is blue, and ___ pens on the shelf are red.",
+      "etiquettes": [
+        "this",
+        "that",
+        "these",
+        "those"
+      ],
+      "reponses": [
+        "this",
+        "those"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-15",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 30 ; p. 6 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Quelle phrase est juste pour parler des chiens en général ?",
+      "indice": "Pour une généralité, on n'utilise pas the.",
+      "explication": "Pour parler d'une catégorie en général, on emploie l'article zéro : Dogs are loyal animals. The dogs désigne des chiens précis.",
+      "verification": "Généralité au pluriel : nom seul, sans article.",
+      "choix": [
+        "Dogs are loyal animals.",
+        "The dogs are loyal animals.",
+        "A dogs are loyal animals.",
+        "Dog are loyal animals."
+      ],
+      "reponse": "Dogs are loyal animals.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-16",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 30-31 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Quelle phrase est juste ?",
+      "indice": "En anglais, l'adjectif se place avant le nom et ne prend pas de -s.",
+      "explication": "L'adjectif épithète se place avant le nom et reste invariable : a red car.",
+      "verification": "Adjectif avant le nom, jamais accordé : a red car.",
+      "choix": [
+        "She has a red car.",
+        "She has a car red.",
+        "She has a reds car.",
+        "She has red a car."
+      ],
+      "reponse": "She has a red car.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-16",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 30-31 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis le mot juste.",
+      "enonce": "Tom and Eva have a dog. It is ___ dog.",
+      "indice": "Le mot est placé devant un nom : c'est un déterminant possessif.",
+      "explication": "Devant un nom, on emploie le possessif their (leur) ; theirs s'emploie seul (It's theirs).",
+      "verification": "their + nom ; theirs = pronom sans nom ; them / they ne sont pas des possessifs.",
+      "chronoSecondes": 15,
+      "choix": [
+        "their",
+        "them",
+        "they",
+        "theirs"
+      ],
+      "reponse": "their",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-14",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 19 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la forme juste.",
+      "enonce": "This is the ___ series on this channel.",
+      "indice": "Exciting est un adjectif long : le superlatif utilise most.",
+      "explication": "Superlatif d'un adjectif long : the most exciting. Most excited changerait de sens (excité).",
+      "verification": "the most + adjectif long ; exciting ≠ excited.",
+      "choix": [
+        "most exciting",
+        "more exciting",
+        "excitingest",
+        "most excited"
+      ],
+      "reponse": "most exciting",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-AN-14",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 19 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le superlatif de l'adjectif entre parenthèses.",
+      "enonce": "She is the ___ girl in the class. (funny)",
+      "indice": "Funny finit par -y précédé d'une consonne.",
+      "explication": "Funny → funniest : -y devient -i, puis on ajoute -est.",
+      "verification": "funny → funnier → funniest.",
+      "reponse": "funniest",
+      "reponsesAcceptees": [
+        "funniest",
+        "Funniest"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-AN-14",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 19 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le superlatif de l'adjectif entre parenthèses.",
+      "enonce": "This is the ___ day of my life. (bad)",
+      "indice": "Bad est irrégulier.",
+      "explication": "Le superlatif irrégulier de bad est worst (comparatif : worse).",
+      "verification": "bad → worse → worst.",
+      "reponse": "worst",
+      "reponsesAcceptees": [
+        "worst",
+        "Worst"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-14",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 19 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis le mot juste.",
+      "enonce": "She is the youngest ___ the three sisters.",
+      "indice": "Après un superlatif, on utilise of devant un nombre ou un pluriel, et in devant un lieu ou un groupe.",
+      "explication": "Superlatif + of + groupe précisé par un nombre ou un pluriel : the youngest of the three sisters (the best in the class).",
+      "verification": "of the three sisters ; in s'emploie avec un lieu ou un groupe (in the class).",
+      "choix": [
+        "of",
+        "in",
+        "than",
+        "from"
+      ],
+      "reponse": "of",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-B-005",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-14",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 19 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« extremely cold » exprime un froid plus fort que « very cold ».",
+      "indice": "Les adverbes d'intensité sont classés du plus faible au plus fort.",
+      "explication": "Vrai : extremely est plus fort que very.",
+      "verification": "quite < very < extremely (adverbes d'intensité).",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-14",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 19 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis le mot juste.",
+      "enonce": "A person who has no fear is ___.",
+      "indice": "Le suffixe -less veut dire « sans ».",
+      "explication": "-less = sans : fearless = sans peur. Fearful signifie « qui a peur » (-ful = plein de).",
+      "verification": "fear + -less = fearless ; fear + -ful = fearful.",
+      "choix": [
+        "fearless",
+        "fearful",
+        "fearly",
+        "unfear"
+      ],
+      "reponse": "fearless",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-B-007",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-AN-14",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 19 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Relie chaque mot à son sens.",
+      "indice": "-ful veut dire « plein de », -less veut dire « sans ».",
+      "explication": "-ful ajoute l'idée de « plein de » (careful, useful, hopeful) ; -less ajoute l'idée de « sans » (careless, useless, hopeless).",
+      "verification": "care/use/hope + -ful ou -less.",
+      "paires": [
+        [
+          "careful",
+          "qui fait attention"
+        ],
+        [
+          "careless",
+          "qui ne fait pas attention"
+        ],
+        [
+          "useful",
+          "qui sert"
+        ],
+        [
+          "useless",
+          "qui ne sert à rien"
+        ],
+        [
+          "hopeful",
+          "plein d'espoir"
+        ],
+        [
+          "hopeless",
+          "sans espoir"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-15",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 6 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis le mot juste.",
+      "enonce": "I have ___ friends in this town, so I'm not alone.",
+      "indice": "Friends se compte, et la phrase est positive : « quelques ».",
+      "explication": "(A) few va avec un nom dénombrable ; a few = quelques (sens positif), few = presque pas (sens négatif).",
+      "verification": "a few + dénombrable pluriel ; a little + indénombrable.",
+      "choix": [
+        "a few",
+        "a little",
+        "few",
+        "much"
+      ],
+      "reponse": "a few",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-15",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 6 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis le mot juste.",
+      "enonce": "There is ___ milk left, so we can make pancakes.",
+      "indice": "Milk ne se compte pas ; la phrase est positive : « un peu de ».",
+      "explication": "A little va avec un nom indénombrable : a little milk = un peu de lait. Little (sans a) = presque pas.",
+      "verification": "a little + indénombrable ; a few + dénombrable.",
+      "choix": [
+        "a little",
+        "a few",
+        "many",
+        "little"
+      ],
+      "reponse": "a little",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-B-010",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-AN-15",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 6 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Place les bons mots. Sens : il y a quelques biscuits et un peu de lait.",
+      "indice": "Cookies se compte ; milk ne se compte pas.",
+      "explication": "A few + dénombrable pluriel (a few cookies) ; a little + indénombrable (a little milk).",
+      "verification": "cookies : dénombrable → a few ; milk : indénombrable → a little.",
+      "texte": "There are ___ cookies and there is ___ milk.",
+      "etiquettes": [
+        "a few",
+        "a little",
+        "many",
+        "much"
+      ],
+      "reponses": [
+        "a few",
+        "a little"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-16",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16 et p. 31 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis le mot juste.",
+      "enonce": "The girl ___ lives next door is a doctor.",
+      "indice": "Le mot remplace une personne qui fait l'action.",
+      "explication": "Who remplace une personne : the girl who lives next door.",
+      "verification": "who = personne ; which = chose ; where = lieu.",
+      "choix": [
+        "who",
+        "which",
+        "where",
+        "what"
+      ],
+      "reponse": "who",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-16",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16 et p. 31 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis le mot juste.",
+      "enonce": "The book ___ I bought yesterday is great.",
+      "indice": "Le mot remplace une chose.",
+      "explication": "Which remplace une chose : the book which I bought (that est aussi possible).",
+      "verification": "which = chose ; who = personne ; where = lieu ; whose = possession.",
+      "choix": [
+        "which",
+        "who",
+        "where",
+        "whose"
+      ],
+      "reponse": "which",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-B-013",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-AN-16",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16 et p. 31 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Place les bons mots.",
+      "indice": "Une personne, puis une chose.",
+      "explication": "Who remplace a friend (une personne) ; which remplace the guitar (une chose).",
+      "verification": "a friend → who ; the guitar → which.",
+      "texte": "I have a friend ___ plays the guitar. It is the guitar ___ he got for his birthday.",
+      "etiquettes": [
+        "who",
+        "which",
+        "where",
+        "whose"
+      ],
+      "reponses": [
+        "who",
+        "which"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-B-014",
+      "intensite": "bouillant",
+      "type": "corriger",
+      "attendu": "3E-AN-16",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16 et p. 31 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Touche les deux mots faux et choisis la bonne correction.",
+      "indice": "Les deux pronoms relatifs sont échangés.",
+      "explication": "Pour une chose on emploie which (the book which), pour une personne who (the girl who).",
+      "verification": "the book which ; the girl who.",
+      "texte": "The book who is on my desk is new, and the girl which sits next to me is kind.",
+      "fautes": [
+        {
+          "faux": "who",
+          "correct": "which",
+          "choix": [
+            "which",
+            "where",
+            "whose"
+          ]
+        },
+        {
+          "faux": "which",
+          "correct": "who",
+          "choix": [
+            "who",
+            "where",
+            "whose"
+          ]
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-B-015",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-16",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16 et p. 31 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "On peut dire : « the house where I was born ».",
+      "indice": "Where renvoie à un lieu.",
+      "explication": "Vrai : where est le pronom relatif des lieux (the house where I was born).",
+      "verification": "where = lieu.",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-16",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16 et p. 31 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Quelle phrase est juste ?",
+      "indice": "Plusieurs adjectifs : la taille se place avant la couleur.",
+      "explication": "Quand on enchaîne plusieurs adjectifs avant le nom, on met d'abord la taille, puis la couleur : a small red car.",
+      "verification": "Ordre des adjectifs : taille avant couleur.",
+      "choix": [
+        "She drives a small red car.",
+        "She drives a red small car.",
+        "She drives a car small red.",
+        "She drives small a red car."
+      ],
+      "reponse": "She drives a small red car.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-B-017",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-AN-16",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16 et p. 31 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le génitif pluriel. Exemple : the toys of the children = the children's toys.",
+      "enonce": "La maison de mes parents : It is my ___ house.",
+      "indice": "Parents se termine déjà par -s : on n'ajoute que l'apostrophe.",
+      "explication": "Pluriel en -s : on ajoute seulement l'apostrophe (my parents' house).",
+      "verification": "parents → parents' (pluriel en -s : apostrophe seule).",
+      "reponse": "parents'",
+      "reponsesAcceptees": [
+        "parents'",
+        "Parents'",
+        "parents’",
+        "Parents’"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-16",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 16 et p. 31 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis le mot juste.",
+      "enonce": "The children cooked the dinner by ___.",
+      "indice": "Le mot désigne les mêmes personnes que le sujet.",
+      "explication": "Themselves est le pronom réfléchi de they : by themselves = tout seuls.",
+      "verification": "they → themselves.",
+      "choix": [
+        "themselves",
+        "them",
+        "their",
+        "theirs"
+      ],
+      "reponse": "themselves",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-B-019",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-AN-15",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 6 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Classe chaque nom : dénombrable ou indénombrable ?",
+      "indice": "Regarde si le nom peut prendre un -s et un nombre devant lui.",
+      "explication": "Furniture, information, news et luggage sont indénombrables en anglais (pas de pluriel) ; chair, idea, newspaper et suitcase se comptent.",
+      "verification": "indénombrables : furniture, information, news, luggage.",
+      "bacs": [
+        "dénombrable",
+        "indénombrable"
+      ],
+      "cartes": [
+        {
+          "texte": "furniture",
+          "bac": "indénombrable"
+        },
+        {
+          "texte": "chair",
+          "bac": "dénombrable"
+        },
+        {
+          "texte": "information",
+          "bac": "indénombrable"
+        },
+        {
+          "texte": "idea",
+          "bac": "dénombrable"
+        },
+        {
+          "texte": "news",
+          "bac": "indénombrable"
+        },
+        {
+          "texte": "newspaper",
+          "bac": "dénombrable"
+        },
+        {
+          "texte": "luggage",
+          "bac": "indénombrable"
+        },
+        {
+          "texte": "suitcase",
+          "bac": "dénombrable"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-B-020",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-AN-14",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 19 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Remets les mots dans l'ordre pour former la phrase.",
+      "indice": "Le superlatif de l'adjectif long commence par the most.",
+      "explication": "She is the most intelligent girl in the class : sujet + verbe, the most + adjectif, nom, lieu.",
+      "verification": "She is the most intelligent girl in the class.",
+      "ordre": [
+        "She is",
+        "the most",
+        "intelligent",
+        "girl",
+        "in the class"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P05-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-AN-14",
+      "source": "à confirmer : notion de lycée non relevée dans les sources lues (livret d'accompagnement, programme de lycée, BO n° 22 du 29 mai 2025)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la forme juste.",
+      "enonce": "The more you practise, the ___ you play.",
+      "indice": "Deux comparatifs reliés : plus… plus…",
+      "explication": "« The + comparatif, the + comparatif » : the more you practise, the better you play. Le comparatif de good est better.",
+      "verification": "the + comparatif, the + comparatif ; good → better.",
+      "choix": [
+        "better",
+        "best",
+        "more good",
+        "gooder"
+      ],
+      "reponse": "better",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-AN-P05-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-AN-14",
+      "source": "à confirmer : notion de lycée non relevée dans les sources lues (livret d'accompagnement, programme de lycée, BO n° 22 du 29 mai 2025)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le comparatif de l'adjectif entre parenthèses.",
+      "enonce": "The older he gets, the ___ he becomes. (wise)",
+      "indice": "Wise est court et finit par -e : on ajoute seulement -r.",
+      "explication": "Structure « the + comparatif, the + comparatif » : wise → wiser.",
+      "verification": "wise → wiser (adjectif court en -e).",
+      "reponse": "wiser",
+      "reponsesAcceptees": [
+        "wiser",
+        "Wiser"
+      ],
+      "clavier": "lettres",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-AN-P05-F-003",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "3E-AN-14",
+      "source": "à confirmer : notion de lycée non relevée dans les sources lues (livret d'accompagnement, programme de lycée, BO n° 22 du 29 mai 2025)",
+      "notionSuperieure": "2de",
+      "consigne": "Place les bons mots. Sens : plus tu t'entraînes, mieux tu joues.",
+      "indice": "Deux comparatifs : plus… mieux…",
+      "explication": "« The more you practise, the better you play » : more (plus) puis better (comparatif de good/well).",
+      "verification": "the more…, the better… ; most et best sont des superlatifs.",
+      "texte": "The ___ you practise, the ___ you play.",
+      "etiquettes": [
+        "more",
+        "better",
+        "most",
+        "best",
+        "good"
+      ],
+      "reponses": [
+        "more",
+        "better"
+      ],
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-AN-P05-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-AN-14",
+      "source": "à confirmer : notion de lycée non relevée dans les sources lues (livret d'accompagnement, programme de lycée, BO n° 22 du 29 mai 2025)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la forme juste.",
+      "enonce": "Winter is coming and it is getting ___.",
+      "indice": "Pour dire « de plus en plus », on répète le comparatif.",
+      "explication": "Comparatif répété = « de plus en plus » : colder and colder (adjectif court).",
+      "verification": "adjectif court : comparatif + and + comparatif.",
+      "choix": [
+        "colder and colder",
+        "more cold and more cold",
+        "coldest and coldest",
+        "cold and colder"
+      ],
+      "reponse": "colder and colder",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-AN-P05-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-AN-14",
+      "source": "à confirmer : notion de lycée non relevée dans les sources lues (livret d'accompagnement, programme de lycée, BO n° 22 du 29 mai 2025)",
+      "notionSuperieure": "2de",
+      "consigne": "Complète avec « de plus en plus » : écris le comparatif deux fois.",
+      "enonce": "The days are getting ___ in spring. (long)",
+      "indice": "Même mot deux fois, relié par and.",
+      "explication": "Longer and longer = de plus en plus long (the days are getting longer and longer).",
+      "verification": "long → longer and longer.",
+      "reponse": "longer and longer",
+      "reponsesAcceptees": [
+        "longer and longer",
+        "Longer and longer"
+      ],
+      "clavier": "lettres",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-AN-P05-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-AN-15",
+      "source": "à confirmer : notion de lycée non relevée dans les sources lues (livret d'accompagnement, programme de lycée, BO n° 22 du 29 mai 2025)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis le mot juste.",
+      "enonce": "There are ___ cars in my street than in yours.",
+      "indice": "Cars se compte.",
+      "explication": "Fewer est le comparatif de few (dénombrable pluriel) : fewer cars than. Less s'emploie avec un indénombrable.",
+      "verification": "fewer + dénombrable ; less + indénombrable.",
+      "choix": [
+        "fewer",
+        "less",
+        "littler",
+        "lesser"
+      ],
+      "reponse": "fewer",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-AN-P05-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-AN-15",
+      "source": "à confirmer : notion de lycée non relevée dans les sources lues (livret d'accompagnement, programme de lycée, BO n° 22 du 29 mai 2025)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis le mot juste.",
+      "enonce": "I drink ___ coffee than before.",
+      "indice": "Coffee ne se compte pas.",
+      "explication": "Less est le comparatif de little (indénombrable) : less coffee than before.",
+      "verification": "less + indénombrable ; fewer + dénombrable.",
+      "choix": [
+        "less",
+        "fewer",
+        "littler",
+        "lesser"
+      ],
+      "reponse": "less",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-AN-P05-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-AN-14",
+      "source": "à confirmer : notion de lycée non relevée dans les sources lues (livret d'accompagnement, programme de lycée, BO n° 22 du 29 mai 2025)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis le mot juste.",
+      "enonce": "She is one of the ___ singers in the country.",
+      "indice": "Après one of the, on utilise un superlatif et un nom pluriel.",
+      "explication": "One of the + superlatif + nom pluriel : one of the best singers.",
+      "verification": "good → best ; la structure demande the + superlatif.",
+      "choix": [
+        "best",
+        "better",
+        "goodest",
+        "most good"
+      ],
+      "reponse": "best",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-AN-P05-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-14",
+      "source": "à confirmer : notion de lycée non relevée dans les sources lues (livret d'accompagnement, programme de lycée, BO n° 22 du 29 mai 2025)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« My brother is twice as old as me » veut dire : mon frère a deux fois mon âge.",
+      "indice": "Twice = deux fois.",
+      "explication": "Vrai : twice as … as = deux fois plus … que (my brother is twice as old as me).",
+      "verification": "twice as + adjectif + as = deux fois plus…que.",
+      "reponse": true,
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-AN-P05-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-AN-14",
+      "source": "à confirmer : notion de lycée non relevée dans les sources lues (livret d'accompagnement, programme de lycée, BO n° 22 du 29 mai 2025)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis le mot juste.",
+      "enonce": "It's the best film I have ___ seen.",
+      "indice": "Un superlatif + present perfect : le mot signifie « jamais » dans une phrase positive.",
+      "explication": "Après un superlatif, le present perfect s'emploie avec ever : the best film I have ever seen.",
+      "verification": "superlatif + I have ever + participe passé.",
+      "choix": [
+        "ever",
+        "never",
+        "yet",
+        "ago"
+      ],
+      "reponse": "ever",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-AN-P05-F-011",
+      "intensite": "feu",
+      "type": "corriger",
+      "attendu": "3E-AN-14",
+      "source": "à confirmer : notion de lycée non relevée dans les sources lues (livret d'accompagnement, programme de lycée, BO n° 22 du 29 mai 2025)",
+      "notionSuperieure": "2de",
+      "consigne": "Touche le mot faux et choisis la bonne correction.",
+      "indice": "Le deuxième membre de « plus… plus… » demande un comparatif.",
+      "explication": "« The more…, the better… » : on emploie le comparatif better, pas le superlatif best.",
+      "verification": "the + comparatif, the + comparatif.",
+      "texte": "The more you practise, the best you play.",
+      "fautes": [
+        {
+          "faux": "best",
+          "correct": "better",
+          "choix": [
+            "better",
+            "good",
+            "more"
+          ]
+        }
+      ],
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-AN-P05-F-012",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-14",
+      "source": "à confirmer : notion de lycée non relevée dans les sources lues (livret d'accompagnement, programme de lycée, BO n° 22 du 29 mai 2025)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« He is getting more and more taller » est correct.",
+      "indice": "Taller est déjà un comparatif.",
+      "explication": "Faux : pour un adjectif court, on répète le comparatif sans more : taller and taller (more and more s'emploie avec un adjectif long : more and more tired).",
+      "verification": "taller and taller ; more and more + adjectif long.",
+      "reponse": false,
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-AN-P05-F-013",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "3E-AN-14",
+      "source": "à confirmer : notion de lycée non relevée dans les sources lues (livret d'accompagnement, programme de lycée, BO n° 22 du 29 mai 2025)",
+      "notionSuperieure": "2de",
+      "consigne": "Remets les groupes de mots dans l'ordre.",
+      "indice": "Chaque moitié commence par the + comparatif.",
+      "explication": "The more you practise, the better you play : deux membres construits de la même façon.",
+      "verification": "the more + sujet + verbe, the better + sujet + verbe.",
+      "ordre": [
+        "The more",
+        "you practise,",
+        "the better",
+        "you play"
+      ],
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-AN-P05-F-014",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-AN-14",
+      "source": "à confirmer : notion de lycée non relevée dans les sources lues (livret d'accompagnement, programme de lycée, BO n° 22 du 29 mai 2025)",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque expression anglaise à son sens.",
+      "indice": "Cherche les expressions qui contiennent un mot comme twice ou and.",
+      "explication": "as … as (égalité) ; less … than (infériorité) ; the most (superlatif) ; twice as … as (deux fois plus) ; more and more (de plus en plus) ; the … the … (plus… plus…).",
+      "verification": "Liste des structures de comparaison.",
+      "paires": [
+        [
+          "as … as",
+          "aussi … que"
+        ],
+        [
+          "less … than",
+          "moins … que"
+        ],
+        [
+          "the most",
+          "le plus"
+        ],
+        [
+          "twice as … as",
+          "deux fois plus … que"
+        ],
+        [
+          "more and more",
+          "de plus en plus"
+        ],
+        [
+          "the … the …",
+          "plus … plus …"
+        ]
+      ],
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-AN-P05-F-015",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-AN-14",
+      "source": "à confirmer : notion de lycée non relevée dans les sources lues (livret d'accompagnement, programme de lycée, BO n° 22 du 29 mai 2025)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le comparatif de l'adjectif entre parenthèses.",
+      "enonce": "The ___ the weather, the more water I drink. (hot)",
+      "indice": "Hot est court et finit par une voyelle + une consonne.",
+      "explication": "Hot → hotter (consonne doublée), dans « the + comparatif, the more… ».",
+      "verification": "hot → hotter.",
+      "reponse": "hotter",
+      "reponsesAcceptees": [
+        "hotter",
+        "Hotter"
+      ],
+      "clavier": "lettres",
+      "statut": "brouillon"
+    }
+  ]
+}

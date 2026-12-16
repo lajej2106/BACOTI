@@ -1,0 +1,875 @@
+{
+  "plateau": {
+    "id": "cm2-histoire-geo-se-deplacer",
+    "titre": "Se déplacer",
+    "niveau": "cm2",
+    "matiere": "histoire-geo",
+    "attendus": [
+      "CM2-HG-21",
+      "CM2-HG-22",
+      "CM2-HG-23",
+      "CM2-HG-24"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-HG-P09-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-21",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les modes et réseaux de transport utilisés par les habitants dans leur quotidien »)",
+      "consigne": "Quel moyen de transport roule sur des rails et s'arrête dans une gare ?",
+      "choix": [
+        "Le train",
+        "Le bus",
+        "L'avion",
+        "Le bateau"
+      ],
+      "reponse": "Le train",
+      "indice": "Pense au mot « voie ferrée ».",
+      "explication": "Le train roule sur des rails (la voie ferrée) et s'arrête dans les gares pour laisser monter et descendre les voyageurs.",
+      "verification": "Le train est guidé par des rails ; le bus roule sur la route, l'avion vole, le bateau navigue.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-21",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les modes et réseaux de transport utilisés par les habitants dans leur quotidien »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le métro est un transport en commun : beaucoup de voyageurs montent dans la même rame.",
+      "reponse": true,
+      "indice": "Un transport « en commun » est partagé par de nombreux voyageurs.",
+      "explication": "Dans le métro, de très nombreuses personnes voyagent ensemble, sur un trajet et à des horaires prévus : c'est un transport en commun.",
+      "verification": "Transport en commun : transport collectif de voyageurs sur une ligne prévue (bus, tramway, métro, train).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-N-003",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-HG-23",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les aménagements liés aux infrastructures de communication »)",
+      "consigne": "Relie chaque moyen de transport à l'infrastructure qui lui sert.",
+      "paires": [
+        [
+          "Le train",
+          "La gare"
+        ],
+        [
+          "L'avion",
+          "L'aéroport"
+        ],
+        [
+          "Le bateau",
+          "Le port"
+        ],
+        [
+          "La voiture",
+          "La route"
+        ],
+        [
+          "Le vélo",
+          "La piste cyclable"
+        ]
+      ],
+      "indice": "Une infrastructure est un aménagement construit pour circuler ou pour embarquer.",
+      "explication": "Le train s'arrête en gare, l'avion décolle d'un aéroport, le bateau accoste dans un port, la voiture roule sur la route et le vélo sur la piste cyclable.",
+      "verification": "Couples avion/aéroport, bateau/port, train/gare, voiture/route, vélo/voie cyclable (BO n° 22 du 28 mai 2026, géographie CM1, thème 3).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-N-004",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-HG-24",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« Déplacement et développement durable » : « la lutte contre la pollution, le recyclage, les moyens de transport »)",
+      "consigne": "Classe chaque façon de se déplacer.",
+      "bacs": [
+        "Peu polluant",
+        "Qui pollue beaucoup"
+      ],
+      "cartes": [
+        {
+          "texte": "La marche à pied",
+          "bac": "Peu polluant"
+        },
+        {
+          "texte": "Le vélo",
+          "bac": "Peu polluant"
+        },
+        {
+          "texte": "La trottinette (sans moteur)",
+          "bac": "Peu polluant"
+        },
+        {
+          "texte": "La voiture à essence",
+          "bac": "Qui pollue beaucoup"
+        },
+        {
+          "texte": "L'avion",
+          "bac": "Qui pollue beaucoup"
+        },
+        {
+          "texte": "Le camion diesel",
+          "bac": "Qui pollue beaucoup"
+        }
+      ],
+      "indice": "Demande-toi : est-ce qu'un moteur rejette des gaz ou des fumées ?",
+      "explication": "Marcher, pédaler ou pousser une trottinette sans moteur ne rejette aucun gaz. Une voiture à essence, un camion diesel et un avion brûlent du carburant et rejettent des gaz qui polluent l'air.",
+      "verification": "Moteurs thermiques (essence, diesel, kérosène) : gaz d'échappement ; marche, vélo, trottinette sans moteur : aucune émission.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-21",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les modes et réseaux de transport utilisés par les habitants dans leur quotidien »)",
+      "consigne": "Quel moyen de se déplacer ne demande aucun moteur ?",
+      "choix": [
+        "La marche à pied",
+        "La voiture",
+        "Le bus",
+        "Le train"
+      ],
+      "reponse": "La marche à pied",
+      "indice": "Quel moyen n'utilise que tes jambes ?",
+      "explication": "Marcher n'utilise que la force de tes jambes : c'est le déplacement le plus simple et il ne pollue pas.",
+      "verification": "Voiture, bus, train : moteurs (thermiques ou électriques) ; marche : énergie du corps seulement.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-21",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les modes et réseaux de transport utilisés par les habitants dans leur quotidien »)",
+      "consigne": "Qu'est-ce qu'un transport en commun ?",
+      "choix": [
+        "Un transport utilisé ensemble par beaucoup de personnes, sur un trajet prévu",
+        "Un transport réservé à une seule personne",
+        "Un transport qui ne s'arrête jamais",
+        "Un transport qui ne sert qu'aux marchandises"
+      ],
+      "reponse": "Un transport utilisé ensemble par beaucoup de personnes, sur un trajet prévu",
+      "indice": "Le mot « commun » veut dire « partagé ».",
+      "explication": "Le bus, le tramway, le métro et le train sont des transports en commun : ils emmènent beaucoup de voyageurs sur des lignes et à des heures prévues.",
+      "verification": "Définition usuelle du transport en commun (transport collectif de voyageurs).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-21",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les modes et réseaux de transport utilisés par les habitants dans leur quotidien »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans une grande ville, plusieurs lignes de bus, de tramway et de métro reliées entre elles forment un réseau de transport.",
+      "reponse": true,
+      "indice": "Un réseau, c'est un ensemble de lignes qui se rejoignent.",
+      "explication": "Les lignes se croisent et permettent de changer de moyen de transport : ensemble, elles forment le réseau de transport de la ville.",
+      "verification": "Réseau de transport : ensemble de lignes et de stations reliées entre elles (programme : « modes et réseaux de transport »).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-22",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (se déplacer au quotidien dans un autre lieu du monde : « différents types de mobilités »)",
+      "consigne": "À Venise (en Italie), le vaporetto est un « bus » qui circule sur…",
+      "choix": [
+        "les canaux (sur l'eau)",
+        "des rails",
+        "des câbles dans les airs",
+        "une autoroute"
+      ],
+      "reponse": "les canaux (sur l'eau)",
+      "indice": "Venise est une ville construite sur des îles, avec des canaux à la place de rues.",
+      "explication": "À Venise, beaucoup de déplacements se font sur l'eau. Le vaporetto est un bateau qui sert de bus : il s'arrête à des embarcadères le long des canaux.",
+      "verification": "Vaporetto : bateau de transport public de la ville de Venise (lignes sur le Grand Canal et la lagune).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-22",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (se déplacer au quotidien dans un autre lieu du monde : « différents types de mobilités »)",
+      "consigne": "À La Paz (en Bolivie), une ville entourée de montagnes, quel transport en commun les habitants peuvent-ils prendre pour monter et descendre les pentes ?",
+      "choix": [
+        "Le téléphérique",
+        "Le bateau-bus",
+        "Le TGV",
+        "Le tramway sur l'eau"
+      ],
+      "reponse": "Le téléphérique",
+      "indice": "La cabine est suspendue à un câble.",
+      "explication": "À La Paz, des lignes de téléphérique relient les quartiers hauts et bas de la ville : les habitants s'en servent chaque jour pour aller travailler ou à l'école.",
+      "verification": "Réseau de téléphériques urbains de La Paz et d'El Alto (« Mi Teleférico », ouvert à partir de 2014).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-N-010",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-HG-22",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (se déplacer au quotidien dans un autre lieu du monde : « différents types de mobilités »)",
+      "consigne": "Relie chaque ville à un moyen de se déplacer très connu chez elle.",
+      "paires": [
+        [
+          "Venise (Italie)",
+          "Le vaporetto (bus sur l'eau)"
+        ],
+        [
+          "La Paz (Bolivie)",
+          "Le téléphérique"
+        ],
+        [
+          "Londres (Royaume-Uni)",
+          "Le bus rouge à deux étages"
+        ],
+        [
+          "Amsterdam (Pays-Bas)",
+          "Le vélo"
+        ],
+        [
+          "Bangkok (Thaïlande)",
+          "Le tuk-tuk (petit taxi à trois roues)"
+        ]
+      ],
+      "indice": "Chaque ville a un moyen de transport qui la rend célèbre.",
+      "explication": "Selon le lieu, le relief, le climat et les routes, on ne se déplace pas de la même façon : sur l'eau à Venise, par câble à La Paz, à vélo à Amsterdam.",
+      "verification": "Moyens de transport emblématiques : vaporetto (Venise), téléphérique (La Paz), bus rouge à impériale (Londres), vélo (Pays-Bas), tuk-tuk (Thaïlande).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-N-011",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-22",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (se déplacer au quotidien dans un autre lieu du monde : « différents types de mobilités »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Partout dans le monde, les habitants se déplacent de la même façon qu'en France.",
+      "reponse": false,
+      "indice": "Pense à Venise, à La Paz ou à Amsterdam.",
+      "explication": "Les moyens de se déplacer changent selon les lieux : bateau à Venise, téléphérique à La Paz, vélo à Amsterdam, tuk-tuk à Bangkok.",
+      "verification": "Exemples de la banque : les déplacements du quotidien varient selon le lieu (programme : « différents types de mobilités »).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-22",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (se déplacer au quotidien dans un autre lieu du monde : « différents types de mobilités »)",
+      "consigne": "Aux États-Unis, beaucoup d'élèves vont à l'école dans un grand bus de quelle couleur ?",
+      "choix": [
+        "Jaune",
+        "Vert",
+        "Bleu",
+        "Rose"
+      ],
+      "reponse": "Jaune",
+      "indice": "Cette couleur se voit de loin sur la route.",
+      "explication": "Le « school bus » jaune est un transport scolaire très connu des États-Unis : sa couleur le rend facile à repérer.",
+      "verification": "Le school bus américain est jaune (couleur normalisée aux États-Unis).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-23",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les aménagements liés aux infrastructures de communication »)",
+      "consigne": "Où va-t-on pour prendre l'avion ?",
+      "choix": [
+        "À l'aéroport",
+        "À la gare",
+        "Au port",
+        "À la station de métro"
+      ],
+      "reponse": "À l'aéroport",
+      "indice": "Le mot commence par « aéro ».",
+      "explication": "L'aéroport est l'infrastructure des avions : les voyageurs y embarquent et les avions y décollent et atterrissent.",
+      "verification": "Avion/aéroport (BO n° 22 du 28 mai 2026, géographie CM1, thème 3).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-N-014",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-23",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les aménagements liés aux infrastructures de communication »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un port permet aux bateaux de charger et de décharger des voyageurs et des marchandises.",
+      "reponse": true,
+      "indice": "Le port est l'infrastructure des bateaux.",
+      "explication": "Les bateaux accostent au port : les passagers montent ou descendent et les grues déplacent les marchandises.",
+      "verification": "Bateau/port (BO n° 22 du 28 mai 2026, géographie CM1, thème 3) ; un port sert à charger et décharger.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-23",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les aménagements liés aux infrastructures de communication »)",
+      "consigne": "Le tunnel sous la Manche relie…",
+      "choix": [
+        "la France et le Royaume-Uni",
+        "la France et l'Espagne",
+        "la France et l'Italie",
+        "la France et l'Allemagne"
+      ],
+      "reponse": "la France et le Royaume-Uni",
+      "indice": "La Manche est une mer entre la France et l'île de Grande-Bretagne.",
+      "explication": "Le tunnel passe sous la mer entre Coquelles, près de Calais (France), et Folkestone (Royaume-Uni). Des trains, comme l'Eurostar, et des navettes pour voitures y circulent.",
+      "verification": "Tunnel sous la Manche : ouvert en 1994, entre Coquelles (près de Calais) et Folkestone.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-23",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les aménagements liés aux infrastructures de communication »)",
+      "consigne": "Quelle infrastructure permet aux voitures de rouler vite, sur plusieurs voies, entre deux villes éloignées ?",
+      "choix": [
+        "L'autoroute",
+        "Le sentier de randonnée",
+        "La voie ferrée",
+        "Le quai de gare"
+      ],
+      "reponse": "L'autoroute",
+      "indice": "C'est une route réservée aux véhicules rapides, avec plusieurs voies par sens.",
+      "explication": "L'autoroute est une grande route aménagée pour que les voitures et les camions roulent vite sur de longues distances.",
+      "verification": "Autoroute : route à chaussées séparées réservée aux véhicules à moteur (programme : « autoroutes » parmi les infrastructures).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-N-017",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-HG-23",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les aménagements liés aux infrastructures de communication »)",
+      "consigne": "Pour quel moyen de transport chaque aménagement est-il construit ?",
+      "bacs": [
+        "Pour les trains",
+        "Pour les avions",
+        "Pour les bateaux"
+      ],
+      "cartes": [
+        {
+          "texte": "Les rails",
+          "bac": "Pour les trains"
+        },
+        {
+          "texte": "Le quai de la gare",
+          "bac": "Pour les trains"
+        },
+        {
+          "texte": "La piste d'atterrissage",
+          "bac": "Pour les avions"
+        },
+        {
+          "texte": "La tour de contrôle",
+          "bac": "Pour les avions"
+        },
+        {
+          "texte": "Le port",
+          "bac": "Pour les bateaux"
+        },
+        {
+          "texte": "L'écluse",
+          "bac": "Pour les bateaux"
+        }
+      ],
+      "indice": "Une écluse se trouve sur un canal ou un fleuve.",
+      "explication": "Les rails et le quai servent aux trains ; la piste et la tour de contrôle sont à l'aéroport ; le port et l'écluse permettent aux bateaux de s'arrêter ou de passer d'un niveau d'eau à l'autre.",
+      "verification": "Rails et quai : chemin de fer ; piste et tour de contrôle : aéroport ; port et écluse : navigation maritime et fluviale.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-24",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« Déplacement et développement durable » : « la lutte contre la pollution, le recyclage, les moyens de transport »)",
+      "consigne": "Pourquoi une voiture à essence pollue-t-elle l'air ?",
+      "choix": [
+        "Elle rejette des gaz par son pot d'échappement",
+        "Elle a quatre roues",
+        "Elle est plus grande qu'un vélo",
+        "Elle transporte des personnes"
+      ],
+      "reponse": "Elle rejette des gaz par son pot d'échappement",
+      "indice": "Pense à ce qui sort derrière la voiture quand le moteur tourne.",
+      "explication": "En brûlant de l'essence, le moteur produit des gaz (dont le dioxyde de carbone) qui sortent par le pot d'échappement et salissent l'air.",
+      "verification": "Combustion de l'essence : rejets de CO2 et d'autres gaz polluants à l'échappement.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-N-019",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-24",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« Déplacement et développement durable » : « la lutte contre la pollution, le recyclage, les moyens de transport »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Aller à l'école à pied ou à vélo pollue moins que d'y aller en voiture à essence.",
+      "reponse": true,
+      "indice": "Un vélo n'a pas de moteur qui brûle du carburant.",
+      "explication": "À pied ou à vélo, on ne rejette aucun gaz. En voiture à essence, le moteur pollue, même sur un petit trajet.",
+      "verification": "Marche et vélo : aucune émission ; voiture thermique : émissions à chaque trajet.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-HG-24",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« Déplacement et développement durable » : « la lutte contre la pollution, le recyclage, les moyens de transport »)",
+      "consigne": "Que veut dire « covoiturer » ?",
+      "choix": [
+        "Voyager à plusieurs dans une seule voiture",
+        "Voyager seul dans sa voiture",
+        "Louer un vélo",
+        "Prendre l'avion"
+      ],
+      "reponse": "Voyager à plusieurs dans une seule voiture",
+      "indice": "« Co- » veut dire « avec ».",
+      "explication": "Quand plusieurs personnes partagent une voiture, il y a moins de voitures sur la route : on limite la pollution et les embouteillages.",
+      "verification": "Covoiturage : utilisation d'un même véhicule par plusieurs personnes pour un même trajet.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-23",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les aménagements liés aux infrastructures de communication »)",
+      "consigne": "Une entreprise doit envoyer des milliers de conteneurs de marchandises à l'autre bout du monde. Quel moyen en transporte le plus à la fois ?",
+      "choix": [
+        "Un porte-conteneurs (un très grand bateau)",
+        "Un vélo-cargo",
+        "Un autobus",
+        "Un hélicoptère"
+      ],
+      "reponse": "Un porte-conteneurs (un très grand bateau)",
+      "indice": "Pense à la cargaison la plus lourde et la plus volumineuse.",
+      "explication": "Les marchandises voyagent surtout par bateau : un porte-conteneurs peut en transporter des milliers. Ce transport passe par de grands ports.",
+      "verification": "Un porte-conteneurs porte plusieurs milliers de conteneurs ; vélo-cargo, bus et hélicoptère n'en portent qu'un très petit nombre.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-23",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les aménagements liés aux infrastructures de communication »)",
+      "consigne": "Un train part à 8 h 50 et arrive à 11 h 20. Combien de temps dure le voyage ?",
+      "choix": [
+        "2 h 30",
+        "2 h 70",
+        "3 h 30",
+        "2 h 20"
+      ],
+      "reponse": "2 h 30",
+      "indice": "Compte jusqu'à 9 h, puis jusqu'à 11 h, puis jusqu'à 11 h 20.",
+      "explication": "De 8 h 50 à 9 h : 10 minutes. De 9 h à 11 h : 2 heures. De 11 h à 11 h 20 : 20 minutes. Total : 2 h + 10 min + 20 min = 2 h 30.",
+      "verification": "10 min + 2 h + 20 min = 2 h 30 ; contrôle : 8 h 50 + 2 h 30 = 10 h 80 = 11 h 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-23",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les aménagements liés aux infrastructures de communication »)",
+      "consigne": "Un car part à 14 h 35 et roule pendant 3 h 40. À quelle heure arrive-t-il ?",
+      "choix": [
+        "18 h 15",
+        "17 h 15",
+        "18 h 05",
+        "17 h 55"
+      ],
+      "reponse": "18 h 15",
+      "indice": "Ajoute d'abord les 3 heures, puis les 40 minutes.",
+      "explication": "14 h 35 + 3 h = 17 h 35. 17 h 35 + 40 min = 17 h 75, soit 18 h 15 (car 60 minutes font une heure).",
+      "verification": "14 h 35 + 3 h 40 = 17 h 75 = 18 h 15.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-B-004",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-21",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les modes et réseaux de transport utilisés par les habitants dans leur quotidien »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pour un même trajet de 60 kilomètres, la distance en kilomètres reste la même, mais la durée peut changer selon le moyen de transport et la circulation.",
+      "reponse": true,
+      "indice": "Distingue la distance en kilomètres et la distance en temps.",
+      "explication": "On peut mesurer un déplacement en kilomètres ou en temps. Un même trajet peut durer 40 minutes en train et beaucoup plus en car dans les embouteillages.",
+      "verification": "Deux unités de mesure d'un déplacement : la distance kilométrique et la distance en temps (BO n° 22 du 28 mai 2026, géographie CM1, thème 3, repères).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-B-005",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-HG-24",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« Déplacement et développement durable » : « la lutte contre la pollution, le recyclage, les moyens de transport »)",
+      "consigne": "Cette action aide-t-elle à limiter la pollution ?",
+      "bacs": [
+        "Limite la pollution",
+        "Augmente la pollution"
+      ],
+      "cartes": [
+        {
+          "texte": "Prendre le bus plutôt que la voiture",
+          "bac": "Limite la pollution"
+        },
+        {
+          "texte": "Covoiturer pour aller au travail",
+          "bac": "Limite la pollution"
+        },
+        {
+          "texte": "Aller au collège à vélo",
+          "bac": "Limite la pollution"
+        },
+        {
+          "texte": "Laisser tourner le moteur devant l'école",
+          "bac": "Augmente la pollution"
+        },
+        {
+          "texte": "Prendre la voiture pour faire 300 mètres",
+          "bac": "Augmente la pollution"
+        },
+        {
+          "texte": "Faire rouler un camion presque vide",
+          "bac": "Augmente la pollution"
+        }
+      ],
+      "indice": "Cherche si l'action fait rouler moins de moteurs ou plus de moteurs.",
+      "explication": "Le bus, le covoiturage et le vélo remplacent plusieurs voitures. Un moteur qui tourne pour rien, une voiture pour 300 mètres ou un camion presque vide rejettent des gaz sans nécessité.",
+      "verification": "Moins de véhicules à moteur pour les mêmes personnes ou marchandises : moins d'émissions ; moteur inutilement actif : émissions inutiles.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-B-006",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-HG-23",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les aménagements liés aux infrastructures de communication »)",
+      "consigne": "Relie chaque mot à sa définition.",
+      "paires": [
+        [
+          "Une infrastructure",
+          "Un aménagement construit pour circuler (route, gare, port, aéroport)"
+        ],
+        [
+          "Un réseau",
+          "Un ensemble de lignes ou de routes reliées entre elles"
+        ],
+        [
+          "Un transport en commun",
+          "Un transport utilisé par beaucoup de personnes sur un trajet prévu"
+        ],
+        [
+          "Des marchandises",
+          "Des objets transportés pour être vendus ou utilisés"
+        ],
+        [
+          "Le covoiturage",
+          "Voyager à plusieurs dans une même voiture"
+        ]
+      ],
+      "indice": "Relis chaque définition et cherche le mot qui lui va le mieux.",
+      "explication": "Les routes, gares, ports et aéroports sont des infrastructures. Les lignes qui se rejoignent forment un réseau. Les marchandises sont des objets, pas des voyageurs.",
+      "verification": "Lexique de la géographie des transports (programme : « infrastructures de communication », « réseaux de transport »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-HG-21",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les modes et réseaux de transport utilisés par les habitants dans leur quotidien »)",
+      "consigne": "Écris le mot.",
+      "enonce": "Quel transport en commun roule sous terre dans les très grandes villes comme Paris ? (m…)",
+      "reponse": "métro",
+      "reponsesAcceptees": [
+        "métro",
+        "Métro",
+        "le métro",
+        "Le métro",
+        "un métro",
+        "Un métro"
+      ],
+      "clavier": "lettres",
+      "indice": "Il s'arrête dans des stations.",
+      "explication": "Le métro roule en grande partie dans des tunnels sous la ville, ce qui évite les embouteillages.",
+      "verification": "Métro (chemin de fer métropolitain) : réseau urbain en grande partie souterrain ; Paris : ouvert en 1900.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-HG-21",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les modes et réseaux de transport utilisés par les habitants dans leur quotidien »)",
+      "consigne": "Écris le mot.",
+      "enonce": "Comment appelle-t-on l'ensemble des lignes et des voies reliées entre elles ? (r…)",
+      "reponse": "réseau",
+      "reponsesAcceptees": [
+        "réseau",
+        "Réseau",
+        "un réseau",
+        "Un réseau",
+        "le réseau",
+        "Le réseau"
+      ],
+      "clavier": "lettres",
+      "indice": "On parle de « réseau routier » ou de « réseau ferré ».",
+      "explication": "Les lignes qui se rejoignent forment un réseau : par exemple le réseau de bus ou le réseau ferroviaire.",
+      "verification": "Réseau : ensemble de lignes ou de voies reliées entre elles (programme : « modes et réseaux de transport »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-B-009",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-HG-23",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les aménagements liés aux infrastructures de communication »)",
+      "consigne": "Complète les phrases avec les bons mots.",
+      "texte": "Une gare, un port et un aéroport sont des ___ de transport. Un ___ est un ensemble de lignes reliées entre elles.",
+      "etiquettes": [
+        "infrastructures",
+        "réseau",
+        "marchandises",
+        "covoiturage"
+      ],
+      "reponses": [
+        "infrastructures",
+        "réseau"
+      ],
+      "indice": "Le premier mot désigne des aménagements construits ; le second, des lignes qui se rejoignent.",
+      "explication": "Une gare, un port et un aéroport sont des infrastructures : on les construit pour que les transports fonctionnent. Les lignes reliées entre elles forment un réseau.",
+      "verification": "Infrastructure : aménagement construit ; réseau : lignes reliées ; marchandises (objets transportés) et covoiturage (voiture partagée) ne conviennent à aucun des deux trous.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-22",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (se déplacer au quotidien dans un autre lieu du monde : « différents types de mobilités »)",
+      "consigne": "À Venise, les voitures n'entrent pas dans le centre historique. Comment les marchandises (colis, aliments…) y arrivent-elles surtout ?",
+      "choix": [
+        "Par bateau, sur les canaux",
+        "Par le métro",
+        "Par le tramway",
+        "Par l'autoroute"
+      ],
+      "reponse": "Par bateau, sur les canaux",
+      "indice": "Quelle infrastructure Venise a-t-elle à la place des rues ?",
+      "explication": "Le centre de Venise est fait d'îles reliées par des ponts, avec des canaux. Les livraisons se font avec des bateaux, puis à pied avec des chariots.",
+      "verification": "Venise : centre historique sans automobiles ; livraisons par bateaux sur les canaux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-22",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (se déplacer au quotidien dans un autre lieu du monde : « différents types de mobilités »)",
+      "consigne": "Pourquoi construit-on des téléphériques dans une ville de montagne comme La Paz ?",
+      "choix": [
+        "Les cabines passent au-dessus des pentes et des embouteillages",
+        "Parce qu'il n'y a pas d'avion en Bolivie",
+        "Parce que les habitants ne marchent jamais",
+        "Parce que les routes sont toutes plates"
+      ],
+      "reponse": "Les cabines passent au-dessus des pentes et des embouteillages",
+      "indice": "Un téléphérique n'a pas besoin de route.",
+      "explication": "La ville est construite sur de fortes pentes, avec des rues encombrées. Les cabines, suspendues à des câbles, passent au-dessus des pentes et du trafic.",
+      "verification": "La Paz : ville de montagne aux fortes dénivellations ; réseau de téléphériques urbains créé pour relier la ville et sa voisine El Alto.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-22",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (se déplacer au quotidien dans un autre lieu du monde : « différents types de mobilités »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Aux Pays-Bas, de nombreuses villes ont beaucoup de pistes cyclables, et beaucoup d'habitants vont travailler à vélo.",
+      "reponse": true,
+      "indice": "Pense à Amsterdam.",
+      "explication": "Aux Pays-Bas, les pistes cyclables sont très nombreuses : le vélo est un moyen de se déplacer au quotidien très utilisé.",
+      "verification": "Pays-Bas : réseau cyclable très dense, usage quotidien du vélo.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-B-013",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-HG-22",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (se déplacer au quotidien dans un autre lieu du monde : « différents types de mobilités »)",
+      "consigne": "Relie chaque type de déplacement à un exemple.",
+      "paires": [
+        [
+          "Un déplacement de tous les jours",
+          "Aller à l'école chaque matin"
+        ],
+        [
+          "Un voyage de vacances",
+          "Partir une semaine au ski en famille"
+        ],
+        [
+          "Un transport de marchandises",
+          "Un camion qui apporte des fruits au marché"
+        ]
+      ],
+      "indice": "Cherche si on se déplace chaque jour, une fois dans l'année, ou si ce sont des objets qui voyagent.",
+      "explication": "Les déplacements ne sont pas tous pareils : certains se font chaque jour (le quotidien), d'autres rarement (les voyages), et les marchandises voyagent aussi.",
+      "verification": "Typologie simple des mobilités : quotidiennes, de loisirs, de marchandises (programme : « différents types de mobilités »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-24",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« Déplacement et développement durable » : « la lutte contre la pollution, le recyclage, les moyens de transport »)",
+      "consigne": "Une voiture est trop abîmée pour rouler. Que peut-on faire pour la recycler ?",
+      "choix": [
+        "Récupérer ses métaux (comme l'acier) pour fabriquer de nouveaux objets",
+        "La jeter dans la mer",
+        "La laisser dans un champ",
+        "La brûler entièrement sans rien récupérer"
+      ],
+      "reponse": "Récupérer ses métaux (comme l'acier) pour fabriquer de nouveaux objets",
+      "indice": "Recycler, c'est donner une nouvelle vie à la matière.",
+      "explication": "Dans un centre spécialisé, la voiture est démontée, ses liquides sont traités et ses métaux sont récupérés et refondus pour fabriquer de nouveaux objets.",
+      "verification": "Recyclage : réutilisation de la matière (acier, aluminium) pour fabriquer de nouveaux objets (programme : « le recyclage »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-B-015",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-24",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« Déplacement et développement durable » : « la lutte contre la pollution, le recyclage, les moyens de transport »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Des pneus usagés peuvent être recyclés, par exemple pour faire le sol de terrains de sport ou d'aires de jeux.",
+      "reponse": true,
+      "indice": "La gomme des pneus peut être broyée.",
+      "explication": "Les vieux pneus sont broyés en petits morceaux de caoutchouc qui servent à fabriquer des sols souples, comme ceux de certaines aires de jeux.",
+      "verification": "Filière de recyclage des pneus usagés (granulats de caoutchouc pour sols de sport et de jeux).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-24",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« Déplacement et développement durable » : « la lutte contre la pollution, le recyclage, les moyens de transport »)",
+      "consigne": "Pour limiter la pollution dans une ville, que peut faire la mairie ?",
+      "choix": [
+        "Créer des pistes cyclables et développer les transports en commun",
+        "Supprimer les lignes de bus et de tramway",
+        "Interdire le vélo",
+        "Supprimer les trottoirs"
+      ],
+      "reponse": "Créer des pistes cyclables et développer les transports en commun",
+      "indice": "Cherche ce qui fait rouler moins de voitures.",
+      "explication": "Quand il y a plus de pistes cyclables et de transports en commun, plus d'habitants laissent leur voiture. Il y a moins de gaz d'échappement.",
+      "verification": "Développement des mobilités douces et des transports collectifs (programme : « la lutte contre la pollution », « les moyens de transport »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-24",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« Déplacement et développement durable » : « la lutte contre la pollution, le recyclage, les moyens de transport »)",
+      "consigne": "Quatre personnes d'une même famille vont au même endroit. Que se passe-t-il pour la pollution si elles prennent une seule voiture au lieu de deux ?",
+      "choix": [
+        "Il y a moins de gaz rejetés",
+        "Il y a plus de gaz rejetés",
+        "Il n'y a aucun gaz rejeté",
+        "Rien ne change du tout"
+      ],
+      "reponse": "Il y a moins de gaz rejetés",
+      "indice": "Compte les moteurs qui tournent.",
+      "explication": "Avec une seule voiture, un seul moteur tourne au lieu de deux : on rejette moins de gaz. Mais la pollution n'est pas nulle.",
+      "verification": "1 moteur au lieu de 2 pour les mêmes passagers : environ la moitié des gaz d'échappement.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-B-018",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-21",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les modes et réseaux de transport utilisés par les habitants dans leur quotidien »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans un transport en commun, chaque voyageur choisit lui-même le trajet et les horaires.",
+      "reponse": false,
+      "indice": "Un bus suit une ligne prévue à l'avance.",
+      "explication": "Un transport en commun suit une ligne et des horaires prévus. Le voyageur choisit où monter et descendre, mais pas le trajet du bus.",
+      "verification": "Transport en commun : lignes et horaires fixés par l'organisateur du réseau.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-HG-23",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les aménagements liés aux infrastructures de communication »)",
+      "consigne": "Pour aller de Paris à Marseille en quelques heures, sans prendre l'avion, quel moyen peut-on choisir ?",
+      "choix": [
+        "Le TGV",
+        "Le vélo",
+        "Le vaporetto",
+        "La trottinette"
+      ],
+      "reponse": "Le TGV",
+      "indice": "Le sigle veut dire « train à grande vitesse ».",
+      "explication": "Le TGV circule sur des lignes spéciales : il relie Paris à Marseille en un peu plus de trois heures.",
+      "verification": "Ligne à grande vitesse Paris-Marseille : environ 3 h 10 à 3 h 20 de trajet.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-HG-P09-B-020",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-HG-23",
+      "source": "Programme du cycle 3, arrêté du 17 juillet 2020, BO n° 31 du 30 juillet 2020 (version consolidée eduscol 2023), géographie CM2, thème 1 « Se déplacer », p. 74 (« les aménagements liés aux infrastructures de communication »)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le canal de Suez, en Égypte, permet aux bateaux de passer de la mer Méditerranée à la mer Rouge sans faire le tour de l'Afrique.",
+      "reponse": true,
+      "indice": "Regarde une carte : la Méditerranée et la mer Rouge sont très proches à cet endroit.",
+      "explication": "Le canal de Suez est un canal creusé pour raccourcir le voyage entre l'Europe et l'Asie.",
+      "verification": "Canal de Suez : ouvert en 1869, relie la mer Méditerranée à la mer Rouge.",
+      "statut": "relu"
+    }
+  ]
+}

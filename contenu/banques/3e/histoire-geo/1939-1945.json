@@ -1,0 +1,838 @@
+{
+  "plateau": {
+    "id": "3e-histoire-geo-1939-1945",
+    "titre": "1939-1945 : guerre d'anéantissement, France occupée",
+    "niveau": "3e",
+    "matiere": "histoire-geo",
+    "attendus": [
+      "3E-HG-03",
+      "3E-HG-04"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-HG-P03-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-HG-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La Deuxième Guerre mondiale, une guerre d'anéantissement » (p. 85)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel événement déclenche la guerre en Europe, en 1939 ?",
+      "choix": [
+        "L'invasion de la Pologne par l'Allemagne",
+        "L'attaque de Pearl Harbor",
+        "L'assassinat de l'archiduc à Sarajevo",
+        "L'armistice de Rethondes"
+      ],
+      "reponse": "L'invasion de la Pologne par l'Allemagne",
+      "indice": "C'est un pays voisin de l'Allemagne, à l'est.",
+      "explication": "Le 1er septembre 1939, l'Allemagne nazie envahit la Pologne. Le 3 septembre, le Royaume-Uni et la France lui déclarent la guerre.",
+      "verification": "Invasion de la Pologne : 1er septembre 1939 ; déclarations de guerre : 3 septembre 1939. Pearl Harbor : 1941 ; Sarajevo : 1914 ; Rethondes : 1940.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-N-002",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-HG-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La Deuxième Guerre mondiale, une guerre d'anéantissement » (p. 85)",
+      "consigne": "Écris l'année.",
+      "enonce": "En quelle année les États-Unis entrent-ils en guerre, après l'attaque japonaise de Pearl Harbor ?",
+      "reponse": "1941",
+      "reponsesAcceptees": [
+        "1941"
+      ],
+      "clavier": "chiffres",
+      "indice": "C'est entre l'invasion de la Pologne et le débarquement en Normandie.",
+      "explication": "Le 7 décembre 1941, le Japon attaque la base américaine de Pearl Harbor ; les États-Unis entrent alors dans la guerre.",
+      "verification": "Pearl Harbor : 7 décembre 1941.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La France défaite et occupée. Régime de Vichy, collaboration, Résistance » (p. 85)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans son appel du 18 juin 1940, le général de Gaulle invite les Français à continuer le combat.",
+      "reponse": true,
+      "indice": "Il parle depuis Londres, juste après la défaite.",
+      "explication": "Vrai : depuis Londres, le général de Gaulle appelle les Français à poursuivre la lutte contre l'Allemagne.",
+      "verification": "Appel du 18 juin 1940 diffusé par la BBC.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-HG-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La France défaite et occupée. Régime de Vichy, collaboration, Résistance » (p. 85)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qui dirige le régime de Vichy ?",
+      "choix": [
+        "Le maréchal Pétain",
+        "Le général de Gaulle",
+        "Georges Clemenceau",
+        "Léon Blum"
+      ],
+      "reponse": "Le maréchal Pétain",
+      "indice": "Il est le « vainqueur de Verdun » de 1916 ; il a 84 ans en 1940.",
+      "explication": "Le 10 juillet 1940, le Parlement donne les pleins pouvoirs au maréchal Pétain, qui dirige le régime de Vichy jusqu'en 1944.",
+      "verification": "Pleins pouvoirs à Pétain : 10 juillet 1940 ; Clemenceau : président du Conseil en 1918 ; Blum : Front populaire, 1936 ; de Gaulle : France libre.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-N-005",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-HG-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La France défaite et occupée. Régime de Vichy, collaboration, Résistance » (p. 85)",
+      "consigne": "Range chaque carte dans le bon bac.",
+      "bacs": [
+        "Vichy et collaboration",
+        "Résistance"
+      ],
+      "cartes": [
+        {
+          "texte": "Poignée de main de Montoire",
+          "bac": "Vichy et collaboration"
+        },
+        {
+          "texte": "Milice française",
+          "bac": "Vichy et collaboration"
+        },
+        {
+          "texte": "Statut des Juifs de 1940",
+          "bac": "Vichy et collaboration"
+        },
+        {
+          "texte": "Appel du 18 juin",
+          "bac": "Résistance"
+        },
+        {
+          "texte": "Maquis",
+          "bac": "Résistance"
+        },
+        {
+          "texte": "Journaux clandestins",
+          "bac": "Résistance"
+        }
+      ],
+      "indice": "Demande-toi qui sert l'occupant et qui lutte contre lui.",
+      "explication": "Montoire (1940), la Milice (1943) et le statut des Juifs (1940) relèvent du régime de Vichy et de la collaboration ; l'appel du 18 juin, les maquis et les journaux clandestins relèvent de la Résistance.",
+      "verification": "Montoire : 24 octobre 1940 ; loi portant statut des Juifs : 3 octobre 1940 (JO du 18 octobre) ; Milice : loi du 30 janvier 1943 ; appel : 18 juin 1940 ; maquis et presse clandestine : Résistance (programme : « Vichy négateur des valeurs républicaines »).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-N-006",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-HG-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La France défaite et occupée. Régime de Vichy, collaboration, Résistance » (p. 85)",
+      "consigne": "Range du plus ancien au plus récent (tous en 1940).",
+      "ordre": [
+        "Offensive allemande en France",
+        "Appel du général de Gaulle",
+        "Armistice signé par la France",
+        "Pleins pouvoirs à Pétain"
+      ],
+      "indice": "L'armistice vient quatre jours après l'appel.",
+      "explication": "Offensive allemande (10 mai), appel du 18 juin, armistice (22 juin), pleins pouvoirs à Pétain (10 juillet).",
+      "verification": "10 mai 1940 < 18 juin 1940 < 22 juin 1940 < 10 juillet 1940.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-N-007",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-HG-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La France défaite et occupée. Régime de Vichy, collaboration, Résistance » (p. 85)",
+      "consigne": "Relie chaque mot à sa définition.",
+      "paires": [
+        [
+          "Zone occupée",
+          "Nord et côte atlantique, occupés par l'armée allemande"
+        ],
+        [
+          "Zone libre",
+          "Sud de la France, non occupé en 1940"
+        ],
+        [
+          "Ligne de démarcation",
+          "Frontière entre les deux zones"
+        ],
+        [
+          "Vichy",
+          "Ville où siège le gouvernement de Pétain"
+        ]
+      ],
+      "indice": "La zone « libre » n'est pas occupée par l'armée allemande, au début.",
+      "explication": "Après l'armistice de 1940, la France est coupée en deux par la ligne de démarcation : zone occupée au nord et à l'ouest, zone libre au sud, où siège le gouvernement à Vichy.",
+      "verification": "Armistice du 22 juin 1940 ; zone sud occupée seulement à partir du 11 novembre 1942.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-N-008",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-HG-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La Deuxième Guerre mondiale, une guerre d'anéantissement » (p. 85)",
+      "consigne": "Écris l'année.",
+      "enonce": "En quelle année les Alliés débarquent-ils en Normandie ?",
+      "reponse": "1944",
+      "reponsesAcceptees": [
+        "1944"
+      ],
+      "clavier": "chiffres",
+      "indice": "C'est l'année de la Libération de Paris.",
+      "explication": "Le 6 juin 1944, les Alliés débarquent en Normandie : c'est le début de la libération de la France.",
+      "verification": "Débarquement : 6 juin 1944 ; libération de Paris : 25 août 1944.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-N-009",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La Deuxième Guerre mondiale, une guerre d'anéantissement » (p. 85)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La Seconde Guerre mondiale se déroule seulement en Europe.",
+      "reponse": false,
+      "indice": "Pense à Pearl Harbor et à Hiroshima.",
+      "explication": "Faux : c'est un conflit planétaire, qui touche l'Europe, l'Asie, l'Afrique et l'océan Pacifique.",
+      "verification": "Programme : « conflit planétaire » ; Pearl Harbor (Pacifique, 1941), Hiroshima (Japon, 1945).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-HG-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La Deuxième Guerre mondiale, une guerre d'anéantissement » (p. 85)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que veut dire le mot « génocide » ?",
+      "choix": [
+        "La destruction organisée d'un groupe de personnes à cause de ce qu'elles sont",
+        "Une guerre entre deux pays",
+        "Une bataille entre deux armées",
+        "Un traité de paix"
+      ],
+      "reponse": "La destruction organisée d'un groupe de personnes à cause de ce qu'elles sont",
+      "indice": "Le mot parle d'un groupe de personnes visé à cause de ce qu'il est.",
+      "explication": "Un génocide est la destruction organisée d'un groupe humain, visé à cause de ce qu'il est (son origine, sa religion…).",
+      "verification": "Convention de l'ONU de 1948 sur la prévention et la répression du crime de génocide : intention de détruire un groupe national, ethnique, racial ou religieux.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-HG-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La Deuxième Guerre mondiale, une guerre d'anéantissement » (p. 85)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quels groupes sont victimes de génocides pendant la Seconde Guerre mondiale ?",
+      "choix": [
+        "Les Juifs et les Tziganes",
+        "Les soldats allemands et italiens",
+        "Les marins britanniques",
+        "Les ouvriers américains"
+      ],
+      "reponse": "Les Juifs et les Tziganes",
+      "indice": "Ce sont des groupes visés par les nazis à cause de ce qu'ils sont.",
+      "explication": "Les nazis commettent le génocide des Juifs et celui des Tziganes.",
+      "verification": "Programme (p. 85) : « génocides des Juifs et des Tziganes ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-HG-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La Deuxième Guerre mondiale, une guerre d'anéantissement » (p. 85)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Comment appelle-t-on le génocide des Juifs d'Europe ?",
+      "choix": [
+        "La Shoah",
+        "Le Blitz",
+        "La Résistance",
+        "Le Front populaire"
+      ],
+      "reponse": "La Shoah",
+      "indice": "C'est un mot hébreu qui veut dire « catastrophe ».",
+      "explication": "Le génocide des Juifs d'Europe par les nazis s'appelle la Shoah.",
+      "verification": "Shoah : terme employé en France pour le génocide des Juifs ; Blitz : bombardements de Londres ; Front populaire : 1936.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-N-013",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-HG-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La Deuxième Guerre mondiale, une guerre d'anéantissement » (p. 85)",
+      "consigne": "Écris l'année.",
+      "enonce": "En quelle année le camp d'Auschwitz est-il libéré par l'armée soviétique ?",
+      "reponse": "1945",
+      "reponsesAcceptees": [
+        "1945"
+      ],
+      "clavier": "chiffres",
+      "indice": "C'est l'année de la fin de la guerre en Europe.",
+      "explication": "Le 27 janvier 1945, l'armée soviétique arrive à Auschwitz et libère les survivants.",
+      "verification": "Libération d'Auschwitz : 27 janvier 1945.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-N-014",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-HG-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La Deuxième Guerre mondiale, une guerre d'anéantissement » (p. 85)",
+      "consigne": "Range du plus ancien au plus récent.",
+      "ordre": [
+        "Invasion de la Pologne",
+        "Attaque de Pearl Harbor",
+        "Débarquement en Normandie",
+        "Capitulation de l'Allemagne",
+        "Bombe atomique sur Hiroshima"
+      ],
+      "indice": "Les deux derniers événements ont lieu en 1945.",
+      "explication": "Pologne (1939), Pearl Harbor (1941), débarquement (1944), capitulation allemande (8 mai 1945), Hiroshima (6 août 1945).",
+      "verification": "1 sept. 1939 < 7 déc. 1941 < 6 juin 1944 < 8 mai 1945 < 6 août 1945.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-N-015",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La France défaite et occupée. Régime de Vichy, collaboration, Résistance » (p. 85)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En 1940, toute la France est occupée par l'armée allemande.",
+      "reponse": false,
+      "indice": "La France est coupée en deux par une ligne de démarcation.",
+      "explication": "Faux : après l'armistice, le sud de la France reste en zone libre jusqu'en novembre 1942.",
+      "verification": "Armistice du 22 juin 1940 ; occupation de la zone sud : 11 novembre 1942.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-HG-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La France défaite et occupée. Régime de Vichy, collaboration, Résistance » (p. 85)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Par quelle devise le régime de Vichy remplace-t-il « Liberté, Égalité, Fraternité » ?",
+      "choix": [
+        "Travail, Famille, Patrie",
+        "Liberté, Travail, Patrie",
+        "Honneur, Famille, Victoire",
+        "Dieu, Roi, Patrie"
+      ],
+      "reponse": "Travail, Famille, Patrie",
+      "indice": "Cette devise ne parle plus de liberté.",
+      "explication": "Le régime de Vichy remplace la devise de la République par « Travail, Famille, Patrie » : il rejette les valeurs républicaines.",
+      "verification": "Devise de l'État français (1940-1944) ; programme : Vichy « négateur des valeurs républicaines ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-N-017",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-HG-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La France défaite et occupée. Régime de Vichy, collaboration, Résistance » (p. 85)",
+      "consigne": "Complète le texte avec les bons mots.",
+      "texte": "Après la défaite de 1940, le maréchal ___ dirige le régime installé à ___. Depuis Londres, le général ___ appelle à continuer le combat.",
+      "etiquettes": [
+        "Pétain",
+        "Vichy",
+        "de Gaulle",
+        "Clemenceau",
+        "Verdun"
+      ],
+      "reponses": [
+        "Pétain",
+        "Vichy",
+        "de Gaulle"
+      ],
+      "indice": "Le premier est un maréchal ; le deuxième est une ville d'eau du centre de la France.",
+      "explication": "Pétain dirige le régime de Vichy ; de Gaulle lance l'appel du 18 juin depuis Londres.",
+      "verification": "Pleins pouvoirs à Pétain à Vichy : 10 juillet 1940 ; appel de Londres : 18 juin 1940.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-HG-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La France défaite et occupée. Régime de Vichy, collaboration, Résistance » (p. 85)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que veut dire « collaboration » sous l'Occupation ?",
+      "choix": [
+        "Coopérer avec l'occupant allemand",
+        "Combattre l'occupant dans la clandestinité",
+        "Quitter la France pour Londres",
+        "Voter pour le Front populaire"
+      ],
+      "reponse": "Coopérer avec l'occupant allemand",
+      "indice": "Le mot veut dire « travailler avec ».",
+      "explication": "Collaborer, c'est coopérer avec l'occupant allemand. Pétain engage le régime de Vichy dans cette voie après Montoire, en octobre 1940.",
+      "verification": "Rencontre de Montoire : 24 octobre 1940.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-N-019",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La France défaite et occupée. Régime de Vichy, collaboration, Résistance » (p. 85)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les résistants sont des civils et des militaires qui luttent contre l'occupant et contre Vichy.",
+      "reponse": true,
+      "indice": "Ils n'ont pas tous le même métier.",
+      "explication": "Vrai : la Résistance est militaire et civile, en France comme à l'extérieur.",
+      "verification": "Programme (p. 85) : « Résistance militaire et civile ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-HG-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La France défaite et occupée. Régime de Vichy, collaboration, Résistance » (p. 85)",
+      "consigne": "Écris l'année.",
+      "enonce": "En quelle année l'armée française est-elle battue et signe-t-elle l'armistice avec l'Allemagne ?",
+      "reponse": "1940",
+      "reponsesAcceptees": [
+        "1940"
+      ],
+      "clavier": "chiffres",
+      "indice": "C'est l'année de l'appel du général de Gaulle.",
+      "explication": "L'armée allemande attaque le 10 mai 1940 ; l'armistice est signé le 22 juin 1940.",
+      "verification": "Offensive : 10 mai 1940 ; armistice de Rethondes : 22 juin 1940.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La Deuxième Guerre mondiale, une guerre d'anéantissement » (p. 85)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Treblinka est…",
+      "choix": [
+        "Un centre de mise à mort",
+        "Une prison du régime de Vichy",
+        "Un camp de concentration ouvert en 1933",
+        "Une bataille de 1942"
+      ],
+      "reponse": "Un centre de mise à mort",
+      "indice": "Il est construit en 1942, en pleine guerre, en Pologne occupée.",
+      "explication": "Treblinka est un centre de mise à mort, créé par les nazis pour exterminer les Juifs d'Europe.",
+      "verification": "Fiche (erreur classique 03) : Treblinka et Sobibor, centres de mise à mort ; Dachau, camp de concentration ouvert en 1933. Treblinka II : en activité à partir de juillet 1942.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-B-002",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La Deuxième Guerre mondiale, une guerre d'anéantissement » (p. 85)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dachau est un centre de mise à mort.",
+      "reponse": false,
+      "indice": "Il a ouvert dès 1933, bien avant la guerre.",
+      "explication": "Faux : Dachau est un camp de concentration, ouvert en 1933. Les centres de mise à mort (Treblinka, Sobibor…) sont créés plus tard, en pleine guerre.",
+      "verification": "Dachau : ouvert en mars 1933, camp de concentration.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La Deuxième Guerre mondiale, une guerre d'anéantissement » (p. 85)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel lieu est à la fois un camp de concentration et un centre de mise à mort ?",
+      "choix": [
+        "Auschwitz-Birkenau",
+        "Dachau",
+        "Treblinka",
+        "Sobibor"
+      ],
+      "reponse": "Auschwitz-Birkenau",
+      "indice": "C'est le plus grand complexe de camps nazis.",
+      "explication": "Auschwitz-Birkenau est à la fois un camp de concentration et un centre de mise à mort.",
+      "verification": "Fiche : Dachau = camp de concentration ; Treblinka, Sobibor = centres de mise à mort ; Auschwitz-Birkenau = les deux.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La Deuxième Guerre mondiale, une guerre d'anéantissement » (p. 85)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi la bataille de Stalingrad (1942-1943) est-elle un tournant de la guerre ?",
+      "choix": [
+        "L'armée allemande y subit une grande défaite et recule ensuite vers l'ouest",
+        "Les Alliés y débarquent pour la première fois",
+        "Le Japon y capitule",
+        "L'URSS y signe un pacte avec l'Allemagne"
+      ],
+      "reponse": "L'armée allemande y subit une grande défaite et recule ensuite vers l'ouest",
+      "indice": "Pense à celui qui gagne à Stalingrad : l'URSS.",
+      "explication": "À Stalingrad, l'armée soviétique bat l'armée allemande, qui recule ensuite.",
+      "verification": "Bataille de Stalingrad : août 1942 - 2 février 1943, victoire soviétique ; pacte germano-soviétique : août 1939.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-HG-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La Deuxième Guerre mondiale, une guerre d'anéantissement » (p. 85)",
+      "consigne": "Écris l'année.",
+      "enonce": "En quelle année se termine la bataille de Stalingrad, par une victoire soviétique ?",
+      "reponse": "1943",
+      "reponsesAcceptees": [
+        "1943"
+      ],
+      "clavier": "chiffres",
+      "indice": "La bataille dure de l'été 1942 jusqu'au début de l'année suivante.",
+      "explication": "La bataille se termine le 2 février 1943.",
+      "verification": "Fin de la bataille de Stalingrad : 2 février 1943.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-B-006",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La Deuxième Guerre mondiale, une guerre d'anéantissement » (p. 85)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "À la conférence de Wannsee, en 1942, des responsables nazis organisent l'extermination des Juifs d'Europe.",
+      "reponse": true,
+      "indice": "La réunion a lieu près de Berlin, en janvier.",
+      "explication": "Vrai : le 20 janvier 1942, des responsables nazis se réunissent à Wannsee pour coordonner la « solution finale ».",
+      "verification": "Conférence de Wannsee : 20 janvier 1942.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-B-007",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-HG-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La Deuxième Guerre mondiale, une guerre d'anéantissement » (p. 85)",
+      "consigne": "Relie chaque événement à son année.",
+      "paires": [
+        [
+          "Pacte germano-soviétique",
+          "1939"
+        ],
+        [
+          "Invasion de l'URSS par l'Allemagne",
+          "1941"
+        ],
+        [
+          "Fin de la bataille de Stalingrad",
+          "1943"
+        ],
+        [
+          "Débarquement en Normandie",
+          "1944"
+        ],
+        [
+          "Bombe atomique sur Hiroshima",
+          "1945"
+        ]
+      ],
+      "indice": "L'Allemagne attaque l'URSS deux ans après avoir signé un pacte avec elle.",
+      "explication": "Pacte germano-soviétique (1939), invasion de l'URSS (1941), fin de Stalingrad (1943), débarquement (1944), Hiroshima (1945).",
+      "verification": "23 août 1939 ; 22 juin 1941 ; 2 février 1943 ; 6 juin 1944 ; 6 août 1945.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-B-008",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-HG-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La Deuxième Guerre mondiale, une guerre d'anéantissement » (p. 85)",
+      "consigne": "Range du plus ancien au plus récent.",
+      "ordre": [
+        "Pacte germano-soviétique",
+        "Invasion de la Pologne",
+        "Invasion de l'URSS",
+        "Victoire soviétique à Stalingrad",
+        "Libération du camp d'Auschwitz"
+      ],
+      "indice": "Le pacte précède de quelques jours l'invasion de la Pologne.",
+      "explication": "Pacte (23 août 1939), Pologne (1er septembre 1939), invasion de l'URSS (juin 1941), fin de Stalingrad (février 1943), Auschwitz (janvier 1945).",
+      "verification": "23 août 1939 < 1 sept. 1939 < 22 juin 1941 < 2 fév. 1943 < 27 janv. 1945.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La Deuxième Guerre mondiale, une guerre d'anéantissement » (p. 85)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle armée libère le camp d'Auschwitz le 27 janvier 1945 ?",
+      "choix": [
+        "L'armée soviétique",
+        "L'armée américaine",
+        "L'armée britannique",
+        "L'armée française"
+      ],
+      "reponse": "L'armée soviétique",
+      "indice": "Auschwitz est en Pologne, à l'est de l'Allemagne.",
+      "explication": "Auschwitz est libéré par l'armée soviétique, qui avance depuis l'est.",
+      "verification": "27 janvier 1945 : l'Armée rouge arrive à Auschwitz.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La Deuxième Guerre mondiale, une guerre d'anéantissement » (p. 85)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quels pays forment l'Axe pendant la Seconde Guerre mondiale ?",
+      "choix": [
+        "Allemagne, Italie, Japon",
+        "France, Royaume-Uni, États-Unis",
+        "Allemagne, URSS, Japon",
+        "URSS, Chine, Pologne"
+      ],
+      "reponse": "Allemagne, Italie, Japon",
+      "indice": "Ce sont les trois grandes puissances qui s'opposent aux Alliés.",
+      "explication": "L'Axe réunit l'Allemagne nazie, l'Italie fasciste et le Japon.",
+      "verification": "Pacte tripartite : 27 septembre 1940 (Allemagne, Italie, Japon).",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La France défaite et occupée. Régime de Vichy, collaboration, Résistance » (p. 85)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qui, envoyé par de Gaulle, unifie la Résistance en France et réunit le Conseil national de la Résistance ?",
+      "choix": [
+        "Jean Moulin",
+        "Philippe Pétain",
+        "Pierre Laval",
+        "Léon Blum"
+      ],
+      "reponse": "Jean Moulin",
+      "indice": "Il est préfet avant la guerre et rejoint de Gaulle à Londres.",
+      "explication": "Jean Moulin, envoyé par de Gaulle, unifie les mouvements de résistance ; le Conseil national de la Résistance se réunit en mai 1943.",
+      "verification": "Première réunion du CNR sous la présidence de Jean Moulin : 27 mai 1943.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-B-012",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-HG-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La France défaite et occupée. Régime de Vichy, collaboration, Résistance » (p. 85)",
+      "consigne": "Écris l'année.",
+      "enonce": "En quelle année est créé le Conseil national de la Résistance ?",
+      "reponse": "1943",
+      "reponsesAcceptees": [
+        "1943"
+      ],
+      "clavier": "chiffres",
+      "indice": "C'est un an avant le débarquement en Normandie.",
+      "explication": "Le CNR se réunit pour la première fois le 27 mai 1943.",
+      "verification": "Première réunion du CNR : 27 mai 1943.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La France défaite et occupée. Régime de Vichy, collaboration, Résistance » (p. 85)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le Service du travail obligatoire (1943) envoie des jeunes Français travailler en Allemagne.",
+      "reponse": true,
+      "indice": "Beaucoup de jeunes qui refusent partent dans les maquis.",
+      "explication": "Vrai : le STO oblige des jeunes Français à partir travailler en Allemagne ; beaucoup le refusent et rejoignent les maquis.",
+      "verification": "Loi du 16 février 1943 instituant le STO.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La France défaite et occupée. Régime de Vichy, collaboration, Résistance » (p. 85)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que se passe-t-il à Montoire, le 24 octobre 1940 ?",
+      "choix": [
+        "Pétain rencontre Hitler et engage la France dans la collaboration",
+        "De Gaulle lance son appel",
+        "La France signe l'armistice",
+        "Les Alliés débarquent"
+      ],
+      "reponse": "Pétain rencontre Hitler et engage la France dans la collaboration",
+      "indice": "Un maréchal français et le chef de l'Allemagne se serrent la main.",
+      "explication": "À Montoire, Pétain rencontre Hitler : le régime de Vichy s'engage dans la collaboration.",
+      "verification": "Montoire : 24 octobre 1940 ; appel : 18 juin 1940 ; armistice : 22 juin 1940 ; débarquement : 6 juin 1944.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-B-015",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-HG-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La France défaite et occupée. Régime de Vichy, collaboration, Résistance » (p. 85)",
+      "consigne": "Écris l'année.",
+      "enonce": "En quelle année l'armée allemande occupe-t-elle aussi la zone sud ?",
+      "reponse": "1942",
+      "reponsesAcceptees": [
+        "1942"
+      ],
+      "clavier": "chiffres",
+      "indice": "C'est après le débarquement allié en Afrique du Nord, à l'automne.",
+      "explication": "Le 11 novembre 1942, les Allemands envahissent la zone libre.",
+      "verification": "Invasion de la zone sud : 11 novembre 1942.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-B-016",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-HG-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La France défaite et occupée. Régime de Vichy, collaboration, Résistance » (p. 85)",
+      "consigne": "Range du plus ancien au plus récent.",
+      "ordre": [
+        "Rencontre de Montoire",
+        "Manifestation d'étudiants à Paris le 11 novembre",
+        "Rafle du Vél' d'Hiv",
+        "Occupation de la zone sud",
+        "Création de la Milice"
+      ],
+      "indice": "Deux de ces événements ont lieu en 1940, et la Milice vient en dernier.",
+      "explication": "Montoire (octobre 1940), manifestation des étudiants (novembre 1940), rafle du Vél' d'Hiv (juillet 1942), occupation de la zone sud (novembre 1942), Milice (janvier 1943).",
+      "verification": "24 oct. 1940 (Montoire) < 11 nov. 1940 (manifestation des étudiants) < 16-17 juil. 1942 (Vél' d'Hiv) < 11 nov. 1942 (zone sud) < 30 janv. 1943 (loi créant la Milice).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-B-017",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-HG-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La France défaite et occupée. Régime de Vichy, collaboration, Résistance » (p. 85)",
+      "consigne": "Dans quelle zone se trouve chaque ville, d'après l'armistice de juin 1940 ?",
+      "bacs": [
+        "Zone occupée",
+        "Zone libre"
+      ],
+      "cartes": [
+        {
+          "texte": "Paris",
+          "bac": "Zone occupée"
+        },
+        {
+          "texte": "Bordeaux",
+          "bac": "Zone occupée"
+        },
+        {
+          "texte": "Rouen",
+          "bac": "Zone occupée"
+        },
+        {
+          "texte": "Vichy",
+          "bac": "Zone libre"
+        },
+        {
+          "texte": "Marseille",
+          "bac": "Zone libre"
+        },
+        {
+          "texte": "Toulouse",
+          "bac": "Zone libre"
+        }
+      ],
+      "indice": "La zone occupée est au nord et le long de l'océan Atlantique.",
+      "explication": "Paris, Bordeaux et Rouen sont en zone occupée ; Vichy, Marseille et Toulouse en zone libre (sud).",
+      "verification": "Convention d'armistice du 22 juin 1940 : zone occupée au nord et sur toute la façade atlantique (la ligne longe à l'est l'axe Angoulême-Bordeaux, Bordeaux est donc occupée) ; Vichy, Toulouse, Marseille au sud de la ligne (Chemins de mémoire, « La ligne de démarcation »).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La France défaite et occupée. Régime de Vichy, collaboration, Résistance » (p. 85)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qui sont les « maquisards » ?",
+      "choix": [
+        "Des résistants qui se cachent dans des régions peu accessibles",
+        "Des soldats du régime de Vichy",
+        "Des policiers de la Milice",
+        "Des soldats allemands en France"
+      ],
+      "reponse": "Des résistants qui se cachent dans des régions peu accessibles",
+      "indice": "Le mot « maquis » désigne un lieu sauvage où l'on peut se cacher.",
+      "explication": "Les maquisards sont des résistants qui se cachent et agissent depuis des lieux peu accessibles (montagnes, forêts). Beaucoup rejoignent les maquis pour éviter le STO.",
+      "verification": "Maquis : développement en 1943 avec le STO.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-B-019",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La France défaite et occupée. Régime de Vichy, collaboration, Résistance » (p. 85)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En juillet 1942, la police française arrête des milliers de Juifs à Paris lors de la rafle du Vél' d'Hiv.",
+      "reponse": true,
+      "indice": "Cette rafle est organisée avec l'accord du régime de Vichy.",
+      "explication": "Vrai : les 16 et 17 juillet 1942, la police française arrête à Paris des milliers de Juifs, qui sont ensuite déportés.",
+      "verification": "Rafle du Vél' d'Hiv : 16-17 juillet 1942, menée par la police française.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P03-B-020",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, histoire, thème 1, « La Deuxième Guerre mondiale, une guerre d'anéantissement » (p. 85)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le 2 septembre 1945, la capitulation du Japon met fin à la Seconde Guerre mondiale.",
+      "reponse": true,
+      "indice": "Elle a lieu près de quatre mois après la fin de la guerre en Europe.",
+      "explication": "Vrai : le Japon signe sa capitulation le 2 septembre 1945, ce qui termine la guerre dans le monde entier.",
+      "verification": "Capitulation allemande : 8 mai 1945 ; capitulation japonaise : 2 septembre 1945.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    }
+  ]
+}

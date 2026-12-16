@@ -1,0 +1,1453 @@
+{
+  "plateau": {
+    "id": "cm2-sciences-techno-concevoir-malin",
+    "titre": "Concevoir malin",
+    "niveau": "cm2",
+    "matiere": "sciences-techno",
+    "attendus": [
+      "CM2-ST-53",
+      "CM2-ST-54",
+      "CM2-ST-55",
+      "CM2-ST-56",
+      "CM2-ST-57",
+      "CM2-ST-58"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-ST-P10-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-55",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une fenêtre doit laisser passer la lumière, être dure et empêcher l'eau d'entrer. Quel matériau choisit-on pour la vitre ?",
+      "indice": "Il faut pouvoir voir à travers.",
+      "explication": "Le verre est transparent, dur et imperméable : il convient à une vitre. Le bois, le carton et le tissu ne laissent pas voir à travers.",
+      "verification": "Propriétés demandées : transparent, dur, imperméable ; seul le verre les réunit parmi les choix.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "le verre",
+        "le bois",
+        "le carton",
+        "le tissu"
+      ],
+      "reponse": "le verre"
+    },
+    {
+      "id": "CM2-ST-P10-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-55",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On fabrique des bottes pour marcher dans les flaques. Il faut un matériau imperméable et souple. Lequel choisit-on ?",
+      "indice": "Pense à ce qui ne laisse pas passer l'eau.",
+      "explication": "Le caoutchouc est imperméable et souple. Le papier, le coton et la laine absorbent l'eau.",
+      "verification": "Imperméable + souple : caoutchouc ; papier, coton et laine s'imbibent d'eau.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "le caoutchouc",
+        "le papier",
+        "le coton",
+        "la laine"
+      ],
+      "reponse": "le caoutchouc"
+    },
+    {
+      "id": "CM2-ST-P10-N-003",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-ST-54",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation »",
+      "consigne": "Relie chaque élément à son partenaire.",
+      "indice": "Cherche la propriété qui répond à chaque besoin.",
+      "explication": "Chaque contrainte demande une propriété du matériau : imperméable pour rester sec, léger pour porter, transparent pour la lumière, résistant aux chocs pour ne pas casser.",
+      "verification": "Chaque propriété correspond à un seul besoin de la liste.",
+      "statut": "relu",
+      "paires": [
+        [
+          "Rester sec sous la pluie",
+          "imperméable"
+        ],
+        [
+          "Être facile à porter",
+          "léger"
+        ],
+        [
+          "Laisser passer la lumière",
+          "transparent"
+        ],
+        [
+          "Ne pas casser quand on tape dessus",
+          "résistant aux chocs"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P10-N-004",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-55",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation »",
+      "consigne": "Range chaque matériau : souple ou rigide ?",
+      "indice": "Un matériau souple se plie facilement.",
+      "explication": "L'élastique, le tissu et l'éponge se plient ou se déforment. Le verre, le bois et le fer gardent leur forme.",
+      "verification": "Matériaux souples : élastique, tissu, éponge ; rigides : verre, bois, fer.",
+      "statut": "relu",
+      "bacs": [
+        "Souple",
+        "Rigide"
+      ],
+      "cartes": [
+        {
+          "texte": "un élastique",
+          "bac": "Souple"
+        },
+        {
+          "texte": "un tissu",
+          "bac": "Souple"
+        },
+        {
+          "texte": "une éponge",
+          "bac": "Souple"
+        },
+        {
+          "texte": "le verre",
+          "bac": "Rigide"
+        },
+        {
+          "texte": "le bois",
+          "bac": "Rigide"
+        },
+        {
+          "texte": "une barre de fer",
+          "bac": "Rigide"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P10-N-005",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-55",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "On peut choisir le papier pour fabriquer une gourde, parce que le papier est imperméable.",
+      "indice": "Que devient une feuille de papier quand on la mouille ?",
+      "explication": "Faux : le papier absorbe l'eau et se déchire. Il n'est pas imperméable, donc il ne convient pas pour une gourde.",
+      "verification": "Le papier s'imbibe d'eau : il n'est pas imperméable.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P10-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-54",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une lampe frontale doit éclairer toute la nuit sans qu'on change ses piles. Quelle contrainte veut-on respecter ?",
+      "indice": "Pense au temps pendant lequel la lampe fonctionne.",
+      "explication": "Éclairer longtemps sans recharger ni changer les piles, c'est une question d'autonomie.",
+      "verification": "Autonomie = durée de fonctionnement sans recharge.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "l'autonomie",
+        "l'imperméabilité",
+        "la transparence",
+        "la couleur"
+      ],
+      "reponse": "l'autonomie"
+    },
+    {
+      "id": "CM2-ST-P10-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-54",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une tente doit être légère et imperméable. Quel matériau respecte ces deux contraintes ?",
+      "indice": "Il faut pouvoir la porter et rester au sec.",
+      "explication": "Une toile enduite est légère et ne laisse pas passer l'eau. Le béton et la pierre sont lourds ; le carton se détrempe.",
+      "verification": "Léger + imperméable : toile enduite ; béton et pierre trop lourds ; carton absorbe l'eau.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "une toile enduite de plastique",
+        "le béton",
+        "le carton",
+        "la pierre"
+      ],
+      "reponse": "une toile enduite de plastique"
+    },
+    {
+      "id": "CM2-ST-P10-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-54",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'autonomie d'un robot, c'est le temps pendant lequel il fonctionne avec sa batterie sans être rechargé.",
+      "indice": "Autonomie veut dire « qui se débrouille tout seul ».",
+      "explication": "Vrai : plus l'autonomie est grande, plus le robot fonctionne longtemps avant d'être rechargé.",
+      "verification": "Définition de l'autonomie d'un objet alimenté par batterie ou pile.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P10-N-009",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-54",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation »",
+      "consigne": "Quelle contrainte chaque situation demande-t-elle de respecter ?",
+      "indice": "Relis chaque phrase : que faut-il surtout respecter ?",
+      "explication": "Garder les pieds au sec et protéger de la pluie : imperméabilité. Tenir longtemps sans recharge : autonomie. Se porter sans fatigue ou voler : poids.",
+      "verification": "Trois contraintes : poids, imperméabilité, autonomie.",
+      "statut": "relu",
+      "bacs": [
+        "Poids",
+        "Imperméabilité",
+        "Autonomie"
+      ],
+      "cartes": [
+        {
+          "texte": "Le sac à dos doit se porter toute la journée sans fatigue",
+          "bac": "Poids"
+        },
+        {
+          "texte": "Les chaussures doivent garder les pieds au sec",
+          "bac": "Imperméabilité"
+        },
+        {
+          "texte": "Le téléphone doit tenir toute la journée sans être branché",
+          "bac": "Autonomie"
+        },
+        {
+          "texte": "La veste doit protéger de la pluie",
+          "bac": "Imperméabilité"
+        },
+        {
+          "texte": "La trottinette électrique doit rouler longtemps avant la recharge",
+          "bac": "Autonomie"
+        },
+        {
+          "texte": "Le cerf-volant doit être assez léger pour monter dans le ciel",
+          "bac": "Poids"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P10-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-53",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On compare deux solutions pour porter des courses : un sac en tissu réutilisé pendant des années et un sac en plastique jeté après un seul usage. Laquelle produit le moins de déchets ?",
+      "indice": "Compte le nombre de sacs jetés au bout d'un an.",
+      "explication": "Le sac en tissu sert de nombreuses fois : on jette beaucoup moins de sacs.",
+      "verification": "Un objet réutilisé longtemps produit moins de déchets qu'un objet à usage unique.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "le sac en tissu réutilisé",
+        "le sac en plastique jeté après un seul usage"
+      ],
+      "reponse": "le sac en tissu réutilisé"
+    },
+    {
+      "id": "CM2-ST-P10-N-011",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-58",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Utiliser une gourde réutilisable produit moins de déchets que boire dans des bouteilles en plastique jetables.",
+      "indice": "Combien de bouteilles jette-t-on en un an avec chaque solution ?",
+      "explication": "Vrai : la gourde sert des centaines de fois, alors qu'une bouteille jetable finit à la poubelle ou au recyclage après un seul usage.",
+      "verification": "Réutiliser un même objet évite d'en fabriquer et d'en jeter beaucoup.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P10-N-012",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-53",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation »",
+      "consigne": "Pour l'environnement, cette solution est-elle plutôt favorable ou moins favorable ?",
+      "indice": "Un objet utilisé longtemps produit moins de déchets.",
+      "explication": "On réutilise, on recharge ou on répare : moins de déchets et moins d'objets à fabriquer. Les objets jetés après un usage créent beaucoup de déchets.",
+      "verification": "Critère : la quantité de déchets produite pour le même service rendu.",
+      "statut": "relu",
+      "bacs": [
+        "Plutôt favorable",
+        "Moins favorable"
+      ],
+      "cartes": [
+        {
+          "texte": "une gourde réutilisable",
+          "bac": "Plutôt favorable"
+        },
+        {
+          "texte": "des piles rechargeables",
+          "bac": "Plutôt favorable"
+        },
+        {
+          "texte": "réparer un jouet cassé",
+          "bac": "Plutôt favorable"
+        },
+        {
+          "texte": "un gobelet en plastique jeté après un seul usage",
+          "bac": "Moins favorable"
+        },
+        {
+          "texte": "une assiette en plastique jetable",
+          "bac": "Moins favorable"
+        },
+        {
+          "texte": "jeter un jouet réparable",
+          "bac": "Moins favorable"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P10-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-56",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un refuge de haute montagne n'est relié à aucun réseau électrique. Pour avoir de l'électricité, quelle énergie disponible sur place peut-il exploiter ?",
+      "indice": "Cherche ce qui est déjà là, en altitude, sans fil ni tuyau.",
+      "explication": "En montagne, le Soleil est très présent : des panneaux solaires transforment sa lumière en électricité. Les autres solutions demandent un réseau ou une centrale.",
+      "verification": "Panneau solaire photovoltaïque : lumière du Soleil → électricité.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "l'énergie du Soleil, avec des panneaux solaires",
+        "l'énergie d'une centrale à charbon",
+        "l'énergie d'un oléoduc",
+        "l'énergie du réseau de la ville"
+      ],
+      "reponse": "l'énergie du Soleil, avec des panneaux solaires"
+    },
+    {
+      "id": "CM2-ST-P10-N-014",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-ST-56",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation »",
+      "consigne": "Relie chaque élément à son partenaire.",
+      "indice": "Pour chaque énergie, cherche l'objet qui sait l'utiliser.",
+      "explication": "Le panneau solaire utilise le Soleil, l'éolienne le vent, le barrage l'eau qui tombe, le poêle le bois qui brûle.",
+      "verification": "Chaque objet exploite une énergie disponible : lumière, vent, eau, bois.",
+      "statut": "relu",
+      "paires": [
+        [
+          "le Soleil",
+          "un panneau solaire"
+        ],
+        [
+          "le vent",
+          "une éolienne"
+        ],
+        [
+          "une chute d'eau",
+          "un barrage hydroélectrique"
+        ],
+        [
+          "le bois",
+          "un poêle à bois"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P10-N-015",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-56",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une éolienne transforme l'énergie du vent en énergie électrique.",
+      "indice": "Les pales tournent quand il y a du vent.",
+      "explication": "Vrai : le vent fait tourner les pales ; ce mouvement est converti en électricité.",
+      "verification": "Énergie cinétique du vent → énergie électrique (voir CM2-ST-17).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P10-N-016",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-ST-57",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation »",
+      "consigne": "Remets les étapes dans l'ordre.",
+      "indice": "Cela commence avant la fabrication et finit quand l'objet ne sert plus.",
+      "explication": "Le cycle de vie d'un objet va des matières premières à la fin de vie : extraction, fabrication, transport, utilisation, recyclage ou déchet.",
+      "verification": "Étapes du cycle de vie d'un objet technique : matières premières, fabrication, transport, utilisation, fin de vie.",
+      "statut": "relu",
+      "ordre": [
+        "On extrait les matières premières du sol",
+        "On fabrique le vélo dans une usine",
+        "On transporte le vélo jusqu'au magasin",
+        "On roule avec le vélo pendant des années",
+        "On recycle ou on jette le vélo usagé"
+      ]
+    },
+    {
+      "id": "CM2-ST-P10-N-017",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-ST-57",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation »",
+      "consigne": "Remets les étapes dans l'ordre.",
+      "indice": "Ici, on suit la vie d'une bouteille après son utilisation.",
+      "explication": "Après l'utilisation, la bouteille est triée, récupérée, broyée et fondue : le plastique sert à fabriquer un nouvel objet.",
+      "verification": "Recyclage : tri, collecte, broyage, fusion, fabrication d'un nouvel objet.",
+      "statut": "relu",
+      "ordre": [
+        "On boit l'eau de la bouteille en plastique",
+        "On met la bouteille vide dans le bac de tri",
+        "Le centre de tri récupère la bouteille",
+        "La bouteille est broyée puis fondue",
+        "On fabrique un nouvel objet avec ce plastique"
+      ]
+    },
+    {
+      "id": "CM2-ST-P10-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-57",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À quelle étape du cycle de vie d'un smartphone correspond le fait de l'apporter à un point de collecte pour récupérer ses métaux ?",
+      "indice": "On n'utilise plus l'objet.",
+      "explication": "Quand l'objet ne sert plus, on le recycle ou on le jette : c'est la fin de vie.",
+      "verification": "Collecte et recyclage = dernière étape du cycle de vie.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "la fin de vie",
+        "la fabrication",
+        "l'utilisation",
+        "l'extraction des matières premières"
+      ],
+      "reponse": "la fin de vie"
+    },
+    {
+      "id": "CM2-ST-P10-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-58",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un jouet est cassé. Quel choix produit le moins de déchets ?",
+      "indice": "Pense au nombre d'objets jetés et fabriqués.",
+      "explication": "Réparer permet de continuer à utiliser le jouet : on ne jette rien et on ne fabrique pas de jouet neuf.",
+      "verification": "Réparer prolonge l'utilisation et évite déchet et fabrication.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "le réparer",
+        "le jeter",
+        "en acheter un neuf et jeter l'ancien",
+        "en acheter deux neufs et jeter l'ancien"
+      ],
+      "reponse": "le réparer"
+    },
+    {
+      "id": "CM2-ST-P10-N-020",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-ST-55",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation »",
+      "consigne": "Complète chaque phrase avec le bon mot.",
+      "indice": "Pense à la lumière : passe-t-elle ou non ?",
+      "explication": "Un volet sert à cacher la lumière : on choisit un matériau opaque. Une vitre doit laisser passer la lumière : on choisit un matériau transparent.",
+      "verification": "Opaque : ne laisse pas passer la lumière ; transparent : la laisse passer.",
+      "statut": "relu",
+      "texte": "Un volet doit cacher la lumière : on choisit un matériau ___. Une vitre doit laisser passer la lumière : on choisit un matériau ___.",
+      "etiquettes": [
+        "opaque",
+        "transparent",
+        "souple"
+      ],
+      "reponses": [
+        "opaque",
+        "transparent"
+      ]
+    },
+    {
+      "id": "CM2-ST-P10-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-55",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation » ; au-delà du socle (proposition du PO : la fiche CM2 sciences et technologie n'a pas de ligne « Au-delà » pour ces attendus)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une gourde de randonnée doit être légère, étanche et ne pas casser si elle tombe. Quel matériau convient le mieux ?",
+      "indice": "Élimine ce qui se casse ou ce qui absorbe l'eau.",
+      "explication": "Le plastique rigide est léger, étanche et résiste aux chutes. Le verre et la porcelaine cassent ; le papier absorbe l'eau.",
+      "verification": "Trois contraintes : léger, étanche, résistant aux chocs ; seul le plastique rigide les respecte toutes.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "un plastique rigide",
+        "le verre",
+        "la porcelaine",
+        "le papier"
+      ],
+      "reponse": "un plastique rigide"
+    },
+    {
+      "id": "CM2-ST-P10-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-55",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation » ; au-delà du socle (proposition du PO : la fiche CM2 sciences et technologie n'a pas de ligne « Au-delà » pour ces attendus)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un casque de vélo doit être léger et protéger la tête en cas de choc. Quelle solution convient le mieux ?",
+      "indice": "La mousse sert à amortir.",
+      "explication": "La coque rigide résiste au choc et la mousse l'amortit, avec un poids faible. Le verre et la céramique cassent ; le papier se déchire.",
+      "verification": "Contraintes : léger, résistant, amortissant.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "une coque en plastique rigide doublée de mousse",
+        "une coque en verre",
+        "une coque en céramique fine",
+        "une coque en papier"
+      ],
+      "reponse": "une coque en plastique rigide doublée de mousse"
+    },
+    {
+      "id": "CM2-ST-P10-B-003",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-ST-55",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation » ; au-delà du socle (proposition du PO : la fiche CM2 sciences et technologie n'a pas de ligne « Au-delà » pour ces attendus)",
+      "consigne": "Range chaque matériau : flotte-t-il ou coule-t-il dans l'eau ?",
+      "indice": "Pense à ce qu'on met dans une bouée, et à ce qu'on met dans une ancre.",
+      "explication": "Le liège, le polystyrène et le pin flottent : ils conviennent pour une bouée. Le fer, le caillou et le verre coulent.",
+      "verification": "Liège, polystyrène et pin (bois peu dense) flottent ; fer, pierre et verre coulent.",
+      "statut": "relu",
+      "bacs": [
+        "Flotte",
+        "Coule"
+      ],
+      "cartes": [
+        {
+          "texte": "un bouchon de liège",
+          "bac": "Flotte"
+        },
+        {
+          "texte": "un morceau de polystyrène",
+          "bac": "Flotte"
+        },
+        {
+          "texte": "une planche de pin",
+          "bac": "Flotte"
+        },
+        {
+          "texte": "un clou en fer",
+          "bac": "Coule"
+        },
+        {
+          "texte": "un caillou",
+          "bac": "Coule"
+        },
+        {
+          "texte": "une bille de verre",
+          "bac": "Coule"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P10-B-004",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-ST-57",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation » ; au-delà du socle (proposition du PO : la fiche CM2 sciences et technologie n'a pas de ligne « Au-delà » pour ces attendus)",
+      "consigne": "Remets les étapes dans l'ordre.",
+      "indice": "Le fer vient du sol avant d'être de l'acier.",
+      "explication": "Du minerai de fer on fait l'acier, puis la casserole ; elle est transportée, utilisée, puis triée ; son acier peut être fondu et réutilisé.",
+      "verification": "Cycle de vie : extraction, fabrication du matériau, fabrication de l'objet, transport, utilisation, tri, recyclage.",
+      "statut": "relu",
+      "ordre": [
+        "On extrait le minerai de fer",
+        "On fabrique l'acier dans une usine",
+        "On fabrique la casserole",
+        "On transporte la casserole jusqu'au magasin",
+        "On cuisine avec la casserole pendant des années",
+        "On apporte la casserole usagée au centre de tri",
+        "L'acier est fondu pour fabriquer de nouveaux objets"
+      ]
+    },
+    {
+      "id": "CM2-ST-P10-B-005",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-ST-57",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation » ; au-delà du socle (proposition du PO : la fiche CM2 sciences et technologie n'a pas de ligne « Au-delà » pour ces attendus)",
+      "consigne": "Remets les étapes dans l'ordre.",
+      "indice": "L'usine vient après l'extraction et avant le transport.",
+      "explication": "Les étapes se suivent : matières premières, fabrication, transport, utilisation, collecte, récupération des métaux.",
+      "verification": "Ordre logique du cycle de vie d'un objet.",
+      "statut": "relu",
+      "ordre": [
+        "On extrait les métaux du sol",
+        "On assemble le smartphone dans une usine",
+        "On transporte le smartphone par bateau",
+        "On utilise le smartphone pendant plusieurs années",
+        "On le rapporte à un point de collecte",
+        "Les métaux sont récupérés pour de nouveaux objets"
+      ]
+    },
+    {
+      "id": "CM2-ST-P10-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-58",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation » ; au-delà du socle (proposition du PO : la fiche CM2 sciences et technologie n'a pas de ligne « Au-delà » pour ces attendus)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Entre acheter un nouveau téléphone chaque année et garder le sien cinq ans en changeant sa batterie, quel choix limite le plus les déchets et les matières premières utilisées ?",
+      "indice": "Compte le nombre de téléphones fabriqués en cinq ans.",
+      "explication": "En cinq ans, on fabrique un seul téléphone au lieu de cinq : moins de matières premières, moins de déchets.",
+      "verification": "5 téléphones fabriqués contre 1 sur la même durée.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "garder son téléphone cinq ans",
+        "en acheter un nouveau chaque année",
+        "jeter le téléphone dès la première rayure",
+        "acheter deux téléphones en même temps"
+      ],
+      "reponse": "garder son téléphone cinq ans"
+    },
+    {
+      "id": "CM2-ST-P10-B-007",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-58",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation » ; au-delà du socle (proposition du PO : la fiche CM2 sciences et technologie n'a pas de ligne « Au-delà » pour ces attendus)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En général, un objet fait d'un seul matériau est plus facile à recycler qu'un objet fait de plusieurs matériaux collés ensemble.",
+      "indice": "Comment sépare-t-on des matériaux collés ?",
+      "explication": "Vrai : un seul matériau se trie et se fond facilement, alors que des matériaux collés sont difficiles à séparer.",
+      "verification": "Le tri et le recyclage sont plus simples avec un matériau unique.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P10-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-53",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation » ; au-delà du socle (proposition du PO : la fiche CM2 sciences et technologie n'a pas de ligne « Au-delà » pour ces attendus)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pour aller à l'école à un kilomètre de chez soi, quelle solution ne rejette aucun gaz polluant en roulant ?",
+      "indice": "Quel moyen de transport n'a pas de moteur à essence ?",
+      "explication": "Le vélo fonctionne grâce aux jambes et ne rejette aucun gaz polluant en roulant. La voiture, le scooter et la moto à essence en rejettent par leur pot d'échappement.",
+      "verification": "Critère de comparaison : gaz polluants rejetés en roulant ; vélo : aucun ; moteurs à essence : oui.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "aller à vélo",
+        "aller en voiture à essence avec un seul passager",
+        "aller en scooter à essence",
+        "aller en moto à essence"
+      ],
+      "reponse": "aller à vélo"
+    },
+    {
+      "id": "CM2-ST-P10-B-009",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-ST-53",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation » ; au-delà du socle (proposition du PO : la fiche CM2 sciences et technologie n'a pas de ligne « Au-delà » pour ces attendus)",
+      "consigne": "Une éolienne : cet argument est-il un avantage ou un inconvénient ?",
+      "indice": "Une analyse critique regarde le bon et le moins bon.",
+      "explication": "Une éolienne ne rejette pas de fumée et n'utilise pas de carburant. Mais elle dépend du vent, demande des matériaux et de l'énergie pour être fabriquée, et peut gêner les oiseaux.",
+      "verification": "Une analyse critique compare avantages et inconvénients.",
+      "statut": "relu",
+      "bacs": [
+        "Avantage",
+        "Inconvénient"
+      ],
+      "cartes": [
+        {
+          "texte": "elle ne rejette pas de fumée en fonctionnant",
+          "bac": "Avantage"
+        },
+        {
+          "texte": "elle n'a pas besoin de carburant",
+          "bac": "Avantage"
+        },
+        {
+          "texte": "elle produit moins quand il n'y a pas de vent",
+          "bac": "Inconvénient"
+        },
+        {
+          "texte": "sa fabrication demande des matériaux et de l'énergie",
+          "bac": "Inconvénient"
+        },
+        {
+          "texte": "elle peut gêner les oiseaux",
+          "bac": "Inconvénient"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P10-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-54",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation » ; au-delà du socle (proposition du PO : la fiche CM2 sciences et technologie n'a pas de ligne « Au-delà » pour ces attendus)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un fabricant installe une plus grosse batterie dans un robot. Quelles sont les conséquences sur les contraintes ?",
+      "indice": "Une grosse batterie stocke plus d'énergie, mais elle est plus lourde.",
+      "explication": "Plus de batterie, c'est plus de temps de fonctionnement mais plus de poids : une contrainte s'améliore, l'autre se dégrade.",
+      "verification": "Batterie plus grosse : autonomie ↑, poids ↑.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "l'autonomie augmente, le poids augmente",
+        "l'autonomie diminue, le poids diminue",
+        "l'imperméabilité augmente, le poids augmente",
+        "le poids diminue, l'autonomie augmente"
+      ],
+      "reponse": "l'autonomie augmente, le poids augmente"
+    },
+    {
+      "id": "CM2-ST-P10-B-011",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-ST-54",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation » ; au-delà du socle (proposition du PO : la fiche CM2 sciences et technologie n'a pas de ligne « Au-delà » pour ces attendus)",
+      "consigne": "Relie chaque élément à son partenaire.",
+      "indice": "Cherche la contrainte la plus importante pour chaque objet.",
+      "explication": "Le sac se porte longtemps : poids. La lampe doit fonctionner longtemps : autonomie. Le ciré protège de l'eau : imperméabilité. Le casque protège des chocs.",
+      "verification": "Contrainte principale de chaque objet.",
+      "statut": "relu",
+      "paires": [
+        [
+          "un sac de randonnée",
+          "poids"
+        ],
+        [
+          "une lampe de camping pour dix jours",
+          "autonomie"
+        ],
+        [
+          "un ciré de marin",
+          "imperméabilité"
+        ],
+        [
+          "un casque de chantier",
+          "résistance aux chocs"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P10-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-54",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation » ; au-delà du socle (proposition du PO : la fiche CM2 sciences et technologie n'a pas de ligne « Au-delà » pour ces attendus)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Quand on ajoute une contrainte à un problème technique, il y a souvent moins de solutions possibles.",
+      "indice": "Plus on exige de choses, moins de solutions respectent tout.",
+      "explication": "Vrai : chaque contrainte élimine les solutions qui ne la respectent pas.",
+      "verification": "Une solution doit respecter toutes les contraintes à la fois.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P10-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-55",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation » ; au-delà du socle (proposition du PO : la fiche CM2 sciences et technologie n'a pas de ligne « Au-delà » pour ces attendus)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Matériau A : léger, imperméable. Matériau B : lourd, imperméable. Matériau C : léger, absorbe l'eau. On veut un sac de plage léger et imperméable. Quel matériau choisit-on ?",
+      "indice": "Il faut qu'il respecte les deux contraintes à la fois.",
+      "explication": "A est léger et imperméable ; B est lourd ; C absorbe l'eau.",
+      "verification": "Seul A respecte les deux contraintes.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "le matériau A",
+        "le matériau B",
+        "le matériau C",
+        "aucun des trois"
+      ],
+      "reponse": "le matériau A"
+    },
+    {
+      "id": "CM2-ST-P10-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-53",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation » ; au-delà du socle (proposition du PO : la fiche CM2 sciences et technologie n'a pas de ligne « Au-delà » pour ces attendus)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une maison au bord d'une forêt compare un chauffage au bois du coin et un chauffage au fioul amené par camion. Quel argument environnemental favorise le bois du coin ?",
+      "indice": "Pense au trajet du camion.",
+      "explication": "Le bois du coin n'a pas besoin d'être transporté sur une longue distance. Il rejette pourtant de la fumée en brûlant, et il faut un poêle ou une chaudière pour l'utiliser.",
+      "verification": "Argument : moins de transport, donc moins de carburant consommé.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "il évite un long transport du combustible",
+        "il brûle sans rejeter aucune fumée",
+        "il n'a besoin d'aucun appareil de chauffage",
+        "il ne coûte jamais rien"
+      ],
+      "reponse": "il évite un long transport du combustible"
+    },
+    {
+      "id": "CM2-ST-P10-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-56",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation » ; au-delà du socle (proposition du PO : la fiche CM2 sciences et technologie n'a pas de ligne « Au-delà » pour ces attendus)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une cabane isolée est au bord d'un torrent rapide. Il n'y a ni soleil, ni vent à cet endroit. Quelle source d'électricité exploite le mieux ce qui est disponible ?",
+      "indice": "Quelle énergie est disponible sur place ?",
+      "explication": "Le torrent rapide fait tourner une turbine et produit de l'électricité avec une énergie disponible sur place. Il n'y a ni soleil ni vent pour les autres solutions.",
+      "verification": "Énergie de l'eau en mouvement → électricité.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "une petite turbine dans le torrent",
+        "un panneau solaire",
+        "une éolienne",
+        "un groupe électrogène alimenté par des bidons apportés par camion"
+      ],
+      "reponse": "une petite turbine dans le torrent"
+    },
+    {
+      "id": "CM2-ST-P10-B-016",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-ST-56",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation » ; au-delà du socle (proposition du PO : la fiche CM2 sciences et technologie n'a pas de ligne « Au-delà » pour ces attendus)",
+      "consigne": "Quelle énergie chaque objet exploite-t-il ?",
+      "indice": "Cherche d'où vient la force qui fait fonctionner l'objet.",
+      "explication": "Le panneau et le chauffe-eau utilisent le Soleil, l'éolienne et le voilier le vent, le barrage et le moulin l'eau qui coule.",
+      "verification": "Chaque objet est associé à sa source d'énergie.",
+      "statut": "relu",
+      "bacs": [
+        "Soleil",
+        "Vent",
+        "Eau qui coule"
+      ],
+      "cartes": [
+        {
+          "texte": "un panneau photovoltaïque",
+          "bac": "Soleil"
+        },
+        {
+          "texte": "un chauffe-eau solaire",
+          "bac": "Soleil"
+        },
+        {
+          "texte": "une éolienne",
+          "bac": "Vent"
+        },
+        {
+          "texte": "un voilier",
+          "bac": "Vent"
+        },
+        {
+          "texte": "un barrage hydroélectrique",
+          "bac": "Eau qui coule"
+        },
+        {
+          "texte": "la roue d'un moulin à eau",
+          "bac": "Eau qui coule"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P10-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-57",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation » ; au-delà du socle (proposition du PO : la fiche CM2 sciences et technologie n'a pas de ligne « Au-delà » pour ces attendus)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On répare la chambre à air crevée d'un vélo au lieu de jeter le vélo. Cela prolonge quelle étape du cycle de vie du vélo ?",
+      "indice": "Le vélo roule plus longtemps.",
+      "explication": "Réparer permet de continuer à utiliser le vélo : l'étape d'utilisation dure plus longtemps.",
+      "verification": "Réparer prolonge l'utilisation.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "l'utilisation",
+        "la fabrication",
+        "l'extraction des matières premières",
+        "le transport vers le magasin"
+      ],
+      "reponse": "l'utilisation"
+    },
+    {
+      "id": "CM2-ST-P10-B-018",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-57",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation » ; au-delà du socle (proposition du PO : la fiche CM2 sciences et technologie n'a pas de ligne « Au-delà » pour ces attendus)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans le cycle de vie d'un objet, il y a du transport à plusieurs moments : par exemple des matières premières vers l'usine, puis de l'usine vers le magasin.",
+      "indice": "Compte les trajets entre le sol, l'usine et le magasin.",
+      "explication": "Vrai : les matières premières sont transportées jusqu'à l'usine, puis l'objet fabriqué jusqu'au magasin.",
+      "verification": "Plusieurs transports dans le cycle de vie.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P10-B-019",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-ST-58",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation » ; au-delà du socle (proposition du PO : la fiche CM2 sciences et technologie n'a pas de ligne « Au-delà » pour ces attendus)",
+      "consigne": "Ce choix réduit-il ou augmente-t-il l'impact sur l'environnement ?",
+      "indice": "Moins d'objets fabriqués et moins de déchets : l'impact diminue.",
+      "explication": "Emprunter, collecter pour recycler et n'acheter que le nécessaire réduisent l'impact. Jeter une pile avec les ordures, acheter du jetable ou prendre un sac neuf chaque fois l'augmentent.",
+      "verification": "Critère : fabrication et déchets évités ou produits.",
+      "statut": "relu",
+      "bacs": [
+        "Réduit l'impact",
+        "Augmente l'impact"
+      ],
+      "cartes": [
+        {
+          "texte": "emprunter une perceuse à un voisin",
+          "bac": "Réduit l'impact"
+        },
+        {
+          "texte": "déposer un vieil appareil en point de collecte",
+          "bac": "Réduit l'impact"
+        },
+        {
+          "texte": "acheter un objet seulement quand on en a besoin",
+          "bac": "Réduit l'impact"
+        },
+        {
+          "texte": "jeter une pile dans la poubelle ordinaire",
+          "bac": "Augmente l'impact"
+        },
+        {
+          "texte": "acheter un objet à usage unique",
+          "bac": "Augmente l'impact"
+        },
+        {
+          "texte": "prendre un sac neuf à chaque course",
+          "bac": "Augmente l'impact"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P10-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-58",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, partie « Les objets techniques au cœur de la société — Démarche de conception et de réalisation » ; au-delà du socle (proposition du PO : la fiche CM2 sciences et technologie n'a pas de ligne « Au-delà » pour ces attendus)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une pile rechargeable coûte plus cher qu'une pile jetable mais peut servir des centaines de fois. Pourquoi est-ce un choix raisonné pour l'environnement ?",
+      "indice": "Compte les piles jetables remplacées par une seule.",
+      "explication": "Une pile rechargeable remplace des centaines de piles jetables : moins de fabrication et moins de déchets.",
+      "verification": "Un objet qui sert beaucoup plus longtemps réduit le nombre d'objets fabriqués et jetés.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "elle évite de fabriquer et de jeter beaucoup de piles jetables",
+        "elle n'a pas besoin d'être fabriquée",
+        "elle ne contient aucun métal",
+        "elle ne peut jamais être recyclée"
+      ],
+      "reponse": "elle évite de fabriquer et de jeter beaucoup de piles jetables"
+    },
+    {
+      "id": "CM2-ST-P10-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-55",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel matériau conduit l'électricité, c'est-à-dire laisse passer le courant ?",
+      "indice": "Regarde le fil électrique : de quoi est fait le centre ?",
+      "explication": "Les métaux comme le cuivre sont conducteurs. Le bois sec, le plastique et le verre sont isolants.",
+      "verification": "Le cuivre est un métal conducteur de l'électricité ; bois sec, plastique et verre sont isolants.",
+      "statut": "relu",
+      "choix": [
+        "le cuivre",
+        "le bois sec",
+        "le plastique",
+        "le verre"
+      ],
+      "reponse": "le cuivre"
+    },
+    {
+      "id": "CM2-ST-P10-F-002",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-55",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le plastique est un bon conducteur de l'électricité.",
+      "indice": "Pourquoi recouvre-t-on les fils électriques de plastique ?",
+      "explication": "Faux : le plastique est un isolant, il ne laisse pas passer le courant. C'est pourquoi il recouvre les fils.",
+      "verification": "Plastique = isolant électrique.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P10-F-003",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-55",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Range chaque objet : conducteur ou isolant électrique ?",
+      "indice": "Les métaux laissent passer le courant.",
+      "explication": "Le cuivre, le fer et l'aluminium sont des métaux conducteurs. Le bois, le caoutchouc et le verre sont isolants.",
+      "verification": "Métaux conducteurs ; bois, caoutchouc, verre isolants.",
+      "statut": "relu",
+      "bacs": [
+        "Conducteur de l'électricité",
+        "Isolant électrique"
+      ],
+      "cartes": [
+        {
+          "texte": "un fil de cuivre",
+          "bac": "Conducteur de l'électricité"
+        },
+        {
+          "texte": "un clou en fer",
+          "bac": "Conducteur de l'électricité"
+        },
+        {
+          "texte": "une feuille d'aluminium",
+          "bac": "Conducteur de l'électricité"
+        },
+        {
+          "texte": "un manche en bois",
+          "bac": "Isolant électrique"
+        },
+        {
+          "texte": "un gant en caoutchouc",
+          "bac": "Isolant électrique"
+        },
+        {
+          "texte": "une bouteille en verre",
+          "bac": "Isolant électrique"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P10-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-55",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un fil électrique a un métal au centre et du plastique autour. Pourquoi ?",
+      "indice": "Un des deux matériaux laisse passer le courant, l'autre le retient.",
+      "explication": "Le courant passe dans le métal ; le plastique protège la personne qui touche le fil.",
+      "verification": "Métal conducteur au centre, plastique isolant autour.",
+      "statut": "relu",
+      "choix": [
+        "le métal conduit le courant et le plastique isole",
+        "le plastique conduit le courant et le métal isole",
+        "les deux conduisent le courant",
+        "les deux sont là seulement pour la couleur"
+      ],
+      "reponse": "le métal conduit le courant et le plastique isole"
+    },
+    {
+      "id": "CM2-ST-P10-F-005",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-55",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Range chaque objet : attiré ou non par un aimant ?",
+      "indice": "Seuls certains métaux sont attirés.",
+      "explication": "Le fer et l'acier sont attirés par l'aimant. Le cuivre, l'aluminium et le bois ne le sont pas.",
+      "verification": "Fer et acier attirés ; cuivre, aluminium, bois non.",
+      "statut": "relu",
+      "bacs": [
+        "Attiré par un aimant",
+        "Pas attiré"
+      ],
+      "cartes": [
+        {
+          "texte": "un clou en fer",
+          "bac": "Attiré par un aimant"
+        },
+        {
+          "texte": "une boîte de conserve en acier",
+          "bac": "Attiré par un aimant"
+        },
+        {
+          "texte": "un trombone en acier",
+          "bac": "Attiré par un aimant"
+        },
+        {
+          "texte": "un fil de cuivre",
+          "bac": "Pas attiré"
+        },
+        {
+          "texte": "une feuille d'aluminium",
+          "bac": "Pas attiré"
+        },
+        {
+          "texte": "un morceau de bois",
+          "bac": "Pas attiré"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P10-F-006",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-55",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Tous les métaux sont attirés par un aimant.",
+      "indice": "Pense au cuivre et à l'aluminium.",
+      "explication": "Faux : le fer et l'acier sont attirés, mais le cuivre et l'aluminium ne le sont pas.",
+      "verification": "Cuivre et aluminium ne sont pas attirés par un aimant.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P10-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-55",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On passe un aimant au-dessus de déchets métalliques. Quel objet l'aimant ne retient pas ?",
+      "indice": "L'aluminium n'est pas du fer.",
+      "explication": "L'aluminium n'est pas attiré par un aimant, contrairement au fer et à l'acier.",
+      "verification": "Aluminium non attiré ; fer et acier attirés.",
+      "statut": "relu",
+      "choix": [
+        "une cannette en aluminium",
+        "une boîte de conserve en acier",
+        "un clou en fer",
+        "une vis en acier"
+      ],
+      "reponse": "une cannette en aluminium"
+    },
+    {
+      "id": "CM2-ST-P10-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-55",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi la poignée d'une casserole est-elle souvent en plastique ou en bois ?",
+      "indice": "La poignée doit rester supportable à toucher.",
+      "explication": "Le plastique et le bois conduisent mal la chaleur : la poignée reste moins chaude que le fond métallique.",
+      "verification": "Métal : bon conducteur de la chaleur ; bois et plastique : mauvais conducteurs.",
+      "statut": "relu",
+      "choix": [
+        "ces matériaux conduisent mal la chaleur : on ne se brûle pas",
+        "ces matériaux sont attirés par un aimant",
+        "ces matériaux conduisent très bien la chaleur",
+        "ces matériaux sont transparents"
+      ],
+      "reponse": "ces matériaux conduisent mal la chaleur : on ne se brûle pas"
+    },
+    {
+      "id": "CM2-ST-P10-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-55",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une cuillère en métal laissée dans une soupe chaude chauffe, car le métal conduit bien la chaleur.",
+      "indice": "Que sens-tu si tu touches le manche ?",
+      "explication": "Vrai : la chaleur passe de la soupe à tout le métal, jusqu'au manche.",
+      "verification": "Métal = bon conducteur de la chaleur.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P10-F-010",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-ST-55",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Relie chaque élément à son partenaire.",
+      "indice": "Cherche la propriété propre à chaque matériau.",
+      "explication": "Le cuivre conduit le courant, le fer est attiré par un aimant, le caoutchouc est un isolant électrique.",
+      "verification": "Cuivre conducteur non magnétique ; fer attiré ; caoutchouc isolant.",
+      "statut": "relu",
+      "paires": [
+        [
+          "le cuivre",
+          "conduit l'électricité"
+        ],
+        [
+          "le fer",
+          "attiré par un aimant"
+        ],
+        [
+          "le caoutchouc",
+          "isolant électrique"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P10-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-55",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Propriétés de la matière »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On veut fabriquer un manche de tournevis qui protège de l'électricité. Quel matériau choisit-on ?",
+      "indice": "Choisis un isolant électrique.",
+      "explication": "Le plastique rigide est isolant et solide. Les métaux laissent passer le courant.",
+      "verification": "Manche isolant : plastique ; métaux conducteurs.",
+      "statut": "relu",
+      "choix": [
+        "un plastique rigide",
+        "le cuivre",
+        "le fer",
+        "l'aluminium"
+      ],
+      "reponse": "un plastique rigide"
+    },
+    {
+      "id": "CM2-ST-P10-F-012",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-56",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "notionSuperieure": "6e",
+      "consigne": "Cette ressource est-elle renouvelable ou non renouvelable ?",
+      "indice": "Une ressource renouvelable se reforme vite à l'échelle d'une vie humaine.",
+      "explication": "Le Soleil, le vent et l'eau qui coule sont toujours là demain : ils sont renouvelables. Le pétrole, le charbon et l'uranium mettent des millions d'années à se former.",
+      "verification": "Colonne 6e : renouvelables Soleil, vent, eau ; non renouvelables pétrole, charbon, uranium (le bois, que le programme cite sans trancher, est volontairement écarté).",
+      "statut": "relu",
+      "bacs": [
+        "Renouvelable",
+        "Non renouvelable"
+      ],
+      "cartes": [
+        {
+          "texte": "le Soleil",
+          "bac": "Renouvelable"
+        },
+        {
+          "texte": "le vent",
+          "bac": "Renouvelable"
+        },
+        {
+          "texte": "l'eau d'un torrent",
+          "bac": "Renouvelable"
+        },
+        {
+          "texte": "le pétrole",
+          "bac": "Non renouvelable"
+        },
+        {
+          "texte": "le charbon",
+          "bac": "Non renouvelable"
+        },
+        {
+          "texte": "l'uranium",
+          "bac": "Non renouvelable"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P10-F-013",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-56",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le pétrole est une ressource renouvelable à l'échelle de la vie humaine.",
+      "indice": "Combien de temps faut-il pour que du pétrole se forme ?",
+      "explication": "Faux : le pétrole met des millions d'années à se former : on le consomme bien plus vite qu'il ne se reforme.",
+      "verification": "Pétrole = ressource non renouvelable.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P10-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-56",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une ressource renouvelable, c'est une ressource qui…",
+      "indice": "Le mot « renouvelable » parle de temps.",
+      "explication": "Le vent, le Soleil ou l'eau sont toujours là demain ; une ressource non renouvelable, comme le charbon, s'épuise.",
+      "verification": "Définition à l'échelle de la vie humaine.",
+      "statut": "relu",
+      "choix": [
+        "se reforme assez vite pour ne pas s'épuiser à l'échelle de la vie humaine",
+        "ne se trouve que dans les pays chauds",
+        "ne rejette jamais de déchets",
+        "existe en quantité infinie dans le monde entier"
+      ],
+      "reponse": "se reforme assez vite pour ne pas s'épuiser à l'échelle de la vie humaine"
+    },
+    {
+      "id": "CM2-ST-P10-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-56",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle énergie n'est pas renouvelable ?",
+      "indice": "Cherche une ressource qui s'épuise.",
+      "explication": "Le charbon est une ressource non renouvelable. Le vent, le Soleil et l'eau en mouvement sont renouvelables.",
+      "verification": "Charbon : non renouvelable.",
+      "statut": "relu",
+      "choix": [
+        "le charbon",
+        "le vent",
+        "le Soleil",
+        "l'eau d'un torrent"
+      ],
+      "reponse": "le charbon"
+    },
+    {
+      "id": "CM2-ST-P10-F-016",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-56",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quand on brûle du bois, quelle forme d'énergie est transformée en chaleur et en lumière ?",
+      "indice": "Le bois contient de l'énergie stockée.",
+      "explication": "Le bois stocke de l'énergie chimique. En brûlant, il la transforme en chaleur (énergie thermique) et en lumière.",
+      "verification": "Énergie chimique → thermique + lumineuse.",
+      "statut": "relu",
+      "choix": [
+        "l'énergie chimique du bois",
+        "l'énergie nucléaire du bois",
+        "l'énergie électrique du bois",
+        "l'énergie de pesanteur du bois"
+      ],
+      "reponse": "l'énergie chimique du bois"
+    },
+    {
+      "id": "CM2-ST-P10-F-017",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-56",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un radiateur électrique transforme l'énergie électrique surtout en énergie…",
+      "indice": "À quoi sert un radiateur ?",
+      "explication": "Un radiateur sert à chauffer : l'énergie électrique devient de l'énergie thermique.",
+      "verification": "Radiateur : électrique → thermique.",
+      "statut": "relu",
+      "choix": [
+        "thermique, c'est-à-dire en chaleur",
+        "cinétique, c'est-à-dire en mouvement",
+        "chimique",
+        "de pesanteur"
+      ],
+      "reponse": "thermique, c'est-à-dire en chaleur"
+    },
+    {
+      "id": "CM2-ST-P10-F-018",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-56",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un panneau solaire photovoltaïque transforme l'énergie lumineuse du Soleil en énergie…",
+      "indice": "Il alimente des lampes ou des appareils.",
+      "explication": "Un panneau photovoltaïque transforme la lumière du Soleil en électricité.",
+      "verification": "Photovoltaïque : lumineuse → électrique.",
+      "statut": "relu",
+      "choix": [
+        "électrique",
+        "chimique",
+        "nucléaire",
+        "de pesanteur"
+      ],
+      "reponse": "électrique"
+    },
+    {
+      "id": "CM2-ST-P10-F-019",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-ST-56",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "notionSuperieure": "6e",
+      "consigne": "Relie chaque élément à son partenaire.",
+      "indice": "Chaque source stocke ou apporte une forme d'énergie.",
+      "explication": "Le bois stocke de l'énergie chimique, l'uranium de l'énergie nucléaire, les rayons du Soleil apportent de l'énergie lumineuse.",
+      "verification": "Formes d'énergie de la colonne 6e : chimique, nucléaire, lumineuse.",
+      "statut": "relu",
+      "paires": [
+        [
+          "du bois",
+          "énergie chimique"
+        ],
+        [
+          "de l'uranium",
+          "énergie nucléaire"
+        ],
+        [
+          "les rayons du Soleil",
+          "énergie lumineuse"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P10-F-020",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CM2-ST-56",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « Matière, mouvement, énergie, information — Ressources en énergie et conversions d'énergie »",
+      "notionSuperieure": "6e",
+      "consigne": "Remets les étapes dans l'ordre.",
+      "indice": "Suis le trajet de l'énergie, du Soleil à la lampe.",
+      "explication": "L'énergie de la lumière du Soleil devient électrique dans le panneau, puis lumière et chaleur dans la lampe.",
+      "verification": "Chaîne énergétique : lumineuse → électrique → lumineuse et thermique.",
+      "statut": "relu",
+      "ordre": [
+        "Le Soleil envoie de l'énergie lumineuse",
+        "Le panneau solaire la transforme en énergie électrique",
+        "La lampe transforme l'électricité en lumière et en chaleur"
+      ]
+    }
+  ]
+}

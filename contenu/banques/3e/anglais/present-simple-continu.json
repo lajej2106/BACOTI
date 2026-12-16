@@ -1,0 +1,764 @@
+{
+  "plateau": {
+    "id": "3e-anglais-present-simple-continu",
+    "titre": "Present simple or continuous ?",
+    "niveau": "3e",
+    "matiere": "anglais",
+    "attendus": [
+      "3E-AN-09",
+      "3E-AN-20",
+      "3E-AN-11"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-AN-P03-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-09",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "She ___ tennis every Saturday.",
+      "indice": "every Saturday : une habitude. Et « she » est à la 3e personne.",
+      "explication": "Une habitude se dit au présent simple, et à la 3e personne du singulier le verbe prend -s : she plays.",
+      "verification": "every Saturday = habitude → présent simple ; she → plays (-s).",
+      "chronoSecondes": 15,
+      "choix": [
+        "plays",
+        "play",
+        "is playing",
+        "playing"
+      ],
+      "reponse": "plays",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-09",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "Look! The dog ___ in the garden.",
+      "indice": "« Look! » : on regarde ce qui se passe en ce moment.",
+      "explication": "Une action qui se déroule maintenant se dit avec be + V-ing : is running. Il ne faut pas oublier is.",
+      "verification": "Look! = maintenant → be + V-ing ; running seul n'a pas d'auxiliaire.",
+      "chronoSecondes": 15,
+      "choix": [
+        "is running",
+        "runs",
+        "run",
+        "running"
+      ],
+      "reponse": "is running",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-09",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "My brother ___ his homework at the moment.",
+      "indice": "at the moment = en ce moment.",
+      "explication": "« At the moment » indique une action en cours : be + V-ing, donc is doing.",
+      "verification": "at the moment → présent en be + V-ing : is doing.",
+      "chronoSecondes": 15,
+      "choix": [
+        "is doing",
+        "does",
+        "do",
+        "doing"
+      ],
+      "reponse": "is doing",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-09",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "We ___ to school by bus every day.",
+      "indice": "every day : on répète tous les jours.",
+      "explication": "every day indique une habitude : présent simple. Avec « we », le verbe reste à la base verbale : we go.",
+      "verification": "every day → présent simple ; we → go sans -s.",
+      "chronoSecondes": 15,
+      "choix": [
+        "go",
+        "are going",
+        "goes",
+        "going"
+      ],
+      "reponse": "go",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-09",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "Where is Tom? He ___ a shower right now.",
+      "indice": "right now = tout de suite, en ce moment.",
+      "explication": "« Right now » se dit avec be + V-ing : he is taking a shower.",
+      "verification": "right now → be + V-ing ; he → is.",
+      "chronoSecondes": 15,
+      "choix": [
+        "is taking",
+        "takes",
+        "take",
+        "taking"
+      ],
+      "reponse": "is taking",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-AN-20",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 16 et p. 30-32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Quelle phrase est correcte ?",
+      "indice": "L'adverbe de fréquence se place avant le verbe (sauf be). Et « we » ne prend pas de -s.",
+      "explication": "L'adverbe de fréquence (usually, often, sometimes, always, never) se place avant le verbe : we usually go. Avec « we », pas de -s.",
+      "verification": "Place de l'adverbe : sujet + adverbe + verbe ; we go (pas goes).",
+      "chronoSecondes": 15,
+      "choix": [
+        "We usually go to the cinema.",
+        "We go usually to the cinema.",
+        "We usually goes to the cinema."
+      ],
+      "reponse": "We usually go to the cinema.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-N-007",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-AN-09",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le verbe au présent simple.",
+      "enonce": "My sister (watch) TV every evening. → My sister ___ TV every evening.",
+      "indice": "À la 3e personne, les verbes en -ch, -sh, -ss, -x prennent -es.",
+      "explication": "Les verbes qui finissent par -ch prennent -es à la 3e personne : she watches.",
+      "verification": "watch + 3e personne → watches (-ch + es).",
+      "reponse": "watches",
+      "reponsesAcceptees": [
+        "watches"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-N-008",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-AN-09",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le verbe au présent simple.",
+      "enonce": "My cousin (study) English at school. → My cousin ___ English at school.",
+      "indice": "Verbe en consonne + y : le y change.",
+      "explication": "Les verbes en consonne + y changent y en -ies à la 3e personne : study → studies.",
+      "verification": "study → studies (consonne + y → -ies).",
+      "reponse": "studies",
+      "reponsesAcceptees": [
+        "studies"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-AN-09",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris la forme négative du présent simple.",
+      "enonce": "Tom ___ football on Sundays. (not play)",
+      "indice": "Il faut l'auxiliaire do à la 3e personne, puis le verbe à la base verbale.",
+      "explication": "À la forme négative, on utilise doesn't (ou does not) avec he, she, it, puis le verbe sans -s : Tom doesn't play.",
+      "verification": "Négation au présent simple : does not / doesn't + base verbale (play).",
+      "reponse": "doesn't play",
+      "reponsesAcceptees": [
+        "doesn't play",
+        "does not play"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-N-010",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-AN-09",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le verbe en be + V-ing.",
+      "enonce": "Look! The children ___ in the park. (play)",
+      "indice": "Look! : l'action se passe maintenant. Il faut l'auxiliaire be.",
+      "explication": "Action en cours : be + V-ing. Avec « the children » (they), be devient are : are playing.",
+      "verification": "Look! → be + V-ing ; the children = they → are playing.",
+      "reponse": "are playing",
+      "reponsesAcceptees": [
+        "are playing"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-N-011",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-AN-09",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le verbe en be + V-ing.",
+      "enonce": "I ___ to music at the moment. (listen)",
+      "indice": "À la 1re personne, be devient am.",
+      "explication": "« At the moment » demande be + V-ing. Avec I : am listening.",
+      "verification": "I + be → am ; listen + -ing → listening.",
+      "reponse": "am listening",
+      "reponsesAcceptees": [
+        "am listening",
+        "'m listening"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-N-012",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-AN-20",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 16 et p. 30-32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris l'adverbe de fréquence qui manque.",
+      "enonce": "I ___ eat meat: I am vegetarian. (0 % du temps)",
+      "indice": "0 % du temps : jamais.",
+      "explication": "« Never » veut dire jamais. Il se place avant le verbe : I never eat meat.",
+      "verification": "never = jamais (0 %) ; place : avant le verbe.",
+      "reponse": "never",
+      "reponsesAcceptees": [
+        "never"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-N-013",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-AN-09",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Place les bons verbes.",
+      "texte": "Every day Anna ___ the bus, but right now she ___ to school.",
+      "indice": "every day : habitude. right now : action en cours.",
+      "explication": "every day → présent simple (takes, 3e personne) ; right now → be + V-ing (is walking).",
+      "verification": "Anna → takes (-s) ; right now → is walking.",
+      "etiquettes": [
+        "takes",
+        "is walking",
+        "take",
+        "walks"
+      ],
+      "reponses": [
+        "takes",
+        "is walking"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-N-014",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-AN-09",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Place les bons verbes.",
+      "texte": "My parents usually ___ to work by car, but right now they ___ the train.",
+      "indice": "usually : habitude. right now : en ce moment.",
+      "explication": "usually → présent simple (go, avec « they » pas de -s) ; right now → are taking.",
+      "verification": "they → go (sans -s) ; right now → are taking.",
+      "etiquettes": [
+        "go",
+        "are taking",
+        "goes",
+        "take"
+      ],
+      "reponses": [
+        "go",
+        "are taking"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-N-015",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-AN-09",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Complète la question au présent simple.",
+      "texte": "___ your sister ___ to school by bus?",
+      "indice": "Avec « your sister » (she), il faut l'auxiliaire de la 3e personne.",
+      "explication": "Question au présent simple avec she : Does + sujet + base verbale (go). Le -s est déjà porté par does.",
+      "verification": "Does + sujet + base verbale : Does your sister go…?",
+      "etiquettes": [
+        "Does",
+        "Do",
+        "go",
+        "goes"
+      ],
+      "reponses": [
+        "Does",
+        "go"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-N-016",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-AN-20",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 16 et p. 30-32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Complète la phrase.",
+      "texte": "___ Sundays, we ___ our grandparents.",
+      "indice": "Pour un jour de la semaine, on utilise la même petite préposition que pour une date précise.",
+      "explication": "On Sundays = le dimanche (chaque dimanche). Avec « we », le verbe reste à la base verbale : visit.",
+      "verification": "On + jour de la semaine ; we → visit (sans -s).",
+      "etiquettes": [
+        "On",
+        "In",
+        "visit",
+        "visits"
+      ],
+      "reponses": [
+        "On",
+        "visit"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-09",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Cette phrase est-elle correcte ?",
+      "enonce": "She play tennis on Saturdays.",
+      "indice": "Regarde le verbe : qui est le sujet ?",
+      "explication": "Faux : à la 3e personne du singulier, il faut un -s : She plays tennis on Saturdays.",
+      "verification": "she → plays (-s).",
+      "chronoSecondes": 12,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-N-018",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-09",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Cette phrase est-elle correcte ?",
+      "enonce": "I have 14 years.",
+      "indice": "En anglais, l'âge se dit avec le verbe être.",
+      "explication": "Faux : en anglais on dit I am 14 (years old), pas « I have 14 years » (calque du français).",
+      "verification": "Âge : be + nombre → I am 14.",
+      "chronoSecondes": 12,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-N-019",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-09",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Cette phrase est-elle correcte ?",
+      "enonce": "Listen! Somebody is singing in the kitchen.",
+      "indice": "« Listen! » : on entend quelque chose maintenant.",
+      "explication": "Vrai : l'action se passe en ce moment, donc be + V-ing (is singing).",
+      "verification": "Listen! → présent en be + V-ing.",
+      "chronoSecondes": 12,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-N-020",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-09",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne A2, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Cette phrase est-elle correcte ?",
+      "enonce": "My cousin lives in Lyon and goes to school by bike.",
+      "indice": "Regarde les verbes : ils parlent d'un état et d'une habitude.",
+      "explication": "Vrai : un état et une habitude se disent au présent simple, avec -s à la 3e personne (lives, goes).",
+      "verification": "cousin = he/she → lives, goes.",
+      "chronoSecondes": 12,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-11",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "I ___ in Paris since 2020.",
+      "indice": "since 2020 : un point de départ dans le passé, qui dure encore.",
+      "explication": "Quand une situation commence dans le passé et continue maintenant, avec since, on emploie le present perfect : have lived.",
+      "verification": "since + date → present perfect (have lived).",
+      "chronoSecondes": 10,
+      "choix": [
+        "have lived",
+        "live",
+        "am living",
+        "lived"
+      ],
+      "reponse": "have lived",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-11",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "Yesterday, I ___ a film and then I went to bed.",
+      "indice": "yesterday : le moment est daté et terminé.",
+      "explication": "Avec yesterday, on emploie le prétérit : watched.",
+      "verification": "yesterday → prétérit (watched).",
+      "chronoSecondes": 10,
+      "choix": [
+        "watched",
+        "have watched",
+        "watch",
+        "am watching"
+      ],
+      "reponse": "watched",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-09",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "Mia usually walks to school, but today she ___ the bus because it is raining.",
+      "indice": "today, because it is raining : une situation du moment, différente de l'habitude.",
+      "explication": "Pour ce qui se passe en ce moment et diffère de l'habitude, on emploie be + V-ing : is taking.",
+      "verification": "usually → présent simple ; today (en ce moment) → be + V-ing.",
+      "chronoSecondes": 10,
+      "choix": [
+        "is taking",
+        "takes",
+        "took",
+        "has taken"
+      ],
+      "reponse": "is taking",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-11",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "I'm still at school. How long ___ English?",
+      "indice": "still : tu étudies toujours l'anglais.",
+      "explication": "« How long » avec une situation qui continue demande le present perfect : How long have you studied English?",
+      "verification": "situation qui continue + How long → present perfect.",
+      "chronoSecondes": 10,
+      "choix": [
+        "have you studied",
+        "do you study",
+        "did you study",
+        "are you studying"
+      ],
+      "reponse": "have you studied",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-11",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "I have known her ___ three years.",
+      "indice": "Trois ans, c'est une durée, pas une date de départ.",
+      "explication": "for + durée (three years) ; since + point de départ (2022).",
+      "verification": "for three years = durée.",
+      "chronoSecondes": 10,
+      "choix": [
+        "for",
+        "since",
+        "ago",
+        "during"
+      ],
+      "reponse": "for",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-AN-11",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis la bonne forme.",
+      "enonce": "I ___ to the dentist two days ago.",
+      "indice": "ago : le moment est daté dans le passé.",
+      "explication": "Avec ago, on emploie le prétérit : I went. Pas de present perfect avec ago.",
+      "verification": "ago → prétérit (go → went).",
+      "chronoSecondes": 10,
+      "choix": [
+        "went",
+        "have been",
+        "go",
+        "am going"
+      ],
+      "reponse": "went",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-AN-11",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le verbe au present perfect.",
+      "enonce": "I ___ here for ten years. (live)",
+      "indice": "for ten years : cela dure depuis dix ans. Il faut have + participe passé.",
+      "explication": "Present perfect : have + participe passé (lived). Avec for + durée.",
+      "verification": "have/has + participe passé ; I → have lived.",
+      "reponse": "have lived",
+      "reponsesAcceptees": [
+        "have lived",
+        "'ve lived"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-AN-11",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le verbe au prétérit.",
+      "enonce": "Two years ago, I ___ this bike. (buy)",
+      "indice": "ago : le moment est passé. Ce verbe est irrégulier.",
+      "explication": "Avec ago, prétérit. buy est irrégulier : bought.",
+      "verification": "buy → bought.",
+      "reponse": "bought",
+      "reponsesAcceptees": [
+        "bought"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-AN-11",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le petit mot qui manque : for ou since ?",
+      "enonce": "She has lived here ___ 2019.",
+      "indice": "2019 est une date, pas une durée.",
+      "explication": "since + point de départ (2019) ; for + durée.",
+      "verification": "2019 = date → since.",
+      "reponse": "since",
+      "reponsesAcceptees": [
+        "since"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-B-010",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-AN-09",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le verbe en be + V-ing.",
+      "enonce": "Look at the sky! It ___. (rain)",
+      "indice": "Look! : ce qui se passe maintenant. Pense à l'auxiliaire.",
+      "explication": "Action en cours : be + V-ing. Avec it : is raining.",
+      "verification": "it + be → is ; rain + -ing → raining.",
+      "reponse": "is raining",
+      "reponsesAcceptees": [
+        "is raining"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-B-011",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-AN-11",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le participe passé du verbe.",
+      "enonce": "She has never ___ sushi. (eat)",
+      "indice": "Present perfect avec « never » : have/has + participe passé. Ce verbe est irrégulier.",
+      "explication": "Le participe passé de eat est eaten (prétérit : ate).",
+      "verification": "eat – ate – eaten.",
+      "reponse": "eaten",
+      "reponsesAcceptees": [
+        "eaten"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-B-012",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-AN-11",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Écris le petit mot qui manque : for ou since ?",
+      "enonce": "We have been friends ___ ten years.",
+      "indice": "Dix ans : une date ou une durée ?",
+      "explication": "For + durée (ten years) ; since + point de départ.",
+      "verification": "ten years = durée → for.",
+      "reponse": "for",
+      "reponsesAcceptees": [
+        "for"
+      ],
+      "clavier": "lettres",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-B-014",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-AN-11",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Choisis le bon mot.",
+      "texte": "I fell asleep ___ the film.",
+      "indice": "Le mot est suivi d'un nom (the film), pas d'un verbe.",
+      "explication": "During + nom (the film) : pendant. While s'emploie avec un sujet et un verbe ; for avec une durée.",
+      "verification": "during + nom.",
+      "etiquettes": [
+        "during",
+        "for",
+        "since",
+        "while"
+      ],
+      "reponses": [
+        "during"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-B-015",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-AN-11",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Place les bons verbes.",
+      "texte": "We ___ in this house for ten years and we still love it; before that, we ___ in a flat.",
+      "indice": "Le 1er verbe dure encore ; le 2e est une période terminée.",
+      "explication": "Situation encore vraie avec for → present perfect (have lived) ; before that = période terminée → prétérit (lived).",
+      "verification": "for + still → have lived ; before that → lived.",
+      "etiquettes": [
+        "have lived",
+        "lived",
+        "live",
+        "are living"
+      ],
+      "reponses": [
+        "have lived",
+        "lived"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-B-016",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-AN-11",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Place les bons verbes.",
+      "texte": "She ___ a new phone last week, and she ___ it every day since then.",
+      "indice": "last week : date passée. since then : depuis.",
+      "explication": "last week → prétérit (bought) ; since then → present perfect (has used).",
+      "verification": "last week → bought ; since then → has used.",
+      "etiquettes": [
+        "bought",
+        "has used",
+        "has bought",
+        "uses"
+      ],
+      "reponses": [
+        "bought",
+        "has used"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-11",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Cette phrase est-elle correcte ?",
+      "enonce": "She is living in Paris since 2019.",
+      "indice": "Avec since, quel temps faut-il ?",
+      "explication": "Faux : avec since + date, on emploie le present perfect : She has lived in Paris since 2019.",
+      "verification": "since + date → present perfect.",
+      "chronoSecondes": 8,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-B-018",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-11",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Cette phrase est-elle correcte ?",
+      "enonce": "I have visited London last summer.",
+      "indice": "last summer est une date passée.",
+      "explication": "Faux : avec un moment daté (last summer), on emploie le prétérit : I visited London last summer.",
+      "verification": "last summer → prétérit.",
+      "chronoSecondes": 8,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-B-019",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-11",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Cette phrase est-elle correcte ?",
+      "enonce": "She has lived here since three years.",
+      "indice": "Trois ans : date ou durée ?",
+      "explication": "Faux : devant une durée, on emploie for : She has lived here for three years.",
+      "verification": "for + durée ; since + date.",
+      "chronoSecondes": 8,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-AN-P03-B-020",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-AN-11",
+      "source": "Attendus de fin d'année de 3e, anglais (eduscol), colonne B1, p. 32 ; programme du cycle 4, BO n° 31 du 30 juillet 2020",
+      "consigne": "Cette phrase est-elle correcte ?",
+      "enonce": "We have known each other since 2018.",
+      "indice": "2018 est un point de départ.",
+      "explication": "Vrai : since + date avec le present perfect (have known).",
+      "verification": "since 2018 → have known.",
+      "chronoSecondes": 8,
+      "reponse": true,
+      "statut": "relu"
+    }
+  ]
+}

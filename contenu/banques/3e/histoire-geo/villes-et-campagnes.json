@@ -1,0 +1,1143 @@
+{
+  "plateau": {
+    "id": "3e-histoire-geo-villes-et-campagnes",
+    "titre": "La France des villes et des campagnes",
+    "niveau": "3e",
+    "matiere": "histoire-geo",
+    "attendus": [
+      "3E-HG-12",
+      "3E-HG-13",
+      "3E-HG-14"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-HG-P07-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-HG-12",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu'est-ce qu'une aire urbaine ?",
+      "choix": [
+        "Une ville-centre et les communes autour qui en dépendent",
+        "Seulement le centre-ville d'une grande ville",
+        "Un quartier de grands immeubles",
+        "Une région administrative"
+      ],
+      "reponse": "Une ville-centre et les communes autour qui en dépendent",
+      "indice": "Pense à la ville et à tout ce qui l'entoure et dépend d'elle.",
+      "explication": "Une aire urbaine regroupe une ville-centre, ses banlieues et les communes voisines dont une part importante des habitants vont travailler dans la ville.",
+      "verification": "Aire urbaine : pôle urbain (ville-centre et banlieues) et couronne périurbaine (définition INSEE).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-12",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'aire urbaine de Lyon se limite à la commune de Lyon.",
+      "reponse": false,
+      "indice": "Une aire urbaine est plus grande que la seule commune.",
+      "explication": "Faux : l'aire urbaine de Lyon comprend la ville de Lyon, ses banlieues et de nombreuses communes périurbaines autour.",
+      "verification": "Aire urbaine = ville-centre + banlieues + couronne périurbaine ; elle dépasse la commune.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-N-003",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-HG-12",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Range chaque lieu dans la bonne partie de la ville.",
+      "bacs": [
+        "Espace central",
+        "Banlieue (suburbain)",
+        "Espace périurbain"
+      ],
+      "cartes": [
+        {
+          "texte": "Rues piétonnes et mairie du centre historique",
+          "bac": "Espace central"
+        },
+        {
+          "texte": "Quartier d'affaires avec sièges d'entreprises",
+          "bac": "Espace central"
+        },
+        {
+          "texte": "Tours et barres d'un grand ensemble",
+          "bac": "Banlieue (suburbain)"
+        },
+        {
+          "texte": "Cité de logements collectifs près de la rocade",
+          "bac": "Banlieue (suburbain)"
+        },
+        {
+          "texte": "Lotissement de maisons avec jardin au milieu des champs",
+          "bac": "Espace périurbain"
+        },
+        {
+          "texte": "Village où la plupart des habitants vont travailler en ville en voiture",
+          "bac": "Espace périurbain"
+        }
+      ],
+      "indice": "Plus on s'éloigne du centre, moins les constructions sont serrées.",
+      "explication": "Le centre concentre commerces, services et sièges d'entreprises ; la banlieue, des grands ensembles et des zones d'activités ; le périurbain, des lotissements de maisons, avec des trajets quotidiens vers la ville.",
+      "verification": "Organisation d'une aire urbaine : espace central, péricentral, suburbain, périurbain (programme, géographie, thème 1).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-N-004",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-HG-12",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Relie chaque mot à sa définition.",
+      "paires": [
+        [
+          "Urbanisation",
+          "Part croissante de la population qui vit en ville"
+        ],
+        [
+          "Étalement urbain",
+          "Extension de la ville sur les campagnes qui l'entourent"
+        ],
+        [
+          "Navetteur",
+          "Personne qui fait chaque jour le trajet entre son domicile et son travail"
+        ],
+        [
+          "Périurbain",
+          "Espace autour de la banlieue, sous l'influence de la ville"
+        ]
+      ],
+      "indice": "Un navetteur fait la navette, comme un aller-retour.",
+      "explication": "L'urbanisation fait grandir les villes ; l'étalement urbain les étend sur les campagnes ; les navetteurs vivent souvent dans le périurbain.",
+      "verification": "Vocabulaire usuel de la géographie urbaine du cycle 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-N-005",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-HG-12",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Range ces espaces du centre de la ville vers l'extérieur.",
+      "ordre": [
+        "Espace central",
+        "Espace péricentral",
+        "Banlieue (espace suburbain)",
+        "Espace périurbain"
+      ],
+      "indice": "Le péricentre est collé au centre ; le périurbain est le plus éloigné.",
+      "explication": "On passe du centre au péricentre (quartiers proches du centre), puis à la banlieue, puis au périurbain, le plus éloigné.",
+      "verification": "Espaces centraux, péricentraux, suburbains, périurbains (programme, 3E-HG-12) du plus proche au plus éloigné du centre.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-12",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Paris, Lyon et Marseille sont les trois plus grandes aires urbaines de France.",
+      "reponse": true,
+      "indice": "Pense aux trois plus grandes villes françaises.",
+      "explication": "Vrai : Paris est de loin la première, suivie de Lyon puis de Marseille-Aix-en-Provence.",
+      "verification": "Fiche d'attendus 3E-HG-12 : Paris, Lyon, Marseille en tête ; zonage INSEE en aires d'attraction des villes (2020).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-N-007",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-HG-12",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Écris le mot.",
+      "enonce": "L'___ urbain est l'extension de la ville sur les campagnes autour.",
+      "reponse": "étalement",
+      "reponsesAcceptees": [
+        "étalement",
+        "Étalement"
+      ],
+      "clavier": "lettres",
+      "indice": "Cela commence par « éta » : la ville s'étale.",
+      "explication": "On parle d'étalement urbain quand la ville s'étend, avec des lotissements, des zones commerciales et des routes.",
+      "verification": "Étalement urbain : extension spatiale de la ville aux dépens des espaces agricoles et naturels.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-HG-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dunkerque, Le Havre et Marseille-Fos sont surtout...",
+      "choix": [
+        "des stations de ski",
+        "des zones industrialo-portuaires",
+        "des vignobles",
+        "des quartiers d'affaires"
+      ],
+      "reponse": "des zones industrialo-portuaires",
+      "indice": "Ce sont de grands ports avec des usines installées à côté.",
+      "explication": "Ces ports reçoivent des matières premières et des marchandises ; de grandes usines (raffineries, sidérurgie, chimie) sont installées à proximité.",
+      "verification": "Zones industrialo-portuaires françaises : Dunkerque, Le Havre-Rouen, Marseille-Fos.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-N-009",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-HG-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Range chaque exemple dans le bon espace productif.",
+      "bacs": [
+        "Espace industriel",
+        "Espace agricole",
+        "Espace touristique"
+      ],
+      "cartes": [
+        {
+          "texte": "Usine d'assemblage d'avions près de Toulouse",
+          "bac": "Espace industriel"
+        },
+        {
+          "texte": "Raffineries du port de Fos-sur-Mer",
+          "bac": "Espace industriel"
+        },
+        {
+          "texte": "Champs de blé de la Beauce",
+          "bac": "Espace agricole"
+        },
+        {
+          "texte": "Vignoble de Champagne",
+          "bac": "Espace agricole"
+        },
+        {
+          "texte": "Station de ski des Alpes",
+          "bac": "Espace touristique"
+        },
+        {
+          "texte": "Plages et hôtels de la Côte d'Azur",
+          "bac": "Espace touristique"
+        }
+      ],
+      "indice": "Demande-toi ce qui est produit ou ce que viennent faire les visiteurs.",
+      "explication": "Les usines produisent des biens, les champs et vignobles des produits agricoles, et les stations et plages accueillent des touristes.",
+      "verification": "Avions : Toulouse ; raffineries : Fos-sur-Mer ; blé : Beauce ; champagne : Champagne ; ski : Alpes ; plages : Côte d'Azur.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-N-010",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-HG-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Relie chaque lieu à son activité.",
+      "paires": [
+        [
+          "La Beauce",
+          "Culture des céréales"
+        ],
+        [
+          "La Défense",
+          "Quartier d'affaires"
+        ],
+        [
+          "Les Alpes",
+          "Stations de ski"
+        ],
+        [
+          "Dunkerque",
+          "Zone industrialo-portuaire"
+        ]
+      ],
+      "indice": "La Défense est à l'ouest de Paris, avec ses tours de bureaux.",
+      "explication": "La Beauce est une grande plaine céréalière, La Défense un quartier d'affaires, les Alpes accueillent des stations de ski et Dunkerque est un grand port industriel.",
+      "verification": "Beauce (céréales), La Défense (affaires), Alpes (ski), Dunkerque (zone industrialo-portuaire).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-N-011",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un espace touristique ne crée pas d'emplois.",
+      "reponse": false,
+      "indice": "Pense aux hôtels, aux restaurants et aux guides.",
+      "explication": "Faux : le tourisme crée des emplois (hôtellerie, restauration, remontées mécaniques, commerces) et transforme les paysages et les villages.",
+      "verification": "Le tourisme est une activité économique qui emploie (programme : espaces touristiques, 3E-HG-13).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-HG-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La Défense, à l'ouest de Paris, est avant tout...",
+      "choix": [
+        "une zone industrialo-portuaire",
+        "une station balnéaire",
+        "un quartier d'affaires",
+        "un espace agricole"
+      ],
+      "reponse": "un quartier d'affaires",
+      "indice": "On y trouve surtout des tours de bureaux.",
+      "explication": "La Défense accueille des sièges d'entreprises et de nombreux bureaux : c'est un quartier d'affaires, un espace productif de services.",
+      "verification": "La Défense : quartier d'affaires des Hauts-de-Seine.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Depuis les années 1970, l'industrie française emploie de moins en moins de personnes.",
+      "reponse": true,
+      "indice": "Pense à la concurrence des usines installées dans d'autres pays.",
+      "explication": "Vrai : c'est la désindustrialisation, liée en partie à la mondialisation (concurrence, usines déplacées à l'étranger).",
+      "verification": "Désindustrialisation : baisse du nombre d'emplois industriels en France depuis les années 1970.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-N-014",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-HG-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Complète le texte avec les bons mots.",
+      "texte": "De nombreuses usines sont installées près des ___ car elles y reçoivent des matières premières. La Beauce est une grande plaine de ___ .",
+      "etiquettes": [
+        "ports",
+        "céréales",
+        "montagnes",
+        "forêts"
+      ],
+      "reponses": [
+        "ports",
+        "céréales"
+      ],
+      "indice": "Un port reçoit des bateaux ; la Beauce produit du blé.",
+      "explication": "Les ports facilitent l'arrivée des matières premières ; la Beauce est une région de culture des céréales.",
+      "verification": "Zones industrialo-portuaires ; Beauce : céréales.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-HG-14",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu'est-ce qu'un espace de faible densité ?",
+      "choix": [
+        "Un espace où personne n'habite",
+        "Un espace réservé aux touristes",
+        "Un espace couvert d'usines",
+        "Un espace où il y a peu d'habitants par km²"
+      ],
+      "reponse": "Un espace où il y a peu d'habitants par km²",
+      "indice": "La densité compte les habitants sur une surface.",
+      "explication": "La densité est le nombre d'habitants par km². Dans un espace de faible densité (rural, montagne), il y en a peu, mais il y a des habitants et des activités.",
+      "verification": "Densité = habitants / surface en km² ; faible densité = peu d'habitants par km².",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-N-016",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-HG-14",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Range chaque idée dans la bonne colonne.",
+      "bacs": [
+        "Atout",
+        "Difficulté"
+      ],
+      "cartes": [
+        {
+          "texte": "Paysages et cadre de vie agréable",
+          "bac": "Atout"
+        },
+        {
+          "texte": "Tourisme vert (randonnée, gîtes)",
+          "bac": "Atout"
+        },
+        {
+          "texte": "Terres agricoles et forêts",
+          "bac": "Atout"
+        },
+        {
+          "texte": "Médecin et école parfois très éloignés",
+          "bac": "Difficulté"
+        },
+        {
+          "texte": "Population qui vieillit",
+          "bac": "Difficulté"
+        },
+        {
+          "texte": "Peu de transports en commun",
+          "bac": "Difficulté"
+        }
+      ],
+      "indice": "Un atout aide le territoire ; une difficulté complique la vie des habitants.",
+      "explication": "Les espaces de faible densité ont des atouts (nature, tourisme, agriculture) mais aussi des difficultés d'accès aux services.",
+      "verification": "Programme 3E-HG-14 : espaces de faible densité et leurs atouts.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-14",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un espace de faible densité est un espace vide où il ne se passe rien.",
+      "reponse": false,
+      "indice": "Le programme insiste sur les atouts de ces espaces.",
+      "explication": "Faux : on y trouve des agriculteurs, des touristes, des entreprises et des habitants. Ces espaces ont des atouts.",
+      "verification": "Programme : « les espaces de faible densité (...) et leurs atouts ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-N-018",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-HG-14",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Relie chaque mot à sa définition.",
+      "paires": [
+        [
+          "Densité de population",
+          "Nombre d'habitants par km²"
+        ],
+        [
+          "Exode rural",
+          "Départ des habitants des campagnes vers les villes"
+        ],
+        [
+          "Tourisme vert",
+          "Séjours à la campagne : randonnée, gîtes"
+        ],
+        [
+          "Espace rural",
+          "Espace de campagne, avec agriculture et villages"
+        ]
+      ],
+      "indice": "Le mot « exode » veut dire un départ massif.",
+      "explication": "La densité se mesure en habitants par km² ; l'exode rural est le départ des campagnes vers les villes ; le tourisme vert se pratique à la campagne.",
+      "verification": "Vocabulaire usuel de la géographie rurale du collège.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-HG-14",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans quel massif se trouve le Mont Blanc ?",
+      "choix": [
+        "Les Alpes",
+        "Les Pyrénées",
+        "Le Massif central",
+        "Les Vosges"
+      ],
+      "reponse": "Les Alpes",
+      "indice": "C'est le massif de l'est de la France, avec des stations de ski célèbres.",
+      "explication": "Le Mont Blanc est le point culminant des Alpes, à la frontière de la France et de l'Italie.",
+      "verification": "Mont Blanc : Alpes (Haute-Savoie, frontière avec l'Italie).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-HG-14",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020, histoire-géographie, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Écris le mot.",
+      "enonce": "Quel massif montagneux forme la frontière entre la France et l'Espagne ? (un seul mot)",
+      "reponse": "Pyrénées",
+      "reponsesAcceptees": [
+        "Pyrénées",
+        "pyrénées",
+        "Les Pyrénées",
+        "les Pyrénées"
+      ],
+      "clavier": "lettres",
+      "indice": "Il commence par « Pyr » et s'étend de l'Atlantique à la Méditerranée.",
+      "explication": "Les Pyrénées séparent la France et l'Espagne, de l'océan Atlantique à la mer Méditerranée.",
+      "verification": "Frontière franco-espagnole : Pyrénées.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-12",
+      "source": "Proposition du PO (au-delà), d'après le programme du cycle 4, BOEN n° 31 du 30 juillet 2020, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que désigne la périurbanisation ?",
+      "choix": [
+        "Le retour des habitants dans le centre-ville",
+        "Le développement des communes situées autour de la banlieue, sous l'influence de la ville",
+        "La construction de tours dans le centre",
+        "La fermeture des usines de la banlieue"
+      ],
+      "reponse": "Le développement des communes situées autour de la banlieue, sous l'influence de la ville",
+      "indice": "Le préfixe « péri » veut dire « autour ».",
+      "explication": "La périurbanisation est la croissance des communes autour de la ville, souvent avec des lotissements de maisons et des trajets quotidiens vers la ville.",
+      "verification": "Périurbanisation : croissance des espaces périurbains autour des villes.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-12",
+      "source": "Proposition du PO (au-delà), d'après le programme du cycle 4, BOEN n° 31 du 30 juillet 2020, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que désigne la métropolisation ?",
+      "choix": [
+        "Le départ des habitants des grandes villes vers la campagne",
+        "La construction du métro dans toutes les villes",
+        "La concentration de la population, des emplois et des pouvoirs dans les très grandes villes",
+        "La disparition des villes moyennes"
+      ],
+      "reponse": "La concentration de la population, des emplois et des pouvoirs dans les très grandes villes",
+      "indice": "Une métropole est une très grande ville qui domine un vaste territoire.",
+      "explication": "La métropolisation renforce le poids des métropoles : population, emplois qualifiés, universités, sièges d'entreprises et décisions s'y concentrent.",
+      "verification": "Métropolisation : concentration de fonctions de commandement et d'activités dans les métropoles.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-B-003",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-12",
+      "source": "Proposition du PO (au-delà), d'après le programme du cycle 4, BOEN n° 31 du 30 juillet 2020, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Depuis 2020, l'INSEE parle d'« aire d'attraction des villes » pour décrire l'influence d'une ville.",
+      "reponse": true,
+      "indice": "C'est le nouveau nom du zonage qui prolonge l'aire urbaine.",
+      "explication": "Vrai : le zonage de l'INSEE de 2020 définit des aires d'attraction des villes, avec un pôle et une couronne.",
+      "verification": "INSEE, zonage en aires d'attraction des villes, 2020 (fiche 3E-HG-12, « Au-delà »).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-12",
+      "source": "Proposition du PO (au-delà), d'après le programme du cycle 4, BOEN n° 31 du 30 juillet 2020, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une aire d'attraction d'une ville est formée...",
+      "choix": [
+        "uniquement des quartiers de grands ensembles",
+        "de toutes les communes d'un même département",
+        "seulement du centre historique",
+        "d'un pôle et d'une couronne dont beaucoup d'habitants travaillent dans le pôle"
+      ],
+      "reponse": "d'un pôle et d'une couronne dont beaucoup d'habitants travaillent dans le pôle",
+      "indice": "Il y a un cœur et une zone d'influence autour.",
+      "explication": "Le pôle regroupe les emplois ; la couronne rassemble les communes dont une part importante des habitants vient y travailler.",
+      "verification": "INSEE : aire d'attraction = pôle + couronne (zonage 2020).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-B-005",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-HG-12",
+      "source": "Proposition du PO (au-delà), d'après le programme du cycle 4, BOEN n° 31 du 30 juillet 2020, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Relie chaque notion à sa définition.",
+      "paires": [
+        [
+          "Gentrification",
+          "Arrivée d'habitants plus aisés dans un quartier populaire"
+        ],
+        [
+          "Migration pendulaire",
+          "Trajet quotidien entre le domicile et le lieu de travail"
+        ],
+        [
+          "Artificialisation des sols",
+          "Sols naturels ou agricoles recouverts de constructions et de routes"
+        ],
+        [
+          "Métropole",
+          "Très grande ville qui concentre emplois, services et pouvoirs"
+        ]
+      ],
+      "indice": "Un pendule va et vient : pense aux trajets aller-retour.",
+      "explication": "Ces notions décrivent les transformations des villes : arrivée de nouveaux habitants, trajets domicile-travail, extension des constructions, poids des grandes villes.",
+      "verification": "Vocabulaire usuel de la géographie urbaine (notions de prolongement, proposition du PO).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-B-006",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-HG-12",
+      "source": "Proposition du PO (au-delà), d'après le programme du cycle 4, BOEN n° 31 du 30 juillet 2020, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Range chaque idée dans la bonne colonne à propos du périurbain.",
+      "bacs": [
+        "Avantage pour les habitants",
+        "Problème posé"
+      ],
+      "cartes": [
+        {
+          "texte": "Maison avec jardin",
+          "bac": "Avantage pour les habitants"
+        },
+        {
+          "texte": "Cadre de vie plus calme",
+          "bac": "Avantage pour les habitants"
+        },
+        {
+          "texte": "Terrains moins chers que dans la ville",
+          "bac": "Avantage pour les habitants"
+        },
+        {
+          "texte": "Trajets quotidiens en voiture",
+          "bac": "Problème posé"
+        },
+        {
+          "texte": "Terres agricoles recouvertes par les constructions",
+          "bac": "Problème posé"
+        },
+        {
+          "texte": "Embouteillages aux heures de pointe",
+          "bac": "Problème posé"
+        }
+      ],
+      "indice": "Pense à ce que gagnent les familles et à ce que perd le territoire.",
+      "explication": "Le périurbain offre un cadre de vie et des logements plus abordables, mais augmente l'usage de la voiture et consomme des sols agricoles.",
+      "verification": "Étalement urbain et périurbanisation : avantages et limites (programme 3E-HG-12).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-HG-12",
+      "source": "Proposition du PO (au-delà), d'après le programme du cycle 4, BOEN n° 31 du 30 juillet 2020, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Écris le mot.",
+      "enonce": "L'___ des sols, c'est le fait de recouvrir des sols naturels ou agricoles par des constructions et des routes.",
+      "reponse": "artificialisation",
+      "reponsesAcceptees": [
+        "artificialisation",
+        "Artificialisation"
+      ],
+      "clavier": "lettres",
+      "indice": "Le sol devient « artificiel », fabriqué par l'homme.",
+      "explication": "L'artificialisation des sols accompagne l'étalement urbain : champs et forêts laissent la place aux lotissements et aux routes.",
+      "verification": "Artificialisation des sols : conversion de sols naturels, agricoles ou forestiers en sols bâtis ou aménagés.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-B-008",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-12",
+      "source": "Proposition du PO (au-delà), d'après le programme du cycle 4, BOEN n° 31 du 30 juillet 2020, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le périurbain est l'espace d'où partent chaque jour beaucoup de navetteurs vers la ville.",
+      "reponse": true,
+      "indice": "Pense aux habitants qui vivent loin du centre mais y travaillent.",
+      "explication": "Vrai : dans le périurbain, beaucoup d'habitants travaillent dans la ville et font le trajet chaque jour, souvent en voiture.",
+      "verification": "Couronne périurbaine : communes dont une part importante des actifs travaille dans le pôle.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-13",
+      "source": "Proposition du PO (au-delà), d'après le programme du cycle 4, BOEN n° 31 du 30 juillet 2020, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Sophia Antipolis, dans les Alpes-Maritimes, est un exemple de...",
+      "choix": [
+        "technopôle",
+        "station balnéaire",
+        "zone industrialo-portuaire",
+        "vignoble"
+      ],
+      "reponse": "technopôle",
+      "indice": "On y trouve des entreprises de haute technologie et des laboratoires.",
+      "explication": "Sophia Antipolis est un technopôle : entreprises, laboratoires de recherche et établissements de formation sont regroupés sur un même site.",
+      "verification": "Sophia Antipolis : technopôle (Alpes-Maritimes).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-13",
+      "source": "Proposition du PO (au-delà), d'après le programme du cycle 4, BOEN n° 31 du 30 juillet 2020, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu'est-ce qu'une friche industrielle ?",
+      "choix": [
+        "Une usine en pleine expansion",
+        "Un site d'usine abandonné, qui n'a plus d'activité",
+        "Un champ de céréales",
+        "Une zone de logements neufs"
+      ],
+      "reponse": "Un site d'usine abandonné, qui n'a plus d'activité",
+      "indice": "Le mot « friche » évoque un terrain qu'on n'utilise plus.",
+      "explication": "Quand une usine ferme, ses bâtiments peuvent rester vides : c'est une friche industrielle. Certaines sont ensuite reconverties.",
+      "verification": "Friche : terrain ou bâtiment abandonné après l'arrêt d'une activité.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-B-011",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-HG-13",
+      "source": "Proposition du PO (au-delà), d'après le programme du cycle 4, BOEN n° 31 du 30 juillet 2020, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Relie chaque lieu à sa spécialité.",
+      "paires": [
+        [
+          "Toulouse",
+          "Aéronautique et spatial"
+        ],
+        [
+          "Sophia Antipolis",
+          "Technopôle"
+        ],
+        [
+          "Lyon (la Part-Dieu)",
+          "Quartier d'affaires"
+        ],
+        [
+          "Champagne",
+          "Vignoble"
+        ]
+      ],
+      "indice": "Les avions Airbus sont assemblés dans la région de Toulouse.",
+      "explication": "Toulouse est le pôle de l'aéronautique, Sophia Antipolis un technopôle, la Part-Dieu un quartier d'affaires et la Champagne un vignoble.",
+      "verification": "Toulouse (aéronautique), Sophia Antipolis (technopôle), Part-Dieu (affaires), Champagne (vignoble).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-13",
+      "source": "Proposition du PO (au-delà), d'après le programme du cycle 4, BOEN n° 31 du 30 juillet 2020, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que signifie la reconversion industrielle d'un territoire ?",
+      "choix": [
+        "Fermer définitivement toutes les entreprises",
+        "Construire seulement de nouveaux logements",
+        "Remplacer des activités industrielles en déclin par de nouvelles activités",
+        "Revenir à la même industrie qu'avant"
+      ],
+      "reponse": "Remplacer des activités industrielles en déclin par de nouvelles activités",
+      "indice": "Reconvertir, c'est changer d'activité.",
+      "explication": "Dans les régions touchées par la fermeture des mines ou des usines, on installe de nouvelles activités : services, entreprises innovantes, culture, tourisme.",
+      "verification": "Reconversion : changement d'activités d'un territoire après le déclin d'une industrie.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-13",
+      "source": "Proposition du PO (au-delà), d'après le programme du cycle 4, BOEN n° 31 du 30 juillet 2020, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans le Nord et en Lorraine, le déclin du charbon, de la sidérurgie et du textile a laissé des friches industrielles et du chômage.",
+      "reponse": true,
+      "indice": "Ce sont d'anciennes régions industrielles.",
+      "explication": "Vrai : ces régions ont été touchées par la désindustrialisation, avec des sites abandonnés et du chômage, avant des reconversions.",
+      "verification": "Désindustrialisation du Nord et de la Lorraine (charbon, sidérurgie, textile).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-B-014",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-HG-13",
+      "source": "Proposition du PO (au-delà), d'après le programme du cycle 4, BOEN n° 31 du 30 juillet 2020, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Range chaque activité dans le bon secteur.",
+      "bacs": [
+        "Primaire (agriculture)",
+        "Secondaire (industrie)",
+        "Tertiaire (services)"
+      ],
+      "cartes": [
+        {
+          "texte": "Culture du blé en Beauce",
+          "bac": "Primaire (agriculture)"
+        },
+        {
+          "texte": "Élevage de porcs en Bretagne",
+          "bac": "Primaire (agriculture)"
+        },
+        {
+          "texte": "Usine d'assemblage d'avions",
+          "bac": "Secondaire (industrie)"
+        },
+        {
+          "texte": "Raffinerie du port de Fos-sur-Mer",
+          "bac": "Secondaire (industrie)"
+        },
+        {
+          "texte": "Banque d'un quartier d'affaires",
+          "bac": "Tertiaire (services)"
+        },
+        {
+          "texte": "Hôtel d'une station de ski",
+          "bac": "Tertiaire (services)"
+        }
+      ],
+      "indice": "Primaire : on produit à partir de la terre ; secondaire : on transforme ; tertiaire : on rend un service.",
+      "explication": "Le blé et l'élevage relèvent de l'agriculture, les avions et le raffinage de l'industrie, la banque et l'hôtel des services.",
+      "verification": "Secteurs d'activité : primaire, secondaire, tertiaire.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-B-015",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-HG-13",
+      "source": "Proposition du PO (au-delà), d'après le programme du cycle 4, BOEN n° 31 du 30 juillet 2020, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Complète le texte avec les bons mots.",
+      "texte": "Un ___ regroupe sur un même site des entreprises de haute technologie, des laboratoires de recherche et des universités.",
+      "etiquettes": [
+        "technopôle",
+        "vignoble",
+        "friche industrielle",
+        "station balnéaire"
+      ],
+      "reponses": [
+        "technopôle"
+      ],
+      "indice": "Il commence par « techno » : technologie.",
+      "explication": "Un technopôle favorise la coopération entre entreprises et chercheurs ; Sophia Antipolis en est un exemple.",
+      "verification": "Technopôle : site de haute technologie, recherche et formation (Sophia Antipolis).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-14",
+      "source": "Proposition du PO (au-delà), d'après le programme du cycle 4, BOEN n° 31 du 30 juillet 2020, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu'est-ce qu'un néo-rural ?",
+      "choix": [
+        "Un agriculteur né à la campagne",
+        "Un touriste qui visite un village",
+        "Un habitant d'une banlieue",
+        "Une personne qui quitte la ville pour s'installer à la campagne"
+      ],
+      "reponse": "Une personne qui quitte la ville pour s'installer à la campagne",
+      "indice": "Le préfixe « néo » veut dire « nouveau ».",
+      "explication": "Un néo-rural est un nouvel habitant de la campagne venu de la ville : il peut y travailler à distance ou y créer une activité.",
+      "verification": "Néo-rural : citadin installé en milieu rural (sujet de référence 2027).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-14",
+      "source": "Proposition du PO (au-delà), d'après le programme du cycle 4, BOEN n° 31 du 30 juillet 2020, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le télétravail peut aider certains villages à attirer de nouveaux habitants.",
+      "reponse": true,
+      "indice": "Avec internet, on peut travailler loin de son entreprise.",
+      "explication": "Vrai : le télétravail permet de vivre à la campagne tout en gardant un emploi qui se trouve dans une ville, ce qui peut attirer des néo-ruraux.",
+      "verification": "Atouts des espaces de faible densité : cadre de vie, accessibilité numérique (programme 3E-HG-14).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-14",
+      "source": "Proposition du PO (au-delà), d'après le programme du cycle 4, BOEN n° 31 du 30 juillet 2020, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que désigne le « tourisme vert » ?",
+      "choix": [
+        "Des séjours à la campagne ou en montagne axés sur la nature (randonnée, gîtes)",
+        "Des voyages en avion à l'étranger",
+        "Des séjours dans de grands parcs d'attractions",
+        "Des séjours dans des hôtels de bord de mer"
+      ],
+      "reponse": "Des séjours à la campagne ou en montagne axés sur la nature (randonnée, gîtes)",
+      "indice": "Pense à la nature et aux promenades à pied.",
+      "explication": "Le tourisme vert est un atout des espaces de faible densité : randonnée, gîtes, produits locaux, patrimoine.",
+      "verification": "Tourisme vert : tourisme rural et de nature (programme 3E-HG-14 : secteurs touristiques peu urbanisés).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-B-019",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-HG-14",
+      "source": "Proposition du PO (au-delà), d'après le programme du cycle 4, BOEN n° 31 du 30 juillet 2020, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Relie chaque difficulté d'un village à une solution possible.",
+      "paires": [
+        [
+          "Médecin trop éloigné",
+          "Maison de santé regroupant plusieurs soignants"
+        ],
+        [
+          "Peu de commerces",
+          "Commerce multiservices du village"
+        ],
+        [
+          "Pas de transport en commun",
+          "Transport à la demande"
+        ],
+        [
+          "Peu d'emplois sur place",
+          "Télétravail et espace de travail partagé"
+        ]
+      ],
+      "indice": "Chaque solution répond directement au problème en face.",
+      "explication": "Les communes rurales testent des solutions pour garder des services et des habitants : maisons de santé, commerces multiservices, transport à la demande, télétravail.",
+      "verification": "Aménagements possibles en espace rural (proposition du PO, notions de prolongement).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-HG-14",
+      "source": "Proposition du PO (au-delà), d'après le programme du cycle 4, BOEN n° 31 du 30 juillet 2020, classe de 3e, géographie, thème 1 (p. 90-91)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel massif se trouve entre l'Alsace et la Lorraine ?",
+      "choix": [
+        "Le Jura",
+        "Les Vosges",
+        "Les Alpes",
+        "Le Massif central"
+      ],
+      "reponse": "Les Vosges",
+      "indice": "Il domine la plaine du Rhin, à l'est de la France.",
+      "explication": "Les Vosges séparent la Lorraine, à l'ouest, de la plaine d'Alsace, à l'est.",
+      "verification": "Massifs français : Alpes, Pyrénées, Massif central, Jura, Vosges (fiche, repères spatiaux).",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-HG-P07-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-HG-12",
+      "source": "Programme de 2de générale et technologique, BO spécial n° 1 du 22 janvier 2019, histoire-géographie, géographie (en vigueur en 2026-2027 : à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu'appelle-t-on « mobilités » en géographie ?",
+      "choix": [
+        "Les seuls déplacements en voiture",
+        "Les changements de climat",
+        "Les déplacements de personnes, de marchandises et d'informations",
+        "Les constructions de routes"
+      ],
+      "reponse": "Les déplacements de personnes, de marchandises et d'informations",
+      "indice": "Il n'y a pas que les personnes qui se déplacent.",
+      "explication": "Les mobilités regroupent les déplacements de personnes (travail, loisirs, migrations), de marchandises et d'informations.",
+      "verification": "Programme de 2de, géographie, thème 3 « Des mobilités généralisées » ; vocabulaire : mobilité.",
+      "chronoSecondes": 25,
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-HG-P07-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-HG-12",
+      "source": "Programme de 2de générale et technologique, BO spécial n° 1 du 22 janvier 2019, histoire-géographie, géographie (en vigueur en 2026-2027 : à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que mesure la distance-temps entre deux villes ?",
+      "choix": [
+        "Le nombre de kilomètres à vol d'oiseau",
+        "Le prix du billet",
+        "Le nombre d'habitants des deux villes",
+        "Le temps nécessaire pour aller de l'une à l'autre"
+      ],
+      "reponse": "Le temps nécessaire pour aller de l'une à l'autre",
+      "indice": "Elle ne dépend pas seulement des kilomètres.",
+      "explication": "La distance-temps est le temps de trajet. Elle diminue quand les transports sont plus rapides, même si la distance en kilomètres ne change pas.",
+      "verification": "Programme de 2de, thème 3 : transports et distance-temps en France.",
+      "chronoSecondes": 25,
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-HG-P07-F-003",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-12",
+      "source": "Programme de 2de générale et technologique, BO spécial n° 1 du 22 janvier 2019, histoire-géographie, géographie (en vigueur en 2026-2027 : à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La ligne à grande vitesse (LGV) a diminué la distance-temps entre les grandes villes françaises.",
+      "reponse": true,
+      "indice": "Le TGV va plus vite que les anciens trains.",
+      "explication": "Vrai : le trajet entre certaines grandes villes est plus court en train à grande vitesse, alors que la distance reste la même.",
+      "verification": "TGV et LGV : réduction de la distance-temps (programme de 2de, thème 3).",
+      "chronoSecondes": 25,
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-HG-P07-F-005",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-HG-13",
+      "source": "Programme de 2de générale et technologique, BO spécial n° 1 du 22 janvier 2019, histoire-géographie, géographie (en vigueur en 2026-2027 : à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le tourisme international fait partie des mobilités étudiées en géographie.",
+      "reponse": true,
+      "indice": "Un touriste étranger se déplace pour ses loisirs.",
+      "explication": "Vrai : le tourisme est une mobilité de personnes à l'échelle mondiale, qui transforme les espaces visités.",
+      "verification": "Programme de 2de, thème 3 : tourisme international.",
+      "chronoSecondes": 25,
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-HG-P07-F-007",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-HG-13",
+      "source": "Programme de 2de générale et technologique, BO spécial n° 1 du 22 janvier 2019, histoire-géographie, géographie (en vigueur en 2026-2027 : à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Range chaque exemple dans le bon type de mobilité.",
+      "bacs": [
+        "Mobilité de personnes",
+        "Mobilité de marchandises",
+        "Circulation d'informations"
+      ],
+      "cartes": [
+        {
+          "texte": "Navetteur qui va au travail",
+          "bac": "Mobilité de personnes"
+        },
+        {
+          "texte": "Touriste étranger",
+          "bac": "Mobilité de personnes"
+        },
+        {
+          "texte": "Porte-conteneurs qui arrive au Havre",
+          "bac": "Mobilité de marchandises"
+        },
+        {
+          "texte": "Camion de livraison",
+          "bac": "Mobilité de marchandises"
+        },
+        {
+          "texte": "Courriel envoyé à l'autre bout du monde",
+          "bac": "Circulation d'informations"
+        },
+        {
+          "texte": "Visioconférence entre deux pays",
+          "bac": "Circulation d'informations"
+        }
+      ],
+      "indice": "Qui ou quoi se déplace : des gens, des produits ou des données ?",
+      "explication": "Les mobilités concernent les personnes, les marchandises et les informations.",
+      "verification": "Programme de 2de, thème 3 : mobilités (personnes, marchandises, informations).",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-HG-P07-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-HG-14",
+      "source": "Programme de 2de générale et technologique, BO spécial n° 1 du 22 janvier 2019, histoire-géographie, géographie (en vigueur en 2026-2027 : à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que désigne le peuplement d'un territoire ?",
+      "choix": [
+        "Le nombre d'espèces animales d'un lieu",
+        "La production agricole d'un lieu",
+        "La taille des routes d'un lieu",
+        "La manière dont les habitants s'y installent et s'y répartissent"
+      ],
+      "reponse": "La manière dont les habitants s'y installent et s'y répartissent",
+      "indice": "Il s'agit des habitants, de leur répartition.",
+      "explication": "Le peuplement décrit comment les habitants occupent un espace : concentrés dans des villes ou répartis dans des villages.",
+      "verification": "Programme de 2de, notions et vocabulaire : peuplement.",
+      "chronoSecondes": 25,
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-HG-P07-F-018",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-HG-12",
+      "source": "Programme de 2de générale et technologique, BO spécial n° 1 du 22 janvier 2019, histoire-géographie, géographie (en vigueur en 2026-2027 : à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le mot.",
+      "enonce": "La distance-___ est le temps nécessaire pour aller d'un lieu à un autre.",
+      "reponse": "temps",
+      "reponsesAcceptees": [
+        "temps",
+        "Temps"
+      ],
+      "clavier": "lettres",
+      "indice": "Ce n'est pas seulement la distance en kilomètres.",
+      "explication": "La distance-temps est le temps de trajet entre deux lieux ; elle diminue avec les transports rapides.",
+      "verification": "Programme de 2de, thème 3 : distance-temps.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-HG-P07-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-HG-12",
+      "source": "Programme de 2de générale et technologique, BO spécial n° 1 du 22 janvier 2019, histoire-géographie, géographie (en vigueur en 2026-2027 : à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu'est-ce qu'un milieu métropolitain ?",
+      "choix": [
+        "Un village de montagne isolé",
+        "Un espace naturel sans habitant",
+        "Un espace urbain très dense où se concentrent population, emplois, services et pouvoirs",
+        "Une zone agricole de grandes cultures"
+      ],
+      "reponse": "Un espace urbain très dense où se concentrent population, emplois, services et pouvoirs",
+      "indice": "Pense aux plus grandes villes.",
+      "explication": "Une métropole concentre habitants, emplois, services rares et décisions ; c'est un milieu très aménagé.",
+      "verification": "Programme de 2de, géographie, thème 1 : milieux métropolitains.",
+      "chronoSecondes": 25,
+      "statut": "brouillon"
+    }
+  ]
+}
