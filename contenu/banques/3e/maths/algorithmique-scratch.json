@@ -1,0 +1,1147 @@
+{
+  "plateau": {
+    "id": "3e-maths-algorithmique-scratch",
+    "titre": "Algorithmique (Scratch)",
+    "niveau": "3e",
+    "matiere": "maths",
+    "attendus": [
+      "3E-MA-36"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-MA-P10-N-001",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la valeur de x à la fin.",
+      "enonce": "Le lutin part de x = 0, y = 0 et regarde vers la droite (direction 90) ; x augmente vers la droite, y vers le haut. Programme : « répéter 4 fois » [ « avancer de 50 pas » ]. Quelle est la valeur de x à la fin ?",
+      "reponse": "200",
+      "reponsesAcceptees": [
+        "200"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le lutin avance de 50 pas à chaque tour de boucle, toujours vers la droite.",
+      "explication": "Le bloc « avancer de 50 pas » est exécuté 4 fois : 4 × 50 = 200 pas vers la droite, donc x = 200.",
+      "verification": "4 × 50 = 200 ; le lutin ne tourne pas, donc y reste 0.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis l'angle qui trace un carré.",
+      "enonce": "« répéter 4 fois » [ « avancer de 80 pas », « tourner ↻ de … degrés » ] doit tracer un carré. Quel angle faut-il mettre ?",
+      "choix": [
+        "45",
+        "90",
+        "180",
+        "360"
+      ],
+      "reponse": "90",
+      "indice": "Un carré a quatre angles droits : de combien tourne-t-on à chaque coin ?",
+      "explication": "Le lutin tourne de 90 degrés à chaque coin ; après 4 coins il a fait 4 × 90 = 360 degrés, un tour complet.",
+      "verification": "4 × 90 = 360 : le lutin revient dans sa direction de départ ; avec 45 il ne ferait que la moitié d'un tour.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-N-003",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Remets les blocs dans le bon ordre.",
+      "enonce": "Programme qui trace un carré. Les deux blocs précédés de « ↳ » sont dans la boucle ; le lutin avance d'abord, puis tourne.",
+      "ordre": [
+        "quand le drapeau vert est cliqué",
+        "stylo en position d'écriture",
+        "répéter 4 fois",
+        "↳ avancer de 100 pas",
+        "↳ tourner ↻ de 90 degrés"
+      ],
+      "indice": "Un script commence par un bloc d'événement ; il faut baisser le stylo avant de tracer.",
+      "explication": "Le drapeau vert lance le script, le stylo se pose, puis la boucle répète « avancer, tourner » 4 fois.",
+      "verification": "Si le stylo se pose après la boucle, rien n'est tracé : l'ordre attendu est événement, stylo, boucle, puis avancer avant tourner.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-N-004",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la valeur de score.",
+      "enonce": "Programme : « mettre score à 0 », puis « répéter 5 fois » [ « ajouter 2 à score » ]. Quelle est la valeur de score à la fin ?",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte de 2 en 2, autant de fois que la boucle tourne.",
+      "explication": "score vaut 0 au départ, puis augmente de 2 à chaque tour : 5 × 2 = 10.",
+      "verification": "0 → 2 → 4 → 6 → 8 → 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-N-005",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le bloc « répéter indéfiniment » s'arrête tout seul au bout de quelques tours.",
+      "reponse": false,
+      "indice": "Indéfiniment : jusqu'à quand ?",
+      "explication": "Faux : « répéter indéfiniment » ne s'arrête que si on clique sur le bouton stop ou si le programme est arrêté autrement. Pour s'arrêter tout seul, on utilise « répéter … fois » ou « répéter jusqu'à ce que ».",
+      "verification": "Définition du bloc « répéter indéfiniment » (boucle sans fin) de Scratch.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis le bon bloc.",
+      "enonce": "Quel bloc exécute des instructions seulement si une condition est vraie ?",
+      "choix": [
+        "si <…> alors",
+        "répéter 10 fois",
+        "attendre 1 secondes",
+        "avancer de 10 pas"
+      ],
+      "reponse": "si <…> alors",
+      "indice": "Il faut un bloc qui teste quelque chose.",
+      "explication": "Le bloc « si … alors » exécute les blocs qu'il contient seulement quand la condition est vraie.",
+      "verification": "« répéter » recommence, « attendre » fait une pause, « avancer » déplace : seul « si … alors » teste une condition.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-N-007",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la valeur de b.",
+      "enonce": "Programme : « mettre a à 6 », « mettre b à (a * 2) », « ajouter 1 à b ». Quelle est la valeur de b à la fin ?",
+      "reponse": "13",
+      "reponsesAcceptees": [
+        "13"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule b dans l'ordre des blocs.",
+      "explication": "b vaut d'abord 6 × 2 = 12, puis on ajoute 1 : b = 13.",
+      "verification": "a = 6 ; b = 12 ; b = 12 + 1 = 13.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Que dit le lutin ?",
+      "enonce": "Programme : « mettre note à 10 », puis « si <note > 10> alors » [ « dire Bravo ! » ] « sinon » [ « dire Pas encore » ]. Que dit le lutin ?",
+      "choix": [
+        "Bravo !",
+        "Pas encore",
+        "Les deux, l'un après l'autre",
+        "Rien"
+      ],
+      "reponse": "Pas encore",
+      "indice": "Le signe est « > » : est-ce que 10 est strictement plus grand que 10 ?",
+      "explication": "10 > 10 est faux, donc le programme exécute le bloc « sinon » : le lutin dit « Pas encore ».",
+      "verification": "10 > 10 est faux (10 = 10) ; avec « note ≥ 10 » ce serait « Bravo ! ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-N-009",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Remets les blocs dans le bon ordre.",
+      "enonce": "Programme qui dit le score final, une seule fois, après 3 tours de boucle. Le bloc précédé de « ↳ » est dans la boucle.",
+      "ordre": [
+        "quand le drapeau vert est cliqué",
+        "mettre score à 0",
+        "répéter 3 fois",
+        "↳ ajouter 5 à score",
+        "dire score"
+      ],
+      "indice": "La variable doit être remise à 0 avant la boucle ; on dit le résultat quand la boucle est terminée.",
+      "explication": "Le drapeau lance le script, score est mis à 0, la boucle ajoute 5 trois fois (score = 15), puis le lutin dit le score.",
+      "verification": "0 → 5 → 10 → 15 : le lutin dit 15.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-N-010",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la valeur de x à la fin.",
+      "enonce": "Programme : « mettre x à 0 », puis « répéter jusqu'à ce que <x > 20> » [ « ajouter 6 à x » ]. Quelle est la valeur de x à la fin ?",
+      "reponse": "24",
+      "reponsesAcceptees": [
+        "24"
+      ],
+      "clavier": "chiffres",
+      "indice": "On s'arrête dès que x est strictement plus grand que 20, pas avant.",
+      "explication": "x prend les valeurs 6, 12, 18, 24. À 18 la condition x > 20 est fausse, à 24 elle est vraie : la boucle s'arrête avec x = 24.",
+      "verification": "0 + 6 = 6 ; 12 ; 18 (18 > 20 faux) ; 24 (24 > 20 vrai) : arrêt.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis le bon bloc de départ.",
+      "enonce": "On veut que le script se lance quand on appuie sur la touche espace. Quel bloc de départ faut-il ?",
+      "choix": [
+        "quand la touche espace est pressée",
+        "quand le drapeau vert est cliqué",
+        "quand ce sprite est cliqué",
+        "attendre 1 secondes"
+      ],
+      "reponse": "quand la touche espace est pressée",
+      "indice": "Le nom du bloc dit l'événement qui le déclenche.",
+      "explication": "Les blocs « quand … » sont des événements : « quand la touche espace est pressée » démarre le script à l'appui sur la touche espace.",
+      "verification": "Le drapeau vert et le clic sur le lutin sont d'autres événements ; « attendre » n'est pas un événement.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-N-012",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un bloc personnalisé permet de donner un nom à une suite de blocs pour la réutiliser.",
+      "reponse": true,
+      "indice": "Pense à un bloc « carré » qu'on pose plusieurs fois.",
+      "explication": "Vrai : on regroupe des blocs dans un bloc personnalisé, puis on l'appelle autant de fois que nécessaire sans recopier les blocs.",
+      "verification": "Définition du bloc personnalisé de Scratch (niveau 3 des attendus de 3e).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-N-013",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Trouve l'angle.",
+      "enonce": "Pour tracer un triangle équilatéral, on utilise « répéter 3 fois » [ « avancer de 100 pas », « tourner ↻ de … degrés » ]. Quel angle faut-il écrire ? (nombre de degrés)",
+      "reponse": "120",
+      "reponsesAcceptees": [
+        "120"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le lutin doit faire un tour complet (360 degrés) en 3 virages égaux.",
+      "explication": "Le lutin fait un tour complet en 3 virages : 360 ÷ 3 = 120 degrés. Ce n'est pas 60, qui est l'angle intérieur du triangle.",
+      "verification": "360 ÷ 3 = 120.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis l'angle.",
+      "enonce": "« répéter 5 fois » [ « avancer de 60 pas », « tourner ↻ de … degrés » ] trace un pentagone régulier. Quel angle faut-il écrire ?",
+      "choix": [
+        "36",
+        "72",
+        "108",
+        "180"
+      ],
+      "reponse": "72",
+      "indice": "Divise le tour complet par le nombre de côtés.",
+      "explication": "360 ÷ 5 = 72 degrés. 108 est l'angle intérieur du pentagone, pas l'angle dont tourne le lutin.",
+      "verification": "360 ÷ 5 = 72 ; 5 × 72 = 360.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-N-015",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Remets les blocs dans le bon ordre.",
+      "enonce": "Le script place le lutin au départ sans rien tracer, trace un carré avec un bloc personnalisé « carré », puis relève le stylo.",
+      "ordre": [
+        "quand le drapeau vert est cliqué",
+        "aller à x: 0 y: 0",
+        "stylo en position d'écriture",
+        "carré",
+        "relever le stylo"
+      ],
+      "indice": "Le lutin doit être placé avant de poser le stylo, sinon il trace un trait pour aller au départ.",
+      "explication": "On se place, on pose le stylo, on trace le carré, puis on relève le stylo.",
+      "verification": "Avec le stylo posé avant « aller à », un trait inutile serait tracé jusqu'au point de départ.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-N-016",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans « si … alors … sinon », les deux séries de blocs sont exécutées l'une après l'autre.",
+      "reponse": false,
+      "indice": "« Sinon » signifie : dans le cas contraire.",
+      "explication": "Faux : une seule des deux séries est exécutée, selon que la condition est vraie (« alors ») ou fausse (« sinon »).",
+      "verification": "Définition du bloc « si … alors … sinon » de Scratch.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-N-017",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la distance.",
+      "enonce": "Le lutin part de x = 0, y = 0 et regarde vers la droite (direction 90) ; x augmente vers la droite, y vers le haut. Programme : « avancer de 30 pas », « tourner ↻ de 90 degrés », « avancer de 40 pas ». Quelle distance, en pas, sépare le lutin de son point de départ ? (en ligne droite)",
+      "reponse": "50",
+      "reponsesAcceptees": [
+        "50"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le lutin dessine un angle droit : pense à Pythagore.",
+      "explication": "Le lutin va de (0 ; 0) à (30 ; 0), tourne vers le bas, puis arrive en (30 ; −40). Les deux déplacements forment les côtés de l'angle droit : √(30² + 40²) = √2 500 = 50.",
+      "verification": "30² + 40² = 900 + 1 600 = 2 500 = 50² ; position finale simulée : x = 30, y = -40.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis la bonne définition.",
+      "enonce": "Dans Scratch, qu'est-ce qu'une variable ?",
+      "choix": [
+        "Une boîte nommée qui garde une valeur, que le programme peut changer",
+        "Un bloc qui répète des instructions",
+        "Un lutin qui change de costume",
+        "Une valeur qui ne peut jamais changer"
+      ],
+      "reponse": "Une boîte nommée qui garde une valeur, que le programme peut changer",
+      "indice": "Une variable « varie » : cela donne le sens du mot.",
+      "explication": "Une variable a un nom et une valeur ; des blocs comme « mettre … à » ou « ajouter … à » modifient cette valeur.",
+      "verification": "Définition d'une variable informatique (programme du cycle 4, programmation).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la valeur de x.",
+      "enonce": "Programme : « mettre x à 3 », « mettre x à (x + 2) », « mettre x à (x * 4) ». Quelle est la valeur de x à la fin ?",
+      "choix": [
+        "11",
+        "14",
+        "20",
+        "24"
+      ],
+      "reponse": "20",
+      "indice": "Exécute les blocs un par un : x change à chaque bloc.",
+      "explication": "x = 3, puis 3 + 2 = 5, puis 5 × 4 = 20.",
+      "verification": "(3 + 2) × 4 = 20 ; 11 = 3 + 2 × 4 et 14 = 3 × 4 + 2 sont des erreurs d'ordre.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-N-020",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Complète avec les bons blocs.",
+      "texte": "Pour recommencer 10 fois la même chose, on utilise le bloc « ___ » ; pour recommencer jusqu'à ce qu'une condition soit vraie, on utilise le bloc « ___ ».",
+      "etiquettes": [
+        "répéter … fois",
+        "répéter jusqu'à ce que",
+        "si … alors",
+        "quand le drapeau vert est cliqué"
+      ],
+      "reponses": [
+        "répéter … fois",
+        "répéter jusqu'à ce que"
+      ],
+      "indice": "Le premier connaît le nombre de tours à l'avance, le second non.",
+      "explication": "« répéter … fois » fait un nombre de tours fixé ; « répéter jusqu'à ce que » s'arrête quand sa condition devient vraie.",
+      "verification": "« si … alors » teste une fois, sans répéter ; « quand le drapeau vert est cliqué » démarre un script.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la valeur de s.",
+      "enonce": "Programme : « mettre s à 0 », « mettre i à 0 », puis « répéter 10 fois » [ « ajouter 1 à i », « si <(i modulo 2) = 0> alors » [ « ajouter i à s » ] ]. Quelle est la valeur de s à la fin ?",
+      "reponse": "30",
+      "reponsesAcceptees": [
+        "30"
+      ],
+      "clavier": "chiffres",
+      "indice": "« i modulo 2 » est le reste de la division de i par 2 : quand vaut-il 0 ?",
+      "explication": "i prend les valeurs 1 à 10 ; on ajoute i à s seulement quand i est pair : 2 + 4 + 6 + 8 + 10 = 30.",
+      "verification": "2 + 4 + 6 + 8 + 10 = 30.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis l'angle.",
+      "enonce": "« répéter 8 fois » [ « avancer de 40 pas », « tourner ↻ de … degrés » ] trace un octogone régulier. Quel angle faut-il écrire ?",
+      "choix": [
+        "8",
+        "45",
+        "60",
+        "135"
+      ],
+      "reponse": "45",
+      "indice": "Tour complet divisé par le nombre de côtés.",
+      "explication": "360 ÷ 8 = 45 degrés. 135 est l'angle intérieur de l'octogone (180 − 45), pas l'angle de rotation.",
+      "verification": "360 ÷ 8 = 45 ; 180 − 45 = 135 (angle intérieur).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la valeur de n.",
+      "enonce": "Programme : « mettre n à 0 », puis « répéter 3 fois » [ « répéter 4 fois » [ « ajouter 1 à n » ], « ajouter 10 à n » ]. Quelle est la valeur de n à la fin ?",
+      "reponse": "42",
+      "reponsesAcceptees": [
+        "42"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule ce que fait un tour de la grande boucle, puis multiplie.",
+      "explication": "Un tour de la grande boucle ajoute 4 × 1 = 4 puis 10, soit 14. Avec 3 tours : 3 × 14 = 42.",
+      "verification": "3 × (4 + 10) = 3 × 14 = 42.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-B-004",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Remets les blocs dans le bon ordre.",
+      "enonce": "Compte à rebours qui affiche 5, 4, 3, 2, 1 une seconde chacun, puis « Décollage ! ». Les blocs précédés de « ↳ » sont dans la boucle.",
+      "ordre": [
+        "quand le drapeau vert est cliqué",
+        "mettre compteur à 5",
+        "répéter jusqu'à ce que <compteur = 0>",
+        "↳ dire compteur pendant 1 secondes",
+        "↳ ajouter -1 à compteur",
+        "dire Décollage ! pendant 2 secondes"
+      ],
+      "indice": "Le lutin doit dire le compteur avant de le diminuer, sinon le 5 ne serait jamais dit.",
+      "explication": "On met compteur à 5, puis chaque tour dit la valeur puis la diminue de 1 ; quand compteur vaut 0 la boucle s'arrête et le lutin dit « Décollage ! ».",
+      "verification": "Tours : dit 5 (compteur → 4), 4 (→ 3), 3 (→ 2), 2 (→ 1), 1 (→ 0) ; condition compteur = 0 vraie : arrêt.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Combien de carrés ?",
+      "enonce": "Programme : « répéter 36 fois » [ « répéter 4 fois » [ « avancer de 50 pas », « tourner ↻ de 90 degrés » ], « tourner ↻ de 10 degrés » ]. Combien de carrés le lutin trace-t-il en tout ?",
+      "choix": [
+        "4",
+        "36",
+        "144",
+        "360"
+      ],
+      "reponse": "36",
+      "indice": "La petite boucle trace un carré ; combien de fois est-elle exécutée ?",
+      "explication": "La petite boucle (4 côtés) trace un carré ; elle est exécutée à chaque tour de la grande boucle, donc 36 fois : 36 carrés, tournés chacun de 10° par rapport au précédent (36 × 10 = 360, un tour complet).",
+      "verification": "144 = 36 × 4 est le nombre de côtés tracés, pas de carrés.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la valeur de n.",
+      "enonce": "Programme : « mettre n à 100 », puis « répéter 5 fois » [ « si <n > 50> alors » [ « mettre n à (n / 2) » ] « sinon » [ « ajouter 10 à n » ] ]. Quelle est la valeur de n à la fin ?",
+      "reponse": "50",
+      "reponsesAcceptees": [
+        "50"
+      ],
+      "clavier": "chiffres",
+      "indice": "Suis n tour par tour, en testant la condition avant chaque modification.",
+      "explication": "n vaut successivement 100, 50 (100 > 50), 60 (50 > 50 faux), 30 (60 > 50), 40 (30 > 50 faux), 50 (40 > 50 faux).",
+      "verification": "100 → 50 → 60 → 30 → 40 → 50.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-B-007",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Deux scripts qui commencent tous les deux par « quand le drapeau vert est cliqué » s'exécutent en parallèle.",
+      "reponse": true,
+      "indice": "Que se passe-t-il quand on clique sur le drapeau vert ?",
+      "explication": "Vrai : un clic sur le drapeau vert déclenche tous les scripts qui commencent par ce bloc, et ils s'exécutent en même temps (en parallèle).",
+      "verification": "Fonctionnement des scripts en parallèle de Scratch (niveau 3 des attendus de 3e).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la valeur de y.",
+      "enonce": "Le lutin part de x = 0, y = 0 et regarde vers la droite (direction 90) ; x augmente vers la droite, y vers le haut. Programme : « répéter 3 fois » [ « avancer de 30 pas », « tourner ↻ de 90 degrés » ]. Quelle est la valeur de y à la fin ? (tape le signe moins s'il y en a un)",
+      "reponse": "-30",
+      "reponsesAcceptees": [
+        "-30",
+        "−30"
+      ],
+      "clavier": "calcul",
+      "indice": "Suis le lutin : droite, puis bas, puis gauche.",
+      "explication": "Le lutin avance vers la droite (30 ; 0), tourne vers le bas, va en (30 ; −30), tourne vers la gauche et va en (0 ; −30). Donc y = −30.",
+      "verification": "Position simulée après 3 tours : x = 0, y = -30.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Que trace « polygone 6 » ?",
+      "enonce": "Bloc personnalisé : « définir polygone (n) » [ « répéter (n) fois » [ « avancer de 50 pas », « tourner ↻ de (360 / n) degrés » ] ]. Que trace « polygone 6 » ?",
+      "choix": [
+        "Un hexagone régulier de côté 50",
+        "Un triangle équilatéral",
+        "Un cercle parfait",
+        "Six carrés"
+      ],
+      "reponse": "Un hexagone régulier de côté 50",
+      "indice": "Remplace n par 6 dans la boucle et dans l'angle.",
+      "explication": "Avec n = 6 : 6 côtés de 50 pas, et un virage de 360 ÷ 6 = 60 degrés : c'est un hexagone régulier.",
+      "verification": "360 ÷ 6 = 60 ; 6 × 60 = 360 : la figure se ferme.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Choisis le bon bloc.",
+      "enonce": "Quel bloc simule le lancer d'un dé équilibré à 6 faces ?",
+      "choix": [
+        "nombre aléatoire entre 1 et 6",
+        "nombre aléatoire entre 0 et 6",
+        "nombre aléatoire entre 1 et 5",
+        "répéter 6 fois"
+      ],
+      "reponse": "nombre aléatoire entre 1 et 6",
+      "indice": "Quelles valeurs un dé peut-il donner ?",
+      "explication": "Un dé donne un entier de 1 à 6 : « nombre aléatoire entre 1 et 6 » (les deux bornes sont possibles).",
+      "verification": "Entre 0 et 6, il y aurait 7 résultats possibles dont 0 ; entre 1 et 5, le 6 ne sortirait jamais.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-B-011",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule une probabilité.",
+      "enonce": "Programme : « si <(nombre aléatoire entre 1 et 10) < 4> alors » [ « dire Gagné ! » ]. Quelle est la probabilité que le lutin dise « Gagné ! » ? (écris une fraction ou un nombre décimal)",
+      "reponse": "3/10",
+      "reponsesAcceptees": [
+        "3/10",
+        "0,3",
+        "30%",
+        "30 %"
+      ],
+      "clavier": "calcul",
+      "indice": "Quels nombres de 1 à 10 sont plus petits que 4 ?",
+      "explication": "Le nombre tiré est un entier de 1 à 10, tous équiprobables. Il est < 4 pour 1, 2 et 3 : 3 cas sur 10, soit 3/10.",
+      "verification": "3 issues favorables sur 10 : 3/10 = 0,3 = 30 %.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Si on répète 1 000 fois un script qui simule un dé équilibré, la fréquence de « 6 » se rapproche de 1/6.",
+      "reponse": true,
+      "indice": "Pense à la stabilisation des fréquences.",
+      "explication": "Vrai : quand le nombre d'expériences augmente, la fréquence observée d'une issue se stabilise autour de sa probabilité, ici 1/6 ≈ 0,167.",
+      "verification": "Lien entre stabilisation des fréquences et probabilités (3E-MA-18, attendus de 3e).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-B-013",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la valeur de s.",
+      "enonce": "Programme : « mettre s à 0 », « mettre i à 1 », puis « répéter jusqu'à ce que <i > 5> » [ « ajouter i à s », « ajouter 1 à i » ]. Quelle est la valeur de s à la fin ?",
+      "reponse": "15",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres",
+      "indice": "Quelles valeurs i prend-il avant que la condition soit vraie ?",
+      "explication": "La boucle ajoute i = 1, 2, 3, 4, 5 à s puis s'arrête quand i vaut 6 : s = 1 + 2 + 3 + 4 + 5 = 15.",
+      "verification": "1 + 2 + 3 + 4 + 5 = 15.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-B-014",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Remets les blocs dans le bon ordre.",
+      "enonce": "Programme qui demande la longueur d'un côté, puis trace un triangle équilatéral de cette longueur. Les blocs précédés de « ↳ » sont dans la boucle.",
+      "ordre": [
+        "quand le drapeau vert est cliqué",
+        "demander Quelle longueur ? et attendre",
+        "mettre côté à réponse",
+        "répéter 3 fois",
+        "↳ avancer de côté pas",
+        "↳ tourner ↻ de 120 degrés"
+      ],
+      "indice": "On ne peut utiliser la réponse qu'après avoir posé la question et l'avoir rangée dans la variable.",
+      "explication": "On pose la question, on range la réponse dans la variable « côté », puis la boucle trace 3 côtés avec des virages de 120 degrés.",
+      "verification": "360 ÷ 3 = 120 ; la variable est créée avant la boucle qui l'utilise.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Trouve l'erreur.",
+      "enonce": "Ce programme doit tracer un triangle équilatéral : « répéter 3 fois » [ « avancer de 100 pas », « tourner ↻ de 60 degrés » ]. Que faut-il corriger ?",
+      "choix": [
+        "Remplacer 60 par 120 degrés",
+        "Remplacer 3 par 6",
+        "Remplacer 100 par 60 pas",
+        "Remplacer « tourner ↻ » par « avancer »"
+      ],
+      "reponse": "Remplacer 60 par 120 degrés",
+      "indice": "60 degrés est l'angle intérieur du triangle. De combien tourne le lutin ?",
+      "explication": "Le lutin doit tourner de 360 ÷ 3 = 120 degrés à chaque sommet, pas de l'angle intérieur 60. Avec 60 et 3 tours il ne reviendrait pas au départ.",
+      "verification": "Avec 60 degrés : 3 × 60 = 180 ≠ 360, la figure reste ouverte ; avec 120 : 3 × 120 = 360.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-B-016",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Trouve le nombre de tours.",
+      "enonce": "« répéter … fois » [ « avancer de 40 pas », « tourner ↻ de 24 degrés » ] doit tracer un polygone régulier fermé. Combien de fois faut-il répéter ?",
+      "reponse": "15",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le lutin doit faire un tour complet de 360 degrés.",
+      "explication": "Il faut que le total des virages fasse 360 : 360 ÷ 24 = 15 répétitions, donc un polygone régulier à 15 côtés.",
+      "verification": "15 × 24 = 360.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-B-017",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la valeur de x.",
+      "enonce": "x vaut 0 au départ. Script 1 : « quand la touche flèche droite est pressée » [ « ajouter 10 à x » ]. Script 2 : « quand la touche flèche gauche est pressée » [ « ajouter -5 à x » ]. On appuie 3 fois sur la flèche droite et 1 fois sur la flèche gauche. Quelle est la valeur de x ?",
+      "reponse": "25",
+      "reponsesAcceptees": [
+        "25"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte ce qu'ajoute chaque appui, puis additionne.",
+      "explication": "3 appuis à droite ajoutent 3 × 10 = 30 ; 1 appui à gauche ajoute −5 ; x = 30 − 5 = 25.",
+      "verification": "3 × 10 + 1 × (−5) = 25.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-B-018",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Si x vaut déjà 20 avant « répéter jusqu'à ce que <x > 10> », les blocs de la boucle ne sont pas exécutés.",
+      "reponse": true,
+      "indice": "À quel moment la condition est-elle testée ?",
+      "explication": "Vrai : la condition est testée avant chaque tour, y compris le premier. Ici x > 10 est déjà vrai, donc la boucle ne tourne pas du tout.",
+      "verification": "Fonctionnement de « répéter jusqu'à ce que » de Scratch : test avant chaque tour.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Calcule la valeur de y.",
+      "enonce": "Le lutin part de x = 0, y = 0 et regarde vers la droite (direction 90) ; x augmente vers la droite, y vers le haut. Bloc personnalisé « marche » : « avancer de 20 pas », « tourner ↺ de 90 degrés », « avancer de 20 pas », « tourner ↻ de 90 degrés ». Programme : « répéter 5 fois » [ marche ]. Quelle est la valeur de y à la fin ?",
+      "reponse": "100",
+      "reponsesAcceptees": [
+        "100"
+      ],
+      "clavier": "chiffres",
+      "indice": "↺ tourne vers la gauche : le lutin qui regarde à droite regarde alors vers le haut.",
+      "explication": "Chaque marche fait avancer le lutin de 20 vers la droite, puis de 20 vers le haut, et le remet face à droite. Après 5 marches : x = 100 et y = 100.",
+      "verification": "5 × 20 = 100 ; simulation : x = 100, y = 100.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Attendus de fin d'année de 3e, mathématiques (eduscol, note de service du BO n° 22 du 29 mai 2019) ; repères annuels de progression du cycle 4 ; programme du cycle 4, BO n° 31 du 30 juil. 2020",
+      "consigne": "Que dessine ce programme ?",
+      "enonce": "« répéter 10 fois » [ « avancer de 10 pas », « tourner ↻ de 36 degrés » ]. Que dessine-t-il ?",
+      "choix": [
+        "Un décagone régulier (10 côtés)",
+        "Un cercle parfait",
+        "Un carré",
+        "Une spirale"
+      ],
+      "reponse": "Un décagone régulier (10 côtés)",
+      "indice": "Multiplie le nombre de tours par l'angle.",
+      "explication": "10 × 36 = 360 : le lutin fait un tour complet et revient au départ avec 10 côtés égaux : un décagone régulier (il ressemble à un petit cercle).",
+      "verification": "10 × 36 = 360 ; un cercle parfait n'a pas de côtés droits.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Programme de mathématiques de la classe de 2de générale et technologique, BO n° 14 du 2 avril 2026, « Algorithmique et programmation » (langage Python ; variables entier, booléen, flottant, chaîne ; boucles for et while ; fonctions) ; cycle 4 : attendus de fin d'année de 3e (niveaux 1 à 3 de Scratch)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis le type.",
+      "enonce": "En Python, quel est le type de la variable x après l'instruction x = 3.5 ?",
+      "choix": [
+        "entier",
+        "flottant (nombre à virgule)",
+        "chaîne de caractères",
+        "booléen"
+      ],
+      "reponse": "flottant (nombre à virgule)",
+      "indice": "Python écrit la virgule avec un point.",
+      "explication": "Un nombre écrit avec une partie décimale (3.5) est de type flottant (float) ; un entier s'écrit sans point.",
+      "verification": "Variables de type entier, booléen, flottant, chaîne (programme de 2de).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Programme de mathématiques de la classe de 2de générale et technologique, BO n° 14 du 2 avril 2026, « Algorithmique et programmation » (langage Python ; variables entier, booléen, flottant, chaîne ; boucles for et while ; fonctions) ; cycle 4 : attendus de fin d'année de 3e (niveaux 1 à 3 de Scratch)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis le type.",
+      "enonce": "En Python, quel est le type de la variable ok après l'instruction ok = True ?",
+      "choix": [
+        "booléen",
+        "entier",
+        "flottant",
+        "chaîne de caractères"
+      ],
+      "reponse": "booléen",
+      "indice": "Une variable de ce type ne peut valoir que « vrai » ou « faux ».",
+      "explication": "True (vrai) et False (faux) sont les deux valeurs d'un booléen.",
+      "verification": "Programme de 2de : variables de type booléen.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Programme de mathématiques de la classe de 2de générale et technologique, BO n° 14 du 2 avril 2026, « Algorithmique et programmation » (langage Python ; variables entier, booléen, flottant, chaîne ; boucles for et while ; fonctions) ; cycle 4 : attendus de fin d'année de 3e (niveaux 1 à 3 de Scratch)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la valeur de s.",
+      "enonce": "Python. Ligne 1 : s = 0. Ligne 2 : for i in range(4): s = s + i. Quelle est la valeur de s à la fin ?",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "range(4) donne i = 0, 1, 2, 3 (4 valeurs, en partant de 0).",
+      "explication": "i prend les valeurs 0, 1, 2, 3 : s = 0 + 0 + 1 + 2 + 3 = 6.",
+      "verification": "0 + 1 + 2 + 3 = 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Programme de mathématiques de la classe de 2de générale et technologique, BO n° 14 du 2 avril 2026, « Algorithmique et programmation » (langage Python ; variables entier, booléen, flottant, chaîne ; boucles for et while ; fonctions) ; cycle 4 : attendus de fin d'année de 3e (niveaux 1 à 3 de Scratch)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la valeur de n.",
+      "enonce": "Python. Ligne 1 : n = 0. Ligne 2 : while n < 10: n = n + 3. Quelle est la valeur de n à la fin ?",
+      "choix": [
+        "9",
+        "10",
+        "12",
+        "13"
+      ],
+      "reponse": "12",
+      "indice": "La boucle continue tant que n < 10 est vrai.",
+      "explication": "n vaut 0, 3, 6, 9 (9 < 10 donc on continue), puis 12 (12 < 10 est faux) : la boucle s'arrête avec n = 12.",
+      "verification": "0 → 3 → 6 → 9 → 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Programme de mathématiques de la classe de 2de générale et technologique, BO n° 14 du 2 avril 2026, « Algorithmique et programmation » (langage Python ; variables entier, booléen, flottant, chaîne ; boucles for et while ; fonctions) ; cycle 4 : attendus de fin d'année de 3e (niveaux 1 à 3 de Scratch)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule ce que renvoie la fonction.",
+      "enonce": "Python. Ligne 1 : def f(x): return 2 * x + 1. Que renvoie f(5) ?",
+      "reponse": "11",
+      "reponsesAcceptees": [
+        "11"
+      ],
+      "clavier": "chiffres",
+      "indice": "Remplace x par 5 dans 2 * x + 1.",
+      "explication": "L'appel f(5) remplace x par 5 : 2 × 5 + 1 = 11.",
+      "verification": "2 × 5 + 1 = 11.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-F-006",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-36",
+      "source": "Programme de mathématiques de la classe de 2de générale et technologique, BO n° 14 du 2 avril 2026, « Algorithmique et programmation » (langage Python ; variables entier, booléen, flottant, chaîne ; boucles for et while ; fonctions) ; cycle 4 : attendus de fin d'année de 3e (niveaux 1 à 3 de Scratch)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En Python, l'instruction x = x + 1 est une égalité qui est toujours fausse.",
+      "reponse": false,
+      "indice": "Le signe « = » ne veut pas dire la même chose qu'en mathématiques.",
+      "explication": "Faux : en Python, « = » est une affectation : on calcule x + 1, puis on range le résultat dans x. x augmente de 1.",
+      "verification": "Affectation (notée ← en langage naturel) au programme de 2de.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-F-007",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "3E-MA-36",
+      "source": "Programme de mathématiques de la classe de 2de générale et technologique, BO n° 14 du 2 avril 2026, « Algorithmique et programmation » (langage Python ; variables entier, booléen, flottant, chaîne ; boucles for et while ; fonctions) ; cycle 4 : attendus de fin d'année de 3e (niveaux 1 à 3 de Scratch)",
+      "notionSuperieure": "2de",
+      "consigne": "Remets les lignes dans le bon ordre.",
+      "enonce": "Programme Python. Il commence par définir la fonction ; la ligne précédée de « ↳ » est dans la fonction.",
+      "ordre": [
+        "def double(x):",
+        "↳ return 2 * x",
+        "a = 7",
+        "b = double(a)",
+        "print(b)"
+      ],
+      "indice": "Une fonction doit être définie avant d'être appelée ; une variable doit exister avant d'être utilisée.",
+      "explication": "On définit la fonction, on crée a, on appelle double(a) pour obtenir b, puis on affiche b (14).",
+      "verification": "2 × 7 = 14.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Programme de mathématiques de la classe de 2de générale et technologique, BO n° 14 du 2 avril 2026, « Algorithmique et programmation » (langage Python ; variables entier, booléen, flottant, chaîne ; boucles for et while ; fonctions) ; cycle 4 : attendus de fin d'année de 3e (niveaux 1 à 3 de Scratch)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis les valeurs possibles.",
+      "enonce": "Python. L'appel randint(1, 6) renvoie un nombre aléatoire. Quelles valeurs peut-il renvoyer ?",
+      "choix": [
+        "1, 2, 3, 4, 5 ou 6",
+        "1, 2, 3, 4 ou 5",
+        "0, 1, 2, 3, 4, 5 ou 6",
+        "n'importe quel nombre décimal entre 1 et 6"
+      ],
+      "reponse": "1, 2, 3, 4, 5 ou 6",
+      "indice": "Comme pour un dé : les deux bornes sont possibles.",
+      "explication": "randint(1, 6) renvoie un entier aléatoire de 1 à 6, bornes comprises.",
+      "verification": "Documentation de la fonction randint du module random de Python : les deux bornes sont incluses.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-F-009",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Programme de mathématiques de la classe de 2de générale et technologique, BO n° 14 du 2 avril 2026, « Algorithmique et programmation » (langage Python ; variables entier, booléen, flottant, chaîne ; boucles for et while ; fonctions) ; cycle 4 : attendus de fin d'année de 3e (niveaux 1 à 3 de Scratch)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la valeur de c.",
+      "enonce": "Python. Ligne 1 : n = 100. Ligne 2 : c = 0. Ligne 3 : while n > 10: n = n / 2 ; c = c + 1. Quelle est la valeur de c à la fin ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "c compte les tours de boucle. Écris n à chaque tour.",
+      "explication": "n vaut 100, 50, 25, 12,5, 6,25 : il faut 4 divisions par 2 pour passer sous 10 ; c = 4.",
+      "verification": "100 → 50 → 25 → 12,5 → 6,25 (6,25 > 10 faux) : 4 tours.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-F-010",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Programme de mathématiques de la classe de 2de générale et technologique, BO n° 14 du 2 avril 2026, « Algorithmique et programmation » (langage Python ; variables entier, booléen, flottant, chaîne ; boucles for et while ; fonctions) ; cycle 4 : attendus de fin d'année de 3e (niveaux 1 à 3 de Scratch)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule ce que renvoie la fonction.",
+      "enonce": "Python. Ligne 1 : def moyenne(a, b): return (a + b) / 2. Que renvoie moyenne(7, 12) ? (écris-le avec une virgule)",
+      "reponse": "9,5",
+      "reponsesAcceptees": [
+        "9,5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne 7 et 12, puis divise par 2.",
+      "explication": "(7 + 12) / 2 = 19 / 2 = 9,5. En Python on écrit 9.5 ; ici écris 9,5.",
+      "verification": "19 ÷ 2 = 9,5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-F-011",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-36",
+      "source": "Programme de mathématiques de la classe de 2de générale et technologique, BO n° 14 du 2 avril 2026, « Algorithmique et programmation » (langage Python ; variables entier, booléen, flottant, chaîne ; boucles for et while ; fonctions) ; cycle 4 : attendus de fin d'année de 3e (niveaux 1 à 3 de Scratch)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Avec « for i in range(5): … », l'instruction répétée est exécutée 5 fois.",
+      "reponse": true,
+      "indice": "Combien de valeurs i prend-il : 0, 1, 2, … ?",
+      "explication": "Vrai : i prend les valeurs 0, 1, 2, 3, 4, soit 5 tours.",
+      "verification": "Boucle bornée for au programme de 2de ; range(5) donne 0, 1, 2, 3, 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Programme de mathématiques de la classe de 2de générale et technologique, BO n° 14 du 2 avril 2026, « Algorithmique et programmation » (langage Python ; variables entier, booléen, flottant, chaîne ; boucles for et while ; fonctions) ; cycle 4 : attendus de fin d'année de 3e (niveaux 1 à 3 de Scratch)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis le résultat.",
+      "enonce": "Python. Que donne l'expression 7 / 2 ?",
+      "choix": [
+        "3",
+        "3.5",
+        "4",
+        "3,5"
+      ],
+      "reponse": "3.5",
+      "indice": "En Python, « / » est la division décimale, et le séparateur décimal est le point.",
+      "explication": "7 / 2 = 3,5 ; Python l'écrit 3.5 (un flottant).",
+      "verification": "7 ÷ 2 = 3,5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-F-013",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Programme de mathématiques de la classe de 2de générale et technologique, BO n° 14 du 2 avril 2026, « Algorithmique et programmation » (langage Python ; variables entier, booléen, flottant, chaîne ; boucles for et while ; fonctions) ; cycle 4 : attendus de fin d'année de 3e (niveaux 1 à 3 de Scratch)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la valeur de s.",
+      "enonce": "Python. Ligne 1 : s = 0. Ligne 2 : for i in range(1, 4): s = s + i * i. Quelle est la valeur de s à la fin ?",
+      "reponse": "14",
+      "reponsesAcceptees": [
+        "14"
+      ],
+      "clavier": "chiffres",
+      "indice": "range(1, 4) donne i = 1, 2, 3 : on commence à 1 et on s'arrête avant 4.",
+      "explication": "i vaut 1, 2, 3 : s = 1² + 2² + 3² = 1 + 4 + 9 = 14.",
+      "verification": "1 + 4 + 9 = 14.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Programme de mathématiques de la classe de 2de générale et technologique, BO n° 14 du 2 avril 2026, « Algorithmique et programmation » (langage Python ; variables entier, booléen, flottant, chaîne ; boucles for et while ; fonctions) ; cycle 4 : attendus de fin d'année de 3e (niveaux 1 à 3 de Scratch)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne boucle.",
+      "enonce": "On ne sait pas à l'avance combien de tours seront nécessaires : on répète tant qu'une condition est vraie. Quelle boucle Python choisir ?",
+      "choix": [
+        "while",
+        "for … in range(…)",
+        "def",
+        "return"
+      ],
+      "reponse": "while",
+      "indice": "Une des deux boucles a un nombre de tours connu d'avance, l'autre non.",
+      "explication": "« while » répète tant que sa condition est vraie (boucle non bornée) ; « for … in range » fait un nombre de tours connu (boucle bornée).",
+      "verification": "« def » définit une fonction, « return » renvoie un résultat : ce ne sont pas des boucles.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-F-015",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "3E-MA-36",
+      "source": "Programme de mathématiques de la classe de 2de générale et technologique, BO n° 14 du 2 avril 2026, « Algorithmique et programmation » (langage Python ; variables entier, booléen, flottant, chaîne ; boucles for et while ; fonctions) ; cycle 4 : attendus de fin d'année de 3e (niveaux 1 à 3 de Scratch)",
+      "notionSuperieure": "2de",
+      "consigne": "Complète avec les bons mots.",
+      "texte": "En Python, la boucle ___ répète un nombre de fois connu à l'avance ; la boucle ___ répète tant qu'une condition est vraie.",
+      "etiquettes": [
+        "for",
+        "while",
+        "if",
+        "def"
+      ],
+      "reponses": [
+        "for",
+        "while"
+      ],
+      "indice": "« pour » en anglais se dit for ; « tant que » se dit while.",
+      "explication": "for répète un nombre de fois connu (boucle bornée) ; while répète tant que la condition est vraie (boucle non bornée).",
+      "verification": "« if » teste une condition une fois ; « def » définit une fonction.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-F-016",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Programme de mathématiques de la classe de 2de générale et technologique, BO n° 14 du 2 avril 2026, « Algorithmique et programmation » (langage Python ; variables entier, booléen, flottant, chaîne ; boucles for et while ; fonctions) ; cycle 4 : attendus de fin d'année de 3e (niveaux 1 à 3 de Scratch)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule ce que renvoie la fonction.",
+      "enonce": "Python. Ligne 1 : def perimetre(a, b): return 2 * (a + b). Que renvoie perimetre(7, 3) ?",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "indice": "a vaut 7 et b vaut 3 : les deux valeurs sont les deux « arguments ».",
+      "explication": "2 × (7 + 3) = 2 × 10 = 20.",
+      "verification": "2 × 10 = 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-F-017",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Programme de mathématiques de la classe de 2de générale et technologique, BO n° 14 du 2 avril 2026, « Algorithmique et programmation » (langage Python ; variables entier, booléen, flottant, chaîne ; boucles for et while ; fonctions) ; cycle 4 : attendus de fin d'année de 3e (niveaux 1 à 3 de Scratch)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule le résultat.",
+      "enonce": "Python. Ligne 1 : def f(x): return x * 2. Ligne 2 : y = f(f(3)). Quelle est la valeur de y ?",
+      "choix": [
+        "6",
+        "9",
+        "12",
+        "18"
+      ],
+      "reponse": "12",
+      "indice": "Calcule d'abord f(3), puis applique f au résultat.",
+      "explication": "f(3) = 6, puis f(6) = 12 : y = 12.",
+      "verification": "3 × 2 = 6 ; 6 × 2 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-F-018",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-MA-36",
+      "source": "Programme de mathématiques de la classe de 2de générale et technologique, BO n° 14 du 2 avril 2026, « Algorithmique et programmation » (langage Python ; variables entier, booléen, flottant, chaîne ; boucles for et while ; fonctions) ; cycle 4 : attendus de fin d'année de 3e (niveaux 1 à 3 de Scratch)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une fonction Python qui renvoie un nombre aléatoire peut donner deux résultats différents quand on l'appelle deux fois avec les mêmes arguments.",
+      "reponse": true,
+      "indice": "Pense à deux lancers de dé.",
+      "explication": "Vrai : une fonction aléatoire n'est pas comme une fonction mathématique : à chaque appel le résultat peut changer.",
+      "verification": "Fonction renvoyant un nombre aléatoire (programme de 2de, notion de fonction).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-F-019",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-MA-36",
+      "source": "Programme de mathématiques de la classe de 2de générale et technologique, BO n° 14 du 2 avril 2026, « Algorithmique et programmation » (langage Python ; variables entier, booléen, flottant, chaîne ; boucles for et while ; fonctions) ; cycle 4 : attendus de fin d'année de 3e (niveaux 1 à 3 de Scratch)",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule la valeur de n.",
+      "enonce": "Python. Ligne 1 : n = 1. Ligne 2 : while n < 50: n = n * 3. Quelle est la valeur de n à la fin ?",
+      "reponse": "81",
+      "reponsesAcceptees": [
+        "81"
+      ],
+      "clavier": "chiffres",
+      "indice": "Multiplie par 3 tant que n est strictement plus petit que 50.",
+      "explication": "n vaut 1, 3, 9, 27 (27 < 50, on continue), puis 81 (81 < 50 est faux) : n = 81.",
+      "verification": "1 → 3 → 9 → 27 → 81.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-MA-P10-F-020",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-MA-36",
+      "source": "Programme de mathématiques de la classe de 2de générale et technologique, BO n° 14 du 2 avril 2026, « Algorithmique et programmation » (langage Python ; variables entier, booléen, flottant, chaîne ; boucles for et while ; fonctions) ; cycle 4 : attendus de fin d'année de 3e (niveaux 1 à 3 de Scratch)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis le type.",
+      "enonce": "En Python, quel est le type de la variable mot après l'instruction mot = \"12\" ?",
+      "choix": [
+        "chaîne de caractères",
+        "entier",
+        "flottant",
+        "booléen"
+      ],
+      "reponse": "chaîne de caractères",
+      "indice": "Regarde les guillemets autour de 12.",
+      "explication": "Ce qui est entre guillemets est du texte : \"12\" est une chaîne de caractères, pas un nombre.",
+      "verification": "Variables de type chaîne de caractères (programme de 2de).",
+      "statut": "relu"
+    }
+  ]
+}
