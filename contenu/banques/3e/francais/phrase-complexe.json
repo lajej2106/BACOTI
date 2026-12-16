@@ -1,0 +1,1508 @@
+{
+  "plateau": {
+    "id": "3e-francais-phrase-complexe",
+    "titre": "Phrase complexe et subordonnées",
+    "niveau": "3e",
+    "matiere": "francais",
+    "attendus": [
+      "3E-FR-19",
+      "3E-FR-20",
+      "3E-FR-21"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-FR-P02-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Je sais que tu mens. », quelle est la nature de « que tu mens » ?",
+      "indice": "Cherche si « que » reprend un nom placé avant lui.",
+      "explication": "« que » ne reprend aucun nom : c'est une conjonction. La proposition répond à « je sais quoi ? » : c'est une complétive COD de « sais ».",
+      "verification": "« que » sans antécédent = conjonction de subordination ; « que tu mens » répond à « je sais quoi ? » → complétive COD de « sais » (erreur classique : la prendre pour une relative).",
+      "choix": [
+        "Une subordonnée complétive, COD de « sais »",
+        "Une subordonnée relative",
+        "Une subordonnée participiale",
+        "Une subordonnée infinitive"
+      ],
+      "reponse": "Une subordonnée complétive, COD de « sais »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Le mensonge que tu dis est évident. », quelle est la nature de « que tu dis » ?",
+      "indice": "Peux-tu dire quel nom « que » reprend ?",
+      "explication": "« que » reprend « le mensonge » (son antécédent) et est COD de « dis » : c'est une subordonnée relative qui complète « mensonge ».",
+      "verification": "« que » reprend l'antécédent « mensonge » (tu dis ce mensonge) → pronom relatif COD de « dis » → subordonnée relative.",
+      "choix": [
+        "Une subordonnée complétive",
+        "Une subordonnée relative",
+        "Une subordonnée participiale",
+        "Une subordonnée infinitive"
+      ],
+      "reponse": "Une subordonnée relative",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Le repas terminé, ils sortirent. », quelle est la nature de « Le repas terminé » ?",
+      "indice": "« Le repas » est-il le sujet de « terminé » ? Et « ils » ?",
+      "explication": "« Le repas » est le sujet propre de « terminé » (le repas est terminé) : c'est une subordonnée participiale. Ce n'est pas « ils » qui est terminé.",
+      "verification": "Subordonnée participiale = participe + sujet propre différent du sujet de la principale (repas ≠ ils).",
+      "choix": [
+        "Un participe passé en apposition à « ils »",
+        "Une subordonnée relative",
+        "Une subordonnée participiale",
+        "Une subordonnée infinitive"
+      ],
+      "reponse": "Une subordonnée participiale",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Fatigués, ils sortirent. », quelle est la nature de « Fatigués » ?",
+      "indice": "Qui est fatigué ? Y a-t-il un sujet propre devant « fatigués » ?",
+      "explication": "« Fatigués » qualifie « ils » : il n'a pas de sujet propre. Ce n'est donc pas une subordonnée participiale mais un adjectif en apposition.",
+      "verification": "Pas de sujet propre : « fatigués » se rapporte au sujet « ils » de la principale → adjectif / participe en apposition, pas une participiale.",
+      "choix": [
+        "Une subordonnée participiale",
+        "Une subordonnée relative",
+        "Un COD de « sortirent »",
+        "Un adjectif (participe passé) en apposition à « ils »"
+      ],
+      "reponse": "Un adjectif (participe passé) en apposition à « ils »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « J'entends les oiseaux chanter. », quelle est la nature de « les oiseaux chanter » ?",
+      "indice": "Qui chante ? Est-ce la même personne que celle qui entend ?",
+      "explication": "« les oiseaux » est le sujet de l'infinitif « chanter » (ce ne sont pas eux qui entendent) : « les oiseaux chanter » forme une subordonnée infinitive COD de « entends ».",
+      "verification": "Subordonnée infinitive = infinitif avec son sujet propre (les oiseaux) après un verbe de perception ; elle répond à « j'entends quoi ? » → COD.",
+      "choix": [
+        "Une subordonnée infinitive, COD de « entends »",
+        "L'infinitif « chanter » seul, COD de « entends »",
+        "Une subordonnée relative",
+        "Une subordonnée participiale"
+      ],
+      "reponse": "Une subordonnée infinitive, COD de « entends »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-N-006",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Classe chaque phrase selon la subordonnée introduite par « que ».",
+      "indice": "Cherche un nom que « que » reprend.",
+      "explication": "Une relative contient un « que » qui reprend un nom (l'antécédent). Une complétive suit un verbe d'opinion ou de parole et « que » n'a pas d'antécédent.",
+      "verification": "Relative : que = pronom reprenant film, chanson, amis. Complétive : que = conjonction après penser, dire, craindre (COD).",
+      "bacs": [
+        "Relative",
+        "Complétive"
+      ],
+      "cartes": [
+        {
+          "texte": "Je pense que tu as raison.",
+          "bac": "Complétive"
+        },
+        {
+          "texte": "Le film que j'ai vu hier m'a plu.",
+          "bac": "Relative"
+        },
+        {
+          "texte": "Elle dit que le train est en retard.",
+          "bac": "Complétive"
+        },
+        {
+          "texte": "La chanson que tu écoutes est ancienne.",
+          "bac": "Relative"
+        },
+        {
+          "texte": "Je crains qu'il ne pleuve.",
+          "bac": "Complétive"
+        },
+        {
+          "texte": "Les amis que j'ai invités arrivent.",
+          "bac": "Relative"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-N-007",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Classe chaque phrase : subordonnée participiale ou participe en apposition ?",
+      "indice": "Le participe a-t-il son propre sujet, différent du sujet de la principale ?",
+      "explication": "Avec un sujet propre (le soleil, la pluie, les devoirs), c'est une participiale. Sans sujet propre, le participe se rapporte au sujet de la phrase : c'est une apposition.",
+      "verification": "Participiale : sujet propre ≠ sujet de la principale ; apposition : le participe qualifie le sujet de la principale (coureurs, elle, enfants).",
+      "bacs": [
+        "Participiale (sujet propre)",
+        "Participe en apposition"
+      ],
+      "cartes": [
+        {
+          "texte": "Le soleil couché, nous rentrâmes.",
+          "bac": "Participiale (sujet propre)"
+        },
+        {
+          "texte": "Épuisés, les coureurs s'arrêtèrent.",
+          "bac": "Participe en apposition"
+        },
+        {
+          "texte": "La pluie cessant, ils repartirent.",
+          "bac": "Participiale (sujet propre)"
+        },
+        {
+          "texte": "Surprise par l'orage, elle s'abrita.",
+          "bac": "Participe en apposition"
+        },
+        {
+          "texte": "Les devoirs finis, il joua.",
+          "bac": "Participiale (sujet propre)"
+        },
+        {
+          "texte": "Rassurés, les enfants s'endormirent.",
+          "bac": "Participe en apposition"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-N-008",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Relie chaque subordonnée (entre guillemets) à sa fonction.",
+      "indice": "Répond-elle à « quoi ? », « quand ? », « pourquoi ? » ou précise-t-elle un nom ?",
+      "explication": "Une complétive répond à « je sais quoi ? » (COD). Une relative complète son antécédent. « quand… » indique le temps, « parce que… » la cause.",
+      "verification": "Complétive COD (sais quoi ?) ; relative complément de l'antécédent ; subordonnées CC de temps (quand) et de cause (parce que).",
+      "paires": [
+        [
+          "Je sais « qu'il ment »",
+          "COD de « sais »"
+        ],
+        [
+          "Un livre « que j'adore »",
+          "Complément de l'antécédent « livre »"
+        ],
+        [
+          "Il sort « quand la pluie s'arrête »",
+          "CC de temps"
+        ],
+        [
+          "Il pleure « parce qu'il a mal »",
+          "CC de cause"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle est la fonction de « quand la pluie s'arrête » dans « Il sort quand la pluie s'arrête. » ?",
+      "indice": "À quelle question répond-elle : quand ? pourquoi ? quoi ?",
+      "explication": "La subordonnée répond à « il sort quand ? » : c'est un complément circonstanciel de temps. Elle est supprimable.",
+      "verification": "Question « quand ? » → CC de temps ; « sortir » est intransitif, donc pas de COD.",
+      "choix": [
+        "CC de temps",
+        "CC de cause",
+        "COD de « sort »",
+        "Complément de l'antécédent"
+      ],
+      "reponse": "CC de temps",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle est la fonction de « afin que ses résultats s'améliorent » dans « Elle travaille afin que ses résultats s'améliorent. » ?",
+      "indice": "Demande-toi : pour quoi faire ? Le résultat est-il déjà atteint ?",
+      "explication": "La subordonnée dit l'objectif visé : « afin que » introduit un complément circonstanciel de but.",
+      "verification": "« afin que » + subjonctif = conjonction de but → CC de but (pas de cause : le résultat n'est pas encore atteint).",
+      "choix": [
+        "CC de cause",
+        "CC de but",
+        "CC de temps",
+        "COD de « travaille »"
+      ],
+      "reponse": "CC de but",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « La maison que j'ai achetée est grande. », quelle est la fonction du pronom relatif « que » ?",
+      "indice": "Remplace « que » par « la maison » : j'ai acheté quoi ?",
+      "explication": "« que » reprend « la maison » : j'ai acheté la maison. Il est donc COD de « ai achetée » (et c'est pour cela que le participe s'accorde).",
+      "verification": "Reconstruction de la relative : j'ai acheté la maison → « la maison » = COD → que = COD de « ai achetée ».",
+      "choix": [
+        "Sujet de « ai achetée »",
+        "COI de « ai achetée »",
+        "COD de « ai achetée »",
+        "CC de lieu"
+      ],
+      "reponse": "COD de « ai achetée »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Les élèves qui chantent sont contents. », quelle est la fonction du pronom relatif « qui » ?",
+      "indice": "Qui chante ? Remplace « qui » par « les élèves ».",
+      "explication": "« qui » reprend « les élèves » : les élèves chantent. Il est sujet de « chantent ».",
+      "verification": "Reconstruction : les élèves chantent → les élèves = sujet → qui = sujet de « chantent ».",
+      "choix": [
+        "COD de « chantent »",
+        "Complément du nom « élèves »",
+        "Attribut du sujet",
+        "Sujet de « chantent »"
+      ],
+      "reponse": "Sujet de « chantent »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « La maison dont je rêve est ancienne. », quelle est la fonction de « dont » ?",
+      "indice": "Reconstruis la phrase : je rêve… de quoi ?",
+      "explication": "On rêve de quelque chose : « dont » remplace « de la maison ». Il est complément d'objet indirect de « rêve ».",
+      "verification": "Reconstruction : je rêve de la maison → de + nom = COI ; dont = COI de « rêve » (erreur classique : COD).",
+      "choix": [
+        "COI de « rêve »",
+        "COD de « rêve »",
+        "Sujet de « rêve »",
+        "CC de lieu"
+      ],
+      "reponse": "COI de « rêve »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Le livre que tu m'as prêté est passionnant. », quel est l'antécédent de « que » ?",
+      "indice": "Quel nom le pronom relatif reprend-il ?",
+      "explication": "L'antécédent est le nom que le pronom relatif reprend : « le livre » (tu m'as prêté ce livre).",
+      "verification": "Reconstruction : tu m'as prêté le livre → antécédent = « le livre ».",
+      "choix": [
+        "Tu",
+        "Le livre",
+        "Passionnant",
+        "Prêté"
+      ],
+      "reponse": "Le livre",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Je connais l'élève dont tu parles. », quel est l'antécédent de « dont » ?",
+      "indice": "De qui parles-tu ? Quel nom « dont » remplace-t-il ?",
+      "explication": "« dont » remplace « de l'élève » (tu parles de l'élève) : l'antécédent est « l'élève ».",
+      "verification": "Reconstruction : tu parles de l'élève → « dont » reprend « l'élève », antécédent.",
+      "choix": [
+        "Je",
+        "Tu",
+        "L'élève",
+        "Parles"
+      ],
+      "reponse": "L'élève",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Le jardin où nous jouons est grand. », quelle est la fonction de « où » ?",
+      "indice": "Remplace « où » par « dans le jardin ».",
+      "explication": "« où » reprend « le jardin » : nous jouons dans le jardin. C'est un complément circonstanciel de lieu.",
+      "verification": "Reconstruction : nous jouons dans le jardin → CC de lieu ; « où » = pronom relatif CC de lieu.",
+      "choix": [
+        "COD de « jouons »",
+        "Sujet de « jouons »",
+        "CC de temps",
+        "CC de lieu"
+      ],
+      "reponse": "CC de lieu",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-21",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019)",
+      "consigne": "Quelle phrase est correctement ponctuée ?",
+      "enonce": "Choisis la phrase sans erreur de virgule.",
+      "indice": "Une virgule sépare-t-elle parfois le sujet de son verbe ?",
+      "explication": "On ne met pas de virgule entre le sujet (« les élèves de 3e »), le verbe et son COD.",
+      "verification": "Règle : pas de virgule entre le sujet et le verbe, ni entre le verbe et son COD.",
+      "choix": [
+        "Les élèves de 3e passent le brevet en juin.",
+        "Les élèves de 3e, passent le brevet en juin.",
+        "Les élèves de 3e passent, le brevet en juin.",
+        "Les élèves, de 3e passent le brevet en juin."
+      ],
+      "reponse": "Les élèves de 3e passent le brevet en juin.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-21",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Mon frère, qui habite à Lyon, viendra demain. », que montrent les virgules autour de « qui habite à Lyon » ?",
+      "indice": "Si on enlève la subordonnée, la phrase tient-elle encore ?",
+      "explication": "Les deux virgules encadrent la relative, qui apporte une précision supprimable : « Mon frère viendra demain. »",
+      "verification": "Deux virgules encadrant une relative = précision supprimable (relative explicative) ; la phrase reste correcte sans elle.",
+      "choix": [
+        "Elles séparent le sujet de son verbe",
+        "Elles encadrent une information ajoutée, qu'on peut supprimer",
+        "Elles marquent une énumération",
+        "Elles indiquent une question"
+      ],
+      "reponse": "Elles encadrent une information ajoutée, qu'on peut supprimer",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-N-019",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-FR-21",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019)",
+      "consigne": "Classe chaque phrase : la virgule est-elle correcte ou fautive ?",
+      "indice": "Y a-t-il une virgule entre un sujet et son verbe ?",
+      "explication": "Les virgules sont justes après un complément placé en tête, dans une énumération ou autour d'une apposition. Elles sont fautives entre le sujet (même long) et le verbe.",
+      "verification": "Juste : CC en tête, énumération, apposition encadrée. Fautive : virgule entre « les enfants de ma sœur » et « jouent », ou entre « le chat que j'ai adopté » et « dort ».",
+      "bacs": [
+        "Virgule correcte",
+        "Virgule fautive"
+      ],
+      "cartes": [
+        {
+          "texte": "Demain, nous partons en voyage.",
+          "bac": "Virgule correcte"
+        },
+        {
+          "texte": "Les enfants de ma sœur, jouent dehors.",
+          "bac": "Virgule fautive"
+        },
+        {
+          "texte": "Il achète des pommes, des poires et des prunes.",
+          "bac": "Virgule correcte"
+        },
+        {
+          "texte": "Le chat que j'ai adopté, dort sur le canapé.",
+          "bac": "Virgule fautive"
+        },
+        {
+          "texte": "Quand il pleut, je reste à la maison.",
+          "bac": "Virgule correcte"
+        },
+        {
+          "texte": "Ma voisine, une infirmière, travaille de nuit.",
+          "bac": "Virgule correcte"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-N-020",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-FR-21",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019)",
+      "consigne": "Relie chaque signe de ponctuation à son rôle.",
+      "indice": "Pense à ce que tu écris avant et après chaque signe.",
+      "explication": "Chaque signe a un rôle précis : citer, annoncer, relier deux propositions, ajouter une précision.",
+      "verification": "Rôles usuels des signes de ponctuation (programme : analyser le rôle syntaxique de tous les signes de ponctuation).",
+      "paires": [
+        [
+          "Les guillemets",
+          "Encadrent une citation ou des paroles rapportées"
+        ],
+        [
+          "Les deux-points",
+          "Annoncent une explication, une énumération ou une parole"
+        ],
+        [
+          "Le point-virgule",
+          "Sépare deux propositions proches par le sens"
+        ],
+        [
+          "Les parenthèses",
+          "Isolent une précision secondaire"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) (analyse logique d'une phrase comportant plusieurs propositions subordonnées) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Qu'il vienne me ferait plaisir. », quelle est la fonction de « Qu'il vienne » ?",
+      "indice": "Qu'est-ce qui ferait plaisir ? Pose la question « qu'est-ce qui ? ».",
+      "explication": "« Qu'il vienne » répond à « qu'est-ce qui ferait plaisir ? » : c'est une complétive sujet de « ferait ».",
+      "verification": "Question « qu'est-ce qui ferait plaisir ? » → « qu'il vienne » = sujet ; « me » est le COI, donc pas de COD.",
+      "choix": [
+        "Sujet de « ferait »",
+        "COD de « ferait »",
+        "CC de cause",
+        "Complément du nom"
+      ],
+      "reponse": "Sujet de « ferait »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) (analyse logique d'une phrase comportant plusieurs propositions subordonnées) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Qu'elle ait réussi n'étonne personne. », quelle est la fonction de « Qu'elle ait réussi » ?",
+      "indice": "Qu'est-ce qui n'étonne personne ?",
+      "explication": "« Qu'elle ait réussi » est ce qui n'étonne personne : c'est le sujet de « étonne ». Le COD est « personne ».",
+      "verification": "Question « qu'est-ce qui n'étonne personne ? » → « qu'elle ait réussi » = sujet ; « personne » = COD.",
+      "choix": [
+        "COD de « étonne »",
+        "Sujet de « étonne »",
+        "CC de cause",
+        "Attribut du sujet"
+      ],
+      "reponse": "Sujet de « étonne »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) (analyse logique d'une phrase comportant plusieurs propositions subordonnées) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Je sais que le livre que tu m'as prêté est passionnant. », quelle subordonnée est contenue dans l'autre ?",
+      "indice": "Cherche d'abord ce qui répond à « je sais quoi ? », puis ce qui complète un nom à l'intérieur.",
+      "explication": "La complétive COD de « sais » est « que le livre … est passionnant ». À l'intérieur, la relative « que tu m'as prêté » complète « livre ».",
+      "verification": "Complétive COD de « sais » (je sais quoi ?) = que le livre que tu m'as prêté est passionnant ; la relative complète « livre » à l'intérieur : imbrication.",
+      "choix": [
+        "La complétive est dans la relative « que tu m'as prêté »",
+        "Les deux subordonnées sont séparées, aucune n'est dans l'autre",
+        "La relative « que tu m'as prêté » est dans la complétive",
+        "Il n'y a qu'une seule subordonnée"
+      ],
+      "reponse": "La relative « que tu m'as prêté » est dans la complétive",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) (analyse logique d'une phrase comportant plusieurs propositions subordonnées) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Je crois que tu as perdu le livre que je t'ai prêté. », quelle est la fonction de « que je t'ai prêté » ?",
+      "indice": "Quel nom cette subordonnée précise-t-elle ?",
+      "explication": "« que je t'ai prêté » est une relative qui complète « le livre ». La complétive COD de « crois » est « que tu as perdu le livre … ».",
+      "verification": "Relative (que reprend livre) = complément de l'antécédent ; la complétive COD de « crois » est la plus grande subordonnée, qui contient la relative.",
+      "choix": [
+        "COD de « crois »",
+        "COD de « as perdu »",
+        "CC de temps",
+        "Complément de l'antécédent « livre »"
+      ],
+      "reponse": "Complément de l'antécédent « livre »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-005",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) (analyse logique d'une phrase comportant plusieurs propositions subordonnées) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Classe chaque phrase : subordonnée infinitive ou infinitif seul ?",
+      "indice": "L'infinitif a-t-il un sujet différent de celui du verbe principal ?",
+      "explication": "L'infinitive a son propre sujet (les oiseaux, les enfants, la pluie, le vent). L'infinitif seul a le même sujet que le verbe principal et en est le COD.",
+      "verification": "Subordonnée infinitive = infinitif + sujet propre (différent du verbe principal) ; « j'aime chanter » / « il veut partir » : même sujet, infinitif COD.",
+      "bacs": [
+        "Subordonnée infinitive",
+        "Infinitif seul, COD du verbe"
+      ],
+      "cartes": [
+        {
+          "texte": "J'entends les oiseaux chanter.",
+          "bac": "Subordonnée infinitive"
+        },
+        {
+          "texte": "Je vois les enfants jouer.",
+          "bac": "Subordonnée infinitive"
+        },
+        {
+          "texte": "Elle regarde la pluie tomber.",
+          "bac": "Subordonnée infinitive"
+        },
+        {
+          "texte": "J'aime chanter.",
+          "bac": "Infinitif seul, COD du verbe"
+        },
+        {
+          "texte": "Il veut partir.",
+          "bac": "Infinitif seul, COD du verbe"
+        },
+        {
+          "texte": "Nous écoutons le vent souffler.",
+          "bac": "Subordonnée infinitive"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) (analyse logique d'une phrase comportant plusieurs propositions subordonnées) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Quelle manipulation permet de distinguer une relative d'une complétive introduite par « que » ?",
+      "enonce": "Choisis la bonne méthode.",
+      "indice": "Qu'est-ce que « que » reprend ou non dans chaque cas ?",
+      "explication": "Dans une relative, « que » est un pronom qui reprend un nom (l'antécédent) et a une fonction. Dans une complétive, « que » est une simple conjonction sans antécédent.",
+      "verification": "Relative : que = pronom avec antécédent et fonction (le mensonge que tu dis). Complétive : que = conjonction sans antécédent (je sais que tu mens).",
+      "choix": [
+        "Compter les mots avant « que »",
+        "Chercher un antécédent que « que » reprend : la relative en a un, la complétive non",
+        "Regarder si le verbe est au subjonctif",
+        "Regarder si la phrase est au passé"
+      ],
+      "reponse": "Chercher un antécédent que « que » reprend : la relative en a un, la complétive non",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Proposition du PO ; pronoms relatifs : repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 (« tous les autres pronoms : […] relatifs »)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Le pont près duquel j'habite est ancien. », quelle est la fonction de « près duquel » ?",
+      "indice": "Reconstruis la phrase : j'habite près de… quoi ?",
+      "explication": "« duquel » remplace « du pont » : j'habite près du pont. « près duquel » est un complément circonstanciel de lieu.",
+      "verification": "Reconstruction : j'habite près du pont → près du pont = CC de lieu.",
+      "choix": [
+        "COD de « habite »",
+        "Sujet de « habite »",
+        "CC de lieu",
+        "Complément du nom « pont »"
+      ],
+      "reponse": "CC de lieu",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Proposition du PO ; pronoms relatifs : repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 (« tous les autres pronoms : […] relatifs »)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Le projet auquel je pense est ambitieux. », quelle est la fonction de « auquel » ?",
+      "indice": "Reconstruis : je pense… à quoi ?",
+      "explication": "On pense à quelque chose : « auquel » remplace « à ce projet ». Il est COI de « pense ».",
+      "verification": "Reconstruction : je pense à ce projet → penser à + nom = COI → auquel = COI de « pense ».",
+      "choix": [
+        "COD de « pense »",
+        "CC de lieu",
+        "Sujet de « pense »",
+        "COI de « pense »"
+      ],
+      "reponse": "COI de « pense »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Proposition du PO ; pronoms relatifs : repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 (« tous les autres pronoms : […] relatifs »)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « L'écrivain dont j'ai lu les romans est célèbre. », quelle est la fonction de « dont » ?",
+      "indice": "Reconstruis : j'ai lu les romans… de qui ?",
+      "explication": "« dont » remplace « de l'écrivain » : j'ai lu les romans de l'écrivain. Il complète le nom « romans ». Le COD de « ai lu » est « les romans ».",
+      "verification": "Reconstruction : j'ai lu les romans de l'écrivain → « de l'écrivain » complète « romans » ; COD de « ai lu » = les romans.",
+      "choix": [
+        "Complément du nom « romans »",
+        "COI de « ai lu »",
+        "COD de « ai lu »",
+        "Sujet de « est »"
+      ],
+      "reponse": "Complément du nom « romans »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-010",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-FR-20",
+      "source": "Proposition du PO ; pronoms relatifs : repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 (« tous les autres pronoms : […] relatifs »)",
+      "consigne": "Classe chaque groupe relatif selon sa fonction.",
+      "indice": "Reconstruis la phrase avec le nom à la place du relatif.",
+      "explication": "Après penser à, rêver de, s'intéresser à, le complément est un COI. Près de, dans, au bord de indiquent un lieu : CC de lieu.",
+      "verification": "Penser à / rêver de / s'intéresser à = COI ; près de / dans / au bord de + nom de lieu = CC de lieu.",
+      "bacs": [
+        "COI du verbe",
+        "CC de lieu"
+      ],
+      "cartes": [
+        {
+          "texte": "Le projet auquel je pense",
+          "bac": "COI du verbe"
+        },
+        {
+          "texte": "Le village près duquel nous campons",
+          "bac": "CC de lieu"
+        },
+        {
+          "texte": "La maison dont je rêve",
+          "bac": "COI du verbe"
+        },
+        {
+          "texte": "La ville dans laquelle nous habitons",
+          "bac": "CC de lieu"
+        },
+        {
+          "texte": "Le sujet auquel il s'intéresse",
+          "bac": "COI du verbe"
+        },
+        {
+          "texte": "La forêt au bord de laquelle nous marchons",
+          "bac": "CC de lieu"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-011",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-FR-20",
+      "source": "Proposition du PO ; pronoms relatifs : repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 (« tous les autres pronoms : […] relatifs »)",
+      "consigne": "Relie chaque phrase à la fonction du pronom relatif entre guillemets.",
+      "indice": "Reconstruis chaque relative avec l'antécédent à la place du pronom.",
+      "explication": "Qui = sujet ; que = COD ; où = lieu ; dont dépend de ce qu'il complète : rêver de (COI) ou un nom (complément du nom).",
+      "verification": "Reconstructions : je rêve de la maison (COI) ; l'enfant rit (sujet) ; j'ai fait le gâteau (COD) ; nous jouons dans le parc (CC de lieu) ; les romans de l'écrivain (complément du nom).",
+      "paires": [
+        [
+          "La maison « dont » je rêve",
+          "COI de « rêve »"
+        ],
+        [
+          "L'enfant « qui » rit",
+          "Sujet de « rit »"
+        ],
+        [
+          "Le gâteau « que » j'ai fait",
+          "COD de « ai fait »"
+        ],
+        [
+          "Le parc « où » nous jouons",
+          "CC de lieu de « jouons »"
+        ],
+        [
+          "L'écrivain « dont » j'ai lu les romans",
+          "Complément du nom « romans »"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) (analyse logique d'une phrase comportant plusieurs propositions subordonnées) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Il court bien qu'il soit fatigué. », quelle est la fonction de « bien qu'il soit fatigué » ?",
+      "indice": "La fatigue est-elle une raison de courir ?",
+      "explication": "« bien que » exprime une opposition : malgré sa fatigue, il court. Ce n'est pas la cause de sa course.",
+      "verification": "« bien que » + subjonctif = conjonction d'opposition (concession) → CC d'opposition.",
+      "choix": [
+        "CC de cause",
+        "CC de but",
+        "CC de condition",
+        "CC d'opposition (concession)"
+      ],
+      "reponse": "CC d'opposition (concession)",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) (analyse logique d'une phrase comportant plusieurs propositions subordonnées) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Elle sait que, lorsqu'il pleut, il reste chez lui. », quelle est la fonction de « lorsqu'il pleut » ?",
+      "indice": "Cherche d'abord la complétive COD de « sait », puis ce qui est enfermé dedans.",
+      "explication": "La complétive COD est « que, lorsqu'il pleut, il reste chez lui ». À l'intérieur, « lorsqu'il pleut » précise quand il reste chez lui : CC de temps de « reste ».",
+      "verification": "Complétive COD de « sait » ; dans celle-ci, « lorsqu'il pleut » répond à « il reste quand ? » → CC de temps de « reste » (les virgules l'encadrent).",
+      "choix": [
+        "CC de temps de « reste », à l'intérieur de la complétive",
+        "COD de « sait »",
+        "CC de temps de « sait »",
+        "Complément de l'antécédent"
+      ],
+      "reponse": "CC de temps de « reste », à l'intérieur de la complétive",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) (analyse logique d'une phrase comportant plusieurs propositions subordonnées) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Combien de subordonnées compte « Je pense que le livre que tu lis te plaira parce qu'il est drôle. » ?",
+      "indice": "Repère une complétive, puis cherche ce qui est emboîté dedans.",
+      "explication": "Trois : la complétive « que le livre … drôle » (COD de « pense »), la relative « que tu lis » et la CC de cause « parce qu'il est drôle ».",
+      "verification": "Verbes conjugués : pense (principale), plaira (complétive COD), lis (relative), est (CC de cause) → quatre verbes, donc une principale et trois subordonnées.",
+      "choix": [
+        "Une",
+        "Trois",
+        "Deux",
+        "Quatre"
+      ],
+      "reponse": "Trois",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) (analyse logique d'une phrase comportant plusieurs propositions subordonnées) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « La nuit tombée, ils allumèrent un feu. », quelle est la fonction de la participiale « La nuit tombée » ?",
+      "indice": "Elle répond à une question : quand ? où ? quoi ?",
+      "explication": "« La nuit tombée » indique quand ils allumèrent un feu : c'est une participiale CC de temps.",
+      "verification": "Participiale (sujet propre « la nuit ») ; elle répond à « ils allumèrent un feu quand ? » → CC de temps.",
+      "choix": [
+        "CC de lieu",
+        "COD de « allumèrent »",
+        "CC de temps",
+        "Complément du nom"
+      ],
+      "reponse": "CC de temps",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-016",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) (analyse logique d'une phrase comportant plusieurs propositions subordonnées) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Classe chaque phrase selon la subordonnée qu'elle contient.",
+      "indice": "Cherche un antécédent ; sinon, la subordonnée répond-elle à « quand ? pourquoi ? » ou à « quoi ? » ?",
+      "explication": "Relative : « que » ou « qui » reprend un nom. Complétive : COD d'un verbe comme croire, ignorer. Circonstancielle : quand, parce que (temps, cause).",
+      "verification": "Que/qui = pronoms avec antécédent (homme, temps) → relatives ; croire/ignorer + que → complétives COD ; quand/parce que → CC de temps / de cause.",
+      "bacs": [
+        "Relative",
+        "Complétive",
+        "Circonstancielle"
+      ],
+      "cartes": [
+        {
+          "texte": "Il croit que tu mens.",
+          "bac": "Complétive"
+        },
+        {
+          "texte": "L'homme qui parle est mon oncle.",
+          "bac": "Relative"
+        },
+        {
+          "texte": "Il sort quand la pluie cesse.",
+          "bac": "Circonstancielle"
+        },
+        {
+          "texte": "Elle ignore que la porte est ouverte.",
+          "bac": "Complétive"
+        },
+        {
+          "texte": "Il pleure parce qu'il a mal.",
+          "bac": "Circonstancielle"
+        },
+        {
+          "texte": "Le temps que tu perds est précieux.",
+          "bac": "Relative"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-017",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) (analyse logique d'une phrase comportant plusieurs propositions subordonnées) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Phrase : « Je sais que le livre que tu lis te plaira parce qu'il est drôle. » Relie chaque subordonnée à sa fonction.",
+      "indice": "Commence par la plus grande subordonnée : je sais quoi ?",
+      "explication": "La complétive, COD de « sais », contient les deux autres : la relative qui complète « livre » et la CC de cause qui précise « plaira ».",
+      "verification": "Je sais quoi ? → la complétive ; « que tu lis » reprend « livre » → relative ; « te plaira pourquoi ? » → parce qu'il est drôle = CC de cause.",
+      "paires": [
+        [
+          "« que le livre que tu lis te plaira parce qu'il est drôle »",
+          "Complétive COD de « sais »"
+        ],
+        [
+          "« que tu lis »",
+          "Relative complément de « livre »"
+        ],
+        [
+          "« parce qu'il est drôle »",
+          "CC de cause de « plaira »"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Proposition du PO ; pronoms relatifs : repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 (« tous les autres pronoms : […] relatifs »)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « J'ai retrouvé les clés de la voiture que mon père avait perdues. », quel est l'antécédent de « que » ?",
+      "indice": "Regarde l'accord du participe passé « perdues ».",
+      "explication": "Avec avoir, le participe s'accorde avec le COD placé avant : « perdues » est au féminin pluriel, donc « que » reprend « les clés ».",
+      "verification": "« perdues » (fém. plur.) s'accorde avec le COD « que » placé avant → que = les clés (« la voiture » donnerait « perdue »).",
+      "choix": [
+        "La voiture",
+        "Les clés",
+        "Mon père",
+        "Retrouvé"
+      ],
+      "reponse": "Les clés",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Proposition du PO ; pronoms relatifs : repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 (« tous les autres pronoms : […] relatifs »)",
+      "consigne": "Dans quelle phrase « dont » est-il complément du nom ?",
+      "enonce": "Choisis la phrase.",
+      "indice": "Reconstruis chaque relative : « de quoi » dépend-il d'un verbe ou d'un nom ?",
+      "explication": "Dans la première phrase, « j'admire les tableaux de l'artiste » : « dont » complète « tableaux ». Dans les autres, il dépend des verbes rêver de, parler de, discuter de (COI).",
+      "verification": "J'admire les tableaux de l'artiste → complément du nom « tableaux » ; rêver de, parler de, discuter de = COI.",
+      "choix": [
+        "La maison dont je rêve est vide.",
+        "Le livre dont tu parles est épuisé.",
+        "L'artiste dont j'admire les tableaux est célèbre.",
+        "Le projet dont ils discutent est long."
+      ],
+      "reponse": "L'artiste dont j'admire les tableaux est célèbre.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Attendus de fin d'année de 3e, français, eduscol (2019) (analyse logique d'une phrase comportant plusieurs propositions subordonnées) ; repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 ; exemple : proposition du PO",
+      "consigne": "Quelle phrase contient une complétive sujet ?",
+      "enonce": "Choisis la phrase.",
+      "indice": "Cherche la phrase où la subordonnée répond à « qu'est-ce qui ? ».",
+      "explication": "Dans « Qu'il vienne me ferait plaisir », la subordonnée est le sujet de « ferait ». Dans « Je veux qu'il vienne », elle est COD ; « qui vient » est une relative ; « quand il peut » une CC de temps.",
+      "verification": "Qu'est-ce qui me ferait plaisir ? → qu'il vienne = sujet ; je veux quoi ? → COD ; qui = pronom relatif ; quand = CC de temps.",
+      "choix": [
+        "Je veux qu'il vienne.",
+        "Le garçon qui vient me plaît.",
+        "Il vient quand il peut.",
+        "Qu'il vienne me ferait plaisir."
+      ],
+      "reponse": "Qu'il vienne me ferait plaisir.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-026",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 (3e : « tous les connecteurs » ; 4e : indicateurs de cause et de conséquence) ; exemple : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Il est discret, pourtant tout le monde le connaît. », quelle relation exprime « pourtant » ?",
+      "indice": "Le second fait est-il attendu après le premier ?",
+      "explication": "« pourtant » marque un contraste inattendu : être discret n'empêche pas d'être connu. C'est une opposition.",
+      "verification": "« pourtant » = connecteur d'opposition (concession).",
+      "choix": [
+        "Une cause",
+        "Une opposition (concession)",
+        "Une conséquence",
+        "Un but"
+      ],
+      "reponse": "Une opposition (concession)",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-027",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 (3e : « tous les connecteurs » ; 4e : indicateurs de cause et de conséquence) ; exemple : proposition du PO",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Il a beaucoup travaillé, c'est pourquoi il a réussi. », quelle relation exprime « c'est pourquoi » ?",
+      "indice": "Qu'est-ce qui découle de quoi ?",
+      "explication": "« c'est pourquoi » introduit le résultat de ce qui précède : la réussite est la conséquence du travail.",
+      "verification": "« c'est pourquoi » = connecteur de conséquence (le travail → la réussite).",
+      "choix": [
+        "Une cause",
+        "Une opposition",
+        "Une conséquence",
+        "Une addition"
+      ],
+      "reponse": "Une conséquence",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-028",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-FR-19",
+      "source": "Repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 (3e : « tous les connecteurs » ; 4e : indicateurs de cause et de conséquence) ; exemple : proposition du PO",
+      "consigne": "Classe chaque mot de liaison selon la relation qu'il exprime.",
+      "indice": "Un mot qui explique, un mot qui conclut ou un mot qui contredit ?",
+      "explication": "« car » et « en effet » expliquent (cause) ; « donc » et « par conséquent » concluent ; « pourtant » et « cependant » marquent une opposition.",
+      "verification": "Connecteurs logiques : car, en effet = cause ; donc, par conséquent = conséquence ; pourtant, cependant = opposition.",
+      "bacs": [
+        "Cause",
+        "Conséquence",
+        "Opposition"
+      ],
+      "cartes": [
+        {
+          "texte": "car",
+          "bac": "Cause"
+        },
+        {
+          "texte": "en effet",
+          "bac": "Cause"
+        },
+        {
+          "texte": "donc",
+          "bac": "Conséquence"
+        },
+        {
+          "texte": "par conséquent",
+          "bac": "Conséquence"
+        },
+        {
+          "texte": "pourtant",
+          "bac": "Opposition"
+        },
+        {
+          "texte": "cependant",
+          "bac": "Opposition"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-029",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-FR-19",
+      "source": "Repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 (3e : « tous les connecteurs » ; 4e : indicateurs de cause et de conséquence) ; exemple : proposition du PO",
+      "consigne": "Relie chaque expression à la relation qu'elle exprime.",
+      "indice": "Le mot annonce-t-il un résultat, une explication, un contraste ou une suite ?",
+      "explication": "« c'est pourquoi » annonce un résultat ; « en effet » explique ; « néanmoins » oppose ; « ensuite » place après dans le temps.",
+      "verification": "Connecteurs usuels : c'est pourquoi = conséquence ; en effet = cause (explication) ; néanmoins = opposition ; ensuite = temps.",
+      "paires": [
+        [
+          "c'est pourquoi",
+          "Conséquence"
+        ],
+        [
+          "en effet",
+          "Cause (explication)"
+        ],
+        [
+          "néanmoins",
+          "Opposition"
+        ],
+        [
+          "ensuite",
+          "Succession dans le temps"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-021",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Proposition du PO ; pronoms relatifs : repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 (3e : fonction du pronom relatif dans la subordonnée ; 4e : relative et conjonctive)",
+      "consigne": "Complète : Les arbres ___ le feuillage jaunit.",
+      "enonce": "Quel pronom relatif convient ?",
+      "indice": "Reconstruis : le feuillage… de quoi ?",
+      "explication": "« dont » remplace « de ces arbres » : le feuillage de ces arbres jaunit. Il complète le nom « feuillage ».",
+      "verification": "Les arbres dont le feuillage jaunit = le feuillage des arbres jaunit : dont = complément du nom.",
+      "choix": [
+        "que",
+        "dont",
+        "qui",
+        "où"
+      ],
+      "reponse": "dont",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-022",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Proposition du PO ; pronoms relatifs : repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 (3e : fonction du pronom relatif dans la subordonnée ; 4e : relative et conjonctive)",
+      "consigne": "Quelle phrase contient une relative introduite par un pronom précédé d'une préposition ?",
+      "enonce": "Choisis la phrase.",
+      "indice": "Cherche une préposition juste avant le relatif.",
+      "explication": "« avec lequel » : la préposition « avec » précède le pronom « lequel ». Les autres phrases n'ont pas de préposition devant le relatif ou n'ont pas de relative.",
+      "verification": "avec + lequel = préposition + pronom relatif ; que et qui sans préposition ; « que le stylo est neuf » est une complétive.",
+      "choix": [
+        "Le stylo que j'ai acheté est neuf.",
+        "Le stylo qui est sur la table est neuf.",
+        "Je crois que le stylo est neuf.",
+        "Le stylo avec lequel j'écris est neuf."
+      ],
+      "reponse": "Le stylo avec lequel j'écris est neuf.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-023",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Proposition du PO ; pronoms relatifs : repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 (3e : fonction du pronom relatif dans la subordonnée ; 4e : relative et conjonctive)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Le stylo avec lequel j'écris est neuf. », quelle est la fonction de « avec lequel » ?",
+      "indice": "Reconstruis : j'écris avec quoi ?",
+      "explication": "« avec lequel » remplace « avec le stylo » : j'écris avec le stylo. C'est un complément circonstanciel de moyen.",
+      "verification": "Reconstruction : j'écris avec le stylo → avec + nom = CC de moyen.",
+      "choix": [
+        "CC de moyen",
+        "COD de « écris »",
+        "Sujet de « écris »",
+        "CC de lieu"
+      ],
+      "reponse": "CC de moyen",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-024",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-FR-20",
+      "source": "Proposition du PO ; pronoms relatifs : repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 (3e : fonction du pronom relatif dans la subordonnée ; 4e : relative et conjonctive)",
+      "consigne": "Relie chaque phrase au pronom relatif qui la complète.",
+      "indice": "Quelle préposition ou quel nom le relatif doit-il reprendre ?",
+      "explication": "Près de + le → duquel ; le feuillage de ces arbres → dont ; penser à + le → auquel ; chez + les amis → lesquels.",
+      "verification": "près du village → duquel ; le feuillage des arbres → dont ; je pense au projet → auquel ; je dors chez les amis → chez lesquels.",
+      "paires": [
+        [
+          "Le village près ___ nous campons",
+          "duquel"
+        ],
+        [
+          "Les arbres ___ le feuillage jaunit",
+          "dont"
+        ],
+        [
+          "Le projet ___ je pense",
+          "auquel"
+        ],
+        [
+          "Les amis chez ___ je dors",
+          "lesquels"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-B-025",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Proposition du PO ; pronoms relatifs : repères annuels de progression du cycle 4, français, eduscol (2019), BO n° 22 du 29 mai 2019 (3e : fonction du pronom relatif dans la subordonnée ; 4e : relative et conjonctive)",
+      "consigne": "Quelle phrase est correcte ?",
+      "enonce": "Choisis la phrase.",
+      "indice": "On a besoin… de quoi ?",
+      "explication": "On a besoin de quelque chose : « de ce livre » devient « dont ». Les autres relatifs ne respectent pas la construction du verbe.",
+      "verification": "avoir besoin de + nom → relatif « dont » (de ce livre) ; « que » = COD, « auquel » = à, inadaptés.",
+      "choix": [
+        "Le livre que j'ai besoin est épuisé.",
+        "Le livre dont j'ai lu est épuisé.",
+        "Le livre auquel j'ai besoin est épuisé.",
+        "Le livre dont j'ai besoin est épuisé."
+      ],
+      "reponse": "Le livre dont j'ai besoin est épuisé.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Programme de français de seconde, enseignement commun, BO spécial n° 1 du 22 janvier 2019 (« Les relations au sein de la phrase complexe » : étude sémantique des rapports entre propositions) ; repères annuels de progression du cycle 4, français, eduscol (2019) : juxtaposition et coordination identifiées dès la 5e-4e",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Il avait raté son train ; il arriva en retard. », quelle relation la première proposition a-t-elle avec la seconde ?",
+      "indice": "Pourquoi est-il arrivé en retard ?",
+      "explication": "Les deux propositions sont juxtaposées, sans mot de liaison : le sens montre que rater son train est la cause du retard.",
+      "verification": "Juxtaposition : relation logique à déduire du sens ; rater son train → arriver en retard = cause → conséquence.",
+      "choix": [
+        "Elle en est la cause",
+        "Elle s'y oppose",
+        "Elle en indique le but",
+        "Elle en est la condition"
+      ],
+      "reponse": "Elle en est la cause",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Programme de français de seconde, enseignement commun, BO spécial n° 1 du 22 janvier 2019 (« Les relations au sein de la phrase complexe » : étude sémantique des rapports entre propositions) ; repères annuels de progression du cycle 4, français, eduscol (2019) : juxtaposition et coordination identifiées dès la 5e-4e",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Elle a réussi : elle avait beaucoup travaillé. », que dit la seconde proposition de la première ?",
+      "indice": "La seconde proposition annonce-t-elle un résultat ou explique-t-elle ?",
+      "explication": "Les deux-points annoncent une explication : avoir beaucoup travaillé explique la réussite, c'en est la cause.",
+      "verification": "Deux-points + proposition explicative → cause de la première (le travail explique la réussite).",
+      "choix": [
+        "Elle en donne la conséquence",
+        "Elle s'y oppose",
+        "Elle en donne le but",
+        "Elle en donne la cause (l'explication)"
+      ],
+      "reponse": "Elle en donne la cause (l'explication)",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Programme de français de seconde, enseignement commun, BO spécial n° 1 du 22 janvier 2019 (« Les relations au sein de la phrase complexe » : étude sémantique des rapports entre propositions) ; repères annuels de progression du cycle 4, français, eduscol (2019) : juxtaposition et coordination identifiées dès la 5e-4e",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Deux propositions juxtaposées, sans mot de liaison, expriment…",
+      "indice": "Le sens peut-il suffire à relier deux idées, sans mot de liaison ?",
+      "explication": "La juxtaposition n'indique pas la relation : c'est le sens qui la fait comprendre. Elle peut exprimer une cause, une conséquence, une opposition…",
+      "verification": "Programme de 2de : relations au sein de la phrase complexe (juxtaposition ou coordination exprimant cause, opposition, conséquence).",
+      "choix": [
+        "Une relation logique à déduire du sens (cause, conséquence, opposition…)",
+        "Jamais aucune relation",
+        "Toujours une opposition",
+        "Toujours une addition"
+      ],
+      "reponse": "Une relation logique à déduire du sens (cause, conséquence, opposition…)",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Programme de français de seconde, enseignement commun, BO spécial n° 1 du 22 janvier 2019 (« La syntaxe des propositions subordonnées relatives »)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « La personne à laquelle je pense », pourquoi dit-on « à laquelle » et non « que » ?",
+      "indice": "Reconstruis la phrase : je pense… quoi ? ou à quoi ?",
+      "explication": "On pense à quelqu'un : la préposition « à » fait partie de la construction du verbe et reste devant le relatif (« à laquelle »).",
+      "verification": "Reconstruction : je pense à cette personne → préposition + relatif (à laquelle) ; avec « que », le relatif serait COD, ce qui est faux.",
+      "choix": [
+        "Le verbe « penser » se construit avec « à » : le relatif garde la préposition",
+        "Parce que « personne » est féminin, donc on emploie toujours « laquelle »",
+        "Parce que la phrase est au présent",
+        "Parce qu'il n'y a pas d'antécédent"
+      ],
+      "reponse": "Le verbe « penser » se construit avec « à » : le relatif garde la préposition",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-F-021",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-FR-19",
+      "source": "Programme de français de seconde, enseignement commun, BO spécial n° 1 du 22 janvier 2019 (« Les relations au sein de la phrase complexe » : étude sémantique des rapports entre propositions) ; repères annuels de progression du cycle 4, français, eduscol (2019) : juxtaposition et coordination identifiées dès la 5e-4e",
+      "notionSuperieure": "2de",
+      "consigne": "Les deux propositions de chaque phrase sont juxtaposées. Classe la phrase selon la relation de la seconde proposition avec la première.",
+      "indice": "Laquelle des deux propositions explique l'autre, ou la contredit ?",
+      "explication": "Sans mot de liaison, c'est le sens qui donne la relation : la seconde peut expliquer la première (cause), en découler (conséquence) ou la contredire (opposition).",
+      "verification": "Verglas → route fermée : conséquence ; route fermée : verglas → cause ; pas révisé → contrôle raté : conséquence ; contrôle raté : pas révisé → cause ; promesse non tenue et timide mais à l'aise : opposition.",
+      "bacs": [
+        "La seconde est la conséquence de la première",
+        "La seconde est la cause de la première",
+        "La seconde s'oppose à la première"
+      ],
+      "cartes": [
+        {
+          "texte": "Le verglas s'est formé ; la route est fermée.",
+          "bac": "La seconde est la conséquence de la première"
+        },
+        {
+          "texte": "La route est fermée : le verglas s'est formé.",
+          "bac": "La seconde est la cause de la première"
+        },
+        {
+          "texte": "Il n'a pas révisé ; il a raté son contrôle.",
+          "bac": "La seconde est la conséquence de la première"
+        },
+        {
+          "texte": "Il a raté son contrôle : il n'avait pas révisé.",
+          "bac": "La seconde est la cause de la première"
+        },
+        {
+          "texte": "Il m'avait promis de venir ; il n'est pas venu.",
+          "bac": "La seconde s'oppose à la première"
+        },
+        {
+          "texte": "Elle est très timide ; sur scène, elle est à l'aise.",
+          "bac": "La seconde s'oppose à la première"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-F-022",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Programme de français de seconde, enseignement commun, BO spécial n° 1 du 22 janvier 2019 (« La syntaxe des propositions subordonnées relatives »)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Le livre dont tu parles est épuisé. », quelle manipulation prouve que « dont » est un pronom relatif ?",
+      "indice": "Un pronom relatif reprend un nom et a une fonction dans sa proposition.",
+      "explication": "« dont » équivaut à « de » + l'antécédent : tu parles de ce livre. Il reprend donc « livre » et a une fonction dans la subordonnée.",
+      "verification": "Reconstruction : tu parles de ce livre → dont = de + antécédent ; sans « dont » la phrase n'est plus correcte ; « que » ne convient pas (parler de, non parler quelqu'un).",
+      "choix": [
+        "On peut le remplacer par « de » + l'antécédent : tu parles de ce livre",
+        "On peut le supprimer : « Le livre tu parles est épuisé. » reste correct",
+        "On peut le remplacer par « que » sans rien changer",
+        "On peut le déplacer en début de phrase"
+      ],
+      "reponse": "On peut le remplacer par « de » + l'antécédent : tu parles de ce livre",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-F-023",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Programme de français de seconde, enseignement commun, BO spécial n° 1 du 22 janvier 2019 (« La syntaxe des propositions subordonnées relatives »)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi ne dit-on pas « Les arbres dont leur feuillage jaunit » ?",
+      "indice": "Par quel groupe de mots « dont » est-il déjà remplaçable ?",
+      "explication": "« dont » équivaut déjà à « de ces arbres » : « leur » fait double emploi. On dit « Les arbres dont le feuillage jaunit ».",
+      "verification": "dont = de ces arbres, complément de « feuillage » ; un possessif contient déjà « de » : « dont leur » est un pléonasme, on emploie l'article défini (OQLF, Banque de dépannage linguistique, « dont » : « dont tu connais la sœur », non « dont tu connais sa sœur » ; « dont la qualité », non « dont sa qualité »).",
+      "choix": [
+        "« dont » équivaut déjà à « de ces arbres » : « leur » fait double emploi",
+        "Parce que « dont » ne s'emploie jamais avec un pluriel",
+        "Parce qu'il faudrait « que » à la place de « dont »",
+        "Parce que « jaunit » devrait être au pluriel"
+      ],
+      "reponse": "« dont » équivaut déjà à « de ces arbres » : « leur » fait double emploi",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-F-024",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Programme de français de seconde, enseignement commun, BO spécial n° 1 du 22 janvier 2019 (« La syntaxe des propositions subordonnées relatives »)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi écrit-on « Le stylo avec lequel j'écris » et non « Le stylo avec que j'écris » ?",
+      "indice": "Quel mot précède le pronom relatif ?",
+      "explication": "Le pronom « que » ne s'emploie jamais après une préposition. Après « avec », on emploie « lequel » (ou « qui » pour une personne).",
+      "verification": "avec + que : impossible ; avec + lequel / avec qui : correct.",
+      "choix": [
+        "« que » ne s'emploie pas après une préposition : on emploie « lequel » (ou « qui » pour une personne)",
+        "Parce que « lequel » est obligatoire avec un nom masculin, dans toutes les phrases",
+        "Parce que « j'écris » est au présent",
+        "Parce qu'« avec » est un verbe"
+      ],
+      "reponse": "« que » ne s'emploie pas après une préposition : on emploie « lequel » (ou « qui » pour une personne)",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-F-025",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-20",
+      "source": "Programme de français de seconde, enseignement commun, BO spécial n° 1 du 22 janvier 2019 (« La syntaxe des propositions subordonnées relatives »)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans « Le fait que tu viennes me plaît. », pourquoi « que tu viennes » n'est-elle pas une relative ?",
+      "indice": "Essaie de reconstruire : tu viens… le fait ?",
+      "explication": "« que » ne reprend pas « fait » avec une fonction : on ne peut pas dire « tu viennes le fait ». C'est une conjonctive complément du nom.",
+      "verification": "Relative : que reprend l'antécédent et a une fonction (le livre que j'ai lu → j'ai lu le livre). Ici, reconstruction impossible : que = conjonction.",
+      "choix": [
+        "« que » n'a ni fonction ni antécédent : on ne peut pas reconstruire « tu viennes le fait »",
+        "Parce que le verbe est au subjonctif",
+        "Parce que « fait » est un nom masculin",
+        "Parce que la phrase est longue"
+      ],
+      "reponse": "« que » n'a ni fonction ni antécédent : on ne peut pas reconstruire « tu viennes le fait »",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-F-026",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-FR-20",
+      "source": "Programme de français de seconde, enseignement commun, BO spécial n° 1 du 22 janvier 2019 (« La syntaxe des propositions subordonnées relatives »)",
+      "notionSuperieure": "2de",
+      "consigne": "Classe chaque groupe : « que » introduit-il une relative ou une conjonctive (complément du nom) ?",
+      "indice": "Peux-tu reconstruire la phrase avec le nom à la place de « que » ?",
+      "explication": "Dans une relative, « que » reprend le nom et a une fonction (COD). Dans une conjonctive, « que » est une simple conjonction, sans antécédent ni fonction.",
+      "verification": "j'ai lu le livre ; j'ai eu l'idée ; tu écoutes la chanson → relatives. « tu viennes le fait », « il réussisse l'espoir », « il pourrait partir l'idée » : impossible → conjonctives.",
+      "bacs": [
+        "Relative (« que » reprend le nom)",
+        "Conjonctive (« que » sans fonction)"
+      ],
+      "cartes": [
+        {
+          "texte": "Le livre que j'ai lu",
+          "bac": "Relative (« que » reprend le nom)"
+        },
+        {
+          "texte": "L'idée que j'ai eue",
+          "bac": "Relative (« que » reprend le nom)"
+        },
+        {
+          "texte": "La chanson que tu écoutes",
+          "bac": "Relative (« que » reprend le nom)"
+        },
+        {
+          "texte": "Le fait que tu viennes",
+          "bac": "Conjonctive (« que » sans fonction)"
+        },
+        {
+          "texte": "L'espoir qu'il réussisse",
+          "bac": "Conjonctive (« que » sans fonction)"
+        },
+        {
+          "texte": "L'idée qu'il pourrait partir",
+          "bac": "Conjonctive (« que » sans fonction)"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-F-027",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Programme de français de seconde, enseignement commun, BO spécial n° 1 du 22 janvier 2019 (« Les relations au sein de la phrase complexe » : étude sémantique des rapports entre propositions) ; repères annuels de progression du cycle 4, français, eduscol (2019) : juxtaposition et coordination identifiées dès la 5e-4e",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "« Bien qu'il soit fatigué, il court. » et « Il est fatigué, mais il court. » : que peut-on dire de ces deux phrases ?",
+      "indice": "Dans les deux, la fatigue est-elle une raison de courir ?",
+      "explication": "Les deux phrases expriment la même relation d'opposition (concession) : par subordination (« bien que ») dans la première, par coordination (« mais ») dans la seconde.",
+      "verification": "bien que + subjonctif = concession (subordination) ; mais = opposition (coordination) : même relation logique.",
+      "choix": [
+        "Elles expriment la même relation (opposition, concession), par subordination puis par coordination",
+        "La première exprime la cause, la seconde l'opposition",
+        "Elles n'expriment aucune relation logique",
+        "La première exprime la conséquence, la seconde l'addition"
+      ],
+      "reponse": "Elles expriment la même relation (opposition, concession), par subordination puis par coordination",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P02-F-028",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-19",
+      "source": "Programme de français de seconde, enseignement commun, BO spécial n° 1 du 22 janvier 2019 (« Les relations au sein de la phrase complexe » : étude sémantique des rapports entre propositions) ; repères annuels de progression du cycle 4, français, eduscol (2019) : juxtaposition et coordination identifiées dès la 5e-4e",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle phrase exprime la même relation que « Il a gelé ; les routes sont glissantes. » ?",
+      "indice": "Dans la phrase de départ, laquelle des deux propositions explique l'autre ?",
+      "explication": "Dans la phrase de départ, le gel explique les routes glissantes : c'est une relation de cause. « parce que » l'exprime par une subordonnée.",
+      "verification": "gel → routes glissantes : cause ; parce que = cause ; bien que = opposition ; pour que = but ; s'il gèle = condition.",
+      "choix": [
+        "Les routes sont glissantes parce qu'il a gelé.",
+        "Les routes sont glissantes bien qu'il ait gelé.",
+        "Il a gelé pour que les routes soient glissantes.",
+        "Les routes seront glissantes s'il gèle."
+      ],
+      "reponse": "Les routes sont glissantes parce qu'il a gelé.",
+      "statut": "relu"
+    }
+  ]
+}
