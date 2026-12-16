@@ -1,0 +1,1312 @@
+{
+  "plateau": {
+    "id": "cp-sciences-eau-chaud-lourd",
+    "titre": "L'eau, le chaud, le lourd",
+    "niveau": "cp",
+    "matiere": "sciences",
+    "attendus": [
+      "CP-QM-01",
+      "CP-QM-02",
+      "CP-QM-03"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CP-SC-P06-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Lequel est le plus lourd ?",
+      "consigneOrale": "Lequel est le plus lourd ? La souris, le chat ou l'éléphant ?",
+      "choix": [
+        "🐭 la souris",
+        "🐱 le chat",
+        "🐘 l'éléphant"
+      ],
+      "reponse": "🐘 l'éléphant",
+      "chronoSecondes": 20,
+      "indice": "Cherche le plus gros animal.",
+      "explication": "L'éléphant est le plus lourd : il pèse plusieurs tonnes, bien plus qu'un chat ou une souris.",
+      "verification": "Éléphant : plusieurs tonnes ; chat : environ 4 kg ; souris : quelques dizaines de grammes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Lequel est le plus léger ?",
+      "consigneOrale": "Lequel est le plus léger ? L'éléphant, la voiture ou la plume ?",
+      "choix": [
+        "🐘 l'éléphant",
+        "🚗 la voiture",
+        "🪶 la plume"
+      ],
+      "reponse": "🪶 la plume",
+      "chronoSecondes": 20,
+      "indice": "Cherche celui que le vent peut emporter.",
+      "explication": "La plume est la plus légère : on la soulève avec deux doigts.",
+      "verification": "Plume : moins d'un gramme ; voiture : environ une tonne ; éléphant : plusieurs tonnes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-N-003",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Du plus léger au plus lourd.",
+      "consigneOrale": "Range du plus léger au plus lourd : la plume, la pomme, le chat et l'éléphant.",
+      "ordre": [
+        "🪶 plume",
+        "🍎 pomme",
+        "🐱 chat",
+        "🐘 éléphant"
+      ],
+      "indice": "Commence par ce que tu soulèves du bout des doigts.",
+      "explication": "La plume est la plus légère, puis la pomme, puis le chat. L'éléphant est le plus lourd.",
+      "verification": "Plume (moins d'1 g) < pomme (environ 200 g) < chat (environ 4 kg) < éléphant (plusieurs tonnes).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-N-004",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Du plus léger au plus lourd.",
+      "consigneOrale": "Range du plus léger au plus lourd : la souris, le lapin, la vache et la locomotive.",
+      "ordre": [
+        "🐭 souris",
+        "🐰 lapin",
+        "🐄 vache",
+        "🚂 locomotive"
+      ],
+      "indice": "Pense à la taille et à la force qu'il faut pour les porter.",
+      "explication": "La souris est la plus légère, puis le lapin, puis la vache. La locomotive est la plus lourde.",
+      "verification": "Souris (environ 20 g) < lapin (environ 2 kg) < vache (environ 700 kg) < locomotive (plusieurs dizaines de tonnes).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-N-005",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? L'éléphant est plus lourd que la souris.",
+      "enonce": "🐘 L'éléphant est plus lourd que la souris.",
+      "reponse": true,
+      "chronoSecondes": 20,
+      "indice": "Qui est le plus facile à soulever ?",
+      "explication": "C'est vrai : l'éléphant est bien plus lourd que la souris.",
+      "verification": "Éléphant : plusieurs tonnes ; souris : quelques dizaines de grammes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? La plume est plus lourde qu'une pomme.",
+      "enonce": "🪶 La plume est plus lourde qu'une pomme.",
+      "reponse": false,
+      "chronoSecondes": 20,
+      "indice": "Laquelle soulèves-tu le plus facilement ?",
+      "explication": "C'est faux : la plume est plus légère que la pomme.",
+      "verification": "Plume : moins d'1 g ; pomme : environ 200 g.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-N-007",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Léger ou lourd ? Range chaque image.",
+      "consigneOrale": "Léger ou lourd ? Range chaque image dans la bonne boîte.",
+      "bacs": [
+        "Léger",
+        "Lourd"
+      ],
+      "cartes": [
+        {
+          "texte": "🪶 plume",
+          "bac": "Léger"
+        },
+        {
+          "texte": "🍃 feuille",
+          "bac": "Léger"
+        },
+        {
+          "texte": "🐘 éléphant",
+          "bac": "Lourd"
+        },
+        {
+          "texte": "🚗 voiture",
+          "bac": "Lourd"
+        }
+      ],
+      "indice": "Léger : tu le soulèves sans effort. Lourd : tu as besoin de force.",
+      "explication": "La plume et la feuille sont légères. L'éléphant et la voiture sont lourds.",
+      "verification": "Plume et feuille : quelques grammes au plus ; éléphant et voiture : plusieurs centaines de kilos ou plus.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Le contraire de « lourd »",
+      "consigneOrale": "Quel est le contraire de lourd ? Léger, gros ou grand ?",
+      "choix": [
+        "léger",
+        "gros",
+        "grand"
+      ],
+      "reponse": "léger",
+      "chronoSecondes": 20,
+      "indice": "Une plume est comment ?",
+      "explication": "Le contraire de « lourd » est « léger ».",
+      "verification": "Vocabulaire des masses : lourd / léger (programme CP, vocabulaire associé aux masses).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-02",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Quel objet dit s'il fait chaud ou froid ?",
+      "consigneOrale": "Quel objet dit s'il fait chaud ou froid ? Le thermomètre, la balance ou la règle ?",
+      "choix": [
+        "🌡️ le thermomètre",
+        "⚖️ la balance",
+        "📏 la règle"
+      ],
+      "reponse": "🌡️ le thermomètre",
+      "chronoSecondes": 20,
+      "indice": "On le regarde pour savoir s'il faut mettre un manteau.",
+      "explication": "Le thermomètre mesure la température : il dit s'il fait chaud ou froid.",
+      "verification": "Thermomètre : température ; balance : masse ; règle : longueur.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-N-010",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-QM-02",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Lis le thermomètre.",
+      "consigneOrale": "Lis le thermomètre. Les nombres sont zéro, dix, vingt, trente, quarante. Le liquide s'arrête sur le trait du trente. Quelle température lis-tu ?",
+      "enonce": "🌡️ Les nombres sont : 0, 10, 20, 30, 40. Le liquide rouge s'arrête sur le trait du 30. Quelle température lis-tu ? (en degrés)",
+      "clavier": "chiffres",
+      "reponse": "30",
+      "reponsesAcceptees": [
+        "30"
+      ],
+      "indice": "Regarde le nombre écrit tout près du bout du liquide.",
+      "explication": "Le liquide s'arrête sur le trait du 30 : il fait 30 degrés.",
+      "verification": "Lecture directe : trait du 30 = 30 degrés Celsius.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-02",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Lis le thermomètre.",
+      "consigneOrale": "Le liquide du thermomètre s'arrête sur le trait du vingt. Le nombre écrit juste au-dessus est trente. Quelle température lis-tu ? Dix, vingt ou trente ?",
+      "enonce": "🌡️ Le liquide s'arrête sur le trait du 20. Le nombre écrit juste au-dessus est 30. Quelle température lis-tu ?",
+      "choix": [
+        "10 degrés",
+        "20 degrés",
+        "30 degrés"
+      ],
+      "reponse": "20 degrés",
+      "indice": "On lit le trait où le liquide s'arrête, pas le nombre d'après.",
+      "explication": "On lit le trait où le liquide s'arrête : 20 degrés.",
+      "verification": "Lecture : bout du liquide au trait 20 = 20 degrés Celsius.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-02",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Quelle température est la plus chaude ?",
+      "consigneOrale": "Quelle température est la plus chaude ? Dix degrés, trente degrés ou vingt degrés ?",
+      "choix": [
+        "10 degrés",
+        "30 degrés",
+        "20 degrés"
+      ],
+      "reponse": "30 degrés",
+      "chronoSecondes": 20,
+      "indice": "Plus le nombre est grand, plus il fait chaud.",
+      "explication": "30 degrés est le plus grand nombre : c'est la température la plus chaude.",
+      "verification": "10 < 20 < 30.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-02",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Il fait très chaud. Que fait le liquide ?",
+      "consigneOrale": "En été, il fait très chaud. Que fait le liquide du thermomètre ? Il monte, il descend ou il disparaît ?",
+      "choix": [
+        "il monte",
+        "il descend",
+        "il disparaît"
+      ],
+      "reponse": "il monte",
+      "chronoSecondes": 20,
+      "indice": "Plus il fait chaud, plus le nombre est grand.",
+      "explication": "Quand il fait plus chaud, le liquide du thermomètre monte.",
+      "verification": "La chaleur dilate le liquide du thermomètre : il monte avec la température.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-N-014",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-02",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Dehors, en hiver, le liquide du thermomètre est plus bas qu'en été.",
+      "enonce": "❄️ Dehors, en hiver, le liquide du thermomètre est plus bas qu'en été.",
+      "reponse": true,
+      "chronoSecondes": 20,
+      "indice": "En hiver, il fait plus froid.",
+      "explication": "C'est vrai : quand il fait froid, le liquide descend.",
+      "verification": "Température plus basse en hiver qu'en été (France hexagonale) : le liquide est plus bas.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-N-015",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « États physiques de la matière »",
+      "consigne": "Solide ou liquide ? Range chaque image.",
+      "consigneOrale": "L'eau est solide ou liquide ? Range chaque image dans la bonne boîte.",
+      "bacs": [
+        "Solide",
+        "Liquide"
+      ],
+      "cartes": [
+        {
+          "texte": "🧊 glaçon",
+          "bac": "Solide"
+        },
+        {
+          "texte": "🌧️ pluie",
+          "bac": "Liquide"
+        },
+        {
+          "texte": "❄️ neige",
+          "bac": "Solide"
+        },
+        {
+          "texte": "🌊 mer",
+          "bac": "Liquide"
+        }
+      ],
+      "indice": "Solide : on peut le prendre dans la main et il garde sa forme. Liquide : ça coule.",
+      "explication": "Le glaçon et la neige sont de l'eau solide. La pluie et la mer sont de l'eau liquide.",
+      "verification": "Programme : glace, neige (solides) ; pluie, mer (liquides).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-N-016",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « États physiques de la matière »",
+      "consigne": "Solide ou liquide ? Range chaque image.",
+      "consigneOrale": "L'eau est solide ou liquide ? Range chaque image dans la bonne boîte.",
+      "bacs": [
+        "Solide",
+        "Liquide"
+      ],
+      "cartes": [
+        {
+          "texte": "glace de la patinoire",
+          "bac": "Solide"
+        },
+        {
+          "texte": "rivière",
+          "bac": "Liquide"
+        },
+        {
+          "texte": "grêle",
+          "bac": "Solide"
+        },
+        {
+          "texte": "cascade",
+          "bac": "Liquide"
+        }
+      ],
+      "indice": "Solide : on peut le prendre dans la main et il garde sa forme. Liquide : ça coule.",
+      "explication": "La glace et la grêle sont solides. La rivière et la cascade coulent : c'est de l'eau liquide.",
+      "verification": "Programme : cours d'eau, cascade (liquides) ; glace, grêle (solides).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-N-017",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « États physiques de la matière »",
+      "consigne": "Solide ou liquide ? Range chaque image.",
+      "consigneOrale": "L'eau est solide ou liquide ? Range chaque image dans la bonne boîte.",
+      "bacs": [
+        "Solide",
+        "Liquide"
+      ],
+      "cartes": [
+        {
+          "texte": "glacier",
+          "bac": "Solide"
+        },
+        {
+          "texte": "océan",
+          "bac": "Liquide"
+        },
+        {
+          "texte": "goutte de pluie",
+          "bac": "Liquide"
+        },
+        {
+          "texte": "flocon de neige",
+          "bac": "Solide"
+        }
+      ],
+      "indice": "Solide : on peut le prendre dans la main et il garde sa forme. Liquide : ça coule.",
+      "explication": "Le glacier et le flocon de neige sont de l'eau solide. L'océan et la goutte de pluie sont de l'eau liquide.",
+      "verification": "Programme : glacier, neige (solides) ; océan, pluie (liquides).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « États physiques de la matière »",
+      "consigne": "Le glaçon fond. Que devient-il ?",
+      "consigneOrale": "Un glaçon fond dans ta main. Que devient-il ? De l'eau, un caillou ou de l'herbe ?",
+      "choix": [
+        "🧊 de l'eau",
+        "🪨 un caillou",
+        "🌿 de l'herbe"
+      ],
+      "reponse": "🧊 de l'eau",
+      "chronoSecondes": 20,
+      "indice": "Ta main est chaude et le glaçon est tout froid.",
+      "explication": "Le glaçon fond : il redevient de l'eau liquide.",
+      "verification": "Fusion de la glace : eau solide qui devient eau liquide.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-N-019",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « États physiques de la matière »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Le glaçon est de l'eau solide.",
+      "enonce": "🧊 Le glaçon est de l'eau solide.",
+      "reponse": true,
+      "chronoSecondes": 20,
+      "indice": "Tu peux le prendre dans la main : il garde sa forme.",
+      "explication": "C'est vrai : le glaçon est de l'eau gelée, donc solide.",
+      "verification": "Glaçon = eau à l'état solide (glace).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-N-020",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « États physiques de la matière »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? L'eau de la mer est liquide.",
+      "enonce": "🌊 L'eau de la mer est liquide.",
+      "reponse": true,
+      "chronoSecondes": 20,
+      "indice": "Peut-on se baigner dans la mer ?",
+      "explication": "C'est vrai : l'eau de la mer coule, elle est liquide.",
+      "verification": "Mer : eau liquide (programme, liste des phénomènes naturels).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Lequel est le plus lourd ?",
+      "consigneOrale": "Lequel est le plus lourd ? Un gros ballon de baudruche ou un caillou gros comme un œuf ?",
+      "choix": [
+        "🎈 le gros ballon de baudruche",
+        "🪨 le caillou gros comme un œuf"
+      ],
+      "reponse": "🪨 le caillou gros comme un œuf",
+      "chronoSecondes": 15,
+      "indice": "Soulève-les dans ta tête : le ballon est plein d'air.",
+      "explication": "Le ballon est gros, mais il est très léger. Le petit caillou est plus lourd.",
+      "verification": "Ballon de baudruche gonflé : quelques grammes ; caillou gros comme un œuf : environ 100 g. Gros n'est pas lourd.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Lequel est gros mais léger ?",
+      "consigneOrale": "Lequel est gros mais léger ? Le gros ballon de baudruche, la brique ou le caillou ?",
+      "choix": [
+        "🎈 le gros ballon de baudruche",
+        "🧱 la brique",
+        "🪨 le caillou"
+      ],
+      "reponse": "🎈 le gros ballon de baudruche",
+      "chronoSecondes": 15,
+      "indice": "Un seul est rempli d'air.",
+      "explication": "Le ballon de baudruche est gros mais très léger : il est plein d'air.",
+      "verification": "Ballon gonflé : quelques grammes ; brique : plus d'1 kg ; caillou : plus lourd qu'un ballon.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-B-003",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Du plus léger au plus lourd.",
+      "consigneOrale": "Range du plus léger au plus lourd : le gros ballon de baudruche, la pomme, le chat et la voiture.",
+      "ordre": [
+        "🎈 gros ballon de baudruche",
+        "🍎 pomme",
+        "🐱 chat",
+        "🚗 voiture"
+      ],
+      "indice": "Le plus gros n'est pas toujours le plus lourd : le ballon est plein d'air.",
+      "explication": "Le gros ballon est le plus léger, même plus que la pomme. Le chat est plus lourd que la pomme, et la voiture est la plus lourde.",
+      "verification": "Ballon (quelques g) < pomme (environ 200 g) < chat (environ 4 kg) < voiture (environ 1 tonne).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-B-004",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Du plus léger au plus lourd.",
+      "consigneOrale": "Range du plus léger au plus lourd : la fourmi, le gros ballon de baudruche et la brique.",
+      "ordre": [
+        "🐜 fourmi",
+        "🎈 gros ballon de baudruche",
+        "🧱 brique"
+      ],
+      "indice": "Une fourmi est minuscule et légère. Une brique, tu la sens dans ta main.",
+      "explication": "La fourmi est la plus légère, puis le ballon de baudruche, puis la brique.",
+      "verification": "Fourmi (quelques milligrammes) < ballon (quelques grammes) < brique (plus d'1 kg).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-B-005",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Ce qui est le plus gros est toujours le plus lourd.",
+      "enonce": "Ce qui est le plus gros est toujours le plus lourd.",
+      "reponse": false,
+      "chronoSecondes": 15,
+      "indice": "Pense à un gros ballon de baudruche.",
+      "explication": "C'est faux : un gros ballon est léger, et une petite pierre peut être lourde.",
+      "verification": "Contre-exemple : ballon de baudruche (gros, quelques g) et caillou gros comme un œuf (environ 100 g).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-B-006",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Un gros ballon de baudruche est plus léger qu'une brique.",
+      "enonce": "🎈 Un gros ballon de baudruche est plus léger qu'une brique.",
+      "reponse": true,
+      "chronoSecondes": 15,
+      "indice": "Que soulèves-tu le plus facilement ?",
+      "explication": "C'est vrai : le ballon est gros, mais la brique est bien plus lourde.",
+      "verification": "Ballon : quelques g ; brique : plus d'1 kg.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-B-007",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Plus léger ou plus lourd qu'une pomme ?",
+      "consigneOrale": "Chaque image est-elle plus légère ou plus lourde qu'une pomme ? Range chaque image dans la bonne boîte.",
+      "bacs": [
+        "Plus léger qu'une pomme",
+        "Plus lourd qu'une pomme"
+      ],
+      "cartes": [
+        {
+          "texte": "🎈 gros ballon de baudruche",
+          "bac": "Plus léger qu'une pomme"
+        },
+        {
+          "texte": "🪶 plume",
+          "bac": "Plus léger qu'une pomme"
+        },
+        {
+          "texte": "🐱 chat",
+          "bac": "Plus lourd qu'une pomme"
+        },
+        {
+          "texte": "🧱 brique",
+          "bac": "Plus lourd qu'une pomme"
+        }
+      ],
+      "indice": "Une pomme tient dans une main. Compare avec elle.",
+      "explication": "Le ballon et la plume sont plus légers qu'une pomme. Le chat et la brique sont plus lourds.",
+      "verification": "Pomme : environ 200 g ; ballon : quelques g ; plume : moins d'1 g ; chat : environ 4 kg ; brique : plus d'1 kg.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-QM-02",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Lis le thermomètre (de 2 en 2).",
+      "consigneOrale": "Les traits vont de deux en deux : vingt, vingt-deux, vingt-quatre, vingt-six, vingt-huit, trente. Le liquide s'arrête sur le trait juste après le vingt-quatre. Il n'y a pas d'autre trait entre deux nombres. Quelle température lis-tu ?",
+      "enonce": "🌡️ Les traits sont : 20, 22, 24, 26, 28, 30. Le liquide s'arrête sur le trait juste après le 24. Il n'y a pas d'autre trait entre deux nombres. Quelle température lis-tu ? (en degrés)",
+      "clavier": "chiffres",
+      "reponse": "26",
+      "reponsesAcceptees": [
+        "26"
+      ],
+      "indice": "Les traits vont de 2 en 2 : compte-les un par un.",
+      "explication": "Les traits vont de 2 en 2 : 20, 22, 24, 26, 28, 30. Le liquide s'arrête sur le trait juste après le 24 : il fait 26 degrés.",
+      "verification": "Graduation de 2 en 2 : 20, 22, 24, 26, 28, 30 ; lecture = 26 degrés Celsius.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-QM-02",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Lis le thermomètre (de 2 en 2).",
+      "consigneOrale": "Les traits vont de deux en deux : dix, douze, quatorze, seize, dix-huit, vingt. Le liquide s'arrête sur le trait juste avant le dix-huit. Il n'y a pas d'autre trait entre deux nombres. Quelle température lis-tu ?",
+      "enonce": "🌡️ Les traits sont : 10, 12, 14, 16, 18, 20. Le liquide s'arrête sur le trait juste avant le 18. Il n'y a pas d'autre trait entre deux nombres. Quelle température lis-tu ? (en degrés)",
+      "clavier": "chiffres",
+      "reponse": "16",
+      "reponsesAcceptees": [
+        "16"
+      ],
+      "indice": "Les traits vont de 2 en 2 : compte-les un par un.",
+      "explication": "Les traits vont de 2 en 2 : 10, 12, 14, 16, 18, 20. Le liquide s'arrête sur le trait juste avant le 18 : il fait 16 degrés.",
+      "verification": "Graduation de 2 en 2 : 10, 12, 14, 16, 18, 20 ; lecture = 16 degrés Celsius.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-02",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Lis le thermomètre (de 2 en 2).",
+      "consigneOrale": "Les traits sont six, huit, dix, douze, quatorze. Le liquide s'arrête sur le trait juste après le dix. Il n'y a pas d'autre trait entre deux nombres. Quelle température lis-tu ? Onze, douze ou quatorze degrés ?",
+      "enonce": "🌡️ Les traits sont : 6, 8, 10, 12, 14. Le liquide s'arrête sur le trait juste après le 10. Il n'y a pas d'autre trait entre deux nombres. Quelle température lis-tu ?",
+      "choix": [
+        "11 degrés",
+        "12 degrés",
+        "14 degrés"
+      ],
+      "reponse": "12 degrés",
+      "indice": "Les traits vont de 2 en 2, pas de 1 en 1.",
+      "explication": "Après 10, le trait suivant est 12 : il fait 12 degrés.",
+      "verification": "Graduation de 2 en 2 : 10 puis 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-02",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Quelle température est la plus chaude ?",
+      "consigneOrale": "Quelle température est la plus chaude ? Quatorze degrés, vingt-deux degrés ou dix-huit degrés ?",
+      "choix": [
+        "14 degrés",
+        "22 degrés",
+        "18 degrés"
+      ],
+      "reponse": "22 degrés",
+      "chronoSecondes": 15,
+      "indice": "Plus le nombre est grand, plus il fait chaud.",
+      "explication": "22 est le plus grand nombre : c'est la température la plus chaude.",
+      "verification": "14 < 18 < 22.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-B-012",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-QM-02",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Du plus froid au plus chaud.",
+      "consigneOrale": "Range du plus froid au plus chaud : huit degrés, quatorze degrés, vingt degrés et vingt-six degrés.",
+      "ordre": [
+        "8 degrés",
+        "14 degrés",
+        "20 degrés",
+        "26 degrés"
+      ],
+      "indice": "Le plus froid est le plus petit nombre.",
+      "explication": "On range les nombres du plus petit au plus grand : 8, 14, 20, 26.",
+      "verification": "8 < 14 < 20 < 26.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-02",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Masse, volumes et mesure de température »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Quand le liquide est au trait vingt, il fait plus chaud que quand il est au trait dix.",
+      "enonce": "🌡️ Quand le liquide est au trait 20, il fait plus chaud que quand il est au trait 10.",
+      "reponse": true,
+      "chronoSecondes": 15,
+      "indice": "Compare 20 et 10.",
+      "explication": "C'est vrai : 20 degrés, c'est plus chaud que 10 degrés.",
+      "verification": "20 > 10, donc plus chaud.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-B-014",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « États physiques de la matière »",
+      "consigne": "Solide ou liquide ? Range chaque image.",
+      "consigneOrale": "L'eau est solide ou liquide ? Range chaque image dans la bonne boîte.",
+      "bacs": [
+        "Solide",
+        "Liquide"
+      ],
+      "cartes": [
+        {
+          "texte": "neige",
+          "bac": "Solide"
+        },
+        {
+          "texte": "grêle",
+          "bac": "Solide"
+        },
+        {
+          "texte": "glaçon",
+          "bac": "Solide"
+        },
+        {
+          "texte": "banquise",
+          "bac": "Solide"
+        },
+        {
+          "texte": "pluie",
+          "bac": "Liquide"
+        },
+        {
+          "texte": "mer",
+          "bac": "Liquide"
+        },
+        {
+          "texte": "rivière",
+          "bac": "Liquide"
+        }
+      ],
+      "indice": "Solide : on peut le prendre dans la main et il garde sa forme. Liquide : ça coule.",
+      "explication": "La neige, la grêle, le glaçon et la banquise sont de l'eau solide. La pluie, la mer et la rivière sont de l'eau liquide.",
+      "verification": "Programme : neige, grêle, glace, banquise (solides) ; pluie, mer, cours d'eau (liquides). Piège : froid ou blanc ne veut pas dire solide.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-B-015",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « États physiques de la matière »",
+      "consigne": "Solide ou liquide ? Range chaque image.",
+      "consigneOrale": "L'eau est solide ou liquide ? Range chaque image dans la bonne boîte.",
+      "bacs": [
+        "Solide",
+        "Liquide"
+      ],
+      "cartes": [
+        {
+          "texte": "glacier",
+          "bac": "Solide"
+        },
+        {
+          "texte": "glace de la patinoire",
+          "bac": "Solide"
+        },
+        {
+          "texte": "flocon de neige",
+          "bac": "Solide"
+        },
+        {
+          "texte": "cascade",
+          "bac": "Liquide"
+        },
+        {
+          "texte": "eau du robinet",
+          "bac": "Liquide"
+        },
+        {
+          "texte": "goutte de rosée",
+          "bac": "Liquide"
+        }
+      ],
+      "indice": "Solide : on peut le prendre dans la main et il garde sa forme. Liquide : ça coule.",
+      "explication": "Le glacier, la glace de la patinoire et le flocon sont solides. La cascade, l'eau du robinet et la goutte de rosée sont liquides.",
+      "verification": "Programme : glacier, glace, neige (solides) ; cascade (liquide) ; eau du robinet et rosée : eau liquide.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-B-016",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « États physiques de la matière »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? La mer est froide en hiver, donc c'est de la glace.",
+      "enonce": "🌊 La mer est froide en hiver, donc c'est de la glace.",
+      "reponse": false,
+      "chronoSecondes": 15,
+      "indice": "Froide ne veut pas dire gelée.",
+      "explication": "C'est faux : l'eau de la mer est froide, mais elle reste liquide : elle coule.",
+      "verification": "Mer en France en hiver : eau liquide (fiche, erreur classique « froid donc glace »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « États physiques de la matière »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? La neige est de l'eau liquide parce qu'elle fond.",
+      "enonce": "❄️ La neige est de l'eau liquide parce qu'elle fond.",
+      "reponse": false,
+      "chronoSecondes": 15,
+      "indice": "Peux-tu faire une boule avec de la neige ?",
+      "explication": "C'est faux : la neige est de l'eau solide. Elle devient liquide seulement quand elle fond.",
+      "verification": "Neige : eau solide (fiche, erreur classique).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « États physiques de la matière »",
+      "consigne": "Lequel est de l'eau solide ?",
+      "consigneOrale": "Lequel est de l'eau solide ? La neige, la pluie ou la rivière ?",
+      "choix": [
+        "❄️ la neige",
+        "🌧️ la pluie",
+        "🏞️ la rivière"
+      ],
+      "reponse": "❄️ la neige",
+      "chronoSecondes": 15,
+      "indice": "Les deux autres coulent.",
+      "explication": "La neige est de l'eau solide. La pluie et la rivière sont liquides.",
+      "verification": "Neige : solide ; pluie, cours d'eau : liquides.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « États physiques de la matière »",
+      "consigne": "La flaque a gelé. Que voit-on ?",
+      "consigneOrale": "Il a fait très froid la nuit. Le matin, la flaque a gelé. Que voit-on dans la flaque ? De la glace, du sable ou de l'herbe ?",
+      "choix": [
+        "🧊 de la glace",
+        "🏖️ du sable",
+        "🌿 de l'herbe"
+      ],
+      "reponse": "🧊 de la glace",
+      "chronoSecondes": 15,
+      "indice": "L'eau qui gèle devient dure.",
+      "explication": "Quand il fait très froid, l'eau de la flaque gèle : elle devient de la glace, qui est solide.",
+      "verification": "Eau liquide qui gèle = glace (solide).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-B-020",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « États physiques de la matière »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? La glace est de l'eau qui a gelé.",
+      "enonce": "🧊 La glace est de l'eau qui a gelé.",
+      "reponse": true,
+      "chronoSecondes": 15,
+      "indice": "Pense au bac à glaçons dans le congélateur.",
+      "explication": "C'est vrai : la glace, c'est de l'eau devenue solide parce qu'il fait très froid.",
+      "verification": "Glace = eau à l'état solide.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « États physiques de la matière »",
+      "notionSuperieure": "CE1",
+      "consigne": "Comment s'appelle ce changement ?",
+      "consigneOrale": "Notion de CE1. Le glaçon devient de l'eau liquide. Comment s'appelle ce changement ? La fusion, la solidification ou la chute ?",
+      "enonce": "🧊 Le glaçon devient de l'eau liquide. Comment s'appelle ce changement ?",
+      "choix": [
+        "la fusion",
+        "la solidification",
+        "la chute"
+      ],
+      "reponse": "la fusion",
+      "chronoSecondes": 10,
+      "indice": "On dit que la glace « fond ». Le nom du changement commence par « fu ».",
+      "explication": "Quand un solide devient liquide, c'est la fusion.",
+      "verification": "Programme CE1 : fusion = passage de l'état solide à l'état liquide.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « États physiques de la matière »",
+      "notionSuperieure": "CE1",
+      "consigne": "Comment s'appelle ce changement ?",
+      "consigneOrale": "Notion de CE1. L'eau liquide devient de la glace. Comment s'appelle ce changement ? La fusion, la solidification ou la chute ?",
+      "enonce": "💧 L'eau liquide devient de la glace. Comment s'appelle ce changement ?",
+      "choix": [
+        "la fusion",
+        "la solidification",
+        "la chute"
+      ],
+      "reponse": "la solidification",
+      "chronoSecondes": 10,
+      "indice": "L'eau devient solide.",
+      "explication": "Quand un liquide devient solide, c'est la solidification.",
+      "verification": "Programme CE1 : solidification = passage de l'état liquide à l'état solide.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-F-003",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « États physiques de la matière »",
+      "notionSuperieure": "CE1",
+      "consigne": "Fusion ou solidification ?",
+      "consigneOrale": "Notion de CE1. Fusion ou solidification ? Range chaque image dans la bonne boîte.",
+      "bacs": [
+        "Fusion",
+        "Solidification"
+      ],
+      "cartes": [
+        {
+          "texte": "🧊 le glaçon fond au soleil",
+          "bac": "Fusion"
+        },
+        {
+          "texte": "l'eau gèle au congélateur",
+          "bac": "Solidification"
+        },
+        {
+          "texte": "la neige fond",
+          "bac": "Fusion"
+        },
+        {
+          "texte": "la flaque gèle la nuit",
+          "bac": "Solidification"
+        }
+      ],
+      "indice": "Fusion : solide qui devient liquide. Solidification : liquide qui devient solide.",
+      "explication": "Quand ça fond, c'est la fusion. Quand l'eau gèle, c'est la solidification.",
+      "verification": "Fusion : solide vers liquide ; solidification : liquide vers solide.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-F-004",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « États physiques de la matière »",
+      "notionSuperieure": "CE1",
+      "consigne": "Fusion ou solidification ?",
+      "consigneOrale": "Notion de CE1. Fusion ou solidification ? Range chaque image dans la bonne boîte.",
+      "bacs": [
+        "Fusion",
+        "Solidification"
+      ],
+      "cartes": [
+        {
+          "texte": "la banquise fond",
+          "bac": "Fusion"
+        },
+        {
+          "texte": "le lac gèle en hiver",
+          "bac": "Solidification"
+        },
+        {
+          "texte": "le glacier fond",
+          "bac": "Fusion"
+        },
+        {
+          "texte": "l'eau du bac à glaçons gèle",
+          "bac": "Solidification"
+        }
+      ],
+      "indice": "Pense à ce que devient l'eau : solide ou liquide ?",
+      "explication": "La banquise et le glacier fondent : fusion. Le lac et l'eau du bac gèlent : solidification.",
+      "verification": "Fusion : solide vers liquide ; solidification : liquide vers solide.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-F-005",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « États physiques de la matière »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Notion de CE1. Vrai ou faux ? Quand le glaçon fond, il pèse moins lourd.",
+      "enonce": "🧊 Quand le glaçon fond, il pèse moins lourd.",
+      "reponse": false,
+      "chronoSecondes": 10,
+      "indice": "On ne perd rien : l'eau est toujours là.",
+      "explication": "C'est faux : la masse ne change pas quand la glace fond. L'eau pèse autant que le glaçon.",
+      "verification": "Programme CE1 : la masse se conserve lors d'un changement d'état.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-F-006",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « États physiques de la matière »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Notion de CE1. Vrai ou faux ? La masse de l'eau ne change pas quand elle gèle.",
+      "enonce": "💧 La masse de l'eau ne change pas quand elle gèle.",
+      "reponse": true,
+      "chronoSecondes": 10,
+      "indice": "L'eau devient glace, mais on n'en ajoute pas et on n'en enlève pas.",
+      "explication": "C'est vrai : l'eau gelée pèse autant que l'eau liquide.",
+      "verification": "Conservation de la masse lors d'un changement d'état (programme CE1).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-F-007",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « États physiques de la matière »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quelle masse a l'eau ?",
+      "consigneOrale": "Notion de CE1. Un glaçon a une masse de vingt grammes. Il fond. Quelle est la masse de l'eau, en grammes ?",
+      "enonce": "🧊 Un glaçon a une masse de 20 grammes. Il fond. Quelle est la masse de l'eau ? (en grammes)",
+      "clavier": "chiffres",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "indice": "La masse ne change pas quand ça fond.",
+      "explication": "La masse se conserve : l'eau a la même masse que le glaçon, 20 grammes.",
+      "verification": "Conservation de la masse : 20 g avant, 20 g après. Unité gramme : CE1, mathématiques (longueurs et masses).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-F-008",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « États physiques de la matière »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Notion de CE1. Vrai ou faux ? L'eau qui gèle prend un peu plus de place.",
+      "enonce": "🧊 L'eau qui gèle prend un peu plus de place.",
+      "reponse": true,
+      "chronoSecondes": 10,
+      "indice": "Une bouteille pleine d'eau peut éclater au congélateur.",
+      "explication": "C'est vrai : la glace prend un peu plus de place que l'eau liquide. La masse ne change pas, mais le volume si.",
+      "verification": "Programme CE1 : la masse se conserve, le volume non. Eau gelée : volume environ 9 % plus grand. Glace (917 kg/m³) contre eau (1000 kg/m³) : 1000/917 ≈ 1,09.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « États physiques de la matière »",
+      "notionSuperieure": "CE1",
+      "consigne": "Pourquoi l'eau n'entre-t-elle pas ?",
+      "consigneOrale": "Notion de CE1. On retourne un verre vide et on l'enfonce dans l'eau. L'eau n'entre pas. Pourquoi ? Il y a de l'air dans le verre, il n'y a rien dans le verre, ou l'eau est trop chaude ?",
+      "enonce": "🥛 On retourne un verre vide et on l'enfonce dans l'eau. L'eau n'entre pas. Pourquoi ?",
+      "choix": [
+        "Il y a de l'air dans le verre",
+        "Il n'y a rien dans le verre",
+        "L'eau est trop chaude"
+      ],
+      "reponse": "Il y a de l'air dans le verre",
+      "chronoSecondes": 10,
+      "indice": "Un verre « vide » n'est pas vide : il est rempli de quelque chose qu'on ne voit pas.",
+      "explication": "Le verre est plein d'air. L'air prend la place : l'eau ne peut pas entrer.",
+      "verification": "Programme CE1 : l'air existe (verre retourné dans l'eau).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-F-010",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « États physiques de la matière »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Notion de CE1. Vrai ou faux ? L'air existe, même si on ne le voit pas.",
+      "enonce": "L'air existe, même si on ne le voit pas.",
+      "reponse": true,
+      "chronoSecondes": 10,
+      "indice": "Que sens-tu quand il y a du vent ?",
+      "explication": "C'est vrai : l'air est tout autour de nous, même si on ne le voit pas.",
+      "verification": "Programme CE1 : l'air existe.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-F-011",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « États physiques de la matière »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Notion de CE1. Vrai ou faux ? Le vent, c'est de l'air qui se déplace.",
+      "enonce": "🌬️ Le vent, c'est de l'air qui se déplace.",
+      "reponse": true,
+      "chronoSecondes": 10,
+      "indice": "Le vent pousse les feuilles et les nuages.",
+      "explication": "C'est vrai : le vent, c'est de l'air qui bouge.",
+      "verification": "Programme CE1 : le vent est de l'air qui se déplace.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « États physiques de la matière »",
+      "notionSuperieure": "CE1",
+      "consigne": "Qu'est-ce que le vent ?",
+      "consigneOrale": "Notion de CE1. Qu'est-ce que le vent ? De l'air qui se déplace, de l'eau ou de la neige ?",
+      "choix": [
+        "de l'air qui se déplace",
+        "de l'eau",
+        "de la neige"
+      ],
+      "reponse": "de l'air qui se déplace",
+      "chronoSecondes": 10,
+      "indice": "On ne le voit pas, mais on le sent sur le visage.",
+      "explication": "Le vent est de l'air qui se déplace.",
+      "verification": "Programme CE1 : le vent est de l'air qui se déplace.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-03",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « États physiques de la matière »",
+      "notionSuperieure": "CE1",
+      "consigne": "Qu'y a-t-il dans le ballon ?",
+      "consigneOrale": "Notion de CE1. Tu souffles dans un ballon de baudruche et il grossit. Qu'y a-t-il dedans ? De l'air, rien ou de l'eau ?",
+      "enonce": "🎈 Tu souffles dans un ballon de baudruche et il grossit. Qu'y a-t-il dedans ?",
+      "choix": [
+        "de l'air",
+        "rien",
+        "de l'eau"
+      ],
+      "reponse": "de l'air",
+      "chronoSecondes": 10,
+      "indice": "Ton souffle, c'est quoi ?",
+      "explication": "Tu as soufflé de l'air dans le ballon : c'est lui qui le gonfle.",
+      "verification": "Programme CE1 : l'air existe et occupe de la place.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « Masse et volumes »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel objet mesure la masse ?",
+      "consigneOrale": "Notion de CE1. Quel objet mesure la masse ? Le thermomètre, la balance ou la règle ?",
+      "choix": [
+        "🌡️ le thermomètre",
+        "⚖️ la balance",
+        "📏 la règle"
+      ],
+      "reponse": "⚖️ la balance",
+      "chronoSecondes": 10,
+      "indice": "On pose l'objet dessus pour savoir combien il pèse.",
+      "explication": "La balance mesure la masse d'un objet.",
+      "verification": "Programme CE1 : mesurer des masses avec une balance.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « Masse et volumes »",
+      "notionSuperieure": "CE1",
+      "consigne": "Lequel est plus lourd ?",
+      "consigneOrale": "Notion de CE1. La balance indique trois cents grammes pour une pomme et cinq cents grammes pour une poire. Laquelle est plus lourde ?",
+      "enonce": "⚖️ La balance indique 300 g pour la pomme et 500 g pour la poire. Laquelle est la plus lourde ?",
+      "choix": [
+        "🍎 la pomme",
+        "🍐 la poire"
+      ],
+      "reponse": "🍐 la poire",
+      "chronoSecondes": 10,
+      "indice": "Compare 300 et 500.",
+      "explication": "500 est plus grand que 300 : la poire est plus lourde.",
+      "verification": "500 g > 300 g. Unité gramme : CE1, mathématiques (longueurs et masses).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-F-016",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « Masse et volumes »",
+      "notionSuperieure": "CE1",
+      "consigne": "Du plus léger au plus lourd.",
+      "consigneOrale": "Notion de CE1. Range du plus léger au plus lourd. Le bonbon : cinq grammes. La pomme : deux cents grammes. Le melon : six cents grammes.",
+      "ordre": [
+        "🍬 bonbon : 5 g",
+        "🍎 pomme : 200 g",
+        "🍈 melon : 600 g"
+      ],
+      "indice": "Compare les nombres de la balance.",
+      "explication": "Plus le nombre de la balance est grand, plus l'objet est lourd : 5, 200, 600.",
+      "verification": "5 < 200 < 600. Unité gramme : CE1, mathématiques (longueurs et masses).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-F-017",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « Masse et volumes »",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien indique la balance ?",
+      "consigneOrale": "Notion de CE1. Tu poses deux pommes de deux cents grammes chacune sur la balance. Combien de grammes la balance indique-t-elle ?",
+      "enonce": "⚖️ Tu poses 2 pommes de 200 g chacune sur la balance. Combien de grammes la balance indique-t-elle ?",
+      "clavier": "chiffres",
+      "reponse": "400",
+      "reponsesAcceptees": [
+        "400"
+      ],
+      "indice": "Les masses s'ajoutent : 200 + 200.",
+      "explication": "La balance indique la masse des deux pommes ensemble : 200 + 200 = 400 grammes.",
+      "verification": "200 + 200 = 400. Unité gramme : CE1, mathématiques (longueurs et masses).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-F-018",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « Masse et volumes »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Notion de CE1. Vrai ou faux ? Un objet de cinq cents grammes est plus lourd qu'un objet de trois cents grammes.",
+      "enonce": "⚖️ Un objet de 500 g est plus lourd qu'un objet de 300 g.",
+      "reponse": true,
+      "chronoSecondes": 10,
+      "indice": "Compare 500 et 300.",
+      "explication": "C'est vrai : 500 g est plus que 300 g.",
+      "verification": "500 > 300. Unité gramme : CE1, mathématiques (longueurs et masses).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-F-019",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « Masse et volumes »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Notion de CE1. Vrai ou faux ? Plus la balance indique un grand nombre, plus l'objet est lourd.",
+      "enonce": "⚖️ Plus la balance indique un grand nombre, plus l'objet est lourd.",
+      "reponse": true,
+      "chronoSecondes": 10,
+      "indice": "La balance mesure la masse.",
+      "explication": "C'est vrai : un grand nombre sur la balance veut dire un objet lourd.",
+      "verification": "La masse mesurée augmente avec la valeur indiquée. Unité gramme : CE1, mathématiques (longueurs et masses).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P06-F-020",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-QM-01",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « Masse et volumes »",
+      "notionSuperieure": "CE1",
+      "consigne": "Complète la phrase.",
+      "consigneOrale": "Notion de CE1. Complète la phrase. La, blanc, mesure la masse d'un objet. Un objet de cinq cents grammes est plus, blanc, qu'un objet de trois cents grammes. Choisis parmi : balance, lourd, léger, thermomètre.",
+      "texte": "La ___ mesure la masse d'un objet. Un objet de 500 g est plus ___ qu'un objet de 300 g.",
+      "etiquettes": [
+        "balance",
+        "lourd",
+        "léger",
+        "thermomètre"
+      ],
+      "reponses": [
+        "balance",
+        "lourd"
+      ],
+      "indice": "Un objet de 500 g est plus lourd qu'un objet de 300 g.",
+      "explication": "La balance mesure la masse. 500 g est plus lourd que 300 g.",
+      "verification": "Balance : masse ; 500 g > 300 g donc plus lourd. Unité gramme : CE1, mathématiques (longueurs et masses).",
+      "statut": "relu"
+    }
+  ]
+}
