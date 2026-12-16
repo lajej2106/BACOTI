@@ -1,0 +1,1285 @@
+{
+  "plateau": {
+    "id": "cm2-maths-problemes-proportionnalite",
+    "titre": "Problèmes et proportionnalité",
+    "niveau": "cm2",
+    "matiere": "maths",
+    "attendus": [
+      "CM2-MA-17",
+      "CM2-MA-25",
+      "CM2-MA-35",
+      "CM2-MA-36",
+      "CM2-MA-37",
+      "CM2-MA-38",
+      "CM2-MA-39",
+      "CM2-MA-40",
+      "CM2-MA-72"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-MA-P07-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-35",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans une école, il y a 85 filles et 47 garçons. Combien d'élèves y a-t-il en tout ?",
+      "choix": [
+        "132",
+        "38",
+        "142",
+        "122"
+      ],
+      "reponse": "132",
+      "indice": "On réunit deux groupes : quelle opération faut-il ?",
+      "explication": "On réunit les filles et les garçons : 85 + 47 = 132.",
+      "verification": "85 + 47 = 132 (80 + 40 = 120 ; 5 + 7 = 12).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-N-002",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-35",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "182"
+      ],
+      "enonce": "Une boulangerie prépare 250 baguettes. À midi, il en reste 68. Combien de baguettes ont été vendues ?",
+      "reponse": "182",
+      "indice": "On cherche ce qui a disparu : on enlève ce qui reste au départ.",
+      "explication": "250 − 68 = 182 baguettes vendues.",
+      "verification": "182 + 68 = 250.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-N-003",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-35",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "1380"
+      ],
+      "enonce": "Un camion transporte 1 250 kg de pommes et 830 kg de poires. Il décharge 700 kg de fruits. Quelle masse de fruits reste-t-il dans le camion (en kg) ?",
+      "reponse": "1380",
+      "indice": "Trouve d'abord la masse totale de fruits, puis retire ce qui est déchargé.",
+      "explication": [
+        "Masse de fruits au départ : 1 250 + 830 = 2 080 kg.",
+        "Après le déchargement : 2 080 − 700 = 1 380 kg."
+      ],
+      "verification": "1 250 + 830 = 2 080 ; 2 080 − 700 = 1 380.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-36",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un paquet contient 6 gâteaux. Combien de gâteaux y a-t-il dans 9 paquets ?",
+      "choix": [
+        "54",
+        "15",
+        "63",
+        "45"
+      ],
+      "reponse": "54",
+      "indice": "9 paquets identiques : pense à la table de 6.",
+      "explication": "9 paquets de 6 gâteaux : 9 × 6 = 54.",
+      "verification": "9 × 6 = 54.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-N-005",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-36",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "350"
+      ],
+      "enonce": "Une salle a 14 rangées de 25 chaises. Combien y a-t-il de chaises en tout ?",
+      "reponse": "350",
+      "indice": "Pense à 25 × 4 = 100 pour t'aider à calculer.",
+      "explication": [
+        "14 rangées de 25 chaises : 14 × 25.",
+        "14 × 25 = 10 × 25 + 4 × 25 = 250 + 100 = 350."
+      ],
+      "verification": "14 × 25 = 350 (350 ÷ 14 = 25).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-N-006",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-MA-36",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis le bon signe.",
+      "texte": "On range 144 œufs dans des boîtes de 12 œufs. Pour trouver le nombre de boîtes, je calcule 144 ___ 12.",
+      "etiquettes": [
+        "÷",
+        "×",
+        "+",
+        "−"
+      ],
+      "reponses": [
+        "÷"
+      ],
+      "indice": "On partage 144 œufs en groupes de 12 : quelle opération sert à cela ?",
+      "explication": "On cherche combien de groupes de 12 il y a dans 144 : 144 ÷ 12 = 12 boîtes.",
+      "verification": "12 × 12 = 144.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-N-007",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-MA-37",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Remets les étapes dans l'ordre.",
+      "enonce": "Un cinéma a 8 rangées de 15 places. 97 places sont occupées. Combien reste-t-il de places libres ?",
+      "ordre": [
+        "Je calcule le nombre total de places : 8 × 15 = 120",
+        "Je retire les places occupées : 120 − 97",
+        "Je trouve 23 places libres"
+      ],
+      "indice": "Il faut connaître le nombre total de places avant de retirer les places occupées.",
+      "explication": [
+        "Places en tout : 8 × 15 = 120.",
+        "Places libres : 120 − 97 = 23."
+      ],
+      "verification": "8 × 15 = 120 ; 120 − 97 = 23.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-N-008",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-37",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "18,6",
+        "18,60"
+      ],
+      "enonce": "Un jeu coûte 18,50 € et un livre 12,90 €. On paie avec un billet de 50 €. Combien d'euros la caissière rend-elle ?",
+      "reponse": "18,6",
+      "indice": "Calcule d'abord ce que coûtent les deux objets ensemble, puis ce qui reste sur le billet.",
+      "explication": [
+        "Prix des deux objets : 18,50 + 12,90 = 31,40 €.",
+        "Monnaie rendue : 50 − 31,40 = 18,60 €."
+      ],
+      "verification": "31,40 + 18,60 = 50.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-36",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "9,6",
+        "9,60"
+      ],
+      "enonce": "Un paquet de 4 stylos coûte 3,20 €. Combien coûtent 3 paquets (en euros) ?",
+      "reponse": "9,6",
+      "indice": "Trois paquets au même prix : une multiplication par 3.",
+      "explication": "3 × 3,20 = 9,60 € (3 × 3 = 9 et 3 × 0,20 = 0,60).",
+      "verification": "3 × 3,20 = 9,60.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-38",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un pantalon coûte 3 fois plus cher qu'un tee-shirt à 14 €. Quel est le prix du pantalon ?",
+      "choix": [
+        "42 €",
+        "17 €",
+        "28 €",
+        "11 €"
+      ],
+      "reponse": "42 €",
+      "indice": "« 3 fois plus cher » : on prend le prix du tee-shirt plusieurs fois.",
+      "explication": "3 fois plus cher : 3 × 14 = 42 €.",
+      "verification": "3 × 14 = 42.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-N-011",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-38",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "28"
+      ],
+      "enonce": "Une tour est 4 fois plus haute qu'une maison de 7 m. Quelle est la hauteur de la tour (en mètres) ?",
+      "reponse": "28",
+      "indice": "4 fois la hauteur de la maison.",
+      "explication": "4 × 7 = 28 m.",
+      "verification": "4 × 7 = 28 ; 28 ÷ 4 = 7.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-38",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un sac de riz pèse 20 kg. Il pèse 5 fois plus qu'un sac de lentilles. Quelle est la masse du sac de lentilles ?",
+      "choix": [
+        "4 kg",
+        "15 kg",
+        "100 kg",
+        "25 kg"
+      ],
+      "reponse": "4 kg",
+      "indice": "Le sac de riz est 5 fois plus lourd : le sac de lentilles est plus léger ou plus lourd ?",
+      "explication": "20 kg = 5 × la masse des lentilles, donc 20 ÷ 5 = 4 kg.",
+      "verification": "5 × 4 = 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-39",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Avec 3 pantalons et 4 tee-shirts, combien de tenues différentes (1 pantalon et 1 tee-shirt) peut-on faire ?",
+      "choix": [
+        "12",
+        "7",
+        "6",
+        "34"
+      ],
+      "reponse": "12",
+      "indice": "Chaque pantalon peut aller avec chacun des tee-shirts.",
+      "explication": "Chaque pantalon se porte avec 4 tee-shirts : 3 × 4 = 12 tenues.",
+      "verification": "3 × 4 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-N-014",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-39",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "12"
+      ],
+      "enonce": "Un menu comprend 1 entrée, 1 plat et 1 dessert. Il y a 2 entrées, 3 plats et 2 desserts. Combien de menus différents peut-on composer ?",
+      "reponse": "12",
+      "indice": "Compte d'abord les choix entrée et plat ensemble, puis tiens compte des deux desserts.",
+      "explication": [
+        "Entrée et plat : 2 × 3 = 6 possibilités.",
+        "Avec un dessert au choix : 6 × 2 = 12 menus."
+      ],
+      "verification": "2 × 3 × 2 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-40",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On range 50 billes dans des sachets de 6 billes. Combien de sachets faut-il au minimum pour ranger toutes les billes ?",
+      "choix": [
+        "9",
+        "8",
+        "10",
+        "6"
+      ],
+      "reponse": "9",
+      "indice": "Combien de billes rangent 8 sachets ? Est-ce suffisant ?",
+      "explication": [
+        "8 sachets rangent 8 × 6 = 48 billes : il en reste 2.",
+        "Il faut un sachet de plus : 9 sachets."
+      ],
+      "verification": "8 × 6 = 48 < 50 ; 9 × 6 = 54 ≥ 50.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-N-016",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-40",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "enonce": "Un car transporte 45 élèves au maximum. 130 élèves partent en sortie. Combien de cars faut-il au minimum ?",
+      "reponse": "3",
+      "indice": "Calcule le nombre d'élèves que 2 cars peuvent transporter.",
+      "explication": [
+        "2 cars transportent 90 élèves : ce n'est pas assez.",
+        "3 cars transportent 135 élèves : c'est suffisant, donc 3 cars."
+      ],
+      "verification": "2 × 45 = 90 < 130 ; 3 × 45 = 135 ≥ 130.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-72",
+      "source": "Programme de mathématiques du cycle 3, CM2, Proportionnalité (p. 27), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "4 pains coûtent 6 €. Combien coûtent 12 pains ?",
+      "choix": [
+        "18 €",
+        "14 €",
+        "24 €",
+        "10 €"
+      ],
+      "reponse": "18 €",
+      "indice": "12 pains, c'est combien de fois plus que 4 pains ?",
+      "explication": [
+        "12 pains, c'est 3 fois plus que 4 pains (4 × 3 = 12).",
+        "Le prix est 3 fois plus grand : 3 × 6 = 18 €."
+      ],
+      "verification": "3 × 6 = 18.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-N-018",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-72",
+      "source": "Programme de mathématiques du cycle 3, CM2, Proportionnalité (p. 27), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "30"
+      ],
+      "enonce": "5 cahiers coûtent 10 €. Combien coûtent 15 cahiers (en euros) ?",
+      "reponse": "30",
+      "indice": "15 cahiers, c'est combien de fois 5 cahiers ?",
+      "explication": [
+        "15 = 3 × 5 : on a 3 fois plus de cahiers.",
+        "Le prix est 3 fois plus grand : 3 × 10 = 30 €."
+      ],
+      "verification": "3 × 10 = 30.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-N-019",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-72",
+      "source": "Programme de mathématiques du cycle 3, CM2, Proportionnalité (p. 27), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "1600"
+      ],
+      "enonce": "Pour 3 pizzas, il faut 600 g de farine. Pour 5 pizzas, il en faut 1 000 g. Combien de grammes de farine faut-il pour 8 pizzas ?",
+      "reponse": "1600",
+      "indice": "8 pizzas, c'est 3 pizzas et 5 pizzas ensemble.",
+      "explication": [
+        "8 pizzas = 3 pizzas + 5 pizzas.",
+        "La farine s'additionne aussi : 600 + 1 000 = 1 600 g."
+      ],
+      "verification": "600 + 1 000 = 1 600 (200 g par pizza × 8 = 1 600).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-N-020",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-72",
+      "source": "Programme de mathématiques du cycle 3, CM2, Proportionnalité (p. 27), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "3 cahiers coûtent 6 €, donc 9 cahiers coûtent 12 €.",
+      "reponse": false,
+      "indice": "9 cahiers, c'est combien de fois 3 cahiers ? Le prix suit-il ?",
+      "explication": [
+        "Faux : 9 cahiers, c'est 3 fois plus que 3 cahiers.",
+        "Le prix est 3 fois plus grand : 3 × 6 = 18 €, pas 12 €."
+      ],
+      "verification": "9 = 3 × 3 ; 3 × 6 = 18.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-38",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "32,25"
+      ],
+      "enonce": "Une trottinette coûte 4 fois plus cher qu'un casque. Ensemble, ils coûtent 161,25 €. Quel est le prix du casque (en euros) ?",
+      "reponse": "32,25",
+      "indice": "Dessine des barres : 1 barre pour le casque, 4 barres pour la trottinette. Combien de barres en tout ?",
+      "explication": [
+        "Le casque compte pour 1 part et la trottinette pour 4 parts : 5 parts en tout.",
+        "Une part : 161,25 ÷ 5 = 32,25 €. Le casque coûte 32,25 €."
+      ],
+      "verification": "5 × 32,25 = 161,25.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-38",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une trottinette coûte 4 fois plus cher qu'un casque. Ensemble, ils coûtent 161,25 €. Quel est le prix de la trottinette ?",
+      "choix": [
+        "129 €",
+        "32,25 €",
+        "157,25 €",
+        "645 €"
+      ],
+      "reponse": "129 €",
+      "indice": "Cherche d'abord le prix du casque, qui est une part sur cinq.",
+      "explication": [
+        "À deux, 1 + 4 = 5 parts : une part vaut 161,25 ÷ 5 = 32,25 €.",
+        "La trottinette vaut 4 parts : 4 × 32,25 = 129 €."
+      ],
+      "verification": "129 + 32,25 = 161,25.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-35",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "17,8",
+        "17,80"
+      ],
+      "enonce": "Deux amis ont, à eux deux, 43,40 €. L'un d'eux a 7,80 € de plus que l'autre. Combien d'euros a celui qui en a le moins ?",
+      "reponse": "17,8",
+      "indice": "Enlève d'abord l'écart au total : il reste deux parts égales.",
+      "explication": [
+        "On retire l'écart : 43,40 − 7,80 = 35,60 €.",
+        "Deux parts égales : 35,60 ÷ 2 = 17,80 €."
+      ],
+      "verification": "17,80 + 17,80 + 7,80 = 43,40.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-35",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Deux amis ont, à eux deux, 43,40 €. L'un d'eux a 7,80 € de plus que l'autre. Combien a celui qui en a le plus ?",
+      "choix": [
+        "25,60 €",
+        "21,70 €",
+        "35,60 €",
+        "51,20 €"
+      ],
+      "reponse": "25,60 €",
+      "indice": "Si on retire l'écart au total, les deux parts deviennent égales.",
+      "explication": [
+        "43,40 − 7,80 = 35,60 € : deux parts égales de 17,80 €.",
+        "Celui qui en a le plus : 17,80 + 7,80 = 25,60 €."
+      ],
+      "verification": "25,60 + 17,80 = 43,40 et 25,60 − 17,80 = 7,80.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-37",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "2880"
+      ],
+      "enonce": "Dans une ferme, il y a 48 vaches, 36 moutons et 15 chevaux. Chaque vache donne 20 litres de lait par jour. Combien de litres de lait les vaches donnent-elles en 3 jours ?",
+      "reponse": "2880",
+      "indice": "Toutes les données ne servent pas : relis la question.",
+      "explication": [
+        "Les moutons et les chevaux ne servent pas.",
+        "Lait par jour : 48 × 20 = 960 L.",
+        "Lait en 3 jours : 960 × 3 = 2 880 L."
+      ],
+      "verification": "48 × 20 = 960 ; 960 × 3 = 2 880.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-37",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un marchand achète 3 caisses de 24 pommes. Chaque caisse coûte 15 €. Il paie avec un billet de 50 €. Quelle somme dépense-t-il en tout ?",
+      "choix": [
+        "45 €",
+        "72 €",
+        "5 €",
+        "1 080 €"
+      ],
+      "reponse": "45 €",
+      "indice": "Quelle donnée ne sert pas pour trouver la dépense ?",
+      "explication": [
+        "Le nombre de pommes et le billet ne servent pas pour la dépense.",
+        "3 caisses à 15 € : 3 × 15 = 45 €."
+      ],
+      "verification": "3 × 15 = 45.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-B-007",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-MA-37",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Remets les étapes dans l'ordre.",
+      "enonce": "28 élèves et 4 accompagnateurs vont au musée. L'entrée coûte 6 € par personne. Combien paie-t-on en tout ?",
+      "ordre": [
+        "Je calcule le nombre de personnes : 28 + 4 = 32",
+        "Je multiplie par le prix d'une entrée : 32 × 6",
+        "Je trouve 192 €"
+      ],
+      "indice": "Il faut savoir combien de personnes entrent avant de calculer le prix.",
+      "explication": [
+        "Nombre de personnes : 28 + 4 = 32.",
+        "Prix : 32 × 6 = 192 €."
+      ],
+      "verification": "32 × 6 = 192.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-B-008",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-MA-37",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis le bon signe pour chaque trou.",
+      "texte": "Un cahier coûte 2,50 €. J'en achète 4 et je donne un billet de 20 €. Pour la dépense, je calcule 4 ___ 2,50 = 10 €. Pour la monnaie rendue, je calcule 20 ___ 10 = 10 €.",
+      "etiquettes": [
+        "×",
+        "−",
+        "+",
+        "÷"
+      ],
+      "reponses": [
+        "×",
+        "−"
+      ],
+      "indice": "La dépense : 4 cahiers au même prix. La monnaie : ce qui reste du billet.",
+      "explication": [
+        "4 cahiers à 2,50 € : 4 × 2,50 = 10 €.",
+        "Monnaie : on retire la dépense du billet : 20 − 10 = 10 €."
+      ],
+      "verification": "4 × 2,50 = 10 ; 20 − 10 = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-38",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "enonce": "Un melon pèse 2,5 kg. Une pastèque pèse 3 fois plus. Quelle est la masse du melon et de la pastèque ensemble (en kg) ?",
+      "reponse": "10",
+      "indice": "Trouve d'abord la masse de la pastèque.",
+      "explication": [
+        "Pastèque : 3 × 2,5 = 7,5 kg.",
+        "Ensemble : 2,5 + 7,5 = 10 kg."
+      ],
+      "verification": "3 × 2,5 = 7,5 ; 2,5 + 7,5 = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-38",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un arbre mesure 4,5 m. Une maison est 3 fois plus haute que l'arbre. Quelle est la différence de hauteur entre la maison et l'arbre ?",
+      "choix": [
+        "9 m",
+        "13,5 m",
+        "18 m",
+        "1,5 m"
+      ],
+      "reponse": "9 m",
+      "indice": "Trouve d'abord la hauteur de la maison.",
+      "explication": [
+        "Maison : 3 × 4,5 = 13,5 m.",
+        "Différence : 13,5 − 4,5 = 9 m."
+      ],
+      "verification": "13,5 − 4,5 = 9 ; 2 × 4,5 = 9.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-B-011",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-39",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "28"
+      ],
+      "enonce": "Un jeu de dominos comporte tous les dominos possibles avec des points de 0 à 6, chacun une seule fois (0-0, 0-1, … 6-6 ; le 3-5 est le même que le 5-3). Combien y a-t-il de dominos ?",
+      "reponse": "28",
+      "indice": "Compte les dominos qui portent un 0, puis ceux qui portent un 1 sans compter ceux déjà vus, etc.",
+      "explication": [
+        "Avec un 0 : 7 dominos (0-0 à 0-6). Avec un 1 en plus : 6 de nouveaux (1-1 à 1-6). Puis 5, 4, 3, 2, 1.",
+        "7 + 6 + 5 + 4 + 3 + 2 + 1 = 28 dominos."
+      ],
+      "verification": "7 + 6 + 5 + 4 + 3 + 2 + 1 = 28.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-B-012",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-39",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "27"
+      ],
+      "enonce": "Un code a 3 chiffres. Chaque chiffre peut être 1, 2 ou 3, et on peut utiliser plusieurs fois le même. Combien de codes différents existe-t-il ?",
+      "reponse": "27",
+      "indice": "3 choix pour le premier chiffre ; pour chacun, combien de choix pour le deuxième ?",
+      "explication": [
+        "3 choix pour chaque chiffre.",
+        "3 × 3 × 3 = 27 codes."
+      ],
+      "verification": "3 × 3 × 3 = 27.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-39",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Avec les chiffres 1, 2 et 3, chacun utilisé une seule fois, combien de nombres de 3 chiffres peut-on écrire ?",
+      "choix": [
+        "6",
+        "3",
+        "9",
+        "27"
+      ],
+      "reponse": "6",
+      "indice": "Liste les nombres qui commencent par 1, puis par 2, puis par 3.",
+      "explication": [
+        "123, 132, 213, 231, 312, 321.",
+        "Il y a 6 nombres (3 choix, puis 2, puis 1 : 3 × 2 × 1 = 6)."
+      ],
+      "verification": "3 × 2 × 1 = 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-B-014",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-40",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "40"
+      ],
+      "enonce": "Un jardinier veut au moins 75 bulbes. Les sachets contiennent 8 bulbes et coûtent 4 € le sachet. Quelle somme minimale doit-il dépenser (en euros) ?",
+      "reponse": "40",
+      "indice": "Combien de bulbes dans 9 sachets ? Est-ce assez ?",
+      "explication": [
+        "9 sachets : 9 × 8 = 72 bulbes, ce n'est pas assez.",
+        "10 sachets : 80 bulbes, c'est assez. Prix : 10 × 4 = 40 €."
+      ],
+      "verification": "9 × 8 = 72 < 75 ; 10 × 8 = 80 ≥ 75 ; 10 × 4 = 40.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-40",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un magasin vend des stylos à 1,20 € l'unité ou en lot de 5 stylos à 5 €. Pour acheter exactement 10 stylos, quelle solution coûte le moins cher ?",
+      "choix": [
+        "2 lots de 5 : 10 €",
+        "10 stylos à l'unité : 12 €",
+        "1 lot de 5 et 5 à l'unité : 11 €",
+        "3 lots de 5 : 15 €"
+      ],
+      "reponse": "2 lots de 5 : 10 €",
+      "indice": "Calcule le prix de chaque solution, puis compare.",
+      "explication": [
+        "10 à l'unité : 10 × 1,20 = 12 €.",
+        "1 lot et 5 à l'unité : 5 + 5 × 1,20 = 11 €.",
+        "2 lots : 2 × 5 = 10 €. C'est le moins cher."
+      ],
+      "verification": "10 < 11 < 12 (et 3 lots donnent 15 stylos pour 15 €).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-B-016",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-40",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "enonce": "Un traiteur doit servir 95 personnes. Une table accueille 8 personnes. 5 tables sont déjà installées. Combien de tables doit-il ajouter au minimum ?",
+      "reponse": "7",
+      "indice": "Combien de tables faut-il en tout ? 11 tables suffisent-elles ?",
+      "explication": [
+        "11 tables accueillent 88 personnes : ce n'est pas assez.",
+        "12 tables accueillent 96 personnes : c'est assez.",
+        "Il faut en ajouter 12 − 5 = 7."
+      ],
+      "verification": "11 × 8 = 88 < 95 ; 12 × 8 = 96 ≥ 95 ; 12 − 5 = 7.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-B-017",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-72",
+      "source": "Programme de mathématiques du cycle 3, CM2, Proportionnalité (p. 27), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "675"
+      ],
+      "enonce": "Une recette pour 6 personnes demande 450 g de farine. Pour 3 personnes, il faut 225 g. Combien de grammes de farine faut-il pour 9 personnes ?",
+      "reponse": "675",
+      "indice": "9 personnes, c'est 6 personnes et 3 personnes ensemble.",
+      "explication": [
+        "9 = 6 + 3 : on additionne les quantités.",
+        "450 + 225 = 675 g."
+      ],
+      "verification": "450 + 225 = 675 (75 g par personne × 9 = 675).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-72",
+      "source": "Programme de mathématiques du cycle 3, CM2, Proportionnalité (p. 27), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "5 m de ruban coûtent 8 €. On achète 15 m, puis 10 m de ce ruban. Combien paie-t-on en tout ?",
+      "choix": [
+        "40 €",
+        "32 €",
+        "48 €",
+        "28 €"
+      ],
+      "reponse": "40 €",
+      "indice": "15 m et 10 m sont des multiples de 5 m. Compare chaque longueur à 5 m.",
+      "explication": [
+        "15 m = 3 × 5 m : 3 × 8 = 24 €.",
+        "10 m = 2 × 5 m : 2 × 8 = 16 €.",
+        "En tout : 24 + 16 = 40 €."
+      ],
+      "verification": "24 + 16 = 40 ; 25 m = 5 × 5 m et 5 × 8 = 40.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-B-019",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-38",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un livre coûte 4 fois plus cher qu'un cahier. Ensemble, ils coûtent 20 €. Le cahier coûte donc 5 €.",
+      "reponse": false,
+      "indice": "Combien de parts en tout si le cahier est 1 part ?",
+      "explication": [
+        "Faux : cahier 1 part, livre 4 parts, soit 5 parts en tout.",
+        "Une part : 20 ÷ 5 = 4 €. Le cahier coûte 4 €, le livre 16 €."
+      ],
+      "verification": "4 + 16 = 20 et 16 = 4 × 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-B-020",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-37",
+      "source": "Programme de mathématiques du cycle 3, CM2, Problèmes (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "29",
+        "29,0",
+        "29,00"
+      ],
+      "enonce": "Un menu coûte 8,50 €. Une famille prend 3 menus et 2 boissons à 1,75 € chacune. Combien paie-t-elle (en euros) ?",
+      "reponse": "29",
+      "indice": "Calcule séparément le prix des menus et le prix des boissons.",
+      "explication": [
+        "Menus : 3 × 8,50 = 25,50 €.",
+        "Boissons : 2 × 1,75 = 3,50 €.",
+        "Total : 25,50 + 3,50 = 29 €."
+      ],
+      "verification": "25,50 + 3,50 = 29.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-17",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions, Pourcentages (p. 16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Combien font 50 % de 60 € ?",
+      "choix": [
+        "30 €",
+        "50 €",
+        "10 €",
+        "6 €"
+      ],
+      "reponse": "30 €",
+      "indice": "50 % veut dire 50 sur 100 : quelle fraction de la quantité est-ce ?",
+      "explication": "50 % = 1/2 : la moitié de 60 € est 30 €.",
+      "verification": "60 ÷ 2 = 30.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-17",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions, Pourcentages (p. 16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "25"
+      ],
+      "enonce": "Combien font 10 % de 250 € (en euros) ?",
+      "reponse": "25",
+      "indice": "10 % veut dire 10 sur 100, c'est-à-dire un dixième.",
+      "explication": "10 % = 1/10 : 250 ÷ 10 = 25 €.",
+      "verification": "25 × 10 = 250.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-17",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions, Pourcentages (p. 16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "enonce": "Combien font 25 % de 80 € (en euros) ?",
+      "reponse": "20",
+      "indice": "25 sur 100, c'est quelle fraction de la quantité ?",
+      "explication": "25 % = 1/4 : 80 ÷ 4 = 20 €.",
+      "verification": "4 × 20 = 80.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-17",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions, Pourcentages (p. 16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Combien font 75 % de 40 kg ?",
+      "choix": [
+        "30 kg",
+        "10 kg",
+        "35 kg",
+        "75 kg"
+      ],
+      "reponse": "30 kg",
+      "indice": "75 % = 3 fois 25 %. Calcule d'abord 25 %.",
+      "explication": [
+        "25 % de 40 = 40 ÷ 4 = 10 kg.",
+        "75 % = 3 × 25 % : 3 × 10 = 30 kg."
+      ],
+      "verification": "3/4 de 40 : 40 ÷ 4 × 3 = 30.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-F-005",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-25",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions, Pourcentages (p. 16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Prendre 25 % d'une quantité, c'est en prendre le quart.",
+      "reponse": true,
+      "indice": "25 sur 100 : par combien divise-t-on 100 pour trouver 25 ?",
+      "explication": "Vrai : 25 % = 25/100 = 1/4.",
+      "verification": "4 × 25 = 100.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-F-006",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-17",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions, Pourcentages (p. 16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "10 % de 300 € font 3 €.",
+      "reponse": false,
+      "indice": "10 % veut dire un dixième : divise 300 par 10.",
+      "explication": "Faux : 10 % de 300 = 300 ÷ 10 = 30 €.",
+      "verification": "30 × 10 = 300.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-F-007",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-MA-25",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions, Pourcentages (p. 16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis le bon nombre.",
+      "texte": "Prendre 25 % d'une quantité, c'est la diviser par ___ .",
+      "etiquettes": [
+        "4",
+        "2",
+        "10",
+        "25"
+      ],
+      "reponses": [
+        "4"
+      ],
+      "indice": "25 % = 25 sur 100 : combien de fois 25 dans 100 ?",
+      "explication": "25 % = 1/4 : on divise par 4.",
+      "verification": "4 × 25 = 100, donc 25 % = 1/4.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-F-008",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CM2-MA-17",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions, Pourcentages (p. 16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Remets les étapes dans l'ordre.",
+      "enonce": "Calculer 25 % de 120 €.",
+      "ordre": [
+        "25 % = 1/4, donc je divise par 4",
+        "120 ÷ 4 = 30",
+        "25 % de 120 € = 30 €"
+      ],
+      "indice": "Commence par écrire 25 % sous forme de fraction.",
+      "explication": [
+        "25 % = 25/100 = 1/4.",
+        "120 ÷ 4 = 30 : 25 % de 120 € = 30 €."
+      ],
+      "verification": "4 × 30 = 120.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-F-009",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-17",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions, Pourcentages (p. 16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "30"
+      ],
+      "enonce": "Un jeu coûte 40 €. Il est soldé : on enlève 25 % de son prix. Quel est le nouveau prix (en euros) ?",
+      "reponse": "30",
+      "indice": "Calcule d'abord la réduction, puis retire-la du prix.",
+      "explication": [
+        "25 % de 40 € = 40 ÷ 4 = 10 €.",
+        "Nouveau prix : 40 − 10 = 30 €."
+      ],
+      "verification": "30 + 10 = 40 ; 30 = 75 % de 40.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-17",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions, Pourcentages (p. 16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans un sac de 20 billes, 25 % sont rouges. Combien y a-t-il de billes rouges ?",
+      "choix": [
+        "5",
+        "25",
+        "4",
+        "10"
+      ],
+      "reponse": "5",
+      "indice": "25 % est un quart du sac.",
+      "explication": "25 % = 1/4 : 20 ÷ 4 = 5 billes rouges.",
+      "verification": "4 × 5 = 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-F-011",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-17",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions, Pourcentages (p. 16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "14"
+      ],
+      "enonce": "Dans une classe de 28 élèves, 50 % sont des filles. Combien y a-t-il de garçons ?",
+      "reponse": "14",
+      "indice": "50 % est la moitié. Les autres élèves sont les garçons.",
+      "explication": [
+        "Filles : 50 % de 28 = 28 ÷ 2 = 14.",
+        "Garçons : 28 − 14 = 14."
+      ],
+      "verification": "14 + 14 = 28.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-F-012",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-72",
+      "source": "Programme de mathématiques du cycle 3, 6e, Proportionnalité (p. 27), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "20",
+        "20,0",
+        "20,00"
+      ],
+      "enonce": "5 cahiers coûtent 12,50 €. Combien coûtent 8 cahiers (en euros) ?",
+      "reponse": "20",
+      "indice": "Cherche d'abord le prix d'un seul cahier.",
+      "explication": [
+        "Un cahier : 12,50 ÷ 5 = 2,50 €.",
+        "8 cahiers : 8 × 2,50 = 20 €."
+      ],
+      "verification": "2,50 × 5 = 12,50 ; 2,50 × 8 = 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-72",
+      "source": "Programme de mathématiques du cycle 3, 6e, Proportionnalité (p. 27), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "6 baguettes coûtent 7,20 €. Quel est le prix d'une baguette ?",
+      "choix": [
+        "1,20 €",
+        "1,02 €",
+        "0,12 €",
+        "1,30 €"
+      ],
+      "reponse": "1,20 €",
+      "indice": "Partage le prix de 6 baguettes en 6 prix égaux.",
+      "explication": "7,20 ÷ 6 = 1,20 €.",
+      "verification": "6 × 1,20 = 7,20.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-F-014",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-72",
+      "source": "Programme de mathématiques du cycle 3, 6e, Proportionnalité (p. 27), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "18",
+        "18,0",
+        "18,00"
+      ],
+      "enonce": "7 stylos coûtent 10,50 €. Combien coûtent 12 stylos (en euros) ?",
+      "reponse": "18",
+      "indice": "12 n'est pas un multiple de 7 : passe par le prix d'un stylo.",
+      "explication": [
+        "Un stylo : 10,50 ÷ 7 = 1,50 €.",
+        "12 stylos : 12 × 1,50 = 18 €."
+      ],
+      "verification": "7 × 1,50 = 10,50 ; 12 × 1,50 = 18.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-F-015",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-72",
+      "source": "Programme de mathématiques du cycle 3, 6e, Proportionnalité (p. 27), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "12,5",
+        "12,50"
+      ],
+      "enonce": "3 kg de pommes coûtent 7,50 €. Combien coûtent 5 kg de pommes (en euros) ?",
+      "reponse": "12,5",
+      "indice": "Commence par le prix d'un kilogramme.",
+      "explication": [
+        "1 kg : 7,50 ÷ 3 = 2,50 €.",
+        "5 kg : 5 × 2,50 = 12,50 €."
+      ],
+      "verification": "3 × 2,50 = 7,50 ; 5 × 2,50 = 12,50.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-F-016",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-72",
+      "source": "Programme de mathématiques du cycle 3, 6e, Proportionnalité (p. 27), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Si 4 cahiers coûtent 10 €, alors un cahier coûte 2,50 €.",
+      "reponse": true,
+      "indice": "Partage 10 € en 4 parts égales.",
+      "explication": "Vrai : 10 ÷ 4 = 2,50 €.",
+      "verification": "4 × 2,50 = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-F-017",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-72",
+      "source": "Programme de mathématiques du cycle 3, 6e, Proportionnalité (p. 27), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "14"
+      ],
+      "enonce": "Sur une carte, 1 cm représente 2 km dans la réalité. Deux villes sont distantes de 7 cm sur la carte. Quelle est la distance réelle (en km) ?",
+      "reponse": "14",
+      "indice": "Chaque centimètre de la carte vaut 2 km.",
+      "explication": "7 cm sur la carte : 7 × 2 = 14 km dans la réalité.",
+      "verification": "14 ÷ 2 = 7.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-F-018",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-72",
+      "source": "Programme de mathématiques du cycle 3, 6e, Proportionnalité (p. 27), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Sur un plan, 2 cm représentent 10 m dans la réalité. Un mur mesure 6 cm sur le plan. Quelle est sa longueur réelle ?",
+      "choix": [
+        "30 m",
+        "16 m",
+        "60 m",
+        "12 m"
+      ],
+      "reponse": "30 m",
+      "indice": "6 cm, c'est combien de fois 2 cm ?",
+      "explication": [
+        "6 cm = 3 × 2 cm.",
+        "Longueur réelle : 3 × 10 = 30 m."
+      ],
+      "verification": "1 cm représente 5 m ; 6 × 5 = 30.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-F-019",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-72",
+      "source": "Programme de mathématiques du cycle 3, 6e, Proportionnalité (p. 27), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le résultat.",
+      "clavier": "chiffres",
+      "reponsesAcceptees": [
+        "8"
+      ],
+      "enonce": "Sur une carte, 1 cm représente 5 km. Un chemin mesure 40 km dans la réalité. Combien mesure-t-il sur la carte (en cm) ?",
+      "reponse": "8",
+      "indice": "Combien de fois 5 km dans 40 km ?",
+      "explication": "40 ÷ 5 = 8 : le chemin mesure 8 cm sur la carte.",
+      "verification": "8 × 5 = 40.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P07-F-020",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-72",
+      "source": "Programme de mathématiques du cycle 3, 6e, Proportionnalité (p. 27), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Sur une carte où 1 cm représente 3 km, une distance réelle de 12 km est dessinée par un trait de 4 cm.",
+      "reponse": true,
+      "indice": "Combien de fois 3 km dans 12 km ?",
+      "explication": "Vrai : 12 ÷ 3 = 4 cm.",
+      "verification": "4 × 3 = 12.",
+      "statut": "relu"
+    }
+  ]
+}
