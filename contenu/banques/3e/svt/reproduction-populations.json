@@ -1,0 +1,1159 @@
+{
+  "plateau": {
+    "id": "3e-svt-reproduction-populations",
+    "titre": "Reproduction et populations",
+    "niveau": "3e",
+    "matiere": "svt",
+    "attendus": [
+      "3E-SVT-11"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-SVT-P05-N-001",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Reproduction sexuée ou asexuée ? Range chaque exemple.",
+      "indice": "Dans l’une, deux gamètes se rencontrent ; dans l’autre, un seul parent suffit.",
+      "explication": "Stolons du fraisier, tubercules de pomme de terre, bouture et bourgeonnement de l’hydre : un seul parent, reproduction asexuée. Œufs de grenouille fécondés et fleur de pommier fécondée par du pollen : rencontre de gamètes, reproduction sexuée.",
+      "verification": "Reproduction asexuée sans gamètes (multiplication végétative, bourgeonnement) ; sexuée = fécondation (C4 p. 111-112).",
+      "statut": "relu",
+      "bacs": [
+        "Sexuée",
+        "Asexuée"
+      ],
+      "cartes": [
+        {
+          "texte": "Fraisier qui fait des stolons",
+          "bac": "Asexuée"
+        },
+        {
+          "texte": "Pomme de terre qui donne des tubercules",
+          "bac": "Asexuée"
+        },
+        {
+          "texte": "Grenouille dont les œufs sont fécondés",
+          "bac": "Sexuée"
+        },
+        {
+          "texte": "Géranium multiplié par bouture",
+          "bac": "Asexuée"
+        },
+        {
+          "texte": "Fleur de pommier fécondée par du pollen",
+          "bac": "Sexuée"
+        },
+        {
+          "texte": "Hydre qui bourgeonne",
+          "bac": "Asexuée"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P05-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La reproduction sexuée repose sur…",
+      "indice": "Le mot « sexuée » demande deux cellules reproductrices.",
+      "explication": "Elle repose sur la fécondation : un gamète mâle et un gamète femelle fusionnent.",
+      "verification": "Définition de la reproduction sexuée : rencontre (fécondation) de gamètes mâle et femelle (C4 p. 111-112).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "la rencontre d’un gamète mâle et d’un gamète femelle",
+        "la division d’un seul parent en deux individus",
+        "la formation de clones à partir d’une bouture",
+        "le bourgeonnement d’un individu"
+      ],
+      "reponse": "la rencontre d’un gamète mâle et d’un gamète femelle"
+    },
+    {
+      "id": "3E-SVT-P05-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En reproduction asexuée, le descendant est génétiquement identique à son parent.",
+      "indice": "Il n’y a qu’un seul parent, donc rien à mélanger.",
+      "explication": "Vrai : sans mélange de gamètes, le descendant est un clone de son parent.",
+      "verification": "Reproduction asexuée : un seul parent, descendants identiques (clones), C4 p. 111-112.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P05-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le gamète femelle d’un animal s’appelle…",
+      "indice": "Chez les animaux, le gamète femelle est une grosse cellule immobile.",
+      "explication": "Le gamète femelle est l’ovule. Le spermatozoïde est le gamète mâle ; la cellule-œuf apparaît après la fécondation.",
+      "verification": "Gamètes : spermatozoïde (mâle), ovule (femelle) ; cellule-œuf = résultat de la fécondation (C4 p. 111-112).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "l’ovule",
+        "le spermatozoïde",
+        "la cellule-œuf",
+        "l’embryon"
+      ],
+      "reponse": "l’ovule"
+    },
+    {
+      "id": "3E-SVT-P05-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu’est-ce que la fécondation ?",
+      "indice": "Pense à ce que deviennent les deux gamètes.",
+      "explication": "La fécondation est la fusion d’un gamète mâle et d’un gamète femelle.",
+      "verification": "Fécondation = fusion de deux gamètes, donnant la cellule-œuf (C4 p. 111-112).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "La fusion d’un gamète mâle et d’un gamète femelle",
+        "La naissance du petit",
+        "Le transport du pollen par le vent",
+        "La division d’une cellule en deux cellules identiques"
+      ],
+      "reponse": "La fusion d’un gamète mâle et d’un gamète femelle"
+    },
+    {
+      "id": "3E-SVT-P05-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La fécondation donne naissance à…",
+      "indice": "C’est la toute première cellule du futur individu.",
+      "explication": "La fusion des deux gamètes forme la cellule-œuf, qui se divise ensuite pour former l’embryon.",
+      "verification": "Cellule-œuf = première cellule du nouvel individu (C4 p. 111-112).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "une cellule-œuf",
+        "un spermatozoïde",
+        "un ovule",
+        "un clone du père"
+      ],
+      "reponse": "une cellule-œuf"
+    },
+    {
+      "id": "3E-SVT-P05-N-007",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "La fécondation a-t-elle lieu hors du corps ou dans le corps ? Range chaque animal.",
+      "indice": "Les grenouilles, les truites et les oursins pondent leurs gamètes dans l’eau.",
+      "explication": "Grenouille, truite et oursin : fécondation externe, dans l’eau. Chien, poule et dauphin : fécondation interne, dans le corps de la femelle.",
+      "verification": "Fécondation externe (milieu aquatique) chez grenouille, truite, oursin ; interne chez mammifères et oiseaux (C4 p. 111-112, milieux et modes de reproduction).",
+      "statut": "relu",
+      "bacs": [
+        "Hors du corps (externe)",
+        "Dans le corps de la femelle (interne)"
+      ],
+      "cartes": [
+        {
+          "texte": "Grenouille",
+          "bac": "Hors du corps (externe)"
+        },
+        {
+          "texte": "Truite",
+          "bac": "Hors du corps (externe)"
+        },
+        {
+          "texte": "Oursin",
+          "bac": "Hors du corps (externe)"
+        },
+        {
+          "texte": "Chien",
+          "bac": "Dans le corps de la femelle (interne)"
+        },
+        {
+          "texte": "Poule",
+          "bac": "Dans le corps de la femelle (interne)"
+        },
+        {
+          "texte": "Dauphin",
+          "bac": "Dans le corps de la femelle (interne)"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P05-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Chez la grenouille, la fécondation a lieu dans l’eau.",
+      "indice": "Les spermatozoïdes ont besoin d’eau pour nager vers l’ovule.",
+      "explication": "Vrai : la femelle pond ses ovules dans l’eau et le mâle y dépose ses spermatozoïdes : fécondation externe.",
+      "verification": "Amphibiens (grenouille) : fécondation externe en milieu aquatique (C4 p. 111-112).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P05-N-009",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Ovipare ou vivipare ? Range chaque animal.",
+      "indice": "Un ovipare pond des œufs ; un vivipare met au monde des petits déjà formés.",
+      "explication": "Poule, grenouille et tortue pondent des œufs : ovipares. Chat, vache et dauphin portent leurs petits dans le ventre de la mère : vivipares.",
+      "verification": "Ovipares : oiseaux, amphibiens, tortues ; vivipares : mammifères placentaires (chat, vache, dauphin).",
+      "statut": "relu",
+      "bacs": [
+        "Ovipare",
+        "Vivipare"
+      ],
+      "cartes": [
+        {
+          "texte": "Poule",
+          "bac": "Ovipare"
+        },
+        {
+          "texte": "Grenouille",
+          "bac": "Ovipare"
+        },
+        {
+          "texte": "Tortue",
+          "bac": "Ovipare"
+        },
+        {
+          "texte": "Chat",
+          "bac": "Vivipare"
+        },
+        {
+          "texte": "Vache",
+          "bac": "Vivipare"
+        },
+        {
+          "texte": "Dauphin",
+          "bac": "Vivipare"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P05-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans une fleur, quelle partie produit le pollen ?",
+      "indice": "C’est la partie « mâle » de la fleur, souvent entourée de pétales.",
+      "explication": "Le pollen est produit par les étamines, organes mâles de la fleur. Le pistil est l’organe femelle.",
+      "verification": "Fleur : étamines (pollen, gamètes mâles) ; pistil (ovaire, ovules, gamètes femelles), C4 p. 111-112.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "les étamines",
+        "le pistil",
+        "les pétales",
+        "les sépales"
+      ],
+      "reponse": "les étamines"
+    },
+    {
+      "id": "3E-SVT-P05-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans une fleur, où se trouvent les ovules ?",
+      "indice": "C’est la base renflée du pistil.",
+      "explication": "Les ovules, qui contiennent les gamètes femelles, sont dans l’ovaire, à la base du pistil.",
+      "verification": "Pistil : stigmate, style, ovaire contenant les ovules (C4 p. 111-112).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "dans l’ovaire du pistil",
+        "dans les étamines",
+        "dans les pétales",
+        "dans la tige"
+      ],
+      "reponse": "dans l’ovaire du pistil"
+    },
+    {
+      "id": "3E-SVT-P05-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La pollinisation, c’est…",
+      "indice": "Le pollen doit voyager d’une partie de la fleur à une autre.",
+      "explication": "La pollinisation est le transport du pollen des étamines jusqu’au stigmate d’un pistil, par le vent, les insectes ou d’autres animaux.",
+      "verification": "Pollinisation = dépôt de pollen sur le stigmate (C4 p. 111-112, rencontre des gamètes chez les plantes à fleurs).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "le transport du pollen jusqu’au pistil",
+        "la formation du fruit",
+        "le départ des graines loin de la plante",
+        "la fabrication d’une bouture"
+      ],
+      "reponse": "le transport du pollen jusqu’au pistil"
+    },
+    {
+      "id": "3E-SVT-P05-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Après la fécondation, l’ovule devient une graine et l’ovaire devient un fruit.",
+      "indice": "Le fruit enveloppe les graines.",
+      "explication": "Vrai : l’ovule fécondé devient la graine, et l’ovaire qui l’entoure devient le fruit.",
+      "verification": "Transformation de la fleur après fécondation : ovule → graine, ovaire → fruit (C4 p. 111-112).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P05-N-014",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Dissémination : par le vent ou par les animaux ? Range chaque exemple.",
+      "indice": "Cherche les aigrettes, les ailes, les crochets et les fruits à manger.",
+      "explication": "Pissenlit (aigrettes), érable (samares ailées) et peuplier (graines cotonneuses) voyagent avec le vent. Bardane (crochets), cerise mangée et gland enterré sont emportés par des animaux.",
+      "verification": "Dissémination anémochore (pissenlit, érable, peuplier) et zoochore (bardane, fruits charnus, gland), C4 p. 111-112.",
+      "statut": "relu",
+      "bacs": [
+        "Vent",
+        "Animaux"
+      ],
+      "cartes": [
+        {
+          "texte": "Pissenlit (aigrettes)",
+          "bac": "Vent"
+        },
+        {
+          "texte": "Érable (fruits à ailes)",
+          "bac": "Vent"
+        },
+        {
+          "texte": "Peuplier (graines cotonneuses)",
+          "bac": "Vent"
+        },
+        {
+          "texte": "Bardane (fruits à crochets)",
+          "bac": "Animaux"
+        },
+        {
+          "texte": "Cerise mangée par un oiseau",
+          "bac": "Animaux"
+        },
+        {
+          "texte": "Gland enterré par un écureuil",
+          "bac": "Animaux"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P05-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "À quoi sert la dissémination des graines ?",
+      "indice": "Une plante ne peut pas marcher.",
+      "explication": "Elle éloigne les graines de la plante mère : elles colonisent de nouveaux milieux et évitent de se faire concurrence pour la lumière et l’eau.",
+      "verification": "Rôle de la dissémination : colonisation de nouveaux milieux, moindre concurrence (C4 p. 111-112).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "À coloniser de nouveaux milieux",
+        "À féconder les ovules",
+        "À fabriquer du pollen",
+        "À transformer l’ovaire en fruit"
+      ],
+      "reponse": "À coloniser de nouveaux milieux"
+    },
+    {
+      "id": "3E-SVT-P05-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une population, c’est…",
+      "indice": "Pense à « même espèce » et « même milieu ».",
+      "explication": "Une population est l’ensemble des individus d’une même espèce qui vivent dans un même milieu au même moment.",
+      "verification": "Population = individus de la même espèce, même milieu, même moment (C4 p. 111-112, dynamique des populations).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "les individus d’une même espèce dans un même milieu",
+        "toutes les espèces d’un même milieu",
+        "des individus d’espèces différentes de la même famille",
+        "un seul individu et ses petits"
+      ],
+      "reponse": "les individus d’une même espèce dans un même milieu"
+    },
+    {
+      "id": "3E-SVT-P05-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Calcule.",
+      "enonce": "Une population compte 50 lapins. En un an, il naît 20 lapereaux et 10 lapins meurent. Il n’y a ni arrivée ni départ. Combien y a-t-il de lapins à la fin ?",
+      "indice": "Ajoute les naissances, retire les morts.",
+      "explication": [
+        "50 + 20 = 70 (naissances).",
+        "70 − 10 = 60 (décès) : il y a 60 lapins."
+      ],
+      "verification": "50 + 20 − 10 = 60.",
+      "statut": "relu",
+      "choix": [
+        "60",
+        "70",
+        "40",
+        "80"
+      ],
+      "reponse": "60"
+    },
+    {
+      "id": "3E-SVT-P05-N-018",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Cela fait-il augmenter ou diminuer le nombre d’individus d’une population ?",
+      "indice": "Pense à ce qui entre dans la population et à ce qui en sort.",
+      "explication": "Naissances et arrivées d’individus font augmenter l’effectif ; décès, départs et épidémies le font diminuer.",
+      "verification": "Paramètres : natalité et immigration (+), mortalité, émigration et maladies (−), C4 p. 111-112.",
+      "statut": "relu",
+      "bacs": [
+        "Fait augmenter",
+        "Fait diminuer"
+      ],
+      "cartes": [
+        {
+          "texte": "Des naissances",
+          "bac": "Fait augmenter"
+        },
+        {
+          "texte": "L’arrivée d’individus venus d’ailleurs",
+          "bac": "Fait augmenter"
+        },
+        {
+          "texte": "Des décès",
+          "bac": "Fait diminuer"
+        },
+        {
+          "texte": "Le départ d’individus vers un autre milieu",
+          "bac": "Fait diminuer"
+        },
+        {
+          "texte": "Une épidémie",
+          "bac": "Fait diminuer"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P05-N-019",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Si la nourriture devient très rare, une population animale peut diminuer.",
+      "indice": "Sans nourriture, les individus survivent-ils tous ?",
+      "explication": "Vrai : le manque de nourriture augmente la mortalité et diminue la natalité, ou pousse des individus à partir.",
+      "verification": "Facteur d’influence : les ressources alimentaires (C4 p. 111-112, paramètres d’influence).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P05-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel est un avantage de la reproduction asexuée ?",
+      "indice": "Il n’y a qu’un parent : pas besoin de partenaire.",
+      "explication": "Un seul individu suffit pour se reproduire, sans chercher de partenaire. En revanche, tous les descendants sont identiques.",
+      "verification": "Reproduction asexuée : un parent suffit ; descendants clones (C4 p. 111-112).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "Un seul individu suffit pour se reproduire",
+        "Elle crée beaucoup de diversité génétique",
+        "Elle demande deux parents",
+        "Les descendants sont tous différents"
+      ],
+      "reponse": "Un seul individu suffit pour se reproduire"
+    },
+    {
+      "id": "3E-SVT-P05-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Calcule.",
+      "enonce": "Une bactérie se divise en deux toutes les 30 minutes (reproduction asexuée). En partant d’une seule bactérie, combien y en a-t-il au bout de 3 heures ?",
+      "indice": "Compte d’abord le nombre de divisions en 3 heures.",
+      "explication": [
+        "3 h = 180 min ; 180 ÷ 30 = 6 divisions.",
+        "2 × 2 × 2 × 2 × 2 × 2 = 64 bactéries."
+      ],
+      "verification": "180 ÷ 30 = 6 ; 2^6 = 64 (valeur de 30 min donnée par l’énoncé).",
+      "statut": "relu",
+      "choix": [
+        "64",
+        "12",
+        "32",
+        "36"
+      ],
+      "reponse": "64"
+    },
+    {
+      "id": "3E-SVT-P05-B-002",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Deux frères non jumeaux ont reçu des gamètes différents de leurs parents, c’est pourquoi ils sont génétiquement différents.",
+      "indice": "Chaque gamète contient un mélange différent de l’information génétique du parent.",
+      "explication": "Vrai : chaque gamète est unique et la fécondation associe deux gamètes à chaque fois différents ; les enfants de mêmes parents sont donc différents.",
+      "verification": "Reproduction sexuée : brassage génétique, diversité des descendants (C4 p. 111-112 ; fiche 3E-SVT-13, brassage).",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P05-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Chez l’être humain, un spermatozoïde a 23 chromosomes. Combien de chromosomes a la cellule-œuf ?",
+      "indice": "La fécondation additionne les chromosomes des deux gamètes.",
+      "explication": "Le spermatozoïde et l’ovule ont chacun 23 chromosomes. La cellule-œuf a donc 23 + 23 = 46 chromosomes.",
+      "verification": "23 + 23 = 46 (cellules humaines : 46 chromosomes, gamètes : 23).",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "choix": [
+        "46",
+        "23",
+        "92",
+        "69"
+      ],
+      "reponse": "46"
+    },
+    {
+      "id": "3E-SVT-P05-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Calcule.",
+      "enonce": "Une cellule du corps de la drosophile (la mouche du vinaigre) a 8 chromosomes. Combien de chromosomes a l’un de ses spermatozoïdes ?",
+      "indice": "Un gamète a deux fois moins de chromosomes qu’une cellule du corps.",
+      "explication": "Un gamète a la moitié des chromosomes d’une cellule du corps : 8 ÷ 2 = 4.",
+      "verification": "Drosophila melanogaster : 2n = 8, donc n = 4 ; 8 ÷ 2 = 4.",
+      "statut": "relu",
+      "choix": [
+        "4",
+        "8",
+        "16",
+        "2"
+      ],
+      "reponse": "4"
+    },
+    {
+      "id": "3E-SVT-P05-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Calcule.",
+      "enonce": "L’ovule d’une chatte contient 19 chromosomes. Combien de chromosomes a la cellule-œuf d’un chat ?",
+      "indice": "La cellule-œuf reçoit un ovule et un spermatozoïde.",
+      "explication": "Elle reçoit 19 chromosomes de l’ovule et 19 du spermatozoïde : 19 + 19 = 38.",
+      "verification": "Chat domestique : 2n = 38 ; 19 + 19 = 38.",
+      "statut": "relu",
+      "choix": [
+        "38",
+        "19",
+        "76",
+        "57"
+      ],
+      "reponse": "38"
+    },
+    {
+      "id": "3E-SVT-P05-B-006",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un enfant reçoit la moitié de son information génétique de chacun de ses parents.",
+      "indice": "Chaque parent fournit un seul gamète.",
+      "explication": "Vrai : le gamète du père et celui de la mère apportent chacun la moitié des chromosomes de la cellule-œuf.",
+      "verification": "Gamètes ayant chacun la moitié des chromosomes ; cellule-œuf reconstituant le nombre complet (C4 p. 111-112).",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P05-B-007",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Sexuée ou asexuée ? Range chaque caractéristique.",
+      "indice": "Une seule des deux crée de la diversité génétique.",
+      "explication": "La reproduction sexuée crée de la diversité, aide à s’adapter à un milieu qui change et demande un partenaire. La reproduction asexuée est rapide, un seul individu suffit et les descendants sont des clones.",
+      "verification": "Comparaison sexuée/asexuée : diversité des descendants (sexuée) ou clones (asexuée), C4 p. 111-112.",
+      "statut": "relu",
+      "bacs": [
+        "Reproduction sexuée",
+        "Reproduction asexuée"
+      ],
+      "cartes": [
+        {
+          "texte": "Crée de la diversité génétique",
+          "bac": "Reproduction sexuée"
+        },
+        {
+          "texte": "Aide une population à s’adapter à un milieu qui change",
+          "bac": "Reproduction sexuée"
+        },
+        {
+          "texte": "Il faut trouver un partenaire",
+          "bac": "Reproduction sexuée"
+        },
+        {
+          "texte": "Un seul individu suffit",
+          "bac": "Reproduction asexuée"
+        },
+        {
+          "texte": "Les descendants sont des clones",
+          "bac": "Reproduction asexuée"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P05-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un champ est planté de pommes de terre obtenues toutes à partir de tubercules d’un même pied. Pourquoi une maladie peut-elle y faire de gros dégâts ?",
+      "indice": "Si tous les pieds sont identiques, ils réagissent tous pareil.",
+      "explication": "Les plants sont des clones : s’ils sont sensibles à la maladie, ils le sont tous, et aucun pied différent ne résiste.",
+      "verification": "Reproduction asexuée : descendants identiques, donc sans diversité face à une maladie (C4 p. 111-112).",
+      "statut": "relu",
+      "choix": [
+        "Les plants sont des clones, tous sensibles de la même façon",
+        "Les tubercules ont été fécondés",
+        "Le pollen apporte la maladie",
+        "Chaque plant est génétiquement différent"
+      ],
+      "reponse": "Les plants sont des clones, tous sensibles de la même façon"
+    },
+    {
+      "id": "3E-SVT-P05-B-009",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Chez les animaux à fécondation externe, les femelles pondent en général beaucoup plus d’œufs que chez les animaux à fécondation interne.",
+      "indice": "Pense aux œufs de grenouille dans la mare, sans protection.",
+      "explication": "Vrai : dans l’eau, beaucoup d’œufs sont perdus ou mangés ; produire un grand nombre d’œufs compense ces pertes.",
+      "verification": "Stratégies de reproduction : grand nombre de gamètes en fécondation externe (grenouille, poissons), peu de petits protégés en fécondation interne (C4 p. 111-112).",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P05-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une grenouille pond des centaines d’œufs, une vache donne un veau par an. Quelle explication est la plus juste ?",
+      "indice": "Compare la protection des œufs ou des petits.",
+      "explication": "Les œufs de grenouille sont peu protégés et beaucoup sont perdus ; le veau est protégé dans le corps de sa mère puis soigné, donc peu de petits suffisent.",
+      "verification": "Stratégies de reproduction selon le milieu et le mode de développement (C4 p. 111-112).",
+      "statut": "relu",
+      "choix": [
+        "Les œufs de grenouille sont peu protégés, beaucoup sont perdus",
+        "La grenouille est plus grosse que la vache",
+        "La vache ne sait pas se reproduire plus souvent",
+        "Les œufs de grenouille sont tous fécondés dans le corps"
+      ],
+      "reponse": "Les œufs de grenouille sont peu protégés, beaucoup sont perdus"
+    },
+    {
+      "id": "3E-SVT-P05-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quand un grain de pollen se pose sur le stigmate, il émet un tube pollinique. À quoi sert ce tube ?",
+      "indice": "Le gamète mâle de la plante doit atteindre l’ovule, caché dans l’ovaire.",
+      "explication": "Le tube pollinique pousse à travers le style jusqu’à l’ovule et conduit les gamètes mâles du pollen jusqu’au gamète femelle : c’est la fécondation.",
+      "verification": "Plantes à fleurs : tube pollinique = voie des gamètes mâles vers l’ovule (C4 p. 111-112, rencontre des gamètes).",
+      "statut": "relu",
+      "choix": [
+        "À conduire les gamètes mâles jusqu’à l’ovule",
+        "À absorber de l’eau",
+        "À fabriquer des pétales",
+        "À libérer les graines"
+      ],
+      "reponse": "À conduire les gamètes mâles jusqu’à l’ovule"
+    },
+    {
+      "id": "3E-SVT-P05-B-012",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Pollinisation par le vent ou par les insectes ? Range chaque caractère de la fleur.",
+      "indice": "Un insecte vient pour être attiré ; le vent n’a pas besoin d’être attiré.",
+      "explication": "Les fleurs à pétales voyants, parfum et nectar attirent les insectes. Les fleurs discrètes, qui produisent beaucoup de pollen léger (comme les chatons du noisetier), sont pollinisées par le vent.",
+      "verification": "Pollinisation entomophile (fleurs voyantes, nectar) et anémophile (pollen abondant et léger, fleurs discrètes), C4 p. 111-112.",
+      "statut": "relu",
+      "bacs": [
+        "Pollinisation par les insectes",
+        "Pollinisation par le vent"
+      ],
+      "cartes": [
+        {
+          "texte": "Pétales colorés et voyants",
+          "bac": "Pollinisation par les insectes"
+        },
+        {
+          "texte": "Fleur qui produit du nectar",
+          "bac": "Pollinisation par les insectes"
+        },
+        {
+          "texte": "Fleur parfumée",
+          "bac": "Pollinisation par les insectes"
+        },
+        {
+          "texte": "Pollen très abondant et très léger",
+          "bac": "Pollinisation par le vent"
+        },
+        {
+          "texte": "Fleurs petites, sans pétales colorés",
+          "bac": "Pollinisation par le vent"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P05-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle suite d’étapes est juste chez une plante à fleurs ?",
+      "indice": "Le pollen arrive d’abord, le fruit se forme en dernier.",
+      "explication": "Le pollen est transporté (pollinisation), les gamètes se rencontrent (fécondation), puis l’ovule devient graine et l’ovaire devient fruit.",
+      "verification": "Chronologie : pollinisation, fécondation, formation de la graine et du fruit (C4 p. 111-112).",
+      "statut": "relu",
+      "choix": [
+        "pollinisation, fécondation, formation de la graine et du fruit",
+        "fécondation, pollinisation, formation du fruit",
+        "formation du fruit, pollinisation, fécondation",
+        "dissémination, fécondation, pollinisation"
+      ],
+      "reponse": "pollinisation, fécondation, formation de la graine et du fruit"
+    },
+    {
+      "id": "3E-SVT-P05-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Calcule.",
+      "enonce": "Dans un champ, il y a 200 mulots en janvier. Pendant l’année, 150 naissent, 90 meurent, 30 arrivent d’un champ voisin et 40 partent. Combien y a-t-il de mulots à la fin de l’année ?",
+      "indice": "Ajoute ce qui entre (naissances, arrivées) puis retire ce qui sort (décès, départs).",
+      "explication": [
+        "Entrées : 150 + 30 = 180.",
+        "Sorties : 90 + 40 = 130.",
+        "200 + 180 − 130 = 250 mulots."
+      ],
+      "verification": "200 + 150 − 90 + 30 − 40 = 250.",
+      "statut": "relu",
+      "choix": [
+        "250",
+        "260",
+        "290",
+        "220"
+      ],
+      "reponse": "250"
+    },
+    {
+      "id": "3E-SVT-P05-B-015",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Si les naissances égalent les décès et qu’il n’y a ni arrivée ni départ, l’effectif d’une population reste le même.",
+      "indice": "Ce qui entre compense ce qui sort.",
+      "explication": "Vrai : autant d’individus entrent que sortent de la population, l’effectif ne change pas.",
+      "verification": "Variation d’effectif = naissances − décès + arrivées − départs = 0 (C4 p. 111-112).",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P05-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Lis le tableau.",
+      "enonce": "Nombre de lièvres dans un parc (en milliers), année 1 : 10 ; année 2 : 14 ; année 3 : 20 ; année 4 : 28 ; année 5 : 28 ; année 6 : 28. Que montre ce tableau ?",
+      "indice": "Regarde ce qui se passe à partir de l’année 4.",
+      "explication": "La population augmente de l’année 1 à l’année 4, puis se stabilise à 28 000 lièvres.",
+      "verification": "10 → 14 → 20 → 28 puis 28, 28, 28 : croissance puis stabilisation ; 10 × 2 = 20, pas 14, donc pas de doublement chaque année.",
+      "statut": "relu",
+      "choix": [
+        "Elle augmente puis se stabilise",
+        "Elle double chaque année",
+        "Elle diminue à partir de l’année 4",
+        "Elle disparaît"
+      ],
+      "reponse": "Elle augmente puis se stabilise"
+    },
+    {
+      "id": "3E-SVT-P05-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans un parc, la population de lièvres augmente pendant quelques années, puis se stabilise à 28 000 individus. Quelle explication est la plus probable ?",
+      "indice": "Pense à la nourriture et à la place disponibles dans le parc.",
+      "explication": "Les ressources (nourriture, espace) sont limitées : le milieu ne peut pas nourrir plus de lièvres.",
+      "verification": "Facteurs d’influence : ressources limitées et dynamique des populations (C4 p. 111-112).",
+      "statut": "relu",
+      "choix": [
+        "Les ressources du milieu sont limitées",
+        "Les lièvres cessent de se reproduire par choix",
+        "Les lièvres sont tous devenus des clones",
+        "La fécondation devient impossible"
+      ],
+      "reponse": "Les ressources du milieu sont limitées"
+    },
+    {
+      "id": "3E-SVT-P05-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans le Grand Nord, la population de lièvres augmente beaucoup. Que fait ensuite, en général, la population de lynx qui les chassent ?",
+      "indice": "Les lynx mangent des lièvres : ils profitent d’une abondance de proies.",
+      "explication": "Avec beaucoup de proies, les lynx survivent mieux et se reproduisent davantage : leur nombre augmente, avec un petit décalage dans le temps.",
+      "verification": "Relation prédateur-proie : les effectifs du prédateur suivent ceux de la proie avec décalage (exemple classique lièvre-lynx).",
+      "statut": "relu",
+      "choix": [
+        "Elle augmente un peu plus tard",
+        "Elle diminue aussitôt",
+        "Elle ne change jamais",
+        "Elle disparaît"
+      ],
+      "reponse": "Elle augmente un peu plus tard"
+    },
+    {
+      "id": "3E-SVT-P05-B-019",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une espèce arrivée dans un milieu sans prédateur peut se multiplier très vite.",
+      "indice": "Pense aux lapins arrivés en Australie.",
+      "explication": "Vrai : sans prédateur ni maladie, la mortalité est faible et la population peut proliférer (exemple des lapins en Australie).",
+      "verification": "Facteur d’influence : absence de prédateurs ; lapins introduits en Australie en 1859, exemple classique de prolifération.",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P05-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Calcule.",
+      "enonce": "Pour estimer le nombre de carpes d’un étang, on en capture 40, on les marque et on les relâche. Plus tard, on en capture 50 : 10 sont marquées. Combien de carpes y a-t-il environ dans l’étang ?",
+      "indice": "Les individus marqués dans le 2e échantillon sont dans la même proportion que dans toute la population.",
+      "explication": [
+        "10 carpes marquées sur 50, c’est 1 sur 5.",
+        "Les 40 carpes marquées représentent donc 1 carpe sur 5 : 40 × 5 = 200 carpes."
+      ],
+      "verification": "40 × 50 ÷ 10 = 200 ; 10/50 = 40/N donne N = 200.",
+      "statut": "relu",
+      "choix": [
+        "200",
+        "80",
+        "20",
+        "500"
+      ],
+      "reponse": "200"
+    },
+    {
+      "id": "3E-SVT-P05-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l’évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de. Choisis la bonne réponse.",
+      "enonce": "La dérive génétique, c’est…",
+      "indice": "Ce changement ne dépend pas de l’adaptation au milieu.",
+      "explication": "C’est la variation au hasard de la fréquence des allèles d’une génération à la suivante.",
+      "verification": "Programme de 2de : dérive génétique = variation aléatoire de la fréquence des allèles dans une population.",
+      "statut": "relu",
+      "choix": [
+        "une variation au hasard de la fréquence des allèles",
+        "l’adaptation volontaire d’un individu",
+        "l’apparition d’un allèle par mutation",
+        "la migration d’une population"
+      ],
+      "reponse": "une variation au hasard de la fréquence des allèles"
+    },
+    {
+      "id": "3E-SVT-P05-F-002",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-11",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l’évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de. Vrai ou faux ?",
+      "enonce": "La dérive génétique a des effets plus marqués dans les petites populations que dans les grandes.",
+      "indice": "Avec peu d’individus, un hasard pèse davantage.",
+      "explication": "Vrai : dans une petite population, un simple hasard peut faire disparaître un allèle ; dans une grande, les écarts s’annulent.",
+      "verification": "Programme de 2de : effet de la dérive plus fort quand l’effectif est faible.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P05-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l’évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de.",
+      "enonce": "La fréquence d’un allèle dans une population, c’est…",
+      "indice": "C’est une proportion.",
+      "explication": "C’est la proportion de cet allèle parmi tous les exemplaires du gène dans la population.",
+      "verification": "Programme de 2de : fréquence allélique = proportion d’un allèle parmi les allèles d’un gène.",
+      "statut": "relu",
+      "choix": [
+        "la proportion de cet allèle parmi tous les allèles du gène",
+        "le nombre de gènes d’un individu",
+        "la vitesse de reproduction de la population",
+        "la taille de la population"
+      ],
+      "reponse": "la proportion de cet allèle parmi tous les allèles du gène"
+    },
+    {
+      "id": "3E-SVT-P05-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l’évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de. Calcule.",
+      "enonce": "Dans une population, on compte 200 exemplaires d’un gène, dont 50 sont l’allèle A. Quelle est la fréquence de l’allèle A ?",
+      "indice": "Divise le nombre d’exemplaires de l’allèle par le total.",
+      "explication": "50 ÷ 200 = 0,25, soit 25 %.",
+      "verification": "50 / 200 = 0,25 = 25 %.",
+      "statut": "relu",
+      "choix": [
+        "25 %",
+        "50 %",
+        "75 %",
+        "4 %"
+      ],
+      "reponse": "25 %"
+    },
+    {
+      "id": "3E-SVT-P05-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l’évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de.",
+      "enonce": "Deux populations d’une même espèce, l’une de 10 individus et l’autre de 1 000, ont un allèle rare. Laquelle risque le plus de le perdre par hasard ?",
+      "indice": "Le hasard pèse plus quand il y a peu d’individus.",
+      "explication": "La petite population : avec peu d’individus, l’allèle rare peut disparaître par simple hasard.",
+      "verification": "Programme de 2de : la dérive génétique agit surtout dans les petites populations.",
+      "statut": "relu",
+      "choix": [
+        "celle de 10 individus",
+        "celle de 1 000 individus",
+        "les deux de la même façon",
+        "aucune des deux"
+      ],
+      "reponse": "celle de 10 individus"
+    },
+    {
+      "id": "3E-SVT-P05-F-006",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-11",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l’évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de. Vrai ou faux ?",
+      "enonce": "Un allèle peut disparaître d’une population par dérive génétique même s’il ne désavantage pas ceux qui le portent.",
+      "indice": "La dérive ne dépend pas de l’avantage.",
+      "explication": "Vrai : la dérive est due au hasard et pas à un avantage ou un désavantage.",
+      "verification": "Programme de 2de : dérive = variation aléatoire, à distinguer de la sélection naturelle.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P05-F-007",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-SVT-11",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l’évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de. Sélection naturelle ou dérive génétique ?",
+      "indice": "L’une dépend du milieu, l’autre du hasard.",
+      "explication": "La sélection naturelle favorise les individus adaptés au milieu ; la dérive génétique est due au hasard et touche surtout les petites populations.",
+      "verification": "Programme de 2de : sélection naturelle (avantage) et dérive génétique (hasard).",
+      "statut": "relu",
+      "bacs": [
+        "Sélection naturelle",
+        "Dérive génétique"
+      ],
+      "cartes": [
+        {
+          "texte": "Les mieux adaptés laissent plus de descendants",
+          "bac": "Sélection naturelle"
+        },
+        {
+          "texte": "Dépend du milieu de vie",
+          "bac": "Sélection naturelle"
+        },
+        {
+          "texte": "Un allèle disparaît par pur hasard",
+          "bac": "Dérive génétique"
+        },
+        {
+          "texte": "Effet plus fort dans une petite population",
+          "bac": "Dérive génétique"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P05-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l’évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de.",
+      "enonce": "La spéciation, c’est…",
+      "indice": "Pense à « nouvelle espèce ».",
+      "explication": "C’est la formation de nouvelles espèces à partir d’une espèce ancêtre.",
+      "verification": "Programme de 2de : spéciation = apparition de nouvelles espèces.",
+      "statut": "relu",
+      "choix": [
+        "la formation de nouvelles espèces",
+        "la disparition d’une espèce",
+        "la fécondation entre deux espèces",
+        "la dissémination des graines"
+      ],
+      "reponse": "la formation de nouvelles espèces"
+    },
+    {
+      "id": "3E-SVT-P05-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-11",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l’évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de. Vrai ou faux ?",
+      "enonce": "Pour que deux populations deviennent deux espèces, elles doivent cesser de se reproduire entre elles.",
+      "indice": "Sans échange de gènes, elles évoluent chacune de leur côté.",
+      "explication": "Vrai : c’est l’isolement reproducteur, qui empêche l’échange d’allèles entre les deux populations.",
+      "verification": "Programme de 2de : spéciation et isolement reproducteur.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P05-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l’évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de.",
+      "enonce": "Une montagne sépare pendant très longtemps deux populations d’une même espèce. Que peut-il arriver ?",
+      "indice": "Si elles ne se rencontrent plus, elles n’échangent plus d’allèles.",
+      "explication": "Elles n’échangent plus d’allèles : elles peuvent évoluer différemment et devenir deux espèces.",
+      "verification": "Programme de 2de : isolement géographique, puis évolution séparée et spéciation possible.",
+      "statut": "relu",
+      "choix": [
+        "Elles peuvent devenir deux espèces différentes",
+        "Elles deviennent forcément identiques",
+        "Elles disparaissent aussitôt",
+        "Elles fabriquent des clones"
+      ],
+      "reponse": "Elles peuvent devenir deux espèces différentes"
+    },
+    {
+      "id": "3E-SVT-P05-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-11",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l’évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Notion de 2de.",
+      "enonce": "Dans une petite population de 20 individus, les deux seuls porteurs d’un allèle rare meurent dans un incendie, par hasard. Que devient l’allèle ?",
+      "indice": "Ce n’est pas leur gène qui est visé : tous les porteurs sont tués.",
+      "explication": "Il disparaît par hasard : c’est un effet de la dérive génétique, pas de la sélection naturelle.",
+      "verification": "Programme de 2de : variation aléatoire de la fréquence des allèles dans une petite population.",
+      "statut": "relu",
+      "choix": [
+        "Il disparaît par hasard : effet de la dérive génétique",
+        "Il disparaît par sélection naturelle",
+        "Il réapparaît à la génération suivante",
+        "Il est transmis par les morts"
+      ],
+      "reponse": "Il disparaît par hasard : effet de la dérive génétique"
+    }
+  ]
+}

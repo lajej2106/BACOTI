@@ -1,0 +1,1245 @@
+{
+  "plateau": {
+    "id": "3e-physique-chimie-transformations-chimiques",
+    "titre": "Transformations chimiques",
+    "niveau": "3e",
+    "matiere": "physique-chimie",
+    "attendus": [
+      "3E-PC-05",
+      "3E-PC-06",
+      "3E-PC-07",
+      "3E-PC-08"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-PC-P04-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-05",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Trouve le gaz.",
+      "enonce": "On souffle un gaz dans de l'eau de chaux et elle se trouble. De quel gaz s'agit-il ?",
+      "choix": [
+        "le dioxyde de carbone",
+        "le dioxygène",
+        "le dihydrogène",
+        "la vapeur d'eau"
+      ],
+      "reponse": "le dioxyde de carbone",
+      "indice": "L'eau de chaux est le test d'un seul gaz.",
+      "explication": "L'eau de chaux se trouble (elle devient laiteuse) en présence de dioxyde de carbone : c'est le test caractéristique de ce gaz.",
+      "verification": "Test caractéristique du CO2 : eau de chaux qui se trouble.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-05",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Trouve ce que le test a détecté.",
+      "enonce": "Du sulfate de cuivre anhydre, blanc, devient bleu au contact d'un liquide. Qu'a-t-il détecté ?",
+      "choix": [
+        "de l'eau",
+        "du dioxyde de carbone",
+        "du dioxygène",
+        "du dihydrogène"
+      ],
+      "reponse": "de l'eau",
+      "indice": "Le sulfate de cuivre anhydre est le test de l'eau.",
+      "explication": "Le sulfate de cuivre anhydre passe du blanc au bleu en présence d'eau : c'est le test caractéristique de l'eau.",
+      "verification": "Test de l'eau : sulfate de cuivre anhydre, blanc → bleu.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-N-003",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-PC-05",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Relie chaque test à l'espèce chimique qu'il identifie.",
+      "paires": [
+        [
+          "Eau de chaux qui se trouble",
+          "dioxyde de carbone"
+        ],
+        [
+          "Sulfate de cuivre anhydre qui devient bleu",
+          "eau"
+        ],
+        [
+          "Bûchette incandescente qui se rallume",
+          "dioxygène"
+        ],
+        [
+          "Petite détonation à l'approche d'une flamme",
+          "dihydrogène"
+        ]
+      ],
+      "indice": "Chaque test ne reconnaît qu'une seule espèce chimique.",
+      "explication": "Eau de chaux trouble : CO2. Sulfate de cuivre anhydre bleu : eau. Bûchette qui se rallume : dioxygène. Petite détonation à la flamme : dihydrogène.",
+      "verification": "Tests caractéristiques usuels du collège : CO2, H2O, O2, H2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-N-004",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-06",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un glaçon qui fond est une transformation chimique.",
+      "reponse": false,
+      "indice": "Se demande si de nouvelles espèces chimiques apparaissent.",
+      "explication": "Faux : la glace et l'eau liquide sont la même espèce chimique (H2O). C'est un changement d'état, une transformation physique.",
+      "verification": "Pas de nouvelle espèce chimique : transformation physique.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-N-005",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-PC-06",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Classe chaque situation.",
+      "bacs": [
+        "Transformation physique",
+        "Transformation chimique"
+      ],
+      "cartes": [
+        {
+          "texte": "Une glace qui fond",
+          "bac": "Transformation physique"
+        },
+        {
+          "texte": "De l'eau qui bout",
+          "bac": "Transformation physique"
+        },
+        {
+          "texte": "Du bois qui brûle",
+          "bac": "Transformation chimique"
+        },
+        {
+          "texte": "Un clou en fer qui rouille",
+          "bac": "Transformation chimique"
+        },
+        {
+          "texte": "Un ruban de magnésium qui brûle",
+          "bac": "Transformation chimique"
+        }
+      ],
+      "indice": "Dans une transformation chimique, de nouvelles espèces chimiques apparaissent.",
+      "explication": "Fusion et ébullition ne changent pas l'espèce chimique : transformations physiques. Brûler et rouiller font apparaître de nouvelles espèces : transformations chimiques.",
+      "verification": "Physique : H2O reste H2O. Chimique : cendres, fumées, rouille, oxyde de magnésium apparaissent.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-06",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Reconnais une transformation chimique.",
+      "enonce": "Comment reconnaît-on qu'une transformation est chimique ?",
+      "choix": [
+        "De nouvelles espèces chimiques apparaissent et des réactifs disparaissent",
+        "Le corps change seulement d'état",
+        "Le corps change seulement de forme",
+        "Rien ne se voit"
+      ],
+      "reponse": "De nouvelles espèces chimiques apparaissent et des réactifs disparaissent",
+      "indice": "Pense aux réactifs et aux produits.",
+      "explication": "Une transformation chimique fait disparaître des espèces (les réactifs) et en fait apparaître de nouvelles (les produits).",
+      "verification": "Définition d'une transformation chimique (programme, thème 1).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-07",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Lors d'une transformation chimique, les atomes se réarrangent mais on retrouve les mêmes atomes avant et après.",
+      "reponse": true,
+      "indice": "Aucun atome n'est créé ni détruit.",
+      "explication": "Vrai : les atomes des réactifs sont redistribués pour former les produits ; il y a autant d'atomes de chaque sorte avant et après.",
+      "verification": "Conservation des atomes : redistribution des atomes (programme).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-N-008",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-07",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris la masse des produits, en grammes (g).",
+      "enonce": "Dans un récipient fermé, des réactifs de masse totale 20 g réagissent complètement. Quelle est la masse totale des produits, en g ?",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "indice": "La masse totale se conserve.",
+      "explication": [
+        "La masse se conserve lors d'une transformation chimique.",
+        "Masse des produits = masse des réactifs = 20 g"
+      ],
+      "verification": "Conservation de la masse : 20 g = 20 g.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-06",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Explique pourquoi ce n'est pas chimique.",
+      "enonce": "Du sucre se dissout dans l'eau. Pourquoi n'est-ce pas une transformation chimique ?",
+      "choix": [
+        "Aucune nouvelle espèce n'apparaît : on retrouve le sucre en faisant évaporer l'eau",
+        "Parce que le sucre a disparu",
+        "Parce que l'eau est liquide",
+        "Parce que le sucre a fondu"
+      ],
+      "reponse": "Aucune nouvelle espèce n'apparaît : on retrouve le sucre en faisant évaporer l'eau",
+      "indice": "Peut-on retrouver le sucre ?",
+      "explication": "En se dissolvant, le sucre se mélange à l'eau : c'est un mélange, pas une nouvelle espèce. En évaporant l'eau, on retrouve le sucre.",
+      "verification": "Dissolution = mélange, pas de nouvelle espèce chimique.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-N-010",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-PC-06",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Complète la phrase.",
+      "texte": "Dans une transformation chimique, les ___ disparaissent et de nouvelles espèces, les ___, apparaissent.",
+      "etiquettes": [
+        "réactifs",
+        "produits",
+        "atomes",
+        "états"
+      ],
+      "reponses": [
+        "réactifs",
+        "produits"
+      ],
+      "indice": "Ce qui disparaît au départ, ce qui apparaît à l'arrivée.",
+      "explication": "Les réactifs sont consommés ; les produits sont formés.",
+      "verification": "Vocabulaire : réactifs → produits.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Lis l'équation.",
+      "enonce": "Dans l'équation CH4 + 2 O2 → CO2 + 2 H2O, quels sont les réactifs ?",
+      "choix": [
+        "CH4 et O2",
+        "CO2 et H2O",
+        "CH4 et CO2",
+        "O2 et H2O"
+      ],
+      "reponse": "CH4 et O2",
+      "indice": "Les réactifs sont à gauche de la flèche.",
+      "explication": "Les réactifs, à gauche de la flèche, sont CH4 (méthane) et O2 (dioxygène). Les produits, à droite, sont CO2 et H2O.",
+      "verification": "Réactifs = espèces à gauche de →.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Lis l'équation.",
+      "enonce": "Que signifie la flèche → dans une équation de réaction ?",
+      "choix": [
+        "Les réactifs sont transformés en produits",
+        "Les réactifs et les produits sont identiques",
+        "La transformation est toujours rapide",
+        "Le mélange ne réagit pas"
+      ],
+      "reponse": "Les réactifs sont transformés en produits",
+      "indice": "On lit l'équation de gauche à droite.",
+      "explication": "La flèche se lit « se transforme en » : les réactifs, à gauche, donnent les produits, à droite.",
+      "verification": "Écriture conventionnelle d'une équation de réaction.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-N-013",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Compte les atomes.",
+      "enonce": "Dans CH4 + 2 O2 → CO2 + 2 H2O, combien y a-t-il d'atomes d'hydrogène (H) côté réactifs ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Regarde l'indice de H dans CH4.",
+      "explication": [
+        "Côté réactifs : CH4 contient 4 H ; O2 n'en contient pas.",
+        "Total : 4 atomes d'hydrogène"
+      ],
+      "verification": "CH4 : 1 × 4 = 4 H.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-N-014",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'équation C + O2 → CO2 est ajustée.",
+      "reponse": true,
+      "indice": "Compte les atomes de carbone, puis d'oxygène.",
+      "explication": "Vrai : à gauche 1 C et 2 O ; à droite 1 C et 2 O.",
+      "verification": "C : 1 = 1 ; O : 2 = 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis l'équation ajustée.",
+      "enonce": "Laquelle de ces équations est ajustée ?",
+      "choix": [
+        "H2 + O2 → H2O",
+        "2 H2 + O2 → 2 H2O",
+        "H2 + O2 → 2 H2O",
+        "2 H2 + 2 O2 → 2 H2O"
+      ],
+      "reponse": "2 H2 + O2 → 2 H2O",
+      "indice": "Compte les atomes d'oxygène de chaque côté.",
+      "explication": "2 H2 + O2 → 2 H2O : 4 H et 2 O de chaque côté.",
+      "verification": "2 H2 + O2 → 2 H2O : H 4 = 4, O 2 = 2. H2 + O2 → H2O : O 2 ≠ 1. H2 + O2 → 2 H2O : H 2 ≠ 4. 2 H2 + 2 O2 → 2 H2O : O 4 ≠ 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-N-016",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-07",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris la masse formée, en grammes (g).",
+      "enonce": "12 g de carbone brûlent complètement avec 32 g de dioxygène et forment uniquement du dioxyde de carbone. Quelle est la masse de dioxyde de carbone formée, en g ?",
+      "reponse": "44",
+      "reponsesAcceptees": [
+        "44"
+      ],
+      "clavier": "chiffres",
+      "indice": "La masse totale se conserve : additionne les réactifs.",
+      "explication": [
+        "Masse des produits = masse des réactifs",
+        "12 g + 32 g = 44 g"
+      ],
+      "verification": "12 + 32 = 44.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-07",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Explique la mesure.",
+      "enonce": "Une paille de fer brûle dans l'air et la masse du solide obtenu est plus grande que celle de la paille. Pourquoi ?",
+      "choix": [
+        "Le fer a fixé du dioxygène de l'air",
+        "De la matière a été créée",
+        "Les atomes de fer ont grossi",
+        "La chaleur alourdit le fer"
+      ],
+      "reponse": "Le fer a fixé du dioxygène de l'air",
+      "indice": "Le dioxygène de l'air est un réactif.",
+      "explication": "Le dioxygène de l'air est un réactif : sa masse s'ajoute à celle du fer. La masse totale se conserve.",
+      "verification": "Masse du solide = masse du fer + masse du dioxygène fixé.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-05",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis le bon test.",
+      "enonce": "Quel test permet d'identifier le dioxygène ?",
+      "choix": [
+        "Une bûchette incandescente qui se rallume",
+        "L'eau de chaux qui se trouble",
+        "Le sulfate de cuivre anhydre qui bleuit",
+        "Un papier qui rougit"
+      ],
+      "reponse": "Une bûchette incandescente qui se rallume",
+      "indice": "Le dioxygène entretient la combustion.",
+      "explication": "Une bûchette qui rougeoie se rallume dans le dioxygène.",
+      "verification": "Test caractéristique du dioxygène.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-N-019",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-07",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Quand un clou rouille, le fer réagit avec le dioxygène de l'air (en présence d'eau).",
+      "reponse": true,
+      "indice": "La rouille est une nouvelle espèce.",
+      "explication": "Vrai : la rouille est une espèce nouvelle formée à partir du fer et du dioxygène.",
+      "verification": "Corrosion du fer : transformation chimique (programme).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-N-020",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Dans CH4 + 2 O2 → CO2 + 2 H2O, relie chaque espèce à son rôle.",
+      "paires": [
+        [
+          "CH4",
+          "réactif qui brûle"
+        ],
+        [
+          "O2",
+          "réactif de l'air qui entretient la combustion"
+        ],
+        [
+          "CO2",
+          "produit qui trouble l'eau de chaux"
+        ],
+        [
+          "H2O",
+          "produit qui bleuit le sulfate de cuivre anhydre"
+        ]
+      ],
+      "indice": "Réactifs à gauche, produits à droite ; pense aux tests.",
+      "explication": "CH4 et O2 sont les réactifs. CO2 (eau de chaux) et H2O (sulfate de cuivre anhydre) sont les produits.",
+      "verification": "Équation lue + tests du CO2 et de l'eau.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Repère l'équation fausse.",
+      "enonce": "Une seule de ces équations n'est pas ajustée. Laquelle ?",
+      "choix": [
+        "2 H2 + O2 → 2 H2O",
+        "C + O2 → CO2",
+        "CH4 + O2 → CO2 + 2 H2O"
+      ],
+      "reponse": "CH4 + O2 → CO2 + 2 H2O",
+      "indice": "Compte les atomes d'oxygène.",
+      "explication": "CH4 + O2 → CO2 + 2 H2O : 2 O à gauche, 4 O à droite. Elle n'est pas ajustée.",
+      "verification": "Première : H 4 = 4, O 2 = 2. Deuxième : C 1 = 1, O 2 = 2. Troisième : C 1 = 1, H 4 = 4, O 2 ≠ 2 + 2 = 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Repère l'équation fausse.",
+      "enonce": "Une seule de ces équations n'est pas ajustée. Laquelle ?",
+      "choix": [
+        "4 Fe + 3 O2 → 2 Fe2O3",
+        "2 Cu + O2 → 2 CuO",
+        "2 Al + O2 → Al2O3"
+      ],
+      "reponse": "2 Al + O2 → Al2O3",
+      "indice": "Compte les atomes d'oxygène de chaque côté.",
+      "explication": "2 Al + O2 → Al2O3 : 2 O à gauche, 3 O à droite. Elle n'est pas ajustée.",
+      "verification": "Fe 4 = 4, O 6 = 6. Cu 2 = 2, O 2 = 2. Al 2 = 2, O 2 ≠ 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-B-003",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'équation 2 H2 + O2 → 2 H2O est ajustée.",
+      "reponse": true,
+      "indice": "Compte H puis O de chaque côté.",
+      "explication": "Vrai : 4 H et 2 O à gauche comme à droite.",
+      "verification": "H : 2 × 2 = 4 ; 2 × 2 = 4. O : 2 = 2 × 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-B-004",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'équation CH4 + 2 O2 → CO2 + H2O est ajustée.",
+      "reponse": false,
+      "indice": "Compte les atomes d'hydrogène.",
+      "explication": "Faux : 4 H à gauche, 2 H à droite. Il manque un 2 devant H2O.",
+      "verification": "H : 4 ≠ 2 ; O : 4 ≠ 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Compte les atomes d'oxygène.",
+      "enonce": "Dans CH4 + 2 O2 → CO2 + 2 H2O, combien y a-t-il d'atomes d'oxygène (O) au total côté produits ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Regarde CO2 puis 2 H2O.",
+      "explication": [
+        "CO2 contient 2 O.",
+        "2 H2O contiennent 2 × 1 = 2 O.",
+        "Total : 2 + 2 = 4 atomes d'oxygène"
+      ],
+      "verification": "2 + 2 = 4, égal aux 2 × 2 = 4 O des réactifs.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-07",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris la masse d'eau formée, en grammes (g).",
+      "enonce": "16 g de méthane réagissent avec 64 g de dioxygène et forment 44 g de dioxyde de carbone et de l'eau. Quelle masse d'eau se forme, en g ?",
+      "reponse": "36",
+      "reponsesAcceptees": [
+        "36"
+      ],
+      "clavier": "chiffres",
+      "indice": "La masse totale des produits est celle des réactifs.",
+      "explication": [
+        "Masse des réactifs : 16 + 64 = 80 g",
+        "Masse des produits : 80 g",
+        "Eau : 80 − 44 = 36 g"
+      ],
+      "verification": "16 + 64 = 80 ; 80 − 44 = 36.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-07",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris la masse d'eau formée, en grammes (g).",
+      "enonce": "4 g de dihydrogène réagissent complètement avec 32 g de dioxygène et forment uniquement de l'eau. Quelle masse d'eau obtient-on, en g ?",
+      "reponse": "36",
+      "reponsesAcceptees": [
+        "36"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne les masses des réactifs.",
+      "explication": [
+        "La masse se conserve.",
+        "4 g + 32 g = 36 g"
+      ],
+      "verification": "4 + 32 = 36.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-07",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris la masse d'oxyde de magnésium formée, en grammes (g).",
+      "enonce": "2,4 g de magnésium brûlent complètement avec 1,6 g de dioxygène et forment uniquement de l'oxyde de magnésium. Quelle masse d'oxyde obtient-on, en g ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4",
+        "4,0"
+      ],
+      "clavier": "chiffres",
+      "indice": "La masse totale se conserve.",
+      "explication": [
+        "Masse des produits = masse des réactifs",
+        "2,4 + 1,6 = 4,0 g"
+      ],
+      "verification": "2,4 + 1,6 = 4,0.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-07",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris la masse de dioxygène fixée, en grammes (g).",
+      "enonce": "Un morceau de fer de 5,6 g brûle dans le dioxygène et donne 8 g d'oxyde de fer. Quelle masse de dioxygène a été fixée, en g ?",
+      "reponse": "2,4",
+      "reponsesAcceptees": [
+        "2,4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Masse de l'oxyde = masse du fer + masse du dioxygène fixé.",
+      "explication": [
+        "Masse de dioxygène = masse de l'oxyde − masse du fer",
+        "8 − 5,6 = 2,4 g"
+      ],
+      "verification": "5,6 + 2,4 = 8.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-05",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Identifie les produits.",
+      "enonce": "Une combustion produit un gaz qui trouble l'eau de chaux et un liquide qui bleuit le sulfate de cuivre anhydre. Quels sont ces deux produits ?",
+      "choix": [
+        "du dioxyde de carbone et de l'eau",
+        "du dioxygène et du dihydrogène",
+        "du diazote et de l'eau",
+        "du dioxyde de carbone et du dihydrogène"
+      ],
+      "reponse": "du dioxyde de carbone et de l'eau",
+      "indice": "Un test pour chaque produit.",
+      "explication": "Eau de chaux trouble : dioxyde de carbone. Sulfate de cuivre anhydre bleu : eau.",
+      "verification": "Tests caractéristiques du CO2 et de l'eau.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-05",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Identifie l'ion.",
+      "enonce": "Banque de tests avec la soude : ions cuivre II → précipité bleu ; ions fer II → précipité vert ; ions fer III → précipité orangé ; ions zinc → précipité blanc. Une solution donne un précipité vert avec la soude. Quel ion contient-elle ?",
+      "choix": [
+        "les ions fer II",
+        "les ions cuivre II",
+        "les ions fer III",
+        "les ions zinc"
+      ],
+      "reponse": "les ions fer II",
+      "indice": "Relis la banque de tests : un seul ion donne du vert.",
+      "explication": "D'après la banque fournie, le précipité vert correspond aux ions fer II.",
+      "verification": "Lecture de la banque fournie dans l'énoncé.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-05",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Identifie l'ion.",
+      "enonce": "Banque de tests : le nitrate d'argent donne un précipité blanc avec les ions chlorure, rien avec les ions sodium. Un précipité blanc se forme dans une solution quand on ajoute du nitrate d'argent. Quelle conclusion est justifiée ?",
+      "choix": [
+        "La solution contient des ions chlorure",
+        "La solution contient des ions sodium",
+        "La solution contient du dioxyde de carbone",
+        "La solution ne contient aucun ion"
+      ],
+      "reponse": "La solution contient des ions chlorure",
+      "indice": "Utilise seulement ce que dit la banque de tests.",
+      "explication": "Le précipité blanc avec le nitrate d'argent est le test caractéristique des ions chlorure.",
+      "verification": "Lecture de la banque fournie dans l'énoncé.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-07",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Au cours de la transformation 2 H2 + O2 → 2 H2O, le nombre de molécules se conserve.",
+      "reponse": false,
+      "indice": "Compte les molécules à gauche, puis à droite.",
+      "explication": "Faux : 3 molécules avant (2 H2 et 1 O2), 2 après (2 H2O). Les atomes se conservent, pas les molécules.",
+      "verification": "2 + 1 = 3 ≠ 2 ; atomes : 6 avant (4 H + 2 O), 6 après.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-B-014",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris le nombre de molécules d'eau.",
+      "enonce": "Dans 2 H2 + O2 → 2 H2O, 10 molécules de dihydrogène réagissent avec assez de dioxygène. Combien de molécules d'eau se forment ?",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "indice": "2 H2 donnent 2 H2O : on forme autant de molécules d'eau que de H2 consommées.",
+      "explication": [
+        "2 molécules H2 donnent 2 molécules H2O.",
+        "Donc 10 H2 donnent 10 H2O."
+      ],
+      "verification": "Rapport 2 : 2 = 1 : 1 ; 10 × 1 = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-B-015",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris le nombre d'atomes d'hydrogène.",
+      "enonce": "Combien d'atomes d'hydrogène contiennent 3 molécules de CH4 ?",
+      "reponse": "12",
+      "reponsesAcceptees": [
+        "12"
+      ],
+      "clavier": "chiffres",
+      "indice": "Une molécule de CH4 contient 4 atomes d'hydrogène.",
+      "explication": [
+        "1 molécule de CH4 : 4 H.",
+        "3 molécules : 3 × 4 = 12 H."
+      ],
+      "verification": "3 × 4 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-B-016",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Classe chaque équation.",
+      "bacs": [
+        "Ajustée",
+        "Non ajustée"
+      ],
+      "cartes": [
+        {
+          "texte": "C + O2 → CO2",
+          "bac": "Ajustée"
+        },
+        {
+          "texte": "2 H2 + O2 → 2 H2O",
+          "bac": "Ajustée"
+        },
+        {
+          "texte": "2 Mg + O2 → 2 MgO",
+          "bac": "Ajustée"
+        },
+        {
+          "texte": "H2 + O2 → H2O",
+          "bac": "Non ajustée"
+        },
+        {
+          "texte": "CH4 + O2 → CO2 + H2O",
+          "bac": "Non ajustée"
+        },
+        {
+          "texte": "N2 + H2 → 2 NH3",
+          "bac": "Non ajustée"
+        }
+      ],
+      "indice": "Compte chaque sorte d'atome de chaque côté.",
+      "explication": "Une équation est ajustée quand chaque sorte d'atome est en même nombre des deux côtés.",
+      "verification": "C+O2→CO2 : C 1=1, O 2=2. 2H2+O2→2H2O : H 4=4, O 2=2. 2Mg+O2→2MgO : Mg 2=2, O 2=2. H2+O2→H2O : O 2≠1. CH4+O2→CO2+H2O : H 4≠2. N2+H2→2NH3 : H 2≠6.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-B-018",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-07",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un clou qui rouille a, après transformation, une masse de rouille supérieure à la masse de fer disparu.",
+      "reponse": true,
+      "indice": "Le fer ne réagit pas seul.",
+      "explication": "Vrai : le fer a fixé du dioxygène de l'air, dont la masse s'ajoute à celle du fer.",
+      "verification": "Masse de rouille = masse du fer consommé + masse du dioxygène.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-06",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Physique ou chimique ?",
+      "enonce": "Du sucre est chauffé fortement : il noircit et dégage des fumées. De quel type de transformation s'agit-il ?",
+      "choix": [
+        "chimique",
+        "physique : le sucre a fondu",
+        "ce n'est pas une transformation",
+        "un simple mélange"
+      ],
+      "reponse": "chimique",
+      "indice": "De nouvelles espèces apparaissent-elles ?",
+      "explication": "Le sucre noircit et des fumées se forment : de nouvelles espèces chimiques apparaissent, c'est une transformation chimique.",
+      "verification": "Apparition de nouvelles espèces : transformation chimique.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-05",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Repère l'erreur de raisonnement.",
+      "enonce": "Un élève dit : « L'eau de chaux se trouble, donc le gaz contient de l'eau. » Pourquoi a-t-il tort ?",
+      "choix": [
+        "L'eau de chaux se trouble avec le dioxyde de carbone, pas avec l'eau",
+        "L'eau de chaux ne se trouble jamais",
+        "L'eau de chaux détecte le dioxygène",
+        "L'eau de chaux détecte l'eau, mais pas ici"
+      ],
+      "reponse": "L'eau de chaux se trouble avec le dioxyde de carbone, pas avec l'eau",
+      "indice": "Quel test correspond à l'eau ?",
+      "explication": "Le test de l'eau est le sulfate de cuivre anhydre ; l'eau de chaux est le test du dioxyde de carbone.",
+      "verification": "Tests caractéristiques : eau de chaux = CO2 ; sulfate de cuivre anhydre = eau.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-F-001",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
+      "notionSuperieure": "2de",
+      "consigne": "Ajuste l'équation : trouve le coefficient.",
+      "enonce": "CH4 + ? O2 → CO2 + 2 H2O. Quel coefficient faut-il devant O2 ?",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les atomes d'oxygène à droite.",
+      "explication": [
+        "À droite : 2 + 2 = 4 O.",
+        "Il faut 4 O à gauche : 2 O2."
+      ],
+      "verification": "O : 2 × 2 = 4 = 2 + 2 × 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
+      "notionSuperieure": "2de",
+      "consigne": "Ajuste l'équation : trouve le coefficient.",
+      "enonce": "? Mg + O2 → 2 MgO. Quel coefficient faut-il devant Mg ?",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les atomes de magnésium à droite.",
+      "explication": [
+        "À droite : 2 Mg.",
+        "Il faut donc 2 Mg à gauche."
+      ],
+      "verification": "Mg : 2 = 2 ; O : 2 = 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
+      "notionSuperieure": "2de",
+      "consigne": "Ajuste l'équation : trouve le coefficient.",
+      "enonce": "C3H8 + ? O2 → 3 CO2 + 4 H2O. Quel coefficient faut-il devant O2 ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les atomes d'oxygène à droite.",
+      "explication": [
+        "À droite : 3 × 2 + 4 × 1 = 10 O.",
+        "Il faut 10 O à gauche : 5 O2."
+      ],
+      "verification": "C : 3 = 3 ; H : 8 = 8 ; O : 10 = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
+      "notionSuperieure": "2de",
+      "consigne": "Ajuste l'équation : trouve le coefficient.",
+      "enonce": "4 Fe + ? O2 → 2 Fe2O3. Quel coefficient faut-il devant O2 ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les atomes d'oxygène à droite.",
+      "explication": [
+        "À droite : 2 × 3 = 6 O.",
+        "Il faut 6 O à gauche : 3 O2."
+      ],
+      "verification": "Fe : 4 = 2 × 2 ; O : 6 = 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
+      "notionSuperieure": "2de",
+      "consigne": "Ajuste l'équation : trouve le coefficient.",
+      "enonce": "? Al + 3 O2 → 2 Al2O3. Quel coefficient faut-il devant Al ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les atomes d'aluminium à droite.",
+      "explication": [
+        "À droite : 2 × 2 = 4 Al.",
+        "Il faut 4 Al à gauche."
+      ],
+      "verification": "Al : 4 = 4 ; O : 6 = 2 × 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-F-006",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
+      "notionSuperieure": "2de",
+      "consigne": "Ajuste l'équation.",
+      "texte": "N2 + ___ H2 → 2 NH3",
+      "etiquettes": [
+        "1",
+        "2",
+        "3",
+        "6"
+      ],
+      "reponses": [
+        "3"
+      ],
+      "indice": "Compte les atomes d'hydrogène à droite.",
+      "explication": "À droite : 2 × 3 = 6 H. Il faut 6 H à gauche : 3 H2.",
+      "verification": "N : 2 = 2 ; H : 3 × 2 = 6 = 2 × 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-F-007",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
+      "notionSuperieure": "2de",
+      "consigne": "Ajuste l'équation : trouve le coefficient.",
+      "enonce": "? H2O2 → 2 H2O + O2. Quel coefficient faut-il devant H2O2 ?",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les atomes d'oxygène à droite.",
+      "explication": [
+        "À droite : 2 + 2 = 4 O et 4 H.",
+        "À gauche : 2 H2O2 donnent 4 H et 4 O."
+      ],
+      "verification": "H : 4 = 4 ; O : 4 = 2 + 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-F-008",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
+      "notionSuperieure": "2de",
+      "consigne": "Ajuste l'équation : trouve le coefficient.",
+      "enonce": "2 C2H6 + ? O2 → 4 CO2 + 6 H2O. Quel coefficient faut-il devant O2 ?",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les atomes d'oxygène à droite.",
+      "explication": [
+        "À droite : 4 × 2 + 6 × 1 = 14 O.",
+        "Il faut 14 O à gauche : 7 O2."
+      ],
+      "verification": "C : 4 = 4 ; H : 12 = 12 ; O : 14 = 14.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'équation 2 C4H10 + 13 O2 → 8 CO2 + 10 H2O est ajustée.",
+      "reponse": true,
+      "indice": "Compte C, H puis O.",
+      "explication": "Vrai : C : 8 = 8 ; H : 20 = 20 ; O : 26 = 16 + 10.",
+      "verification": "C : 2 × 4 = 8 ; H : 2 × 10 = 20 = 10 × 2 ; O : 13 × 2 = 26 = 8 × 2 + 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
+      "notionSuperieure": "2de",
+      "consigne": "Ajuste l'équation.",
+      "enonce": "Quelle est l'équation ajustée de la réaction du zinc avec l'acide chlorhydrique : Zn + HCl → ZnCl2 + H2 ?",
+      "choix": [
+        "Zn + 2 HCl → ZnCl2 + H2",
+        "Zn + HCl → ZnCl2 + H2",
+        "2 Zn + HCl → ZnCl2 + H2",
+        "Zn + 2 HCl → ZnCl2 + 2 H2"
+      ],
+      "reponse": "Zn + 2 HCl → ZnCl2 + H2",
+      "indice": "Compte les atomes de chlore à droite.",
+      "explication": "ZnCl2 contient 2 Cl : il faut 2 HCl, soit 2 H, qui donnent H2.",
+      "verification": "Zn : 1 = 1 ; H : 2 = 2 ; Cl : 2 = 2. Les autres : Cl 1 ≠ 2 ; Cl 1 ≠ 2 ; H 2 ≠ 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
+      "notionSuperieure": "2de",
+      "consigne": "Ajuste l'équation.",
+      "enonce": "Quelle est l'équation ajustée de la réaction de l'aluminium avec l'acide chlorhydrique : Al + HCl → AlCl3 + H2 ?",
+      "choix": [
+        "2 Al + 6 HCl → 2 AlCl3 + 3 H2",
+        "Al + 3 HCl → AlCl3 + H2",
+        "2 Al + 3 HCl → 2 AlCl3 + H2",
+        "Al + 6 HCl → AlCl3 + 3 H2"
+      ],
+      "reponse": "2 Al + 6 HCl → 2 AlCl3 + 3 H2",
+      "indice": "Il faut un nombre pair de H pour former H2.",
+      "explication": "On cherche le plus petit nombre entier de H2 : 2 AlCl3 contiennent 6 Cl donc 6 HCl, d'où 6 H = 3 H2.",
+      "verification": "Al : 2 = 2 ; Cl : 6 = 6 ; H : 6 = 6. Autres : Al + 3 HCl → AlCl3 + H2 : H 3 ≠ 2 ; 2 Al + 3 HCl → 2 AlCl3 + H2 : Cl 3 ≠ 6 ; Al + 6 HCl → AlCl3 + 3 H2 : Cl 6 ≠ 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
+      "notionSuperieure": "2de",
+      "consigne": "Repère les ions spectateurs.",
+      "enonce": "Cu²⁺ + SO4²⁻ + 2 Na⁺ + 2 HO⁻ → Cu(OH)2 (solide) + SO4²⁻ + 2 Na⁺. Quels ions sont spectateurs, c'est-à-dire présents avant et après sans réagir ?",
+      "choix": [
+        "SO4²⁻ et Na⁺",
+        "Cu²⁺ et HO⁻",
+        "Cu²⁺ et SO4²⁻",
+        "Na⁺ et HO⁻"
+      ],
+      "reponse": "SO4²⁻ et Na⁺",
+      "indice": "Cherche les ions identiques de chaque côté de la flèche.",
+      "explication": "SO4²⁻ et Na⁺ se retrouvent inchangés à droite : ils sont spectateurs. Cu²⁺ et HO⁻ forment le solide Cu(OH)2.",
+      "verification": "Charges : gauche +2 −2 +2 −2 = 0 ; droite 0 + (−2) + 2 = 0.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
+      "notionSuperieure": "2de",
+      "consigne": "Trouve le réactif limitant.",
+      "enonce": "On mélange 4 mol de dihydrogène et 1 mol de dioxygène : 2 H2 + O2 → 2 H2O. Quel réactif est limitant ?",
+      "choix": [
+        "le dioxygène",
+        "le dihydrogène",
+        "aucun",
+        "l'eau"
+      ],
+      "reponse": "le dioxygène",
+      "indice": "1 mol de O2 consomme combien de H2 ?",
+      "explication": "1 mol de O2 réagit avec 2 mol de H2. Il y a 4 mol de H2 : le dihydrogène est en excès, le dioxygène est limitant.",
+      "verification": "Besoin en H2 pour 1 mol O2 : 2 × 1 = 2 mol < 4 mol.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-F-014",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la quantité d'eau formée, en mol.",
+      "enonce": "On mélange 3 mol de dihydrogène et 2 mol de dioxygène : 2 H2 + O2 → 2 H2O. Quelle quantité d'eau se forme, en mol ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche d'abord le réactif qui manque en premier.",
+      "explication": [
+        "3 mol de H2 consomment 1,5 mol de O2 ; il y a 2 mol de O2 : H2 est limitant.",
+        "2 H2 donnent 2 H2O : 3 mol de H2 donnent 3 mol de H2O."
+      ],
+      "verification": "1,5 < 2 ; 3 × 2 ÷ 2 = 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-F-015",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la quantité de CO2 formée, en mol.",
+      "enonce": "On mélange 3 mol de carbone et 5 mol de dioxygène : C + O2 → CO2. Quelle quantité de dioxyde de carbone se forme, en mol ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un C réagit avec un O2.",
+      "explication": [
+        "3 mol de C consomment 3 mol de O2 ; il y a 5 mol de O2 : C est limitant.",
+        "On forme 3 mol de CO2."
+      ],
+      "verification": "3 < 5 ; 1 mol de C donne 1 mol de CO2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-F-016",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la quantité de dioxygène consommée, en mol.",
+      "enonce": "CH4 + 2 O2 → CO2 + 2 H2O. 2 mol de méthane brûlent complètement. Quelle quantité de dioxygène est consommée, en mol ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Coefficient de O2 : 2 pour 1 de CH4.",
+      "explication": [
+        "1 mol de CH4 consomme 2 mol de O2.",
+        "2 mol de CH4 consomment 2 × 2 = 4 mol de O2."
+      ],
+      "verification": "2 × 2 = 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-F-017",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-08",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Si un réactif est en excès, une partie de ce réactif reste présente à la fin de la transformation.",
+      "reponse": true,
+      "indice": "Le réactif limitant disparaît en premier.",
+      "explication": "Vrai : seul le réactif limitant est entièrement consommé ; le réactif en excès n'est pas totalement consommé.",
+      "verification": "Définition du réactif limitant et du réactif en excès.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-F-018",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-07",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
+      "notionSuperieure": "2de",
+      "consigne": "Retrouve la valeur.",
+      "enonce": "Combien d'entités (atomes, molécules) une mole en contient-elle environ ?",
+      "choix": [
+        "6,02 × 10²³",
+        "6,02 × 10¹²",
+        "1 000",
+        "1 million"
+      ],
+      "reponse": "6,02 × 10²³",
+      "indice": "C'est un très grand nombre, en écriture scientifique.",
+      "explication": "Une mole contient environ 6,02 × 10²³ entités (nombre d'Avogadro).",
+      "verification": "N = 6,022 140 76 × 10²³ mol⁻¹ (valeur exacte, arrondie à 6,02 × 10²³).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-F-019",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-07",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la masse, en grammes (g).",
+      "enonce": "Masses molaires : M(H) = 1 g/mol et M(O) = 16 g/mol. Quelle est la masse de 2 mol d'eau H2O, en g ?",
+      "reponse": "36",
+      "reponsesAcceptees": [
+        "36"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule d'abord la masse molaire de H2O.",
+      "explication": [
+        "M(H2O) = 2 × 1 + 16 = 18 g/mol",
+        "m = 2 × 18 = 36 g"
+      ],
+      "verification": "2 × 1 + 16 = 18 ; 2 × 18 = 36.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P04-F-020",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-07",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la masse, en grammes (g).",
+      "enonce": "CH4 + 2 O2 → CO2 + 2 H2O. 2 mol de méthane brûlent complètement. Masses molaires : M(C) = 12 g/mol, M(O) = 16 g/mol. Quelle masse de dioxyde de carbone se forme, en g ?",
+      "reponse": "88",
+      "reponsesAcceptees": [
+        "88"
+      ],
+      "clavier": "chiffres",
+      "indice": "1 mol de CH4 donne 1 mol de CO2.",
+      "explication": [
+        "2 mol de CH4 donnent 2 mol de CO2.",
+        "M(CO2) = 12 + 2 × 16 = 44 g/mol",
+        "m = 2 × 44 = 88 g"
+      ],
+      "verification": "12 + 32 = 44 ; 2 × 44 = 88.",
+      "statut": "relu"
+    }
+  ]
+}

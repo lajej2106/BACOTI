@@ -1,0 +1,1133 @@
+{
+  "plateau": {
+    "id": "3e-svt-genetique",
+    "titre": "Génétique : ADN, chromosomes, méiose",
+    "niveau": "3e",
+    "matiere": "svt",
+    "attendus": [
+      "3E-SVT-13",
+      "3E-SVT-14"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-SVT-P06-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Où se trouve l'ADN dans une cellule humaine ?",
+      "choix": [
+        "Dans le noyau",
+        "Dans la membrane",
+        "Dans le sang",
+        "Dans les gamètes seulement"
+      ],
+      "reponse": "Dans le noyau",
+      "chronoSecondes": 15,
+      "indice": "Le noyau est la partie de la cellule qui contient les chromosomes.",
+      "explication": "L'ADN, support de l'information génétique, est dans le noyau de chaque cellule, enroulé en chromosomes. Toutes les cellules du corps en ont, pas seulement les gamètes.",
+      "verification": "C4 p. 112 : ADN, gène, chromosome ; l'ADN d'une cellule animale est dans le noyau.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les chromosomes sont faits d'ADN.",
+      "reponse": true,
+      "chronoSecondes": 15,
+      "indice": "Un chromosome est de l'ADN très enroulé.",
+      "explication": "Chaque chromosome contient une longue molécule d'ADN, sur laquelle sont placés les gènes.",
+      "verification": "Un chromosome = une molécule d'ADN (très condensée pendant la division) associée à des protéines ; C4 p. 112.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-N-003",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Combien de chromosomes y a-t-il dans une cellule de peau humaine ?",
+      "reponse": "46",
+      "reponsesAcceptees": [
+        "46"
+      ],
+      "clavier": "chiffres",
+      "indice": "C'est 23 paires.",
+      "explication": "Une cellule du corps humain a 46 chromosomes, soit 23 paires (une moitié vient de la mère, l'autre du père).",
+      "verification": "23 paires x 2 = 46 chromosomes.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-N-004",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Combien de chromosomes y a-t-il dans un spermatozoïde humain ?",
+      "reponse": "23",
+      "reponsesAcceptees": [
+        "23"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un gamète n'a qu'un chromosome de chaque paire.",
+      "explication": "Un gamète reçoit un seul chromosome de chaque paire : 23 chromosomes, la moitié de 46.",
+      "verification": "46 / 2 = 23.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Combien de chromosomes y a-t-il dans la cellule-œuf humaine, juste après la fécondation ?",
+      "choix": [
+        "23",
+        "46",
+        "69",
+        "92"
+      ],
+      "reponse": "46",
+      "indice": "Le spermatozoïde et l'ovule apportent chacun la moitié.",
+      "explication": "La fécondation réunit 23 chromosomes du père et 23 de la mère : la cellule-œuf en a 46.",
+      "verification": "23 + 23 = 46.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-N-006",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Range du plus petit au plus grand.",
+      "ordre": [
+        "Un gène",
+        "Un chromosome",
+        "Le noyau",
+        "La cellule"
+      ],
+      "indice": "Le gène est une partie de l'ADN, qui est lui-même dans le noyau.",
+      "explication": "Un gène est une portion d'ADN ; plusieurs gènes sont portés par un chromosome ; les chromosomes sont dans le noyau ; le noyau est dans la cellule.",
+      "verification": "Emboîtement : gène (portion d'ADN) < chromosome (une molécule d'ADN) < noyau < cellule ; C4 p. 112.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-N-007",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Complète le texte avec les bonnes étiquettes.",
+      "texte": "Le spermatozoïde et l'ovule sont des ___. Chacun a ___ chromosomes. La cellule-œuf, après la fécondation, en a ___.",
+      "etiquettes": [
+        "gamètes",
+        "23",
+        "46",
+        "92"
+      ],
+      "reponses": [
+        "gamètes",
+        "23",
+        "46"
+      ],
+      "indice": "Un gamète a deux fois moins de chromosomes qu'une cellule du corps.",
+      "explication": "Les gamètes ont 23 chromosomes chacun ; la fécondation les réunit : la cellule-œuf a 23 + 23 = 46 chromosomes.",
+      "verification": "Gamètes = cellules reproductrices ; 23 + 23 = 46 ; 92 est faux (46 x 2).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un gène est une portion d'ADN qui porte l'information d'un caractère.",
+      "reponse": true,
+      "chronoSecondes": 15,
+      "indice": "Le gène est un morceau d'ADN, pas une cellule.",
+      "explication": "Un gène est une portion d'ADN ; il contient l'information qui intervient dans un caractère (groupe sanguin, par exemple).",
+      "verification": "Définition du gène : portion de molécule d'ADN ; C4 p. 112.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Les groupes sanguins A et B sont deux versions d'un même gène. Comment appelle-t-on ces versions ?",
+      "choix": [
+        "Des allèles",
+        "Des chromosomes",
+        "Des gamètes",
+        "Des mutations"
+      ],
+      "reponse": "Des allèles",
+      "indice": "Ce mot commence par la lettre « a » ; il désigne les versions d'un gène.",
+      "explication": "Un allèle est une version d'un gène. Les allèles A et B sont deux versions du gène du groupe sanguin.",
+      "verification": "Allèle = variante d'un même gène ; le groupe sanguin ABO est déterminé par un seul gène, aux allèles A, B et O.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-N-010",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les gamètes sont fabriqués par une division particulière appelée méiose.",
+      "reponse": true,
+      "chronoSecondes": 15,
+      "indice": "Le mot « méiose » désigne la division qui réduit le nombre de chromosomes.",
+      "explication": "La méiose produit les gamètes (spermatozoïdes, ovules) à partir de cellules à 46 chromosomes ; chaque gamète en reçoit 23.",
+      "verification": "C4 p. 112 : « méiose et fécondation » ; 46 -> 23.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Combien de paires de chromosomes y a-t-il dans une cellule du corps humain ?",
+      "choix": [
+        "22",
+        "23",
+        "46",
+        "92"
+      ],
+      "reponse": "23",
+      "indice": "Une paire = 2 chromosomes.",
+      "explication": "46 chromosomes forment 23 paires : dans chaque paire, un chromosome vient de la mère et un du père.",
+      "verification": "46 / 2 = 23.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-N-012",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-14",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le bronzage obtenu en été se transmet aux enfants.",
+      "reponse": false,
+      "chronoSecondes": 15,
+      "indice": "Le soleil agit sur la peau, pas sur les gamètes.",
+      "explication": "Le bronzage est un effet de l'environnement (le soleil) sur la peau. Il ne modifie pas l'ADN des gamètes, donc il ne se transmet pas.",
+      "verification": "Un caractère acquis par l'environnement n'est pas héréditaire ; C4 p. 112 (phénotype = génotype + environnement).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-14",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu'appelle-t-on le phénotype d'une personne ?",
+      "choix": [
+        "L'ensemble de ses caractères observables",
+        "L'ensemble de ses chromosomes",
+        "Le nombre de ses gamètes",
+        "Le lieu où elle vit"
+      ],
+      "reponse": "L'ensemble de ses caractères observables",
+      "indice": "Pense à ce que l'on peut voir ou mesurer : taille, couleur de peau...",
+      "explication": "Le phénotype regroupe les caractères que l'on observe (taille, couleur des yeux, groupe sanguin...). Le génotype est l'ensemble des allèles reçus.",
+      "verification": "Phénotype = caractères observables ; génotype = allèles ; C4 p. 112.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu'est-ce qu'une mutation ?",
+      "choix": [
+        "Une modification de l'ADN",
+        "Une division d'une cellule en deux",
+        "L'union d'un spermatozoïde et d'un ovule",
+        "Un changement du nombre de paires de chromosomes imposé par le milieu"
+      ],
+      "reponse": "Une modification de l'ADN",
+      "indice": "Le mot parle du changement d'un « code » dans les cellules.",
+      "explication": "Une mutation est une modification, rare et au hasard, de l'ADN. Elle peut créer un nouvel allèle.",
+      "verification": "C4 p. 112 : « ADN, mutations, brassage, gène, méiose et fécondation ».",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-N-015",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Remets les étapes dans l'ordre.",
+      "ordre": [
+        "La méiose forme des gamètes à 23 chromosomes",
+        "Un spermatozoïde féconde un ovule",
+        "La cellule-œuf a 46 chromosomes",
+        "La cellule-œuf se divise : un embryon se forme"
+      ],
+      "indice": "Les gamètes existent avant la fécondation, et l'embryon vient après la cellule-œuf.",
+      "explication": "Méiose (gamètes à 23) -> fécondation -> cellule-œuf à 46 -> divisions de la cellule-œuf, qui donnent l'embryon.",
+      "verification": "23 + 23 = 46 à la fécondation ; l'embryon se forme par divisions de la cellule-œuf.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-N-016",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Combien de chromosomes un enfant reçoit-il de sa mère ?",
+      "reponse": "23",
+      "reponsesAcceptees": [
+        "23"
+      ],
+      "clavier": "chiffres",
+      "indice": "Les chromosomes de la mère viennent de son ovule.",
+      "explication": "L'ovule apporte 23 chromosomes, le spermatozoïde 23 : l'enfant a 46 chromosomes, dont 23 de sa mère.",
+      "verification": "46 / 2 = 23.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Deux frères non jumeaux ont exactement le même ADN.",
+      "reponse": false,
+      "chronoSecondes": 15,
+      "indice": "Chaque enfant naît d'une fécondation différente.",
+      "explication": "Chaque enfant naît d'une fécondation différente : il reçoit des chromosomes un peu différents de ses parents. Seuls les vrais jumeaux ont le même ADN.",
+      "verification": "Brassage : répartition au hasard des chromosomes lors de la méiose et rencontre au hasard des gamètes ; C4 p. 112.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi un enfant ressemble-t-il à ses parents ?",
+      "choix": [
+        "Il reçoit la moitié de ses chromosomes de chacun, par les gamètes",
+        "Il copie leurs gestes dès la naissance",
+        "Il reçoit tout l'ADN de sa mère",
+        "Ses cellules n'ont pas d'ADN propre"
+      ],
+      "reponse": "Il reçoit la moitié de ses chromosomes de chacun, par les gamètes",
+      "indice": "Pense à ce que transmettent le spermatozoïde et l'ovule.",
+      "explication": "L'enfant reçoit 23 chromosomes de sa mère et 23 de son père : ses gènes viennent des deux parents, d'où les ressemblances.",
+      "verification": "Héritabilité : transmission des gènes par les gamètes (C4 p. 112).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-N-019",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-SVT-14",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Complète le texte avec les bonnes étiquettes.",
+      "texte": "Le phénotype dépend du ___ (les allèles reçus) et de l'___.",
+      "etiquettes": [
+        "génotype",
+        "environnement",
+        "gamète",
+        "noyau"
+      ],
+      "reponses": [
+        "génotype",
+        "environnement"
+      ],
+      "indice": "Deux causes : ce qu'on reçoit des parents et le milieu de vie.",
+      "explication": "Un caractère observable (phénotype) résulte des gènes reçus (génotype) et de l'action de l'environnement.",
+      "verification": "C4 p. 112 : phénotypes déterminés par les génotypes et l'action de l'environnement.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Un chat a 38 chromosomes dans ses cellules du corps. Combien de paires cela fait-il ?",
+      "reponse": "19",
+      "reponsesAcceptees": [
+        "19"
+      ],
+      "clavier": "chiffres",
+      "indice": "Une paire = 2 chromosomes.",
+      "explication": "On partage 38 chromosomes en paires de 2 : 19 paires.",
+      "verification": "38 / 2 = 19.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Une cellule du corps d'une drosophile (mouche du vinaigre) a 8 chromosomes. Combien en a un de ses gamètes ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un gamète a deux fois moins de chromosomes.",
+      "explication": "Un gamète a la moitié des chromosomes d'une cellule du corps : 8 / 2 = 4.",
+      "verification": "8 / 2 = 4 (2n = 8, n = 4).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Une cellule du corps d'un chien a 78 chromosomes. Combien en a l'ovule d'une chienne ?",
+      "reponse": "39",
+      "reponsesAcceptees": [
+        "39"
+      ],
+      "clavier": "chiffres",
+      "indice": "L'ovule est un gamète : il a la moitié des chromosomes.",
+      "explication": "78 / 2 = 39 chromosomes dans l'ovule.",
+      "verification": "78 / 2 = 39.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Chez le pois, le grain de pollen (gamète mâle) a 7 chromosomes et l'ovule (gamète femelle) aussi. Combien de chromosomes a la cellule-œuf du pois ?",
+      "reponse": "14",
+      "reponsesAcceptees": [
+        "14"
+      ],
+      "clavier": "chiffres",
+      "indice": "La fécondation additionne les chromosomes des deux gamètes.",
+      "explication": "La cellule-œuf reçoit 7 chromosomes de chaque gamète : 7 + 7 = 14.",
+      "verification": "7 + 7 = 14 (le pois a bien 14 chromosomes dans ses cellules).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Une jument a 64 chromosomes dans ses cellules, un âne en a 62. Combien de chromosomes a leur petit, la mule ?",
+      "reponse": "63",
+      "reponsesAcceptees": [
+        "63"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule les chromosomes de chaque gamète, puis additionne.",
+      "explication": "L'ovule de la jument a 32 chromosomes, le spermatozoïde de l'âne 31 : la mule en a 32 + 31 = 63.",
+      "verification": "64 / 2 = 32 ; 62 / 2 = 31 ; 32 + 31 = 63.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La mule a 63 chromosomes, un nombre impair. Pourquoi est-elle en général stérile ?",
+      "choix": [
+        "Ses chromosomes ne peuvent pas tous former des paires, la méiose se passe mal",
+        "Elle n'a pas d'ADN",
+        "Elle a trop de chromosomes pour sa taille",
+        "Ses cellules n'ont pas de noyau"
+      ],
+      "reponse": "Ses chromosomes ne peuvent pas tous former des paires, la méiose se passe mal",
+      "indice": "Pendant la méiose, les chromosomes se rangent par paires.",
+      "explication": "Avec 63 chromosomes venant de deux espèces différentes, ils ne s'apparient pas bien : la méiose ne donne pas de gamètes normaux.",
+      "verification": "Mule = jument (64) x âne (62), 2n = 63 ; hybride en général stérile (les mules fertiles sont exceptionnelles).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Une cellule a 3 paires de chromosomes. Chaque gamète reçoit un chromosome de chaque paire, au hasard (on ignore les échanges entre chromosomes). Combien de sortes de gamètes différents peut-elle former ?",
+      "reponse": "8",
+      "reponsesAcceptees": [
+        "8"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pour chaque paire il y a 2 choix possibles, et les choix se multiplient.",
+      "explication": "2 choix pour la première paire, 2 pour la deuxième, 2 pour la troisième : 2 x 2 x 2 = 8 sortes de gamètes.",
+      "verification": "2^3 = 8.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Une cellule humaine a 23 paires de chromosomes. En ignorant les échanges entre chromosomes, combien de sortes de gamètes différents peut-elle former (2 puissance 23) ?",
+      "reponse": "8388608",
+      "reponsesAcceptees": [
+        "8388608"
+      ],
+      "clavier": "chiffres",
+      "indice": "2 puissance 20 vaut 1048576 ; il reste à multiplier par 2 x 2 x 2.",
+      "explication": "2^23 = 1048576 x 8 = 8388608 : plus de 8 millions de gamètes différents. C'est une cause du brassage.",
+      "verification": "2^10 = 1024 ; 2^20 = 1024 x 1024 = 1048576 ; 2^23 = 1048576 x 8 = 8388608.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Deux enfants ont les mêmes parents, mais pas le même ADN. Quelle est la meilleure explication ?",
+      "choix": [
+        "Les chromosomes sont répartis au hasard dans les gamètes et les gamètes se rencontrent au hasard",
+        "Chaque enfant subit forcément une mutation différente",
+        "Les parents changent d'ADN à chaque grossesse",
+        "L'ovule a 46 chromosomes pour l'un et 23 pour l'autre"
+      ],
+      "reponse": "Les chromosomes sont répartis au hasard dans les gamètes et les gamètes se rencontrent au hasard",
+      "indice": "Pense aux deux étapes : la méiose et la fécondation.",
+      "explication": "Le brassage vient du hasard de la méiose (quel chromosome de chaque paire va dans le gamète) et du hasard de la fécondation (quels gamètes se rencontrent).",
+      "verification": "C4 p. 112 : brassage ; un ovule a toujours 23 chromosomes ; les mutations sont rares.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-B-009",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Deux vrais jumeaux ont le même ADN.",
+      "reponse": true,
+      "chronoSecondes": 7,
+      "indice": "Ils viennent d'une seule cellule-œuf qui s'est séparée en deux.",
+      "explication": "Des vrais jumeaux sont issus de la même cellule-œuf : ils ont le même génotype (à de rares mutations près).",
+      "verification": "Jumeaux monozygotes : même fécondation, même ADN.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-B-010",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-14",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Deux vrais jumeaux ont forcément exactement le même phénotype.",
+      "reponse": false,
+      "chronoSecondes": 7,
+      "indice": "Ils vivent chacun leurs propres expériences : régime, sport, soleil...",
+      "explication": "Même ADN, mais l'environnement agit aussi : leur poids, leurs cicatrices ou leur bronzage peuvent différer.",
+      "verification": "Phénotype = génotype + environnement ; C4 p. 112.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-B-011",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Remets le schéma dans l'ordre.",
+      "ordre": [
+        "Cellules du père et de la mère : 46 chromosomes, soit 23 paires",
+        "Méiose : chaque gamète reçoit un chromosome de chaque paire",
+        "Spermatozoïde (23) et ovule (23)",
+        "Fécondation",
+        "Cellule-œuf : 46 chromosomes, soit 23 paires"
+      ],
+      "indice": "Le nombre de chromosomes passe de 46 à 23, puis revient à 46.",
+      "explication": "46 -> méiose -> 23 (gamètes) -> fécondation -> 23 + 23 = 46.",
+      "verification": "46 / 2 = 23 ; 23 + 23 = 46.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-B-012",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Complète le texte avec les bonnes étiquettes.",
+      "texte": "Une cellule du corps humain a ___ chromosomes ; un gamète n'en a que ___.",
+      "etiquettes": [
+        "46",
+        "23",
+        "92",
+        "44"
+      ],
+      "reponses": [
+        "46",
+        "23"
+      ],
+      "indice": "Le gamète a la moitié du nombre de la cellule du corps.",
+      "explication": "46 dans une cellule du corps, 23 dans un gamète : la méiose divise le nombre de chromosomes par deux.",
+      "verification": "46 / 2 = 23.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une mutation touche une cellule de la peau d'un adulte. Peut-elle être transmise à ses enfants ?",
+      "choix": [
+        "Non, seules les mutations des cellules qui donnent les gamètes sont transmises",
+        "Oui, toute mutation est transmise",
+        "Oui, car la peau contient des gamètes",
+        "Non, car la peau n'a pas d'ADN"
+      ],
+      "reponse": "Non, seules les mutations des cellules qui donnent les gamètes sont transmises",
+      "indice": "Qui transmet l'ADN aux enfants ?",
+      "explication": "Seul l'ADN des gamètes passe aux enfants. Une mutation dans une cellule de la peau reste dans cette cellule et ses descendantes.",
+      "verification": "Hérédité : transmission par les gamètes (C4 p. 112) ; une mutation somatique n'est pas transmise.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-B-014",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Toutes les mutations sont mauvaises pour l'individu.",
+      "reponse": false,
+      "chronoSecondes": 7,
+      "indice": "Beaucoup de mutations ne changent rien au caractère.",
+      "explication": "Une mutation peut ne rien changer, être défavorable ou, plus rarement, favorable. Elle crée de la diversité des allèles.",
+      "verification": "Mutations : au hasard, effets variés (sans effet, nuisible, avantageux) ; C4 p. 112.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-14",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel caractère s'explique uniquement par l'environnement ?",
+      "choix": [
+        "Une cicatrice au genou",
+        "La couleur naturelle des yeux",
+        "Le groupe sanguin",
+        "Le nombre de chromosomes"
+      ],
+      "reponse": "Une cicatrice au genou",
+      "indice": "Quel caractère n'existe pas à la naissance et vient d'un accident ?",
+      "explication": "Une cicatrice vient d'une blessure. Les autres caractères dépendent des gènes reçus.",
+      "verification": "Caractère acquis (environnement) : non héréditaire ; groupe sanguin : gène ; nombre de chromosomes : 46, génotype.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-B-016",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-SVT-14",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Quels caractères viennent des parents, quels caractères sont acquis ?",
+      "bacs": [
+        "Hérité des parents",
+        "Acquis pendant la vie"
+      ],
+      "cartes": [
+        {
+          "texte": "Groupe sanguin",
+          "bac": "Hérité des parents"
+        },
+        {
+          "texte": "Cicatrice après une chute",
+          "bac": "Acquis pendant la vie"
+        },
+        {
+          "texte": "Bronzage de l'été",
+          "bac": "Acquis pendant la vie"
+        },
+        {
+          "texte": "Les gènes reçus à la fécondation",
+          "bac": "Hérité des parents"
+        },
+        {
+          "texte": "Muscles gonflés par l'entraînement",
+          "bac": "Acquis pendant la vie"
+        }
+      ],
+      "indice": "Un caractère acquis ne modifie pas l'ADN des gamètes.",
+      "explication": "Le groupe sanguin et les gènes viennent des gamètes des parents ; cicatrice, bronzage et muscles viennent de ce que l'on vit.",
+      "verification": "Génotype (hérité) ; environnement (acquis, non transmis par les gamètes) ; C4 p. 112.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-B-017",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Une cellule du corps du chimpanzé a 48 chromosomes. Combien en a un de ses spermatozoïdes ?",
+      "reponse": "24",
+      "reponsesAcceptees": [
+        "24"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un spermatozoïde est un gamète.",
+      "explication": "Un gamète a la moitié des chromosomes d'une cellule du corps : 48 / 2 = 24.",
+      "verification": "48 / 2 = 24.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-B-018",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Écris ta réponse.",
+      "enonce": "La cellule-œuf d'une vache a 60 chromosomes. Combien de chromosomes l'ovule de la vache contenait-il ?",
+      "reponse": "30",
+      "reponsesAcceptees": [
+        "30"
+      ],
+      "clavier": "chiffres",
+      "indice": "La cellule-œuf = ovule + spermatozoïde, qui ont le même nombre de chromosomes.",
+      "explication": "60 = ovule + spermatozoïde, donc l'ovule en a 60 / 2 = 30.",
+      "verification": "30 + 30 = 60.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-B-019",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-13",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le groupe sanguin A et le groupe sanguin B sont deux gènes différents.",
+      "reponse": false,
+      "chronoSecondes": 7,
+      "indice": "Pense à « version d'un même gène ».",
+      "explication": "A et B sont deux allèles, c'est-à-dire deux versions du même gène.",
+      "verification": "Gène ABO : allèles A, B et O.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-14",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Deux hortensias identiques (boutures de la même plante) sont plantés dans deux sols différents. L'un fleurit en bleu, l'autre en rose. Comment l'expliquer ?",
+      "choix": [
+        "L'environnement (acidité du sol) agit sur le phénotype",
+        "Leurs ADN sont différents",
+        "Ils ont subi une mutation chacun",
+        "Les gamètes ont des chromosomes différents"
+      ],
+      "reponse": "L'environnement (acidité du sol) agit sur le phénotype",
+      "indice": "Les deux plantes ont le même génotype : cherche ce qui change.",
+      "explication": "Une bouture a le même ADN que la plante d'origine ; seule la couleur des fleurs change selon l'acidité du sol (plus bleue en sol acide).",
+      "verification": "Même génotype + milieu différent -> phénotypes différents ; hortensia bleu en sol acide (aluminium disponible).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-13",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « L'organisme pluricellulaire »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle forme a la molécule d'ADN ?",
+      "choix": [
+        "Une double hélice",
+        "Une sphère pleine",
+        "Un cube",
+        "Un simple fil droit"
+      ],
+      "reponse": "Une double hélice",
+      "indice": "Pense à un escalier en colimaçon fait de deux brins.",
+      "explication": "L'ADN est formé de deux brins enroulés l'un autour de l'autre : une double hélice.",
+      "verification": "Structure de l'ADN : double hélice (2de).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-13",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « L'organisme pluricellulaire »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "De quoi un brin d'ADN est-il une suite ?",
+      "choix": [
+        "De nucléotides",
+        "De chromosomes",
+        "De cellules",
+        "De gamètes"
+      ],
+      "reponse": "De nucléotides",
+      "indice": "Ce mot commence par « nu » : ce sont les « briques » de l'ADN.",
+      "explication": "Un brin d'ADN est une longue suite de nucléotides, qui portent chacun une base.",
+      "verification": "ADN = polymère de nucléotides (2de).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-13",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « L'organisme pluricellulaire »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelles sont les quatre bases de l'ADN ?",
+      "choix": [
+        "A, T, C, G",
+        "A, B, O, G",
+        "X, Y, C, T",
+        "A, T, U, G"
+      ],
+      "reponse": "A, T, C, G",
+      "indice": "Les initiales d'adénine, thymine, cytosine, guanine.",
+      "explication": "Les quatre bases sont A (adénine), T (thymine), C (cytosine) et G (guanine).",
+      "verification": "Bases de l'ADN : A, T, C, G ; la base U (uracile) est dans l'ARN, pas dans l'ADN.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-F-004",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-SVT-13",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « L'organisme pluricellulaire »",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque base à la base qui lui est complémentaire.",
+      "paires": [
+        [
+          "A",
+          "T"
+        ],
+        [
+          "T",
+          "A"
+        ],
+        [
+          "C",
+          "G"
+        ],
+        [
+          "G",
+          "C"
+        ]
+      ],
+      "indice": "A va avec T ; C va avec G.",
+      "explication": "Dans la double hélice, A est toujours en face de T, et C toujours en face de G : ce sont des bases complémentaires.",
+      "verification": "Complémentarité : A-T, C-G (2de).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-SVT-13",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « L'organisme pluricellulaire »",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la séquence.",
+      "enonce": "Un brin d'ADN a pour séquence ATTCGA. Quelle est la séquence du brin complémentaire ? (écris les lettres sans espace)",
+      "reponse": "TAAGCT",
+      "reponsesAcceptees": [
+        "TAAGCT",
+        "taagct"
+      ],
+      "clavier": "lettres",
+      "indice": "A devient T, T devient A, C devient G, G devient C.",
+      "explication": "A->T, T->A, T->A, C->G, G->C, A->T : TAAGCT.",
+      "verification": "ATTCGA : A->T, T->A, T->A, C->G, G->C, A->T = TAAGCT.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-F-006",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-SVT-13",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « L'organisme pluricellulaire »",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la séquence.",
+      "enonce": "Un brin d'ADN a pour séquence GGCATC. Quelle est la séquence du brin complémentaire ? (écris les lettres sans espace)",
+      "reponse": "CCGTAG",
+      "reponsesAcceptees": [
+        "CCGTAG",
+        "ccgtag"
+      ],
+      "clavier": "lettres",
+      "indice": "Remplace chaque lettre par sa complémentaire, dans le même ordre.",
+      "explication": "G->C, G->C, C->G, A->T, T->A, C->G : CCGTAG.",
+      "verification": "GGCATC -> CCGTAG.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-F-007",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-SVT-13",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « L'organisme pluricellulaire »",
+      "notionSuperieure": "2de",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Dans une molécule d'ADN double brin, 30 % des bases sont des A. Quel pourcentage de bases sont des T ?",
+      "reponse": "30",
+      "reponsesAcceptees": [
+        "30"
+      ],
+      "clavier": "chiffres",
+      "indice": "Chaque A est en face d'un T.",
+      "explication": "Comme A s'apparie toujours avec T, il y a autant de T que de A : 30 %.",
+      "verification": "A-T : %T = %A = 30.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-F-008",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-SVT-13",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « L'organisme pluricellulaire »",
+      "notionSuperieure": "2de",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Dans une molécule d'ADN double brin, 20 % des bases sont des A. Quel pourcentage de bases sont des C ?",
+      "reponse": "30",
+      "reponsesAcceptees": [
+        "30"
+      ],
+      "clavier": "chiffres",
+      "indice": "Si A = 20 %, que vaut T ? Que reste-t-il pour C et G ?",
+      "explication": "T = 20 % aussi, donc A + T = 40 %. Il reste 60 % pour C + G, à parts égales : C = 30 %.",
+      "verification": "100 - (20 + 20) = 60 ; 60 / 2 = 30.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-F-009",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-SVT-13",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « L'organisme pluricellulaire »",
+      "notionSuperieure": "2de",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Un fragment d'ADN a 10 paires de nucléotides. Combien de nucléotides compte-t-il en tout ?",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "indice": "Chaque paire est formée de deux nucléotides.",
+      "explication": "10 paires x 2 nucléotides = 20 nucléotides.",
+      "verification": "10 x 2 = 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-F-010",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "3E-SVT-13",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « L'organisme pluricellulaire »",
+      "notionSuperieure": "2de",
+      "consigne": "Range du plus petit au plus grand.",
+      "ordre": [
+        "Un nucléotide",
+        "Un gène",
+        "Un chromosome",
+        "Le noyau"
+      ],
+      "indice": "Un gène contient plusieurs nucléotides ; un chromosome contient plusieurs gènes.",
+      "explication": "Nucléotide < gène (suite de nucléotides) < chromosome (porte des gènes) < noyau (contient les chromosomes).",
+      "verification": "Emboîtement : nucléotide, gène, chromosome, noyau (2de et C4 p. 112).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-F-011",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-13",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « L'organisme pluricellulaire »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans l'ADN, la base A s'associe à la base C.",
+      "reponse": false,
+      "indice": "A a un seul partenaire : T.",
+      "explication": "A s'associe à T ; C s'associe à G.",
+      "verification": "Complémentarité A-T, C-G.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-13",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « L'organisme pluricellulaire »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu'est-ce qui distingue un gène d'un autre gène ?",
+      "choix": [
+        "La séquence de ses nucléotides",
+        "La couleur de ses chromosomes",
+        "Le nombre de cellules qui le portent",
+        "L'ordre dans lequel les cellules se divisent"
+      ],
+      "reponse": "La séquence de ses nucléotides",
+      "indice": "Pense à des mots différents écrits avec les mêmes quatre lettres.",
+      "explication": "Chaque gène a sa propre suite de nucléotides (A, T, C, G), qui forme son information.",
+      "verification": "Information génétique = séquence de nucléotides (2de).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-13",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « L'organisme pluricellulaire »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Au niveau de l'ADN, qu'est-ce qu'une mutation ?",
+      "choix": [
+        "Un changement dans la séquence des nucléotides",
+        "Un nouveau chromosome",
+        "Une division du noyau",
+        "La perte de toutes les bases A"
+      ],
+      "reponse": "Un changement dans la séquence des nucléotides",
+      "indice": "Une lettre du « texte » de l'ADN peut changer.",
+      "explication": "Une mutation modifie la séquence : par exemple, un nucléotide remplacé par un autre (C par T).",
+      "verification": "Mutation = modification de la séquence de l'ADN (2de ; C4 p. 112).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-F-016",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "3E-SVT-13",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « L'organisme pluricellulaire »",
+      "notionSuperieure": "2de",
+      "consigne": "Complète le texte avec les bonnes étiquettes.",
+      "texte": "L'ADN est formé de deux brins enroulés en ___. Chaque brin est une suite de ___. La base A s'associe toujours à la base ___.",
+      "etiquettes": [
+        "double hélice",
+        "nucléotides",
+        "T",
+        "C",
+        "gamètes"
+      ],
+      "reponses": [
+        "double hélice",
+        "nucléotides",
+        "T"
+      ],
+      "indice": "A a un seul partenaire, et ce n'est pas C.",
+      "explication": "Double hélice, nucléotides, et A s'associe à T.",
+      "verification": "ADN : double hélice de nucléotides ; A-T (2de).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-F-017",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-SVT-13",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « L'organisme pluricellulaire »",
+      "notionSuperieure": "2de",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Un brin d'ADN a pour séquence ATTGCCA. Combien de T le brin complémentaire contient-il ?",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un T apparaît en face de chaque A du premier brin.",
+      "explication": "Le brin complémentaire est TAACGGT : il contient 2 T, autant que le premier brin a de A.",
+      "verification": "ATTGCCA -> TAACGGT : T en 1re et 7e position = 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-F-019",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-SVT-13",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « L'organisme pluricellulaire »",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque mot à sa définition.",
+      "paires": [
+        [
+          "Nucléotide",
+          "Brique élémentaire de l'ADN"
+        ],
+        [
+          "Gène",
+          "Portion d'ADN liée à un caractère"
+        ],
+        [
+          "Chromosome",
+          "Molécule d'ADN très enroulée"
+        ],
+        [
+          "Allèle",
+          "Version d'un même gène"
+        ]
+      ],
+      "indice": "Le plus petit élément est le nucléotide.",
+      "explication": "Nucléotide : brique de l'ADN ; gène : portion d'ADN ; chromosome : ADN enroulé ; allèle : version d'un gène.",
+      "verification": "Définitions du programme de cycle 4 (C4 p. 112) complétées par 2de.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P06-F-020",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-13",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « L'organisme pluricellulaire »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel est le brin complémentaire de ATG ?",
+      "choix": [
+        "TAC",
+        "ATG",
+        "CAT",
+        "TTG"
+      ],
+      "reponse": "TAC",
+      "indice": "Remplace chaque lettre : A par T, T par A, G par C.",
+      "explication": "A->T, T->A, G->C : TAC.",
+      "verification": "ATG -> TAC.",
+      "statut": "relu"
+    }
+  ]
+}

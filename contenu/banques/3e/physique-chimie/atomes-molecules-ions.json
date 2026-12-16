@@ -1,0 +1,1250 @@
+{
+  "plateau": {
+    "id": "3e-physique-chimie-atomes-molecules-ions",
+    "titre": "Atomes, molécules, ions",
+    "niveau": "3e",
+    "matiere": "physique-chimie",
+    "attendus": [
+      "3E-PC-09",
+      "3E-PC-10",
+      "3E-PC-13"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-PC-P03-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Où se trouvent les électrons d'un atome ?",
+      "choix": [
+        "Autour du noyau",
+        "Dans le noyau",
+        "Dans les protons",
+        "Collés aux neutrons"
+      ],
+      "reponse": "Autour du noyau",
+      "indice": "Le noyau est au centre ; les électrons ne sont pas avec lui.",
+      "explication": "Les électrons se déplacent autour du noyau. Le noyau, lui, contient les protons et les neutrons.",
+      "verification": "Modèle de l'atome du cycle 4 : noyau (protons, neutrons) entouré d'électrons.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que contient le noyau d'un atome ?",
+      "choix": [
+        "Des protons et des électrons",
+        "Des neutrons et des électrons",
+        "Des protons et des neutrons",
+        "Uniquement des électrons"
+      ],
+      "reponse": "Des protons et des neutrons",
+      "indice": "Les électrons ne sont pas dans le noyau.",
+      "explication": "Le noyau est formé de protons et de neutrons (les nucléons). Les électrons tournent autour.",
+      "verification": "Structure du noyau : nucléons = protons + neutrons.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un atome est électriquement neutre.",
+      "reponse": true,
+      "indice": "Compare le nombre de charges positives et de charges négatives.",
+      "explication": "Un atome a autant de protons (charge positive) que d'électrons (charge négative) : les charges se compensent.",
+      "verification": "Nombre de protons = nombre d'électrons, charges opposées de même valeur : total nul.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-N-004",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'électron a une charge électrique positive.",
+      "reponse": false,
+      "indice": "Compare avec la charge du proton.",
+      "explication": "L'électron porte une charge négative. C'est le proton qui est positif.",
+      "verification": "Électron : charge négative (−e) ; proton : positive (+e) ; neutron : nulle.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle est la charge électrique d'un proton ?",
+      "choix": [
+        "Négative",
+        "Positive",
+        "Nulle"
+      ],
+      "reponse": "Positive",
+      "indice": "Le noyau, qui contient les protons, est chargé.",
+      "explication": "Le proton porte une charge positive, égale et opposée à celle de l'électron.",
+      "verification": "Proton : +e ; électron : −e ; neutron : 0.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-N-006",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris le nombre demandé.",
+      "enonce": "Un atome de carbone a 6 protons. Combien a-t-il d'électrons ?",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un atome est neutre.",
+      "explication": "L'atome est neutre : il a autant d'électrons que de protons, donc 6.",
+      "verification": "Neutralité : nombre d'électrons = nombre de protons = 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-N-007",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris le nombre demandé.",
+      "enonce": "Un atome de sodium a 11 électrons. Combien a-t-il de protons ?",
+      "reponse": "11",
+      "reponsesAcceptees": [
+        "11"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un atome est neutre.",
+      "explication": "Atome neutre : autant de protons que d'électrons, donc 11 protons.",
+      "verification": "Nombre de protons = nombre d'électrons = 11 (Z du sodium = 11).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-09",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Lis la formule.",
+      "enonce": "Que contient une molécule d'eau, de formule H₂O ?",
+      "choix": [
+        "2 atomes d'hydrogène et 1 atome d'oxygène",
+        "1 atome d'hydrogène et 2 atomes d'oxygène",
+        "2 atomes d'hydrogène et 2 atomes d'oxygène",
+        "1 atome d'hydrogène et 1 atome d'oxygène"
+      ],
+      "reponse": "2 atomes d'hydrogène et 1 atome d'oxygène",
+      "indice": "Le petit chiffre se rapporte à l'atome écrit juste avant lui ; sans chiffre, il y a 1 atome.",
+      "explication": "Dans H₂O, l'indice 2 concerne H : 2 atomes d'hydrogène. O n'a pas d'indice : 1 atome d'oxygène.",
+      "verification": "H₂O : 2 H + 1 O.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-09",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris le nombre demandé.",
+      "enonce": "Combien d'atomes y a-t-il au total dans une molécule de dioxyde de carbone, CO₂ ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne les atomes de chaque sorte (sans indice = 1).",
+      "explication": "CO₂ : 1 atome de carbone et 2 atomes d'oxygène, soit 1 + 2 = 3 atomes.",
+      "verification": "1 (C) + 2 (O) = 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-N-010",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-09",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris le nombre demandé.",
+      "enonce": "Combien d'atomes y a-t-il au total dans une molécule de méthane, CH₄ ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne les atomes de chaque sorte (sans indice = 1).",
+      "explication": "CH₄ : 1 atome de carbone et 4 atomes d'hydrogène, soit 1 + 4 = 5 atomes.",
+      "verification": "1 (C) + 4 (H) = 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-N-011",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-PC-10",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Relie chaque symbole à son nom.",
+      "paires": [
+        [
+          "H",
+          "hydrogène"
+        ],
+        [
+          "C",
+          "carbone"
+        ],
+        [
+          "O",
+          "oxygène"
+        ],
+        [
+          "N",
+          "azote"
+        ],
+        [
+          "Na",
+          "sodium"
+        ],
+        [
+          "Cl",
+          "chlore"
+        ]
+      ],
+      "indice": "Le symbole est souvent la première lettre du nom, parfois du nom latin (sodium : Natrium).",
+      "explication": "H : hydrogène ; C : carbone ; O : oxygène ; N : azote ; Na : sodium ; Cl : chlore.",
+      "verification": "Classification périodique : H (Z = 1), C (6), N (7), O (8), Na (11), Cl (17).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-N-012",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-PC-09",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Relie chaque formule à son nom.",
+      "paires": [
+        [
+          "O₂",
+          "dioxygène"
+        ],
+        [
+          "H₂",
+          "dihydrogène"
+        ],
+        [
+          "N₂",
+          "diazote"
+        ],
+        [
+          "H₂O",
+          "eau"
+        ],
+        [
+          "CO₂",
+          "dioxyde de carbone"
+        ],
+        [
+          "CH₄",
+          "méthane"
+        ]
+      ],
+      "indice": "« di- » indique deux atomes identiques dans la molécule.",
+      "explication": "O₂ : dioxygène ; H₂ : dihydrogène ; N₂ : diazote ; H₂O : eau ; CO₂ : dioxyde de carbone ; CH₄ : méthane.",
+      "verification": "Formules du programme du cycle 4 (O₂, H₂, N₂, H₂O, CO₂, CH₄).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-N-013",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-PC-09",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Que représente chaque écriture pour une seule entité ? Classe-les.",
+      "enonce": "Atome, molécule ou ion ?",
+      "bacs": [
+        "Atome",
+        "Molécule",
+        "Ion"
+      ],
+      "cartes": [
+        {
+          "texte": "C",
+          "bac": "Atome"
+        },
+        {
+          "texte": "Fe",
+          "bac": "Atome"
+        },
+        {
+          "texte": "H₂O",
+          "bac": "Molécule"
+        },
+        {
+          "texte": "CO₂",
+          "bac": "Molécule"
+        },
+        {
+          "texte": "Na⁺",
+          "bac": "Ion"
+        },
+        {
+          "texte": "Cl⁻",
+          "bac": "Ion"
+        }
+      ],
+      "indice": "Un ion porte une charge (+ ou −) ; une molécule est faite de plusieurs atomes liés.",
+      "explication": "C et Fe : un seul atome. H₂O et CO₂ : plusieurs atomes liés, donc des molécules. Na⁺ et Cl⁻ : atomes chargés, donc des ions.",
+      "verification": "Atome : un symbole seul ; molécule : plusieurs atomes ; ion : charge écrite en exposant.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-10",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que représente le numéro atomique Z d'un atome ?",
+      "choix": [
+        "Son nombre de neutrons",
+        "Son nombre de protons",
+        "Sa masse en grammes",
+        "Le nombre d'atomes dans la molécule"
+      ],
+      "reponse": "Son nombre de protons",
+      "indice": "Il ne change jamais pour un même élément chimique.",
+      "explication": "Z est le nombre de protons du noyau ; c'est aussi le nombre d'électrons de l'atome neutre.",
+      "verification": "Définition du numéro atomique : nombre de protons.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-10",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel est le symbole chimique du fer ?",
+      "choix": [
+        "F",
+        "Fr",
+        "Fe",
+        "Pb"
+      ],
+      "reponse": "Fe",
+      "indice": "Il s'écrit avec deux lettres, la première en majuscule.",
+      "explication": "Le fer a pour symbole Fe (Z = 26). F est le fluor, Fr le francium, Pb le plomb.",
+      "verification": "Classification périodique : Fe (Z = 26).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-10",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel est le symbole chimique du sodium ?",
+      "choix": [
+        "N",
+        "So",
+        "S",
+        "Na"
+      ],
+      "reponse": "Na",
+      "indice": "Il vient du nom latin « natrium ».",
+      "explication": "Le sodium a pour symbole Na (Z = 11). N est l'azote, S le soufre ; « So » n'est pas un symbole.",
+      "verification": "Classification périodique : Na (Z = 11).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le noyau d'un atome est chargé positivement.",
+      "reponse": true,
+      "indice": "Qui est dans le noyau : les protons, les neutrons ou les deux ?",
+      "explication": "Le noyau contient des protons (charge +) et des neutrons (charge nulle) : il est donc positif.",
+      "verification": "Charge du noyau = Z × (+e) > 0.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-N-018",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Complète avec les bons mots.",
+      "texte": "Un atome est formé d'un ___ chargé positivement, autour duquel se déplacent des ___ chargés négativement.",
+      "etiquettes": [
+        "noyau",
+        "électrons",
+        "neutrons",
+        "protons"
+      ],
+      "reponses": [
+        "noyau",
+        "électrons"
+      ],
+      "indice": "Le premier mot est au centre, le second tourne autour.",
+      "explication": "Le noyau, positif, est au centre ; les électrons, négatifs, se déplacent autour.",
+      "verification": "Modèle de l'atome : noyau (+) et électrons (−).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-09",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Lis la formule.",
+      "enonce": "Que contient une molécule de protoxyde d'azote, de formule N₂O ?",
+      "choix": [
+        "1 atome d'azote et 2 atomes d'oxygène",
+        "2 atomes d'azote et 1 atome d'oxygène",
+        "2 atomes d'azote et 2 atomes d'oxygène",
+        "1 atome d'azote et 1 atome d'oxygène"
+      ],
+      "reponse": "2 atomes d'azote et 1 atome d'oxygène",
+      "indice": "N est le symbole de l'azote.",
+      "explication": "N₂O : l'indice 2 concerne N, donc 2 atomes d'azote ; O sans indice : 1 atome d'oxygène.",
+      "verification": "N₂O : 2 N + 1 O (3 atomes).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-N-020",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-09",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une molécule de dioxyde de carbone (CO₂) contient 2 atomes de carbone.",
+      "reponse": false,
+      "indice": "L'indice 2 se rapporte à l'atome écrit juste avant lui.",
+      "explication": "CO₂ : 1 atome de carbone et 2 atomes d'oxygène. Le 2 concerne l'oxygène.",
+      "verification": "CO₂ : C sans indice = 1 ; O₂ = 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris le nombre demandé.",
+      "enonce": "L'ion sodium Na⁺ vient d'un atome qui a 11 protons. Combien d'électrons a l'ion Na⁺ ?",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "indice": "Une charge + signifie qu'il manque des électrons.",
+      "explication": "Na⁺ a perdu 1 électron : 11 − 1 = 10 électrons.",
+      "verification": "Électrons = Z − charge = 11 − 1 = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Calcule.",
+      "enonce": "L'ion chlorure Cl⁻ vient d'un atome qui a 17 protons. Combien d'électrons a l'ion Cl⁻ ?",
+      "choix": [
+        "16",
+        "17",
+        "18",
+        "19"
+      ],
+      "reponse": "18",
+      "indice": "Une charge − signifie qu'il y a des électrons en trop.",
+      "explication": "Cl⁻ a gagné 1 électron : 17 + 1 = 18 électrons.",
+      "verification": "Électrons = Z − charge = 17 − (−1) = 18.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris le nombre demandé.",
+      "enonce": "L'ion magnésium Mg²⁺ vient d'un atome qui a 12 protons. Combien d'électrons a l'ion Mg²⁺ ?",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "indice": "Une charge 2+ signifie que 2 électrons ont été perdus.",
+      "explication": "Mg²⁺ a perdu 2 électrons : 12 − 2 = 10 électrons.",
+      "verification": "Électrons = Z − charge = 12 − 2 = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris le nombre demandé.",
+      "enonce": "L'ion calcium Ca²⁺ vient d'un atome qui a 20 protons. Combien d'électrons a l'ion Ca²⁺ ?",
+      "reponse": "18",
+      "reponsesAcceptees": [
+        "18"
+      ],
+      "clavier": "chiffres",
+      "indice": "Une charge 2+ signifie que 2 électrons ont été perdus.",
+      "explication": "Ca²⁺ a perdu 2 électrons : 20 − 2 = 18 électrons.",
+      "verification": "Électrons = Z − charge = 20 − 2 = 18.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris le nombre demandé.",
+      "enonce": "L'ion aluminium Al³⁺ vient d'un atome qui a 13 protons. Combien d'électrons a l'ion Al³⁺ ?",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "indice": "Une charge 3+ signifie que 3 électrons ont été perdus.",
+      "explication": "Al³⁺ a perdu 3 électrons : 13 − 3 = 10 électrons.",
+      "verification": "Électrons = Z − charge = 13 − 3 = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris le nombre demandé.",
+      "enonce": "L'ion cuivre Cu²⁺ vient d'un atome qui a 29 protons. Combien d'électrons a l'ion Cu²⁺ ?",
+      "reponse": "27",
+      "reponsesAcceptees": [
+        "27"
+      ],
+      "clavier": "chiffres",
+      "indice": "Une charge 2+ signifie que 2 électrons ont été perdus.",
+      "explication": "Cu²⁺ a perdu 2 électrons : 29 − 2 = 27 électrons.",
+      "verification": "Électrons = Z − charge = 29 − 2 = 27.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Calcule.",
+      "enonce": "L'ion oxyde O²⁻ vient d'un atome qui a 8 protons. Combien d'électrons a l'ion O²⁻ ?",
+      "choix": [
+        "6",
+        "10",
+        "8",
+        "12"
+      ],
+      "reponse": "10",
+      "indice": "Une charge 2− signifie que 2 électrons ont été gagnés.",
+      "explication": "O²⁻ a gagné 2 électrons : 8 + 2 = 10 électrons.",
+      "verification": "Électrons = Z − charge = 8 − (−2) = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Calcule.",
+      "enonce": "L'ion potassium K⁺ vient d'un atome qui a 19 protons. Combien d'électrons a l'ion K⁺ ?",
+      "choix": [
+        "18",
+        "17",
+        "19",
+        "20"
+      ],
+      "reponse": "18",
+      "indice": "Une charge + signifie qu'il manque un électron.",
+      "explication": "K⁺ a perdu 1 électron : 19 − 1 = 18 électrons.",
+      "verification": "Électrons = Z − charge = 19 − 1 = 18.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-B-009",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Relie chaque ion à son nombre d'électrons. (Z est le numéro atomique : le nombre de protons de l'atome.)",
+      "paires": [
+        [
+          "Na⁺ (Z = 11)",
+          "10 électrons"
+        ],
+        [
+          "Cl⁻ (Z = 17)",
+          "18 électrons"
+        ],
+        [
+          "Cu²⁺ (Z = 29)",
+          "27 électrons"
+        ],
+        [
+          "Fe³⁺ (Z = 26)",
+          "23 électrons"
+        ],
+        [
+          "Zn²⁺ (Z = 30)",
+          "28 électrons"
+        ]
+      ],
+      "indice": "Électrons = Z − charge (une charge − se retranche comme un nombre négatif).",
+      "explication": "Na⁺ : 11 − 1 = 10. Cl⁻ : 17 + 1 = 18. Cu²⁺ : 29 − 2 = 27. Fe³⁺ : 26 − 3 = 23. Zn²⁺ : 30 − 2 = 28.",
+      "verification": "11 − 1 = 10 ; 17 − (−1) = 18 ; 29 − 2 = 27 ; 26 − 3 = 23 ; 30 − 2 = 28.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Calcule.",
+      "enonce": "L'ion zinc Zn²⁺ vient d'un atome qui a 30 protons. Combien d'électrons a l'ion Zn²⁺ ?",
+      "choix": [
+        "28",
+        "30",
+        "32",
+        "2"
+      ],
+      "reponse": "28",
+      "indice": "Une charge 2+ signifie que 2 électrons ont été perdus.",
+      "explication": "Zn²⁺ a perdu 2 électrons : 30 − 2 = 28 électrons.",
+      "verification": "Électrons = Z − charge = 30 − 2 = 28.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que s'est-il passé pour que l'atome de sodium devienne l'ion Na⁺ ?",
+      "choix": [
+        "Il a gagné 1 électron",
+        "Il a perdu 1 proton",
+        "Il a gagné 1 proton",
+        "Il a perdu 1 électron"
+      ],
+      "reponse": "Il a perdu 1 électron",
+      "indice": "Les protons restent dans le noyau ; seuls les électrons changent.",
+      "explication": "Un ion positif a perdu des électrons. Na⁺ a perdu 1 électron ; son noyau n'a pas changé.",
+      "verification": "Charge = protons − électrons = 11 − 10 = +1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que s'est-il passé pour que l'atome de chlore devienne l'ion Cl⁻ ?",
+      "choix": [
+        "Il a perdu 1 électron",
+        "Il a gagné 1 proton",
+        "Il a gagné 1 électron",
+        "Il a perdu 1 proton"
+      ],
+      "reponse": "Il a gagné 1 électron",
+      "indice": "Un ion négatif a plus de charges négatives que de positives.",
+      "explication": "Cl⁻ a gagné 1 électron : 18 électrons pour 17 protons, donc une charge de −1.",
+      "verification": "Charge = 17 − 18 = −1.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ? (Z est le numéro atomique : le nombre de protons de l'atome.)",
+      "enonce": "L'ion Mg²⁺ (Z = 12) a plus d'électrons que de protons.",
+      "reponse": false,
+      "indice": "Une charge positive : qui est en excès, les protons ou les électrons ?",
+      "explication": "Mg²⁺ a 12 protons et 10 électrons : il a moins d'électrons que de protons, d'où sa charge positive.",
+      "verification": "12 − 10 = +2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-B-014",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Classe chaque ion.",
+      "enonce": "Ion positif ou ion négatif ?",
+      "bacs": [
+        "Ion positif",
+        "Ion négatif"
+      ],
+      "cartes": [
+        {
+          "texte": "Na⁺",
+          "bac": "Ion positif"
+        },
+        {
+          "texte": "K⁺",
+          "bac": "Ion positif"
+        },
+        {
+          "texte": "Ca²⁺",
+          "bac": "Ion positif"
+        },
+        {
+          "texte": "Cl⁻",
+          "bac": "Ion négatif"
+        },
+        {
+          "texte": "O²⁻",
+          "bac": "Ion négatif"
+        },
+        {
+          "texte": "F⁻",
+          "bac": "Ion négatif"
+        }
+      ],
+      "indice": "Regarde le signe de la charge en exposant.",
+      "explication": "Na⁺, K⁺ et Ca²⁺ ont perdu des électrons (positifs). Cl⁻, O²⁻ et F⁻ en ont gagné (négatifs).",
+      "verification": "Signe de la charge affiché en exposant.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse. (Z est le numéro atomique : le nombre de protons de l'atome.)",
+      "enonce": "Combien de protons a l'ion Cu²⁺, formé à partir d'un atome de cuivre (Z = 29) ?",
+      "choix": [
+        "27",
+        "29",
+        "31",
+        "2"
+      ],
+      "reponse": "29",
+      "indice": "Devenir un ion ne touche pas au noyau.",
+      "explication": "Un atome devient un ion en perdant ou gagnant des électrons ; le nombre de protons reste égal à Z, soit 29.",
+      "verification": "Protons = Z = 29 (27 électrons).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-B-016",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Quand un atome devient un ion, son noyau ne change pas.",
+      "reponse": true,
+      "indice": "Seul ce qui tourne autour du noyau est concerné.",
+      "explication": "La formation d'un ion fait varier le nombre d'électrons seulement ; protons et neutrons restent les mêmes.",
+      "verification": "Ion monoatomique : même noyau, nombre d'électrons modifié.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le diamètre d'un atome est environ 10⁻¹⁰ m, celui de son noyau environ 10⁻¹⁵ m. L'atome est environ…",
+      "choix": [
+        "10 fois plus grand que son noyau",
+        "1 000 fois plus grand que son noyau",
+        "100 000 fois plus grand que son noyau",
+        "10 millions de fois plus grand que son noyau"
+      ],
+      "reponse": "100 000 fois plus grand que son noyau",
+      "indice": "Divise 10⁻¹⁰ par 10⁻¹⁵ : soustrais les exposants.",
+      "explication": "10⁻¹⁰ ÷ 10⁻¹⁵ = 10⁵ = 100 000. Le noyau est minuscule par rapport à l'atome, le reste est du vide.",
+      "verification": "−10 − (−15) = 5, donc 10⁵ = 100 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Où se trouve presque toute la masse d'un atome ?",
+      "choix": [
+        "Dans le noyau",
+        "Dans les électrons",
+        "Répartie également entre noyau et électrons",
+        "Dans le vide autour du noyau"
+      ],
+      "reponse": "Dans le noyau",
+      "indice": "Un proton pèse environ 1 800 fois plus qu'un électron.",
+      "explication": "Les protons et les neutrons sont environ 1 800 fois plus lourds qu'un électron : la masse de l'atome est quasi celle de son noyau.",
+      "verification": "Masse du proton ≈ masse du neutron ≈ 1 800 × masse de l'électron.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris le nombre demandé. (Z est le numéro atomique : le nombre de protons de l'atome.)",
+      "enonce": "Combien d'électrons y a-t-il dans une molécule d'eau H₂O ? (hydrogène : Z = 1 ; oxygène : Z = 8)",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "indice": "La molécule est neutre ; additionne les électrons de chaque atome.",
+      "explication": "2 atomes d'hydrogène à 1 électron et 1 atome d'oxygène à 8 électrons : 2 × 1 + 8 = 10.",
+      "verification": "2 × 1 + 1 × 8 = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-B-020",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+      "consigne": "Écris le nombre demandé. (Z est le numéro atomique : le nombre de protons de l'atome.)",
+      "enonce": "Combien d'électrons y a-t-il dans une molécule de dioxyde de carbone CO₂ ? (carbone : Z = 6 ; oxygène : Z = 8)",
+      "reponse": "22",
+      "reponsesAcceptees": [
+        "22"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne les électrons de chaque atome de la molécule.",
+      "explication": "1 atome de carbone à 6 électrons et 2 atomes d'oxygène à 8 électrons : 6 + 2 × 8 = 22.",
+      "verification": "6 + 2 × 8 = 22.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P03-F-001",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le nombre demandé.",
+      "enonce": "Un noyau de carbone compte 12 nucléons (A = 12) et 6 protons (Z = 6). Combien a-t-il de neutrons ?",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Nucléons = protons + neutrons.",
+      "explication": "Neutrons = A − Z = 12 − 6 = 6.",
+      "verification": "12 − 6 = 6.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P03-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le nombre demandé.",
+      "enonce": "Un noyau de sodium compte 23 nucléons (A = 23) et 11 protons (Z = 11). Combien a-t-il de neutrons ?",
+      "reponse": "12",
+      "reponsesAcceptees": [
+        "12"
+      ],
+      "clavier": "chiffres",
+      "indice": "Nucléons = protons + neutrons.",
+      "explication": "Neutrons = A − Z = 23 − 11 = 12.",
+      "verification": "23 − 11 = 12.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P03-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le nombre demandé.",
+      "enonce": "Un noyau de chlore compte 35 nucléons (A = 35) et 17 protons (Z = 17). Combien a-t-il de neutrons ?",
+      "reponse": "18",
+      "reponsesAcceptees": [
+        "18"
+      ],
+      "clavier": "chiffres",
+      "indice": "Nucléons = protons + neutrons.",
+      "explication": "Neutrons = A − Z = 35 − 17 = 18.",
+      "verification": "35 − 17 = 18.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P03-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le nombre demandé.",
+      "enonce": "Un noyau de fer compte 56 nucléons (A = 56) et 26 protons (Z = 26). Combien a-t-il de neutrons ?",
+      "reponse": "30",
+      "reponsesAcceptees": [
+        "30"
+      ],
+      "clavier": "chiffres",
+      "indice": "Nucléons = protons + neutrons.",
+      "explication": "Neutrons = A − Z = 56 − 26 = 30.",
+      "verification": "56 − 26 = 30.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P03-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le nombre demandé.",
+      "enonce": "Le carbone 14 est un noyau de carbone (Z = 6) qui compte 14 nucléons. Combien a-t-il de neutrons ?",
+      "reponse": "8",
+      "reponsesAcceptees": [
+        "8"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le nombre de protons est fixé par l'élément : 6.",
+      "explication": "Neutrons = A − Z = 14 − 6 = 8.",
+      "verification": "14 − 6 = 8.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P03-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que sont des isotopes ?",
+      "choix": [
+        "Des noyaux qui ont le même nombre de neutrons mais un nombre de protons différent",
+        "Des noyaux qui ont le même nombre de protons mais un nombre de neutrons différent",
+        "Des atomes qui ont des numéros atomiques différents",
+        "Un atome et l'ion qui en dérive"
+      ],
+      "reponse": "Des noyaux qui ont le même nombre de protons mais un nombre de neutrons différent",
+      "indice": "Le numéro atomique Z définit l'élément chimique.",
+      "explication": "Les isotopes d'un même élément ont le même Z, donc le même nombre de protons, mais des nombres de neutrons (et de nucléons) différents.",
+      "verification": "Isotopes : même Z, A différent.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P03-F-007",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le carbone 12 (A = 12) et le carbone 14 (A = 14) sont deux isotopes, car tous deux ont Z = 6.",
+      "reponse": true,
+      "indice": "Compare Z, puis A.",
+      "explication": "Même Z = 6 (même élément), A différent (12 et 14, donc 6 et 8 neutrons) : ce sont des isotopes.",
+      "verification": "Même Z, A différent.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P03-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle est la configuration électronique de l'atome de sodium (Z = 11) ?",
+      "choix": [
+        "1s² 2s² 2p⁶ 3s²",
+        "1s² 2s² 2p⁵ 3s²",
+        "1s² 2s² 2p⁶ 3s¹",
+        "1s² 2s² 2p⁶ 3p¹"
+      ],
+      "reponse": "1s² 2s² 2p⁶ 3s¹",
+      "indice": "Additionne les électrons écrits : il en faut 11, et on remplit 1s, 2s, 2p, 3s dans cet ordre.",
+      "explication": "On remplit 1s (2), 2s (2), 2p (6) : 10 électrons ; le 11e va en 3s : 1s² 2s² 2p⁶ 3s¹.",
+      "verification": "2 + 2 + 6 + 1 = 11.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P03-F-009",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-10",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le nombre demandé.",
+      "enonce": "Combien d'électrons de valence a l'atome de sodium (1s² 2s² 2p⁶ 3s¹) ?",
+      "reponse": "1",
+      "reponsesAcceptees": [
+        "1"
+      ],
+      "clavier": "chiffres",
+      "indice": "Les électrons de valence sont ceux de la dernière couche, la plus éloignée du noyau.",
+      "explication": "La couche externe est n = 3 : 3s¹, soit 1 électron de valence.",
+      "verification": "Couche n = 3 : 1 électron.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P03-F-010",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-10",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le nombre demandé.",
+      "enonce": "Combien d'électrons de valence a l'atome de chlore (1s² 2s² 2p⁶ 3s² 3p⁵) ?",
+      "reponse": "7",
+      "reponsesAcceptees": [
+        "7"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les électrons de la couche n = 3.",
+      "explication": "Couche externe n = 3 : 3s² 3p⁵, soit 2 + 5 = 7 électrons de valence.",
+      "verification": "2 + 5 = 7.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P03-F-011",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-10",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le nombre demandé.",
+      "enonce": "Combien d'électrons de valence a l'atome d'oxygène (1s² 2s² 2p⁴) ?",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les électrons de la couche n = 2.",
+      "explication": "Couche externe n = 2 : 2s² 2p⁴, soit 2 + 4 = 6 électrons de valence.",
+      "verification": "2 + 4 = 6.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P03-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel ion monoatomique stable forme l'atome de magnésium (Z = 12 ; 1s² 2s² 2p⁶ 3s²) ?",
+      "choix": [
+        "Mg⁺",
+        "Mg²⁺",
+        "Mg²⁻",
+        "Mg⁶⁻"
+      ],
+      "reponse": "Mg²⁺",
+      "indice": "Perdre quelques électrons peut donner une couche externe complète, comme celle du néon.",
+      "explication": "En perdant ses 2 électrons de valence, Mg obtient la configuration 1s² 2s² 2p⁶ du néon (gaz noble) : il devient Mg²⁺.",
+      "verification": "12 − 2 = 10 électrons, comme le néon (Z = 10).",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P03-F-013",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque atome à l'ion stable qu'il forme.",
+      "paires": [
+        [
+          "Na (Z = 11)",
+          "Na⁺"
+        ],
+        [
+          "Cl (Z = 17)",
+          "Cl⁻"
+        ],
+        [
+          "Al (Z = 13)",
+          "Al³⁺"
+        ],
+        [
+          "O (Z = 8)",
+          "O²⁻"
+        ]
+      ],
+      "indice": "L'ion obtenu a la même configuration que le gaz noble le plus proche (néon : 10 électrons, argon : 18).",
+      "explication": "Na perd 1 électron (10 comme le néon). Cl gagne 1 électron (18 comme l'argon). Al perd 3 électrons (10). O gagne 2 électrons (10).",
+      "verification": "11 − 1 = 10 ; 17 + 1 = 18 ; 13 − 3 = 10 ; 8 + 2 = 10.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P03-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi les gaz nobles (hélium, néon, argon) sont-ils chimiquement très stables ?",
+      "choix": [
+        "Leur couche externe est complète",
+        "Ils n'ont aucun électron",
+        "Ils n'ont pas de noyau",
+        "Ils ont un seul électron de valence"
+      ],
+      "reponse": "Leur couche externe est complète",
+      "indice": "Regarde la couche externe du néon : 2s² 2p⁶.",
+      "explication": "La couche externe d'un gaz noble est complète (2 électrons pour l'hélium, 8 pour le néon et l'argon) : cette configuration est stable.",
+      "verification": "Hélium : 1s² ; néon : 2s² 2p⁶ ; argon : 3s² 3p⁶.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P03-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-10",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel atome appartient à la même famille que le sodium (Z = 11, 1 électron de valence) ?",
+      "choix": [
+        "Le béryllium (Z = 4, 1s² 2s²)",
+        "Le carbone (Z = 6, 1s² 2s² 2p²)",
+        "Le fluor (Z = 9, 1s² 2s² 2p⁵)",
+        "Le lithium (Z = 3, 1s² 2s¹)"
+      ],
+      "reponse": "Le lithium (Z = 3, 1s² 2s¹)",
+      "indice": "Une famille regroupe des atomes qui ont le même nombre d'électrons de valence.",
+      "explication": "Le lithium a 1 électron de valence (2s¹), comme le sodium : même famille. Béryllium : 2, carbone : 4, fluor : 7.",
+      "verification": "Électrons de valence : Li 1 ; Be 2 ; C 4 ; F 7.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P03-F-016",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-10",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le nombre demandé.",
+      "enonce": "Combien d'électrons de valence a le néon (Z = 10 ; 1s² 2s² 2p⁶) ?",
+      "reponse": "8",
+      "reponsesAcceptees": [
+        "8"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les électrons de la couche n = 2.",
+      "explication": "Couche externe n = 2 : 2s² 2p⁶, soit 2 + 6 = 8 électrons de valence.",
+      "verification": "2 + 6 = 8.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P03-F-017",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-09",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans la molécule d'eau H₂O, l'atome d'oxygène (6 électrons de valence) entoure son noyau de 4 doublets d'électrons. Combien sont liants et combien sont non liants ?",
+      "choix": [
+        "4 doublets liants et 0 non liant",
+        "2 doublets liants et 2 doublets non liants",
+        "1 doublet liant et 3 non liants",
+        "3 doublets liants et 1 non liant"
+      ],
+      "reponse": "2 doublets liants et 2 doublets non liants",
+      "indice": "Chaque atome d'hydrogène est relié à l'oxygène par une liaison.",
+      "explication": "O forme 2 liaisons avec les 2 H : 2 doublets liants. Il reste 6 − 2 = 4 électrons de valence à O, soit 2 doublets non liants.",
+      "verification": "Total : 2 liants + 2 non liants = 4 doublets = 8 électrons autour de O.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P03-F-018",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle est la formule du chlorure de calcium, composé de Ca²⁺ et de Cl⁻ (le composé est électriquement neutre) ?",
+      "choix": [
+        "CaCl₂",
+        "CaCl",
+        "Ca₂Cl",
+        "Ca₂Cl₂"
+      ],
+      "reponse": "CaCl₂",
+      "indice": "Il faut autant de charges positives que de charges négatives.",
+      "explication": "Un ion Ca²⁺ (+2) est équilibré par 2 ions Cl⁻ (−1 chacun) : CaCl₂.",
+      "verification": "+2 + 2 × (−1) = 0.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P03-F-019",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le chlorure de sodium NaCl est électriquement neutre parce qu'il contient autant d'ions Na⁺ que d'ions Cl⁻.",
+      "reponse": true,
+      "indice": "Additionne les charges d'un ion Na⁺ et d'un ion Cl⁻.",
+      "explication": "Chaque ion Na⁺ (+1) est compensé par un ion Cl⁻ (−1) : la charge totale est nulle.",
+      "verification": "+1 + (−1) = 0.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P03-F-020",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-13",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'ion sodium Na⁺ a la même configuration électronique que le néon (1s² 2s² 2p⁶).",
+      "reponse": true,
+      "indice": "Compte les électrons de Na⁺, puis ceux du néon (Z = 10).",
+      "explication": "Na⁺ a 11 − 1 = 10 électrons, répartis comme ceux du néon : 1s² 2s² 2p⁶. C'est ce qui le rend stable.",
+      "verification": "Na : 1s² 2s² 2p⁶ 3s¹ ; en perdant 3s¹ : 1s² 2s² 2p⁶ = configuration du néon.",
+      "statut": "brouillon"
+    }
+  ]
+}

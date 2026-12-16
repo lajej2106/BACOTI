@@ -1,0 +1,1200 @@
+{
+  "plateau": {
+    "id": "3e-svt-nutrition",
+    "titre": "Nutrition des animaux et des plantes",
+    "niveau": "3e",
+    "matiere": "svt",
+    "attendus": [
+      "3E-SVT-09",
+      "3E-SVT-10"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-SVT-P04-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-09",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel gaz les cellules d’un muscle prélèvent-elles dans le sang pour fonctionner ?",
+      "indice": "Les cellules en ont besoin pour utiliser les nutriments et obtenir de l’énergie.",
+      "explication": "Les cellules animales prélèvent du dioxygène et des nutriments dans le sang ; elles rejettent du dioxyde de carbone.",
+      "verification": "Besoins des cellules animales : dioxygène et nutriments (programme cycle 4, p. 111-112).",
+      "chronoSecondes": 15,
+      "choix": [
+        "Le dioxygène",
+        "Le diazote",
+        "Le dioxyde de carbone",
+        "L’hélium"
+      ],
+      "reponse": "Le dioxygène",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-09",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les cellules d’un muscle produisent du dioxyde de carbone.",
+      "indice": "Pense à ce que rejettent les cellules quand elles utilisent le dioxygène.",
+      "explication": "Vrai : en utilisant dioxygène et nutriments, les cellules rejettent du dioxyde de carbone, que le sang emporte vers les poumons.",
+      "verification": "Les cellules rejettent du CO2 et des déchets ; le CO2 est évacué par les poumons.",
+      "chronoSecondes": 15,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-N-003",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-09",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Dioxygène, glucose, dioxyde de carbone, urée : range chaque substance selon son sens de passage pour une cellule animale.",
+      "indice": "Une cellule prélève ce qui lui sert et rejette ses déchets.",
+      "explication": "Le dioxygène et le glucose (un nutriment) entrent ; le dioxyde de carbone et l’urée (un déchet) sortent.",
+      "verification": "Cellules animales : prélèvent O2 et nutriments, rejettent CO2 et déchets dont l’urée.",
+      "bacs": [
+        "Entre dans la cellule",
+        "Sort de la cellule"
+      ],
+      "cartes": [
+        {
+          "texte": "Dioxygène",
+          "bac": "Entre dans la cellule"
+        },
+        {
+          "texte": "Glucose",
+          "bac": "Entre dans la cellule"
+        },
+        {
+          "texte": "Dioxyde de carbone",
+          "bac": "Sort de la cellule"
+        },
+        {
+          "texte": "Urée",
+          "bac": "Sort de la cellule"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-N-004",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-SVT-09",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Remets dans l’ordre le trajet du dioxygène, de l’air jusqu’aux cellules d’un muscle.",
+      "indice": "L’air entre par le nez et finit dans de minuscules sacs au bout des bronches.",
+      "explication": "L’air passe par la trachée et les bronches jusqu’aux alvéoles ; là, le dioxygène passe dans le sang qui le conduit aux cellules.",
+      "verification": "Voies respiratoires : nez/bouche, trachée, bronches, alvéoles (échanges avec le sang).",
+      "ordre": [
+        "Nez ou bouche",
+        "Trachée",
+        "Bronches",
+        "Alvéoles pulmonaires",
+        "Sang",
+        "Cellules du muscle"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-N-005",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-SVT-09",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Relie chaque organe à son rôle dans la nutrition.",
+      "indice": "Chaque organe a un rôle différent : échanger, pomper, transporter, filtrer.",
+      "explication": "Poumons et intestin grêle sont des lieux d’échange avec le sang ; le cœur le fait circuler dans les vaisseaux ; les reins éliminent des déchets (urée).",
+      "verification": "Fonctions classiques des organes de la nutrition.",
+      "paires": [
+        [
+          "Poumons",
+          "Font passer le dioxygène dans le sang"
+        ],
+        [
+          "Intestin grêle",
+          "Fait passer les nutriments dans le sang"
+        ],
+        [
+          "Cœur",
+          "Fait circuler le sang"
+        ],
+        [
+          "Vaisseaux sanguins",
+          "Transportent le sang dans tout le corps"
+        ],
+        [
+          "Reins",
+          "Filtrent le sang et éliminent des déchets"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-09",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelles cellules du sang transportent surtout le dioxygène ?",
+      "indice": "Ce sont elles qui donnent sa couleur rouge au sang.",
+      "explication": "Les globules rouges contiennent de l’hémoglobine, qui fixe le dioxygène. Les globules blancs défendent l’organisme ; les plaquettes servent à la coagulation.",
+      "verification": "Rôles des cellules du sang : transport de O2 (rouges), défense (blancs), coagulation (plaquettes).",
+      "choix": [
+        "Les globules rouges",
+        "Les globules blancs",
+        "Les plaquettes"
+      ],
+      "reponse": "Les globules rouges",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-N-007",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-SVT-09",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Complète la phrase avec les bons mots.",
+      "indice": "Pense aux trois étapes : prélever le gaz, prélever les aliments transformés, transporter.",
+      "explication": "Les poumons prélèvent le dioxygène, l’intestin grêle laisse passer les nutriments et le sang les distribue à toutes les cellules.",
+      "verification": "Nutrition à l’échelle de l’organisme : appareils respiratoire, digestif et sang.",
+      "texte": "Les ___ apportent le dioxygène au sang, l’intestin grêle laisse passer les ___ , et le ___ transporte les deux jusqu’aux cellules.",
+      "etiquettes": [
+        "poumons",
+        "nutriments",
+        "sang",
+        "reins",
+        "os"
+      ],
+      "reponses": [
+        "poumons",
+        "nutriments",
+        "sang"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-09",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les aliments passent tels quels de l’intestin dans le sang.",
+      "indice": "Un morceau de steak ne peut pas circuler dans les vaisseaux.",
+      "explication": "Faux : les aliments sont d’abord transformés en nutriments (digestion) ; seuls les nutriments passent dans le sang.",
+      "verification": "Digestion puis absorption : aliments -> nutriments -> sang (programme cycle 4, p. 111-112).",
+      "chronoSecondes": 15,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-09",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que font de nombreuses bactéries du microbiote intestinal ?",
+      "indice": "La plupart des bactéries de l’intestin sont inoffensives, voire utiles.",
+      "explication": "Le microbiote intestinal est utile : certaines bactéries aident à digérer des aliments que nous digérons mal seuls.",
+      "verification": "Nutrition et interactions avec des micro-organismes (programme cycle 4, p. 111-112).",
+      "choix": [
+        "Elles aident à digérer certains aliments",
+        "Elles détruisent toujours l’intestin",
+        "Elles fabriquent le dioxygène du sang",
+        "Elles remplacent les globules rouges"
+      ],
+      "reponse": "Elles aident à digérer certains aliments",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-09",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi les cellules d’un muscle ont-elles besoin de dioxygène et de nutriments ?",
+      "indice": "Le dioxygène permet d’utiliser les nutriments.",
+      "explication": "Le dioxygène permet d’utiliser les nutriments pour libérer de l’énergie ; les cellules en ont besoin pour fonctionner.",
+      "verification": "Besoins en nutriments et dioxygène des cellules animales (programme cycle 4, p. 111-112).",
+      "choix": [
+        "Pour obtenir l’énergie dont elles ont besoin",
+        "Pour fabriquer du dioxygène",
+        "Pour refroidir le sang",
+        "Pour grossir sans jamais s’arrêter"
+      ],
+      "reponse": "Pour obtenir l’énergie dont elles ont besoin",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-N-011",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "À la lumière, que prélève la plante et que rejette-t-elle ? Range chaque élément.",
+      "indice": "Pendant la photosynthèse, la plante fabrique de la matière et libère un gaz.",
+      "explication": "La plante prélève l’eau et les sels minéraux dans le sol, le dioxyde de carbone dans l’air ; à la lumière, elle rejette du dioxygène.",
+      "verification": "Photosynthèse : CO2 + eau + énergie lumineuse -> matière organique + dioxygène.",
+      "bacs": [
+        "Prélevé par la plante",
+        "Rejeté par la plante"
+      ],
+      "cartes": [
+        {
+          "texte": "Eau",
+          "bac": "Prélevé par la plante"
+        },
+        {
+          "texte": "Sels minéraux",
+          "bac": "Prélevé par la plante"
+        },
+        {
+          "texte": "Dioxyde de carbone",
+          "bac": "Prélevé par la plante"
+        },
+        {
+          "texte": "Dioxygène",
+          "bac": "Rejeté par la plante"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "D’où vient surtout la matière organique fabriquée par une plante ?",
+      "indice": "La plante ne mange pas la terre.",
+      "explication": "Elle fabrique sa matière organique par photosynthèse à partir du dioxyde de carbone et de l’eau ; du sol elle ne prend que l’eau et les sels minéraux.",
+      "verification": "Besoins d’une plante chlorophyllienne : CO2, eau, sels minéraux, énergie lumineuse (programme cycle 4, p. 111).",
+      "choix": [
+        "Du dioxyde de carbone de l’air et de l’eau, grâce à la lumière",
+        "Du sol, que la plante « mange »",
+        "Du dioxygène de l’air",
+        "Des sels minéraux uniquement"
+      ],
+      "reponse": "Du dioxyde de carbone de l’air et de l’eau, grâce à la lumière",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La photosynthèse a lieu surtout dans les parties vertes de la plante, comme les feuilles.",
+      "indice": "Cherche où se trouve la chlorophylle.",
+      "explication": "Vrai : les cellules vertes contiennent de la chlorophylle, qui capte la lumière.",
+      "verification": "Photosynthèse dans les cellules chlorophylliennes (feuilles, tiges vertes).",
+      "chronoSecondes": 15,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-N-014",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "Relie chaque partie de la plante à son rôle.",
+      "indice": "Pense à ce qui se passe sous la terre, dans l’air, et entre les deux.",
+      "explication": "Les racines absorbent, les feuilles fabriquent, les stomates sont de petits pores d’échange, le tubercule stocke et la tige transporte.",
+      "verification": "Lieux de prélèvement, de production, de stockage et transport dans la plante (programme cycle 4, p. 111).",
+      "paires": [
+        [
+          "Racines",
+          "Prélèvent l’eau et les sels minéraux"
+        ],
+        [
+          "Feuilles",
+          "Fabriquent la matière organique"
+        ],
+        [
+          "Stomates",
+          "Laissent entrer le dioxyde de carbone"
+        ],
+        [
+          "Tubercule de pomme de terre",
+          "Stocke de la matière organique"
+        ],
+        [
+          "Tige",
+          "Transporte les sèves"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-N-015",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "Remets dans l’ordre le trajet de la matière dans une plante.",
+      "indice": "Ça commence sous la terre.",
+      "explication": "L’eau et les sels minéraux montent (sève brute), les feuilles fabriquent la matière, puis la sève élaborée la distribue.",
+      "verification": "Sève brute (eau et sels minéraux) vers les feuilles ; sève élaborée (matière organique) vers les autres organes.",
+      "ordre": [
+        "Les racines absorbent l’eau et les sels minéraux",
+        "La sève brute monte jusqu’aux feuilles",
+        "Dans les feuilles, la lumière permet de fabriquer de la matière organique",
+        "La sève élaborée distribue cette matière dans toute la plante"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle énergie la plante utilise-t-elle pour fabriquer sa matière organique ?",
+      "indice": "C’est pour cela que les plantes poussent vers la fenêtre.",
+      "explication": "L’énergie lumineuse est captée par la chlorophylle et utilisée pour fabriquer de la matière organique.",
+      "verification": "Besoin en énergie lumineuse d’une plante chlorophyllienne (programme cycle 4, p. 111).",
+      "chronoSecondes": 15,
+      "choix": [
+        "La lumière",
+        "La chaleur du sol",
+        "Le vent",
+        "La pluie"
+      ],
+      "reponse": "La lumière",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une plante verte respire aussi la nuit.",
+      "indice": "Respirer n’est pas la même chose que faire la photosynthèse.",
+      "explication": "Vrai : une plante respire jour et nuit, comme tous les êtres vivants ; la photosynthèse s’y ajoute seulement quand il y a de la lumière.",
+      "verification": "Respiration continue ; photosynthèse seulement à la lumière.",
+      "chronoSecondes": 15,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-N-018",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "Complète la phrase avec les bons mots.",
+      "indice": "Eau sous la terre, gaz dans l’air, énergie venue du ciel.",
+      "explication": "Les racines absorbent l’eau, les feuilles prennent le dioxyde de carbone, la lumière apporte l’énergie.",
+      "verification": "Besoins d’une plante chlorophyllienne (programme cycle 4, p. 111).",
+      "texte": "Les ___ prélèvent l’eau, les feuilles prennent le ___ de l’air, et la ___ fournit l’énergie pour fabriquer la matière organique.",
+      "etiquettes": [
+        "racines",
+        "dioxyde de carbone",
+        "lumière",
+        "poumons",
+        "vent"
+      ],
+      "reponses": [
+        "racines",
+        "dioxyde de carbone",
+        "lumière"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel liquide colore l’amidon en bleu-noir ?",
+      "indice": "Ce liquide est orangé au départ.",
+      "explication": "L’eau iodée devient bleu-noir en présence d’amidon ; elle sert à repérer l’amidon fabriqué ou stocké par les plantes.",
+      "verification": "Test de l’amidon à l’eau iodée (coloration bleu-noir).",
+      "choix": [
+        "L’eau iodée",
+        "L’eau de chaux",
+        "L’eau salée",
+        "Le vinaigre"
+      ],
+      "reponse": "L’eau iodée",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-N-020",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une partie de la matière fabriquée par les feuilles peut être stockée, par exemple dans la racine d’une carotte.",
+      "indice": "Pense aux légumes qu’on mange : racines, tubercules, fruits.",
+      "explication": "Vrai : la sève élaborée amène la matière aux organes de stockage (racines, tubercules, graines, fruits).",
+      "verification": "Lieux de stockage de la matière dans la plante (programme cycle 4, p. 111).",
+      "chronoSecondes": 15,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "Lis le tableau puis choisis la bonne réponse.",
+      "enonce": "Échanges gazeux d’une plante verte (en unités par heure). Obscurité : dioxygène absorbé 2, dioxyde de carbone rejeté 2. Pleine lumière : dioxygène rejeté 6, dioxyde de carbone absorbé 6. Que fait la plante à l’obscurité ?",
+      "indice": "À l’obscurité, la plante absorbe du dioxygène et rejette du dioxyde de carbone.",
+      "explication": "Sans lumière, pas de photosynthèse : seule la respiration continue (dioxygène absorbé, dioxyde de carbone rejeté).",
+      "verification": "Tableau : à l’obscurité, O2 absorbé et CO2 rejeté = respiration seule.",
+      "choix": [
+        "Elle respire seulement",
+        "Elle fait seulement la photosynthèse",
+        "Elle fait les deux en même temps",
+        "Elle ne fait aucun échange"
+      ],
+      "reponse": "Elle respire seulement",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi la plante rejette-t-elle du dioxygène en pleine lumière ?",
+      "indice": "Les deux phénomènes se produisent à la fois.",
+      "explication": "À la lumière, photosynthèse et respiration ont lieu ensemble ; la production de dioxygène l’emporte, donc le bilan est un rejet.",
+      "verification": "Photosynthèse (produit O2) et respiration (consomme O2) simultanées à la lumière.",
+      "choix": [
+        "La photosynthèse produit plus de dioxygène que la respiration n’en consomme",
+        "La plante ne respire plus à la lumière",
+        "La lumière transforme le sol en dioxygène",
+        "La plante absorbe moins de dioxyde de carbone"
+      ],
+      "reponse": "La photosynthèse produit plus de dioxygène que la respiration n’en consomme",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-B-003",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En pleine lumière, une plante verte ne respire plus.",
+      "indice": "La respiration n’a pas besoin de lumière.",
+      "explication": "Faux : elle respire jour et nuit ; à la lumière on ne voit pas la respiration car la photosynthèse produit plus de dioxygène.",
+      "verification": "Respiration permanente des cellules vivantes ; photosynthèse en plus à la lumière.",
+      "chronoSecondes": 15,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-B-004",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "Photosynthèse ou respiration ? Range chaque caractéristique.",
+      "indice": "L’une fabrique de la matière, l’autre l’utilise.",
+      "explication": "La photosynthèse (lumière) absorbe du CO2 et produit du dioxygène ; la respiration consomme du dioxygène et rejette du CO2, tout le temps.",
+      "verification": "Photosynthèse : lumière, CO2 absorbé, O2 produit. Respiration : permanente, O2 consommé, CO2 rejeté.",
+      "bacs": [
+        "Photosynthèse",
+        "Respiration"
+      ],
+      "cartes": [
+        {
+          "texte": "A besoin de lumière",
+          "bac": "Photosynthèse"
+        },
+        {
+          "texte": "Se fait jour et nuit",
+          "bac": "Respiration"
+        },
+        {
+          "texte": "Consomme du dioxygène",
+          "bac": "Respiration"
+        },
+        {
+          "texte": "Produit du dioxygène",
+          "bac": "Photosynthèse"
+        },
+        {
+          "texte": "Absorbe du dioxyde de carbone",
+          "bac": "Photosynthèse"
+        },
+        {
+          "texte": "Rejette du dioxyde de carbone",
+          "bac": "Respiration"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On a laissé une plante verte 48 heures à l’obscurité (elle n’a plus d’amidon). On cache une moitié d’une feuille avec un papier opaque, on laisse la plante au soleil une journée, puis on décolore la feuille et on la teste à l’eau iodée. Que voit-on ?",
+      "indice": "L’eau iodée devient bleu-noir là où il y a de l’amidon.",
+      "explication": "Seule la partie éclairée a fait la photosynthèse et fabriqué de l’amidon.",
+      "verification": "Expérience classique de l’amidon dans une feuille : amidon seulement là où il y a eu de la lumière.",
+      "choix": [
+        "La partie éclairée devient bleu-noir, la partie cachée reste orangée",
+        "La partie cachée devient bleu-noir, la partie éclairée reste orangée",
+        "Toute la feuille devient bleu-noir",
+        "Toute la feuille reste orangée"
+      ],
+      "reponse": "La partie éclairée devient bleu-noir, la partie cachée reste orangée",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "Choisis la bonne conclusion.",
+      "enonce": "On cache une moitié d’une feuille avec un papier opaque et on laisse la plante au soleil. Après un test à l’eau iodée, seule la moitié éclairée est bleu-noir. Quelle conclusion est juste ?",
+      "indice": "Compare ce qui change entre les deux moitiés de la feuille.",
+      "explication": "Les deux moitiés sont identiques sauf la lumière ; seule la partie éclairée contient de l’amidon.",
+      "verification": "Conclusion à partir d’un témoin : on conclut sur le seul facteur qui change.",
+      "choix": [
+        "La lumière est nécessaire à la fabrication de l’amidon",
+        "La plante fabrique de l’amidon à l’obscurité",
+        "C’est l’eau iodée qui fabrique l’amidon",
+        "Le papier opaque fabrique l’amidon"
+      ],
+      "reponse": "La lumière est nécessaire à la fabrication de l’amidon",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-B-007",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "Remets dans l’ordre le trajet du dioxyde de carbone jusqu’à la matière stockée.",
+      "indice": "Le gaz entre par de petits pores.",
+      "explication": "Le gaz entre par les stomates, est utilisé dans les cellules vertes grâce à la lumière, puis la matière formée est envoyée par la sève élaborée.",
+      "verification": "Prélèvement de CO2 (feuilles), production de matière, transport et stockage.",
+      "ordre": [
+        "Le dioxyde de carbone est dans l’air",
+        "Il entre dans la feuille par les stomates",
+        "Il atteint les cellules chlorophylliennes",
+        "La lumière permet d’en faire de la matière organique",
+        "La sève élaborée emporte cette matière vers les organes de stockage"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Où va la sève élaborée ?",
+      "indice": "Tous les organes ont besoin de matière, même ceux qui ne sont pas verts.",
+      "explication": "La sève élaborée contient la matière fabriquée dans les feuilles et la distribue à toute la plante.",
+      "verification": "Systèmes de transport dans la plante (programme cycle 4, p. 111).",
+      "choix": [
+        "Vers tous les organes qui utilisent ou stockent la matière (racines, fruits, bourgeons)",
+        "Uniquement vers les feuilles",
+        "Elle sort de la plante par les racines",
+        "Uniquement vers les fleurs"
+      ],
+      "reponse": "Vers tous les organes qui utilisent ou stockent la matière (racines, fruits, bourgeons)",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-B-009",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "Relie chaque mot à sa définition.",
+      "indice": "Brute = sortie du sol ; élaborée = « fabriquée ».",
+      "explication": "La sève brute vient du sol ; la sève élaborée contient la matière fabriquée ; les stomates font les échanges gazeux ; la chlorophylle capte la lumière.",
+      "verification": "Vocabulaire du transport et de la photosynthèse chez les plantes.",
+      "paires": [
+        [
+          "Sève brute",
+          "Eau et sels minéraux montant des racines"
+        ],
+        [
+          "Sève élaborée",
+          "Liquide qui distribue la matière organique fabriquée"
+        ],
+        [
+          "Stomates",
+          "Petits pores des feuilles pour les échanges de gaz"
+        ],
+        [
+          "Chlorophylle",
+          "Pigment vert qui capte la lumière"
+        ],
+        [
+          "Vaisseaux",
+          "Tubes qui font circuler les sèves"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-B-010",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un arbre qui grandit prend presque toute sa matière dans l’air et l’eau, pas dans la terre.",
+      "indice": "La terre autour d’un arbre ne diminue pas quand il grandit.",
+      "explication": "Vrai : le dioxyde de carbone de l’air et l’eau fournissent l’essentiel de la matière ; le sol apporte surtout de l’eau et des sels minéraux.",
+      "verification": "La matière organique vient surtout du CO2 de l’air et de l’eau.",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-09",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Lis le tableau puis choisis la bonne conclusion.",
+      "enonce": "Air inspiré : dioxygène environ 21 %, dioxyde de carbone environ 0,04 %. Air expiré : dioxygène environ 16 %, dioxyde de carbone environ 4 %. Que peut-on conclure ?",
+      "indice": "Compare les pourcentages dans l’air expiré et dans l’air inspiré.",
+      "explication": "L’air expiré contient moins de dioxygène (16 % contre 21 %) et plus de dioxyde de carbone (4 % contre 0,04 %).",
+      "verification": "Valeurs usuelles : air inspiré ~21 % O2, ~0,04 % CO2 ; expiré ~16 % O2, ~4 % CO2.",
+      "choix": [
+        "Le corps prélève du dioxygène et rejette du dioxyde de carbone",
+        "Le corps prélève du dioxyde de carbone et rejette du dioxygène",
+        "Le corps ne change pas la composition de l’air",
+        "Le corps produit du dioxygène"
+      ],
+      "reponse": "Le corps prélève du dioxygène et rejette du dioxyde de carbone",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-09",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans les alvéoles pulmonaires, le dioxygène passe de l’air vers le sang.",
+      "indice": "Les alvéoles sont entourées de petits vaisseaux sanguins.",
+      "explication": "Vrai : les parois très fines des alvéoles et des capillaires permettent l’échange : O2 vers le sang, CO2 vers l’air.",
+      "verification": "Échanges gazeux alvéolo-capillaires.",
+      "chronoSecondes": 15,
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-B-013",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-SVT-09",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Le sang arrive aux poumons, puis les quitte. Range chaque description.",
+      "indice": "Dans les poumons, le sang se recharge en un gaz et se débarrasse d’un autre.",
+      "explication": "Le sang qui arrive vient des organes (peu de dioxygène, du dioxyde de carbone) ; il se recharge en dioxygène dans les poumons.",
+      "verification": "Échanges aux alvéoles : O2 gagné, CO2 perdu.",
+      "bacs": [
+        "Sang qui arrive aux poumons",
+        "Sang qui quitte les poumons"
+      ],
+      "cartes": [
+        {
+          "texte": "Plus riche en dioxyde de carbone",
+          "bac": "Sang qui arrive aux poumons"
+        },
+        {
+          "texte": "Plus pauvre en dioxygène",
+          "bac": "Sang qui arrive aux poumons"
+        },
+        {
+          "texte": "Plus riche en dioxygène",
+          "bac": "Sang qui quitte les poumons"
+        },
+        {
+          "texte": "Plus pauvre en dioxyde de carbone",
+          "bac": "Sang qui quitte les poumons"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-09",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un muscle travaille intensément. Comparé au sang qui y entre, le sang qui en sort contient…",
+      "indice": "Le muscle consomme l’un et rejette l’autre.",
+      "explication": "Le muscle prélève du dioxygène et du glucose, et rejette du dioxyde de carbone dans le sang.",
+      "verification": "Les cellules consomment O2 et rejettent CO2.",
+      "choix": [
+        "moins de dioxygène et plus de dioxyde de carbone",
+        "plus de dioxygène et moins de dioxyde de carbone",
+        "autant de dioxygène et autant de dioxyde de carbone",
+        "plus de dioxygène et plus de dioxyde de carbone"
+      ],
+      "reponse": "moins de dioxygène et plus de dioxyde de carbone",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-B-015",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-SVT-09",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Remets dans l’ordre le trajet du glucose, du pain jusqu’aux cellules.",
+      "indice": "La digestion vient avant le passage dans le sang.",
+      "explication": "L’aliment est digéré, ses nutriments traversent l’intestin grêle et sont transportés par le sang.",
+      "verification": "Digestion, absorption et transport des nutriments.",
+      "ordre": [
+        "Le pain est mangé",
+        "Il est digéré en nutriments dans le tube digestif",
+        "Les nutriments traversent la paroi de l’intestin grêle",
+        "Ils passent dans le sang",
+        "Le sang les transporte jusqu’aux cellules"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-B-016",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-SVT-09",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Relie chaque élément à son rôle.",
+      "indice": "Il y a des éléments du sang et des lieux d’échange.",
+      "explication": "Les globules rouges et le plasma sont des constituants du sang ; capillaires, alvéoles et intestin grêle sont des lieux d’échange.",
+      "verification": "Transport et échanges dans l’organisme.",
+      "paires": [
+        [
+          "Globules rouges",
+          "Transportent le dioxygène"
+        ],
+        [
+          "Plasma",
+          "Transporte des nutriments et des déchets dissous"
+        ],
+        [
+          "Capillaires sanguins",
+          "Lieux d’échange avec les cellules"
+        ],
+        [
+          "Alvéoles pulmonaires",
+          "Lieux d’échange de gaz avec l’air"
+        ],
+        [
+          "Intestin grêle",
+          "Lieu où les nutriments passent dans le sang"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-09",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une personne a très peu de globules rouges. Pourquoi se fatigue-t-elle vite ?",
+      "indice": "Pense au rôle des globules rouges.",
+      "explication": "Avec peu de globules rouges, les muscles reçoivent moins de dioxygène et produisent moins d’énergie.",
+      "verification": "Globules rouges = transport de O2.",
+      "choix": [
+        "Son sang transporte moins de dioxygène vers les cellules",
+        "Son sang transporte plus de dioxyde de carbone",
+        "Ses poumons produisent moins d’air",
+        "Son intestin ne digère plus rien"
+      ],
+      "reponse": "Son sang transporte moins de dioxygène vers les cellules",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-B-018",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-09",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les cellules du corps ne consomment du dioxygène que pendant un effort.",
+      "indice": "Même au repos, ton corps vit et fonctionne.",
+      "explication": "Faux : toutes les cellules vivantes consomment du dioxygène en permanence ; l’effort augmente seulement les besoins.",
+      "verification": "Respiration cellulaire permanente.",
+      "chronoSecondes": 15,
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-B-019",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-SVT-09",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111-112",
+      "consigne": "Complète la phrase avec les bons mots.",
+      "indice": "Le sang gagne un gaz utile et perd un gaz déchet.",
+      "explication": "Dans les poumons, le dioxygène entre dans le sang et le dioxyde de carbone en sort.",
+      "verification": "Échanges gazeux aux alvéoles.",
+      "texte": "Dans les alvéoles, le sang se charge en ___ et se débarrasse du ___ .",
+      "etiquettes": [
+        "dioxygène",
+        "dioxyde de carbone",
+        "glucose",
+        "urée"
+      ],
+      "reponses": [
+        "dioxygène",
+        "dioxyde de carbone"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-10",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 111",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi une plante verte enfermée dans un placard sans lumière finit-elle par mourir ?",
+      "indice": "Sans énergie lumineuse, une étape essentielle est bloquée.",
+      "explication": "Sans photosynthèse, la plante ne produit plus de matière ; elle consomme ses réserves par la respiration puis meurt.",
+      "verification": "Besoin en énergie lumineuse d’une plante chlorophyllienne.",
+      "choix": [
+        "Sans lumière, elle ne fabrique plus de matière organique et épuise ses réserves",
+        "Elle manque de dioxygène à cause de la photosynthèse",
+        "Elle ne respire plus",
+        "Elle manque de sels minéraux dans l’air"
+      ],
+      "reponse": "Sans lumière, elle ne fabrique plus de matière organique et épuise ses réserves",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-10",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Le métabolisme des cellules »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi dit-on qu’une plante verte est autotrophe ?",
+      "indice": "« Auto » veut dire « par soi-même ».",
+      "explication": "Un être autotrophe fabrique lui-même sa matière organique à partir d’eau, de sels minéraux et de CO2, avec l’énergie de la lumière.",
+      "verification": "Autotrophe = fabrique sa matière organique à partir de matière minérale.",
+      "choix": [
+        "Elle fabrique sa matière organique à partir de matière minérale",
+        "Elle ne respire jamais",
+        "Elle mange des insectes",
+        "Elle prélève de la matière organique déjà fabriquée"
+      ],
+      "reponse": "Elle fabrique sa matière organique à partir de matière minérale",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-09",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Le métabolisme des cellules »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi dit-on qu’un animal est hétérotrophe ?",
+      "indice": "Un animal mange d’autres êtres vivants ou leurs produits.",
+      "explication": "Un hétérotrophe ne sait pas fabriquer sa matière organique à partir de matière minérale : il se nourrit d’autres êtres vivants.",
+      "verification": "Hétérotrophe = a besoin de matière organique prélevée.",
+      "choix": [
+        "Il doit prélever de la matière organique déjà fabriquée",
+        "Il fabrique sa matière avec la lumière",
+        "Il ne respire pas",
+        "Il n’a pas besoin de nutriments"
+      ],
+      "reponse": "Il doit prélever de la matière organique déjà fabriquée",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-F-003",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-SVT-09",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Le métabolisme des cellules »",
+      "notionSuperieure": "2de",
+      "consigne": "Autotrophe ou hétérotrophe ? Range chaque être vivant.",
+      "indice": "Les êtres verts qui font la photosynthèse sont autotrophes.",
+      "explication": "Blé, mousse et algue verte font la photosynthèse ; lapin, humain et champignon se nourrissent de matière organique déjà fabriquée.",
+      "verification": "Plantes et algues vertes : autotrophes ; animaux et champignons : hétérotrophes.",
+      "bacs": [
+        "Autotrophe",
+        "Hétérotrophe"
+      ],
+      "cartes": [
+        {
+          "texte": "Blé",
+          "bac": "Autotrophe"
+        },
+        {
+          "texte": "Lapin",
+          "bac": "Hétérotrophe"
+        },
+        {
+          "texte": "Mousse",
+          "bac": "Autotrophe"
+        },
+        {
+          "texte": "Être humain",
+          "bac": "Hétérotrophe"
+        },
+        {
+          "texte": "Champignon",
+          "bac": "Hétérotrophe"
+        },
+        {
+          "texte": "Algue verte",
+          "bac": "Autotrophe"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-F-004",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-SVT-10",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Le métabolisme des cellules »",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque élément de la cellule à son rôle.",
+      "indice": "Chaque structure a un rôle précis dans la cellule.",
+      "explication": "Le chloroplaste réalise la photosynthèse, la mitochondrie la respiration, le noyau contient l’ADN, la membrane contrôle les échanges.",
+      "verification": "Organites cellulaires et leurs fonctions.",
+      "paires": [
+        [
+          "Chloroplaste",
+          "Photosynthèse"
+        ],
+        [
+          "Mitochondrie",
+          "Respiration cellulaire"
+        ],
+        [
+          "Noyau",
+          "Contient l’ADN"
+        ],
+        [
+          "Membrane",
+          "Limite la cellule et contrôle les échanges"
+        ]
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-F-005",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-09",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Le métabolisme des cellules »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les cellules animales possèdent des chloroplastes.",
+      "indice": "Les animaux ne font pas la photosynthèse.",
+      "explication": "Faux : seules les cellules chlorophylliennes des plantes et des algues ont des chloroplastes.",
+      "verification": "Chloroplastes absents des cellules animales.",
+      "reponse": false,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-F-006",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-10",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Le métabolisme des cellules »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les cellules végétales possèdent aussi des mitochondries.",
+      "indice": "Les plantes respirent, elles aussi.",
+      "explication": "Vrai : les plantes respirent grâce à leurs mitochondries, en plus de faire la photosynthèse dans leurs chloroplastes.",
+      "verification": "Cellules végétales : chloroplastes et mitochondries.",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-10",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Le métabolisme des cellules »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans quel élément de la cellule se fait la photosynthèse ?",
+      "indice": "Cherche l’organite des cellules vertes qui utilise la lumière.",
+      "explication": "La photosynthèse a lieu dans les chloroplastes, qui contiennent la chlorophylle.",
+      "verification": "Chloroplaste = site de la photosynthèse.",
+      "choix": [
+        "Le chloroplaste",
+        "Le noyau",
+        "La mitochondrie",
+        "La membrane"
+      ],
+      "reponse": "Le chloroplaste",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-09",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Le métabolisme des cellules »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans quel élément de la cellule le dioxygène est-il utilisé pour libérer de l’énergie ?",
+      "indice": "On l’appelle parfois la « centrale énergétique » de la cellule.",
+      "explication": "La respiration cellulaire se déroule dans les mitochondries.",
+      "verification": "Mitochondrie = site de la respiration cellulaire.",
+      "choix": [
+        "La mitochondrie",
+        "Le chloroplaste",
+        "Le noyau",
+        "La membrane"
+      ],
+      "reponse": "La mitochondrie",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-F-015",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-SVT-10",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Le métabolisme des cellules »",
+      "notionSuperieure": "2de",
+      "consigne": "Chloroplaste ou mitochondrie ? Range chaque caractéristique.",
+      "indice": "L’un fabrique de la matière, l’autre l’utilise.",
+      "explication": "Le chloroplaste fait la photosynthèse ; la mitochondrie réalise la respiration cellulaire.",
+      "verification": "Photosynthèse (chloroplaste) et respiration cellulaire (mitochondrie).",
+      "bacs": [
+        "Chloroplaste",
+        "Mitochondrie"
+      ],
+      "cartes": [
+        {
+          "texte": "Produit du dioxygène",
+          "bac": "Chloroplaste"
+        },
+        {
+          "texte": "Consomme du dioxygène",
+          "bac": "Mitochondrie"
+        },
+        {
+          "texte": "Utilise la lumière",
+          "bac": "Chloroplaste"
+        },
+        {
+          "texte": "Libère l’énergie du glucose",
+          "bac": "Mitochondrie"
+        },
+        {
+          "texte": "Absorbe du dioxyde de carbone",
+          "bac": "Chloroplaste"
+        },
+        {
+          "texte": "Rejette du dioxyde de carbone",
+          "bac": "Mitochondrie"
+        }
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-F-016",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "3E-SVT-09",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Le métabolisme des cellules »",
+      "notionSuperieure": "2de",
+      "consigne": "Remets dans l’ordre les étapes de la respiration cellulaire.",
+      "indice": "La matière arrive d’abord à la cellule.",
+      "explication": "Les réactifs entrent dans la cellule, sont utilisés dans la mitochondrie, ce qui libère de l’énergie et du dioxyde de carbone.",
+      "verification": "Respiration cellulaire : glucose + dioxygène -> énergie + dioxyde de carbone (+ eau).",
+      "ordre": [
+        "Le sang apporte le dioxygène et le glucose",
+        "Ils traversent la membrane de la cellule",
+        "Dans la mitochondrie, le glucose est utilisé avec le dioxygène",
+        "De l’énergie est libérée",
+        "Le dioxyde de carbone est rejeté vers le sang"
+      ],
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-F-017",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-10",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Le métabolisme des cellules »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi une cellule de racine ne fait-elle pas de photosynthèse ?",
+      "indice": "Il faut un organite précis, et il fait sombre sous terre.",
+      "explication": "Les cellules des racines n’ont pas de chloroplastes : elles ne font pas la photosynthèse.",
+      "verification": "Photosynthèse seulement dans les cellules à chloroplastes.",
+      "choix": [
+        "Elle n’a pas de chloroplastes",
+        "Elle n’a pas de noyau",
+        "Elle ne respire pas",
+        "Elle n’a pas d’eau"
+      ],
+      "reponse": "Elle n’a pas de chloroplastes",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-F-018",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-09",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Le métabolisme des cellules »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le métabolisme est l’ensemble des réactions chimiques qui se déroulent dans une cellule.",
+      "indice": "Pense à tout ce qui se transforme dans la cellule.",
+      "explication": "Vrai : respiration, photosynthèse et fabrication de molécules sont des réactions du métabolisme.",
+      "verification": "Définition du métabolisme cellulaire.",
+      "reponse": true,
+      "statut": "relu"
+    },
+    {
+      "id": "3E-SVT-P04-F-020",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-09",
+      "source": "Programme de SVT de 2de, BO spécial n° 1 du 22 janvier 2019, « Le métabolisme des cellules »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La respiration cellulaire se déroule en dehors de la cellule, dans le sang.",
+      "indice": "La respiration cellulaire se fait dans un organite.",
+      "explication": "Faux : elle se déroule dans les mitochondries, à l’intérieur de la cellule ; le sang ne fait que transporter les gaz.",
+      "verification": "Respiration cellulaire = intracellulaire.",
+      "reponse": false,
+      "statut": "relu"
+    }
+  ]
+}

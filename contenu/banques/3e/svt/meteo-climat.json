@@ -1,0 +1,914 @@
+{
+  "plateau": {
+    "id": "3e-svt-meteo-climat",
+    "titre": "Météo, climat et climat qui change",
+    "niveau": "3e",
+    "matiere": "svt",
+    "attendus": [
+      "3E-SVT-03",
+      "3E-SVT-04",
+      "3E-SVT-05"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-SVT-P02-N-001",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Météo ou climat ? Range chaque phrase.",
+      "indice": "Une phrase qui parle d’un moment précis est de la météo ; une phrase qui parle de ce qui se passe « d’habitude » est du climat.",
+      "explication": "La météo décrit le temps à un moment donné ; le climat décrit les conditions habituelles d’une région, observées sur de nombreuses années.",
+      "verification": "Fiche 3e SVT, 3E-SVT-04 : météo = état de l’atmosphère à un instant ; climat = moyennes sur longue durée (au moins 30 ans, définition de l’Organisation météorologique mondiale).",
+      "statut": "relu",
+      "bacs": [
+        "Météo",
+        "Climat"
+      ],
+      "cartes": [
+        {
+          "texte": "Aujourd’hui, il fait 27 °C et le ciel est dégagé",
+          "bac": "Météo"
+        },
+        {
+          "texte": "Demain, risque d’orage en fin d’après-midi",
+          "bac": "Météo"
+        },
+        {
+          "texte": "Ce matin, 12 mm de pluie sont tombés",
+          "bac": "Météo"
+        },
+        {
+          "texte": "À Marseille, les étés sont chauds et secs",
+          "bac": "Climat"
+        },
+        {
+          "texte": "En montagne, les hivers sont froids et neigeux",
+          "bac": "Climat"
+        },
+        {
+          "texte": "Dans le désert, il pleut très peu d’une année à l’autre",
+          "bac": "Climat"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P02-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le climat d’une région se détermine à partir…",
+      "indice": "Le climat, c’est ce qui est habituel, pas ce qui arrive un jour.",
+      "explication": "On calcule des moyennes sur une longue période, au moins 30 ans, pour effacer les variations d’une année à l’autre.",
+      "verification": "Organisation météorologique mondiale : normales climatiques calculées sur 30 ans ; fiche 3e SVT, erreur classique « météo / climat » (30 ans).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "de moyennes de températures et de précipitations sur au moins 30 ans",
+        "de la température relevée aujourd’hui",
+        "des prévisions de la semaine",
+        "de la pluie tombée hier"
+      ],
+      "reponse": "de moyennes de températures et de précipitations sur au moins 30 ans"
+    },
+    {
+      "id": "3E-SVT-P02-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une journée de grand froid en avril prouve que le climat ne se réchauffe pas.",
+      "indice": "Compare la durée d’une journée avec les 30 ans nécessaires pour parler de climat.",
+      "explication": "Faux : un jour froid relève de la météo. Le climat se juge sur des moyennes de longue durée.",
+      "verification": "Fiche 3e SVT, erreur classique 3E-SVT-04 (« Il a neigé en avril, donc il n’y a pas de réchauffement »).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-P02-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La météo décrit…",
+      "indice": "Le journal météo parle d’aujourd’hui et de demain.",
+      "explication": "La météo est le temps qu’il fait : température, pluie, vent, nuages, à un moment et en un lieu précis.",
+      "verification": "Fiche 3e SVT, 3E-SVT-04 : différence entre météo et climat (C4 p. 109).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "l’état de l’atmosphère à un moment et en un lieu donnés",
+        "les conditions habituelles d’une région sur 30 ans",
+        "les climats du passé",
+        "la répartition des plantes dans le monde"
+      ],
+      "reponse": "l’état de l’atmosphère à un moment et en un lieu donnés"
+    },
+    {
+      "id": "3E-SVT-P02-N-005",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-SVT-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Relie chaque instrument de météo à ce qu’il mesure.",
+      "indice": "Le nom de l’instrument commence souvent comme la grandeur : « pluvio » pour pluie, « thermo » pour chaleur.",
+      "explication": "Le thermomètre mesure la température, le baromètre la pression, l’anémomètre la vitesse du vent, le pluviomètre la pluie et la girouette la direction du vent.",
+      "verification": "Instruments météorologiques usuels : thermomètre, baromètre (hPa), anémomètre, pluviomètre (1 mm de pluie = 1 L par m²), girouette.",
+      "statut": "relu",
+      "paires": [
+        [
+          "Thermomètre",
+          "La température"
+        ],
+        [
+          "Baromètre",
+          "La pression atmosphérique"
+        ],
+        [
+          "Anémomètre",
+          "La vitesse du vent"
+        ],
+        [
+          "Pluviomètre",
+          "La quantité de pluie tombée"
+        ],
+        [
+          "Girouette",
+          "La direction du vent"
+        ]
+      ]
+    },
+    {
+      "id": "3E-SVT-P02-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le vent est de l’air qui se déplace des hautes pressions vers les basses pressions.",
+      "indice": "L’air va d’une zone où il est « tassé » vers une zone où il l’est moins.",
+      "explication": "Vrai : l’air se déplace des zones de hautes pressions (anticyclones) vers les zones de basses pressions (dépressions). C’est le vent.",
+      "verification": "Définition du vent en météorologie : mouvement horizontal de l’air des hautes vers les basses pressions (C4 p. 109, dynamique des masses d’air).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P02-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Autour d’une dépression (basses pressions), le temps est le plus souvent…",
+      "indice": "Dans une dépression, l’air monte : en montant, il se refroidit.",
+      "explication": "Dans une dépression l’air s’élève, la vapeur d’eau se condense en nuages et il pleut souvent. Dans un anticyclone, l’air descend et le temps est plutôt sec et stable.",
+      "verification": "Météorologie : dépression = air ascendant, nuages, précipitations ; anticyclone = air descendant, temps stable (règle générale à l’échelle de plusieurs centaines de km).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "nuageux et pluvieux",
+        "sec et ensoleillé",
+        "sans aucun vent",
+        "toujours neigeux"
+      ],
+      "reponse": "nuageux et pluvieux"
+    },
+    {
+      "id": "3E-SVT-P02-N-008",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Anticyclone ou dépression ? Range chaque caractéristique.",
+      "indice": "Dans l’une, l’air monte et fait des nuages ; dans l’autre, il descend.",
+      "explication": "Un anticyclone est une zone de hautes pressions où l’air descend (beau temps). Une dépression est une zone de basses pressions où l’air monte (nuages et pluie).",
+      "verification": "Définitions usuelles de météorologie, cohérentes avec l’attendu 3E-SVT-03 (dynamique des masses d’air).",
+      "statut": "relu",
+      "bacs": [
+        "Anticyclone",
+        "Dépression"
+      ],
+      "cartes": [
+        {
+          "texte": "Hautes pressions",
+          "bac": "Anticyclone"
+        },
+        {
+          "texte": "Air qui descend",
+          "bac": "Anticyclone"
+        },
+        {
+          "texte": "Temps souvent sec et stable",
+          "bac": "Anticyclone"
+        },
+        {
+          "texte": "Basses pressions",
+          "bac": "Dépression"
+        },
+        {
+          "texte": "Air qui monte",
+          "bac": "Dépression"
+        },
+        {
+          "texte": "Nuages et pluie fréquents",
+          "bac": "Dépression"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P02-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un vent du nord souffle…",
+      "indice": "Un vent porte le nom de l’endroit d’où il vient.",
+      "explication": "On nomme un vent d’après sa provenance : un vent du nord vient du nord et souffle vers le sud.",
+      "verification": "Convention : la direction d’un vent est celle d’où il vient (girouette orientée vers cette provenance).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "du nord vers le sud",
+        "du sud vers le nord",
+        "de l’est vers le nord",
+        "toujours vers le nord"
+      ],
+      "reponse": "du nord vers le sud"
+    },
+    {
+      "id": "3E-SVT-P02-N-010",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-SVT-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Calcule.",
+      "enonce": "Une station fictive relève une température moyenne de 24 °C en juillet (mois le plus chaud) et de 4 °C en janvier (mois le plus froid). Quelle est l’amplitude thermique annuelle, en °C ?",
+      "indice": "L’amplitude thermique est l’écart entre le mois le plus chaud et le mois le plus froid.",
+      "explication": "Amplitude thermique = 24 − 4 = 20 °C.",
+      "verification": "24 − 4 = 20. Définition : amplitude thermique annuelle = température moyenne du mois le plus chaud moins celle du mois le plus froid. Données fictives.",
+      "statut": "relu",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-SVT-P02-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans quelle zone climatique les températures sont-elles élevées toute l’année, avec de fortes pluies ?",
+      "indice": "La forêt dense d’Amazonie ou du Congo se trouve dans cette zone.",
+      "explication": "Près de l’équateur, il fait chaud et humide toute l’année : c’est le climat équatorial, celui de la forêt dense.",
+      "verification": "Climat équatorial : températures élevées et peu variables, précipitations abondantes toute l’année (C4 p. 109, grandes zones climatiques).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "la zone équatoriale",
+        "la zone polaire",
+        "la zone désertique",
+        "la zone tempérée"
+      ],
+      "reponse": "la zone équatoriale"
+    },
+    {
+      "id": "3E-SVT-P02-N-012",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-SVT-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Relie chaque zone climatique à son paysage végétal.",
+      "indice": "Le climat décide de ce qui peut pousser : eau, chaleur, froid.",
+      "explication": "Chaque climat donne son paysage : forêt dense en climat équatorial, savane quand il y a une saison sèche, toundra près des pôles, chênes verts et oliviers en climat méditerranéen, peu de plantes au désert.",
+      "verification": "Biomes usuels de la répartition des flores selon les zones climatiques (C4 p. 109, grandes zones climatiques et répartition des faunes et des flores).",
+      "statut": "relu",
+      "paires": [
+        [
+          "Zone équatoriale",
+          "Forêt dense toujours verte"
+        ],
+        [
+          "Zone tropicale à saison sèche",
+          "Savane"
+        ],
+        [
+          "Zone polaire",
+          "Lichens et mousses (toundra)"
+        ],
+        [
+          "Zone méditerranéenne",
+          "Chênes verts et oliviers"
+        ],
+        [
+          "Désert chaud",
+          "Végétation très rare"
+        ]
+      ]
+    },
+    {
+      "id": "3E-SVT-P02-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En zone équatoriale, il pleut abondamment presque toute l’année.",
+      "indice": "Pense à la forêt dense, qui a besoin de beaucoup d’eau.",
+      "explication": "Vrai : le climat équatorial est chaud et très pluvieux toute l’année.",
+      "verification": "Climat équatorial : précipitations abondantes toute l’année (C4 p. 109).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P02-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-05",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel gaz est le principal gaz à effet de serre rejeté par les activités humaines ?",
+      "indice": "Il se forme quand on brûle du charbon, du pétrole ou du gaz.",
+      "explication": "Le CO2 est le principal gaz à effet de serre émis par les activités humaines, surtout par la combustion des énergies fossiles.",
+      "verification": "GIEC (6e rapport, 2021) : le CO2 est le premier contributeur au forçage radiatif d’origine humaine ; C4 p. 109 (émission de gaz à effet de serre).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "le dioxyde de carbone (CO2)",
+        "le dioxygène (O2)",
+        "le diazote (N2)",
+        "l’hélium (He)"
+      ],
+      "reponse": "le dioxyde de carbone (CO2)"
+    },
+    {
+      "id": "3E-SVT-P02-N-015",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-05",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L’effet de serre existe naturellement : sans lui, la Terre serait beaucoup plus froide.",
+      "indice": "Sans effet de serre, la chaleur du sol repartirait presque entièrement dans l’espace.",
+      "explication": "Vrai : l’effet de serre naturel maintient la température moyenne de la Terre vers 15 °C au lieu d’environ −18 °C. C’est son renforcement par les activités humaines qui pose problème.",
+      "verification": "Valeurs courantes (GIEC, NASA) : température moyenne d’environ +15 °C avec effet de serre naturel, environ −18 °C sans lui.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P02-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-05",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle action rejette du CO2 dans l’atmosphère ?",
+      "indice": "Une combustion libère le carbone contenu dans le combustible.",
+      "explication": "Brûler des énergies fossiles libère le carbone qu’elles contiennent sous forme de CO2. Les arbres, eux, absorbent du CO2.",
+      "verification": "Combustion : carbone + dioxygène → dioxyde de carbone ; C4 p. 109 (émission de gaz à effet de serre).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "Brûler du charbon, du pétrole ou du gaz",
+        "Planter des arbres",
+        "Isoler sa maison"
+      ],
+      "reponse": "Brûler du charbon, du pétrole ou du gaz"
+    },
+    {
+      "id": "3E-SVT-P02-N-017",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-SVT-05",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Remets dans l’ordre le fonctionnement de l’effet de serre.",
+      "indice": "La chaleur est d’abord reçue, puis renvoyée, puis en partie retenue.",
+      "explication": "Le sol chauffé par le Soleil renvoie des infrarouges ; les gaz à effet de serre en absorbent une partie et la renvoient vers le sol, ce qui le réchauffe davantage.",
+      "verification": "Schéma standard de l’effet de serre (GIEC, NASA) : rayonnement solaire absorbé, émission infrarouge, absorption par les gaz à effet de serre, réémission vers la surface.",
+      "statut": "relu",
+      "ordre": [
+        "Le Soleil envoie son rayonnement vers la Terre",
+        "La surface de la Terre absorbe une partie de ce rayonnement et se réchauffe",
+        "La Terre renvoie de la chaleur sous forme d’infrarouge",
+        "Les gaz à effet de serre absorbent une partie de ces infrarouges",
+        "Une partie de cette chaleur est renvoyée vers le sol, qui se réchauffe encore"
+      ]
+    },
+    {
+      "id": "3E-SVT-P02-N-018",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-05",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Ce gaz est-il un gaz à effet de serre ?",
+      "indice": "Les deux gaz les plus abondants de l’air ne sont pas des gaz à effet de serre.",
+      "explication": "Le CO2, le méthane, la vapeur d’eau et le protoxyde d’azote retiennent la chaleur. Le diazote (78 % de l’air) et le dioxygène (21 %) n’ont pas cet effet.",
+      "verification": "GIEC : principaux gaz à effet de serre = vapeur d’eau, CO2, CH4, N2O ; N2 et O2 sont transparents au rayonnement infrarouge.",
+      "statut": "relu",
+      "bacs": [
+        "Gaz à effet de serre",
+        "Pas un gaz à effet de serre"
+      ],
+      "cartes": [
+        {
+          "texte": "Dioxyde de carbone (CO2)",
+          "bac": "Gaz à effet de serre"
+        },
+        {
+          "texte": "Méthane (CH4)",
+          "bac": "Gaz à effet de serre"
+        },
+        {
+          "texte": "Vapeur d’eau",
+          "bac": "Gaz à effet de serre"
+        },
+        {
+          "texte": "Protoxyde d’azote (N2O)",
+          "bac": "Gaz à effet de serre"
+        },
+        {
+          "texte": "Diazote (N2)",
+          "bac": "Pas un gaz à effet de serre"
+        },
+        {
+          "texte": "Dioxygène (O2)",
+          "bac": "Pas un gaz à effet de serre"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P02-N-019",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-SVT-05",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Complète la phrase avec les bonnes étiquettes.",
+      "indice": "Le charbon, le pétrole et le gaz sont des énergies fossiles.",
+      "explication": "Les activités humaines (industrie, transports, chauffage, agriculture) rejettent des gaz à effet de serre, surtout en brûlant des énergies fossiles : charbon, pétrole, gaz.",
+      "verification": "GIEC 2021 : l’influence humaine a réchauffé l’atmosphère, l’océan et les terres ; combustion d’énergies fossiles = principale source de CO2.",
+      "statut": "relu",
+      "texte": "Depuis 1850, les ___ humaines rejettent beaucoup de gaz à effet de serre, par exemple en brûlant du ___, du pétrole et du gaz.",
+      "etiquettes": [
+        "activités",
+        "charbon",
+        "volcans",
+        "dioxygène"
+      ],
+      "reponses": [
+        "activités",
+        "charbon"
+      ]
+    },
+    {
+      "id": "3E-SVT-P02-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-05",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi le niveau moyen des océans monte-t-il aujourd’hui ?",
+      "indice": "Deux effets s’additionnent : l’un sur l’eau elle-même, l’autre sur la glace posée sur les continents.",
+      "explication": "Le réchauffement dilate l’eau de l’océan et fait fondre les glaciers et les calottes glaciaires : ces deux effets font monter le niveau des mers.",
+      "verification": "GIEC 2021 : hausse du niveau moyen des mers due à la dilatation thermique et à la fonte des glaciers et calottes ; C4 p. 109-110.",
+      "statut": "relu",
+      "choix": [
+        "L’eau chaude se dilate et les glaciers fondent",
+        "Les marées sont plus fortes",
+        "Il pleut davantage sur les mers",
+        "Des météorites tombent dans l’océan"
+      ],
+      "reponse": "L’eau chaude se dilate et les glaciers fondent"
+    },
+    {
+      "id": "3E-SVT-P02-B-001",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-SVT-05",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Complète le schéma de l’effet de serre avec les bonnes étiquettes.",
+      "indice": "Un gaz à effet de serre retient la chaleur, il ne la laisse pas filer.",
+      "explication": "La chaleur renvoyée par la Terre est de l’infrarouge ; les gaz à effet de serre l’absorbent en partie et en renvoient une part vers le sol, qui se réchauffe.",
+      "verification": "Schéma standard de l’effet de serre (GIEC, NASA) : émission infrarouge de la surface, absorption par CO2, CH4, vapeur d’eau, réémission vers la surface.",
+      "statut": "relu",
+      "texte": "La Terre chauffée par le Soleil renvoie de la chaleur sous forme de rayonnement ___. Les gaz à effet de serre en ___ une partie et en renvoient une part vers le ___.",
+      "etiquettes": [
+        "infrarouge",
+        "absorbent",
+        "sol",
+        "ultraviolet",
+        "fabriquent",
+        "Soleil"
+      ],
+      "reponses": [
+        "infrarouge",
+        "absorbent",
+        "sol"
+      ]
+    },
+    {
+      "id": "3E-SVT-P02-B-002",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-05",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le réchauffement climatique actuel est causé par le trou dans la couche d’ozone.",
+      "indice": "Ce sont deux problèmes différents, avec des gaz différents.",
+      "explication": "Faux : le réchauffement vient du renforcement de l’effet de serre (CO2, méthane…). Le trou de la couche d’ozone est un autre problème, lié à d’autres gaz (les CFC).",
+      "verification": "Fiche 3e SVT, erreur classique 3E-SVT-05 ; Protocole de Montréal (1987) sur les CFC pour la couche d’ozone.",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-P02-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-05",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La couche d’ozone protège les êtres vivants…",
+      "indice": "Les ultraviolets sont responsables des coups de soleil.",
+      "explication": "La couche d’ozone, dans la stratosphère, absorbe une grande part des rayons ultraviolets nocifs ; elle ne retient pas la chaleur de la Terre comme le font les gaz à effet de serre.",
+      "verification": "Ozone stratosphérique : absorption des UV-B et UV-C ; distincte de l’effet de serre (fiche 3e SVT, Au-delà 3E-SVT-05).",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "choix": [
+        "d’une partie des rayons ultraviolets du Soleil",
+        "du froid de l’espace",
+        "des météorites",
+        "des vents trop forts"
+      ],
+      "reponse": "d’une partie des rayons ultraviolets du Soleil"
+    },
+    {
+      "id": "3E-SVT-P02-B-004",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-SVT-05",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Cause du renforcement de l’effet de serre ou conséquence du réchauffement ?",
+      "indice": "Une cause est avant le réchauffement, une conséquence arrive à cause de lui.",
+      "explication": "La combustion, la déforestation et l’élevage de ruminants émettent des gaz à effet de serre. La fonte des glaciers, le blanchissement des coraux et la montée des océans sont des effets du réchauffement.",
+      "verification": "GIEC 2021 et 2022 : sources de CO2 (énergies fossiles, changement d’usage des terres) et de CH4 (élevage, rizières) ; conséquences observées (glaciers, niveau des mers, coraux) ; C4 p. 109.",
+      "statut": "relu",
+      "bacs": [
+        "Cause",
+        "Conséquence"
+      ],
+      "cartes": [
+        {
+          "texte": "Combustion de charbon",
+          "bac": "Cause"
+        },
+        {
+          "texte": "Déforestation",
+          "bac": "Cause"
+        },
+        {
+          "texte": "Élevage de ruminants (méthane)",
+          "bac": "Cause"
+        },
+        {
+          "texte": "Fonte des glaciers",
+          "bac": "Conséquence"
+        },
+        {
+          "texte": "Blanchissement des coraux",
+          "bac": "Conséquence"
+        },
+        {
+          "texte": "Hausse du niveau des océans",
+          "bac": "Conséquence"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P02-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-05",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Calcule.",
+      "enonce": "Le taux de CO2 de l’atmosphère était d’environ 280 ppm vers 1750 et d’environ 410 ppm en 2019 (valeurs arrondies, GIEC 2021). De combien de ppm a-t-il augmenté ?",
+      "indice": "Fais la différence entre le taux de 2019 et celui de 1750.",
+      "explication": "Augmentation = 410 − 280 = 130 ppm.",
+      "verification": "410 − 280 = 130. Données : GIEC, 6e rapport (2021), groupe 1, résumé : concentration de CO2 de 410 ppm en 2019 ; valeur de 1750 d’environ 278 ppm, arrondie ici à 280 (énoncé « valeurs arrondies »). Sources relues en ligne : 410 ppm en 2019 confirmé dans le résumé du GIEC.",
+      "statut": "relu",
+      "reponse": "130",
+      "reponsesAcceptees": [
+        "130"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-SVT-P02-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-05",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "D’après le GIEC (2021), de combien la température moyenne mondiale de 2011-2020 dépasse-t-elle celle de 1850-1900 ?",
+      "indice": "C’est un peu plus d’un degré, mais ce n’est qu’une moyenne mondiale.",
+      "explication": "Le GIEC estime la hausse à environ 1,1 °C (1,09 °C) entre 1850-1900 et 2011-2020 : une moyenne mondiale, qui cache des écarts selon les régions.",
+      "verification": "GIEC, 6e rapport, groupe 1 (2021), résumé pour les décideurs A.1.2 : 1,09 °C [0,95 à 1,20] pour 2011-2020 par rapport à 1850-1900.",
+      "statut": "relu",
+      "choix": [
+        "environ 1,1 °C",
+        "environ 0,1 °C",
+        "environ 5 °C",
+        "environ 10 °C"
+      ],
+      "reponse": "environ 1,1 °C"
+    },
+    {
+      "id": "3E-SVT-P02-B-007",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-05",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La fonte de la banquise (glace qui flotte sur la mer) fait monter à elle seule le niveau des océans.",
+      "indice": "Un glaçon qui flotte dans un verre d’eau déborde-t-il en fondant ?",
+      "explication": "Faux : la glace qui flotte déplace déjà son poids d’eau, donc sa fonte ne change presque pas le niveau. La montée vient de la dilatation de l’eau et de la fonte des glaces posées sur les continents (glaciers, calottes).",
+      "verification": "Principe d’Archimède : la glace flottante déplace un volume d’eau égal à celui de sa fonte (effet négligeable) ; GIEC 2021 : causes de la hausse du niveau des mers.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-P02-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-05",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Comment connaît-on le climat d’il y a des milliers d’années ?",
+      "indice": "La neige qui s’accumule garde l’air de son époque.",
+      "explication": "Dans les carottes de glace, des bulles d’air emprisonnées gardent la composition de l’atmosphère du passé et permettent de retrouver la température et le taux de CO2.",
+      "verification": "Paléoclimatologie : carottes de glace (Antarctique, Groenland) ; thermomètres seulement depuis le XVIIIe siècle ; C4 p. 109 (changements climatiques passés).",
+      "statut": "relu",
+      "choix": [
+        "En analysant des bulles d’air piégées dans les glaces",
+        "En lisant des thermomètres vieux de 100 000 ans",
+        "En regardant les satellites d’autrefois",
+        "En consultant les prévisions météo"
+      ],
+      "reponse": "En analysant des bulles d’air piégées dans les glaces"
+    },
+    {
+      "id": "3E-SVT-P02-B-009",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-05",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Il y a environ 20 000 ans, le climat était plus froid qu’aujourd’hui et de grandes calottes de glace couvraient le nord de l’Europe et de l’Amérique du Nord.",
+      "indice": "Une période glaciaire est une période très froide.",
+      "explication": "Vrai : le climat de la Terre a déjà changé naturellement, par exemple lors de la dernière période glaciaire, dont le maximum se situe il y a environ 20 000 ans.",
+      "verification": "Dernier maximum glaciaire vers 26 000 à 19 000 ans avant le présent ; calottes laurentidienne et fennoscandienne (« environ 20 000 ans », ordre de grandeur usuel).",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P02-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-05",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le réchauffement actuel se distingue des changements climatiques passés par…",
+      "indice": "Dans le passé, les changements étaient naturels et lents.",
+      "explication": "Les changements du passé avaient des causes naturelles et étaient lents (milliers d’années). Le réchauffement actuel est rapide et dû surtout aux gaz à effet de serre émis par les activités humaines.",
+      "verification": "GIEC 2021 : « l’influence humaine a sans équivoque réchauffé l’atmosphère » ; rythme de réchauffement sans précédent depuis au moins 2000 ans ; C4 p. 109 (changements passés et actuels).",
+      "statut": "relu",
+      "choix": [
+        "sa rapidité et sa cause principalement humaine",
+        "une cause uniquement volcanique",
+        "le fait qu’il est le premier changement de climat de l’histoire de la Terre",
+        "une cause uniquement solaire"
+      ],
+      "reponse": "sa rapidité et sa cause principalement humaine"
+    },
+    {
+      "id": "3E-SVT-P02-B-011",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-SVT-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Remets dans l’ordre la formation d’un nuage de pluie.",
+      "indice": "L’eau change d’état : liquide, gaz, puis de nouveau liquide.",
+      "explication": "L’eau s’évapore, monte, se refroidit et se condense en gouttelettes qui forment un nuage ; quand les gouttes sont assez lourdes, elles tombent.",
+      "verification": "Cycle de l’eau : évaporation, condensation, précipitations (C4 p. 109, dynamique des masses d’air et d’eau).",
+      "statut": "relu",
+      "ordre": [
+        "L’eau de l’océan s’évapore",
+        "La vapeur d’eau monte dans l’air",
+        "En altitude, la vapeur se refroidit et se condense en gouttelettes",
+        "Les gouttelettes forment un nuage",
+        "Les gouttes grossissent et tombent en pluie"
+      ]
+    },
+    {
+      "id": "3E-SVT-P02-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le jour, au bord de la mer, la brise souffle…",
+      "indice": "Le sol se réchauffe plus vite que l’eau pendant la journée.",
+      "explication": "La terre chauffe plus vite que la mer : l’air chaud monte au-dessus de la terre et est remplacé par l’air plus frais venu de la mer. La nuit, c’est l’inverse.",
+      "verification": "Brise de mer diurne : écart de température terre-mer, air chaud ascendant sur terre, air frais de la mer vers la terre.",
+      "statut": "relu",
+      "choix": [
+        "de la mer vers la terre",
+        "de la terre vers la mer",
+        "toujours le long de la côte",
+        "du ciel vers le sol uniquement"
+      ],
+      "reponse": "de la mer vers la terre"
+    },
+    {
+      "id": "3E-SVT-P02-B-013",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-SVT-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Relie chaque masse d’air à sa caractéristique.",
+      "indice": "Une masse d’air prend les propriétés de la région où elle se forme.",
+      "explication": "Une masse d’air est une grosse portion d’atmosphère aux caractères uniformes : polaire = froide, tropicale = chaude ; formée sur la mer = humide, formée sur un continent = sèche.",
+      "verification": "Classification usuelle des masses d’air (Météo-France) : arctique, polaire, tropicale ; maritime ou continentale.",
+      "statut": "relu",
+      "paires": [
+        [
+          "Masse d’air polaire",
+          "Froide"
+        ],
+        [
+          "Masse d’air tropicale",
+          "Chaude"
+        ],
+        [
+          "Masse d’air maritime",
+          "Humide"
+        ],
+        [
+          "Masse d’air continentale",
+          "Sèche"
+        ]
+      ]
+    },
+    {
+      "id": "3E-SVT-P02-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le Gulf Stream est un courant marin chaud de l’Atlantique qui contribue à…",
+      "indice": "Un courant chaud apporte de la chaleur aux côtes qu’il longe.",
+      "explication": "Le Gulf Stream transporte de l’eau chaude des Caraïbes vers l’Atlantique Nord ; il apporte de la chaleur et rend les hivers de l’Europe de l’Ouest plus doux que dans d’autres régions de même latitude.",
+      "verification": "Courants océaniques et climat (C4 p. 109 : vents et courants océaniques) ; Gulf Stream et douceur du climat de l’Europe de l’Ouest.",
+      "statut": "relu",
+      "choix": [
+        "adoucir le climat de l’Europe de l’Ouest",
+        "refroidir le climat de l’Europe de l’Ouest",
+        "provoquer des séismes",
+        "assécher le Sahara"
+      ],
+      "reponse": "adoucir le climat de l’Europe de l’Ouest"
+    },
+    {
+      "id": "3E-SVT-P02-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-03",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un cyclone tropical se forme au-dessus…",
+      "indice": "Le cyclone se nourrit de l’évaporation de l’eau chaude.",
+      "explication": "Un cyclone tropical se forme sur un océan dont l’eau de surface est chaude (environ 26 °C ou plus) : la vapeur d’eau fournit l’énergie au cyclone, qui faiblit sur terre.",
+      "verification": "Seuil usuel de formation d’un cyclone tropical : eau de surface d’au moins 26 à 26,5 °C sur une cinquantaine de mètres de profondeur (Service météorologique du Canada, Météo-France / CNRS) ; « environ 26 °C ou plus » est un arrondi correct ; C4 p. 109-110 (cyclones).",
+      "statut": "relu",
+      "choix": [
+        "d’un océan chaud (environ 26 °C ou plus)",
+        "d’un océan polaire",
+        "d’un désert",
+        "d’une chaîne de montagnes"
+      ],
+      "reponse": "d’un océan chaud (environ 26 °C ou plus)"
+    },
+    {
+      "id": "3E-SVT-P02-B-016",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Calcule.",
+      "enonce": "Une station fictive relève ces précipitations (en mm) de janvier à décembre : 50 ; 40 ; 45 ; 55 ; 60 ; 40 ; 20 ; 25 ; 70 ; 85 ; 80 ; 60. Quel est le total annuel, en mm ?",
+      "indice": "Additionne les douze valeurs, par groupes pour t’aider.",
+      "explication": [
+        "50 + 40 + 45 + 55 + 60 + 40 = 290.",
+        "20 + 25 + 70 + 85 + 80 + 60 = 340.",
+        "290 + 340 = 630 mm."
+      ],
+      "verification": "50+40+45+55+60+40 = 290 ; 20+25+70+85+80+60 = 340 ; 290+340 = 630. Données fictives.",
+      "statut": "relu",
+      "reponse": "630",
+      "reponsesAcceptees": [
+        "630"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-SVT-P02-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une station fictive relève en janvier 9 °C et 70 mm de pluie, en juillet 26 °C et 10 mm de pluie. Quel climat est le plus probable ?",
+      "indice": "Compare les étés et les hivers : l’été est-il pluvieux ?",
+      "explication": "Hivers doux et pluvieux, étés chauds et secs : c’est un climat méditerranéen.",
+      "verification": "Climat méditerranéen : été chaud et sec, hiver doux et humide (C4 p. 109, zones climatiques) ; données fictives cohérentes avec cette définition.",
+      "statut": "relu",
+      "choix": [
+        "méditerranéen",
+        "équatorial",
+        "polaire",
+        "désertique"
+      ],
+      "reponse": "méditerranéen"
+    },
+    {
+      "id": "3E-SVT-P02-B-018",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-SVT-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Dans quelle zone climatique vit chaque animal ?",
+      "indice": "Chaque animal est adapté à la chaleur sèche, à l’herbe haute ou au grand froid.",
+      "explication": "Le fennec et le dromadaire vivent au désert ; le lion et le zèbre dans la savane ; l’ours polaire et le manchot empereur près des pôles.",
+      "verification": "Répartition usuelle des faunes (C4 p. 109) : fennec (Sahara), dromadaire (déserts d’Afrique et d’Asie), lion et zèbre (savanes africaines), ours polaire (Arctique), manchot empereur (Antarctique).",
+      "statut": "relu",
+      "bacs": [
+        "Désert chaud",
+        "Savane",
+        "Zone polaire"
+      ],
+      "cartes": [
+        {
+          "texte": "Fennec",
+          "bac": "Désert chaud"
+        },
+        {
+          "texte": "Dromadaire",
+          "bac": "Désert chaud"
+        },
+        {
+          "texte": "Lion",
+          "bac": "Savane"
+        },
+        {
+          "texte": "Zèbre",
+          "bac": "Savane"
+        },
+        {
+          "texte": "Ours polaire",
+          "bac": "Zone polaire"
+        },
+        {
+          "texte": "Manchot empereur",
+          "bac": "Zone polaire"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P02-B-019",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-04",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « La planète Terre, l’environnement et l’action humaine », p. 109",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Quand on monte en altitude, la température diminue d’environ 6 °C tous les 1000 mètres.",
+      "indice": "Pense à la neige qui reste au sommet des montagnes en été.",
+      "explication": "Vrai : en moyenne, la température baisse d’environ 6 °C (6,5 °C en valeur plus précise) par tranche de 1000 m d’altitude, ce qui explique les étages de végétation en montagne.",
+      "verification": "Gradient thermique vertical moyen de l’atmosphère : environ 0,65 °C par 100 m (soit environ 6,5 °C par km), valeur courante arrondie à 6 °C.",
+      "chronoSecondes": 7,
+      "statut": "relu",
+      "reponse": true
+    }
+  ]
+}

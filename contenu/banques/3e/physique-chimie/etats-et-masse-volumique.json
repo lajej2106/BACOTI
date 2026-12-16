@@ -1,0 +1,866 @@
+{
+ "plateau": {
+  "id": "3e-physique-chimie-etats-et-masse-volumique",
+  "titre": "États de la matière et masse volumique",
+  "niveau": "3e",
+  "matiere": "physique-chimie",
+  "attendus": [
+   "3E-PC-01",
+   "3E-PC-02",
+   "3E-PC-03"
+  ]
+ },
+ "exercices": [
+  {
+   "id": "3E-PC-P01-N-001",
+   "intensite": "normal",
+   "type": "qcm",
+   "attendu": "3E-PC-01",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Choisis le nom du changement d'état.",
+   "enonce": "Comment s'appelle le passage de l'état liquide à l'état solide ?",
+   "choix": [
+    "la solidification",
+    "la fusion",
+    "la liquéfaction",
+    "la vaporisation"
+   ],
+   "reponse": "la solidification",
+   "indice": "Pense à l'eau liquide qui passe au congélateur.",
+   "explication": "Le passage liquide → solide s'appelle la solidification (l'eau qui gèle en est un exemple).",
+   "verification": "Noms au programme de cycle 4 : fusion (solide → liquide), solidification (liquide → solide), vaporisation (liquide → gaz), liquéfaction (gaz → liquide).",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-N-002",
+   "intensite": "normal",
+   "type": "qcm",
+   "attendu": "3E-PC-01",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Choisis le nom du changement d'état.",
+   "enonce": "Comment s'appelle le passage de l'état solide à l'état liquide ?",
+   "choix": [
+    "la fusion",
+    "la solidification",
+    "la vaporisation",
+    "la liquéfaction"
+   ],
+   "reponse": "la fusion",
+   "indice": "Pense à un glaçon qui « fond » dans un verre.",
+   "explication": "Le passage solide → liquide s'appelle la fusion.",
+   "verification": "Fusion = solide → liquide ; les trois autres noms désignent d'autres passages (solidification : liquide → solide ; vaporisation : liquide → gaz ; liquéfaction : gaz → liquide).",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-N-003",
+   "intensite": "normal",
+   "type": "qcm",
+   "attendu": "3E-PC-01",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Choisis le nom du changement d'état.",
+   "enonce": "Comment s'appelle le passage de l'état liquide à l'état gazeux ?",
+   "choix": [
+    "la vaporisation",
+    "la fusion",
+    "la solidification",
+    "la liquéfaction"
+   ],
+   "reponse": "la vaporisation",
+   "indice": "Pense à l'eau qui bout dans une casserole.",
+   "explication": "Le passage liquide → gaz s'appelle la vaporisation (par exemple l'eau qui bout).",
+   "verification": "Vaporisation = liquide → gaz ; fusion = solide → liquide ; solidification = liquide → solide ; liquéfaction = gaz → liquide.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-N-004",
+   "intensite": "normal",
+   "type": "paires",
+   "attendu": "3E-PC-01",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Relie chaque changement d'état au passage qu'il décrit.",
+   "paires": [
+    [
+     "La fusion",
+     "solide → liquide"
+    ],
+    [
+     "La solidification",
+     "liquide → solide"
+    ],
+    [
+     "La vaporisation",
+     "liquide → gaz"
+    ],
+    [
+     "La liquéfaction",
+     "gaz → liquide"
+    ]
+   ],
+   "indice": "Repère l'état de départ et l'état d'arrivée.",
+   "explication": "Fusion : solide → liquide. Solidification : liquide → solide. Vaporisation : liquide → gaz. Liquéfaction : gaz → liquide.",
+   "verification": "Noms des quatre changements d'état vus au collège ; les quatre passages sont tous différents : une seule association possible.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-N-005",
+   "intensite": "normal",
+   "type": "trier",
+   "attendu": "3E-PC-01",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Classe chaque corps selon son état à la température ambiante (environ 20 °C).",
+   "bacs": [
+    "Solide",
+    "Liquide",
+    "Gaz"
+   ],
+   "cartes": [
+    {
+     "texte": "Un morceau de fer",
+     "bac": "Solide"
+    },
+    {
+     "texte": "L'eau du robinet",
+     "bac": "Liquide"
+    },
+    {
+     "texte": "Le dioxygène de l'air",
+     "bac": "Gaz"
+    },
+    {
+     "texte": "L'huile d'un flacon",
+     "bac": "Liquide"
+    },
+    {
+     "texte": "Un caillou",
+     "bac": "Solide"
+    },
+    {
+     "texte": "La vapeur d'eau",
+     "bac": "Gaz"
+    }
+   ],
+   "indice": "Demande-toi si le corps garde sa forme, coule, ou se répand partout.",
+   "explication": "À 20 °C, le fer et le caillou sont solides, l'eau et l'huile sont liquides, le dioxygène et la vapeur d'eau sont des gaz.",
+   "verification": "Fusion du fer vers 1 538 °C, ébullition de l'eau à 100 °C : à 20 °C le fer est solide, l'eau liquide ; le dioxygène et la vapeur d'eau sont gazeux.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-N-006",
+   "intensite": "normal",
+   "type": "qcm",
+   "attendu": "3E-PC-01",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Choisis la bonne description.",
+   "enonce": "Au niveau microscopique, comment sont les molécules d'un gaz ?",
+   "choix": [
+    "Éloignées les unes des autres et en mouvement désordonné",
+    "Serrées et rangées de façon ordonnée",
+    "Serrées mais désordonnées, elles glissent les unes sur les autres",
+    "Immobiles et collées"
+   ],
+   "reponse": "Éloignées les unes des autres et en mouvement désordonné",
+   "indice": "Un gaz occupe tout l'espace dont il dispose.",
+   "explication": "Dans un gaz, les molécules sont très éloignées et se déplacent dans tous les sens : le gaz se répand partout.",
+   "verification": "Modèle particulaire : solide = proches et ordonnées ; liquide = proches et désordonnées ; gaz = éloignées et désordonnées.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-N-007",
+   "intensite": "normal",
+   "type": "vrai-faux",
+   "attendu": "3E-PC-01",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Vrai ou faux ?",
+   "enonce": "Dans un solide, les molécules sont proches les unes des autres et rangées de façon ordonnée.",
+   "reponse": true,
+   "indice": "Un solide garde sa forme.",
+   "explication": "Vrai : dans un solide, les molécules sont serrées et ordonnées, ce qui explique que le solide garde sa forme.",
+   "verification": "Modèle particulaire : solide = molécules proches et ordonnées.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-N-008",
+   "intensite": "normal",
+   "type": "vrai-faux",
+   "attendu": "3E-PC-01",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Vrai ou faux ?",
+   "enonce": "Quand un morceau de sucre « disparaît » dans un thé chaud, le sucre fond.",
+   "reponse": false,
+   "indice": "Le sucre ne change pas d'état : il se mélange.",
+   "explication": "Faux : le sucre se dissout dans l'eau. C'est un mélange, pas une fusion.",
+   "verification": "La fusion est un changement d'état d'un corps pur ; le sucre dissous forme un mélange avec l'eau.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-N-009",
+   "intensite": "normal",
+   "type": "saisie",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Écris la masse de glace, en grammes.",
+   "enonce": "On fait geler 100 g d'eau liquide. Quelle est la masse de glace obtenue, en g ?",
+   "reponse": "100",
+   "reponsesAcceptees": [
+    "100"
+   ],
+   "clavier": "chiffres",
+   "indice": "Pendant un changement d'état, la matière ne disparaît pas.",
+   "explication": "Lors d'un changement d'état, la masse se conserve : 100 g d'eau donnent 100 g de glace.",
+   "verification": "Conservation de la masse : m(glace) = m(eau) = 100 g. Erreur classique : 110 g (confondre masse et volume).",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-N-010",
+   "intensite": "normal",
+   "type": "vrai-faux",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Vrai ou faux ?",
+   "enonce": "Quand de l'eau liquide gèle, sa masse augmente.",
+   "reponse": false,
+   "indice": "Que devient la quantité de matière quand l'eau gèle ?",
+   "explication": "Faux : la masse se conserve lors d'un changement d'état. C'est le volume qui augmente.",
+   "verification": "Conservation de la masse au cours d'un changement d'état.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-N-011",
+   "intensite": "normal",
+   "type": "qcm",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Choisis la bonne réponse.",
+   "enonce": "Pendant la fusion d'un corps pur, que fait sa température ?",
+   "choix": [
+    "Elle reste constante (palier)",
+    "Elle augmente régulièrement",
+    "Elle diminue",
+    "Elle varie au hasard"
+   ],
+   "reponse": "Elle reste constante (palier)",
+   "indice": "Sur une courbe de chauffage, on voit un morceau horizontal.",
+   "explication": "Pour un corps pur, la température reste constante pendant tout le changement d'état : c'est un palier.",
+   "verification": "Température de changement d'état d'un corps pur : constante pendant le changement (palier).",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-N-012",
+   "intensite": "normal",
+   "type": "saisie",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Écris la température de fusion de la glace, en °C.",
+   "enonce": "Sous la pression atmosphérique normale, à quelle température l'eau pure fond-elle, en °C ?",
+   "reponse": "0",
+   "reponsesAcceptees": [
+    "0"
+   ],
+   "clavier": "chiffres",
+   "indice": "C'est la température de l'eau qui gèle.",
+   "explication": "La glace d'eau pure fond à 0 °C sous la pression atmosphérique normale.",
+   "verification": "Température de fusion de l'eau pure : 0 °C (pression normale), définition du degré Celsius.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-N-013",
+   "intensite": "normal",
+   "type": "ranger",
+   "attendu": "3E-PC-01",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Range les étapes du chauffage d'un glaçon, de la première à la dernière.",
+   "ordre": [
+    "Glaçon (solide)",
+    "Fusion",
+    "Eau liquide",
+    "Vaporisation",
+    "Vapeur d'eau (gaz)"
+   ],
+   "indice": "Un glaçon chauffé fond d'abord, puis l'eau bout.",
+   "explication": "Le glaçon fond (fusion), l'eau liquide chauffe puis se vaporise en vapeur d'eau.",
+   "verification": "Solide → liquide à 0 °C (fusion), liquide → gaz à 100 °C (vaporisation) : ordre unique.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-N-014",
+   "intensite": "normal",
+   "type": "qcm",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Choisis la bonne réponse.",
+   "enonce": "Quand l'eau liquide gèle, que devient son volume ?",
+   "choix": [
+    "Il augmente",
+    "Il diminue",
+    "Il reste le même",
+    "Il est divisé par deux"
+   ],
+   "reponse": "Il augmente",
+   "indice": "Une bouteille d'eau pleine peut éclater au congélateur.",
+   "explication": "Le volume augmente à la solidification de l'eau, alors que la masse ne change pas.",
+   "verification": "Masse volumique de la glace (≈ 0,92 g/cm³) inférieure à celle de l'eau (1,0 g/cm³) à masse égale : V = m/ρ plus grand pour la glace.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-N-015",
+   "intensite": "normal",
+   "type": "saisie",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Calcule la masse volumique, en g/cm³.",
+   "enonce": "Un bloc de métal a une masse de 54 g et un volume de 20 cm³. Quelle est sa masse volumique, en g/cm³ ? (Exemple : 30 g pour 10 cm³ donnent 30 ÷ 10 = 3 g/cm³.)",
+   "reponse": "2,7",
+   "reponsesAcceptees": [
+    "2,7"
+   ],
+   "clavier": "chiffres",
+   "indice": "ρ = m ÷ V : on divise la masse par le volume.",
+   "explication": [
+    "ρ = m ÷ V",
+    "ρ = 54 g ÷ 20 cm³",
+    "ρ = 2,7 g/cm³"
+   ],
+   "verification": "54 ÷ 20 = 2,7 (20 × 2,7 = 54). Erreur classique : 20 ÷ 54 ≈ 0,37.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-N-016",
+   "intensite": "normal",
+   "type": "saisie",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Calcule la masse, en grammes.",
+   "enonce": "L'aluminium a une masse volumique de 2,7 g/cm³. Quelle est la masse de 10 cm³ d'aluminium, en g ?",
+   "reponse": "27",
+   "reponsesAcceptees": [
+    "27"
+   ],
+   "clavier": "chiffres",
+   "indice": "m = ρ × V.",
+   "explication": [
+    "m = ρ × V",
+    "m = 2,7 g/cm³ × 10 cm³",
+    "m = 27 g"
+   ],
+   "verification": "2,7 × 10 = 27 g.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-N-017",
+   "intensite": "normal",
+   "type": "saisie",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Calcule le volume, en cm³.",
+   "enonce": "Un liquide a une masse volumique de 0,8 g/cm³. Quel est le volume de 40 g de ce liquide, en cm³ ?",
+   "reponse": "50",
+   "reponsesAcceptees": [
+    "50"
+   ],
+   "clavier": "chiffres",
+   "indice": "V = m ÷ ρ.",
+   "explication": [
+    "V = m ÷ ρ",
+    "V = 40 g ÷ 0,8 g/cm³",
+    "V = 50 cm³"
+   ],
+   "verification": "40 ÷ 0,8 = 50 ; contrôle : 0,8 × 50 = 40.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-N-018",
+   "intensite": "normal",
+   "type": "qcm",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Choisis la bonne formule.",
+   "enonce": "Quelle formule permet de calculer la masse volumique ρ d'un corps de masse m et de volume V ?",
+   "choix": [
+    "ρ = m ÷ V",
+    "ρ = V ÷ m",
+    "ρ = m × V",
+    "ρ = m − V"
+   ],
+   "reponse": "ρ = m ÷ V",
+   "indice": "La masse volumique, c'est la masse d'une unité de volume.",
+   "explication": "ρ = m ÷ V, soit m = ρ × V.",
+   "verification": "Définition : ρ = m/V (g/cm³ si m en g et V en cm³).",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-N-019",
+   "intensite": "normal",
+   "type": "qcm",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Choisis l'unité.",
+   "enonce": "Dans quelle unité peut-on exprimer une masse volumique ?",
+   "choix": [
+    "En g/cm³",
+    "En cm³/g",
+    "En g × cm³",
+    "En m/s"
+   ],
+   "reponse": "En g/cm³",
+   "indice": "Une masse par un volume.",
+   "explication": "Une masse volumique s'exprime en g/cm³ (ou kg/m³, kg/L…) : une unité de masse divisée par une unité de volume.",
+   "verification": "ρ = m/V : unité de masse sur unité de volume ; cm³/g est l'inverse, g × cm³ un produit, m/s une vitesse.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-N-020",
+   "intensite": "normal",
+   "type": "trous",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Complète la phrase avec les bons mots.",
+   "texte": "La masse volumique se calcule en divisant la ___ par le ___.",
+   "etiquettes": [
+    "masse",
+    "volume",
+    "température"
+   ],
+   "reponses": [
+    "masse",
+    "volume"
+   ],
+   "indice": "Pense à la formule de la masse volumique : une masse pour un volume.",
+   "explication": "ρ = m ÷ V : on divise la masse par le volume.",
+   "verification": "Définition de la masse volumique ρ = m/V ; « température » est un intrus.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-B-001",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Convertis en kg/m³.",
+   "enonce": "La masse volumique de l'aluminium est 2,7 g/cm³. Écris-la en kg/m³. (Rappel : 1 g/cm³ = 1 000 kg/m³.)",
+   "reponse": "2700",
+   "reponsesAcceptees": [
+    "2700"
+   ],
+   "clavier": "chiffres",
+   "indice": "Multiplie par 1 000.",
+   "explication": [
+    "1 g/cm³ = 1 000 kg/m³",
+    "2,7 × 1 000 = 2 700",
+    "ρ = 2 700 kg/m³"
+   ],
+   "verification": "2,7 × 1 000 = 2 700.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-B-002",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Convertis en kg/m³.",
+   "enonce": "La masse volumique du fer est 7,9 g/cm³. Écris-la en kg/m³. (Rappel : 1 g/cm³ = 1 000 kg/m³.)",
+   "reponse": "7900",
+   "reponsesAcceptees": [
+    "7900"
+   ],
+   "clavier": "chiffres",
+   "indice": "Multiplie par 1 000.",
+   "explication": [
+    "1 g/cm³ = 1 000 kg/m³",
+    "7,9 × 1 000 = 7 900",
+    "ρ = 7 900 kg/m³"
+   ],
+   "verification": "7,9 × 1 000 = 7 900.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-B-003",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Convertis en kg/m³.",
+   "enonce": "L'huile d'un flacon a une masse volumique de 0,9 g/cm³. Écris-la en kg/m³. (Rappel : 1 g/cm³ = 1 000 kg/m³.)",
+   "reponse": "900",
+   "reponsesAcceptees": [
+    "900"
+   ],
+   "clavier": "chiffres",
+   "indice": "Multiplie par 1 000.",
+   "explication": [
+    "1 g/cm³ = 1 000 kg/m³",
+    "0,9 × 1 000 = 900",
+    "ρ = 900 kg/m³"
+   ],
+   "verification": "0,9 × 1 000 = 900.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-B-004",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Convertis en g/cm³.",
+   "enonce": "La masse volumique du plomb est 11 300 kg/m³. Écris-la en g/cm³. (Rappel : 1 g/cm³ = 1 000 kg/m³.)",
+   "reponse": "11,3",
+   "reponsesAcceptees": [
+    "11,3"
+   ],
+   "clavier": "chiffres",
+   "indice": "Divise par 1 000.",
+   "explication": [
+    "1 g/cm³ = 1 000 kg/m³",
+    "11 300 ÷ 1 000 = 11,3",
+    "ρ = 11,3 g/cm³"
+   ],
+   "verification": "11 300 ÷ 1 000 = 11,3.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-B-005",
+   "intensite": "bouillant",
+   "type": "qcm",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Identifie le métal.",
+   "enonce": "Une barre a une masse de 158 g et un volume de 20 cm³. Table des masses volumiques — Aluminium : 2,7 g/cm³ ; fer : 7,9 g/cm³ ; cuivre : 8,96 g/cm³ ; or : 19,3 g/cm³. De quel métal est faite la barre ?",
+   "choix": [
+    "l'aluminium",
+    "le fer",
+    "le cuivre",
+    "l'or"
+   ],
+   "reponse": "le fer",
+   "indice": "Calcule d'abord ρ = m ÷ V, puis cherche la valeur dans la table.",
+   "explication": [
+    "ρ = m ÷ V",
+    "ρ = 158 g ÷ 20 cm³ = 7,9 g/cm³",
+    "La table donne 7,9 g/cm³ pour le fer."
+   ],
+   "verification": "158 ÷ 20 = 7,9 (20 × 7,9 = 158) : fer.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-B-006",
+   "intensite": "bouillant",
+   "type": "qcm",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Identifie le métal.",
+   "enonce": "Un lingot a une masse de 96,5 g et un volume de 5 cm³. Table des masses volumiques — Aluminium : 2,7 g/cm³ ; fer : 7,9 g/cm³ ; cuivre : 8,96 g/cm³ ; or : 19,3 g/cm³. De quel métal est fait le lingot ?",
+   "choix": [
+    "l'aluminium",
+    "le fer",
+    "le cuivre",
+    "l'or"
+   ],
+   "reponse": "l'or",
+   "indice": "Calcule d'abord ρ = m ÷ V.",
+   "explication": [
+    "ρ = m ÷ V",
+    "ρ = 96,5 g ÷ 5 cm³ = 19,3 g/cm³",
+    "La table donne 19,3 g/cm³ pour l'or."
+   ],
+   "verification": "96,5 ÷ 5 = 19,3 (5 × 19,3 = 96,5) : or.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-B-007",
+   "intensite": "bouillant",
+   "type": "qcm",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Identifie le métal.",
+   "enonce": "Un fil enroulé a une masse de 44,8 g et un volume de 5 cm³. Table des masses volumiques — Aluminium : 2,7 g/cm³ ; fer : 7,9 g/cm³ ; cuivre : 8,96 g/cm³ ; or : 19,3 g/cm³. De quel métal est fait le fil ?",
+   "choix": [
+    "l'aluminium",
+    "le fer",
+    "le cuivre",
+    "l'or"
+   ],
+   "reponse": "le cuivre",
+   "indice": "Calcule d'abord ρ = m ÷ V.",
+   "explication": [
+    "ρ = m ÷ V",
+    "ρ = 44,8 g ÷ 5 cm³ = 8,96 g/cm³",
+    "La table donne 8,96 g/cm³ pour le cuivre."
+   ],
+   "verification": "44,8 ÷ 5 = 8,96 (5 × 8,96 = 44,8) : cuivre.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-B-008",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Calcule la masse, en grammes.",
+   "enonce": "Le fer a une masse volumique de 7,9 g/cm³. Quelle est la masse de 25 cm³ de fer, en g ?",
+   "reponse": "197,5",
+   "reponsesAcceptees": [
+    "197,5"
+   ],
+   "clavier": "chiffres",
+   "indice": "m = ρ × V.",
+   "explication": [
+    "m = ρ × V",
+    "m = 7,9 g/cm³ × 25 cm³",
+    "m = 197,5 g"
+   ],
+   "verification": "7,9 × 25 = 197,5 (7,9 × 100 ÷ 4 = 790 ÷ 4 = 197,5).",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-B-009",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Calcule le volume, en cm³.",
+   "enonce": "L'or a une masse volumique de 19,3 g/cm³. Quel est le volume d'un lingot d'or de 386 g, en cm³ ?",
+   "reponse": "20",
+   "reponsesAcceptees": [
+    "20"
+   ],
+   "clavier": "chiffres",
+   "indice": "V = m ÷ ρ.",
+   "explication": [
+    "V = m ÷ ρ",
+    "V = 386 g ÷ 19,3 g/cm³",
+    "V = 20 cm³"
+   ],
+   "verification": "386 ÷ 19,3 = 20 ; contrôle : 19,3 × 20 = 386.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-B-010",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Calcule la masse volumique, en g/cm³.",
+   "enonce": "Un bloc a une masse de 540 g et un volume de 0,2 L. Quelle est sa masse volumique, en g/cm³ ? (Rappel : 1 L = 1 000 cm³.)",
+   "reponse": "2,7",
+   "reponsesAcceptees": [
+    "2,7"
+   ],
+   "clavier": "chiffres",
+   "indice": "Convertis d'abord le volume en cm³.",
+   "explication": [
+    "0,2 L = 200 cm³",
+    "ρ = m ÷ V = 540 g ÷ 200 cm³",
+    "ρ = 2,7 g/cm³"
+   ],
+   "verification": "0,2 × 1 000 = 200 cm³ ; 540 ÷ 200 = 2,7 (200 × 2,7 = 540).",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-B-011",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Calcule la masse, en kilogrammes.",
+   "enonce": "L'huile d'un bidon a une masse volumique de 0,9 kg/L. Quelle est la masse de 3 L de cette huile, en kg ?",
+   "reponse": "2,7",
+   "reponsesAcceptees": [
+    "2,7"
+   ],
+   "clavier": "chiffres",
+   "indice": "m = ρ × V, avec des unités qui vont ensemble (kg/L et L).",
+   "explication": [
+    "m = ρ × V",
+    "m = 0,9 kg/L × 3 L",
+    "m = 2,7 kg"
+   ],
+   "verification": "0,9 × 3 = 2,7 kg (0,9 kg/L = 0,9 g/cm³ : même valeur).",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-B-012",
+   "intensite": "bouillant",
+   "type": "qcm",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Explique pourquoi la glace flotte.",
+   "enonce": "La glace flotte sur l'eau liquide. Pourquoi ?",
+   "choix": [
+    "Sa masse volumique est plus petite que celle de l'eau liquide",
+    "Sa masse est plus petite que celle de l'eau liquide",
+    "Elle est plus grosse que l'eau liquide",
+    "Elle ne pèse rien"
+   ],
+   "reponse": "Sa masse volumique est plus petite que celle de l'eau liquide",
+   "indice": "Compare ρ de la glace (≈ 0,92 g/cm³) et ρ de l'eau (1,0 g/cm³).",
+   "explication": "La glace (≈ 0,92 g/cm³) a une masse volumique plus petite que l'eau liquide (1,0 g/cm³) : à masse égale, elle occupe plus de volume, donc elle flotte.",
+   "verification": "Glace ≈ 0,92 g/cm³ < eau 1,0 g/cm³. C'est la masse volumique qui compte, pas la masse seule.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-B-013",
+   "intensite": "bouillant",
+   "type": "saisie",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Calcule le volume de glace, en cm³.",
+   "enonce": "90 g d'eau liquide gèlent. La glace a une masse volumique de 0,9 g/cm³ (valeur arrondie). Quel est le volume de la glace, en cm³ ?",
+   "reponse": "100",
+   "reponsesAcceptees": [
+    "100"
+   ],
+   "clavier": "chiffres",
+   "indice": "La masse se conserve : tu connais m et ρ.",
+   "explication": [
+    "La masse se conserve : m = 90 g",
+    "V = m ÷ ρ = 90 g ÷ 0,9 g/cm³",
+    "V = 100 cm³"
+   ],
+   "verification": "90 ÷ 0,9 = 100 (0,9 × 100 = 90). L'eau liquide occupait 90 cm³ (ρ = 1 g/cm³) : le volume a augmenté de 10 cm³.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-B-014",
+   "intensite": "bouillant",
+   "type": "vrai-faux",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Vrai ou faux ?",
+   "enonce": "Un objet de masse volumique 0,8 g/cm³ flotte sur l'eau liquide (ρ = 1,0 g/cm³).",
+   "reponse": true,
+   "indice": "Compare les deux masses volumiques.",
+   "explication": "Vrai : 0,8 g/cm³ est inférieur à 1,0 g/cm³ : l'objet flotte.",
+   "verification": "Un corps flotte sur un liquide si sa masse volumique est inférieure à celle du liquide : 0,8 < 1,0.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-B-015",
+   "intensite": "bouillant",
+   "type": "vrai-faux",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Vrai ou faux ?",
+   "enonce": "Deux objets de même volume ont toujours la même masse.",
+   "reponse": false,
+   "indice": "Pense à 1 L d'eau et 1 L d'huile.",
+   "explication": "Faux : à volume égal, la masse dépend de la masse volumique, donc du matériau (m = ρ × V).",
+   "verification": "Contre-exemple : 100 cm³ d'eau = 100 g, 100 cm³ de fer = 790 g.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-B-016",
+   "intensite": "bouillant",
+   "type": "vrai-faux",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Vrai ou faux ?",
+   "enonce": "Un litre d'eau liquide a une masse d'environ 1 kg.",
+   "reponse": true,
+   "indice": "1 g/cm³ = 1 kg/L.",
+   "explication": "Vrai : ρ(eau) = 1 g/cm³ = 1 kg/L, donc 1 L a une masse d'environ 1 kg.",
+   "verification": "m = ρ × V = 1 kg/L × 1 L = 1 kg.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-B-017",
+   "intensite": "bouillant",
+   "type": "qcm",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Choisis la bonne réponse.",
+   "enonce": "On chauffe de l'huile dans une casserole : sa masse reste la même et son volume augmente un peu. Que fait sa masse volumique ?",
+   "choix": [
+    "Elle diminue",
+    "Elle augmente",
+    "Elle ne change pas",
+    "Elle devient nulle"
+   ],
+   "reponse": "Elle diminue",
+   "indice": "ρ = m ÷ V : si V grandit et m reste la même…",
+   "explication": "ρ = m ÷ V : avec la même masse et un volume plus grand, la masse volumique diminue.",
+   "verification": "Pour un liquide comme l'huile, la température modifie le volume, pas la masse : ρ = m/V diminue quand V augmente.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-B-018",
+   "intensite": "bouillant",
+   "type": "trier",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Place chaque corps : flotte-t-il ou coule-t-il dans l'eau liquide (ρ = 1,0 g/cm³) ?",
+   "bacs": [
+    "Flotte sur l'eau",
+    "Coule dans l'eau"
+   ],
+   "cartes": [
+    {
+     "texte": "Huile : 0,9 g/cm³",
+     "bac": "Flotte sur l'eau"
+    },
+    {
+     "texte": "Glace : 0,92 g/cm³",
+     "bac": "Flotte sur l'eau"
+    },
+    {
+     "texte": "Fer : 7,9 g/cm³",
+     "bac": "Coule dans l'eau"
+    },
+    {
+     "texte": "Or : 19,3 g/cm³",
+     "bac": "Coule dans l'eau"
+    },
+    {
+     "texte": "Aluminium : 2,7 g/cm³",
+     "bac": "Coule dans l'eau"
+    },
+    {
+     "texte": "Cuivre : 8,96 g/cm³",
+     "bac": "Coule dans l'eau"
+    }
+   ],
+   "indice": "Compare chaque valeur avec 1,0 g/cm³.",
+   "explication": "Un corps flotte si sa masse volumique est inférieure à celle de l'eau (1,0 g/cm³) : l'huile et la glace flottent, les métaux coulent.",
+   "verification": "0,9 < 1,0 et 0,92 < 1,0 : flottent ; 2,7, 7,9, 8,96 et 19,3 sont tous supérieurs à 1,0 : coulent.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-B-019",
+   "intensite": "bouillant",
+   "type": "qcm",
+   "attendu": "3E-PC-02",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Choisis la bonne réponse.",
+   "enonce": "On chauffe de la glace d'eau pure. À 0 °C, la température s'arrête de monter tant qu'il reste de la glace. Que contient le récipient pendant ce palier ?",
+   "choix": [
+    "Un mélange de glace et d'eau liquide",
+    "Seulement de la glace",
+    "Seulement de l'eau liquide",
+    "De la vapeur d'eau"
+   ],
+   "reponse": "Un mélange de glace et d'eau liquide",
+   "indice": "Le palier correspond au changement d'état en cours.",
+   "explication": "Pendant le palier à 0 °C, la glace fond : il y a de la glace et de l'eau liquide en même temps.",
+   "verification": "Pour un corps pur, la température reste constante pendant le changement d'état ; les deux états coexistent pendant le palier.",
+   "statut": "relu"
+  },
+  {
+   "id": "3E-PC-P01-B-020",
+   "intensite": "bouillant",
+   "type": "ranger",
+   "attendu": "3E-PC-03",
+   "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 1 « Organisation et transformations de la matière », connaissances et compétences associées",
+   "consigne": "Range ces corps du moins dense au plus dense (masse volumique croissante).",
+   "enonce": "Air : 0,0012 g/cm³ ; huile : 0,9 g/cm³ ; eau : 1,0 g/cm³ ; fer : 7,9 g/cm³.",
+   "ordre": [
+    "Air",
+    "Huile",
+    "Eau",
+    "Fer"
+   ],
+   "indice": "Le plus petit nombre en premier.",
+   "explication": "0,0012 < 0,9 < 1,0 < 7,9 : air, huile, eau, fer.",
+   "verification": "Air ≈ 1,2 kg/m³ = 0,0012 g/cm³ ; comparaison des quatre nombres : 0,0012 < 0,9 < 1,0 < 7,9.",
+   "statut": "relu"
+  }
+ ]
+}

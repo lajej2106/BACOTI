@@ -1,0 +1,855 @@
+{
+  "plateau": {
+    "id": "3e-svt-effort-nerfs-hygiene",
+    "titre": "Effort, système nerveux, hygiène de vie",
+    "niveau": "3e",
+    "matiere": "svt",
+    "attendus": [
+      "3E-SVT-17",
+      "3E-SVT-18",
+      "3E-SVT-19"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-SVT-P08-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pendant un effort, la fréquence cardiaque…",
+      "indice": "Pense à ce que les muscles demandent quand ils travaillent beaucoup.",
+      "explication": "La fréquence cardiaque augmente : le cœur envoie plus de sang, donc plus de dioxygène et de glucose, vers les muscles.",
+      "verification": "Programme C4 p. 113 : rythmes cardiaque et respiratoire lors d'un effort ; fiche 3e SVT, erreur classique « le cœur ralentit pendant l'effort ».",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "augmente",
+        "diminue",
+        "ne change pas"
+      ],
+      "reponse": "augmente"
+    },
+    {
+      "id": "3E-SVT-P08-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pendant un effort, la fréquence respiratoire augmente.",
+      "indice": "Pense à ton souffle après une course.",
+      "explication": "Vrai : on respire plus souvent pour apporter plus de dioxygène au sang et rejeter le dioxyde de carbone.",
+      "verification": "Programme C4 p. 113 : rythmes cardiaque et respiratoire pendant l'effort.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P08-N-003",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-SVT-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Remets dans l'ordre le trajet du message nerveux quand tu attrapes un ballon que tu vois arriver.",
+      "indice": "Commence par ce qui capte l'information et finis par ce qui bouge.",
+      "explication": "Le récepteur capte l'information, un nerf la conduit au centre nerveux, qui envoie une commande par un autre nerf au muscle.",
+      "verification": "Programme C4 p. 113-114 : message nerveux, centres nerveux, nerfs ; chaîne récepteur → nerf → centre nerveux → nerf → muscle.",
+      "statut": "relu",
+      "ordre": [
+        "L'œil capte l'image du ballon",
+        "Un nerf conduit le message nerveux au cerveau",
+        "Le cerveau traite l'information et élabore une commande",
+        "Un nerf conduit la commande au muscle",
+        "Le muscle se contracte et la main se ferme"
+      ]
+    },
+    {
+      "id": "3E-SVT-P08-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel est un centre nerveux ?",
+      "indice": "Un centre nerveux est dans la tête ou dans le dos, protégé par des os.",
+      "explication": "Les centres nerveux sont l'encéphale (dont le cerveau) et la moelle épinière ; les nerfs les relient au reste du corps.",
+      "verification": "Programme C4 p. 113-114 : centres nerveux, nerfs ; encéphale et moelle épinière sont les centres nerveux.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "la moelle épinière",
+        "un nerf",
+        "un muscle",
+        "l'œil"
+      ],
+      "reponse": "la moelle épinière"
+    },
+    {
+      "id": "3E-SVT-P08-N-005",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Range chaque élément : centre nerveux ou nerf ?",
+      "indice": "Un nerf est un « câble » qui relie ; un centre nerveux traite l'information.",
+      "explication": "Cerveau, cervelet et moelle épinière sont des centres nerveux ; les nerfs sciatique et optique sont des nerfs.",
+      "verification": "Programme C4 p. 113-114 : centres nerveux et nerfs. Cervelet : partie de l'encéphale.",
+      "statut": "relu",
+      "bacs": [
+        "Centre nerveux",
+        "Nerf"
+      ],
+      "cartes": [
+        {
+          "texte": "Cerveau",
+          "bac": "Centre nerveux"
+        },
+        {
+          "texte": "Moelle épinière",
+          "bac": "Centre nerveux"
+        },
+        {
+          "texte": "Cervelet",
+          "bac": "Centre nerveux"
+        },
+        {
+          "texte": "Nerf sciatique",
+          "bac": "Nerf"
+        },
+        {
+          "texte": "Nerf optique",
+          "bac": "Nerf"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P08-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelles cellules transmettent le message nerveux ?",
+      "indice": "Ce sont des cellules spécialisées dans la transmission de l'information.",
+      "explication": "Le message nerveux est transmis par les cellules nerveuses, ou neurones, dont les prolongements forment les nerfs.",
+      "verification": "Programme C4 p. 113-114 : « message nerveux, centres nerveux, nerfs, cellules nerveuses ».",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "les cellules nerveuses (neurones)",
+        "les globules rouges",
+        "les cellules musculaires",
+        "les cellules de la peau"
+      ],
+      "reponse": "les cellules nerveuses (neurones)"
+    },
+    {
+      "id": "3E-SVT-P08-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un muscle se contracte tout seul, sans recevoir de message nerveux.",
+      "indice": "Qui donne l'ordre au muscle ?",
+      "explication": "Faux : le muscle volontaire se contracte quand il reçoit un message nerveux venu d'un centre nerveux par un nerf.",
+      "verification": "Programme C4 p. 113-114 ; fiche 3e SVT, erreur classique « le muscle commande seul le mouvement ».",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-P08-N-008",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-SVT-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Relie chaque organe ou système à son rôle pendant un effort.",
+      "indice": "Pense à celui qui envoie, celui qui apporte, celui qui consomme.",
+      "explication": "Les poumons apportent le dioxygène, le sang le transporte, le cœur le propulse, les muscles le consomment et le système nerveux commande.",
+      "verification": "Programme C4 p. 113 : les systèmes nerveux, respiratoire et cardiovasculaire interviennent lors d'un effort musculaire.",
+      "statut": "relu",
+      "paires": [
+        [
+          "Poumons",
+          "apportent du dioxygène au sang"
+        ],
+        [
+          "Cœur",
+          "envoie le sang vers les muscles"
+        ],
+        [
+          "Sang",
+          "transporte le dioxygène et le glucose"
+        ],
+        [
+          "Muscles",
+          "consomment du dioxygène et du glucose"
+        ],
+        [
+          "Système nerveux",
+          "commande les muscles, accélère le cœur et la respiration"
+        ]
+      ]
+    },
+    {
+      "id": "3E-SVT-P08-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi le cœur bat-il plus vite pendant un effort ?",
+      "indice": "Ce sont les muscles qui « demandent » plus.",
+      "explication": "Plus de sang circule, donc les muscles reçoivent plus de dioxygène et de glucose pour fournir l'effort.",
+      "verification": "Programme C4 p. 113 : besoins des muscles lors de l'effort, rôle du système cardiovasculaire.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "pour apporter plus de dioxygène et de glucose aux muscles",
+        "pour économiser de l'énergie",
+        "parce que le cerveau se repose",
+        "pour refroidir les poumons"
+      ],
+      "reponse": "pour apporter plus de dioxygène et de glucose aux muscles"
+    },
+    {
+      "id": "3E-SVT-P08-N-010",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-SVT-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Calcule, puis écris le résultat (nombre seulement).",
+      "enonce": "Au repos, un élève a 70 battements par minute. Pendant l'effort, il en a 150. De combien de battements par minute sa fréquence cardiaque a-t-elle augmenté ?",
+      "indice": "Soustrais la valeur de repos à la valeur d'effort.",
+      "explication": "150 − 70 = 80 : la fréquence cardiaque a augmenté de 80 battements par minute.",
+      "verification": "150 − 70 = 80.",
+      "statut": "relu",
+      "reponse": "80",
+      "reponsesAcceptees": [
+        "80"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-SVT-P08-N-011",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-SVT-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Complète la phrase avec les bons mots.",
+      "indice": "Les muscles utilisent un gaz que l'on respire et un sucre du sang.",
+      "explication": "Les muscles consomment du dioxygène et du glucose ; le cœur bat plus vite, donc la fréquence cardiaque augmente.",
+      "verification": "Programme C4 p. 113 : besoins des muscles en dioxygène et glucose ; fréquence cardiaque.",
+      "statut": "relu",
+      "texte": "Pendant l'effort, les muscles consomment plus de ___ et de glucose, et le cœur bat plus vite : la fréquence ___ augmente.",
+      "etiquettes": [
+        "dioxygène",
+        "dioxyde de carbone",
+        "cardiaque",
+        "digestive"
+      ],
+      "reponses": [
+        "dioxygène",
+        "cardiaque"
+      ]
+    },
+    {
+      "id": "3E-SVT-P08-N-012",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Après l'effort, la fréquence cardiaque revient peu à peu à sa valeur de repos.",
+      "indice": "Le cœur ne reste pas à son rythme d'effort pour toujours.",
+      "explication": "Vrai : après l'arrêt, le cœur ralentit progressivement jusqu'à la valeur de repos.",
+      "verification": "Programme C4 p. 113 : rythmes cardiaque et respiratoire ; retour au repos après effort.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P08-N-013",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-SVT-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Remets dans l'ordre le trajet du dioxygène pendant un effort.",
+      "indice": "Commence par l'air et finis par le muscle.",
+      "explication": "L'air arrive aux poumons, le dioxygène passe dans le sang, le cœur propulse le sang et les muscles reçoivent le dioxygène.",
+      "verification": "Programme C4 p. 113 : poumons (échanges gazeux), sang et cœur (transport), muscles (consommation).",
+      "statut": "relu",
+      "ordre": [
+        "L'air arrive dans les poumons",
+        "Le dioxygène passe dans le sang",
+        "Le sang riche en dioxygène est propulsé par le cœur",
+        "Les muscles reçoivent le dioxygène"
+      ]
+    },
+    {
+      "id": "3E-SVT-P08-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-19",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel comportement favorise le bon fonctionnement du système nerveux ?",
+      "indice": "Le cerveau récupère pendant la nuit.",
+      "explication": "Un sommeil suffisant fait partie d'une bonne hygiène de vie : il aide à l'attention et à la mémoire.",
+      "verification": "Programme C4 p. 113 : hygiène de vie et système nerveux.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "dormir suffisamment",
+        "passer ses nuits sur écran",
+        "sauter les repas",
+        "ne jamais bouger"
+      ],
+      "reponse": "dormir suffisamment"
+    },
+    {
+      "id": "3E-SVT-P08-N-015",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-19",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'alcool ralentit les réactions et diminue la vigilance.",
+      "indice": "Pense à ce qui se passe au volant.",
+      "explication": "Vrai : l'alcool agit sur le système nerveux : temps de réaction plus long, attention et coordination perturbées.",
+      "verification": "Programme C4 p. 113 : perturbations du système nerveux par certaines consommations.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P08-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-19",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu'est-ce que le dopage ?",
+      "indice": "Le mot parle d'un « coup de pouce » artificiel.",
+      "explication": "Le dopage consiste à utiliser des substances ou des méthodes interdites pour améliorer artificiellement ses performances sportives.",
+      "verification": "Programme C4 p. 113 (dopage) ; définition usuelle du dopage sportif : usage de substances ou méthodes interdites pour accroître artificiellement la performance.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "utiliser des produits ou des méthodes interdits pour améliorer artificiellement ses performances",
+        "faire un échauffement avant l'effort",
+        "suivre un entraînement long",
+        "boire de l'eau pendant l'effort"
+      ],
+      "reponse": "utiliser des produits ou des méthodes interdits pour améliorer artificiellement ses performances"
+    },
+    {
+      "id": "3E-SVT-P08-N-017",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-19",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Range chaque comportement : bon ou mauvais pour le système nerveux ?",
+      "indice": "Pense à la vigilance, au sommeil et aux substances.",
+      "explication": "Le sommeil et l'activité physique sont favorables ; l'alcool, le cannabis et un écran tard dans la nuit perturbent le système nerveux (attention, réactions, sommeil).",
+      "verification": "Programme C4 p. 113 : hygiène de vie, perturbations par certaines situations ou consommations.",
+      "statut": "relu",
+      "bacs": [
+        "Favorise le système nerveux",
+        "Perturbe le système nerveux"
+      ],
+      "cartes": [
+        {
+          "texte": "Dormir suffisamment",
+          "bac": "Favorise le système nerveux"
+        },
+        {
+          "texte": "Pratiquer une activité physique régulière",
+          "bac": "Favorise le système nerveux"
+        },
+        {
+          "texte": "Boire de l'alcool",
+          "bac": "Perturbe le système nerveux"
+        },
+        {
+          "texte": "Fumer du cannabis",
+          "bac": "Perturbe le système nerveux"
+        },
+        {
+          "texte": "Rester sur un écran jusqu'au milieu de la nuit",
+          "bac": "Perturbe le système nerveux"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P08-N-018",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-19",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Chez une personne entraînée, la fréquence cardiaque au repos est en général plus basse.",
+      "indice": "Le cœur entraîné est plus efficace à chaque battement.",
+      "explication": "Vrai : l'entraînement rend le cœur plus efficace ; au repos, il bat en général moins vite.",
+      "verification": "Programme C4 p. 113 : effets de l'entraînement ; bradycardie d'entraînement (fait établi en physiologie du sport).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P08-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quand tu entends un bruit, quel est le récepteur de l'information ?",
+      "indice": "C'est l'organe des sens concerné.",
+      "explication": "L'oreille est le récepteur du son ; elle envoie un message nerveux au cerveau.",
+      "verification": "Programme C4 p. 113-114 : réception d'informations, message nerveux.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "l'oreille",
+        "la main",
+        "le muscle",
+        "l'estomac"
+      ],
+      "reponse": "l'oreille"
+    },
+    {
+      "id": "3E-SVT-P08-N-020",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le cerveau reçoit et analyse les informations venues des organes des sens.",
+      "indice": "Il est le centre de traitement de l'information.",
+      "explication": "Vrai : le cerveau reçoit des messages nerveux des récepteurs, les intègre et peut commander une réponse.",
+      "verification": "Programme C4 p. 113-114 : « rôle du cerveau dans la réception et l'intégration d'informations ».",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P08-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Lis le document, puis choisis la bonne conclusion.",
+      "enonce": "Document : fréquence cardiaque d'un élève (battements par minute). Au repos : 70. Après 2 min de course : 130. Après 6 min de course : 165. 2 min après l'arrêt : 110. 10 min après l'arrêt : 80.",
+      "indice": "Compare le repos, l'effort et l'après-effort.",
+      "explication": "D'après le document, la fréquence passe de 70 à 165 pendant la course, puis redescend à 80 dix minutes après l'arrêt.",
+      "verification": "Lecture : 70 → 130 → 165 pendant l'effort (hausse), 165 → 110 → 80 après l'arrêt (baisse).",
+      "statut": "relu",
+      "choix": [
+        "elle augmente pendant l'effort puis diminue après l'arrêt",
+        "elle diminue pendant l'effort puis augmente après l'arrêt",
+        "elle reste la même pendant toute l'expérience"
+      ],
+      "reponse": "elle augmente pendant l'effort puis diminue après l'arrêt"
+    },
+    {
+      "id": "3E-SVT-P08-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Lis le document, calcule, puis écris le nombre.",
+      "enonce": "Document : fréquence cardiaque au repos 70 battements par minute ; après 6 min de course 165. De combien de battements par minute la fréquence a-t-elle augmenté ?",
+      "indice": "Soustrais la valeur de repos à la valeur d'effort.",
+      "explication": "165 − 70 = 95 battements par minute de plus.",
+      "verification": "165 − 70 = 95.",
+      "statut": "relu",
+      "reponse": "95",
+      "reponsesAcceptees": [
+        "95"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-SVT-P08-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Calcule, puis écris le nombre.",
+      "enonce": "Pendant une course, le cœur d'un élève bat à 150 battements par minute en moyenne. Combien de battements a-t-il pendant 4 minutes ?",
+      "indice": "Multiplie le nombre de battements par minute par le nombre de minutes.",
+      "explication": "150 × 4 = 600 battements en 4 minutes.",
+      "verification": "150 × 4 = 600.",
+      "statut": "relu",
+      "reponse": "600",
+      "reponsesAcceptees": [
+        "600"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-SVT-P08-B-004",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La fréquence cardiaque ne peut pas augmenter sans limite : le cœur a une fréquence maximale.",
+      "indice": "Les capacités de l'organisme ont des limites.",
+      "explication": "Vrai : le cœur ne peut pas battre plus vite qu'une certaine valeur maximale, qui diminue avec l'âge. Les capacités de l'organisme à l'effort sont limitées.",
+      "verification": "Programme C4 p. 113 : « capacités et limites de l'organisme » ; la fréquence cardiaque maximale existe et diminue avec l'âge.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P08-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Lis le document, puis choisis la bonne réponse.",
+      "enonce": "Document : fréquence respiratoire d'un élève (mouvements respiratoires par minute). Au repos : 15. Pendant la course : 40. Comment a-t-elle changé ?",
+      "indice": "Calcule la différence entre les deux valeurs.",
+      "explication": "40 − 15 = 25 : la fréquence respiratoire a augmenté de 25 mouvements par minute.",
+      "verification": "40 − 15 = 25 ; la valeur d'effort est supérieure à celle du repos.",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "choix": [
+        "elle a augmenté de 25 mouvements par minute",
+        "elle a augmenté de 55 mouvements par minute",
+        "elle a diminué de 25 mouvements par minute"
+      ],
+      "reponse": "elle a augmenté de 25 mouvements par minute"
+    },
+    {
+      "id": "3E-SVT-P08-B-006",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-SVT-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Remets dans l'ordre l'adaptation de l'organisme à l'effort.",
+      "indice": "Les muscles « demandent », le système nerveux commande, le cœur et les poumons répondent.",
+      "explication": "Les muscles consomment plus, le système nerveux commande une accélération du cœur et de la respiration, puis les muscles reçoivent plus de dioxygène et de glucose.",
+      "verification": "Programme C4 p. 113 : interventions des systèmes nerveux, respiratoire et cardiovasculaire lors d'un effort musculaire.",
+      "statut": "relu",
+      "ordre": [
+        "Les muscles se contractent plus et consomment plus de dioxygène et de glucose",
+        "Les centres nerveux commandent une accélération du cœur et de la respiration",
+        "Le cœur bat plus vite et la respiration s'accélère",
+        "Les muscles reçoivent plus de dioxygène et de glucose"
+      ]
+    },
+    {
+      "id": "3E-SVT-P08-B-007",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-SVT-17",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Complète la phrase avec les bons mots.",
+      "indice": "Un gaz entre dans le sang, un autre en sort.",
+      "explication": "Les poumons fournissent du dioxygène au sang ; le sang ramène des muscles du dioxyde de carbone, rejeté par les poumons.",
+      "verification": "Programme C4 p. 113 : échanges gazeux lors de l'effort ; cellules musculaires consomment du dioxygène et rejettent du dioxyde de carbone.",
+      "statut": "relu",
+      "texte": "À l'effort, les poumons fournissent du ___ au sang, et le sang ramène des muscles du ___, qui est rejeté par les poumons.",
+      "etiquettes": [
+        "dioxygène",
+        "dioxyde de carbone",
+        "glucose",
+        "diazote"
+      ],
+      "reponses": [
+        "dioxygène",
+        "dioxyde de carbone"
+      ]
+    },
+    {
+      "id": "3E-SVT-P08-B-008",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-SVT-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Relie chaque élément du trajet nerveux à son rôle.",
+      "indice": "Du capteur au muscle, dans l'ordre du trajet.",
+      "explication": "Le récepteur capte, le nerf sensitif conduit vers le centre, le centre élabore la commande, le nerf moteur la conduit, le muscle se contracte.",
+      "verification": "Programme C4 p. 113-114 : message nerveux, centres nerveux, nerfs.",
+      "statut": "relu",
+      "paires": [
+        [
+          "Œil",
+          "capte la lumière"
+        ],
+        [
+          "Nerf sensitif",
+          "conduit le message des récepteurs vers le centre nerveux"
+        ],
+        [
+          "Centre nerveux",
+          "analyse l'information et élabore une commande"
+        ],
+        [
+          "Nerf moteur",
+          "conduit la commande vers le muscle"
+        ],
+        [
+          "Muscle",
+          "se contracte quand il reçoit la commande"
+        ]
+      ]
+    },
+    {
+      "id": "3E-SVT-P08-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Choisis la bonne conclusion.",
+      "enonce": "Après un accident, une personne a des yeux intacts mais ne voit plus : la zone du cerveau qui traite les informations de la vision est abîmée. Que peut-on en conclure ?",
+      "indice": "Voir demande les yeux et le cerveau.",
+      "explication": "Les yeux reçoivent la lumière, mais sans zone cérébrale fonctionnelle, le message nerveux n'est pas traité : la vision dépend aussi du cerveau.",
+      "verification": "Programme C4 p. 113-114 : rôle du cerveau dans la réception et l'intégration d'informations (cécité d'origine cérébrale, fait médical établi).",
+      "statut": "relu",
+      "choix": [
+        "la vision dépend aussi du cerveau, pas seulement des yeux",
+        "les yeux voient toujours sans le cerveau",
+        "le cœur remplace le cerveau pour voir",
+        "la vision dépend seulement des muscles de l'œil"
+      ],
+      "reponse": "la vision dépend aussi du cerveau, pas seulement des yeux"
+    },
+    {
+      "id": "3E-SVT-P08-B-010",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans un nerf, le message nerveux circule sous la forme d'un signal électrique.",
+      "indice": "Il se propage le long des cellules nerveuses.",
+      "explication": "Vrai : le message nerveux est un signal électrique, l'influx nerveux, qui se propage le long des fibres nerveuses.",
+      "verification": "Programme C4 p. 113-114 : message nerveux ; nature électrique de l'influx nerveux (fait établi).",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P08-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un nerf est…",
+      "indice": "Il relie les centres nerveux aux organes.",
+      "explication": "Un nerf est un faisceau de fibres nerveuses, prolongements de cellules nerveuses, qui relie les centres nerveux aux organes.",
+      "verification": "Programme C4 p. 113-114 : nerfs, cellules nerveuses.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "un faisceau de fibres nerveuses",
+        "un muscle très fin",
+        "un vaisseau qui transporte le sang",
+        "une partie du cerveau"
+      ],
+      "reponse": "un faisceau de fibres nerveuses"
+    },
+    {
+      "id": "3E-SVT-P08-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La moelle épinière est un centre nerveux protégé par la colonne vertébrale.",
+      "indice": "Elle passe à l'intérieur des vertèbres.",
+      "explication": "Vrai : la moelle épinière est un centre nerveux situé dans le canal de la colonne vertébrale.",
+      "verification": "Programme C4 p. 113-114 : centres nerveux ; anatomie (moelle épinière dans le canal vertébral).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P08-B-013",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-SVT-18",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113-114",
+      "consigne": "Tu touches une plaque très chaude et tu retires la main sans réfléchir. Remets dans l'ordre.",
+      "indice": "Dans cette réaction très rapide, le centre nerveux est la moelle épinière.",
+      "explication": "Les récepteurs de la peau détectent la chaleur, un nerf conduit le message à la moelle épinière, qui envoie une commande au muscle ; la main se retire.",
+      "verification": "Programme C4 p. 113-114 : message nerveux, centres nerveux, nerfs ; le réflexe de retrait passe par la moelle épinière (fait établi).",
+      "statut": "relu",
+      "ordre": [
+        "Les récepteurs de la peau détectent la chaleur",
+        "Un nerf conduit le message nerveux jusqu'à la moelle épinière",
+        "La moelle épinière envoie une commande",
+        "Un nerf conduit la commande au muscle du bras",
+        "Le bras retire la main"
+      ]
+    },
+    {
+      "id": "3E-SVT-P08-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-19",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi l'alcool est-il dangereux pour la conduite ?",
+      "indice": "Pense au temps entre voir un obstacle et freiner.",
+      "explication": "L'alcool agit sur le système nerveux : il allonge le temps de réaction, diminue l'attention et perturbe la coordination.",
+      "verification": "Programme C4 p. 113 : perturbations du système nerveux par certaines consommations (seuils, excès).",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "il allonge le temps de réaction et diminue l'attention",
+        "il accélère les réflexes",
+        "il améliore la vision",
+        "il n'a pas d'effet tant qu'on se sent bien"
+      ],
+      "reponse": "il allonge le temps de réaction et diminue l'attention"
+    },
+    {
+      "id": "3E-SVT-P08-B-015",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-19",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "En France, la limite légale d'alcool dans le sang pour un conducteur ordinaire est de 0,5 gramme par litre.",
+      "indice": "La loi fixe un seuil au-delà duquel il est interdit de conduire.",
+      "explication": "Vrai : en France, le seuil est de 0,5 g d'alcool par litre de sang (0,2 g/L pour un permis probatoire) ; au-delà, c'est un délit ou une contravention.",
+      "verification": "Code de la route, art. R234-1 : 0,5 g/L de sang (0,25 mg/L d'air expiré) ; seuil abaissé à 0,2 g/L pour permis probatoire. Vérifié sur service-public.gouv.fr (« Alcool au volant »), 2026-12-16 : 0,5 g/L, 0,2 g/L en permis probatoire, délit dès 0,8 g/L. Programme C4 p. 113 : « seuils ».",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P08-B-016",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-SVT-19",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Range chaque pratique : autorisée en compétition ou interdite (dopage) ?",
+      "indice": "Le dopage est défini par une liste de produits et de méthodes interdits.",
+      "explication": "S'échauffer, boire de l'eau et bien dormir sont autorisés ; l'EPO et les stéroïdes anabolisants figurent sur la liste des produits interdits.",
+      "verification": "Programme C4 p. 113 (dopage) ; liste des substances interdites de l'Agence mondiale antidopage (EPO, stéroïdes anabolisants).",
+      "statut": "relu",
+      "bacs": [
+        "Autorisé",
+        "Interdit (dopage)"
+      ],
+      "cartes": [
+        {
+          "texte": "S'échauffer avant l'effort",
+          "bac": "Autorisé"
+        },
+        {
+          "texte": "Boire de l'eau pendant l'effort",
+          "bac": "Autorisé"
+        },
+        {
+          "texte": "Bien dormir la veille",
+          "bac": "Autorisé"
+        },
+        {
+          "texte": "Prendre de l'EPO",
+          "bac": "Interdit (dopage)"
+        },
+        {
+          "texte": "Prendre des stéroïdes anabolisants",
+          "bac": "Interdit (dopage)"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P08-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-19",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le dopage est sans risque pour la santé, puisque les produits aident le corps.",
+      "indice": "Une substance qui modifie le fonctionnement du corps peut aussi l'abîmer.",
+      "explication": "Faux : le dopage expose à des risques pour la santé, par exemple des troubles cardiaques ; il est de plus interdit en compétition.",
+      "verification": "Programme C4 p. 113 : dopage ; risques cardiovasculaires des produits dopants (fait établi).",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-P08-B-018",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-SVT-19",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Relie chaque comportement à son effet sur l'organisme.",
+      "indice": "Cherche l'effet le plus direct de chaque comportement.",
+      "explication": "Un manque de sommeil provoque de la somnolence, l'alcool ralentit les réactions, un écran tardif retarde l'endormissement, l'entraînement abaisse la fréquence de repos et le cannabis perturbe concentration et mémoire.",
+      "verification": "Programme C4 p. 113 : hygiène de vie, perturbations du système nerveux, effets de l'entraînement.",
+      "statut": "relu",
+      "paires": [
+        [
+          "Manque de sommeil",
+          "somnolence dans la journée"
+        ],
+        [
+          "Alcool",
+          "réactions ralenties et équilibre perturbé"
+        ],
+        [
+          "Écran tard le soir",
+          "endormissement plus tardif"
+        ],
+        [
+          "Entraînement régulier",
+          "fréquence cardiaque de repos plus basse"
+        ],
+        [
+          "Cannabis",
+          "concentration et mémoire perturbées"
+        ]
+      ]
+    },
+    {
+      "id": "3E-SVT-P08-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-19",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113 ; OMS, Lignes directrices sur l'activité physique et la sédentarité, 2020",
+      "consigne": "Écris le nombre de minutes.",
+      "enonce": "D'après l'OMS (2020), combien de minutes d'activité physique modérée à soutenue par jour, en moyenne, sont recommandées aux jeunes de 5 à 17 ans ?",
+      "indice": "Cette recommandation vaut pour chaque jour.",
+      "explication": "L'OMS recommande en moyenne au moins 60 minutes par jour d'activité physique d'intensité modérée à soutenue.",
+      "verification": "OMS, Lignes directrices sur l'activité physique et la sédentarité (2020), jeunes de 5 à 17 ans : au moins 60 minutes par jour en moyenne.",
+      "statut": "relu",
+      "reponse": "60",
+      "reponsesAcceptees": [
+        "60"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-SVT-P08-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-19",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le corps humain et la santé », p. 113",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un sportif s'entraîne régulièrement depuis plusieurs semaines. Quel effet est attendu ?",
+      "indice": "Son cœur et ses muscles s'adaptent.",
+      "explication": "À effort identique, sa fréquence cardiaque monte moins : son cœur et ses muscles sont plus efficaces.",
+      "verification": "Programme C4 p. 113 : effets de l'entraînement.",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "choix": [
+        "à effort égal, sa fréquence cardiaque monte moins",
+        "ses muscles n'ont plus besoin de dioxygène",
+        "son cœur bat toujours plus vite au repos",
+        "il n'a plus besoin de dormir"
+      ],
+      "reponse": "à effort égal, sa fréquence cardiaque monte moins"
+    }
+  ]
+}
