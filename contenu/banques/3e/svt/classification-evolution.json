@@ -1,0 +1,1314 @@
+{
+  "plateau": {
+    "id": "3e-svt-classification-evolution",
+    "titre": "Classification et évolution",
+    "niveau": "3e",
+    "matiere": "svt",
+    "attendus": [
+      "3E-SVT-12",
+      "3E-SVT-15",
+      "3E-SVT-16"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-SVT-P07-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-12",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel caractère partagé permet de classer un animal parmi les mammifères ?",
+      "indice": "Pense à la façon dont le petit est nourri.",
+      "explication": "Les mammifères ont des poils et des mamelles : la femelle allaite ses petits.",
+      "verification": "Programme C4 p. 112 : classification par caractères partagés ; mammifères = poils, mamelles.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "des plumes",
+        "des poils et des mamelles",
+        "des écailles",
+        "une coquille calcaire"
+      ],
+      "reponse": "des poils et des mamelles"
+    },
+    {
+      "id": "3E-SVT-P07-N-002",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-12",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Range chaque animal dans son groupe.",
+      "indice": "Cherche le caractère partagé : poils et mamelles, plumes, peau nue et humide.",
+      "explication": "Le dauphin et la chauve-souris sont des mammifères ; le manchot et l'autruche des oiseaux (plumes) ; la grenouille et la salamandre des amphibiens.",
+      "verification": "Dauphin et chauve-souris : mamelles, poils (embryon) ; manchot, autruche : plumes ; grenouille, salamandre : amphibiens.",
+      "statut": "relu",
+      "bacs": [
+        "Mammifères",
+        "Oiseaux",
+        "Amphibiens"
+      ],
+      "cartes": [
+        {
+          "texte": "Dauphin",
+          "bac": "Mammifères"
+        },
+        {
+          "texte": "Chauve-souris",
+          "bac": "Mammifères"
+        },
+        {
+          "texte": "Manchot",
+          "bac": "Oiseaux"
+        },
+        {
+          "texte": "Autruche",
+          "bac": "Oiseaux"
+        },
+        {
+          "texte": "Grenouille",
+          "bac": "Amphibiens"
+        },
+        {
+          "texte": "Salamandre",
+          "bac": "Amphibiens"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P07-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-12",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "On classe les êtres vivants d'après les caractères qu'ils partagent.",
+      "indice": "C'est le principe de toute classification scientifique.",
+      "explication": "Deux êtres vivants qui partagent un caractère hérité d'un ancêtre commun sont placés dans le même groupe.",
+      "verification": "Programme C4 p. 112 : « Caractères partagés et classification ».",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P07-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-12",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "L'être humain et le chimpanzé ont…",
+      "indice": "Aucune espèce actuelle ne descend d'une autre espèce actuelle.",
+      "explication": "Ils ont un ancêtre commun, qui n'était ni un humain ni un chimpanzé actuels.",
+      "verification": "Programme C4 p. 112 : parenté des grands groupes d'êtres vivants, dont Homo sapiens ; erreur classique « l'humain descend du chimpanzé ».",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "un ancêtre commun",
+        "aucun lien de parenté",
+        "un humain pour ancêtre commun",
+        "un chimpanzé actuel pour ancêtre"
+      ],
+      "reponse": "un ancêtre commun"
+    },
+    {
+      "id": "3E-SVT-P07-N-005",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-SVT-12",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Range ces groupes emboîtés, du plus large au plus petit.",
+      "indice": "Tous les primates sont des mammifères, mais pas l'inverse.",
+      "explication": "Les vertébrés contiennent les tétrapodes, qui contiennent les mammifères, puis les primates, puis l'espèce Homo sapiens.",
+      "verification": "Homo sapiens est un primate ; les primates sont des mammifères ; les mammifères sont des tétrapodes ; les tétrapodes sont des vertébrés.",
+      "statut": "relu",
+      "ordre": [
+        "Vertébrés",
+        "Tétrapodes",
+        "Mammifères",
+        "Primates",
+        "Homo sapiens"
+      ]
+    },
+    {
+      "id": "3E-SVT-P07-N-006",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-SVT-12",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Relie chaque caractère au groupe qu'il définit.",
+      "indice": "Un caractère partagé définit un groupe.",
+      "explication": "Les plumes définissent les oiseaux, les poils les mammifères, la colonne vertébrale les vertébrés, les quatre membres les tétrapodes.",
+      "verification": "Plumes : oiseaux ; poils et mamelles : mammifères ; vertèbres : vertébrés ; quatre membres : tétrapodes (programme C4 p. 112).",
+      "statut": "relu",
+      "paires": [
+        [
+          "Des plumes",
+          "Oiseaux"
+        ],
+        [
+          "Des poils",
+          "Mammifères"
+        ],
+        [
+          "Une colonne vertébrale",
+          "Vertébrés"
+        ],
+        [
+          "Quatre membres",
+          "Tétrapodes"
+        ]
+      ]
+    },
+    {
+      "id": "3E-SVT-P07-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-12",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les invertébrés forment un groupe défini par un caractère qu'ils partagent.",
+      "indice": "Peut-on classer d'après un caractère qu'on n'a pas ?",
+      "explication": "« Sans vertèbres » est une absence : ce n'est pas un caractère partagé. Les invertébrés (éponges, vers, insectes, escargots…) ne forment pas un groupe de parenté.",
+      "verification": "Fiche 3e SVT, erreur classique « Les invertébrés forment un groupe » ; programme C4 p. 112.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-P07-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-15",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un lion chasse et mange un zèbre. Quelle relation entre ces deux espèces ?",
+      "indice": "L'une des deux espèces tue l'autre pour se nourrir.",
+      "explication": "C'est une prédation : le lion (prédateur) tue sa proie.",
+      "verification": "Programme C4 p. 112 : diversité des relations interspécifiques ; prédation = le prédateur tue et mange sa proie.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "le mutualisme",
+        "le parasitisme",
+        "la prédation",
+        "la compétition"
+      ],
+      "reponse": "la prédation"
+    },
+    {
+      "id": "3E-SVT-P07-N-009",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-SVT-15",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Range chaque exemple selon la relation entre les deux espèces.",
+      "indice": "Mutualisme : les deux gagnent. Parasitisme : l'un vit aux dépens de l'autre. Prédation : l'un mange l'autre.",
+      "explication": "La puce et la tique sont des parasites ; l'abeille et la fleur, l'algue et le champignon du lichen se rendent service ; la chouette et l'araignée sont des prédateurs.",
+      "verification": "Puce sur le chien, tique sur le cerf : parasitisme ; abeille-fleur (pollinisation et nectar), lichen (algue + champignon) : mutualisme ; chouette-souris, araignée-mouche : prédation.",
+      "statut": "relu",
+      "bacs": [
+        "Parasitisme",
+        "Mutualisme",
+        "Prédation"
+      ],
+      "cartes": [
+        {
+          "texte": "Puce sur un chien",
+          "bac": "Parasitisme"
+        },
+        {
+          "texte": "Tique sur un cerf",
+          "bac": "Parasitisme"
+        },
+        {
+          "texte": "Abeille et fleur",
+          "bac": "Mutualisme"
+        },
+        {
+          "texte": "Lichen : algue et champignon",
+          "bac": "Mutualisme"
+        },
+        {
+          "texte": "Chouette et souris",
+          "bac": "Prédation"
+        },
+        {
+          "texte": "Araignée et mouche",
+          "bac": "Prédation"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P07-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-15",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un parasite est un être vivant qui…",
+      "indice": "Le mot « parasite » vient de « celui qui mange à la table d'un autre ».",
+      "explication": "Le parasite vit aux dépens d'un hôte : il lui prend des ressources et l'affaiblit, sans le tuer toujours.",
+      "verification": "Programme C4 p. 112 : relations interspécifiques ; définition du parasitisme.",
+      "statut": "relu",
+      "choix": [
+        "vit aux dépens d'un hôte qu'il affaiblit",
+        "rend service aux deux espèces",
+        "n'a aucun effet sur l'autre espèce",
+        "mange toujours son hôte d'un coup"
+      ],
+      "reponse": "vit aux dépens d'un hôte qu'il affaiblit"
+    },
+    {
+      "id": "3E-SVT-P07-N-011",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-15",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans un mutualisme, les deux espèces en tirent un bénéfice.",
+      "indice": "Pense à l'abeille et à la fleur.",
+      "explication": "Le mutualisme est une relation où chaque espèce y gagne (nourriture, protection, transport du pollen…).",
+      "verification": "Programme C4 p. 112 : relations interspécifiques ; abeille (nectar) et fleur (pollinisation).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P07-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-16",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un fossile est…",
+      "indice": "Il témoigne d'êtres vivants disparus.",
+      "explication": "Un fossile est un reste ou une trace d'un être vivant du passé conservé dans une roche : il montre que des espèces ont disparu.",
+      "verification": "Programme C4 p. 112 : « traces fossiles des premiers organismes vivants sur Terre ».",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "un animal qui vit depuis très longtemps",
+        "une roche fabriquée par un volcan",
+        "un reste ou une trace d'un être vivant du passé, conservé dans une roche",
+        "un os d'animal mort la semaine dernière"
+      ],
+      "reponse": "un reste ou une trace d'un être vivant du passé, conservé dans une roche"
+    },
+    {
+      "id": "3E-SVT-P07-N-013",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-SVT-16",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Range ces événements du plus ancien au plus récent.",
+      "indice": "La vie commence dans l'eau, avec des êtres très simples.",
+      "explication": "Bactéries, premiers animaux, poissons, premiers tétrapodes, dinosaures, puis Homo sapiens beaucoup plus tard.",
+      "verification": "Ordre admis : bactéries (environ 3,5 milliards d'années), animaux (Édiacarien, environ 570 à 600 millions), poissons (environ 530 millions), tétrapodes (environ 370 à 380 millions), dinosaures (environ 230 à 240 millions), Homo sapiens (environ 300 000 ans).",
+      "statut": "relu",
+      "ordre": [
+        "Premières bactéries",
+        "Premiers animaux marins",
+        "Poissons",
+        "Premiers tétrapodes",
+        "Dinosaures",
+        "Homo sapiens"
+      ]
+    },
+    {
+      "id": "3E-SVT-P07-N-014",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-16",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les dinosaures (hors oiseaux) ont disparu il y a environ 66 millions d'années.",
+      "indice": "C'est bien avant l'apparition de l'être humain.",
+      "explication": "Cette extinction date de la fin du Crétacé, il y a environ 66 millions d'années ; les oiseaux, eux, descendent de dinosaures.",
+      "verification": "Limite Crétacé-Paléogène datée à 66 millions d'années (programme C4 p. 108-109 : échelles de temps ; disparition d'espèces p. 112).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P07-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-16",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu'est-ce que la sélection naturelle ?",
+      "indice": "Les individus ne choisissent pas : c'est le milieu qui trie.",
+      "explication": "Les individus qui ont des caractères favorables dans leur milieu survivent mieux et se reproduisent plus : ces caractères deviennent plus fréquents.",
+      "verification": "Programme C4 p. 112 : « maintien des formes aptes à se reproduire, hasard, sélection naturelle ».",
+      "statut": "relu",
+      "choix": [
+        "les individus les mieux adaptés à leur milieu se reproduisent plus, leurs caractères deviennent plus fréquents",
+        "chaque individu change à volonté pour s'adapter",
+        "le plus fort tue les autres individus",
+        "les caractères acquis pendant la vie sont transmis aux enfants"
+      ],
+      "reponse": "les individus les mieux adaptés à leur milieu se reproduisent plus, leurs caractères deviennent plus fréquents"
+    },
+    {
+      "id": "3E-SVT-P07-N-016",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-16",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La girafe a un long cou parce que ses ancêtres s'étiraient pour attraper les feuilles, et ce long cou s'est transmis.",
+      "indice": "Un caractère acquis pendant la vie se transmet-il aux enfants ?",
+      "explication": "Faux : des variations existent par hasard dans la population ; celles qui favorisent la survie et la reproduction deviennent plus fréquentes (sélection naturelle).",
+      "verification": "Fiche 3e SVT, erreur classique 3E-SVT-16 ; programme C4 p. 112 : hasard et sélection naturelle.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-P07-N-017",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-SVT-16",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Complète avec les bons mots.",
+      "indice": "Dans une population, les individus ne sont pas tous identiques.",
+      "explication": "Il existe des variations entre individus ; les mieux adaptés se reproduisent plus ; leurs caractères deviennent plus fréquents.",
+      "verification": "Programme C4 p. 112 : sélection naturelle.",
+      "statut": "relu",
+      "texte": "Dans une population, il existe des ___ entre les individus. Ceux dont les caractères sont favorables survivent et se ___ davantage. Ces caractères deviennent alors plus ___ à la génération suivante.",
+      "etiquettes": [
+        "variations",
+        "reproduisent",
+        "fréquents",
+        "rares",
+        "volontaires"
+      ],
+      "reponses": [
+        "variations",
+        "reproduisent",
+        "fréquents"
+      ]
+    },
+    {
+      "id": "3E-SVT-P07-N-018",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-SVT-16",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Remets dans l'ordre les étapes de la sélection naturelle.",
+      "indice": "On part de la diversité des individus, on finit par la génération suivante.",
+      "explication": "Diversité des individus, puis changement ou contrainte du milieu, puis survie et reproduction des mieux adaptés, puis caractères plus fréquents.",
+      "verification": "Programme C4 p. 112 : hasard (variations) puis sélection naturelle.",
+      "statut": "relu",
+      "ordre": [
+        "Les individus d'une population ont des caractères héréditaires différents",
+        "Le milieu avantage certains de ces caractères",
+        "Les individus avantagés survivent et se reproduisent davantage",
+        "Leurs caractères sont plus fréquents à la génération suivante"
+      ]
+    },
+    {
+      "id": "3E-SVT-P07-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-SVT-15",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La diversité génétique d'une espèce, c'est…",
+      "indice": "Pense à deux chiens de races différentes : même espèce, mais pas les mêmes allèles.",
+      "explication": "C'est la diversité des allèles (versions de gènes) entre les individus d'une même espèce.",
+      "verification": "Programme C4 p. 112 : relier diversité génétique et biodiversité ; trois niveaux : écosystèmes, espèces, gènes.",
+      "statut": "relu",
+      "choix": [
+        "le nombre d'espèces dans une forêt",
+        "les différences de gènes entre les individus d'une même espèce",
+        "le nombre de forêts dans un pays",
+        "le nombre de chromosomes d'un animal"
+      ],
+      "reponse": "les différences de gènes entre les individus d'une même espèce"
+    },
+    {
+      "id": "3E-SVT-P07-N-020",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-SVT-15",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Relie chaque exemple au niveau de biodiversité.",
+      "indice": "Trois niveaux : milieux, espèces, gènes.",
+      "explication": "Forêt, prairie, récif : des écosystèmes ; de nombreux oiseaux : des espèces ; des races de chiens : des allèles différents dans une même espèce.",
+      "verification": "Programme C4 p. 112 : diversité à différents niveaux d'organisation ; les races de chien appartiennent à une seule espèce.",
+      "statut": "relu",
+      "paires": [
+        [
+          "Forêt, prairie, récif corallien",
+          "Diversité des écosystèmes"
+        ],
+        [
+          "Mésange, pinson, rouge-gorge",
+          "Diversité des espèces"
+        ],
+        [
+          "Chiens de races différentes",
+          "Diversité génétique"
+        ]
+      ]
+    },
+    {
+      "id": "3E-SVT-P07-B-001",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-SVT-16",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Remets dans l'ordre l'histoire des phalènes du bouleau.",
+      "indice": "Les oiseaux repèrent d'abord ce qui contraste avec le tronc.",
+      "explication": "Le tronc noirci rend les phalènes claires plus visibles ; les sombres survivent et se reproduisent davantage ; la forme sombre devient la plus fréquente.",
+      "verification": "Phalène du bouleau (Biston betularia) : exemple classique de sélection naturelle (programme C4 p. 112).",
+      "statut": "relu",
+      "ordre": [
+        "Avant la suie, il existe déjà des phalènes claires et quelques phalènes sombres",
+        "La suie noircit les troncs d'arbres",
+        "Les oiseaux voient mieux les phalènes claires",
+        "Les phalènes sombres se reproduisent davantage",
+        "La forme sombre devient la plus fréquente"
+      ]
+    },
+    {
+      "id": "3E-SVT-P07-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-16",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans une forêt dont les troncs ont été noircis par la suie, la proportion de phalènes sombres augmente. Pourquoi ?",
+      "indice": "Les prédateurs sont des oiseaux qui chassent à vue.",
+      "explication": "Les phalènes sombres, moins vues par les oiseaux, survivent mieux et se reproduisent davantage : c'est la sélection naturelle.",
+      "verification": "Programme C4 p. 112 ; la suie n'a pas provoqué les mutations : la forme sombre existait déjà.",
+      "statut": "relu",
+      "choix": [
+        "Chaque phalène claire devient sombre pour se camoufler.",
+        "La suie provoque des mutations qui rendent les phalènes sombres.",
+        "Les phalènes sombres sont moins repérées par les oiseaux, donc elles se reproduisent plus.",
+        "Les phalènes sombres mangent plus que les claires."
+      ],
+      "reponse": "Les phalènes sombres sont moins repérées par les oiseaux, donc elles se reproduisent plus."
+    },
+    {
+      "id": "3E-SVT-P07-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-16",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans une population de 100 papillons, on compte 20 papillons foncés à la génération 1, 40 à la génération 2 et 70 à la génération 3. Que montre cette évolution ?",
+      "indice": "Regarde comment évolue la part des papillons foncés.",
+      "explication": "La forme foncée devient de plus en plus fréquente : elle est avantagée dans ce milieu.",
+      "verification": "Fréquences : 20 %, 40 %, 70 % : en hausse. Exemple fictif, en accord avec programme C4 p. 112.",
+      "statut": "relu",
+      "choix": [
+        "La forme foncée est avantagée et devient plus fréquente.",
+        "La forme foncée est désavantagée et disparaît.",
+        "Chaque papillon clair devient foncé avec l'âge.",
+        "Le nombre de papillons ne change pas."
+      ],
+      "reponse": "La forme foncée est avantagée et devient plus fréquente."
+    },
+    {
+      "id": "3E-SVT-P07-B-004",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-16",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une mutation apparaît au hasard : le milieu ne la provoque pas en fonction des besoins de l'individu.",
+      "indice": "Le milieu trie les variations, il ne les commande pas.",
+      "explication": "Les mutations sont aléatoires ; c'est la sélection naturelle qui trie ensuite les variations selon le milieu.",
+      "verification": "Programme C4 p. 112 : hasard et sélection naturelle.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P07-B-005",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-16",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Des bactéries deviennent résistantes à un antibiotique parce qu'elles décident de muter pour survivre.",
+      "indice": "Une bactérie ne choisit pas ses mutations.",
+      "explication": "Quelques bactéries sont résistantes par hasard ; l'antibiotique tue les autres, donc les résistantes se multiplient : c'est une sélection.",
+      "verification": "Programme C4 p. 113-114 : évolution du monde bactérien et résistance aux antibiotiques.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-P07-B-006",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-SVT-16",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Remets dans l'ordre l'apparition d'une population de bactéries résistantes.",
+      "indice": "La résistance existe avant l'antibiotique, par hasard.",
+      "explication": "Quelques bactéries résistantes existent déjà ; l'antibiotique élimine les sensibles ; les résistantes se multiplient ; la population devient surtout résistante.",
+      "verification": "Programme C4 p. 113-114 : résistance aux antibiotiques ; sélection naturelle p. 112.",
+      "statut": "relu",
+      "ordre": [
+        "Quelques bactéries sont résistantes par hasard",
+        "On utilise un antibiotique",
+        "Les bactéries sensibles meurent",
+        "Les bactéries résistantes se multiplient",
+        "La population devient surtout résistante"
+      ]
+    },
+    {
+      "id": "3E-SVT-P07-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-12",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Parmi ces animaux, lequel est le plus proche parent de l'être humain ?",
+      "indice": "Il partage avec nous un ancêtre commun plus récent que les autres.",
+      "explication": "Le chimpanzé est le plus proche parent de l'être humain parmi ces primates.",
+      "verification": "Parenté établie : humain et chimpanzé, ancêtre commun plus récent qu'avec le gorille ou l'orang-outan.",
+      "statut": "relu",
+      "choix": [
+        "le gorille",
+        "le chimpanzé",
+        "l'orang-outan",
+        "le lémurien"
+      ],
+      "reponse": "le chimpanzé"
+    },
+    {
+      "id": "3E-SVT-P07-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-12",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi classe-t-on la baleine parmi les mammifères et non parmi les poissons ?",
+      "indice": "Regarde comment elle nourrit son petit et comment elle respire.",
+      "explication": "La baleine allaite ses petits (mamelles) et respire avec des poumons : elle partage ces caractères avec les mammifères.",
+      "verification": "Programme C4 p. 112 : classement par caractères partagés ; vivre dans l'eau n'est pas un caractère de classement.",
+      "statut": "relu",
+      "choix": [
+        "Elle allaite ses petits et respire avec des poumons.",
+        "Elle vit dans l'eau.",
+        "Elle a des nageoires.",
+        "Elle est très grande."
+      ],
+      "reponse": "Elle allaite ses petits et respire avec des poumons."
+    },
+    {
+      "id": "3E-SVT-P07-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-12",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un oiseau et une chauve-souris volent. Les classe-t-on dans le même groupe pour cette raison ?",
+      "indice": "Le vol est apparu séparément, avec des structures différentes.",
+      "explication": "Non : voler n'est pas hérité d'un ancêtre commun qui volait. La chauve-souris a des poils et des mamelles (mammifère), l'oiseau a des plumes.",
+      "verification": "Programme C4 p. 112 : on classe d'après des caractères hérités d'un ancêtre commun.",
+      "statut": "relu",
+      "choix": [
+        "Oui, voler est un caractère partagé.",
+        "Oui, ils ont des ailes identiques.",
+        "Oui, ils ont tous deux des plumes.",
+        "Non, le vol est apparu séparément dans chaque groupe."
+      ],
+      "reponse": "Non, le vol est apparu séparément dans chaque groupe."
+    },
+    {
+      "id": "3E-SVT-P07-B-010",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-12",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un crocodile est plus proche parent des oiseaux que des lézards.",
+      "indice": "Cherche quel groupe partage l'ancêtre commun le plus récent.",
+      "explication": "Vrai : crocodiles et oiseaux partagent un ancêtre commun plus récent que celui qu'ils partagent avec les lézards.",
+      "verification": "Phylogénie des archosaures (crocodiliens + oiseaux) ; programme C4 p. 112 : parenté des grands groupes.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P07-B-011",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-SVT-12",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Un bon caractère de classement est partagé et hérité d'un ancêtre commun. Range ces caractères.",
+      "indice": "Vivre dans l'eau, voler ou être grand peut apparaître plusieurs fois.",
+      "explication": "Poils, plumes et vertèbres définissent des groupes de parenté. Vivre dans l'eau, voler ou être grand ne le permettent pas.",
+      "verification": "Programme C4 p. 112 : caractères partagés et classification.",
+      "statut": "relu",
+      "bacs": [
+        "Permet de classer",
+        "Ne permet pas de classer"
+      ],
+      "cartes": [
+        {
+          "texte": "Avoir des poils",
+          "bac": "Permet de classer"
+        },
+        {
+          "texte": "Avoir des plumes",
+          "bac": "Permet de classer"
+        },
+        {
+          "texte": "Avoir des vertèbres",
+          "bac": "Permet de classer"
+        },
+        {
+          "texte": "Vivre dans l'eau",
+          "bac": "Ne permet pas de classer"
+        },
+        {
+          "texte": "Voler",
+          "bac": "Ne permet pas de classer"
+        },
+        {
+          "texte": "Être de grande taille",
+          "bac": "Ne permet pas de classer"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P07-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-15",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Deux espèces de mésanges se disputent les mêmes graines dans une forêt. Quelle relation interspécifique est en jeu ?",
+      "indice": "Aucune des deux ne mange l'autre : elles se partagent la même ressource.",
+      "explication": "C'est une compétition : deux espèces exploitent la même ressource limitée.",
+      "verification": "Programme C4 p. 112 : diversité des relations interspécifiques ; compétition = ressource partagée.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "le mutualisme",
+        "la prédation",
+        "le parasitisme",
+        "la compétition"
+      ],
+      "reponse": "la compétition"
+    },
+    {
+      "id": "3E-SVT-P07-B-013",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-SVT-15",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Pour chaque relation, dis qui y gagne.",
+      "indice": "Observe qui profite et qui perd.",
+      "explication": "Mutualisme : les deux gagnent. Parasitisme et prédation : une espèce gagne, l'autre perd.",
+      "verification": "Mycorhize : champignon et arbre échangent eau, sels minéraux et sucres ; abeille-fleur ; ténia-humain : parasitisme ; lion-zèbre : prédation.",
+      "statut": "relu",
+      "bacs": [
+        "Les deux espèces y gagnent",
+        "Une espèce y gagne, l'autre y perd"
+      ],
+      "cartes": [
+        {
+          "texte": "Abeille et fleur",
+          "bac": "Les deux espèces y gagnent"
+        },
+        {
+          "texte": "Champignon et racines d'un arbre",
+          "bac": "Les deux espèces y gagnent"
+        },
+        {
+          "texte": "Lion et zèbre",
+          "bac": "Une espèce y gagne, l'autre y perd"
+        },
+        {
+          "texte": "Ténia et humain",
+          "bac": "Une espèce y gagne, l'autre y perd"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P07-B-014",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "3E-SVT-15",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Complète avec les bons mots.",
+      "indice": "Une population, c'est un même lieu et un même moment.",
+      "explication": "Une population est l'ensemble des individus d'une même espèce qui vivent dans un même milieu au même moment.",
+      "verification": "Définition usuelle de « population » en biologie (programme C4 p. 111-112).",
+      "statut": "relu",
+      "texte": "Une population est un ensemble d'individus de la même ___, qui vivent dans un même ___ au même moment.",
+      "etiquettes": [
+        "espèce",
+        "milieu",
+        "famille",
+        "pays"
+      ],
+      "reponses": [
+        "espèce",
+        "milieu"
+      ]
+    },
+    {
+      "id": "3E-SVT-P07-B-015",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-SVT-16",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Range du plus ancien au plus récent.",
+      "indice": "Pense en milliards, puis millions, puis centaines de milliers d'années.",
+      "explication": "La Terre se forme avant la vie ; la vie précède les animaux, puis les tétrapodes ; les dinosaures disparaissent bien avant l'apparition d'Homo sapiens.",
+      "verification": "Terre : environ 4,6 milliards d'années ; premières traces de vie : environ 3,5 milliards ; premiers tétrapodes : environ 370 millions ; fin des dinosaures : 66 millions ; Homo sapiens : environ 300 000 ans.",
+      "statut": "relu",
+      "ordre": [
+        "Formation de la Terre",
+        "Premières traces de vie",
+        "Premiers tétrapodes",
+        "Disparition des dinosaures",
+        "Apparition d'Homo sapiens"
+      ]
+    },
+    {
+      "id": "3E-SVT-P07-B-016",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-16",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Calcule.",
+      "enonce": "Dans un groupe de 200 phalènes, 150 sont sombres. Quel est le pourcentage de phalènes sombres ? (écris seulement le nombre)",
+      "indice": "Divise 150 par 200, puis multiplie par 100.",
+      "explication": "150 ÷ 200 = 0,75, soit 75 %.",
+      "verification": "150 / 200 = 0,75 = 75 %.",
+      "statut": "relu",
+      "reponse": "75",
+      "reponsesAcceptees": [
+        "75"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-SVT-P07-B-017",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-SVT-16",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Calcule.",
+      "enonce": "Dans une population de 400 bactéries, 60 sont résistantes à un antibiotique. Quel est le pourcentage de bactéries résistantes ? (écris seulement le nombre)",
+      "indice": "Divise 60 par 400, puis multiplie par 100.",
+      "explication": "60 ÷ 400 = 0,15, soit 15 %.",
+      "verification": "60 / 400 = 0,15 = 15 %.",
+      "statut": "relu",
+      "reponse": "15",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-SVT-P07-B-018",
+      "intensite": "bouillant",
+      "type": "corriger",
+      "attendu": "3E-SVT-16",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Touche les deux mots faux et corrige-les.",
+      "indice": "Les mieux cachés survivent : que font-ils ensuite ? Quelle forme devient fréquente ?",
+      "explication": "Les phalènes sombres, mieux cachées, se reproduisent plus : la forme sombre (et non claire) devient plus fréquente.",
+      "verification": "Sélection naturelle (programme C4 p. 112) : forêt noircie, forme sombre avantagée.",
+      "statut": "relu",
+      "texte": "Dans une forêt noircie par la suie, les phalènes sombres sont mieux cachées des oiseaux : elles survivent mieux et se reproduisent moins. À la génération suivante, la forme claire est plus fréquente.",
+      "fautes": [
+        {
+          "faux": "moins",
+          "correct": "plus",
+          "choix": [
+            "plus",
+            "autant"
+          ]
+        },
+        {
+          "faux": "claire",
+          "correct": "sombre",
+          "choix": [
+            "sombre",
+            "grise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P07-B-019",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-16",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La sélection naturelle agit sur les individus, mais c'est la population qui évolue : les fréquences des caractères changent au fil des générations.",
+      "indice": "Un individu garde ses caractères toute sa vie.",
+      "explication": "Un individu ne change pas de forme héréditaire ; ce sont les proportions des différentes formes dans la population qui changent.",
+      "verification": "Programme C4 p. 112 : dynamique des populations, sélection naturelle.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P07-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-SVT-16",
+      "source": "Programme du cycle 4, BOEN n° 31 du 30 juillet 2020 (annexe 3), SVT, « Le vivant et son évolution », p. 112",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un athlète a des muscles très développés par l'entraînement. Ses enfants naîtront-ils avec ces muscles développés ?",
+      "indice": "Le muscle développé par l'entraînement est un caractère acquis pendant la vie.",
+      "explication": "Non : un caractère acquis pendant la vie n'est pas transmis par les gènes aux enfants.",
+      "verification": "Programme C4 p. 112 : seuls les caractères héréditaires (gènes des gamètes) sont transmis ; erreur classique des caractères acquis.",
+      "statut": "relu",
+      "choix": [
+        "Oui, tous les caractères acquis se transmettent.",
+        "Non, un caractère acquis pendant la vie ne se transmet pas.",
+        "Oui, mais seulement aux filles.",
+        "Oui, si l'athlète s'entraîne assez longtemps."
+      ],
+      "reponse": "Non, un caractère acquis pendant la vie ne se transmet pas."
+    },
+    {
+      "id": "3E-SVT-P07-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-16",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l'évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un allèle, c'est…",
+      "indice": "Le groupe sanguin A et le groupe sanguin B sont deux allèles du même gène.",
+      "explication": "Un allèle est une version d'un gène.",
+      "verification": "Allèle = variante d'un gène (2de, « Biodiversité, résultat et étape de l'évolution »).",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "un chromosome entier",
+        "un caractère visible de l'individu",
+        "une version d'un gène",
+        "un gène qui a disparu"
+      ],
+      "reponse": "une version d'un gène"
+    },
+    {
+      "id": "3E-SVT-P07-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-SVT-16",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l'évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule.",
+      "enonce": "Une population compte 50 individus, chacun avec 2 copies du gène (soit 100 copies). Parmi elles, 30 sont l'allèle A. Quelle est la fréquence de l'allèle A, en % ? (écris seulement le nombre)",
+      "indice": "Fréquence = copies de A ÷ nombre total de copies.",
+      "explication": "30 ÷ 100 = 0,30, soit 30 %.",
+      "verification": "30 / 100 = 0,3 = 30 %.",
+      "statut": "relu",
+      "reponse": "30",
+      "reponsesAcceptees": [
+        "30"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-SVT-P07-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-16",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l'évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La dérive génétique, c'est…",
+      "indice": "Pense à un tirage au sort sur les parents qui se reproduisent.",
+      "explication": "C'est la variation, due au hasard, de la fréquence des allèles d'une population d'une génération à l'autre.",
+      "verification": "2de, « Biodiversité, résultat et étape de l'évolution » : dérive génétique, fréquences alléliques.",
+      "statut": "relu",
+      "choix": [
+        "une variation due au hasard de la fréquence des allèles dans une population",
+        "un allèle qui se déplace d'un chromosome à l'autre",
+        "un changement voulu par l'individu",
+        "le tri des individus selon leur milieu"
+      ],
+      "reponse": "une variation due au hasard de la fréquence des allèles dans une population"
+    },
+    {
+      "id": "3E-SVT-P07-F-004",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-16",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l'évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La dérive génétique a plus d'effet dans une petite population que dans une grande.",
+      "indice": "Un hasard pèse davantage quand il y a peu d'individus.",
+      "explication": "Quand les parents sont peu nombreux, le hasard peut changer beaucoup la fréquence d'un allèle.",
+      "verification": "2de : dérive génétique plus marquée pour de petits effectifs.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P07-F-005",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-16",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l'évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La dérive génétique favorise toujours les allèles qui rendent les individus mieux adaptés.",
+      "indice": "La dérive dépend du hasard, pas du milieu.",
+      "explication": "Faux : elle peut augmenter ou faire disparaître un allèle sans lien avec son utilité ; seule la sélection naturelle trie selon le milieu.",
+      "verification": "2de : dérive (hasard) et sélection naturelle (milieu) sont deux mécanismes distincts.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-P07-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-16",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l'évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une spéciation, c'est…",
+      "indice": "Le mot contient « espèce ».",
+      "explication": "C'est la formation d'espèces nouvelles à partir d'une espèce ancestrale.",
+      "verification": "2de, « Biodiversité, résultat et étape de l'évolution » : spéciation.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "la disparition d'une espèce",
+        "l'apparition d'une ou plusieurs espèces nouvelles à partir d'une espèce ancestrale",
+        "la naissance d'un individu",
+        "le mélange de deux espèces en une seule"
+      ],
+      "reponse": "l'apparition d'une ou plusieurs espèces nouvelles à partir d'une espèce ancestrale"
+    },
+    {
+      "id": "3E-SVT-P07-F-007",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "3E-SVT-16",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l'évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Remets dans l'ordre les étapes d'une spéciation par isolement géographique.",
+      "indice": "Tout commence par une séparation physique.",
+      "explication": "Une barrière sépare la population ; chaque groupe évolue de son côté ; à la longue, les deux groupes ne peuvent plus se reproduire entre eux : deux espèces.",
+      "verification": "2de : isolement, accumulation de différences génétiques, isolement reproducteur.",
+      "statut": "relu",
+      "ordre": [
+        "Une barrière (mer, montagne) coupe la population en deux",
+        "Les deux groupes n'échangent plus de gènes",
+        "Hasard et sélection les différencient séparément",
+        "Les deux groupes ne peuvent plus se reproduire entre eux"
+      ]
+    },
+    {
+      "id": "3E-SVT-P07-F-008",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-16",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l'évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dès que deux populations sont isolées, elles forment forcément deux espèces.",
+      "indice": "Cela peut prendre très longtemps, et ce n'est pas systématique.",
+      "explication": "Faux : l'isolement n'aboutit pas toujours à une spéciation ; il faut des différences assez importantes pour qu'elles ne puissent plus se reproduire entre elles.",
+      "verification": "2de : l'isolement est une condition possible de la spéciation, pas une garantie.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "3E-SVT-P07-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-16",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l'évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Qu'est-ce qu'une crise biologique ?",
+      "indice": "Elle touche un grand nombre d'espèces à la fois.",
+      "explication": "C'est une extinction massive : beaucoup d'espèces disparaissent en un temps court à l'échelle géologique.",
+      "verification": "2de : crises biologiques, extinctions massives, puis diversification.",
+      "statut": "relu",
+      "choix": [
+        "la disparition d'une seule espèce de fourmi",
+        "l'apparition d'un grand nombre d'espèces nouvelles sans extinction",
+        "la rencontre de deux espèces en compétition",
+        "la disparition d'un grand nombre d'espèces en un temps géologiquement court"
+      ],
+      "reponse": "la disparition d'un grand nombre d'espèces en un temps géologiquement court"
+    },
+    {
+      "id": "3E-SVT-P07-F-010",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-SVT-16",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l'évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'histoire de la vie a connu plusieurs crises biologiques.",
+      "indice": "On en compte cinq grandes.",
+      "explication": "Vrai : cinq grandes crises ont marqué l'histoire de la vie, de la fin de l'Ordovicien à la fin du Crétacé.",
+      "verification": "2de : crises biologiques ; cinq extinctions majeures reconnues (Ordovicien, Dévonien, Permien, Trias, Crétacé).",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "3E-SVT-P07-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-16",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l'évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle crise biologique, il y a environ 66 millions d'années, a fait disparaître les dinosaures non aviens ?",
+      "indice": "C'est la plus récente des cinq grandes crises.",
+      "explication": "C'est la crise de la fin du Crétacé.",
+      "verification": "Limite Crétacé-Paléogène : 66 millions d'années ; 2de : crises biologiques.",
+      "statut": "relu",
+      "choix": [
+        "la crise de la fin du Crétacé",
+        "la crise de la fin du Permien",
+        "la crise de la fin de l'Ordovicien",
+        "la crise de la fin du Dévonien"
+      ],
+      "reponse": "la crise de la fin du Crétacé"
+    },
+    {
+      "id": "3E-SVT-P07-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-16",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l'évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle crise biologique est la plus importante, avec environ 252 millions d'années ?",
+      "indice": "Elle marque la fin de l'ère primaire.",
+      "explication": "La crise de la fin du Permien est la plus importante : elle a fait disparaître la grande majorité des espèces marines.",
+      "verification": "Crise Permien-Trias, environ 252 millions d'années, la plus grande extinction connue ; 2de : crises biologiques.",
+      "statut": "relu",
+      "choix": [
+        "la crise de la fin du Crétacé",
+        "la crise de la fin du Permien",
+        "la crise de la fin du Trias",
+        "la crise de la fin du Dévonien"
+      ],
+      "reponse": "la crise de la fin du Permien"
+    },
+    {
+      "id": "3E-SVT-P07-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-16",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l'évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Après la disparition des dinosaures non aviens, que se passe-t-il pour les mammifères ?",
+      "indice": "Des milieux se libèrent après une extinction massive.",
+      "explication": "Les mammifères se diversifient et occupent les milieux libérés.",
+      "verification": "2de : crises puis diversification ; mammifères diversifiés après 66 millions d'années.",
+      "statut": "relu",
+      "choix": [
+        "ils disparaissent à leur tour",
+        "ils deviennent tous des oiseaux",
+        "ils se diversifient et occupent des milieux devenus libres",
+        "ils cessent de se reproduire"
+      ],
+      "reponse": "ils se diversifient et occupent des milieux devenus libres"
+    },
+    {
+      "id": "3E-SVT-P07-F-014",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "3E-SVT-16",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l'évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Complète avec les bons mots.",
+      "indice": "L'une dépend du hasard, l'autre du milieu.",
+      "explication": "La dérive génétique est un effet du hasard ; la sélection naturelle trie les individus selon leur milieu.",
+      "verification": "2de : dérive génétique (hasard) et sélection naturelle (milieu).",
+      "statut": "relu",
+      "texte": "Quand le hasard fait varier la fréquence des allèles, c'est la ___ . Quand le milieu favorise les individus les mieux adaptés, c'est la ___ .",
+      "etiquettes": [
+        "dérive génétique",
+        "sélection naturelle",
+        "spéciation",
+        "extinction"
+      ],
+      "reponses": [
+        "dérive génétique",
+        "sélection naturelle"
+      ]
+    },
+    {
+      "id": "3E-SVT-P07-F-015",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-SVT-16",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l'évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Range chaque caractéristique : dérive génétique ou sélection naturelle ?",
+      "indice": "Hasard ou avantage dans le milieu ?",
+      "explication": "La dérive dépend du hasard et pèse plus dans les petites populations ; la sélection dépend de l'avantage dans le milieu.",
+      "verification": "2de, « Biodiversité, résultat et étape de l'évolution ».",
+      "statut": "relu",
+      "bacs": [
+        "Dérive génétique",
+        "Sélection naturelle"
+      ],
+      "cartes": [
+        {
+          "texte": "Dépend du hasard",
+          "bac": "Dérive génétique"
+        },
+        {
+          "texte": "Plus marquée dans les petites populations",
+          "bac": "Dérive génétique"
+        },
+        {
+          "texte": "Peut faire disparaître un allèle utile",
+          "bac": "Dérive génétique"
+        },
+        {
+          "texte": "Favorise les individus mieux adaptés",
+          "bac": "Sélection naturelle"
+        },
+        {
+          "texte": "Dépend du milieu",
+          "bac": "Sélection naturelle"
+        }
+      ]
+    },
+    {
+      "id": "3E-SVT-P07-F-016",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-SVT-16",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l'évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque notion à sa définition.",
+      "indice": "Allèle, spéciation, crise biologique, dérive.",
+      "explication": "Chaque notion a une définition précise.",
+      "verification": "2de, « Biodiversité, résultat et étape de l'évolution ».",
+      "statut": "relu",
+      "paires": [
+        [
+          "Allèle",
+          "Version d'un gène"
+        ],
+        [
+          "Spéciation",
+          "Apparition d'espèces nouvelles"
+        ],
+        [
+          "Crise biologique",
+          "Extinction massive d'espèces"
+        ],
+        [
+          "Dérive génétique",
+          "Variation de fréquence des allèles due au hasard"
+        ]
+      ]
+    },
+    {
+      "id": "3E-SVT-P07-F-017",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-SVT-16",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l'évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Calcule.",
+      "enonce": "Une population n'a que deux allèles, A et a. La fréquence de a est 0,3. Quelle est la fréquence de A ? (écris avec une virgule)",
+      "indice": "Les fréquences des deux allèles ont pour somme 1.",
+      "explication": "1 − 0,3 = 0,7.",
+      "verification": "1 − 0,3 = 0,7.",
+      "statut": "relu",
+      "reponse": "0,7",
+      "reponsesAcceptees": [
+        "0,7"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "3E-SVT-P07-F-018",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-16",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l'évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pourquoi la dérive génétique est-elle plus forte dans une petite population ?",
+      "indice": "Pense à un tirage au sort sur peu d'individus.",
+      "explication": "Avec peu de parents, le hasard de la reproduction a plus d'effet sur la fréquence des allèles qu'avec beaucoup de parents.",
+      "verification": "2de : dérive génétique et taille de la population.",
+      "statut": "relu",
+      "choix": [
+        "parce que le hasard pèse davantage quand il y a peu de parents",
+        "parce que les petites populations ont plus de mutations utiles",
+        "parce que la sélection naturelle y est interdite",
+        "parce que les individus y choisissent leurs allèles"
+      ],
+      "reponse": "parce que le hasard pèse davantage quand il y a peu de parents"
+    },
+    {
+      "id": "3E-SVT-P07-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-SVT-16",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l'évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Après une crise biologique, les groupes qui ont survécu…",
+      "indice": "Des places se libèrent dans les milieux.",
+      "explication": "Ils peuvent se diversifier dans les milieux libérés ; de nouvelles espèces apparaissent.",
+      "verification": "2de : crises biologiques puis diversification.",
+      "statut": "relu",
+      "choix": [
+        "ne changent plus du tout",
+        "se diversifient souvent dans les milieux libérés",
+        "disparaissent forcément à leur tour",
+        "deviennent tous des espèces marines"
+      ],
+      "reponse": "se diversifient souvent dans les milieux libérés"
+    },
+    {
+      "id": "3E-SVT-P07-F-020",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "3E-SVT-16",
+      "source": "Programme de SVT de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Biodiversité, résultat et étape de l'évolution »",
+      "notionSuperieure": "2de",
+      "consigne": "Relie chaque événement à sa date.",
+      "indice": "Trois crises, de la plus ancienne à la plus récente.",
+      "explication": "Fin du Permien : environ 252 millions d'années ; fin du Crétacé : 66 millions ; Homo sapiens apparaît bien après.",
+      "verification": "Permien-Trias : 252 Ma ; Crétacé-Paléogène : 66 Ma ; Homo sapiens : environ 300 000 ans.",
+      "statut": "relu",
+      "paires": [
+        [
+          "Fin du Permien",
+          "Il y a environ 252 millions d'années"
+        ],
+        [
+          "Fin du Crétacé",
+          "Il y a environ 66 millions d'années"
+        ],
+        [
+          "Premiers Homo sapiens",
+          "Il y a environ 300 000 ans"
+        ]
+      ]
+    }
+  ]
+}
