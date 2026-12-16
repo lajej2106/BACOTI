@@ -1,0 +1,1302 @@
+{
+  "plateau": {
+    "id": "cm2-maths-donnees-probabilites",
+    "titre": "Données et probabilités",
+    "niveau": "cm2",
+    "matiere": "maths",
+    "attendus": [
+      "CM2-MA-65",
+      "CM2-MA-66",
+      "CM2-MA-67",
+      "CM2-MA-68",
+      "CM2-MA-69",
+      "CM2-MA-70",
+      "CM2-MA-71"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-MA-P11-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-66",
+      "source": "Programme de mathématiques du cycle 3, CM2, Organisation et gestion de données (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Lis le tableau.",
+      "enonce": "Tableau des fruits préférés de la classe : pomme 8 ; banane 5 ; fraise 9 ; orange 3. Quel fruit est le plus choisi ?",
+      "choix": [
+        "pomme",
+        "banane",
+        "fraise",
+        "orange"
+      ],
+      "reponse": "fraise",
+      "chronoSecondes": 15,
+      "indice": "Cherche le plus grand nombre.",
+      "explication": "La fraise a 9 voix, plus que les autres.",
+      "verification": "9 > 8 > 5 > 3 : la fraise a le plus grand effectif.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-N-002",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-66",
+      "source": "Programme de mathématiques du cycle 3, CM2, Organisation et gestion de données (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Lis le tableau.",
+      "enonce": "Tableau des fruits préférés de la classe : pomme 8 ; banane 5 ; fraise 9 ; orange 3. Combien d'élèves ont choisi la banane ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Trouve la ligne de la banane.",
+      "explication": "Dans la ligne « banane », on lit 5.",
+      "verification": "Lecture directe : banane = 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-N-003",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-67",
+      "source": "Programme de mathématiques du cycle 3, CM2, Organisation et gestion de données (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Utilise le tableau.",
+      "enonce": "Tableau des fruits préférés de la classe : pomme 8 ; banane 5 ; fraise 9 ; orange 3. Combien d'élèves ont répondu en tout ?",
+      "reponse": "25",
+      "reponsesAcceptees": [
+        "25"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne toutes les valeurs.",
+      "explication": [
+        "8 + 5 = 13.",
+        "13 + 9 = 22.",
+        "22 + 3 = 25."
+      ],
+      "verification": "8 + 5 + 9 + 3 = 25.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-66",
+      "source": "Programme de mathématiques du cycle 3, CM2, Organisation et gestion de données (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Lis le diagramme.",
+      "enonce": "Diagramme en barres des sports de la classe : foot 12 ; danse 7 ; judo 4 ; natation 9. Quelle est la barre la plus courte ?",
+      "choix": [
+        "foot",
+        "danse",
+        "judo",
+        "natation"
+      ],
+      "reponse": "judo",
+      "chronoSecondes": 15,
+      "indice": "La barre la plus courte correspond au plus petit nombre.",
+      "explication": "Le plus petit nombre est 4 : c'est le judo.",
+      "verification": "4 < 7 < 9 < 12 : le judo est le plus petit.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-N-005",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-67",
+      "source": "Programme de mathématiques du cycle 3, CM2, Organisation et gestion de données (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Utilise le diagramme.",
+      "enonce": "Diagramme en barres des sports de la classe : foot 12 ; danse 7 ; judo 4 ; natation 9. Combien d'élèves de plus font du foot que de la danse ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Fais une soustraction.",
+      "explication": "12 − 7 = 5.",
+      "verification": "12 − 7 = 5, car 7 + 5 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-N-006",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-67",
+      "source": "Programme de mathématiques du cycle 3, CM2, Organisation et gestion de données (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Utilise la courbe.",
+      "enonce": "Courbe de température dans la journée : à 8 h, 10 °C ; à 10 h, 13 °C ; à 12 h, 17 °C ; à 14 h, 19 °C ; à 16 h, 16 °C. De combien de degrés la température a-t-elle augmenté entre 8 h et 14 h ?",
+      "reponse": "9",
+      "reponsesAcceptees": [
+        "9"
+      ],
+      "clavier": "chiffres",
+      "indice": "Lis la température à 8 h puis à 14 h.",
+      "explication": [
+        "À 8 h : 10 °C. À 14 h : 19 °C.",
+        "19 − 10 = 9."
+      ],
+      "verification": "19 − 10 = 9, car 10 + 9 = 19.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-66",
+      "source": "Programme de mathématiques du cycle 3, CM2, Organisation et gestion de données (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Lis la courbe.",
+      "enonce": "Courbe de température dans la journée : à 8 h, 10 °C ; à 10 h, 13 °C ; à 12 h, 17 °C ; à 14 h, 19 °C ; à 16 h, 16 °C. À quelle heure la température est-elle la plus haute ?",
+      "choix": [
+        "8 h",
+        "12 h",
+        "14 h",
+        "16 h"
+      ],
+      "reponse": "14 h",
+      "chronoSecondes": 15,
+      "indice": "Cherche le point le plus haut de la courbe.",
+      "explication": "La valeur la plus grande est 19 °C, à 14 h.",
+      "verification": "10 < 13 < 17 < 19 et 16 < 19 : maximum 19 °C à 14 h.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-N-008",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-MA-66",
+      "source": "Programme de mathématiques du cycle 3, CM2, Organisation et gestion de données (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Range les fruits du plus choisi au moins choisi.",
+      "enonce": "Tableau des fruits préférés de la classe : pomme 8 ; banane 5 ; fraise 9 ; orange 3.",
+      "ordre": [
+        "fraise",
+        "pomme",
+        "banane",
+        "orange"
+      ],
+      "indice": "Compare d'abord les nombres.",
+      "explication": [
+        "Fraise : 9. Pomme : 8. Banane : 5. Orange : 3.",
+        "On range du plus grand nombre au plus petit."
+      ],
+      "verification": "9 > 8 > 5 > 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-67",
+      "source": "Programme de mathématiques du cycle 3, CM2, Organisation et gestion de données (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Utilise le diagramme circulaire.",
+      "enonce": "Un diagramme circulaire (un disque partagé en parts) montre comment viennent à l'école les 40 élèves d'une classe : la moitié du disque pour « à pied », un quart pour « en bus », un quart pour « à vélo ». Combien d'élèves viennent à pied ?",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "indice": "La moitié de 40, c'est un partage en 2.",
+      "explication": [
+        "La moitié du disque représente la moitié des élèves.",
+        "40 ÷ 2 = 20."
+      ],
+      "verification": "40 ÷ 2 = 20 ; contrôle : 20 + 10 + 10 = 40.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-N-010",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-65",
+      "source": "Programme de mathématiques du cycle 3, CM2, Organisation et gestion de données (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Compte pour remplir un tableau.",
+      "enonce": "Voici les couleurs de 10 voitures : rouge, bleue, rouge, blanche, bleue, rouge, blanche, rouge, bleue, rouge. Combien de voitures rouges écris-tu dans ton tableau ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Barre une voiture à chaque fois que tu la comptes.",
+      "explication": "Les voitures rouges sont les 1re, 3e, 6e, 8e et 10e : il y en a 5.",
+      "verification": "Rouge 5 + bleue 3 + blanche 2 = 10 voitures ; rouge = 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-N-011",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-67",
+      "source": "Programme de mathématiques du cycle 3, CM2, Organisation et gestion de données (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans une classe, le tableau indique 12 filles et 14 garçons. Il y a 26 élèves en tout.",
+      "reponse": true,
+      "chronoSecondes": 15,
+      "indice": "Additionne les deux effectifs.",
+      "explication": "12 + 14 = 26.",
+      "verification": "12 + 14 = 26.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-68",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la liste de toutes les issues.",
+      "enonce": "On lance un dé à 6 faces. Quelles sont toutes les issues possibles ?",
+      "choix": [
+        "1, 2, 3, 4, 5, 6",
+        "1, 2, 3, 4, 5",
+        "2, 4, 6",
+        "0, 1, 2, 3, 4, 5, 6"
+      ],
+      "reponse": "1, 2, 3, 4, 5, 6",
+      "chronoSecondes": 15,
+      "indice": "Regarde les faces du dé.",
+      "explication": "Un dé a six faces, numérotées de 1 à 6 : six issues.",
+      "verification": "Faces du dé : 1, 2, 3, 4, 5, 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-N-013",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Compte les issues.",
+      "enonce": "On lance un dé à 6 faces. Pour « obtenir un nombre pair », il y a combien de chances sur 6 ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Liste les nombres pairs du dé.",
+      "explication": "Les nombres pairs sont 2, 4 et 6 : 3 chances sur 6.",
+      "verification": "Faces paires : 2, 4, 6 → 3 issues favorables sur 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un sac contient 3 billes rouges et 2 billes bleues. On tire une bille au hasard. Quelle est la probabilité de tirer une bille bleue ?",
+      "choix": [
+        "2 chances sur 3",
+        "2 chances sur 5",
+        "3 chances sur 5",
+        "1 chance sur 2"
+      ],
+      "reponse": "2 chances sur 5",
+      "indice": "Compte d'abord toutes les billes.",
+      "explication": [
+        "Il y a 3 + 2 = 5 billes.",
+        "2 sont bleues : 2 chances sur 5."
+      ],
+      "verification": "3 + 2 = 5 issues ; 2 bleues → 2 chances sur 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-N-015",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-MA-68",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Classe chaque évènement pour un lancer de dé à 6 faces.",
+      "bacs": [
+        "Impossible",
+        "Possible",
+        "Certain"
+      ],
+      "cartes": [
+        {
+          "texte": "Obtenir 7",
+          "bac": "Impossible"
+        },
+        {
+          "texte": "Obtenir 0",
+          "bac": "Impossible"
+        },
+        {
+          "texte": "Obtenir un 4",
+          "bac": "Possible"
+        },
+        {
+          "texte": "Obtenir un nombre pair",
+          "bac": "Possible"
+        },
+        {
+          "texte": "Obtenir un nombre plus petit que 7",
+          "bac": "Certain"
+        },
+        {
+          "texte": "Obtenir un nombre de 1 à 6",
+          "bac": "Certain"
+        }
+      ],
+      "indice": "Regarde ce que le dé peut vraiment donner.",
+      "explication": "Le dé donne 1, 2, 3, 4, 5 ou 6. Un 7 et un 0 sont impossibles ; tout nombre de 1 à 6 est certain ; un 4 ou un nombre pair peut arriver ou non.",
+      "verification": "Faces possibles : 1 à 6. 7 et 0 absents → impossible ; « de 1 à 6 » et « plus petit que 7 » toujours vrais → certain ; « un 4 » et « pair » vrais seulement pour certaines faces → possible.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-N-016",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-70",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "On lance une pièce : FACE, FACE, FACE. Au 4e lancer, PILE a plus de chances de sortir que FACE.",
+      "reponse": false,
+      "indice": "La pièce se souvient-elle des lancers d'avant ?",
+      "explication": "Faux : la pièce « ne se souvient pas ». À chaque lancer, PILE et FACE ont autant de chances : 1 chance sur 2.",
+      "verification": "Chaque lancer est indépendant : 1 chance sur 2 pour PILE et pour FACE.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-N-017",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-71",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Compte toutes les issues.",
+      "enonce": "On lance une pièce deux fois de suite. On note chaque résultat dans l'ordre (par exemple PILE puis FACE). Combien d'issues différentes y a-t-il ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Fais un arbre : 2 choix au 1er lancer, puis 2 choix au 2e.",
+      "explication": [
+        "Issues : PILE-PILE, PILE-FACE, FACE-PILE, FACE-FACE.",
+        "Il y en a 4."
+      ],
+      "verification": "2 × 2 = 4 ; PILE-FACE et FACE-PILE sont deux issues différentes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-N-018",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-71",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Compte toutes les issues.",
+      "enonce": "On tourne une roue à 3 secteurs (rouge, bleu, vert) puis on lance une pièce (PILE ou FACE). Combien d'issues possibles y a-t-il ?",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Dessine un tableau à double entrée : 3 lignes, 2 colonnes.",
+      "explication": "3 couleurs × 2 résultats = 6 issues (rouge-PILE, rouge-FACE, bleu-PILE, bleu-FACE, vert-PILE, vert-FACE).",
+      "verification": "3 × 2 = 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-N-019",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un sac contient 4 billes rouges et 1 bille verte. Tirer une bille rouge, c'est 4 chances sur 5.",
+      "reponse": true,
+      "chronoSecondes": 15,
+      "indice": "Compte toutes les billes du sac.",
+      "explication": "Il y a 4 + 1 = 5 billes, dont 4 rouges : 4 chances sur 5.",
+      "verification": "4 + 1 = 5 ; 4 rouges sur 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-70",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On a lancé un dé 3 fois et on a obtenu 6 à chaque fois. Au 4e lancer, la chance d'obtenir 6 est…",
+      "choix": [
+        "plus petite qu'avant",
+        "plus grande qu'avant",
+        "la même qu'avant",
+        "nulle"
+      ],
+      "reponse": "la même qu'avant",
+      "indice": "Le dé se souvient-il des lancers précédents ?",
+      "explication": "Le dé « ne se souvient pas » : à chaque lancer, il y a 1 chance sur 6 d'obtenir 6.",
+      "verification": "Lancers indépendants : toujours 1 chance sur 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Compte les cartes.",
+      "enonce": "Un jeu de 52 cartes a 4 familles (pique, cœur, carreau, trèfle) qui ont chacune le même nombre de cartes. On tire au hasard une carte. Pour « tirer un pique », il y a combien de chances sur 52 ?",
+      "reponse": "13",
+      "reponsesAcceptees": [
+        "13"
+      ],
+      "clavier": "chiffres",
+      "indice": "Combien y a-t-il de cartes de chaque famille (pique, cœur, carreau, trèfle) ?",
+      "explication": "Les 52 cartes se répartissent en 4 familles de 13 cartes : 13 chances sur 52.",
+      "verification": "52 ÷ 4 = 13.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Compte les cartes.",
+      "enonce": "Un jeu de 52 cartes a 4 familles (pique, cœur, carreau, trèfle) et chaque famille contient un seul as. On tire au hasard une carte. Pour « tirer un as », il y a combien de chances sur 52 ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Combien de familles y a-t-il ?",
+      "explication": "Il y a 4 familles, donc 4 as : 4 chances sur 52.",
+      "verification": "1 as × 4 familles = 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Compare à « une chance sur deux ».",
+      "enonce": "Un jeu de 52 cartes a 4 familles de 13 cartes : pique et trèfle (noires), cœur et carreau (rouges). On tire au hasard une carte. Tirer une carte rouge, c'est…",
+      "choix": [
+        "moins d'une chance sur deux",
+        "exactement une chance sur deux",
+        "plus d'une chance sur deux",
+        "aucune chance"
+      ],
+      "reponse": "exactement une chance sur deux",
+      "indice": "Compte les cartes rouges : 2 familles sur 4.",
+      "explication": [
+        "Il y a 13 + 13 = 26 cartes rouges.",
+        "26 chances sur 52, c'est la moitié : une chance sur deux."
+      ],
+      "verification": "26 est la moitié de 52.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Compare à « une chance sur deux ».",
+      "enonce": "On lance un dé à 6 faces. Obtenir un nombre inférieur ou égal à 2, c'est…",
+      "choix": [
+        "moins d'une chance sur deux",
+        "exactement une chance sur deux",
+        "plus d'une chance sur deux",
+        "certain"
+      ],
+      "reponse": "moins d'une chance sur deux",
+      "chronoSecondes": 7,
+      "indice": "La moitié de 6 faces, c'est 3 faces.",
+      "explication": [
+        "Les nombres 1 et 2 : 2 chances sur 6.",
+        "La moitié de 6 est 3 ; 2 est plus petit que 3."
+      ],
+      "verification": "2 < 3 = 6 ÷ 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Compare à « une chance sur deux ».",
+      "enonce": "On lance un dé à 6 faces. Obtenir un nombre plus petit que 5, c'est…",
+      "choix": [
+        "moins d'une chance sur deux",
+        "exactement une chance sur deux",
+        "plus d'une chance sur deux",
+        "impossible"
+      ],
+      "reponse": "plus d'une chance sur deux",
+      "chronoSecondes": 7,
+      "indice": "Liste les faces 1, 2, 3, 4 et compare à la moitié de 6.",
+      "explication": [
+        "Plus petit que 5 : 1, 2, 3, 4, soit 4 chances sur 6.",
+        "4 est plus grand que 3, la moitié de 6."
+      ],
+      "verification": "4 > 6 ÷ 2 = 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Compare deux sacs.",
+      "enonce": "Sac A : 2 billes rouges et 3 billes bleues. Sac B : 3 billes rouges et 2 billes bleues. Dans quel sac a-t-on le plus de chances de tirer une bille rouge ?",
+      "choix": [
+        "le sac A",
+        "le sac B",
+        "autant dans les deux",
+        "impossible à dire"
+      ],
+      "reponse": "le sac B",
+      "indice": "Les deux sacs ont le même nombre de billes.",
+      "explication": [
+        "Chaque sac a 5 billes.",
+        "Sac A : 2 chances sur 5. Sac B : 3 chances sur 5.",
+        "3 > 2 : le sac B."
+      ],
+      "verification": "2 chances sur 5 < 3 chances sur 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Compare deux sacs.",
+      "enonce": "Sac A : 1 bille rouge et 1 bille bleue. Sac B : 2 billes rouges et 3 billes bleues. Dans quel sac a-t-on le plus de chances de tirer une bille rouge ?",
+      "choix": [
+        "le sac A",
+        "le sac B",
+        "autant dans les deux",
+        "impossible à dire"
+      ],
+      "reponse": "le sac A",
+      "indice": "Compare chaque sac à « une chance sur deux ».",
+      "explication": [
+        "Sac A : 1 chance sur 2, exactement une chance sur deux.",
+        "Sac B : 2 chances sur 5, moins d'une chance sur deux (2 est plus petit que la moitié de 5)."
+      ],
+      "verification": "Sac A : 1/2 = 0,5 ; sac B : 2/5 = 0,4 ; 0,5 > 0,4.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "Une roue est partagée en 10 secteurs égaux. Combien de secteurs bleus faut-il pour avoir exactement une chance sur deux de tomber sur du bleu ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Une chance sur deux : la moitié des secteurs.",
+      "explication": "La moitié de 10 secteurs est 5.",
+      "verification": "10 ÷ 2 = 5 ; 5 chances sur 10 = une chance sur deux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Compte les issues.",
+      "enonce": "Un sac contient 10 billes : 4 rouges, 3 vertes et 3 bleues. Tirer une bille qui n'est pas rouge, c'est combien de chances sur 10 ?",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne les billes qui ne sont pas rouges.",
+      "explication": "3 vertes + 3 bleues = 6 billes : 6 chances sur 10.",
+      "verification": "10 − 4 = 6 ; 3 + 3 = 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-B-010",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "On lance un dé à 6 faces. Obtenir un multiple de 3, c'est 2 chances sur 6.",
+      "reponse": true,
+      "chronoSecondes": 7,
+      "indice": "Quels nombres de 1 à 6 sont dans la table de 3 ?",
+      "explication": "Les multiples de 3 sont 3 et 6 : 2 chances sur 6.",
+      "verification": "3 × 1 = 3 ; 3 × 2 = 6 ; 3 × 3 = 9 hors du dé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-B-011",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Relie chaque évènement à ses chances (dé à 6 faces).",
+      "paires": [
+        [
+          "Obtenir 6",
+          "1 chance sur 6"
+        ],
+        [
+          "Obtenir un nombre pair",
+          "3 chances sur 6"
+        ],
+        [
+          "Obtenir un nombre plus grand que 4",
+          "2 chances sur 6"
+        ],
+        [
+          "Obtenir un nombre plus petit que 7",
+          "6 chances sur 6"
+        ]
+      ],
+      "indice": "Compte les faces qui réalisent l'évènement.",
+      "explication": [
+        "Obtenir 6 : une seule face.",
+        "Nombre pair : 2, 4, 6.",
+        "Plus grand que 4 : 5 et 6.",
+        "Plus petit que 7 : toutes les faces."
+      ],
+      "verification": "1 ; 3 ; 2 (5 et 6) ; 6 faces.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-B-012",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-71",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Compte les issues.",
+      "enonce": "On lance un dé à 6 faces puis une pièce. Combien d'issues différentes y a-t-il ?",
+      "reponse": "12",
+      "reponsesAcceptees": [
+        "12"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un tableau à double entrée a 6 lignes et 2 colonnes.",
+      "explication": "Pour chaque face du dé (6), la pièce a 2 résultats : 12 issues.",
+      "verification": "6 × 2 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-B-013",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-71",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Compte les issues.",
+      "enonce": "Un sac contient trois jetons numérotés 1, 2 et 3. Tu tires un jeton, tu le remets dans le sac, puis tu en tires un second. Combien d'issues y a-t-il, en tenant compte de l'ordre ?",
+      "reponse": "9",
+      "reponsesAcceptees": [
+        "9"
+      ],
+      "clavier": "chiffres",
+      "indice": "Fais un arbre : 3 branches, puis 3 branches au bout de chacune.",
+      "explication": [
+        "Le 1er jeton : 3 choix.",
+        "Comme on le remet, le 2e jeton : encore 3 choix.",
+        "3 × 3 = 9."
+      ],
+      "verification": "3 × 3 = 9 (11, 12, 13, 21, 22, 23, 31, 32, 33).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-B-014",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-71",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Compte les issues qui réalisent l'évènement.",
+      "enonce": "On lance une pièce deux fois de suite. Pour « obtenir un PILE et un FACE (dans n'importe quel ordre) », il y a combien de chances sur 4 ?",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Écris les 4 issues puis compte celles qui conviennent.",
+      "explication": [
+        "Les 4 issues : PP, PF, FP, FF.",
+        "PF et FP conviennent : 2 chances sur 4."
+      ],
+      "verification": "Issues PP, PF, FP, FF ; favorables : PF, FP.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-B-015",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-71",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Compte les issues qui réalisent l'évènement.",
+      "enonce": "On lance une pièce deux fois de suite. Pour « obtenir au moins un PILE », il y a combien de chances sur 4 ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Dans quelles issues y a-t-il un PILE ?",
+      "explication": [
+        "Les 4 issues : PP, PF, FP, FF.",
+        "Seule FF n'a pas de PILE : 3 chances sur 4."
+      ],
+      "verification": "4 − 1 = 3 (PP, PF, FP).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-70",
+      "source": "Programme de mathématiques du cycle 3, CM2, Probabilités (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un élève dit : « J'ai obtenu 5 fois le 6 avec mon dé, donc au prochain lancer je n'aurai sûrement pas un 6. » A-t-il raison ?",
+      "choix": [
+        "Oui, le 6 doit « se reposer »",
+        "Non : chaque lancer est indépendant, il y a toujours 1 chance sur 6",
+        "Oui, car 6 ne peut sortir que 5 fois",
+        "Non : il y a maintenant 5 chances sur 6"
+      ],
+      "reponse": "Non : chaque lancer est indépendant, il y a toujours 1 chance sur 6",
+      "indice": "Le dé se souvient-il du lancer d'avant ?",
+      "explication": "Le dé « ne se souvient pas » : à chaque lancer, il y a 1 chance sur 6 d'obtenir 6.",
+      "verification": "Indépendance : les lancers précédents ne changent pas les chances.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-B-017",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-67",
+      "source": "Programme de mathématiques du cycle 3, CM2, Organisation et gestion de données (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule avec les nombres décimaux.",
+      "enonce": "Tableau des sauts en longueur (en mètres) : sauteur A 3,2 ; sauteur B 2,85 ; sauteur C 3,05 ; sauteur D 2,9. Quelle est la différence, en mètres, entre le meilleur saut et le moins bon ?",
+      "reponse": "0,35",
+      "reponsesAcceptees": [
+        "0,35"
+      ],
+      "clavier": "chiffres",
+      "indice": "Repère le plus grand et le plus petit nombre.",
+      "explication": [
+        "Le meilleur saut : 3,2 m. Le moins bon : 2,85 m.",
+        "3,20 − 2,85 = 0,35."
+      ],
+      "verification": "3,20 − 2,85 = 0,35 ; contrôle : 2,85 + 0,35 = 3,20.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-66",
+      "source": "Programme de mathématiques du cycle 3, CM2, Organisation et gestion de données (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Compare les deux courbes.",
+      "enonce": "Deux courbes de température. Ville A : 8 °C à 6 h, 15 °C à 12 h, 12 °C à 18 h. Ville B : 10 °C à 6 h, 14 °C à 12 h, 13 °C à 18 h. À quelles heures la ville B est-elle plus chaude que la ville A ?",
+      "choix": [
+        "6 h et 18 h",
+        "12 h seulement",
+        "6 h seulement",
+        "à toutes les heures"
+      ],
+      "reponse": "6 h et 18 h",
+      "indice": "Compare les deux villes heure par heure.",
+      "explication": [
+        "6 h : 10 > 8, donc B est plus chaude.",
+        "12 h : 14 < 15, donc A est plus chaude.",
+        "18 h : 13 > 12, donc B est plus chaude."
+      ],
+      "verification": "6 h : 10 > 8 ; 12 h : 14 < 15 ; 18 h : 13 > 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-67",
+      "source": "Programme de mathématiques du cycle 3, CM2, Organisation et gestion de données (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Utilise les deux courbes.",
+      "enonce": "Ville A : 8 °C à 6 h, 15 °C à 12 h, 12 °C à 18 h. Ville B : 10 °C à 6 h, 14 °C à 12 h, 13 °C à 18 h. Quel est le plus grand écart, en degrés, entre les deux villes à une même heure ?",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule l'écart à 6 h, à 12 h et à 18 h.",
+      "explication": [
+        "À 6 h : 10 − 8 = 2.",
+        "À 12 h : 15 − 14 = 1.",
+        "À 18 h : 13 − 12 = 1.",
+        "Le plus grand écart est 2."
+      ],
+      "verification": "Écarts 2, 1, 1 ; maximum 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-B-020",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-67",
+      "source": "Programme de mathématiques du cycle 3, CM2, Organisation et gestion de données (p. 25), BO n° 16 du 17 avril 2025",
+      "consigne": "Utilise le diagramme circulaire.",
+      "enonce": "Un diagramme circulaire montre les activités choisies par 80 élèves : la moitié du disque pour la lecture, un quart pour le sport, un quart pour les jeux. Combien d'élèves de plus choisissent la lecture que le sport ?",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule d'abord chaque effectif.",
+      "explication": [
+        "Lecture : 80 ÷ 2 = 40.",
+        "Sport : 80 ÷ 4 = 20.",
+        "40 − 20 = 20."
+      ],
+      "verification": "40 − 20 = 20 ; contrôle : 40 + 20 + 20 = 80.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Probabilités (p. 26), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris la probabilité avec une fraction.",
+      "enonce": "On lance un dé à 6 faces. Quelle est la probabilité d'obtenir 6, écrite en fraction ?",
+      "choix": [
+        "1/6",
+        "6/1",
+        "1/2",
+        "6/6"
+      ],
+      "reponse": "1/6",
+      "indice": "« 1 chance sur 6 » s'écrit avec une barre de fraction.",
+      "explication": "1 chance sur 6 s'écrit 1/6 : le nombre de chances au-dessus, le total en dessous.",
+      "verification": "1 face favorable sur 6 : 1/6.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Probabilités (p. 26), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris la probabilité avec un nombre décimal.",
+      "enonce": "On lance une pièce. Quelle est la probabilité d'obtenir PILE, écrite en nombre décimal ?",
+      "choix": [
+        "0,5",
+        "0,2",
+        "1,2",
+        "2"
+      ],
+      "reponse": "0,5",
+      "indice": "Une chance sur deux, c'est 1/2.",
+      "explication": "1 chance sur 2 s'écrit 1/2, soit 0,5.",
+      "verification": "1 ÷ 2 = 0,5.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Probabilités (p. 26), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris la probabilité en pourcentage (le nombre seulement, sans %).",
+      "enonce": "On lance une pièce. Quelle est la probabilité d'obtenir PILE, en pourcentage ?",
+      "reponse": "50",
+      "reponsesAcceptees": [
+        "50"
+      ],
+      "clavier": "chiffres",
+      "indice": "Une chance sur deux, c'est la moitié de 100.",
+      "explication": "1/2 = 50/100 : 50 %.",
+      "verification": "100 ÷ 2 = 50.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Probabilités (p. 26), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris la probabilité en pourcentage (le nombre seulement, sans %).",
+      "enonce": "On lance un dé à 6 faces. Quelle est la probabilité d'obtenir un nombre pair, en pourcentage ?",
+      "reponse": "50",
+      "reponsesAcceptees": [
+        "50"
+      ],
+      "clavier": "chiffres",
+      "indice": "Combien de chances sur 6 ? Quelle fraction de 6 est-ce ?",
+      "explication": [
+        "Nombres pairs : 2, 4, 6, soit 3 chances sur 6.",
+        "3/6 = 1/2 = 50 %."
+      ],
+      "verification": "3/6 = 1/2 = 0,5 = 50 %.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-F-005",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Probabilités (p. 26), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La probabilité d'un évènement impossible est 0.",
+      "reponse": true,
+      "indice": "Un évènement impossible a 0 chance de se réaliser.",
+      "explication": "Impossible : 0 chance sur le total, donc la probabilité est 0.",
+      "verification": "0 chance sur 6 (par exemple) : 0/6 = 0.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-F-006",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Probabilités (p. 26), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La probabilité d'un évènement certain est 1.",
+      "reponse": true,
+      "indice": "Un évènement certain se réalise à chaque fois.",
+      "explication": "Certain : toutes les issues conviennent, par exemple 6 chances sur 6, soit 6/6 = 1.",
+      "verification": "6/6 = 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Probabilités (p. 26), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Repère l'intrus.",
+      "enonce": "Laquelle de ces valeurs ne peut pas être une probabilité ?",
+      "choix": [
+        "0,3",
+        "3/4",
+        "1,5",
+        "0"
+      ],
+      "reponse": "1,5",
+      "indice": "Une probabilité est comprise entre 0 et 1.",
+      "explication": "Une probabilité est toujours comprise entre 0 et 1. 1,5 est plus grand que 1.",
+      "verification": "0 ≤ 0,3 ≤ 1 ; 0 ≤ 3/4 ≤ 1 ; 0 ≤ 0 ≤ 1 ; 1,5 > 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-F-008",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Probabilités (p. 26), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris la probabilité en nombre décimal.",
+      "enonce": "Un sac contient 10 billes dont 3 rouges. Quelle est la probabilité de tirer une bille rouge, en nombre décimal ?",
+      "reponse": "0,3",
+      "reponsesAcceptees": [
+        "0,3"
+      ],
+      "clavier": "chiffres",
+      "indice": "3 chances sur 10 : un nombre de dixièmes.",
+      "explication": "3/10 = 0,3.",
+      "verification": "3 ÷ 10 = 0,3.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-F-009",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Probabilités (p. 26), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris la probabilité en pourcentage (le nombre seulement, sans %).",
+      "enonce": "Un sac contient 4 billes dont 1 rouge. Quelle est la probabilité de tirer la bille rouge, en pourcentage ?",
+      "reponse": "25",
+      "reponsesAcceptees": [
+        "25"
+      ],
+      "clavier": "chiffres",
+      "indice": "1/4, c'est un quart de 100.",
+      "explication": "1/4 = 25/100 = 25 %.",
+      "verification": "100 ÷ 4 = 25.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Probabilités (p. 26), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris la probabilité avec une fraction.",
+      "enonce": "Un sac contient 5 billes dont 2 bleues. Quelle est la probabilité de tirer une bille bleue, écrite en fraction ?",
+      "choix": [
+        "2/3",
+        "2/5",
+        "3/5",
+        "5/2"
+      ],
+      "reponse": "2/5",
+      "indice": "Nombre de billes bleues sur nombre total de billes.",
+      "explication": "2 billes bleues sur 5 billes : 2/5.",
+      "verification": "2 chances sur 5 = 2/5.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Probabilités (p. 26), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Change l'écriture.",
+      "enonce": "Une probabilité vaut 0,25. En pourcentage, cela fait…",
+      "choix": [
+        "2,5 %",
+        "25 %",
+        "0,25 %",
+        "75 %"
+      ],
+      "reponse": "25 %",
+      "indice": "0,25 = 25 centièmes.",
+      "explication": "0,25 = 25/100 = 25 %.",
+      "verification": "0,25 × 100 = 25.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Probabilités (p. 26), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Change l'écriture.",
+      "enonce": "Une probabilité vaut 3/4. En pourcentage, cela fait…",
+      "choix": [
+        "34 %",
+        "3,4 %",
+        "75 %",
+        "60 %"
+      ],
+      "reponse": "75 %",
+      "indice": "3/4 = 3 fois 1/4, et 1/4 = 25 %.",
+      "explication": "1/4 = 25 % donc 3/4 = 3 × 25 % = 75 %.",
+      "verification": "3 × 25 = 75.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-F-013",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Probabilités (p. 26), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Relie chaque fraction à son écriture décimale.",
+      "paires": [
+        [
+          "1/2",
+          "0,5"
+        ],
+        [
+          "1/4",
+          "0,25"
+        ],
+        [
+          "1/10",
+          "0,1"
+        ],
+        [
+          "3/4",
+          "0,75"
+        ]
+      ],
+      "indice": "Pense aux moitiés, aux quarts et aux dixièmes.",
+      "explication": [
+        "1/2 = 0,5.",
+        "1/4 = 0,25.",
+        "1/10 = 0,1.",
+        "3/4 = 0,75."
+      ],
+      "verification": "1 ÷ 2 = 0,5 ; 1 ÷ 4 = 0,25 ; 1 ÷ 10 = 0,1 ; 3 ÷ 4 = 0,75.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-F-014",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Probabilités (p. 26), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Range ces probabilités de la plus petite à la plus grande.",
+      "enonce": "Probabilités : 3/4 ; 0 ; 1 ; 1/4 ; 0,5.",
+      "ordre": [
+        "0",
+        "1/4",
+        "0,5",
+        "3/4",
+        "1"
+      ],
+      "indice": "Écris-les toutes en nombres décimaux.",
+      "explication": [
+        "En décimaux : 0 ; 0,25 ; 0,5 ; 0,75 ; 1.",
+        "On range du plus petit au plus grand."
+      ],
+      "verification": "0 < 0,25 < 0,5 < 0,75 < 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-F-015",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Probabilités (p. 26), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris la probabilité en pourcentage (le nombre seulement, sans %).",
+      "enonce": "Un jeu de 52 cartes a 4 familles de 13 cartes : pique, cœur, carreau, trèfle. On tire une carte. Quelle est la probabilité de tirer un pique, en pourcentage ?",
+      "reponse": "25",
+      "reponsesAcceptees": [
+        "25"
+      ],
+      "clavier": "chiffres",
+      "indice": "Quelle part du jeu représente une famille ?",
+      "explication": [
+        "13 chances sur 52 : 13/52.",
+        "13/52 = 1/4 (car 13 × 4 = 52).",
+        "1/4 = 25 %."
+      ],
+      "verification": "13 × 4 = 52 donc 13/52 = 1/4 = 25 %.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-F-016",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Probabilités (p. 26), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris la probabilité en pourcentage (le nombre seulement, sans %).",
+      "enonce": "Une roue est partagée en 20 secteurs égaux, dont 7 verts. Quelle est la probabilité de tomber sur du vert, en pourcentage ?",
+      "reponse": "35",
+      "reponsesAcceptees": [
+        "35"
+      ],
+      "clavier": "chiffres",
+      "indice": "Passe à une fraction sur 100.",
+      "explication": [
+        "7/20 : on multiplie en haut et en bas par 5.",
+        "7/20 = 35/100 = 35 %."
+      ],
+      "verification": "7 × 5 = 35 et 20 × 5 = 100 : 35/100 = 35 %.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-F-017",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Probabilités (p. 26), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Pour un lancer de dé à 6 faces, classe chaque évènement selon sa probabilité.",
+      "bacs": [
+        "Probabilité 0",
+        "Entre 0 et 1",
+        "Probabilité 1"
+      ],
+      "cartes": [
+        {
+          "texte": "Obtenir 8",
+          "bac": "Probabilité 0"
+        },
+        {
+          "texte": "Obtenir 0",
+          "bac": "Probabilité 0"
+        },
+        {
+          "texte": "Obtenir un 6",
+          "bac": "Entre 0 et 1"
+        },
+        {
+          "texte": "Obtenir un nombre pair",
+          "bac": "Entre 0 et 1"
+        },
+        {
+          "texte": "Obtenir un nombre de 1 à 6",
+          "bac": "Probabilité 1"
+        },
+        {
+          "texte": "Obtenir un nombre plus petit que 10",
+          "bac": "Probabilité 1"
+        }
+      ],
+      "indice": "0 : jamais ; 1 : toujours ; entre les deux : parfois.",
+      "explication": "Un évènement impossible a pour probabilité 0, un évènement certain a pour probabilité 1, les autres ont une probabilité entre 0 et 1.",
+      "verification": "8 et 0 ne sont pas des faces → 0 ; « de 1 à 6 » et « plus petit que 10 » toujours vrais → 1 ; « 6 » (1/6) et « pair » (3/6) → entre 0 et 1.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-F-018",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Probabilités (p. 26), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris la probabilité en nombre décimal.",
+      "enonce": "Un sac contient 8 billes dont 6 rouges. Quelle est la probabilité de tirer une bille rouge, en nombre décimal ?",
+      "reponse": "0,75",
+      "reponsesAcceptees": [
+        "0,75"
+      ],
+      "clavier": "chiffres",
+      "indice": "6/8 se simplifie.",
+      "explication": [
+        "6/8 = 3/4.",
+        "3/4 = 0,75."
+      ],
+      "verification": "6 ÷ 8 = 0,75.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-F-019",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Probabilités (p. 26), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Plus la probabilité d'un évènement est proche de 1, plus cet évènement a de chances de se réaliser.",
+      "reponse": true,
+      "indice": "1 correspond à un évènement certain.",
+      "explication": "Vrai : 0 signifie impossible, 1 signifie certain ; plus on se rapproche de 1, plus l'évènement a de chances d'arriver.",
+      "verification": "Échelle de 0 (impossible) à 1 (certain).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P11-F-020",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-69",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Probabilités (p. 26), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Trouve le nombre de billes.",
+      "enonce": "Dans un sac de 10 billes, la probabilité de tirer une bille bleue est 0,2. Combien y a-t-il de billes bleues ?",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "0,2 = 2/10.",
+      "explication": "0,2 = 2/10 : 2 chances sur 10, donc 2 billes bleues.",
+      "verification": "0,2 × 10 = 2.",
+      "statut": "relu"
+    }
+  ]
+}
