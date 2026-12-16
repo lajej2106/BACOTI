@@ -1,0 +1,1351 @@
+{
+  "plateau": {
+    "id": "cp-sciences-les-objets-fabriques",
+    "titre": "Les objets fabriqués",
+    "niveau": "cp",
+    "matiere": "sciences",
+    "attendus": [
+      "CP-QM-13",
+      "CP-QM-14"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CP-SC-P10-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Lequel est fabriqué par des personnes ?",
+      "consigneOrale": "Lequel est fabriqué par des personnes ? Le stylo, la feuille d'arbre ou le caillou ?",
+      "choix": [
+        "🖊️ le stylo",
+        "🍃 la feuille d'arbre",
+        "🪨 le caillou"
+      ],
+      "reponse": "🖊️ le stylo",
+      "chronoSecondes": 20,
+      "indice": "Demande-toi : qui l'a fait, la nature ou des personnes ?",
+      "explication": "Le stylo est fabriqué par des personnes. La feuille et le caillou sont dans la nature.",
+      "verification": "Objet technique = obtenu par intervention des êtres humains (programme CP) : stylo fabriqué (exemple du programme) ; feuille d'arbre et caillou : nature.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Lequel n'est pas fabriqué ?",
+      "consigneOrale": "Lequel n'est pas fabriqué par des personnes ? La chaise, la branche d'arbre ou les ciseaux ?",
+      "choix": [
+        "🪑 la chaise",
+        "🌿 la branche d'arbre",
+        "✂️ les ciseaux"
+      ],
+      "reponse": "🌿 la branche d'arbre",
+      "chronoSecondes": 20,
+      "indice": "Un seul vient directement de la nature.",
+      "explication": "La branche pousse sur l'arbre : personne ne l'a fabriquée. La chaise et les ciseaux sont fabriqués.",
+      "verification": "Objet technique = obtenu par intervention des êtres humains (programme CP) : branche d'arbre = non technique (exemple du programme).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-003",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Fabriqué ou pas ? Range chaque image.",
+      "consigneOrale": "Fabriqué par des personnes ou pas ? Range chaque image dans la bonne boîte.",
+      "bacs": [
+        "Fabriqué par des personnes",
+        "Pas fabriqué par des personnes"
+      ],
+      "cartes": [
+        {
+          "texte": "🖊️ stylo",
+          "bac": "Fabriqué par des personnes"
+        },
+        {
+          "texte": "🍃 feuille d'arbre",
+          "bac": "Pas fabriqué par des personnes"
+        },
+        {
+          "texte": "📏 règle",
+          "bac": "Fabriqué par des personnes"
+        },
+        {
+          "texte": "🪨 caillou",
+          "bac": "Pas fabriqué par des personnes"
+        }
+      ],
+      "indice": "Cherche ce que des personnes ont fait.",
+      "explication": "Le stylo et la règle sont fabriqués. La feuille d'arbre et le caillou sont dans la nature.",
+      "verification": "Objet technique = obtenu par intervention des êtres humains (programme CP) : stylo, règle fabriqués ; feuille, caillou non (tri du programme : stylo, branche, feuille, gomme, règle).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-004",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Fabriqué ou pas ? Range chaque image.",
+      "consigneOrale": "Fabriqué par des personnes ou pas ? Range chaque image dans la bonne boîte.",
+      "bacs": [
+        "Fabriqué par des personnes",
+        "Pas fabriqué par des personnes"
+      ],
+      "cartes": [
+        {
+          "texte": "gomme",
+          "bac": "Fabriqué par des personnes"
+        },
+        {
+          "texte": "branche d'arbre",
+          "bac": "Pas fabriqué par des personnes"
+        },
+        {
+          "texte": "ciseaux",
+          "bac": "Fabriqué par des personnes"
+        },
+        {
+          "texte": "fleur des champs",
+          "bac": "Pas fabriqué par des personnes"
+        }
+      ],
+      "indice": "Une fleur des champs pousse toute seule.",
+      "explication": "La gomme et les ciseaux sont fabriqués. La branche et la fleur poussent dans la nature.",
+      "verification": "Objet technique = obtenu par intervention des êtres humains (programme CP) : gomme (exemple du programme), ciseaux fabriqués ; branche, fleur : nature.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-005",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Fabriqué ou pas ? Range chaque image.",
+      "consigneOrale": "Fabriqué par des personnes ou pas ? Range chaque image dans la bonne boîte.",
+      "bacs": [
+        "Fabriqué par des personnes",
+        "Pas fabriqué par des personnes"
+      ],
+      "cartes": [
+        {
+          "texte": "🎒 cartable",
+          "bac": "Fabriqué par des personnes"
+        },
+        {
+          "texte": "🚲 vélo",
+          "bac": "Fabriqué par des personnes"
+        },
+        {
+          "texte": "🛏️ lit",
+          "bac": "Fabriqué par des personnes"
+        },
+        {
+          "texte": "🌲 sapin",
+          "bac": "Pas fabriqué par des personnes"
+        },
+        {
+          "texte": "🪨 pierre",
+          "bac": "Pas fabriqué par des personnes"
+        },
+        {
+          "texte": "🍃 feuille",
+          "bac": "Pas fabriqué par des personnes"
+        }
+      ],
+      "indice": "Pense à ce qui est fait dans une usine ou un atelier.",
+      "explication": "Le cartable, le vélo et le lit sont fabriqués par des personnes. Le sapin, la pierre et la feuille sont dans la nature.",
+      "verification": "Objet technique = obtenu par intervention des êtres humains (programme CP) : cartable, vélo, lit fabriqués ; sapin, pierre, feuille : nature.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Une chaise est fabriquée par des personnes.",
+      "enonce": "🪑 Une chaise est fabriquée par des personnes.",
+      "reponse": true,
+      "chronoSecondes": 20,
+      "indice": "Qui fait les chaises ?",
+      "explication": "C'est vrai : des personnes fabriquent les chaises.",
+      "verification": "Objet technique = obtenu par intervention des êtres humains (programme CP) : chaise fabriquée.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Un caillou est fabriqué par des personnes.",
+      "enonce": "🪨 Un caillou est fabriqué par des personnes.",
+      "reponse": false,
+      "chronoSecondes": 20,
+      "indice": "Où trouve-t-on un caillou ?",
+      "explication": "C'est faux : on trouve les cailloux dans la nature. Personne ne les fabrique.",
+      "verification": "Objet technique = obtenu par intervention des êtres humains (programme CP) : caillou = nature.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Une branche d'arbre est un objet fabriqué.",
+      "enonce": "🌿 Une branche d'arbre est un objet fabriqué.",
+      "reponse": false,
+      "chronoSecondes": 20,
+      "indice": "La branche pousse sur l'arbre.",
+      "explication": "C'est faux : la branche pousse sur l'arbre. Personne ne l'a fabriquée, même si elle est dans la classe.",
+      "verification": "Objet technique = obtenu par intervention des êtres humains (programme CP) : branche d'arbre = non technique (programme).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Avec quoi fait-on une cuillère en bois ?",
+      "consigneOrale": "Avec quoi fait-on une cuillère en bois ? Avec de l'argile, de la laine ou du bois ?",
+      "choix": [
+        "de l'argile",
+        "de la laine",
+        "du bois"
+      ],
+      "reponse": "du bois",
+      "chronoSecondes": 20,
+      "indice": "Le nom de la cuillère te donne la réponse.",
+      "explication": "La cuillère en bois est faite avec du bois, qui vient de l'arbre.",
+      "verification": "Programme CP : bois brut et cuillère de cuisine (objet fabriqué directement à partir d'un matériau brut).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Avec quoi fait-on un pull en laine ?",
+      "consigneOrale": "Avec quoi fait-on un pull en laine ? Avec du bois, de l'argile ou de la laine de mouton ?",
+      "choix": [
+        "du bois",
+        "de l'argile",
+        "de la laine de mouton"
+      ],
+      "reponse": "de la laine de mouton",
+      "chronoSecondes": 20,
+      "indice": "Pense à l'animal qui a un manteau tout doux.",
+      "explication": "Le pull en laine est fait avec la laine du mouton.",
+      "verification": "Programme CP : laine de mouton et pullover.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Avec quoi fait-on une tuile ?",
+      "consigneOrale": "Avec quoi fait-on une tuile du toit ? Avec de la laine, de l'argile ou du bois ?",
+      "choix": [
+        "de la laine",
+        "de l'argile",
+        "du bois"
+      ],
+      "reponse": "de l'argile",
+      "chronoSecondes": 20,
+      "indice": "L'argile est une terre qu'on peut modeler.",
+      "explication": "La tuile est faite avec de l'argile, une terre qu'on fait cuire.",
+      "verification": "Programme CP : argile et tuile.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-012",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Relie chaque objet à ce qui sert à le fabriquer.",
+      "consigneOrale": "Relie chaque objet à ce qui sert à le fabriquer.",
+      "paires": [
+        [
+          "la cuillère en bois",
+          "le bois de l'arbre"
+        ],
+        [
+          "le pull en laine",
+          "le mouton"
+        ],
+        [
+          "la tuile",
+          "l'argile, une terre"
+        ]
+      ],
+      "indice": "Le bois vient de l'arbre ; la laine, d'un animal.",
+      "explication": "La cuillère en bois vient du bois de l'arbre, le pull vient du mouton, la tuile vient de l'argile.",
+      "verification": "Programme CP : bois et cuillère, laine de mouton et pullover, argile et tuile.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? La laine vient du mouton.",
+      "enonce": "🐑 La laine vient du mouton.",
+      "reponse": true,
+      "chronoSecondes": 20,
+      "indice": "Pense au manteau du mouton.",
+      "explication": "C'est vrai : on prend la laine du mouton pour faire des pulls.",
+      "verification": "Programme CP : laine de mouton et pullover.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-14",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Il pleut. Que prends-tu ?",
+      "consigneOrale": "Il pleut. Que prends-tu pour ne pas être mouillé ? Un parapluie, des lunettes de soleil ou un ballon ?",
+      "choix": [
+        "☂️ un parapluie",
+        "🕶️ des lunettes de soleil",
+        "⚽ un ballon"
+      ],
+      "reponse": "☂️ un parapluie",
+      "chronoSecondes": 20,
+      "indice": "Il se tient au-dessus de ta tête.",
+      "explication": "Le parapluie nous protège de la pluie.",
+      "verification": "Programme CP : s'habiller en fonction de la météo (objet technique répondant à un besoin).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-14",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Il fait très froid. Que mets-tu ?",
+      "consigneOrale": "Il fait très froid. Que mets-tu ? Des lunettes de soleil, un manteau ou un cartable ?",
+      "choix": [
+        "🕶️ des lunettes de soleil",
+        "🧥 un manteau",
+        "🎒 un cartable"
+      ],
+      "reponse": "🧥 un manteau",
+      "chronoSecondes": 20,
+      "indice": "Cherche ce qui tient chaud.",
+      "explication": "Le manteau tient chaud quand il fait froid.",
+      "verification": "Programme CP : s'habiller en fonction de la météo.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-14",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Que prends-tu pour venir à l'école ?",
+      "consigneOrale": "Que prends-tu pour venir à l'école ? Le bus, la poêle ou le lit ?",
+      "choix": [
+        "🍳 la poêle",
+        "🛏️ le lit",
+        "🚌 le bus"
+      ],
+      "reponse": "🚌 le bus",
+      "chronoSecondes": 20,
+      "indice": "Cherche ce qui roule.",
+      "explication": "Le bus nous emmène à l'école. La poêle sert à cuisiner, le lit sert à dormir.",
+      "verification": "Programme CP : comment venir à l'école (se déplacer).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-017",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CP-QM-14",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Relie chaque besoin à son objet.",
+      "consigneOrale": "Relie chaque besoin à son objet : écrire, couper, se brosser les dents et dormir.",
+      "paires": [
+        [
+          "Pour écrire",
+          "un crayon"
+        ],
+        [
+          "Pour couper",
+          "des ciseaux"
+        ],
+        [
+          "Pour se brosser les dents",
+          "une brosse à dents"
+        ],
+        [
+          "Pour dormir",
+          "un lit"
+        ]
+      ],
+      "indice": "Pense à ce que tu fais avec chaque objet.",
+      "explication": "On écrit avec un crayon, on coupe avec des ciseaux, on se brosse les dents avec une brosse à dents, on dort dans un lit.",
+      "verification": "Programme CP : objets techniques répondant à un besoin.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-018",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CP-QM-14",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Écoute. Que prend-on ?",
+      "consigneOrale": "Écoute bien la phrase. Que prend-on ? Le manteau, le parapluie ou les gants ?",
+      "choix": [
+        "🧥 le manteau",
+        "☂️ le parapluie",
+        "🧤 les gants"
+      ],
+      "texteOral": "Il pleut. Je prends mon parapluie.",
+      "langue": "fr",
+      "reponse": "☂️ le parapluie",
+      "chronoSecondes": 20,
+      "indice": "Réécoute : qu'est-ce qu'on prend ?",
+      "explication": "On prend le parapluie quand il pleut.",
+      "verification": "Programme CP : s'habiller en fonction de la météo. Texte dit : « mon parapluie ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-019",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "D'où vient le bois ?",
+      "consigneOrale": "Écoute bien la phrase. D'où vient le bois ? D'un mouton, d'un arbre ou d'un nuage ?",
+      "choix": [
+        "🐑 d'un mouton",
+        "🌳 d'un arbre",
+        "☁️ d'un nuage"
+      ],
+      "texteOral": "La chaise est en bois. Le bois vient d'un arbre.",
+      "langue": "fr",
+      "reponse": "🌳 d'un arbre",
+      "chronoSecondes": 20,
+      "indice": "Réécoute la deuxième phrase.",
+      "explication": "Le bois vient de l'arbre.",
+      "verification": "Programme CP : bois brut (arbre) et objets en bois. Texte dit : « Le bois vient d'un arbre ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-020",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Complète la phrase.",
+      "consigneOrale": "Complète la phrase. Le pull est fait avec la, blanc, du mouton. La cuillère en bois est faite avec du, blanc. Choisis parmi : laine, bois, argile.",
+      "texte": "Le pull est fait avec la ___ du mouton. La cuillère en bois est faite avec du ___.",
+      "etiquettes": [
+        "laine",
+        "bois",
+        "argile"
+      ],
+      "reponses": [
+        "laine",
+        "bois"
+      ],
+      "indice": "Le mouton donne sa laine ; la cuillère porte son matériau dans son nom.",
+      "explication": "La laine du mouton sert à faire le pull. Le bois sert à faire la cuillère en bois.",
+      "verification": "Programme CP : laine de mouton et pullover ; bois et cuillère.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Pourquoi la branche n'est-elle pas fabriquée ?",
+      "consigneOrale": "Pourquoi la branche d'arbre n'est pas un objet fabriqué ? Elle est trop petite, personne ne l'a fabriquée ou elle est en bois ?",
+      "choix": [
+        "elle est trop petite",
+        "personne ne l'a fabriquée",
+        "elle est en bois"
+      ],
+      "reponse": "personne ne l'a fabriquée",
+      "chronoSecondes": 15,
+      "indice": "La chaise est en bois aussi, et pourtant elle est fabriquée.",
+      "explication": "La branche pousse sur l'arbre : personne ne l'a fabriquée. Une chaise en bois est fabriquée, pas la branche.",
+      "verification": "Objet technique = obtenu par intervention des êtres humains (programme CP) : critère = intervention des êtres humains.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Qu'est-ce qu'un objet fabriqué ?",
+      "consigneOrale": "Qu'est-ce qu'un objet fabriqué ? Un objet qui pousse dans la nature, un objet que des personnes ont fait ou un objet qui bouge ?",
+      "choix": [
+        "un objet qui pousse dans la nature",
+        "un objet que des personnes ont fait",
+        "un objet qui bouge"
+      ],
+      "reponse": "un objet que des personnes ont fait",
+      "chronoSecondes": 15,
+      "indice": "Pense à qui le fabrique.",
+      "explication": "Un objet fabriqué est fait par des personnes. Les objets de la nature ne sont pas fabriqués.",
+      "verification": "Objet technique = obtenu par intervention des êtres humains (programme CP) : définition retenue au CP.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-B-003",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Fabriqué ou pas ? Range chaque image.",
+      "consigneOrale": "Fabriqué par des personnes ou pas ? Range chaque image dans la bonne boîte.",
+      "bacs": [
+        "Fabriqué par des personnes",
+        "Pas fabriqué par des personnes"
+      ],
+      "cartes": [
+        {
+          "texte": "la tuile",
+          "bac": "Fabriqué par des personnes"
+        },
+        {
+          "texte": "la cuillère en bois",
+          "bac": "Fabriqué par des personnes"
+        },
+        {
+          "texte": "le pull en laine",
+          "bac": "Fabriqué par des personnes"
+        },
+        {
+          "texte": "la feuille d'arbre",
+          "bac": "Pas fabriqué par des personnes"
+        },
+        {
+          "texte": "le coquillage",
+          "bac": "Pas fabriqué par des personnes"
+        },
+        {
+          "texte": "la branche",
+          "bac": "Pas fabriqué par des personnes"
+        }
+      ],
+      "indice": "Un objet de la nature n'a pas besoin de personnes pour exister.",
+      "explication": "La tuile, la cuillère et le pull sont fabriqués par des personnes. La feuille, la branche et le coquillage ne le sont pas : le coquillage est fait par un animal.",
+      "verification": "Objet technique = obtenu par intervention des êtres humains (programme CP) : tuile, cuillère, pull (exemples du programme) ; feuille, branche (programme) ; coquillage : fait par le mollusque, non fabriqué par des personnes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-B-004",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "En quoi est-ce fait ?",
+      "consigneOrale": "En quoi est-ce fait ? Range chaque image dans la bonne boîte : verre, métal ou tissu.",
+      "bacs": [
+        "Verre",
+        "Métal",
+        "Tissu"
+      ],
+      "cartes": [
+        {
+          "texte": "la vitre",
+          "bac": "Verre"
+        },
+        {
+          "texte": "le verre à boire",
+          "bac": "Verre"
+        },
+        {
+          "texte": "la casserole",
+          "bac": "Métal"
+        },
+        {
+          "texte": "la clé",
+          "bac": "Métal"
+        },
+        {
+          "texte": "le tee-shirt",
+          "bac": "Tissu"
+        },
+        {
+          "texte": "le rideau",
+          "bac": "Tissu"
+        }
+      ],
+      "indice": "Touche-les dans ta tête : dur et transparent, dur et froid, ou souple ?",
+      "explication": "La vitre et le verre à boire sont en verre. La casserole et la clé sont en métal. Le tee-shirt et le rideau sont en tissu.",
+      "verification": "Matériaux usuels : vitre et verre à boire en verre, casserole et clé en métal, tee-shirt et rideau en tissu. Programme CP : les objets fabriqués sont faits de matériaux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Avec la laine, on fabrique quoi ?",
+      "consigneOrale": "Avec la laine du mouton, on fabrique quoi ? Une tuile, un pull ou un parapluie ?",
+      "choix": [
+        "une tuile",
+        "un pull",
+        "un parapluie"
+      ],
+      "reponse": "un pull",
+      "chronoSecondes": 15,
+      "indice": "Pense à ce qui tient chaud.",
+      "explication": "Avec la laine du mouton, on fabrique des pulls.",
+      "verification": "Programme CP : laine de mouton et pullover.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Avec l'argile, on fabrique quoi ?",
+      "consigneOrale": "Avec l'argile, on fabrique quoi ? Un pull, une cuillère en bois ou une tuile ?",
+      "choix": [
+        "un pull",
+        "une cuillère en bois",
+        "une tuile"
+      ],
+      "reponse": "une tuile",
+      "chronoSecondes": 15,
+      "indice": "L'argile est une terre qu'on fait cuire. On en fait des objets pour le toit.",
+      "explication": "Avec l'argile, on fabrique des tuiles. La cuillère en bois est en bois, le pull en laine.",
+      "verification": "Programme CP : argile et tuile.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-B-007",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Relie chaque objet à sa matière.",
+      "consigneOrale": "Relie chaque objet à sa matière : le verre, le papier, le métal et le tissu.",
+      "paires": [
+        [
+          "la vitre",
+          "le verre"
+        ],
+        [
+          "le cahier",
+          "le papier"
+        ],
+        [
+          "la casserole",
+          "le métal"
+        ],
+        [
+          "le tee-shirt",
+          "le tissu"
+        ]
+      ],
+      "indice": "Pense à ce que tu sens quand tu les touches.",
+      "explication": "La vitre est en verre, le cahier en papier, la casserole en métal et le tee-shirt en tissu.",
+      "verification": "Matériaux usuels : vitre en verre, cahier en papier, casserole en métal, tee-shirt en tissu. Programme CP : objets fabriqués à partir de matériaux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-B-008",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CP-QM-14",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Relie chaque météo à son objet.",
+      "consigneOrale": "Relie chaque météo à son objet : le parapluie, le manteau et la casquette.",
+      "paires": [
+        [
+          "Quand il pleut",
+          "un parapluie"
+        ],
+        [
+          "Quand il fait très froid",
+          "un manteau"
+        ],
+        [
+          "Quand il y a beaucoup de soleil",
+          "une casquette"
+        ]
+      ],
+      "indice": "Pense à ce qui te protège.",
+      "explication": "Le parapluie protège de la pluie, le manteau du froid, la casquette du soleil.",
+      "verification": "Programme CP : s'habiller en fonction de la météo.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-B-009",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CP-QM-14",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Relie chaque moyen de transport.",
+      "consigneOrale": "Relie chaque indice à son moyen de transport.",
+      "paires": [
+        [
+          "Il roule sur des rails",
+          "le train"
+        ],
+        [
+          "Il vole dans le ciel",
+          "l'avion"
+        ],
+        [
+          "Il flotte sur l'eau",
+          "le bateau"
+        ],
+        [
+          "Il a deux roues et des pédales",
+          "le vélo"
+        ]
+      ],
+      "indice": "Pense à où chacun se déplace.",
+      "explication": "Le train roule sur des rails, l'avion vole, le bateau flotte, le vélo a deux roues et des pédales.",
+      "verification": "Programme CP : comment se déplacer (objets techniques répondant à un besoin).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-14",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "À quel besoin répond la lampe ?",
+      "consigneOrale": "À quel besoin répond la lampe ? Couper du papier, voir quand il fait nuit ou se déplacer ?",
+      "choix": [
+        "couper du papier",
+        "voir quand il fait nuit",
+        "se déplacer"
+      ],
+      "reponse": "voir quand il fait nuit",
+      "chronoSecondes": 15,
+      "indice": "Une lampe donne de la lumière.",
+      "explication": "La lampe nous aide à voir quand il fait nuit.",
+      "verification": "Programme CP : objets techniques répondant à un besoin.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-14",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "À quoi sert la brosse à dents ?",
+      "consigneOrale": "À quoi sert la brosse à dents ? À écrire, à s'habiller ou à se laver les dents ?",
+      "choix": [
+        "à écrire",
+        "à s'habiller",
+        "à se laver les dents"
+      ],
+      "reponse": "à se laver les dents",
+      "chronoSecondes": 15,
+      "indice": "Son nom te donne la réponse.",
+      "explication": "La brosse à dents sert à se laver les dents.",
+      "verification": "Programme CP : objets techniques répondant à un besoin.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-14",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Que mets-tu aux pieds ?",
+      "consigneOrale": "Il y a des flaques partout. Que mets-tu aux pieds pour ne pas être mouillé ? Des pantoufles, des bottes de pluie ou des tongs ?",
+      "choix": [
+        "des pantoufles",
+        "des bottes de pluie",
+        "des tongs"
+      ],
+      "reponse": "des bottes de pluie",
+      "chronoSecondes": 15,
+      "indice": "Elles sont faites pour la pluie.",
+      "explication": "Les bottes de pluie gardent les pieds au sec dans les flaques.",
+      "verification": "Programme CP : s'habiller en fonction de la météo.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Une voiture est un objet fabriqué par des personnes.",
+      "enonce": "🚗 Une voiture est un objet fabriqué par des personnes.",
+      "reponse": true,
+      "chronoSecondes": 15,
+      "indice": "Où fabrique-t-on les voitures ?",
+      "explication": "C'est vrai : des personnes fabriquent les voitures.",
+      "verification": "Objet technique = obtenu par intervention des êtres humains (programme CP) : voiture fabriquée.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-B-014",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Une feuille d'arbre tombée dans la cour est un objet fabriqué.",
+      "enonce": "🍃 Une feuille d'arbre tombée dans la cour est un objet fabriqué.",
+      "reponse": false,
+      "chronoSecondes": 15,
+      "indice": "Qui a fait la feuille ?",
+      "explication": "C'est faux : la feuille pousse sur l'arbre. Personne ne l'a fabriquée.",
+      "verification": "Objet technique = obtenu par intervention des êtres humains (programme CP) : feuille d'arbre = non technique (programme).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-B-015",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Une plume d'oiseau est un objet fabriqué.",
+      "enonce": "🪶 Une plume d'oiseau est un objet fabriqué.",
+      "reponse": false,
+      "chronoSecondes": 15,
+      "indice": "Qui fait pousser les plumes ?",
+      "explication": "C'est faux : la plume pousse sur l'oiseau. Personne ne l'a fabriquée.",
+      "verification": "Objet technique = obtenu par intervention des êtres humains (programme CP) : plume d'oiseau = nature.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-B-016",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Pour fabriquer un pull en laine, on utilise la laine du mouton.",
+      "enonce": "🐑 Pour fabriquer un pull en laine, on utilise la laine du mouton.",
+      "reponse": true,
+      "chronoSecondes": 15,
+      "indice": "Pense au mouton.",
+      "explication": "C'est vrai : on utilise la laine du mouton pour faire le pull.",
+      "verification": "Programme CP : laine de mouton et pullover.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-14",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? Le vélo permet de se déplacer.",
+      "enonce": "🚲 Le vélo permet de se déplacer.",
+      "reponse": true,
+      "chronoSecondes": 15,
+      "indice": "Que fais-tu avec ses pédales ?",
+      "explication": "C'est vrai : le vélo répond au besoin de se déplacer.",
+      "verification": "Programme CP : comment se déplacer (objets techniques).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-B-018",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Dans l'ordre de fabrication.",
+      "consigneOrale": "Range dans l'ordre de fabrication : le mouton, la laine, le pull.",
+      "ordre": [
+        "🐑 le mouton",
+        "🧶 la laine",
+        "le pull"
+      ],
+      "indice": "On commence par l'animal.",
+      "explication": "On part du mouton, on prend sa laine, puis on fabrique le pull.",
+      "verification": "Programme CP : transformation d'un matériau brut (laine de mouton) en objet (pullover).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-B-019",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Dans l'ordre de fabrication.",
+      "consigneOrale": "Range dans l'ordre de fabrication : l'arbre, le bois, la chaise.",
+      "ordre": [
+        "🌳 l'arbre",
+        "🪵 le bois",
+        "🪑 la chaise"
+      ],
+      "indice": "On commence par ce qui pousse.",
+      "explication": "On part de l'arbre, on prend son bois, puis on fabrique la chaise.",
+      "verification": "Programme CP : transformation d'un matériau brut (bois) en objet.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-B-020",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CP-QM-14",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours préparatoire, « Les objets techniques au coeur de la société »",
+      "consigne": "Écoute. Que met-on au soleil ?",
+      "consigneOrale": "Écoute bien la phrase. Que met-on quand il y a du soleil ? Le parapluie, la casquette ou les bottes ?",
+      "choix": [
+        "☂️ le parapluie",
+        "🧢 la casquette",
+        "les bottes"
+      ],
+      "texteOral": "Quand il y a du soleil, je mets ma casquette. Quand il pleut, je prends mon parapluie.",
+      "langue": "fr",
+      "reponse": "🧢 la casquette",
+      "chronoSecondes": 15,
+      "indice": "Réécoute la première phrase.",
+      "explication": "On met la casquette quand il y a du soleil. Le parapluie, c'est pour la pluie.",
+      "verification": "Programme CP : s'habiller en fonction de la météo. Texte dit : « Quand il y a du soleil, je mets ma casquette ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-F-001",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « Les objets techniques au coeur de la société »",
+      "notionSuperieure": "CE1",
+      "consigne": "Avec ou sans électricité ?",
+      "consigneOrale": "Notion de CE1. Avec ou sans électricité ? Range chaque image dans la bonne boîte.",
+      "bacs": [
+        "Marche avec l'électricité",
+        "Marche sans électricité"
+      ],
+      "cartes": [
+        {
+          "texte": "💻 ordinateur",
+          "bac": "Marche avec l'électricité"
+        },
+        {
+          "texte": "🔦 lampe torche à piles",
+          "bac": "Marche avec l'électricité"
+        },
+        {
+          "texte": "fouet de cuisine à main",
+          "bac": "Marche sans électricité"
+        },
+        {
+          "texte": "👓 lunettes",
+          "bac": "Marche sans électricité"
+        }
+      ],
+      "indice": "Cherche ce qui a besoin d'une prise ou de piles.",
+      "explication": "L'ordinateur et la lampe torche à piles ont besoin d'électricité. Le fouet à main et les lunettes n'en ont pas besoin.",
+      "verification": "Programme CE1 : trier des objets selon l'utilisation d'une source d'énergie électrique (lampe torche, fouet manuel, ordinateur, lunettes).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-F-002",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « Les objets techniques au coeur de la société »",
+      "notionSuperieure": "CE1",
+      "consigne": "Avec ou sans électricité ?",
+      "consigneOrale": "Notion de CE1. Avec ou sans électricité ? Range chaque image dans la bonne boîte.",
+      "bacs": [
+        "Marche avec l'électricité",
+        "Marche sans électricité"
+      ],
+      "cartes": [
+        {
+          "texte": "le grille-pain",
+          "bac": "Marche avec l'électricité"
+        },
+        {
+          "texte": "le réfrigérateur",
+          "bac": "Marche avec l'électricité"
+        },
+        {
+          "texte": "le balai",
+          "bac": "Marche sans électricité"
+        },
+        {
+          "texte": "le tournevis",
+          "bac": "Marche sans électricité"
+        }
+      ],
+      "indice": "Cherche ce qu'on branche.",
+      "explication": "Le grille-pain et le réfrigérateur sont branchés. Le balai et le tournevis marchent avec la force de la main.",
+      "verification": "Programme CE1 : objets selon l'utilisation ou non de l'énergie électrique (tournevis manuel cité).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « Les objets techniques au coeur de la société »",
+      "notionSuperieure": "CE1",
+      "consigne": "Lequel marche avec l'électricité ?",
+      "consigneOrale": "Notion de CE1. Lequel marche avec l'électricité ? Le marteau, l'ordinateur ou la cuillère ?",
+      "choix": [
+        "🔨 le marteau",
+        "💻 l'ordinateur",
+        "🥄 la cuillère"
+      ],
+      "reponse": "💻 l'ordinateur",
+      "chronoSecondes": 10,
+      "indice": "On le branche, ou il a une batterie.",
+      "explication": "L'ordinateur marche avec l'électricité. Le marteau et la cuillère non.",
+      "verification": "Programme CE1 : ordinateur = objet à énergie électrique.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « Les objets techniques au coeur de la société »",
+      "notionSuperieure": "CE1",
+      "consigne": "Lequel marche sans électricité ?",
+      "consigneOrale": "Notion de CE1. Lequel marche sans électricité ? L'ordinateur, la lampe torche à piles ou les lunettes ?",
+      "choix": [
+        "💻 l'ordinateur",
+        "🔦 la lampe torche à piles",
+        "👓 les lunettes"
+      ],
+      "reponse": "👓 les lunettes",
+      "chronoSecondes": 10,
+      "indice": "Un seul n'a ni pile ni prise.",
+      "explication": "Les lunettes n'ont pas besoin d'électricité.",
+      "verification": "Programme CE1 : lunettes citées comme objet sans énergie électrique.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « Les objets techniques au coeur de la société »",
+      "notionSuperieure": "CE1",
+      "consigne": "Pourquoi un batteur électrique est-il pratique ?",
+      "consigneOrale": "Notion de CE1. Pourquoi un batteur électrique est-il pratique ? Il sert à écrire, on bouge moins le bras ou il pousse dans la nature ?",
+      "choix": [
+        "il sert à écrire",
+        "on bouge moins le bras",
+        "il pousse dans la nature"
+      ],
+      "reponse": "on bouge moins le bras",
+      "chronoSecondes": 10,
+      "indice": "Compare avec le fouet à main.",
+      "explication": "Avec le batteur électrique, c'est l'électricité qui travaille : on se fatigue moins.",
+      "verification": "Programme CE1 : l'énergie électrique rend souvent l'utilisation plus confortable ou efficace (batteur électrique et manuel).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-F-006",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « Les objets techniques au coeur de la société »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Notion de CE1. Vrai ou faux ? Une lampe torche à piles marche avec l'électricité.",
+      "enonce": "🔦 Une lampe torche à piles marche avec l'électricité.",
+      "reponse": true,
+      "chronoSecondes": 10,
+      "indice": "Les piles donnent l'énergie.",
+      "explication": "C'est vrai : la pile donne l'électricité à l'ampoule de la lampe.",
+      "verification": "Programme CE1 : lampe torche, objet à énergie électrique ; pile = générateur.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-F-007",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « Les objets techniques au coeur de la société »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Notion de CE1. Vrai ou faux ? Un fouet de cuisine à main marche avec l'électricité.",
+      "enonce": "Un fouet de cuisine à main marche avec l'électricité.",
+      "reponse": false,
+      "chronoSecondes": 10,
+      "indice": "On le tient et on le tourne avec la main.",
+      "explication": "C'est faux : on fait bouger le fouet avec la main.",
+      "verification": "Programme CE1 : fouet manuel = sans énergie électrique.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « L'électricité »",
+      "notionSuperieure": "CE1",
+      "consigne": "Que faut-il pour allumer une ampoule ?",
+      "consigneOrale": "Notion de CE1. Que faut-il pour allumer une ampoule ? Un caillou, un crayon ou une pile et des fils ?",
+      "choix": [
+        "un caillou",
+        "un crayon",
+        "une pile et des fils"
+      ],
+      "reponse": "une pile et des fils",
+      "chronoSecondes": 10,
+      "indice": "Il faut de l'énergie et un chemin pour elle.",
+      "explication": "Pour allumer l'ampoule, il faut une pile et des fils pour relier l'ampoule à la pile.",
+      "verification": "Programme CE1 : circuit à une boucle : pile, câbles, ampoule.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « L'électricité »",
+      "notionSuperieure": "CE1",
+      "consigne": "À quoi sert l'interrupteur ?",
+      "consigneOrale": "Notion de CE1. À quoi sert l'interrupteur ? À écrire, à couper du papier ou à allumer et éteindre ?",
+      "choix": [
+        "à écrire",
+        "à couper du papier",
+        "à allumer et éteindre"
+      ],
+      "reponse": "à allumer et éteindre",
+      "chronoSecondes": 10,
+      "indice": "Tu appuies dessus pour la lumière.",
+      "explication": "L'interrupteur ouvre ou ferme le circuit : il allume ou éteint l'ampoule.",
+      "verification": "Programme CE1 : circuit avec un interrupteur ; circuit ouvert ou fermé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-F-010",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « L'électricité »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Notion de CE1. Vrai ou faux ? Si le circuit est fermé, l'ampoule s'allume.",
+      "enonce": "💡 Si le circuit est fermé, l'ampoule s'allume.",
+      "reponse": true,
+      "chronoSecondes": 10,
+      "indice": "Fermé veut dire que le chemin est complet.",
+      "explication": "C'est vrai : quand le circuit est fermé, le courant passe et l'ampoule s'allume.",
+      "verification": "Programme CE1 : prédire si l'ampoule s'allume (circuit fermé) ou reste éteinte (ouvert).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-F-011",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « L'électricité »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Notion de CE1. Vrai ou faux ? Si le circuit est ouvert, l'ampoule s'allume.",
+      "enonce": "💡 Si le circuit est ouvert, l'ampoule s'allume.",
+      "reponse": false,
+      "chronoSecondes": 10,
+      "indice": "Ouvert veut dire que le chemin est coupé.",
+      "explication": "C'est faux : quand le circuit est ouvert, le courant ne passe pas et l'ampoule reste éteinte.",
+      "verification": "Programme CE1 : circuit ouvert, ampoule éteinte.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-F-012",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « L'électricité »",
+      "notionSuperieure": "CE1",
+      "consigne": "Relie chaque pièce à son rôle.",
+      "consigneOrale": "Notion de CE1. Relie chaque pièce à son rôle : la pile, l'interrupteur, l'ampoule et les fils.",
+      "paires": [
+        [
+          "la pile",
+          "donne l'énergie électrique"
+        ],
+        [
+          "l'interrupteur",
+          "ouvre ou ferme le circuit"
+        ],
+        [
+          "l'ampoule",
+          "donne de la lumière"
+        ],
+        [
+          "les fils",
+          "relient les pièces"
+        ]
+      ],
+      "indice": "Pense à ce que fait chaque pièce.",
+      "explication": "La pile donne l'énergie, l'interrupteur ouvre ou ferme le circuit, l'ampoule éclaire, les fils relient les pièces.",
+      "verification": "Programme CE1 : pile (générateur), interrupteur, ampoule (récepteur), câbles ; identifier les composants et leurs fonctions.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-F-013",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « L'électricité »",
+      "notionSuperieure": "CE1",
+      "consigne": "Complète la phrase.",
+      "consigneOrale": "Notion de CE1. Complète la phrase. L'ampoule s'allume quand le circuit est, blanc. Elle reste éteinte quand il est, blanc. Choisis parmi : fermé, ouvert, grand.",
+      "texte": "L'ampoule s'allume quand le circuit est ___. Elle reste éteinte quand il est ___.",
+      "etiquettes": [
+        "fermé",
+        "ouvert",
+        "grand"
+      ],
+      "reponses": [
+        "fermé",
+        "ouvert"
+      ],
+      "indice": "Pense au chemin du courant : complet ou coupé.",
+      "explication": "Circuit fermé : l'ampoule s'allume. Circuit ouvert : elle reste éteinte.",
+      "verification": "Programme CE1 : circuit ouvert ou fermé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-14",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « Les objets techniques au coeur de la société »",
+      "notionSuperieure": "CE1",
+      "consigne": "Que fait le robot ?",
+      "consigneOrale": "Notion de CE1. Un robot reçoit la consigne avancer. Que fait-il ? Il dort, il avance ou il se met à voler ?",
+      "choix": [
+        "il dort",
+        "il avance",
+        "il se met à voler"
+      ],
+      "reponse": "il avance",
+      "chronoSecondes": 10,
+      "indice": "Le mot de la consigne dit la réponse.",
+      "explication": "Quand on lui dit « avancer », le robot avance tout droit.",
+      "verification": "Programme CE1 : commander un robot avec des consignes simples (avancer, pivoter).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-14",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « Les objets techniques au coeur de la société »",
+      "notionSuperieure": "CE1",
+      "consigne": "Quelle est sa dernière action ?",
+      "consigneOrale": "Notion de CE1. Un robot reçoit : avancer, avancer, pivoter à droite. Quelle est la dernière chose qu'il fait ? Il avance, il pivote à droite ou il recule ?",
+      "choix": [
+        "il avance",
+        "il pivote à droite",
+        "il recule"
+      ],
+      "reponse": "il pivote à droite",
+      "chronoSecondes": 10,
+      "indice": "Regarde le dernier ordre.",
+      "explication": "Le robot exécute les ordres dans l'ordre : le dernier est pivoter à droite.",
+      "verification": "Programme CE1 : programmer un déplacement (avancer, pivoter) ; les consignes se suivent dans l'ordre.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-F-016",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-13",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « Les objets techniques au coeur de la société »",
+      "notionSuperieure": "CE1",
+      "consigne": "À quoi sert la coque du casque ?",
+      "consigneOrale": "Notion de CE1. Sur un casque de vélo, à quoi sert la coque rigide ? À écrire, à couper ou à protéger la tête ?",
+      "choix": [
+        "à écrire",
+        "à couper",
+        "à protéger la tête"
+      ],
+      "reponse": "à protéger la tête",
+      "chronoSecondes": 10,
+      "indice": "Elle est dure.",
+      "explication": "La coque rigide protège la tête en cas de choc.",
+      "verification": "Programme CE1 : casque de vélo, coque rigide pour protéger la tête.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-021",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-14",
+      "source": "Règle de sécurité usuelle de la vie courante (prévention des accidents électriques de l'enfant, EDF « Sécurité électrique enfant », particulier.edf.fr) ; le programme de sciences ne la cite pas",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vrai ou faux ? On peut mettre son doigt dans une prise.",
+      "enonce": "🔌 On peut mettre son doigt dans une prise.",
+      "reponse": false,
+      "chronoSecondes": 20,
+      "indice": "Pense à ce qui peut te faire très mal.",
+      "explication": "C'est faux : le courant de la prise peut blesser gravement. On n'y met jamais rien.",
+      "verification": "Règle de sécurité usuelle : ne jamais mettre le doigt ni un objet dans une prise de courant (EDF, sécurité électrique de l'enfant).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-N-022",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-14",
+      "source": "Règle de sécurité usuelle de la vie courante (prévention des accidents électriques de l'enfant, EDF « Sécurité électrique enfant », particulier.edf.fr) ; le programme de sciences ne la cite pas",
+      "consigne": "Que fait-on avec une prise ?",
+      "consigneOrale": "Tu vois une prise de courant. Que fais-tu ? Tu mets ton doigt, tu n'y mets rien ou tu mets un crayon ?",
+      "choix": [
+        "je mets mon doigt",
+        "je n'y mets rien",
+        "je mets un crayon"
+      ],
+      "reponse": "je n'y mets rien",
+      "chronoSecondes": 20,
+      "indice": "Une prise, ça se respecte : demande à un adulte.",
+      "explication": "On ne met jamais rien dans une prise : le courant peut blesser.",
+      "verification": "Règle de sécurité usuelle : ne jamais mettre le doigt ni un objet dans une prise de courant (EDF, sécurité électrique de l'enfant).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-SC-P10-F-017",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-14",
+      "source": "Programme de sciences et technologie du cycle 2, arrêté du 5-6-2026, BO n° 24 du 11-6-2026, annexe 1, Cours élémentaire première année, « Les objets techniques au coeur de la société »",
+      "notionSuperieure": "CE1",
+      "consigne": "Que fait le robot ?",
+      "consigneOrale": "Notion de CE1. Un robot reçoit la consigne pivoter. Que fait-il ? Il tourne sur place, il saute ou il s'éteint ?",
+      "choix": [
+        "il saute",
+        "il tourne sur place",
+        "il s'éteint"
+      ],
+      "reponse": "il tourne sur place",
+      "chronoSecondes": 10,
+      "indice": "Pivoter, comme une porte sur ses gonds.",
+      "explication": "Quand on lui dit « pivoter », le robot tourne sur place pour changer de direction.",
+      "verification": "Programme CE1 : commander un robot avec des consignes simples (avancer, pivoter).",
+      "statut": "relu"
+    }
+  ]
+}
