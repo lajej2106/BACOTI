@@ -1,0 +1,1315 @@
+{
+  "plateau": {
+    "id": "cm2-maths-operations-posees",
+    "titre": "Opérations posées, parenthèses, estimation",
+    "niveau": "cm2",
+    "matiere": "maths",
+    "attendus": [
+      "CM2-MA-31",
+      "CM2-MA-32",
+      "CM2-MA-33",
+      "CM2-MA-34"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-MA-P06-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-31",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la meilleure estimation.",
+      "enonce": "Environ combien font 198 × 5 ?",
+      "choix": [
+        "100",
+        "1 000",
+        "10 000",
+        "10"
+      ],
+      "reponse": "1 000",
+      "chronoSecondes": 15,
+      "indice": "Remplace 198 par un nombre rond proche.",
+      "explication": [
+        "198 est proche de 200.",
+        "200 × 5 = 1 000."
+      ],
+      "verification": "200 × 5 = 1 000 ; le calcul exact donne 990, très proche de 1 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-31",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la meilleure estimation.",
+      "enonce": "Environ combien font 4 987 + 3 015 ?",
+      "choix": [
+        "800",
+        "8 000",
+        "80 000",
+        "80"
+      ],
+      "reponse": "8 000",
+      "chronoSecondes": 15,
+      "indice": "Arrondis chaque nombre au millier le plus proche.",
+      "explication": [
+        "4 987 est proche de 5 000.",
+        "3 015 est proche de 3 000.",
+        "5 000 + 3 000 = 8 000."
+      ],
+      "verification": "5 000 + 3 000 = 8 000 ; exact : 4 987 + 3 015 = 8 002.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-31",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la meilleure estimation.",
+      "enonce": "Environ combien font 61 × 29 ?",
+      "choix": [
+        "180",
+        "1 800",
+        "18 000",
+        "18"
+      ],
+      "reponse": "1 800",
+      "chronoSecondes": 15,
+      "indice": "Remplace 61 par 60 et 29 par 30.",
+      "explication": [
+        "61 est proche de 60 et 29 est proche de 30.",
+        "60 × 30 = 1 800."
+      ],
+      "verification": "60 × 30 = 1 800 ; exact : 61 × 29 = 1 769.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-31",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la meilleure estimation.",
+      "enonce": "Environ combien font 8 112 ÷ 4 ?",
+      "choix": [
+        "20",
+        "200",
+        "2 000",
+        "20 000"
+      ],
+      "reponse": "2 000",
+      "chronoSecondes": 15,
+      "indice": "Remplace 8 112 par 8 000, puis partage en 4.",
+      "explication": [
+        "8 112 est proche de 8 000.",
+        "8 000 ÷ 4 = 2 000."
+      ],
+      "verification": "8 000 ÷ 4 = 2 000 ; exact : 8 112 ÷ 4 = 2 028.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-N-005",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-32",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "5 × (12 + 8) = ?",
+      "reponse": "100",
+      "reponsesAcceptees": [
+        "100"
+      ],
+      "clavier": "chiffres",
+      "indice": "Commence par ce qui est entre parenthèses.",
+      "explication": [
+        "Les parenthèses d'abord : 12 + 8 = 20.",
+        "Puis 5 × 20 = 100."
+      ],
+      "verification": "12 + 8 = 20 ; 5 × 20 = 100.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-N-006",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-32",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "(35 − 15) ÷ 4 = ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule d'abord la parenthèse.",
+      "explication": [
+        "Les parenthèses d'abord : 35 − 15 = 20.",
+        "Puis 20 ÷ 4 = 5."
+      ],
+      "verification": "35 − 15 = 20 ; 20 ÷ 4 = 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-N-007",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-32",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "(9 + 6) × 7 = ?",
+      "reponse": "105",
+      "reponsesAcceptees": [
+        "105"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne 9 et 6 avant de multiplier.",
+      "explication": [
+        "Les parenthèses d'abord : 9 + 6 = 15.",
+        "Puis 15 × 7 = 105."
+      ],
+      "verification": "9 + 6 = 15 ; 15 × 7 = 105 (10 × 7 + 5 × 7 = 70 + 35).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-32",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "48 − (12 + 6) = ?",
+      "choix": [
+        "30",
+        "42",
+        "54",
+        "66"
+      ],
+      "reponse": "30",
+      "indice": "Calcule d'abord ce qui est entre parenthèses.",
+      "explication": [
+        "Les parenthèses d'abord : 12 + 6 = 18.",
+        "Puis 48 − 18 = 30.",
+        "Attention : 48 − 12 + 6 = 42 est un autre calcul."
+      ],
+      "verification": "12 + 6 = 18 ; 48 − 18 = 30.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-N-009",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-32",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "(6 + 4) × 3 = 18",
+      "reponse": false,
+      "chronoSecondes": 15,
+      "indice": "Fais d'abord la parenthèse, puis multiplie.",
+      "explication": "Faux : 6 + 4 = 10, puis 10 × 3 = 30. Le résultat 18 vient de 6 + (4 × 3).",
+      "verification": "6 + 4 = 10 ; 10 × 3 = 30, pas 18.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-N-010",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-33",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "12,4 × 6 = ?",
+      "reponse": "74,4",
+      "reponsesAcceptees": [
+        "74,4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule 124 × 6, puis place la virgule : 12,4 a un chiffre après la virgule.",
+      "explication": [
+        "124 × 6 = 744.",
+        "12,4 a un chiffre après la virgule : le résultat aussi.",
+        "12,4 × 6 = 74,4."
+      ],
+      "verification": "124 × 6 = 744 ; un chiffre après la virgule : 74,4. Contrôle : 12 × 6 = 72, un peu plus.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-N-011",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-33",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "6,3 × 15 = ?",
+      "reponse": "94,5",
+      "reponsesAcceptees": [
+        "94,5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule 63 × 15, puis place la virgule.",
+      "explication": [
+        "63 × 15 = 945.",
+        "6,3 a un chiffre après la virgule : 94,5."
+      ],
+      "verification": "63 × 15 = 945 ; un chiffre après la virgule : 94,5. Contrôle : 6 × 15 = 90, un peu plus.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-N-012",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-33",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "8,12 × 5 = ?",
+      "reponse": "40,6",
+      "reponsesAcceptees": [
+        "40,6",
+        "40,60"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule 812 × 5, puis place la virgule.",
+      "explication": [
+        "812 × 5 = 4 060.",
+        "8,12 a deux chiffres après la virgule : 40,60.",
+        "40,60 s'écrit aussi 40,6."
+      ],
+      "verification": "812 × 5 = 4 060 ; deux chiffres après la virgule : 40,60 = 40,6. Contrôle : 8 × 5 = 40.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-33",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "3,6 × 7 = ?",
+      "choix": [
+        "252",
+        "25,2",
+        "2,52",
+        "21,42"
+      ],
+      "reponse": "25,2",
+      "indice": "Calcule 36 × 7, puis place la virgule.",
+      "explication": [
+        "36 × 7 = 252.",
+        "3,6 a un chiffre après la virgule : 25,2."
+      ],
+      "verification": "36 × 7 = 252 ; un chiffre après la virgule : 25,2. Contrôle : 4 × 7 = 28, un peu moins.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-N-014",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-33",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "2,5 × 6 = 15",
+      "reponse": true,
+      "chronoSecondes": 15,
+      "indice": "Calcule 25 × 6, puis place la virgule.",
+      "explication": "Vrai : 25 × 6 = 150 ; un chiffre après la virgule : 15,0, c'est-à-dire 15.",
+      "verification": "2 × 6 = 12 ; 0,5 × 6 = 3 ; 12 + 3 = 15.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-N-015",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "785 ÷ 4 = ?",
+      "reponse": "196,25",
+      "reponsesAcceptees": [
+        "196,25"
+      ],
+      "clavier": "chiffres",
+      "indice": "Divise 785 par 4 : le reste 1 se partage en dixièmes, puis en centièmes.",
+      "explication": [
+        "4 × 196 = 784, il reste 1.",
+        "1 = 10 dixièmes : 10 ÷ 4 = 2 dixièmes, il reste 2 dixièmes.",
+        "2 dixièmes = 20 centièmes : 20 ÷ 4 = 5 centièmes.",
+        "Le quotient est 196,25."
+      ],
+      "verification": "4 × 196,25 = 784 + 1 = 785.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-N-016",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "7 854 ÷ 8 = ?",
+      "reponse": "981,75",
+      "reponsesAcceptees": [
+        "981,75"
+      ],
+      "clavier": "chiffres",
+      "indice": "Divise, puis continue après la virgule avec le reste.",
+      "explication": [
+        "8 × 981 = 7 848, il reste 6.",
+        "6 ÷ 8 = 0,75.",
+        "Le quotient est 981,75."
+      ],
+      "verification": "8 × 981 = 7 848 ; 7 854 − 7 848 = 6 ; 6 ÷ 8 = 0,75 ; 8 × 981,75 = 7 854.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-N-017",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "126 ÷ 5 = ?",
+      "reponse": "25,2",
+      "reponsesAcceptees": [
+        "25,2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Après 25, il reste 1 : coupe-le en dixièmes.",
+      "explication": [
+        "5 × 25 = 125, il reste 1.",
+        "1 = 10 dixièmes : 10 ÷ 5 = 2 dixièmes.",
+        "Le quotient est 25,2."
+      ],
+      "verification": "5 × 25,2 = 125 + 1 = 126.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-N-018",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "3 405 ÷ 6 = ?",
+      "reponse": "567,5",
+      "reponsesAcceptees": [
+        "567,5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Divise 3 405 par 6, puis partage le reste en dixièmes.",
+      "explication": [
+        "6 × 567 = 3 402, il reste 3.",
+        "3 = 30 dixièmes : 30 ÷ 6 = 5 dixièmes.",
+        "Le quotient est 567,5."
+      ],
+      "verification": "6 × 567,5 = 3 402 + 3 = 3 405.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "53 ÷ 2 = ?",
+      "choix": [
+        "26,1",
+        "26,5",
+        "25,5",
+        "26,05"
+      ],
+      "reponse": "26,5",
+      "indice": "Après 26, il reste 1 : combien de dixièmes dans 1 ?",
+      "explication": [
+        "2 × 26 = 52, il reste 1.",
+        "1 = 10 dixièmes : 10 ÷ 2 = 5 dixièmes.",
+        "Le quotient est 26,5."
+      ],
+      "verification": "2 × 26,5 = 53. Attention : le reste 1 ne s'écrit pas « ,1 ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-N-020",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "150 ÷ 8 = 18,75",
+      "reponse": true,
+      "indice": "Calcule 8 × 18, puis partage le reste.",
+      "explication": "Vrai : 8 × 18 = 144, il reste 6 ; 6 ÷ 8 = 0,75.",
+      "verification": "8 × 18,75 = 144 + 6 = 150.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-31",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la meilleure estimation.",
+      "enonce": "Environ combien font 4,9 × 98 ?",
+      "choix": [
+        "5",
+        "50",
+        "500",
+        "5 000"
+      ],
+      "reponse": "500",
+      "chronoSecondes": 7,
+      "indice": "Remplace 4,9 par 5 et 98 par 100.",
+      "explication": [
+        "4,9 est proche de 5 et 98 est proche de 100.",
+        "5 × 100 = 500."
+      ],
+      "verification": "5 × 100 = 500 ; exact : 4,9 × 98 = 480,2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-31",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la meilleure estimation.",
+      "enonce": "Environ combien font 19 876 ÷ 21 ?",
+      "choix": [
+        "10",
+        "100",
+        "1 000",
+        "10 000"
+      ],
+      "reponse": "1 000",
+      "indice": "Remplace 19 876 par 20 000 et 21 par 20.",
+      "explication": [
+        "19 876 est proche de 20 000 et 21 est proche de 20.",
+        "20 000 ÷ 20 = 1 000."
+      ],
+      "verification": "20 000 ÷ 20 = 1 000 ; exact : 19 876 ÷ 21 est un peu moins de 947.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-31",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la meilleure estimation.",
+      "enonce": "Environ combien font 3 021 × 49 ?",
+      "choix": [
+        "1 500",
+        "15 000",
+        "150 000",
+        "1 500 000"
+      ],
+      "reponse": "150 000",
+      "chronoSecondes": 7,
+      "indice": "Remplace 3 021 par 3 000 et 49 par 50.",
+      "explication": [
+        "3 021 est proche de 3 000 et 49 est proche de 50.",
+        "3 000 × 50 = 150 000."
+      ],
+      "verification": "3 000 × 50 = 150 000 ; exact : 3 021 × 49 = 148 029.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-B-004",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-31",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la meilleure estimation.",
+      "enonce": "Environ combien font 0,52 × 398 ?",
+      "choix": [
+        "2",
+        "20",
+        "200",
+        "2 000"
+      ],
+      "reponse": "200",
+      "indice": "Remplace 0,52 par 0,5 (la moitié) et 398 par 400.",
+      "explication": [
+        "0,52 est proche de 0,5 et 398 est proche de 400.",
+        "La moitié de 400 est 200."
+      ],
+      "verification": "0,5 × 400 = 200 ; exact : 0,52 × 398 = 206,96.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-B-005",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-31",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pour estimer 9,8 × 4,1, on peut calculer 10 × 4.",
+      "reponse": true,
+      "chronoSecondes": 7,
+      "indice": "Compare 9,8 à 10 et 4,1 à 4.",
+      "explication": "Vrai : 9,8 est proche de 10 et 4,1 est proche de 4. On estime 10 × 4 = 40.",
+      "verification": "10 × 4 = 40 ; exact : 9,8 × 4,1 = 40,18.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-32",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "37 − (3 × (14 − 6)) = ?",
+      "reponse": "13",
+      "reponsesAcceptees": [
+        "13"
+      ],
+      "clavier": "chiffres",
+      "indice": "Commence par la parenthèse la plus à l'intérieur.",
+      "explication": [
+        "La parenthèse la plus intérieure : 14 − 6 = 8.",
+        "Puis 3 × 8 = 24.",
+        "Enfin 37 − 24 = 13."
+      ],
+      "verification": "14 − 6 = 8 ; 3 × 8 = 24 ; 37 − 24 = 13.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-32",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "(15 − 7) × (6 + 3) = ?",
+      "reponse": "72",
+      "reponsesAcceptees": [
+        "72"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule chacune des deux parenthèses, puis multiplie.",
+      "explication": [
+        "15 − 7 = 8.",
+        "6 + 3 = 9.",
+        "8 × 9 = 72."
+      ],
+      "verification": "8 × 9 = 72.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-32",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "((8 + 4) × 5) − 20 = ?",
+      "reponse": "40",
+      "reponsesAcceptees": [
+        "40"
+      ],
+      "clavier": "chiffres",
+      "indice": "Commence par 8 + 4.",
+      "explication": [
+        "8 + 4 = 12.",
+        "12 × 5 = 60.",
+        "60 − 20 = 40."
+      ],
+      "verification": "8 + 4 = 12 ; 12 × 5 = 60 ; 60 − 20 = 40.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-32",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "50 − (6 × (3 + 2)) = ?",
+      "choix": [
+        "20",
+        "34",
+        "220",
+        "80"
+      ],
+      "reponse": "20",
+      "indice": "Commence par 3 + 2, puis fais la multiplication.",
+      "explication": [
+        "3 + 2 = 5.",
+        "6 × 5 = 30.",
+        "50 − 30 = 20."
+      ],
+      "verification": "3 + 2 = 5 ; 6 × 5 = 30 ; 50 − 30 = 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-B-010",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-32",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "2 × (10 − (4 + 1)) = 10",
+      "reponse": true,
+      "chronoSecondes": 7,
+      "indice": "Commence par 4 + 1.",
+      "explication": "Vrai : 4 + 1 = 5 ; 10 − 5 = 5 ; 2 × 5 = 10.",
+      "verification": "4 + 1 = 5 ; 10 − 5 = 5 ; 2 × 5 = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-B-011",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-33",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "8,76 × 208 = ?",
+      "reponse": "1822,08",
+      "reponsesAcceptees": [
+        "1822,08"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule 876 × 208, puis place la virgule : 8,76 a deux chiffres après la virgule.",
+      "explication": [
+        "876 × 208 = 182 208.",
+        "8,76 a deux chiffres après la virgule.",
+        "Le résultat est 1 822,08."
+      ],
+      "verification": "876 × 208 = 876 × 200 + 876 × 8 = 175 200 + 7 008 = 182 208 ; deux chiffres après la virgule : 1 822,08.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-B-012",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-33",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "4,35 × 312 = ?",
+      "reponse": "1357,2",
+      "reponsesAcceptees": [
+        "1357,2",
+        "1357,20"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule 435 × 312, puis place la virgule.",
+      "explication": [
+        "435 × 312 = 135 720.",
+        "4,35 a deux chiffres après la virgule : 1 357,20.",
+        "1 357,20 s'écrit aussi 1 357,2."
+      ],
+      "verification": "435 × 312 = 130 500 + 5 220 = 135 720 ; deux chiffres après la virgule : 1 357,20 = 1 357,2. Contrôle : 4 × 312 = 1 248, un peu plus.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-B-013",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-33",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "6,07 × 405 = ?",
+      "reponse": "2458,35",
+      "reponsesAcceptees": [
+        "2458,35"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule 607 × 405, puis place la virgule.",
+      "explication": [
+        "607 × 405 = 245 835.",
+        "6,07 a deux chiffres après la virgule.",
+        "Le résultat est 2 458,35."
+      ],
+      "verification": "607 × 405 = 242 800 + 3 035 = 245 835 ; deux chiffres après la virgule : 2 458,35. Contrôle : 6 × 405 = 2 430.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-33",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Sachant que 436 × 27 = 11 772, combien font 4,36 × 27 ?",
+      "choix": [
+        "1 177,2",
+        "117,72",
+        "11,772",
+        "11 772"
+      ],
+      "reponse": "117,72",
+      "indice": "Combien de chiffres y a-t-il après la virgule dans 4,36 ?",
+      "explication": [
+        "4,36 a deux chiffres après la virgule.",
+        "Le résultat a donc deux chiffres après la virgule.",
+        "4,36 × 27 = 117,72."
+      ],
+      "verification": "436 × 27 = 11 772 ; deux chiffres après la virgule : 117,72. Contrôle : 4 × 27 = 108.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-B-015",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-33",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "3,05 × 400 = 122",
+      "reponse": false,
+      "indice": "Calcule 305 × 400, puis place la virgule.",
+      "explication": "Faux : 305 × 400 = 122 000 ; deux chiffres après la virgule : 1 220. Le résultat est 1 220.",
+      "verification": "3 × 400 = 1 200 ; 0,05 × 400 = 20 ; 1 200 + 20 = 1 220.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-B-016",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "148,2 ÷ 5 = ?",
+      "reponse": "29,64",
+      "reponsesAcceptees": [
+        "29,64"
+      ],
+      "clavier": "chiffres",
+      "indice": "Divise 148,2 par 5 ; place la virgule dans le quotient quand tu passes aux dixièmes.",
+      "explication": [
+        "5 × 29 = 145, il reste 3,2.",
+        "3,2 = 32 dixièmes : 32 ÷ 5 = 6 dixièmes, il reste 2 dixièmes.",
+        "2 dixièmes = 20 centièmes : 20 ÷ 5 = 4 centièmes.",
+        "Le quotient est 29,64."
+      ],
+      "verification": "5 × 29,64 = 148,2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "986,3 ÷ 5 = ?",
+      "choix": [
+        "19,726",
+        "197,26",
+        "197,6",
+        "1 972,6"
+      ],
+      "reponse": "197,26",
+      "indice": "Estime d'abord : 1 000 ÷ 5 = 200.",
+      "explication": [
+        "5 × 197 = 985, il reste 1,3.",
+        "1,3 = 13 dixièmes : 13 ÷ 5 = 2 dixièmes, il reste 3 dixièmes.",
+        "3 dixièmes = 30 centièmes : 30 ÷ 5 = 6 centièmes.",
+        "Le quotient est 197,26."
+      ],
+      "verification": "5 × 197,26 = 986,3.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-B-018",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "73,2 ÷ 8 = ?",
+      "reponse": "9,15",
+      "reponsesAcceptees": [
+        "9,15"
+      ],
+      "clavier": "chiffres",
+      "indice": "Divise 73,2 par 8 : 8 × 9 = 72.",
+      "explication": [
+        "8 × 9 = 72, il reste 1,2.",
+        "1,2 = 12 dixièmes : 12 ÷ 8 = 1 dixième, il reste 4 dixièmes.",
+        "4 dixièmes = 40 centièmes : 40 ÷ 8 = 5 centièmes.",
+        "Le quotient est 9,15."
+      ],
+      "verification": "8 × 9,15 = 73,2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "25,8 ÷ 4 = ?",
+      "reponse": "6,45",
+      "reponsesAcceptees": [
+        "6,45"
+      ],
+      "clavier": "chiffres",
+      "indice": "Divise 25,8 par 4 : 4 × 6 = 24.",
+      "explication": [
+        "4 × 6 = 24, il reste 1,8.",
+        "1,8 = 18 dixièmes : 18 ÷ 4 = 4 dixièmes, il reste 2 dixièmes.",
+        "2 dixièmes = 20 centièmes : 20 ÷ 4 = 5 centièmes.",
+        "Le quotient est 6,45."
+      ],
+      "verification": "4 × 6,45 = 25,8.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-B-020",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, CM2, Quatre opérations (p. 11), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "148,2 ÷ 5 = 2,964",
+      "reponse": false,
+      "chronoSecondes": 7,
+      "indice": "Estime : 150 ÷ 5 = 30.",
+      "explication": "Faux : 148,2 ÷ 5 est proche de 150 ÷ 5 = 30. Le quotient est 29,64.",
+      "verification": "5 × 29,64 = 148,2 ; 5 × 2,964 = 14,82, pas 148,2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-F-001",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-33",
+      "source": "Programme de mathématiques du cycle 3, 6e, Les nombres entiers et décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Calcule.",
+      "enonce": "0,3 × 0,2 = ?",
+      "reponse": "0,06",
+      "reponsesAcceptees": [
+        "0,06"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule 3 × 2, puis compte les chiffres après la virgule dans les deux nombres.",
+      "explication": [
+        "3 × 2 = 6.",
+        "0,3 et 0,2 ont chacun un chiffre après la virgule : 2 chiffres au total.",
+        "0,3 × 0,2 = 0,06."
+      ],
+      "verification": "3 dixièmes × 2 dixièmes = 6 centièmes = 0,06.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-33",
+      "source": "Programme de mathématiques du cycle 3, 6e, Les nombres entiers et décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Calcule.",
+      "enonce": "1,6 × 2,5 = ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule 16 × 25, puis place la virgule.",
+      "explication": [
+        "16 × 25 = 400.",
+        "Deux chiffres après la virgule en tout : 4,00.",
+        "Le résultat est 4."
+      ],
+      "verification": "16 × 25 = 400 ; deux chiffres après la virgule : 4,00 = 4. Contrôle : 1,6 × 2,5 ≈ 2 × 2 = 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-33",
+      "source": "Programme de mathématiques du cycle 3, 6e, Les nombres entiers et décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Calcule.",
+      "enonce": "2,5 × 1,2 = ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule 25 × 12, puis place la virgule.",
+      "explication": [
+        "25 × 12 = 300.",
+        "Deux chiffres après la virgule en tout : 3,00.",
+        "Le résultat est 3."
+      ],
+      "verification": "25 × 12 = 300 ; deux chiffres après la virgule : 3,00 = 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-33",
+      "source": "Programme de mathématiques du cycle 3, 6e, Les nombres entiers et décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Calcule.",
+      "enonce": "0,4 × 0,25 = ?",
+      "reponse": "0,1",
+      "reponsesAcceptees": [
+        "0,1",
+        "0,10"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule 4 × 25, puis compte les chiffres après la virgule.",
+      "explication": [
+        "4 × 25 = 100.",
+        "0,4 a un chiffre après la virgule, 0,25 en a deux : 3 au total.",
+        "0,100 s'écrit aussi 0,1."
+      ],
+      "verification": "4 × 25 = 100 ; trois chiffres après la virgule : 0,100 = 0,1. Contrôle : 0,25 = un quart ; un quart de 0,4 = 0,1.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-33",
+      "source": "Programme de mathématiques du cycle 3, 6e, Les nombres entiers et décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Calcule.",
+      "enonce": "3,2 × 4,5 = ?",
+      "reponse": "14,4",
+      "reponsesAcceptees": [
+        "14,4",
+        "14,40"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule 32 × 45, puis place la virgule.",
+      "explication": [
+        "32 × 45 = 1 440.",
+        "Deux chiffres après la virgule en tout : 14,40.",
+        "14,40 s'écrit aussi 14,4."
+      ],
+      "verification": "32 × 45 = 1 440 ; deux chiffres après la virgule : 14,40 = 14,4. Contrôle : 3 × 4,5 = 13,5, un peu plus.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-F-006",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-33",
+      "source": "Programme de mathématiques du cycle 3, 6e, Les nombres entiers et décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Calcule.",
+      "enonce": "12,5 × 0,8 = ?",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule 125 × 8, puis place la virgule.",
+      "explication": [
+        "125 × 8 = 1 000.",
+        "Deux chiffres après la virgule en tout : 10,00.",
+        "Le résultat est 10."
+      ],
+      "verification": "125 × 8 = 1 000 ; deux chiffres après la virgule : 10,00 = 10. Contrôle : 0,8 de 12,5 ; 12,5 × 8 = 100, divisé par 10 = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-33",
+      "source": "Programme de mathématiques du cycle 3, 6e, Les nombres entiers et décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "0,6 × 0,7 = ?",
+      "choix": [
+        "4,2",
+        "0,42",
+        "0,042",
+        "1,3"
+      ],
+      "reponse": "0,42",
+      "indice": "Calcule 6 × 7, puis compte les chiffres après la virgule.",
+      "explication": [
+        "6 × 7 = 42.",
+        "Deux chiffres après la virgule en tout : 0,42."
+      ],
+      "verification": "6 dixièmes × 7 dixièmes = 42 centièmes = 0,42 ; 0,6 + 0,7 = 1,3 est une addition.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-33",
+      "source": "Programme de mathématiques du cycle 3, 6e, Les nombres entiers et décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "2,4 × 1,5 = ?",
+      "choix": [
+        "36",
+        "3,6",
+        "0,36",
+        "3,9"
+      ],
+      "reponse": "3,6",
+      "indice": "Calcule 24 × 15, puis place la virgule.",
+      "explication": [
+        "24 × 15 = 360.",
+        "Deux chiffres après la virgule en tout : 3,60.",
+        "3,60 s'écrit aussi 3,6."
+      ],
+      "verification": "24 × 15 = 360 ; deux chiffres après la virgule : 3,60 = 3,6. Contrôle : 2,4 × 1,5 ≈ 2 × 2 = 4 ; 3,6 est proche.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-33",
+      "source": "Programme de mathématiques du cycle 3, 6e, Les nombres entiers et décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "0,5 × 0,5 = 0,25",
+      "reponse": true,
+      "indice": "La moitié de 0,5, c'est combien ?",
+      "explication": "Vrai : 5 × 5 = 25 ; deux chiffres après la virgule : 0,25. C'est aussi la moitié de 0,5.",
+      "verification": "5 × 5 = 25 ; 0,5 × 0,5 = 0,25.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-F-010",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-33",
+      "source": "Programme de mathématiques du cycle 3, 6e, Les nombres entiers et décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "3,4 × 0,2 = 6,8",
+      "reponse": false,
+      "indice": "Calcule 34 × 2, puis compte les chiffres après la virgule.",
+      "explication": "Faux : 34 × 2 = 68 ; deux chiffres après la virgule en tout : 0,68.",
+      "verification": "34 × 2 = 68 ; 3,4 × 0,2 = 0,68. Contrôle : 0,2 est un cinquième ; 3,4 ÷ 5 = 0,68.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-F-011",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, 6e, Les nombres entiers et décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Pose la division euclidienne.",
+      "enonce": "Quel est le quotient de la division euclidienne de 725 par 12 ?",
+      "reponse": "60",
+      "reponsesAcceptees": [
+        "60"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche le plus grand multiple de 12 qui ne dépasse pas 725.",
+      "explication": [
+        "12 × 60 = 720, et 12 × 61 = 732 dépasse 725.",
+        "Le quotient est 60 et le reste est 5."
+      ],
+      "verification": "12 × 60 + 5 = 725 avec 5 < 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-F-012",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, 6e, Les nombres entiers et décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Pose la division euclidienne.",
+      "enonce": "Quel est le reste de la division euclidienne de 1 000 par 15 ?",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "indice": "Trouve le plus grand multiple de 15 qui ne dépasse pas 1 000.",
+      "explication": [
+        "15 × 66 = 990, et 15 × 67 = 1 005 dépasse 1 000.",
+        "1 000 − 990 = 10.",
+        "Le reste est 10."
+      ],
+      "verification": "15 × 66 + 10 = 990 + 10 = 1 000 avec 10 < 15.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-F-013",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, 6e, Les nombres entiers et décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Pose la division euclidienne.",
+      "enonce": "Quel est le quotient de la division euclidienne de 523 par 25 ?",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "indice": "Combien de fois 25 dans 523 ? Pense à 25 × 20.",
+      "explication": [
+        "25 × 20 = 500, et 25 × 21 = 525 dépasse 523.",
+        "Le quotient est 20 et le reste est 23."
+      ],
+      "verification": "25 × 20 + 23 = 523 avec 23 < 25.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-F-014",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, 6e, Les nombres entiers et décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Pose la division euclidienne.",
+      "enonce": "Quel est le reste de la division euclidienne de 4 380 par 32 ?",
+      "reponse": "28",
+      "reponsesAcceptees": [
+        "28"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche le plus grand multiple de 32 qui ne dépasse pas 4 380.",
+      "explication": [
+        "32 × 136 = 4 352, et 32 × 137 = 4 384 dépasse 4 380.",
+        "4 380 − 4 352 = 28.",
+        "Le reste est 28."
+      ],
+      "verification": "32 × 136 + 28 = 4 352 + 28 = 4 380 avec 28 < 32.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-F-015",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, 6e, Les nombres entiers et décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Pose la division euclidienne.",
+      "enonce": "Quel est le quotient de la division euclidienne de 1 234 par 45 ?",
+      "reponse": "27",
+      "reponsesAcceptees": [
+        "27"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pense à 45 × 30 = 1 350 : c'est trop grand.",
+      "explication": [
+        "45 × 27 = 1 215, et 45 × 28 = 1 260 dépasse 1 234.",
+        "Le quotient est 27 et le reste est 19."
+      ],
+      "verification": "45 × 27 + 19 = 1 215 + 19 = 1 234 avec 19 < 45.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-F-016",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, 6e, Les nombres entiers et décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Arrondis au centième.",
+      "enonce": "Donne la valeur arrondie au centième de 10 ÷ 3.",
+      "reponse": "3,33",
+      "reponsesAcceptees": [
+        "3,33"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le quotient s'écrit 3,3333... : regarde le chiffre des millièmes.",
+      "explication": [
+        "10 ÷ 3 = 3,3333...",
+        "Au centième : 3,33 (le chiffre suivant est 3, on garde 3,33)."
+      ],
+      "verification": "3 × 3,33 = 9,99 ; 3 × 3,34 = 10,02 ; 10 est plus près de 9,99 : 3,33.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-F-017",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, 6e, Les nombres entiers et décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Arrondis au dixième.",
+      "enonce": "Donne la valeur arrondie au dixième de 2 ÷ 3.",
+      "reponse": "0,7",
+      "reponsesAcceptees": [
+        "0,7"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le quotient s'écrit 0,666... : regarde le chiffre des centièmes.",
+      "explication": [
+        "2 ÷ 3 = 0,6666...",
+        "Le chiffre des centièmes est 6 : on passe au dixième suivant.",
+        "La valeur arrondie au dixième est 0,7."
+      ],
+      "verification": "0,6 < 0,666... < 0,7 ; 0,666... est plus près de 0,7.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-F-018",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, 6e, Les nombres entiers et décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle est la valeur arrondie au centième de 7 ÷ 6 ?",
+      "choix": [
+        "1,16",
+        "1,17",
+        "1,2",
+        "1,1"
+      ],
+      "reponse": "1,17",
+      "indice": "Le quotient s'écrit 1,1666... : regarde le chiffre des millièmes.",
+      "explication": [
+        "7 ÷ 6 = 1,1666...",
+        "Le chiffre des millièmes est 6 : on arrondit au centième supérieur.",
+        "1,16 est une valeur tronquée, pas arrondie."
+      ],
+      "verification": "1,16 < 1,1666... < 1,17 ; 1,1666... est plus près de 1,17.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-F-019",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, 6e, Les nombres entiers et décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La division euclidienne de 100 par 13 donne un quotient 7 et un reste 10.",
+      "reponse": false,
+      "indice": "Calcule 13 × 7 + 10.",
+      "explication": "Faux : 13 × 7 = 91 et 100 − 91 = 9. Le reste est 9.",
+      "verification": "13 × 7 + 9 = 91 + 9 = 100 ; 13 × 7 + 10 = 101.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P06-F-020",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-34",
+      "source": "Programme de mathématiques du cycle 3, 6e, Les nombres entiers et décimaux (p. 14), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel est le reste de la division euclidienne de 350 par 40 ?",
+      "choix": [
+        "30",
+        "8",
+        "3",
+        "38"
+      ],
+      "reponse": "30",
+      "indice": "Cherche le plus grand multiple de 40 qui ne dépasse pas 350.",
+      "explication": [
+        "40 × 8 = 320, et 40 × 9 = 360 dépasse 350.",
+        "350 − 320 = 30.",
+        "Le reste est 30 ; 8 est le quotient."
+      ],
+      "verification": "40 × 8 + 30 = 350 avec 30 < 40.",
+      "statut": "relu"
+    }
+  ]
+}
