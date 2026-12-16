@@ -1,0 +1,1245 @@
+{
+  "plateau": {
+    "id": "cm2-sciences-techno-peser-mesurer-melanger",
+    "titre": "Peser, mesurer, mélanger",
+    "niveau": "cm2",
+    "matiere": "sciences-techno",
+    "attendus": [
+      "CM2-ST-05",
+      "CM2-ST-06",
+      "CM2-ST-07",
+      "CM2-ST-08",
+      "CM2-ST-09",
+      "CM2-ST-10",
+      "CM2-ST-11"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-ST-P02-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-05",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Sur une balance à plateaux, le plateau de gauche descend et celui de droite monte. Que peut-on dire ?",
+      "indice": "Le plateau le plus chargé est celui qui descend.",
+      "explication": "Le plateau qui descend porte l'objet de plus grande masse : ici, celui de gauche.",
+      "verification": "Balance à plateaux : plateau qui descend = masse la plus grande ; équilibre = masses égales.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "L'objet de gauche a une masse plus grande",
+        "L'objet de droite a une masse plus grande",
+        "Les deux objets ont la même masse"
+      ],
+      "reponse": "L'objet de gauche a une masse plus grande"
+    },
+    {
+      "id": "CM2-ST-P02-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-05",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Quand une balance à plateaux est en équilibre, les deux objets posés dessus ont la même masse.",
+      "indice": "Pense à une balançoire où les deux enfants sont aussi lourds l'un que l'autre.",
+      "explication": "Vrai : les deux plateaux restent à la même hauteur seulement si les deux masses sont égales.",
+      "verification": "Équilibre d'une balance à plateaux = masses égales.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P02-N-003",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-ST-05",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume »",
+      "consigne": "Range ces objets de la masse la plus petite à la masse la plus grande.",
+      "indice": "Pense à ce que tu peux soulever d'une seule main, puis à ce qu'il faut un moteur pour déplacer.",
+      "explication": "Un grain de riz pèse moins d'1 g, une pomme environ 150 g, un cartable plein quelques kilogrammes, une voiture environ 1 000 kg.",
+      "verification": "Ordres de grandeur : riz < 1 g ; pomme ≈ 150 g ; cartable ≈ 5 kg ; voiture ≈ 1 000 kg.",
+      "statut": "relu",
+      "ordre": [
+        "un grain de riz",
+        "une pomme",
+        "un cartable plein",
+        "une voiture"
+      ]
+    },
+    {
+      "id": "CM2-ST-P02-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-06",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que fait-on en « tarant » une balance sur laquelle on a posé un récipient vide ?",
+      "indice": "Le mot « tare » désigne la masse du récipient vide.",
+      "explication": "Avec la tare, la balance affiche zéro avec le récipient dessus : on lit ensuite seulement la masse de ce qu'on verse.",
+      "verification": "Tarer = remettre l'affichage à 0 avec le récipient posé ; la lecture suivante est celle du contenu seul.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "On remet l'affichage à zéro pour ne pas compter la masse du récipient",
+        "On règle l'heure de la balance",
+        "On pèse le récipient deux fois"
+      ],
+      "reponse": "On remet l'affichage à zéro pour ne pas compter la masse du récipient"
+    },
+    {
+      "id": "CM2-ST-P02-N-005",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-ST-06",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume »",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "Un bol vide a une masse de 120 g. Rempli de farine, le bol et la farine ont une masse de 370 g. Quelle est la masse de la farine, en grammes ?",
+      "indice": "Retire la masse du bol de la masse totale.",
+      "explication": "370 g − 120 g = 250 g. La farine pèse 250 g.",
+      "verification": "370 − 120 = 250.",
+      "statut": "relu",
+      "reponse": "250",
+      "reponsesAcceptees": [
+        "250"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-N-006",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-ST-06",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume »",
+      "consigne": "Remets dans l'ordre les étapes pour peser un liquide avec une balance.",
+      "indice": "On tare avant de verser le liquide.",
+      "explication": "On pose le récipient, on tare, on verse le liquide, puis on lit : la balance affiche seulement la masse du liquide.",
+      "verification": "Tare faite avant le versement : affichage = masse du liquide seul.",
+      "statut": "relu",
+      "ordre": [
+        "Poser le récipient vide sur la balance",
+        "Appuyer sur la touche « tare » pour afficher zéro",
+        "Verser le liquide dans le récipient",
+        "Lire la masse affichée"
+      ]
+    },
+    {
+      "id": "CM2-ST-P02-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-06",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel instrument sert à mesurer la masse d'un liquide ou d'un solide ?",
+      "indice": "L'éprouvette mesure un autre type de grandeur.",
+      "explication": "On mesure une masse avec une balance. L'éprouvette graduée mesure un volume, le thermomètre une température, le chronomètre une durée.",
+      "verification": "Masse → balance ; volume → éprouvette ; température → thermomètre ; durée → chronomètre.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "Une balance",
+        "Une éprouvette graduée",
+        "Un thermomètre",
+        "Un chronomètre"
+      ],
+      "reponse": "Une balance"
+    },
+    {
+      "id": "CM2-ST-P02-N-008",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-ST-07",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume »",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "3 kg = … g",
+      "indice": "1 kg vaut 1 000 g, pas 100 g.",
+      "explication": "1 kg = 1 000 g, donc 3 kg = 3 × 1 000 g = 3 000 g.",
+      "verification": "3 × 1 000 = 3000.",
+      "statut": "relu",
+      "reponse": "3000",
+      "reponsesAcceptees": [
+        "3000"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-ST-07",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume »",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "2 t = … kg",
+      "indice": "Une tonne, c'est 1 000 kilogrammes.",
+      "explication": "1 t = 1 000 kg, donc 2 t = 2 000 kg.",
+      "verification": "2 × 1 000 = 2000.",
+      "statut": "relu",
+      "reponse": "2000",
+      "reponsesAcceptees": [
+        "2000"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-N-010",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-ST-07",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume »",
+      "consigne": "Relie chaque masse à la même masse écrite autrement.",
+      "indice": "1 t = 1 000 kg ; 1 q = 100 kg ; 1 kg = 1 000 g ; 1 g = 1 000 mg.",
+      "explication": "4 kg = 4 000 g ; 2 t = 2 000 kg ; 3 q = 300 kg ; 5 000 mg = 5 g.",
+      "verification": "4×1000=4000 ; 2×1000=2000 ; 3×100=300 ; 5000÷1000=5.",
+      "statut": "relu",
+      "paires": [
+        [
+          "4 kg",
+          "4000 g"
+        ],
+        [
+          "2 t",
+          "2000 kg"
+        ],
+        [
+          "3 q",
+          "300 kg"
+        ],
+        [
+          "5000 mg",
+          "5 g"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P02-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-07",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un quintal (1 q) est égal à…",
+      "indice": "Une tonne contient dix quintaux.",
+      "explication": "1 q = 100 kg. Comme 1 t = 1 000 kg, une tonne contient 10 quintaux.",
+      "verification": "1000 ÷ 10 = 100 : 1 q = 100 kg.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "10 kg",
+        "100 kg",
+        "1 000 kg"
+      ],
+      "reponse": "100 kg"
+    },
+    {
+      "id": "CM2-ST-P02-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-08",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel instrument sert à mesurer le volume d'un liquide ?",
+      "indice": "Il porte des graduations en millilitres (mL).",
+      "explication": "L'éprouvette graduée donne le volume d'un liquide, en millilitres.",
+      "verification": "Volume d'un liquide → éprouvette graduée (mL).",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "Une éprouvette graduée",
+        "Une balance",
+        "Un thermomètre"
+      ],
+      "reponse": "Une éprouvette graduée"
+    },
+    {
+      "id": "CM2-ST-P02-N-013",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-08",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pour mesurer le volume d'un caillou, on peut le plonger dans l'eau d'une éprouvette graduée et regarder de combien le niveau monte.",
+      "indice": "Le caillou prend de la place dans l'eau et pousse l'eau vers le haut.",
+      "explication": "Vrai : le niveau de l'eau monte d'autant que le volume du caillou. C'est la mesure par déplacement de liquide.",
+      "verification": "Volume du solide = niveau final − niveau initial.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P02-N-014",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-ST-08",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume »",
+      "consigne": "Remets dans l'ordre les étapes pour mesurer le volume d'un caillou.",
+      "indice": "On lit le niveau avant et après avoir plongé le caillou.",
+      "explication": "On lit le niveau de départ, on plonge le caillou, on lit le nouveau niveau, puis on calcule la différence : c'est le volume du caillou.",
+      "verification": "Méthode par déplacement : V = niveau après − niveau avant.",
+      "statut": "relu",
+      "ordre": [
+        "Verser de l'eau dans l'éprouvette et lire le niveau",
+        "Plonger le caillou dans l'eau",
+        "Lire le nouveau niveau de l'eau",
+        "Calculer la différence entre les deux niveaux"
+      ]
+    },
+    {
+      "id": "CM2-ST-P02-N-015",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-ST-09",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Mélanges »",
+      "consigne": "Quelle technique sépare chaque mélange : tamisage, décantation ou filtration ?",
+      "indice": "Tamiser : passoire à trous. Décanter : on laisse reposer. Filtrer : on utilise un filtre.",
+      "explication": "Le tamis sépare des solides de tailles différentes ; la décantation laisse le dépôt tomber au fond ; la filtration retient les solides dans un filtre.",
+      "verification": "Tamisage : mélange de solides ; décantation : repos puis dépôt ; filtration : solide retenu par un filtre.",
+      "statut": "relu",
+      "bacs": [
+        "Tamisage",
+        "Décantation",
+        "Filtration"
+      ],
+      "cartes": [
+        {
+          "texte": "des graviers mélangés à du sable fin",
+          "bac": "Tamisage"
+        },
+        {
+          "texte": "des gros cailloux mélangés à du sable",
+          "bac": "Tamisage"
+        },
+        {
+          "texte": "de l'eau boueuse qu'on laisse reposer : la terre tombe au fond",
+          "bac": "Décantation"
+        },
+        {
+          "texte": "du sable et de l'eau qu'on laisse reposer avant de verser l'eau",
+          "bac": "Décantation"
+        },
+        {
+          "texte": "de l'eau et du café moulu qu'on verse dans un filtre en papier",
+          "bac": "Filtration"
+        },
+        {
+          "texte": "du sable et de l'eau qu'on verse dans un filtre en papier",
+          "bac": "Filtration"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P02-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-09",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Mélanges »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Tu laisses de l'eau boueuse au repos. La terre se dépose au fond, puis tu verses doucement l'eau claire. Comment s'appelle cette technique ?",
+      "indice": "Il n'y a ni filtre ni tamis.",
+      "explication": "Laisser le dépôt tomber au fond, puis verser le liquide, c'est décanter.",
+      "verification": "Décantation = dépôt au repos, puis liquide versé sans le dépôt.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "La décantation",
+        "La filtration",
+        "Le tamisage"
+      ],
+      "reponse": "La décantation"
+    },
+    {
+      "id": "CM2-ST-P02-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-09",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Mélanges »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un filtre à café retient la poudre de café et laisse passer l'eau : c'est une filtration.",
+      "indice": "Le café moulu reste dans le filtre.",
+      "explication": "Vrai : le filtre retient le solide (le café moulu) et laisse passer le liquide.",
+      "verification": "Filtration = séparer un solide d'un liquide avec un filtre.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P02-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-ST-10",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Mélanges »",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Du sel est dissous dans de l'eau. Comment récupérer le sel ?",
+      "indice": "L'eau s'en va dans l'air, le sel reste.",
+      "explication": "Quand l'eau s'évapore, le sel reste dans le récipient.",
+      "verification": "Sel dissous : traverse le filtre et le tamis ; récupéré par évaporation.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "choix": [
+        "En faisant évaporer l'eau",
+        "En filtrant avec un filtre en papier",
+        "En tamisant avec une passoire"
+      ],
+      "reponse": "En faisant évaporer l'eau"
+    },
+    {
+      "id": "CM2-ST-P02-N-019",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-10",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Mélanges »",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Quand le sucre est dissous dans l'eau, il a complètement disparu.",
+      "indice": "Que reste-t-il dans le récipient quand toute l'eau s'est évaporée ?",
+      "explication": "Faux : le sucre est toujours là, mais en morceaux trop petits pour être vus. On peut le retrouver en faisant évaporer l'eau.",
+      "verification": "Le sucre dissous se retrouve après évaporation de l'eau.",
+      "chronoSecondes": 15,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P02-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-ST-11",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Mélanges »",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "Tu verses 15 g de sucre dans 200 g d'eau et tu le dissous. Quelle est la masse de l'eau sucrée, en grammes ?",
+      "indice": "La masse totale se conserve : le sucre ne disparaît pas.",
+      "explication": "Dissoudre le sucre ne change pas la masse totale : 200 g + 15 g = 215 g.",
+      "verification": "200 + 15 = 215 ; conservation de la masse.",
+      "statut": "relu",
+      "reponse": "215",
+      "reponsesAcceptees": [
+        "215"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-07",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume » (prolongement proposé par le PO)",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "2,5 t = … kg",
+      "indice": "Multiplie par 1 000.",
+      "explication": "2,5 t = 2,5 × 1 000 kg = 2 500 kg.",
+      "verification": "2,5 × 1000 = 2500.",
+      "statut": "relu",
+      "reponse": "2500",
+      "reponsesAcceptees": [
+        "2500"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-07",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume » (prolongement proposé par le PO)",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "0,75 kg = … g",
+      "indice": "Multiplie par 1 000.",
+      "explication": "0,75 kg = 0,75 × 1 000 g = 750 g.",
+      "verification": "0,75 × 1000 = 750.",
+      "statut": "relu",
+      "reponse": "750",
+      "reponsesAcceptees": [
+        "750"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-07",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume » (prolongement proposé par le PO)",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "1250 mg = … g (écris le nombre avec une virgule)",
+      "indice": "1 g = 1 000 mg : divise par 1 000.",
+      "explication": "1 250 mg = 1 250 ÷ 1 000 g = 1,25 g.",
+      "verification": "1250 ÷ 1000 = 1,25.",
+      "statut": "relu",
+      "reponse": "1,25",
+      "reponsesAcceptees": [
+        "1,25"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-07",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume » (prolongement proposé par le PO)",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "4,2 kg = … g",
+      "indice": "Multiplie par 1 000.",
+      "explication": "4,2 kg = 4,2 × 1 000 g = 4 200 g.",
+      "verification": "4,2 × 1000 = 4200.",
+      "statut": "relu",
+      "reponse": "4200",
+      "reponsesAcceptees": [
+        "4200"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-07",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume » (prolongement proposé par le PO)",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "350 g = … kg (écris le nombre avec une virgule)",
+      "indice": "1 kg = 1 000 g : divise par 1 000.",
+      "explication": "350 g = 350 ÷ 1 000 kg = 0,35 kg.",
+      "verification": "350 ÷ 1000 = 0,35.",
+      "statut": "relu",
+      "reponse": "0,35",
+      "reponsesAcceptees": [
+        "0,35"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-07",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume » (prolongement proposé par le PO)",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "1,5 q = … kg",
+      "indice": "1 q = 100 kg.",
+      "explication": "1,5 q = 1,5 × 100 kg = 150 kg.",
+      "verification": "1,5 × 100 = 150.",
+      "statut": "relu",
+      "reponse": "150",
+      "reponsesAcceptees": [
+        "150"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-07",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume » (prolongement proposé par le PO)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "0,5 t est égal à…",
+      "indice": "0,5 t, c'est une demi-tonne.",
+      "explication": "Une demi-tonne = 1 000 kg ÷ 2 = 500 kg.",
+      "verification": "0,5 × 1000 = 500.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "50 kg",
+        "500 kg",
+        "5 000 kg"
+      ],
+      "reponse": "500 kg"
+    },
+    {
+      "id": "CM2-ST-P02-B-008",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-ST-07",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume » (prolongement proposé par le PO)",
+      "consigne": "Relie chaque masse à la même masse écrite autrement.",
+      "indice": "Multiplie ou divise par 1 000 (ou par 100 pour le quintal).",
+      "explication": "1,5 kg = 1 500 g ; 2,5 q = 250 kg ; 0,4 t = 400 kg ; 2 500 mg = 2,5 g.",
+      "verification": "1,5×1000=1500 ; 2,5×100=250 ; 0,4×1000=400 ; 2500÷1000=2,5.",
+      "statut": "relu",
+      "paires": [
+        [
+          "1,5 kg",
+          "1500 g"
+        ],
+        [
+          "2,5 q",
+          "250 kg"
+        ],
+        [
+          "0,4 t",
+          "400 kg"
+        ],
+        [
+          "2500 mg",
+          "2,5 g"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P02-B-009",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-ST-07",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume » (prolongement proposé par le PO)",
+      "consigne": "Range ces masses de la plus petite à la plus grande.",
+      "indice": "Écris-les toutes en grammes.",
+      "explication": "900 mg = 0,9 g ; 2 g ; 0,05 kg = 50 g ; 1 kg = 1 000 g. Ordre : 0,9 g < 2 g < 50 g < 1 000 g.",
+      "verification": "900÷1000=0,9 ; 0,05×1000=50 ; 1×1000=1000.",
+      "statut": "relu",
+      "ordre": [
+        "900 mg",
+        "2 g",
+        "0,05 kg",
+        "1 kg"
+      ]
+    },
+    {
+      "id": "CM2-ST-P02-B-010",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-08",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume » (prolongement proposé par le PO)",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "Dans une éprouvette, l'eau monte à 50 mL. Tu plonges un caillou : l'eau monte à 65 mL. Quel est le volume du caillou, en mL ?",
+      "indice": "Ce n'est pas la lecture finale : calcule de combien l'eau a monté.",
+      "explication": "Le caillou fait monter l'eau de 65 − 50 = 15 mL : son volume est de 15 mL.",
+      "verification": "65 − 50 = 15.",
+      "statut": "relu",
+      "reponse": "15",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-B-011",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-08",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume » (prolongement proposé par le PO)",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "Une éprouvette contient 120 mL d'eau. On y plonge un morceau de métal : le niveau atteint 168 mL. Quel est le volume du morceau, en mL ?",
+      "indice": "Calcule la montée du niveau.",
+      "explication": "168 − 120 = 48 : le morceau de métal a un volume de 48 mL.",
+      "verification": "168 − 120 = 48.",
+      "statut": "relu",
+      "reponse": "48",
+      "reponsesAcceptees": [
+        "48"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-B-012",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-08",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Masse et volume » (prolongement proposé par le PO)",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "On plonge deux billes identiques dans une éprouvette : le niveau passe de 60 mL à 76 mL. Quel est le volume d'une seule bille, en mL ?",
+      "indice": "D'abord le volume des deux billes, puis partage en deux.",
+      "explication": "Deux billes : 76 − 60 = 16 mL. Une bille : 16 ÷ 2 = 8 mL.",
+      "verification": "76 − 60 = 16 ; 16 ÷ 2 = 8.",
+      "statut": "relu",
+      "reponse": "8",
+      "reponsesAcceptees": [
+        "8"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-09",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Mélanges » (prolongement proposé par le PO)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un mélange de sable et d'eau salée : on le verse dans un filtre. Qu'est-ce qui reste dans le filtre ?",
+      "indice": "Le sel dissous est invisible : il passe avec l'eau.",
+      "explication": "Le sable est un solide en grains : le filtre le retient. L'eau salée, avec le sel dissous, traverse le filtre.",
+      "verification": "Filtration : solide non dissous retenu ; sel dissous non retenu.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "Le sable",
+        "Le sel dissous",
+        "L'eau salée"
+      ],
+      "reponse": "Le sable"
+    },
+    {
+      "id": "CM2-ST-P02-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-ST-09",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Mélanges » (prolongement proposé par le PO)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle technique permet de séparer de petits cailloux et du sable fin ?",
+      "indice": "Les deux solides n'ont pas la même taille de grains.",
+      "explication": "Le tamis laisse passer le sable fin et retient les petits cailloux.",
+      "verification": "Tamisage : mélange de solides à grains de tailles différentes.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "choix": [
+        "Le tamisage",
+        "La filtration",
+        "L'évaporation"
+      ],
+      "reponse": "Le tamisage"
+    },
+    {
+      "id": "CM2-ST-P02-B-015",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-ST-10",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Mélanges » (prolongement proposé par le PO)",
+      "consigne": "Pour récupérer le sel d'un mélange de sable et d'eau salée, remets les étapes dans l'ordre.",
+      "indice": "Il faut d'abord retirer le sable, puis s'occuper du sel dissous.",
+      "explication": "La filtration retire le sable ; l'évaporation de l'eau laisse le sel.",
+      "verification": "Filtration (sable) puis évaporation (sel).",
+      "statut": "relu",
+      "ordre": [
+        "Verser le mélange dans un filtre",
+        "Récupérer l'eau salée qui a traversé le filtre",
+        "Faire évaporer l'eau",
+        "Récupérer le sel resté dans le récipient"
+      ]
+    },
+    {
+      "id": "CM2-ST-P02-B-016",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-10",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Mélanges » (prolongement proposé par le PO)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un filtre en papier ne retient pas le sel dissous dans l'eau.",
+      "indice": "Le sel dissous est en tout petits morceaux.",
+      "explication": "Vrai : le sel dissous traverse le filtre avec l'eau.",
+      "verification": "Solide dissous : non retenu par le filtre.",
+      "chronoSecondes": 20,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P02-B-017",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-11",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Mélanges » (prolongement proposé par le PO)",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "Tu dissous 25 g de sel dans 300 g d'eau. Quelle est la masse de l'eau salée, en grammes ?",
+      "indice": "La masse totale se conserve.",
+      "explication": "300 g + 25 g = 325 g.",
+      "verification": "300 + 25 = 325.",
+      "statut": "relu",
+      "reponse": "325",
+      "reponsesAcceptees": [
+        "325"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-B-018",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-11",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Mélanges » (prolongement proposé par le PO)",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "Tu dissous du sucre dans 450 g d'eau. L'eau sucrée a une masse de 480 g. Quelle masse de sucre as-tu dissoute, en grammes ?",
+      "indice": "La masse de l'eau sucrée est celle de l'eau plus celle du sucre.",
+      "explication": "La masse se conserve : 480 g − 450 g = 30 g de sucre.",
+      "verification": "480 − 450 = 30.",
+      "statut": "relu",
+      "reponse": "30",
+      "reponsesAcceptees": [
+        "30"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-ST-11",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Mélanges » (prolongement proposé par le PO)",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "200 g d'eau salée s'évaporent entièrement : il reste 12 g de sel dans le récipient. Quelle masse d'eau est partie dans l'air, en grammes ?",
+      "indice": "La masse totale se conserve : sel + eau = eau salée.",
+      "explication": "200 g d'eau salée = 12 g de sel + eau. Eau : 200 − 12 = 188 g.",
+      "verification": "200 − 12 = 188.",
+      "statut": "relu",
+      "reponse": "188",
+      "reponsesAcceptees": [
+        "188"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-B-020",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-ST-09",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de cours moyen », partie « États et constitution de la matière — Mélanges » (prolongement proposé par le PO)",
+      "consigne": "Quelle technique utiliser pour chaque cas : tamisage, filtration ou évaporation ?",
+      "indice": "Un sel dissous ne se filtre pas.",
+      "explication": "Le tamis trie des solides ; le filtre retient un solide non dissous ; l'évaporation récupère un solide dissous.",
+      "verification": "Solide non dissous : tamis ou filtre ; solide dissous : évaporation.",
+      "statut": "relu",
+      "bacs": [
+        "Tamisage",
+        "Filtration",
+        "Évaporation"
+      ],
+      "cartes": [
+        {
+          "texte": "séparer du sable et des graviers",
+          "bac": "Tamisage"
+        },
+        {
+          "texte": "séparer des gros grains de riz et de la farine",
+          "bac": "Tamisage"
+        },
+        {
+          "texte": "séparer du sable et de l'eau",
+          "bac": "Filtration"
+        },
+        {
+          "texte": "retenir le café moulu et laisser passer l'eau",
+          "bac": "Filtration"
+        },
+        {
+          "texte": "récupérer le sel de l'eau de mer",
+          "bac": "Évaporation"
+        },
+        {
+          "texte": "récupérer le sel d'une eau salée dans une casserole",
+          "bac": "Évaporation"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P02-F-001",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-ST-07",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Masse et volume »",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "1 L = … mL",
+      "indice": "Un litre contient mille millilitres.",
+      "explication": "1 L = 1 000 mL.",
+      "verification": "1 L = 1000 mL.",
+      "statut": "relu",
+      "reponse": "1000",
+      "reponsesAcceptees": [
+        "1000"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-ST-07",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Masse et volume »",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "2 L = … cL",
+      "indice": "1 L = 100 cL.",
+      "explication": "2 L = 2 × 100 cL = 200 cL.",
+      "verification": "2 × 100 = 200.",
+      "statut": "relu",
+      "reponse": "200",
+      "reponsesAcceptees": [
+        "200"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-ST-07",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Masse et volume »",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "250 mL = … cL",
+      "indice": "1 cL = 10 mL : divise par 10.",
+      "explication": "250 mL = 250 ÷ 10 cL = 25 cL.",
+      "verification": "250 ÷ 10 = 25.",
+      "statut": "relu",
+      "reponse": "25",
+      "reponsesAcceptees": [
+        "25"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-ST-07",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Masse et volume »",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "0,5 L = … mL",
+      "indice": "Un demi-litre, c'est la moitié de 1 L.",
+      "explication": "0,5 L = 0,5 × 1 000 mL = 500 mL.",
+      "verification": "0,5 × 1000 = 500.",
+      "statut": "relu",
+      "reponse": "500",
+      "reponsesAcceptees": [
+        "500"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-ST-07",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Masse et volume »",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "1500 mL = … L (écris le nombre avec une virgule)",
+      "indice": "Divise par 1 000.",
+      "explication": "1 500 mL = 1 500 ÷ 1 000 L = 1,5 L.",
+      "verification": "1500 ÷ 1000 = 1,5.",
+      "statut": "relu",
+      "reponse": "1,5",
+      "reponsesAcceptees": [
+        "1,5"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-F-006",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-ST-08",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Masse et volume »",
+      "notionSuperieure": "6e",
+      "consigne": "Relie chaque volume au même volume écrit autrement.",
+      "indice": "Le décimètre cube est un cube de 10 cm de côté.",
+      "explication": "1 dm³ = 1 L ; 1 cm³ = 1 mL ; 1 m³ = 1 000 L ; 1 L = 1 000 mL.",
+      "verification": "Cube de 10 cm de côté : 10 × 10 × 10 = 1000 cm³ = 1 L = 1 dm³.",
+      "statut": "relu",
+      "paires": [
+        [
+          "1 dm³",
+          "1 L"
+        ],
+        [
+          "1 cm³",
+          "1 mL"
+        ],
+        [
+          "1 m³",
+          "1000 L"
+        ],
+        [
+          "1 L",
+          "1000 mL"
+        ]
+      ]
+    },
+    {
+      "id": "CM2-ST-P02-F-007",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-ST-08",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Masse et volume »",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "En classe, on retient que 1 L d'eau a une masse de 1 kg. Quelle est la masse de 3 L d'eau, en kilogrammes ?",
+      "indice": "La masse d'eau est proportionnelle à son volume.",
+      "explication": "Masse et volume sont proportionnels : 3 L d'eau ont une masse de 3 × 1 kg = 3 kg.",
+      "verification": "3 × 1 = 3.",
+      "statut": "relu",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-F-008",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-ST-08",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Masse et volume »",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "1 mL d'eau a une masse de 1 g. Quelle est la masse de 250 mL d'eau, en grammes ?",
+      "indice": "Multiplie la masse de 1 mL par le nombre de mL.",
+      "explication": "250 × 1 g = 250 g.",
+      "verification": "250 × 1 = 250.",
+      "statut": "relu",
+      "reponse": "250",
+      "reponsesAcceptees": [
+        "250"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-F-009",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-ST-08",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Masse et volume »",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le nombre demandé, sans unité.",
+      "enonce": "100 mL d'un liquide ont une masse de 80 g. Quelle est la masse de 300 mL du même liquide, en grammes ?",
+      "indice": "300 mL, c'est 3 fois 100 mL.",
+      "explication": "Masse et volume sont proportionnels : 3 × 80 g = 240 g.",
+      "verification": "3 × 80 = 240.",
+      "statut": "relu",
+      "reponse": "240",
+      "reponsesAcceptees": [
+        "240"
+      ],
+      "clavier": "chiffres"
+    },
+    {
+      "id": "CM2-ST-P02-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-09",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Mélanges »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On verse de l'huile dans de l'eau : l'huile reste au-dessus de l'eau. Que dit-on de l'huile et de l'eau ?",
+      "indice": "« Miscibles » : qui se mélangent complètement.",
+      "explication": "L'huile et l'eau ne se mélangent pas : elles ne sont pas miscibles.",
+      "verification": "Eau + huile : deux couches séparées = liquides non miscibles.",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "choix": [
+        "Elles ne sont pas miscibles",
+        "Elles sont miscibles",
+        "Elles sont dissoutes l'une dans l'autre"
+      ],
+      "reponse": "Elles ne sont pas miscibles"
+    },
+    {
+      "id": "CM2-ST-P02-F-011",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-09",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Mélanges »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'huile et l'eau sont deux liquides miscibles.",
+      "indice": "Observe une vinaigrette qu'on laisse reposer.",
+      "explication": "Faux : l'huile et l'eau ne se mélangent pas ; l'huile flotte sur l'eau.",
+      "verification": "Eau et huile : non miscibles.",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P02-F-012",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-09",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Mélanges »",
+      "notionSuperieure": "6e",
+      "consigne": "Ces deux liquides sont-ils miscibles (ils se mélangent) ou non miscibles (deux couches) ?",
+      "indice": "Imagine ce qui se passe quand tu remues et que tu laisses reposer.",
+      "explication": "Eau et sirop, eau et vinaigre se mélangent. L'huile ne se mélange ni à l'eau ni au vinaigre.",
+      "verification": "Huile : non miscible avec l'eau et le vinaigre ; sirop et vinaigre : miscibles avec l'eau.",
+      "statut": "relu",
+      "bacs": [
+        "Miscibles",
+        "Non miscibles"
+      ],
+      "cartes": [
+        {
+          "texte": "l'eau et l'huile",
+          "bac": "Non miscibles"
+        },
+        {
+          "texte": "l'eau et le sirop",
+          "bac": "Miscibles"
+        },
+        {
+          "texte": "l'eau et le vinaigre",
+          "bac": "Miscibles"
+        },
+        {
+          "texte": "l'huile et le vinaigre",
+          "bac": "Non miscibles"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P02-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-09",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Mélanges »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Comment séparer l'huile et l'eau d'un mélange ?",
+      "indice": "L'huile reste au-dessus de l'eau.",
+      "explication": "L'huile flotte sur l'eau : on la sépare par décantation.",
+      "verification": "Liquides non miscibles : décantation.",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "choix": [
+        "En laissant reposer : l'huile monte, on la retire",
+        "Avec un tamis",
+        "En faisant évaporer l'huile"
+      ],
+      "reponse": "En laissant reposer : l'huile monte, on la retire"
+    },
+    {
+      "id": "CM2-ST-P02-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-10",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Mélanges »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Tu ajoutes du sel dans un verre d'eau, cuillère après cuillère. À un moment, le sel ne se dissout plus et reste au fond. On dit que le mélange est…",
+      "indice": "C'est « plein » : l'eau ne peut plus dissoudre de sel.",
+      "explication": "Quand l'eau ne peut plus dissoudre de sel, le mélange est saturé.",
+      "verification": "Mélange saturé = quantité maximale dissoute atteinte.",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "choix": [
+        "saturé",
+        "évaporé",
+        "filtré"
+      ],
+      "reponse": "saturé"
+    },
+    {
+      "id": "CM2-ST-P02-F-015",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-10",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Mélanges »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "On peut dissoudre n'importe quelle quantité de sel dans un verre d'eau.",
+      "indice": "Pense à ce qui se passe quand tu mets beaucoup de sel.",
+      "explication": "Faux : au-delà d'une certaine quantité, le sel ne se dissout plus.",
+      "verification": "Saturation : limite de dissolution.",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CM2-ST-P02-F-016",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-ST-09",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Mélanges »",
+      "notionSuperieure": "6e",
+      "consigne": "Ce mélange est-il homogène (on ne voit qu'un seul constituant) ou hétérogène (on voit plusieurs constituants) ?",
+      "indice": "Cherche si on peut distinguer les constituants à l'œil nu.",
+      "explication": "Un solide dissous ne se voit plus : mélange homogène. Sable, cailloux ou huile se distinguent : mélange hétérogène.",
+      "verification": "Dissolution : mélange homogène ; constituants visibles : hétérogène.",
+      "statut": "relu",
+      "bacs": [
+        "Homogène",
+        "Hétérogène"
+      ],
+      "cartes": [
+        {
+          "texte": "l'eau salée (sel dissous)",
+          "bac": "Homogène"
+        },
+        {
+          "texte": "l'eau sucrée (sucre dissous)",
+          "bac": "Homogène"
+        },
+        {
+          "texte": "l'eau et le sable",
+          "bac": "Hétérogène"
+        },
+        {
+          "texte": "l'eau et l'huile",
+          "bac": "Hétérogène"
+        },
+        {
+          "texte": "les cailloux et le sable",
+          "bac": "Hétérogène"
+        }
+      ]
+    },
+    {
+      "id": "CM2-ST-P02-F-017",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-10",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Mélanges »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "L'air est un mélange de gaz. Quel gaz est le plus abondant dans l'air ?",
+      "indice": "C'est plus que le gaz que nous respirons pour vivre.",
+      "explication": "L'air contient environ 78 % de diazote et 21 % de dioxygène.",
+      "verification": "Composition de l'air : ≈ 78 % diazote, ≈ 21 % dioxygène, ≈ 1 % autres gaz.",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "choix": [
+        "Le diazote (environ 78 %)",
+        "Le dioxygène (environ 21 %)",
+        "Le dioxyde de carbone"
+      ],
+      "reponse": "Le diazote (environ 78 %)"
+    },
+    {
+      "id": "CM2-ST-P02-F-018",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-10",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Mélanges »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'air est un mélange de plusieurs gaz.",
+      "indice": "L'air contient au moins un gaz que l'on respire.",
+      "explication": "Vrai : l'air est surtout un mélange de diazote et de dioxygène.",
+      "verification": "Air = mélange de gaz.",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CM2-ST-P02-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-ST-11",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Mélanges »",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On mélange du vinaigre et du bicarbonate : des bulles de gaz apparaissent. De quel type de transformation s'agit-il ?",
+      "indice": "Une nouvelle substance, un gaz, est fabriquée.",
+      "explication": "L'apparition d'un gaz montre qu'une nouvelle substance est formée : transformation chimique.",
+      "verification": "Transformation chimique : production d'un gaz ou changement de couleur.",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "choix": [
+        "Une transformation chimique",
+        "Une dissolution",
+        "Un changement d'état"
+      ],
+      "reponse": "Une transformation chimique"
+    },
+    {
+      "id": "CM2-ST-P02-F-020",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-ST-11",
+      "source": "BO n° 25 du 22 juin 2023, programme de sciences et technologie du cycle 3, colonne « fin de sixième », partie « États et constitution de la matière — Mélanges »",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dissoudre du sel dans l'eau est une transformation chimique.",
+      "indice": "Peut-on récupérer le sel en faisant évaporer l'eau ?",
+      "explication": "Faux : on retrouve le même sel en évaporant l'eau, il n'y a pas de nouvelle substance.",
+      "verification": "Dissolution : le sel est inchangé ; pas de transformation chimique.",
+      "chronoSecondes": 25,
+      "statut": "relu",
+      "reponse": false
+    }
+  ]
+}
