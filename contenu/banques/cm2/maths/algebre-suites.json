@@ -1,0 +1,1224 @@
+{
+  "plateau": {
+    "id": "cm2-maths-algebre-suites",
+    "titre": "Algèbre et suites",
+    "niveau": "cm2",
+    "matiere": "maths",
+    "attendus": [
+      "CM2-MA-41",
+      "CM2-MA-42",
+      "CM2-MA-43",
+      "CM2-MA-44",
+      "CM2-MA-45"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-MA-P08-N-001",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-41",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le nombre qui manque.",
+      "enonce": "47 + … = 120",
+      "reponse": "73",
+      "reponsesAcceptees": [
+        "73"
+      ],
+      "clavier": "chiffres",
+      "indice": "Combien faut-il ajouter à 47 pour arriver à 120 ? Fais l'opération inverse.",
+      "explication": "Pour trouver ce qu'on ajoute, on soustrait : 120 − 47 = 73.",
+      "verification": "47 + 73 = 120.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-N-002",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-41",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le nombre qui manque.",
+      "enonce": "… − 36 = 54",
+      "reponse": "90",
+      "reponsesAcceptees": [
+        "90"
+      ],
+      "clavier": "chiffres",
+      "indice": "On a retiré 36 et il reste 54 : que fallait-il avoir au départ ?",
+      "explication": "Pour retrouver le nombre de départ, on additionne : 54 + 36 = 90.",
+      "verification": "90 − 36 = 54.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-N-003",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-41",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le nombre qui manque.",
+      "enonce": "8 × … = 72",
+      "reponse": "9",
+      "reponsesAcceptees": [
+        "9"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche dans la table de 8 : 8 fois combien font 72 ?",
+      "explication": "72 ÷ 8 = 9, donc 8 × 9 = 72.",
+      "verification": "8 × 9 = 72.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-N-004",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-41",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le nombre qui manque.",
+      "enonce": "… ÷ 6 = 7",
+      "reponse": "42",
+      "reponsesAcceptees": [
+        "42"
+      ],
+      "clavier": "chiffres",
+      "indice": "Quel nombre partagé en 6 donne 7 dans chaque part ?",
+      "explication": "Pour retrouver le nombre partagé, on multiplie : 7 × 6 = 42.",
+      "verification": "42 ÷ 6 = 7.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-41",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis le nombre qui manque.",
+      "enonce": "250 − … = 175",
+      "choix": [
+        "75",
+        "425",
+        "85",
+        "65"
+      ],
+      "reponse": "75",
+      "indice": "Quelle quantité a-t-on enlevée à 250 pour obtenir 175 ?",
+      "explication": "Ce qu'on enlève est l'écart entre 250 et 175 : 250 − 175 = 75.",
+      "verification": "250 − 75 = 175.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-41",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "134 + 56 = 200 − 10",
+      "reponse": true,
+      "indice": "Calcule chaque côté du signe « = » séparément.",
+      "explication": "Chaque côté vaut 190 : 134 + 56 = 190 et 200 − 10 = 190. L'égalité est vraie.",
+      "verification": "134 + 56 = 190 ; 200 − 10 = 190.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-N-007",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-41",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "15 × 4 = 70 − 5",
+      "reponse": false,
+      "indice": "Calcule chaque côté du signe « = » séparément.",
+      "explication": "15 × 4 = 60 mais 70 − 5 = 65. Les deux côtés ne sont pas égaux : c'est faux.",
+      "verification": "15 × 4 = 60 ; 70 − 5 = 65 ; 60 ≠ 65.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-N-008",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-41",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le nombre qui manque.",
+      "enonce": "1 200 + … = 3 000",
+      "reponse": "1800",
+      "reponsesAcceptees": [
+        "1800"
+      ],
+      "clavier": "chiffres",
+      "indice": "Ce qu'il manque pour passer de 1 200 à 3 000 : pense à 12 centaines et 30 centaines.",
+      "explication": "3 000 − 1 200 = 1 800.",
+      "verification": "1 200 + 1 800 = 3 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-43",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Exécute le programme de calcul.",
+      "enonce": "Pars de 7. Ajoute 5. Multiplie par 3. Que trouves-tu ?",
+      "reponse": "36",
+      "reponsesAcceptees": [
+        "36"
+      ],
+      "clavier": "chiffres",
+      "indice": "Fais les étapes dans l'ordre : d'abord l'addition, puis la multiplication du résultat.",
+      "explication": [
+        "7 + 5 = 12.",
+        "12 × 3 = 36."
+      ],
+      "verification": "7 + 5 = 12 ; 12 × 3 = 36.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-N-010",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-43",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Exécute le programme de calcul.",
+      "enonce": "Pars de 15. Multiplie par 2. Retire 9. Que trouves-tu ?",
+      "reponse": "21",
+      "reponsesAcceptees": [
+        "21"
+      ],
+      "clavier": "chiffres",
+      "indice": "Fais les étapes dans l'ordre, une par une.",
+      "explication": [
+        "15 × 2 = 30.",
+        "30 − 9 = 21."
+      ],
+      "verification": "15 × 2 = 30 ; 30 − 9 = 21.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-43",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Exécute le programme de calcul.",
+      "enonce": "Pars de 6. Multiplie par 4. Ajoute 7. Que trouves-tu ?",
+      "choix": [
+        "31",
+        "52",
+        "17",
+        "24"
+      ],
+      "reponse": "31",
+      "indice": "Fais les étapes dans l'ordre : la multiplication d'abord, puis l'addition.",
+      "explication": [
+        "6 × 4 = 24.",
+        "24 + 7 = 31."
+      ],
+      "verification": "6 × 4 = 24 ; 24 + 7 = 31. (52 vient de (6 + 7) × 4 : mauvais ordre.)",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-N-012",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-MA-43",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Range les résultats dans l'ordre où on les obtient.",
+      "enonce": "Programme : pars de 8, multiplie par 3, retire 5.",
+      "ordre": [
+        "8",
+        "24",
+        "19"
+      ],
+      "indice": "Le premier nombre est le départ. Calcule l'étape 1, puis l'étape 2.",
+      "explication": [
+        "8 est le départ.",
+        "8 × 3 = 24.",
+        "24 − 5 = 19."
+      ],
+      "verification": "8 × 3 = 24 ; 24 − 5 = 19.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-N-013",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-MA-43",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Complète le programme avec les signes qui conviennent.",
+      "texte": "Départ : 5. Étape 1 : 5 ___ 4 = 20. Étape 2 : 20 ___ 6 = 14.",
+      "etiquettes": [
+        "×",
+        "+",
+        "−",
+        "÷"
+      ],
+      "reponses": [
+        "×",
+        "−"
+      ],
+      "indice": "Pour passer de 5 à 20, essaie la multiplication. Pour passer de 20 à 14, le nombre baisse.",
+      "explication": [
+        "5 × 4 = 20.",
+        "20 − 6 = 14."
+      ],
+      "verification": "5 × 4 = 20 ; 20 − 6 = 14. Autres signes impossibles : 5 + 4 = 9, 5 − 4 = 1 ; 20 + 6 = 26, 20 × 6 = 120, 20 ÷ 6 non entier.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-44",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Trouve la règle de la suite.",
+      "enonce": "4 ; 9 ; 14 ; 19 ; …",
+      "choix": [
+        "On ajoute 5",
+        "On ajoute 4",
+        "On multiplie par 2",
+        "On ajoute 9"
+      ],
+      "reponse": "On ajoute 5",
+      "indice": "Calcule l'écart entre deux nombres qui se suivent.",
+      "explication": "9 − 4 = 5, 14 − 9 = 5, 19 − 14 = 5 : on ajoute 5 à chaque fois.",
+      "verification": "4 + 5 = 9 ; 9 + 5 = 14 ; 14 + 5 = 19. (4 × 2 = 8 ≠ 9.)",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-N-015",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-44",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Quel est le nombre suivant ?",
+      "enonce": "3 ; 8 ; 13 ; 18 ; …",
+      "reponse": "23",
+      "reponsesAcceptees": [
+        "23"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche de combien on avance entre deux nombres qui se suivent.",
+      "explication": "On ajoute 5 à chaque fois : 18 + 5 = 23.",
+      "verification": "8 − 3 = 5 ; 13 − 8 = 5 ; 18 − 13 = 5 ; 18 + 5 = 23.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-N-016",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-44",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Quel est le nombre suivant ?",
+      "enonce": "2 ; 6 ; 18 ; 54 ; …",
+      "reponse": "162",
+      "reponsesAcceptees": [
+        "162"
+      ],
+      "clavier": "chiffres",
+      "indice": "Les nombres grandissent vite : compare 6 à 2, puis 18 à 6. Que remarques-tu ?",
+      "explication": "On multiplie par 3 à chaque fois : 54 × 3 = 162.",
+      "verification": "2 × 3 = 6 ; 6 × 3 = 18 ; 18 × 3 = 54 ; 54 × 3 = 162.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-N-017",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-44",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Quel est le nombre suivant ?",
+      "enonce": "100 ; 93 ; 86 ; 79 ; …",
+      "reponse": "72",
+      "reponsesAcceptees": [
+        "72"
+      ],
+      "clavier": "chiffres",
+      "indice": "Les nombres diminuent : de combien à chaque fois ?",
+      "explication": "On retire 7 à chaque fois : 79 − 7 = 72.",
+      "verification": "100 − 93 = 7 ; 93 − 86 = 7 ; 86 − 79 = 7 ; 79 − 7 = 72.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-N-018",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-44",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La suite 5 ; 10 ; 20 ; 40 suit la règle « on ajoute 5 ».",
+      "reponse": false,
+      "indice": "Vérifie l'écart entre chaque nombre et le suivant.",
+      "explication": "Faux : l'écart n'est pas toujours 5 (de 10 à 20, on avance de 10). On multiplie par 2 à chaque fois.",
+      "verification": "10 − 5 = 5 mais 20 − 10 = 10 ; 5 × 2 = 10, 10 × 2 = 20, 20 × 2 = 40.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-N-019",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-45",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Trouve le nombre d'allumettes.",
+      "enonce": "Des triangles collés les uns aux autres. Étape 1 : 1 triangle, 3 allumettes. Étape 2 : 2 triangles, 5 allumettes. Étape 3 : 3 triangles, 7 allumettes. Combien d'allumettes à l'étape 5 ?",
+      "reponse": "11",
+      "reponsesAcceptees": [
+        "11"
+      ],
+      "clavier": "chiffres",
+      "indice": "Regarde de combien le nombre d'allumettes augmente à chaque étape.",
+      "explication": "On ajoute 2 allumettes à chaque étape : 3, 5, 7, 9, 11. À l'étape 5, il y en a 11.",
+      "verification": "3 + 4 × 2 = 11.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-45",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Trouve le nombre de carreaux.",
+      "enonce": "Étape 1 : 4 carreaux. Étape 2 : 8 carreaux. Étape 3 : 12 carreaux. Le motif grandit toujours de la même façon. Combien de carreaux à l'étape 6 ?",
+      "reponse": "24",
+      "reponsesAcceptees": [
+        "24"
+      ],
+      "clavier": "chiffres",
+      "indice": "Combien de carreaux de plus à chaque étape ?",
+      "explication": "On ajoute 4 carreaux à chaque étape : étape 6 = 6 × 4 = 24 carreaux.",
+      "verification": "4, 8, 12, 16, 20, 24 ; 6 × 4 = 24.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-41",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le nombre qui manque.",
+      "enonce": "(2 × …) − 5 = 23",
+      "reponse": "14",
+      "reponsesAcceptees": [
+        "14"
+      ],
+      "clavier": "chiffres",
+      "indice": "Défais les étapes à l'envers : d'abord le « − 5 », puis le « 2 × ».",
+      "explication": [
+        "Avant de retirer 5, on avait 23 + 5 = 28.",
+        "28 = 2 × 14."
+      ],
+      "verification": "(2 × 14) − 5 = 28 − 5 = 23.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-41",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le nombre qui manque.",
+      "enonce": "(3 × …) + 7 = 40",
+      "reponse": "11",
+      "reponsesAcceptees": [
+        "11"
+      ],
+      "clavier": "chiffres",
+      "indice": "Défais les étapes à l'envers : d'abord le « + 7 », puis le « 3 × ».",
+      "explication": [
+        "Avant d'ajouter 7, on avait 40 − 7 = 33.",
+        "33 = 3 × 11."
+      ],
+      "verification": "(3 × 11) + 7 = 33 + 7 = 40.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-41",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le nombre qui manque.",
+      "enonce": "142 − 54 = … − 57",
+      "reponse": "145",
+      "reponsesAcceptees": [
+        "145"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule d'abord le côté gauche. Puis cherche quel nombre, moins 57, donne le même résultat.",
+      "explication": [
+        "142 − 54 = 88.",
+        "Il faut un nombre qui, moins 57, donne 88 : 88 + 57 = 145."
+      ],
+      "verification": "145 − 57 = 88 = 142 − 54.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-45",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Trouve le nombre de carreaux.",
+      "enonce": "Étape 1 : 4 carreaux. Étape 2 : 7 carreaux. Étape 3 : 10 carreaux. Le motif grandit toujours de la même façon. Combien de carreaux à l'étape 20 ?",
+      "reponse": "61",
+      "reponsesAcceptees": [
+        "61"
+      ],
+      "clavier": "chiffres",
+      "indice": "De combien le nombre de carreaux augmente-t-il ? Combien de fois cet ajout se produit-il entre l'étape 1 et l'étape 20 ?",
+      "explication": [
+        "On ajoute 3 carreaux à chaque étape.",
+        "De l'étape 1 à l'étape 20, on ajoute 19 fois 3 : 19 × 3 = 57.",
+        "4 + 57 = 61."
+      ],
+      "verification": "4 + 19 × 3 = 4 + 57 = 61.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-41",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis le nombre qui manque.",
+      "enonce": "215 + 48 = … + 50",
+      "choix": [
+        "213",
+        "217",
+        "215",
+        "265"
+      ],
+      "reponse": "213",
+      "indice": "Le côté droit ajoute 2 de plus que le côté gauche (50 au lieu de 48) : le nombre cherché doit-il être plus petit ou plus grand que 215 ?",
+      "explication": "215 + 48 = 263. Pour avoir 263 en ajoutant 50, il faut partir de 263 − 50 = 213.",
+      "verification": "213 + 50 = 263 = 215 + 48.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-006",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-41",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "76 + 28 = 80 + 24",
+      "reponse": true,
+      "indice": "Compare : de combien le premier nombre a-t-il augmenté, de combien le second a-t-il diminué ?",
+      "explication": "80 = 76 + 4 et 24 = 28 − 4 : ce qu'on ajoute d'un côté, on le retire de l'autre. Les deux côtés valent 104.",
+      "verification": "76 + 28 = 104 ; 80 + 24 = 104.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-007",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-41",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "123 − 47 = 125 − 45",
+      "reponse": false,
+      "indice": "Dans une soustraction, si on augmente les deux nombres de 2, la différence ne change pas. Est-ce le cas ici ?",
+      "explication": "On a ajouté 2 au premier nombre mais retiré 2 au second : la différence augmente de 4. Faux : 123 − 47 = 76 et 125 − 45 = 80.",
+      "verification": "123 − 47 = 76 ; 125 − 45 = 80 ; 76 ≠ 80.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-43",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Exécute le programme de calcul.",
+      "enonce": "Pars de 12. Ajoute 8. Multiplie par 3. Retire 15. Que trouves-tu ?",
+      "reponse": "45",
+      "reponsesAcceptees": [
+        "45"
+      ],
+      "clavier": "chiffres",
+      "indice": "Fais les trois étapes dans l'ordre, une par une.",
+      "explication": [
+        "12 + 8 = 20.",
+        "20 × 3 = 60.",
+        "60 − 15 = 45."
+      ],
+      "verification": "12 + 8 = 20 ; 20 × 3 = 60 ; 60 − 15 = 45.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-43",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Exécute le programme de calcul.",
+      "enonce": "Pars de 25. Divise par 5. Ajoute 9. Multiplie par 4. Que trouves-tu ?",
+      "reponse": "56",
+      "reponsesAcceptees": [
+        "56"
+      ],
+      "clavier": "chiffres",
+      "indice": "Fais les trois étapes dans l'ordre : d'abord la division.",
+      "explication": [
+        "25 ÷ 5 = 5.",
+        "5 + 9 = 14.",
+        "14 × 4 = 56."
+      ],
+      "verification": "25 ÷ 5 = 5 ; 5 + 9 = 14 ; 14 × 4 = 56.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-43",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Exécute le programme de calcul.",
+      "enonce": "Pars de 7. Multiplie par 6. Retire 10. Divise par 4. Que trouves-tu ?",
+      "choix": [
+        "8",
+        "32",
+        "12",
+        "5"
+      ],
+      "reponse": "8",
+      "indice": "Fais les trois étapes dans l'ordre ; la division est la dernière.",
+      "explication": [
+        "7 × 6 = 42.",
+        "42 − 10 = 32.",
+        "32 ÷ 4 = 8."
+      ],
+      "verification": "7 × 6 = 42 ; 42 − 10 = 32 ; 32 ÷ 4 = 8.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-011",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-MA-43",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Range les résultats dans l'ordre où on les obtient.",
+      "enonce": "Programme : pars de 6, multiplie par 7, retire 12, divise par 3.",
+      "ordre": [
+        "6",
+        "42",
+        "30",
+        "10"
+      ],
+      "indice": "Le premier nombre est le départ. Fais ensuite chaque étape à tour de rôle.",
+      "explication": [
+        "6 est le départ.",
+        "6 × 7 = 42.",
+        "42 − 12 = 30.",
+        "30 ÷ 3 = 10."
+      ],
+      "verification": "6 × 7 = 42 ; 42 − 12 = 30 ; 30 ÷ 3 = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-012",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-MA-43",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Complète le programme avec les signes qui conviennent.",
+      "texte": "Départ : 8. Étape 1 : 8 ___ 3 = 24. Étape 2 : 24 ___ 9 = 15. Étape 3 : 15 ___ 5 = 20.",
+      "etiquettes": [
+        "×",
+        "−",
+        "+",
+        "÷"
+      ],
+      "reponses": [
+        "×",
+        "−",
+        "+"
+      ],
+      "indice": "Pour chaque étape, regarde si le nombre grandit beaucoup, un peu ou s'il diminue.",
+      "explication": [
+        "8 × 3 = 24.",
+        "24 − 9 = 15.",
+        "15 + 5 = 20."
+      ],
+      "verification": "8 × 3 = 24 ; 24 − 9 = 15 ; 15 + 5 = 20. Les autres signes ne donnent pas ces résultats (8 + 3 = 11 ; 24 + 9 = 33 ; 15 × 5 = 75 ; 24 ÷ 9 non entier).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-013",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-44",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Quel est le nombre suivant ?",
+      "enonce": "3 ; 7 ; 15 ; 31 ; …",
+      "reponse": "63",
+      "reponsesAcceptees": [
+        "63"
+      ],
+      "clavier": "chiffres",
+      "indice": "Essaie : on double, puis on fait encore une petite opération. Vérifie sur les premiers nombres.",
+      "explication": [
+        "3 × 2 + 1 = 7, 7 × 2 + 1 = 15, 15 × 2 + 1 = 31.",
+        "31 × 2 + 1 = 63."
+      ],
+      "verification": "31 × 2 = 62 ; 62 + 1 = 63. (Les écarts 4, 8, 16 donnent aussi 31 + 32 = 63.)",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-014",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-44",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Quel est le nombre suivant ?",
+      "enonce": "1 ; 2 ; 4 ; 7 ; 11 ; …",
+      "reponse": "16",
+      "reponsesAcceptees": [
+        "16"
+      ],
+      "clavier": "chiffres",
+      "indice": "Regarde les écarts entre les nombres : sont-ils toujours les mêmes ?",
+      "explication": [
+        "Les écarts sont 1, 2, 3, 4 : ils augmentent de 1 à chaque fois.",
+        "Le prochain écart est 5 : 11 + 5 = 16."
+      ],
+      "verification": "2 − 1 = 1 ; 4 − 2 = 2 ; 7 − 4 = 3 ; 11 − 7 = 4 ; 11 + 5 = 16.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-015",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-44",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Trouve le terme demandé.",
+      "enonce": "On ajoute toujours le même nombre : 5 ; 8 ; 11 ; … Quel est le 100e terme de cette suite ?",
+      "reponse": "302",
+      "reponsesAcceptees": [
+        "302"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le 1er terme est 5. Combien de fois ajoute-t-on 3 pour arriver au 100e terme ?",
+      "explication": [
+        "On ajoute 3 chaque fois. Du 1er au 100e terme, on l'ajoute 99 fois.",
+        "99 × 3 = 297 ; 5 + 297 = 302."
+      ],
+      "verification": "5 + 99 × 3 = 5 + 297 = 302.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-016",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-44",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Trouve le terme demandé.",
+      "enonce": "On ajoute toujours le même nombre : 4 ; 10 ; 16 ; … Quel est le 50e terme de cette suite ?",
+      "reponse": "298",
+      "reponsesAcceptees": [
+        "298"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le 1er terme est 4. Combien de fois ajoute-t-on 6 pour arriver au 50e terme ?",
+      "explication": [
+        "On ajoute 6 chaque fois. Du 1er au 50e terme, on l'ajoute 49 fois.",
+        "49 × 6 = 294 ; 4 + 294 = 298."
+      ],
+      "verification": "4 + 49 × 6 = 4 + 294 = 298.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-44",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Trouve le terme demandé.",
+      "enonce": "On ajoute toujours le même nombre : 7 ; 12 ; 17 ; … Quel est le 20e terme de cette suite ?",
+      "choix": [
+        "102",
+        "107",
+        "100",
+        "97"
+      ],
+      "reponse": "102",
+      "indice": "Du 1er au 20e terme, combien de fois ajoute-t-on 5 ?",
+      "explication": "On ajoute 5 dix-neuf fois : 19 × 5 = 95 ; 7 + 95 = 102.",
+      "verification": "7 + 19 × 5 = 7 + 95 = 102. (107 serait le 21e terme.)",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-018",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-42",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Résous le problème (tu peux faire un schéma en barres).",
+      "enonce": "Trois sacs contiennent 78 billes en tout. Le sac bleu contient 3 fois plus de billes que le sac rouge. Le sac vert en contient 6 de moins que le sac bleu. Combien de billes dans le sac rouge ?",
+      "reponse": "12",
+      "reponsesAcceptees": [
+        "12"
+      ],
+      "clavier": "chiffres",
+      "indice": "Dessine une barre pour le rouge, trois barres pareilles pour le bleu, et trois barres moins 6 pour le vert.",
+      "explication": [
+        "Rouge = 1 barre, bleu = 3 barres, vert = 3 barres moins 6. Il y a 7 barres moins 6 en tout.",
+        "7 barres = 78 + 6 = 84, donc 1 barre = 84 ÷ 7 = 12."
+      ],
+      "verification": "Rouge 12, bleu 36, vert 30 ; 12 + 36 + 30 = 78.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-42",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Résous le problème.",
+      "enonce": "Je pense à un nombre. Je l'ajoute à son double et j'obtiens 63. Quel est ce nombre ?",
+      "reponse": "21",
+      "reponsesAcceptees": [
+        "21"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un nombre plus son double, cela fait combien de fois ce nombre ?",
+      "explication": [
+        "Le nombre plus son double, c'est 3 fois le nombre.",
+        "63 ÷ 3 = 21."
+      ],
+      "verification": "21 + 2 × 21 = 21 + 42 = 63.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-020",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-44",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Quel est le nombre suivant ?",
+      "enonce": "2 ; 5 ; 11 ; 23 ; …",
+      "reponse": "47",
+      "reponsesAcceptees": [
+        "47"
+      ],
+      "clavier": "chiffres",
+      "indice": "Les écarts sont 3, 6, 12 : compare-les entre eux, ou essaie « on double puis on ajoute un petit nombre ».",
+      "explication": [
+        "2 × 2 + 1 = 5, 5 × 2 + 1 = 11, 11 × 2 + 1 = 23.",
+        "23 × 2 + 1 = 47."
+      ],
+      "verification": "23 × 2 = 46 ; 46 + 1 = 47. (Les écarts 3, 6, 12, 24 donnent aussi 23 + 24 = 47.)",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-021",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-45",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Trouve le nombre de carrés.",
+      "enonce": "Une croix : un carré au centre et 4 branches. À l'étape 1, chaque branche a 1 carré (5 carrés en tout). À l'étape 2, chaque branche a 2 carrés (9 en tout). À l'étape 3, chaque branche a 3 carrés (13 en tout). Combien de carrés à l'étape 40 ?",
+      "reponse": "161",
+      "reponsesAcceptees": [
+        "161"
+      ],
+      "clavier": "chiffres",
+      "indice": "Repère ce qui change d'une étape à l'autre (les branches) et ce qui ne change pas (le centre).",
+      "explication": [
+        "À l'étape 40, chaque branche a 40 carrés : 4 × 40 = 160.",
+        "On ajoute le carré du centre : 160 + 1 = 161."
+      ],
+      "verification": "1 + 4 × 40 = 161.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-022",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-45",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Trouve le nombre de carreaux.",
+      "enonce": "Un rectangle de 2 lignes. Étape 1 : 2 lignes de 2 carreaux, soit 4 carreaux. Étape 2 : 2 lignes de 3 carreaux, soit 6. Étape 3 : 2 lignes de 4 carreaux, soit 8. Combien de carreaux à l'étape 30 ?",
+      "reponse": "62",
+      "reponsesAcceptees": [
+        "62"
+      ],
+      "clavier": "chiffres",
+      "indice": "Combien de carreaux dans une ligne à l'étape 30 ? Combien de lignes ?",
+      "explication": [
+        "À l'étape 30, chaque ligne a 30 + 1 = 31 carreaux.",
+        "Il y a 2 lignes : 2 × 31 = 62."
+      ],
+      "verification": "2 × (30 + 1) = 62. Contrôle à l'étape 3 : 2 × (3 + 1) = 8.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-023",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-45",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Trouve le nombre de jetons.",
+      "enonce": "À chaque étape, on a 3 groupes de jetons identiques et 2 jetons isolés. À l'étape 1, chaque groupe a 1 jeton (5 jetons en tout). À l'étape 2, chaque groupe a 2 jetons (8 en tout). À l'étape 3, chaque groupe a 3 jetons (11 en tout). Combien de jetons à l'étape 100 ?",
+      "reponse": "302",
+      "reponsesAcceptees": [
+        "302"
+      ],
+      "clavier": "chiffres",
+      "indice": "À l'étape 100, combien de jetons dans un groupe ? Il y a 3 groupes, puis les 2 jetons isolés.",
+      "explication": [
+        "À l'étape 100, chaque groupe a 100 jetons : 3 × 100 = 300.",
+        "On ajoute les 2 jetons isolés : 302."
+      ],
+      "verification": "3 × 100 + 2 = 302. Contrôle à l'étape 3 : 3 × 3 + 2 = 11.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-024",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-45",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Trouve le nombre de carrés.",
+      "enonce": "À l'étape 1, il y a 1 carré. À l'étape 2, les carrés forment un grand carré de 2 par 2 (4 carrés). À l'étape 3, un grand carré de 3 par 3 (9 carrés). Combien de carrés à l'étape 15 ?",
+      "reponse": "225",
+      "reponsesAcceptees": [
+        "225"
+      ],
+      "clavier": "chiffres",
+      "indice": "À l'étape 15, combien de carrés par ligne ? Combien de lignes ?",
+      "explication": "À l'étape 15, le grand carré a 15 lignes de 15 carrés : 15 × 15 = 225.",
+      "verification": "15 × 15 = 225. Contrôle à l'étape 3 : 3 × 3 = 9.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-025",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-45",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une croix : un carré au centre et 4 branches. À l'étape 1, chaque branche a 1 carré ; à l'étape 2, 2 carrés ; à l'étape 3, 3 carrés. À l'étape 10, il y a 41 carrés en tout.",
+      "reponse": true,
+      "indice": "À l'étape 10, combien de carrés dans chaque branche ? N'oublie pas le centre.",
+      "explication": "Chaque branche a 10 carrés : 4 × 10 = 40, plus le carré du centre : 41. C'est vrai.",
+      "verification": "1 + 4 × 10 = 41.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-026",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-45",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un rectangle de 2 lignes. Étape 1 : 2 lignes de 2 carreaux ; étape 2 : 2 lignes de 3 carreaux ; étape 3 : 2 lignes de 4 carreaux. À l'étape 20, il y a 40 carreaux en tout.",
+      "reponse": false,
+      "indice": "À l'étape 20, combien de carreaux dans une ligne ? Compare avec le numéro de l'étape.",
+      "explication": "À l'étape 20, chaque ligne a 21 carreaux et il y a 2 lignes : 2 × 21 = 42. Faux.",
+      "verification": "2 × (20 + 1) = 42 ≠ 40.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-027",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-42",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Résous avec un schéma en barres.",
+      "enonce": "Deux sacs pèsent 90 kg en tout. L'un pèse 14 kg de plus que l'autre. Combien pèse le sac le plus léger, en kg ?",
+      "reponse": "38",
+      "reponsesAcceptees": [
+        "38"
+      ],
+      "clavier": "chiffres",
+      "indice": "Dessine deux barres : l'une dépasse l'autre de 14. Si tu retires ce morceau en trop, les deux barres sont pareilles.",
+      "explication": [
+        "Si on retire les 14 kg en trop, il reste 90 − 14 = 76 kg en deux barres égales.",
+        "76 ÷ 2 = 38 kg : c'est le sac le plus léger."
+      ],
+      "verification": "38 + 52 = 90 et 52 − 38 = 14.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-028",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-42",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Résous avec un schéma en barres.",
+      "enonce": "Trois nombres ont pour somme 78. Le deuxième est le double du premier. Le troisième est le triple du premier. Quel est le premier nombre ?",
+      "reponse": "13",
+      "reponsesAcceptees": [
+        "13"
+      ],
+      "clavier": "chiffres",
+      "indice": "Représente le premier nombre par une barre : combien de barres pour le deuxième ? pour le troisième ?",
+      "explication": [
+        "Le premier vaut 1 barre, le deuxième 2 barres, le troisième 3 barres : 6 barres en tout.",
+        "78 ÷ 6 = 13."
+      ],
+      "verification": "13 + 26 + 39 = 78.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-029",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-42",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Résous avec un schéma en barres.",
+      "enonce": "Trois nombres ont pour somme 63. Le deuxième vaut 8 de plus que le premier. Le troisième vaut 5 de moins que le premier. Quel est le premier nombre ?",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "indice": "Dessine trois barres à partir de la barre du premier : une dépasse de 8, une est plus courte de 5.",
+      "explication": [
+        "Premier = 1 barre, deuxième = 1 barre + 8, troisième = 1 barre − 5.",
+        "En tout : 3 barres + 8 − 5 = 3 barres + 3 = 63, donc 3 barres = 60.",
+        "1 barre = 60 ÷ 3 = 20."
+      ],
+      "verification": "Premier 20, deuxième 28, troisième 15 : 20 + 28 + 15 = 63.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-030",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-42",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Deux nombres ont pour somme 50. Le premier est 4 fois plus grand que le second. Le second nombre est 10.",
+      "reponse": true,
+      "indice": "Fais un schéma : le second est 1 barre, le premier 4 barres. Combien de barres en tout ?",
+      "explication": "Il y a 1 + 4 = 5 barres en tout : 50 ÷ 5 = 10. C'est vrai.",
+      "verification": "10 + 4 × 10 = 50.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-031",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-42",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Résous le problème.",
+      "enonce": "Un nombre, son double et son triple ont pour somme 84. Quel est ce nombre ?",
+      "reponse": "14",
+      "reponsesAcceptees": [
+        "14"
+      ],
+      "clavier": "chiffres",
+      "indice": "Combien de fois le nombre a-t-on en tout, en comptant le nombre, son double et son triple ?",
+      "explication": [
+        "1 + 2 + 3 = 6 : on a 6 fois le nombre.",
+        "84 ÷ 6 = 14."
+      ],
+      "verification": "14 + 28 + 42 = 84.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-032",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-MA-42",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Complète la solution.",
+      "texte": "Deux nombres ont pour somme 60 et pour écart 12. Le plus grand est ___ et le plus petit est ___.",
+      "etiquettes": [
+        "36",
+        "24",
+        "30",
+        "48"
+      ],
+      "reponses": [
+        "36",
+        "24"
+      ],
+      "indice": "Retire l'écart de 12 à la somme : tu obtiens deux parts égales. Partage-les.",
+      "explication": [
+        "60 − 12 = 48 ; 48 ÷ 2 = 24 : c'est le plus petit.",
+        "24 + 12 = 36 : c'est le plus grand."
+      ],
+      "verification": "36 + 24 = 60 ; 36 − 24 = 12. (30 + 30 = 60 mais l'écart est 0 ; 48 + 12 = 60 mais l'écart est 36.)",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-033",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-MA-42",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Remets les étapes de la solution dans l'ordre.",
+      "enonce": "Deux sacs pèsent 90 kg en tout. L'un pèse 14 kg de plus que l'autre.",
+      "ordre": [
+        "Je retire l'écart du total : 90 − 14 = 76",
+        "Je partage en deux parts égales : 76 ÷ 2 = 38",
+        "J'ajoute l'écart à la petite part : 38 + 14 = 52",
+        "Je vérifie : 38 + 52 = 90"
+      ],
+      "indice": "On commence par rendre les deux barres égales, et on termine par une vérification.",
+      "explication": [
+        "90 − 14 = 76 : deux parts égales.",
+        "76 ÷ 2 = 38 : le sac léger.",
+        "38 + 14 = 52 : le sac lourd.",
+        "38 + 52 = 90 : le total est juste."
+      ],
+      "verification": "90 − 14 = 76 ; 76 ÷ 2 = 38 ; 38 + 14 = 52 ; 38 + 52 = 90.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-034",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-42",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Résous le problème.",
+      "enonce": "Un nombre plus son quadruple font 75. Quel est ce nombre ?",
+      "reponse": "15",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un nombre plus son quadruple, cela fait combien de fois ce nombre ?",
+      "explication": [
+        "Le nombre et son quadruple, c'est 1 + 4 = 5 fois le nombre.",
+        "75 ÷ 5 = 15."
+      ],
+      "verification": "15 + 4 × 15 = 15 + 60 = 75.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-B-035",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-45",
+      "source": "Programme de mathématiques du cycle 3, CM2, Algèbre (p. 12), BO n° 16 du 17 avril 2025",
+      "consigne": "Trouve le nombre de bâtons.",
+      "enonce": "À chaque étape, on a 4 groupes de bâtons identiques et 2 bâtons de plus. À l'étape 1, chaque groupe a 1 bâton (6 bâtons en tout). À l'étape 2, chaque groupe a 2 bâtons (10 en tout). À l'étape 3, chaque groupe a 3 bâtons (14 en tout). Combien de bâtons à l'étape 60 ?",
+      "reponse": "242",
+      "reponsesAcceptees": [
+        "242"
+      ],
+      "clavier": "chiffres",
+      "indice": "À l'étape 60, combien de bâtons dans un groupe ? Il y a 4 groupes, puis les 2 bâtons de plus.",
+      "explication": [
+        "À l'étape 60, chaque groupe a 60 bâtons : 4 × 60 = 240.",
+        "On ajoute 2 bâtons : 242."
+      ],
+      "verification": "4 × 60 + 2 = 242. Contrôle à l'étape 3 : 4 × 3 + 2 = 14.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-45",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Algèbre (p. 16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis le bon calcul.",
+      "enonce": "Une croix : un carré au centre et 4 branches de carrés. Étape 1 : 1 carré par branche, soit 5 carrés en tout. Étape 2 : 2 carrés par branche, soit 9 carrés. Étape 3 : 3 carrés par branche, soit 13 carrés. Quel calcul donne le nombre de carrés à l'étape 25 ?",
+      "choix": [
+        "1 + 4 × 25",
+        "4 × 25",
+        "5 × 25",
+        "1 + 4 + 25"
+      ],
+      "reponse": "1 + 4 × 25",
+      "indice": "À l'étape 25, combien de carrés y a-t-il dans chaque branche ? Combien de branches ? Et au centre ?",
+      "explication": "À l'étape 25, chaque branche a 25 carrés : 4 × 25, plus le carré du centre : 1 + 4 × 25 = 101.",
+      "verification": "1 + 4 × 25 = 101. Contrôle à l'étape 3 : 1 + 4 × 3 = 13.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-45",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Algèbre (p. 16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis le bon calcul.",
+      "enonce": "Un rectangle de 2 lignes. Étape 1 : 2 lignes de 2 carreaux, soit 4 carreaux. Étape 2 : 2 lignes de 3 carreaux, soit 6. Étape 3 : 2 lignes de 4 carreaux, soit 8. Quel calcul donne le nombre de carreaux à l'étape 50 ?",
+      "choix": [
+        "2 × (50 + 1)",
+        "2 × 50",
+        "2 × 50 + 1",
+        "50 + 2"
+      ],
+      "reponse": "2 × (50 + 1)",
+      "indice": "À l'étape 50, combien de carreaux dans une ligne ? Compare avec le numéro de l'étape.",
+      "explication": "À l'étape n, une ligne a n + 1 carreaux : à l'étape 50, 51 carreaux, et il y a 2 lignes : 2 × (50 + 1) = 102.",
+      "verification": "2 × (50 + 1) = 102. Contrôle à l'étape 3 : 2 × 4 = 8 ; « 2 × 50 » donnerait 2 × 3 = 6 à l'étape 3, faux ; « 50 + 2 » donnerait 5, faux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-42",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Algèbre (p. 16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis le bon calcul.",
+      "enonce": "Un livre coûte 7 € de plus qu'un cahier. Ils coûtent 19 € ensemble. Quel calcul donne le prix du cahier ?",
+      "choix": [
+        "(19 − 7) ÷ 2",
+        "19 − 7",
+        "19 ÷ 2",
+        "(19 + 7) ÷ 2"
+      ],
+      "reponse": "(19 − 7) ÷ 2",
+      "indice": "Retire le surplus du livre : il reste deux parts égales.",
+      "explication": "Sans les 7 € en trop, le livre et le cahier coûtent le même prix : 19 − 7 = 12 €, soit 12 ÷ 2 = 6 € chacun. Le cahier coûte 6 €.",
+      "verification": "(19 − 7) ÷ 2 = 6 ; cahier 6 €, livre 13 € ; 6 + 13 = 19.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-F-004",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-42",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Algèbre (p. 16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Quand on connaît la somme de deux nombres et leur écart, le plus petit nombre est égal à (somme − écart) ÷ 2.",
+      "reponse": true,
+      "indice": "Teste avec les nombres 7 et 3.",
+      "explication": "En retirant l'écart de la somme, on obtient deux fois le plus petit nombre. C'est vrai.",
+      "verification": "Essai : 7 et 3, somme 10, écart 4 : (10 − 4) ÷ 2 = 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P08-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-42",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Algèbre (p. 16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis le bon calcul.",
+      "enonce": "Deux nombres ont pour somme 48. Le premier est 3 fois plus grand que le second. Quel calcul donne le second nombre ?",
+      "choix": [
+        "48 ÷ 4",
+        "48 ÷ 3",
+        "48 − 3",
+        "48 ÷ 2"
+      ],
+      "reponse": "48 ÷ 4",
+      "indice": "Le second est 1 barre. Combien de barres pour le premier ? Combien en tout ?",
+      "explication": "Le second nombre est 1 barre, le premier 3 barres : 4 barres en tout. Une barre vaut 48 ÷ 4 = 12.",
+      "verification": "Second 12, premier 36 ; 12 + 36 = 48.",
+      "statut": "relu"
+    }
+  ]
+}
