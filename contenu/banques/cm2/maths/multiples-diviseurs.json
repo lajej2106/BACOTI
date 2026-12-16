@@ -1,0 +1,1255 @@
+{
+  "plateau": {
+    "id": "cm2-maths-multiples-diviseurs",
+    "titre": "Multiples et diviseurs",
+    "niveau": "cm2",
+    "matiere": "maths",
+    "attendus": [
+      "CM2-MA-07",
+      "CM2-MA-08",
+      "CM2-MA-09"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-MA-P02-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-07",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel nombre est un multiple de 7 ?",
+      "choix": [
+        "28",
+        "27",
+        "36",
+        "45"
+      ],
+      "reponse": "28",
+      "indice": "Récite la table de 7 : 7, 14, 21...",
+      "explication": "Les multiples de 7 sont 7, 14, 21, 28, 35... : 28 = 7 × 4.",
+      "verification": "7 × 4 = 28 ; 27, 36 et 45 ne sont pas dans la table de 7 (28 − 1, 35 + 1, 42 + 3).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-07",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "6 est un diviseur de 54.",
+      "reponse": true,
+      "indice": "Cherche un nombre qui, multiplié par 6, donne 54.",
+      "explication": "Vrai : 6 × 9 = 54, donc 6 divise 54 (et 54 est un multiple de 6).",
+      "verification": "6 × 9 = 54 ; 54 ÷ 6 = 9, sans reste.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-07",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "7 divise 45.",
+      "reponse": false,
+      "indice": "Regarde les multiples de 7 autour de 45.",
+      "explication": "Faux : 7 × 6 = 42 et 7 × 7 = 49, donc 45 n'est pas dans la table de 7.",
+      "verification": "45 ÷ 7 = 6 reste 3 (7 × 6 = 42).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-08",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel nombre est un diviseur de 48 ?",
+      "choix": [
+        "5",
+        "7",
+        "9",
+        "6"
+      ],
+      "reponse": "6",
+      "indice": "Cherche un nombre dont la table contient 48.",
+      "explication": "6 × 8 = 48, donc 6 est un diviseur de 48. Ni 5, ni 7, ni 9 ne « tombent juste » sur 48.",
+      "verification": "6 × 8 = 48 ; 5 × 9 = 45 et 5 × 10 = 50 ; 7 × 7 = 49 ; 9 × 5 = 45 et 9 × 6 = 54.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-N-005",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-07",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "Quel est le plus petit multiple de 8 supérieur à 50 ?",
+      "reponse": "56",
+      "reponsesAcceptees": [
+        "56"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte de 8 en 8 : 8, 16, 24...",
+      "explication": "Les multiples de 8 : ..., 40, 48, 56. Le premier qui dépasse 50 est 56.",
+      "verification": "8 × 6 = 48 (trop petit) ; 8 × 7 = 56 > 50.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-N-006",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-MA-07",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Classe chaque nombre.",
+      "bacs": [
+        "Multiple de 9",
+        "Pas multiple de 9"
+      ],
+      "cartes": [
+        {
+          "texte": "18",
+          "bac": "Multiple de 9"
+        },
+        {
+          "texte": "45",
+          "bac": "Multiple de 9"
+        },
+        {
+          "texte": "63",
+          "bac": "Multiple de 9"
+        },
+        {
+          "texte": "28",
+          "bac": "Pas multiple de 9"
+        },
+        {
+          "texte": "40",
+          "bac": "Pas multiple de 9"
+        },
+        {
+          "texte": "50",
+          "bac": "Pas multiple de 9"
+        }
+      ],
+      "indice": "La table de 9 : 9, 18, 27, 36, 45, 54, 63...",
+      "explication": "18 = 9 × 2, 45 = 9 × 5 et 63 = 9 × 7 sont dans la table de 9 ; 28, 40 et 50 n'y sont pas.",
+      "verification": "9 × 2 = 18 ; 9 × 5 = 45 ; 9 × 7 = 63 ; 28 est entre 27 et 36, 40 entre 36 et 45, 50 entre 45 et 54.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-07",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel nombre est divisible par 2 ?",
+      "choix": [
+        "37",
+        "58",
+        "65",
+        "91"
+      ],
+      "reponse": "58",
+      "indice": "Regarde le dernier chiffre.",
+      "explication": "Un nombre est divisible par 2 si son dernier chiffre est 0, 2, 4, 6 ou 8 : 58 se termine par 8 (58 = 2 × 29).",
+      "verification": "2 × 29 = 58 ; 37, 65 et 91 se terminent par 7, 5 et 1.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-07",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un nombre qui se termine par 5 est un multiple de 5.",
+      "reponse": true,
+      "indice": "Pense à la table de 5 : 5, 10, 15, 20, 25...",
+      "explication": "Vrai : les multiples de 5 se terminent par 0 ou par 5.",
+      "verification": "5 × 3 = 15, 5 × 7 = 35, 5 × 9 = 45 : tous se terminent par 5.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-N-009",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-MA-07",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Classe chaque nombre.",
+      "bacs": [
+        "Multiple de 10",
+        "Pas multiple de 10"
+      ],
+      "cartes": [
+        {
+          "texte": "40",
+          "bac": "Multiple de 10"
+        },
+        {
+          "texte": "90",
+          "bac": "Multiple de 10"
+        },
+        {
+          "texte": "100",
+          "bac": "Multiple de 10"
+        },
+        {
+          "texte": "15",
+          "bac": "Pas multiple de 10"
+        },
+        {
+          "texte": "25",
+          "bac": "Pas multiple de 10"
+        },
+        {
+          "texte": "52",
+          "bac": "Pas multiple de 10"
+        }
+      ],
+      "indice": "Un multiple de 10 se termine par 0.",
+      "explication": "40, 90 et 100 se terminent par 0 : ils sont dans la table de 10. 15, 25 et 52 ne se terminent pas par 0.",
+      "verification": "10 × 4 = 40 ; 10 × 9 = 90 ; 10 × 10 = 100 ; 15 = 10 + 5, 25 = 20 + 5, 52 = 50 + 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-07",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel nombre est divisible par 5 mais pas par 10 ?",
+      "choix": [
+        "30",
+        "45",
+        "60",
+        "72"
+      ],
+      "reponse": "45",
+      "indice": "Un nombre divisible par 5 se termine par 0 ou 5. Pour 10, il faut finir par 0.",
+      "explication": "45 = 5 × 9 est divisible par 5 ; il se termine par 5, donc il n'est pas divisible par 10. 30 et 60 le sont par 10 ; 72 n'est pas divisible par 5.",
+      "verification": "45 ÷ 5 = 9 ; 45 ÷ 10 = 4 reste 5 ; 30 ÷ 10 = 3 ; 60 ÷ 10 = 6 ; 72 se termine par 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-N-011",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-08",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Compte.",
+      "enonce": "Combien le nombre 12 a-t-il de diviseurs ?",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche les couples de nombres dont le produit fait 12.",
+      "explication": "Les diviseurs de 12 sont 1, 2, 3, 4, 6 et 12 : cela fait 6 diviseurs.",
+      "verification": "1 × 12 = 12 ; 2 × 6 = 12 ; 3 × 4 = 12 : trois couples, donc 6 nombres.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-08",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quels sont tous les diviseurs de 10 ?",
+      "choix": [
+        "1, 2, 5, 10",
+        "1, 2, 5",
+        "1, 10",
+        "10, 20, 30, 40"
+      ],
+      "reponse": "1, 2, 5, 10",
+      "indice": "Cherche les couples dont le produit fait 10. N'oublie ni 1 ni 10.",
+      "explication": "1 × 10 = 10 et 2 × 5 = 10 : les diviseurs sont 1, 2, 5 et 10. « 10, 20, 30... » sont des multiples de 10, pas des diviseurs.",
+      "verification": "1 × 10 = 10 ; 2 × 5 = 10 ; 3 × 3 = 9 et 3 × 4 = 12 : 3 ne convient pas ; 4 non plus.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-08",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quels sont tous les diviseurs de 18 ?",
+      "choix": [
+        "1, 2, 3, 6, 9, 18",
+        "1, 2, 3, 9, 18",
+        "18, 36, 54, 72",
+        "1, 2, 3, 6, 9"
+      ],
+      "reponse": "1, 2, 3, 6, 9, 18",
+      "indice": "Cherche les couples dont le produit fait 18, sans en oublier.",
+      "explication": "1 × 18, 2 × 9 et 3 × 6 font 18 : les diviseurs sont 1, 2, 3, 6, 9 et 18. Il faut garder le 6 et le 18 lui-même.",
+      "verification": "1 × 18 = 18 ; 2 × 9 = 18 ; 3 × 6 = 18 ; 4 × 4 = 16 et 4 × 5 = 20 : 4 ne convient pas.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-N-014",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-MA-08",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Classe chaque nombre.",
+      "bacs": [
+        "Diviseur de 24",
+        "Pas diviseur de 24"
+      ],
+      "cartes": [
+        {
+          "texte": "3",
+          "bac": "Diviseur de 24"
+        },
+        {
+          "texte": "4",
+          "bac": "Diviseur de 24"
+        },
+        {
+          "texte": "8",
+          "bac": "Diviseur de 24"
+        },
+        {
+          "texte": "12",
+          "bac": "Diviseur de 24"
+        },
+        {
+          "texte": "5",
+          "bac": "Pas diviseur de 24"
+        },
+        {
+          "texte": "7",
+          "bac": "Pas diviseur de 24"
+        },
+        {
+          "texte": "9",
+          "bac": "Pas diviseur de 24"
+        },
+        {
+          "texte": "16",
+          "bac": "Pas diviseur de 24"
+        }
+      ],
+      "indice": "Un diviseur de 24 se range dans une table qui contient 24.",
+      "explication": "24 = 3 × 8 = 4 × 6 = 2 × 12 : 3, 4, 8 et 12 divisent 24. 5, 7, 9 et 16 ne le divisent pas.",
+      "verification": "24 ÷ 3 = 8 ; 24 ÷ 4 = 6 ; 24 ÷ 8 = 3 ; 24 ÷ 12 = 2 ; 24 ÷ 5 = 4 reste 4 ; 24 ÷ 7 = 3 reste 3 ; 24 ÷ 9 = 2 reste 6 ; 24 ÷ 16 = 1 reste 8.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-08",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel nombre n'est PAS un diviseur de 28 ?",
+      "choix": [
+        "4",
+        "7",
+        "14",
+        "8"
+      ],
+      "reponse": "8",
+      "indice": "Teste chaque nombre : 28 est-il dans sa table ?",
+      "explication": "4 × 7 = 28 et 14 × 2 = 28, donc 4, 7 et 14 divisent 28. Avec 8 : 8 × 3 = 24 et 8 × 4 = 32, on saute 28.",
+      "verification": "28 ÷ 8 = 3 reste 4 ; 28 ÷ 4 = 7 ; 28 ÷ 7 = 4 ; 28 ÷ 14 = 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-N-016",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-08",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "Quel est le plus grand diviseur de 30 qui soit plus petit que 30 ?",
+      "reponse": "15",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche le plus petit diviseur de 30 autre que 1, puis le nombre qui, multiplié par lui, donne 30.",
+      "explication": "30 = 2 × 15 : 15 divise 30. Le diviseur suivant est 30 lui-même.",
+      "verification": "Diviseurs de 30 : 1, 2, 3, 5, 6, 10, 15, 30 ; juste avant 30 : 15.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-N-017",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-MA-07",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Complète avec les bonnes étiquettes.",
+      "texte": "7 × ___ = 42, donc 42 est un ___ de 7 et 7 est un ___ de 42.",
+      "etiquettes": [
+        "6",
+        "multiple",
+        "diviseur",
+        "8"
+      ],
+      "reponses": [
+        "6",
+        "multiple",
+        "diviseur"
+      ],
+      "indice": "42 est dans la table de 7. Qui est dans la table de qui ?",
+      "explication": [
+        "7 × 6 = 42.",
+        "42 est dans la table de 7 : c'est un multiple de 7.",
+        "7 divise 42 : c'est un diviseur de 42."
+      ],
+      "verification": "7 × 6 = 42 ; 7 × 8 = 56, pas 42.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-08",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel nombre est un diviseur de 72 ?",
+      "choix": [
+        "14",
+        "16",
+        "25",
+        "9"
+      ],
+      "reponse": "9",
+      "indice": "Cherche une table qui contient 72.",
+      "explication": "9 × 8 = 72, donc 9 divise 72.",
+      "verification": "72 ÷ 9 = 8 ; 72 ÷ 14 = 5 reste 2 ; 72 ÷ 16 = 4 reste 8 ; 72 ÷ 25 = 2 reste 22.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel nombre est à la fois un multiple de 3 et un multiple de 4 ?",
+      "choix": [
+        "24",
+        "18",
+        "16",
+        "20"
+      ],
+      "reponse": "24",
+      "indice": "Il doit être dans la table de 3 ET dans la table de 4.",
+      "explication": "24 = 3 × 8 = 4 × 6. 18 est dans la table de 3 seulement ; 16 et 20 dans celle de 4 seulement.",
+      "verification": "24 ÷ 3 = 8 ; 24 ÷ 4 = 6 ; 18 ÷ 4 = 4 reste 2 ; 16 ÷ 3 = 5 reste 1 ; 20 ÷ 3 = 6 reste 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel nombre est un diviseur de 12 et de 18 à la fois ?",
+      "choix": [
+        "4",
+        "6",
+        "9",
+        "12"
+      ],
+      "reponse": "6",
+      "indice": "Il doit diviser 12 ET diviser 18.",
+      "explication": "6 × 2 = 12 et 6 × 3 = 18 : 6 divise les deux. 4 et 12 ne divisent pas 18 ; 9 ne divise pas 12.",
+      "verification": "12 ÷ 6 = 2 ; 18 ÷ 6 = 3 ; 18 ÷ 4 = 4 reste 2 ; 12 ÷ 9 = 1 reste 3 ; 18 ÷ 12 = 1 reste 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quels sont tous les diviseurs communs de 12 et de 18 ?",
+      "choix": [
+        "1, 2, 3, 6",
+        "1, 2, 3, 4, 6",
+        "1, 6",
+        "2, 3, 6, 12"
+      ],
+      "reponse": "1, 2, 3, 6",
+      "indice": "Écris les diviseurs de 12, puis ceux de 18, et garde ceux qui sont dans les deux listes.",
+      "explication": "Diviseurs de 12 : 1, 2, 3, 4, 6, 12. Diviseurs de 18 : 1, 2, 3, 6, 9, 18. Dans les deux : 1, 2, 3 et 6.",
+      "verification": "12 : 1, 2, 3, 4, 6, 12 ; 18 : 1, 2, 3, 6, 9, 18 ; 4 ne divise pas 18 (18 ÷ 4 = 4 reste 2).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quels sont tous les diviseurs communs de 20 et de 30 ?",
+      "choix": [
+        "1, 2, 5, 10",
+        "1, 2, 5, 10, 20",
+        "1, 2, 4, 5, 10",
+        "10, 20, 30"
+      ],
+      "reponse": "1, 2, 5, 10",
+      "indice": "Liste les diviseurs de 20, puis ceux de 30.",
+      "explication": "Diviseurs de 20 : 1, 2, 4, 5, 10, 20. Diviseurs de 30 : 1, 2, 3, 5, 6, 10, 15, 30. Communs : 1, 2, 5, 10.",
+      "verification": "20 : 1, 2, 4, 5, 10, 20 ; 30 : 1, 2, 3, 5, 6, 10, 15, 30 ; 30 ÷ 20 = 1 reste 10 ; 30 ÷ 4 = 7 reste 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Cherche.",
+      "enonce": "Quel est le plus grand nombre qui divise à la fois 24 et 30 ?",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Écris les diviseurs de 24 et ceux de 30, puis compare.",
+      "explication": "Diviseurs de 24 : 1, 2, 3, 4, 6, 8, 12, 24. Diviseurs de 30 : 1, 2, 3, 5, 6, 10, 15, 30. Le plus grand en commun est 6.",
+      "verification": "24 ÷ 6 = 4 ; 30 ÷ 6 = 5 ; 30 ÷ 8 = 3 reste 6 ; 30 ÷ 12 = 2 reste 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Compte.",
+      "enonce": "Combien de diviseurs communs ont 16 et 24 ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Liste les diviseurs de 16, puis ceux de 24.",
+      "explication": "Diviseurs de 16 : 1, 2, 4, 8, 16. Diviseurs de 24 : 1, 2, 3, 4, 6, 8, 12, 24. En commun : 1, 2, 4 et 8, soit 4 nombres.",
+      "verification": "16 ÷ 8 = 2 ; 24 ÷ 8 = 3 ; 16 ÷ 16 = 1 mais 24 ÷ 16 = 1 reste 8.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Cherche.",
+      "enonce": "Quel est le plus petit nombre (autre que 0) qui est à la fois un multiple de 6 et un multiple de 9 ?",
+      "reponse": "18",
+      "reponsesAcceptees": [
+        "18"
+      ],
+      "clavier": "chiffres",
+      "indice": "Écris les multiples de 6, puis ceux de 9, jusqu'à en trouver un en commun.",
+      "explication": "Multiples de 6 : 6, 12, 18... Multiples de 9 : 9, 18... Le premier commun est 18.",
+      "verification": "6 × 3 = 18 ; 9 × 2 = 18 ; 9 n'est pas dans la table de 6 (9 = 6 + 3).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quels sont les multiples communs de 4 et de 6 qui sont plus grands que 0 et plus petits que 40 ?",
+      "choix": [
+        "12, 24, 36",
+        "24, 48",
+        "4, 6, 12, 24",
+        "12, 24, 36, 48"
+      ],
+      "reponse": "12, 24, 36",
+      "indice": "Écris les multiples de 4 et ceux de 6 jusqu'à 40.",
+      "explication": "Multiples de 4 : 4, 8, 12, 16, 20, 24, 28, 32, 36. Multiples de 6 : 6, 12, 18, 24, 30, 36. En commun : 12, 24 et 36 (48 dépasse 40).",
+      "verification": "12 = 4 × 3 = 6 × 2 ; 24 = 4 × 6 = 6 × 4 ; 36 = 4 × 9 = 6 × 6 ; 48 > 40.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-B-007",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Classe chaque nombre.",
+      "bacs": [
+        "Multiple de 3 et de 5",
+        "Pas multiple de 3 et de 5 à la fois"
+      ],
+      "cartes": [
+        {
+          "texte": "15",
+          "bac": "Multiple de 3 et de 5"
+        },
+        {
+          "texte": "30",
+          "bac": "Multiple de 3 et de 5"
+        },
+        {
+          "texte": "45",
+          "bac": "Multiple de 3 et de 5"
+        },
+        {
+          "texte": "60",
+          "bac": "Multiple de 3 et de 5"
+        },
+        {
+          "texte": "20",
+          "bac": "Pas multiple de 3 et de 5 à la fois"
+        },
+        {
+          "texte": "25",
+          "bac": "Pas multiple de 3 et de 5 à la fois"
+        },
+        {
+          "texte": "33",
+          "bac": "Pas multiple de 3 et de 5 à la fois"
+        },
+        {
+          "texte": "40",
+          "bac": "Pas multiple de 3 et de 5 à la fois"
+        }
+      ],
+      "indice": "Il faut être dans la table de 3 ET dans la table de 5.",
+      "explication": "15, 30, 45 et 60 sont des multiples de 3 et de 5 à la fois. 20, 25 et 40 sont dans la table de 5 seulement ; 33 dans celle de 3 seulement.",
+      "verification": "15 = 3 × 5 ; 30 = 3 × 10 = 5 × 6 ; 45 = 3 × 15 = 5 × 9 ; 60 = 3 × 20 = 5 × 12 ; 33 ÷ 5 = 6 reste 3 ; 20 ÷ 3 = 6 reste 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 2, 12)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On range des jetons en paquets de 6, sans reste. On peut aussi les ranger en paquets de 8, sans reste. Combien de jetons peut-il y avoir ?",
+      "choix": [
+        "48",
+        "36",
+        "40",
+        "28"
+      ],
+      "reponse": "48",
+      "indice": "Le nombre de jetons doit être dans la table de 6 ET dans la table de 8.",
+      "explication": "48 = 6 × 8 : il convient pour les deux. 36 est dans la table de 6 seulement ; 40 dans celle de 8 seulement ; 28 dans aucune.",
+      "verification": "48 ÷ 6 = 8 ; 48 ÷ 8 = 6 ; 36 ÷ 8 = 4 reste 4 ; 40 ÷ 6 = 6 reste 4 ; 28 ÷ 6 = 4 reste 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 2, 12)",
+      "consigne": "Cherche.",
+      "enonce": "Des jetons se rangent en paquets de 6 sans reste, ou en paquets de 8 sans reste. Quel est le plus petit nombre de jetons possible (plus que 0) ?",
+      "reponse": "24",
+      "reponsesAcceptees": [
+        "24"
+      ],
+      "clavier": "chiffres",
+      "indice": "Écris les multiples de 6 : 6, 12, 18... puis ceux de 8.",
+      "explication": "Multiples de 6 : 6, 12, 18, 24. Multiples de 8 : 8, 16, 24. Le premier commun est 24.",
+      "verification": "24 ÷ 6 = 4 ; 24 ÷ 8 = 3 ; aucun nombre plus petit n'est dans les deux tables.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-B-010",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-08",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 2, 12)",
+      "consigne": "Compte.",
+      "enonce": "On veut un rectangle d'aire 24 cm², avec des côtés qui mesurent un nombre entier de centimètres. Combien de rectangles différents peut-on dessiner ? (Un rectangle de 2 cm sur 12 cm et un de 12 cm sur 2 cm comptent pour un seul.)",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche les couples (longueur × largeur) dont le produit vaut 24.",
+      "explication": "1 × 24, 2 × 12, 3 × 8 et 4 × 6 valent 24 : 4 rectangles.",
+      "verification": "1 × 24 = 24 ; 2 × 12 = 24 ; 3 × 8 = 24 ; 4 × 6 = 24 ; 5 ne divise pas 24.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-08",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 2, 12)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un rectangle a une aire de 60 cm² et un côté de 12 cm. Combien mesure l'autre côté ?",
+      "choix": [
+        "5 cm",
+        "6 cm",
+        "10 cm",
+        "48 cm"
+      ],
+      "reponse": "5 cm",
+      "indice": "Cherche le nombre qui, multiplié par 12, donne 60.",
+      "explication": "12 × 5 = 60 : l'autre côté mesure 5 cm.",
+      "verification": "12 × 5 = 60 ; 12 × 6 = 72 ; 12 × 10 = 120.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le nombre 12 est un multiple commun de 3 et de 4.",
+      "reponse": true,
+      "indice": "12 est-il dans la table de 3 ? Et dans la table de 4 ?",
+      "explication": "12 = 3 × 4, donc il est dans les deux tables.",
+      "verification": "12 ÷ 3 = 4 ; 12 ÷ 4 = 3.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-08",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les diviseurs de 30 sont 1, 2, 3, 5, 10, 15 et 30.",
+      "reponse": false,
+      "indice": "Teste 6 : 30 est-il dans la table de 6 ?",
+      "explication": "Faux : il manque 6, car 6 × 5 = 30. Les diviseurs de 30 sont 1, 2, 3, 5, 6, 10, 15 et 30.",
+      "verification": "30 ÷ 6 = 5 ; liste complète : 1 × 30, 2 × 15, 3 × 10, 5 × 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-08",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Combien le nombre 30 a-t-il de diviseurs ?",
+      "choix": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "reponse": "8",
+      "indice": "Cherche les couples dont le produit fait 30 : 1 × 30, 2 × 15...",
+      "explication": "1 × 30, 2 × 15, 3 × 10 et 5 × 6 font 30 : les diviseurs sont 1, 2, 3, 5, 6, 10, 15 et 30, soit 8.",
+      "verification": "1 × 30 = 30 ; 2 × 15 = 30 ; 3 × 10 = 30 ; 5 × 6 = 30 ; 4 ne divise pas 30 (4 × 7 = 28, 4 × 8 = 32) ; 8 liste = 4 couples × 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-B-015",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-08",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Calcule.",
+      "enonce": "Quel est le plus grand diviseur de 84 qui soit plus petit que 84 ?",
+      "reponse": "42",
+      "reponsesAcceptees": [
+        "42"
+      ],
+      "clavier": "chiffres",
+      "indice": "Quel est le plus petit nombre autre que 1 qui divise 84 ? Que donne 84 divisé par lui ?",
+      "explication": "84 = 2 × 42 : 42 divise 84, et aucun nombre entre 42 et 84 ne le divise.",
+      "verification": "42 × 2 = 84 ; un diviseur d de 84 plus petit que 84 s'écrit 84 = d × k avec k au moins 2, donc d est au plus 42.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-B-016",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-MA-08",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Classe chaque nombre.",
+      "bacs": [
+        "Diviseur de 60",
+        "Pas diviseur de 60"
+      ],
+      "cartes": [
+        {
+          "texte": "4",
+          "bac": "Diviseur de 60"
+        },
+        {
+          "texte": "12",
+          "bac": "Diviseur de 60"
+        },
+        {
+          "texte": "15",
+          "bac": "Diviseur de 60"
+        },
+        {
+          "texte": "20",
+          "bac": "Diviseur de 60"
+        },
+        {
+          "texte": "8",
+          "bac": "Pas diviseur de 60"
+        },
+        {
+          "texte": "9",
+          "bac": "Pas diviseur de 60"
+        },
+        {
+          "texte": "14",
+          "bac": "Pas diviseur de 60"
+        },
+        {
+          "texte": "25",
+          "bac": "Pas diviseur de 60"
+        }
+      ],
+      "indice": "Cherche si 60 est dans la table de chaque nombre.",
+      "explication": "60 = 4 × 15 = 12 × 5 = 20 × 3 : 4, 12, 15 et 20 divisent 60. 8, 9, 14 et 25 ne le divisent pas.",
+      "verification": "60 ÷ 8 = 7 reste 4 ; 60 ÷ 9 = 6 reste 6 ; 60 ÷ 14 = 4 reste 4 ; 60 ÷ 25 = 2 reste 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-08",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "7 est un diviseur de 91.",
+      "reponse": true,
+      "indice": "Essaie 7 × 10, puis ajoute des 7.",
+      "explication": "Vrai : 7 × 13 = 91 (70 + 21).",
+      "verification": "7 × 13 = 70 + 21 = 91.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-08",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Combien le nombre 17 a-t-il de diviseurs ?",
+      "choix": [
+        "1",
+        "2",
+        "3",
+        "17"
+      ],
+      "reponse": "2",
+      "indice": "Essaie les tables de 2, 3, 4... jusqu'à 8.",
+      "explication": "Seuls 1 et 17 divisent 17 : 17 = 1 × 17 et aucune autre table ne contient 17.",
+      "verification": "17 ÷ 2 = 8 reste 1 ; 17 ÷ 3 = 5 reste 2 ; 17 ÷ 4 = 4 reste 1 ; 5 × 3 = 15 et 5 × 4 = 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Compte.",
+      "enonce": "Combien de diviseurs communs ont 18 et 27 ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Liste les diviseurs de 18, puis ceux de 27.",
+      "explication": "Diviseurs de 18 : 1, 2, 3, 6, 9, 18. Diviseurs de 27 : 1, 3, 9, 27. En commun : 1, 3 et 9, soit 3 nombres.",
+      "verification": "18 ÷ 9 = 2 ; 27 ÷ 9 = 3 ; 27 ÷ 2 = 13 reste 1 ; 27 ÷ 6 = 4 reste 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-08",
+      "source": "Programme de mathématiques du cycle 3, CM2, Multiples et diviseurs (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "On veut partager 60 billes en paquets égaux, sans reste. Quel nombre de paquets est impossible ?",
+      "choix": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "reponse": "7",
+      "indice": "Un nombre de paquets possible divise 60.",
+      "explication": "4 × 15, 5 × 12 et 6 × 10 valent 60 : 4, 5 et 6 conviennent. 7 ne divise pas 60 (60 = 7 × 8 + 4).",
+      "verification": "60 ÷ 4 = 15 ; 60 ÷ 5 = 12 ; 60 ÷ 6 = 10 ; 60 ÷ 7 = 8 reste 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-F-001",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-07",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions (p. 15-16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Complète.",
+      "enonce": "Complète l'égalité de fractions : 2/3 = ?/12. Quel nombre faut-il écrire à la place du ? ",
+      "reponse": "8",
+      "reponsesAcceptees": [
+        "8"
+      ],
+      "clavier": "chiffres",
+      "indice": "Par quel nombre faut-il multiplier 3 pour obtenir 12 ?",
+      "explication": "12 = 3 × 4 : on multiplie aussi le numérateur par 4, donc 2 × 4 = 8. Ainsi 2/3 = 8/12.",
+      "verification": "3 × 4 = 12 ; 2 × 4 = 8 ; 8/12 divisé par 4 en haut et en bas redonne 2/3.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-08",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions (p. 15-16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Complète.",
+      "enonce": "Complète l'égalité de fractions : 6/8 = 3/?. Quel nombre faut-il écrire à la place du ? ",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Par quel nombre a-t-on divisé 6 pour obtenir 3 ?",
+      "explication": "6 ÷ 2 = 3 : on divise aussi le dénominateur par 2, donc 8 ÷ 2 = 4. Ainsi 6/8 = 3/4.",
+      "verification": "6 ÷ 2 = 3 ; 8 ÷ 2 = 4 ; 3/4 multiplié par 2 en haut et en bas redonne 6/8.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-08",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions (p. 15-16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Complète.",
+      "enonce": "Complète l'égalité de fractions : 15/20 = ?/4. Quel nombre faut-il écrire à la place du ? ",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Par quel nombre a-t-on divisé 20 pour obtenir 4 ?",
+      "explication": "20 ÷ 5 = 4 : on divise aussi le numérateur par 5, donc 15 ÷ 5 = 3. Ainsi 15/20 = 3/4.",
+      "verification": "20 ÷ 5 = 4 ; 15 ÷ 5 = 3 ; 3 × 5 = 15 et 4 × 5 = 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-07",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions (p. 15-16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle fraction est égale à 3/5 ?",
+      "choix": [
+        "6/10",
+        "6/9",
+        "5/3",
+        "3/10"
+      ],
+      "reponse": "6/10",
+      "indice": "Cherche par quel nombre on multiplie le numérateur et le dénominateur.",
+      "explication": "3/5 = 6/10 car on multiplie le numérateur et le dénominateur par 2. 6/9 vaut 2/3, 5/3 est plus grand que 1 et 3/10 a un dénominateur multiplié par 2 seulement.",
+      "verification": "3 × 2 = 6 et 5 × 2 = 10 ; 6/9 : 6 ÷ 3 = 2 et 9 ÷ 3 = 3, donc 2/3, pas 3/5.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-F-005",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-07",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions (p. 15-16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les fractions 8/12 et 2/3 sont égales.",
+      "reponse": true,
+      "indice": "Divise le numérateur et le dénominateur de 8/12 par le même nombre.",
+      "explication": "Vrai : 8 ÷ 4 = 2 et 12 ÷ 4 = 3, donc 8/12 = 2/3.",
+      "verification": "8 ÷ 4 = 2 ; 12 ÷ 4 = 3 ; 2 × 4 = 8 et 3 × 4 = 12.",
+      "chronoSecondes": 5,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-F-006",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-07",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions (p. 15-16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les fractions 3/5 et 6/9 sont égales.",
+      "reponse": false,
+      "indice": "Essaie de passer de 3/5 à 6/9 en multipliant en haut et en bas par le même nombre.",
+      "explication": "Faux : 3 × 2 = 6 mais 5 × 2 = 10, pas 9. Ainsi 3/5 = 6/10, et 6/9 = 2/3.",
+      "verification": "3 × 2 = 6 ; 5 × 2 = 10 ≠ 9 ; 6 ÷ 3 = 2 et 9 ÷ 3 = 3, donc 6/9 = 2/3 ≠ 3/5.",
+      "chronoSecondes": 5,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions (p. 15-16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle fraction égale à 18/24 ne peut plus être simplifiée ?",
+      "choix": [
+        "3/4",
+        "9/12",
+        "6/8",
+        "2/3"
+      ],
+      "reponse": "3/4",
+      "indice": "Divise le numérateur et le dénominateur par un nombre qui les divise tous les deux, jusqu'à ne plus pouvoir.",
+      "explication": "18/24 = 9/12 = 6/8 = 3/4 ; seul 3/4 ne se simplifie plus (3 et 4 n'ont que 1 comme diviseur commun). 2/3 n'est pas égale à 18/24.",
+      "verification": "18 ÷ 6 = 3 et 24 ÷ 6 = 4 ; 3 × 8 = 24 et 2 × 8 = 16 ≠ 18 donc 2/3 ≠ 18/24.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-F-008",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions (p. 15-16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Cherche.",
+      "enonce": "Pour simplifier 18/24, on divise le numérateur et le dénominateur par le même nombre. Quel est le plus grand nombre qu'on peut choisir ?",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Écris les diviseurs de 18, puis ceux de 24.",
+      "explication": "Diviseurs de 18 : 1, 2, 3, 6, 9, 18. Diviseurs de 24 : 1, 2, 3, 4, 6, 8, 12, 24. Le plus grand en commun est 6.",
+      "verification": "18 ÷ 6 = 3 ; 24 ÷ 6 = 4 ; 24 ÷ 9 = 2 reste 6 donc 9 ne convient pas.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions (p. 15-16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pour simplifier 30/45 le plus possible, par quel nombre divise-t-on le numérateur et le dénominateur ?",
+      "choix": [
+        "3",
+        "5",
+        "15",
+        "10"
+      ],
+      "reponse": "15",
+      "indice": "Cherche le plus grand nombre qui divise à la fois 30 et 45.",
+      "explication": "30 ÷ 15 = 2 et 45 ÷ 15 = 3 : on obtient 2/3, qui ne se simplifie plus. Avec 3 ou 5, on peut encore simplifier ; 10 ne divise pas 45.",
+      "verification": "45 ÷ 10 = 4 reste 5 ; 30/3 = 10 et 45/3 = 15 puis 10/15 se simplifie par 5 ; 30/5 = 6 et 45/5 = 9 puis 6/9 se simplifie par 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions (p. 15-16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle fraction obtient-on en simplifiant 48/72 le plus possible ?",
+      "choix": [
+        "2/3",
+        "24/36",
+        "4/6",
+        "1/2"
+      ],
+      "reponse": "2/3",
+      "indice": "Cherche le plus grand diviseur commun de 48 et 72.",
+      "explication": "48 et 72 se divisent tous les deux par 24 : 48 ÷ 24 = 2 et 72 ÷ 24 = 3, donc 2/3. 24/36 et 4/6 sont égales mais se simplifient encore ; 1/2 n'est pas égale.",
+      "verification": "48 ÷ 24 = 2 ; 72 ÷ 24 = 3 ; 1/2 = 36/72 ≠ 48/72.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions (p. 15-16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Laquelle de ces fractions ne peut pas être simplifiée ?",
+      "choix": [
+        "4/6",
+        "9/12",
+        "5/8",
+        "10/15"
+      ],
+      "reponse": "5/8",
+      "indice": "Cherche si le numérateur et le dénominateur ont un diviseur commun autre que 1.",
+      "explication": "4/6 se simplifie par 2, 9/12 par 3 et 10/15 par 5. 5 et 8 n'ont que 1 comme diviseur commun.",
+      "verification": "4/6 = 2/3 ; 9/12 = 3/4 ; 10/15 = 2/3 ; diviseurs de 5 : 1 et 5 ; 8 ÷ 5 = 1 reste 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-F-012",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions (p. 15-16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Calcule.",
+      "enonce": "On simplifie 7/21 le plus possible. Quel est le dénominateur de la fraction obtenue ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche un nombre qui divise 7 et 21.",
+      "explication": "7 divise 7 et 21 : 7 ÷ 7 = 1 et 21 ÷ 7 = 3, donc 7/21 = 1/3. Le dénominateur est 3.",
+      "verification": "7 × 3 = 21 ; 1/3 multiplié par 7 en haut et en bas donne 7/21.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-F-013",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-MA-08",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions (p. 15-16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Classe chaque fraction.",
+      "bacs": [
+        "Égale à 2/3",
+        "Pas égale à 2/3"
+      ],
+      "cartes": [
+        {
+          "texte": "4/6",
+          "bac": "Égale à 2/3"
+        },
+        {
+          "texte": "10/15",
+          "bac": "Égale à 2/3"
+        },
+        {
+          "texte": "8/12",
+          "bac": "Égale à 2/3"
+        },
+        {
+          "texte": "6/8",
+          "bac": "Pas égale à 2/3"
+        },
+        {
+          "texte": "4/9",
+          "bac": "Pas égale à 2/3"
+        },
+        {
+          "texte": "12/20",
+          "bac": "Pas égale à 2/3"
+        }
+      ],
+      "indice": "Divise ou multiplie en haut et en bas par le même nombre pour retrouver 2/3.",
+      "explication": "4/6, 10/15 et 8/12 valent 2/3 (on multiplie 2 et 3 par 2, 5 et 4). 6/8 vaut 3/4, 4/9 n'est pas égale, 12/20 vaut 3/5.",
+      "verification": "2 × 2 = 4 et 3 × 2 = 6 ; 2 × 5 = 10 et 3 × 5 = 15 ; 2 × 4 = 8 et 3 × 4 = 12 ; 6/8 = 3/4 ; 2/3 = 6/9, pas 4/9 ; 12/20 = 3/5.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-F-014",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions (p. 15-16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "On peut simplifier 14/35 en divisant le numérateur et le dénominateur par 7.",
+      "reponse": true,
+      "indice": "14 et 35 sont-ils dans la table de 7 ?",
+      "explication": "Vrai : 14 ÷ 7 = 2 et 35 ÷ 7 = 5, donc 14/35 = 2/5.",
+      "verification": "7 × 2 = 14 ; 7 × 5 = 35.",
+      "chronoSecondes": 5,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-F-015",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-07",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions (p. 15-16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "On obtient une fraction égale si on multiplie seulement le numérateur par 3, sans changer le dénominateur.",
+      "reponse": false,
+      "indice": "Prends 2/5 et teste.",
+      "explication": "Faux : 2/5 devient 6/5, qui est plus grand que 1, alors que 2/5 est plus petit que 1. Il faut multiplier le numérateur ET le dénominateur.",
+      "verification": "2 × 3 = 6 ; 6/5 = 1 + 1/5 > 1 > 2/5.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-F-016",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-09",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions (p. 15-16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Complète.",
+      "enonce": "Complète l'égalité de fractions : 12/18 = ?/3. Quel nombre faut-il écrire à la place du ? ",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "Par quel nombre a-t-on divisé 18 pour obtenir 3 ?",
+      "explication": "18 ÷ 6 = 3 : on divise aussi le numérateur par 6, donc 12 ÷ 6 = 2. Ainsi 12/18 = 2/3.",
+      "verification": "18 ÷ 6 = 3 ; 12 ÷ 6 = 2 ; 2 × 6 = 12 et 3 × 6 = 18.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P02-F-017",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-07",
+      "source": "Programme de mathématiques du cycle 3, 6e, Fractions (p. 15-16), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Pour écrire 3/4 avec un dénominateur égal à 20, par quel nombre multiplie-t-on le numérateur et le dénominateur ?",
+      "choix": [
+        "4",
+        "5",
+        "16",
+        "17"
+      ],
+      "reponse": "5",
+      "indice": "Cherche le nombre qui, multiplié par 4, donne 20.",
+      "explication": "4 × 5 = 20 : on multiplie aussi 3 par 5, ce qui donne 15. Ainsi 3/4 = 15/20.",
+      "verification": "4 × 5 = 20 ; 3 × 5 = 15 ; 4 × 4 = 16 ≠ 20 ; 4 × 17 = 68.",
+      "statut": "relu"
+    }
+  ]
+}
