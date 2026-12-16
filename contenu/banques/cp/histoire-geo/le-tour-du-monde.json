@@ -1,0 +1,1311 @@
+{
+  "plateau": {
+    "id": "cp-histoire-geo-le-tour-du-monde",
+    "titre": "Le tour du monde",
+    "niveau": "cp",
+    "matiere": "histoire-geo",
+    "attendus": [
+      "CP-QM-26",
+      "CP-QM-27",
+      "CP-QM-28"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CP-HG-P12-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Qu'est-ce qu'un planisphère ?",
+      "consigneOrale": "Qu'est-ce qu'un planisphère ? Choisis : une carte à plat de tout le monde, une boule qui représente la Terre, ou un plan de l'école.",
+      "enonce": "Un planisphère, c'est ...",
+      "indice": "Le mot « planisphère » parle d'une carte posée à plat.",
+      "explication": "Un planisphère est une carte à plat qui montre toute la Terre.",
+      "verification": "Programme CP : « Reconnaitre un planisphère » ; planisphère = carte plane du monde entier.",
+      "statut": "relu",
+      "choix": [
+        "🗺️ une carte à plat de tout le monde",
+        "🌍 une boule qui représente la Terre",
+        "un plan de l'école"
+      ],
+      "reponse": "🗺️ une carte à plat de tout le monde"
+    },
+    {
+      "id": "CP-HG-P12-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Quel objet est une boule de la Terre ?",
+      "consigneOrale": "Quel objet est une boule qui représente la Terre ? Choisis : le globe, le planisphère ou la règle.",
+      "enonce": "La boule qui représente la Terre, c'est ...",
+      "indice": "Cet objet est rond comme une balle.",
+      "explication": "Le globe est une boule qui représente la Terre.",
+      "verification": "Globe terrestre = maquette sphérique de la Terre (programme : manipulation d'un globe terrestre).",
+      "statut": "relu",
+      "choix": [
+        "🌍 le globe",
+        "🗺️ le planisphère",
+        "📏 la règle"
+      ],
+      "reponse": "🌍 le globe"
+    },
+    {
+      "id": "CP-HG-P12-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Un planisphère montre tout le monde.",
+      "consigneOrale": "Écoute : un planisphère est une carte qui montre le monde entier. Vrai ou faux ?",
+      "enonce": "Un planisphère est une carte du monde entier.",
+      "indice": "Le planisphère montre toute la Terre sur une feuille.",
+      "explication": "C'est vrai : le planisphère montre toute la Terre à plat.",
+      "verification": "Planisphère = carte du monde entier (programme CP).",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CP-HG-P12-N-004",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Relie l'objet à sa forme.",
+      "consigneOrale": "Relie chaque objet à sa forme : le globe, le planisphère, le plan de la classe.",
+      "indice": "Le globe est rond, les deux autres sont plats.",
+      "explication": "Le globe est rond comme une balle. Le planisphère est plat et montre le monde. Le plan de la classe est plat et montre ma classe.",
+      "verification": "Globe = sphère ; planisphère = carte plane du monde ; plan = représentation plane d'un lieu proche.",
+      "statut": "relu",
+      "paires": [
+        [
+          "🌍 le globe",
+          "il est rond comme une balle"
+        ],
+        [
+          "🗺️ le planisphère",
+          "il est plat et montre le monde"
+        ],
+        [
+          "le plan de la classe",
+          "il est plat et montre ma classe"
+        ]
+      ]
+    },
+    {
+      "id": "CP-HG-P12-N-005",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "De l'eau ou de la terre ?",
+      "consigneOrale": "Trie ces lieux : l'océan Atlantique, l'océan Pacifique, l'océan Indien, une forêt, une montagne, un village. Il y a deux cases : de l'eau, de la terre.",
+      "indice": "Un océan est tout bleu sur une carte.",
+      "explication": "Les océans sont de l'eau. La forêt, la montagne et le village sont sur la terre.",
+      "verification": "Programme CP, repère « terres émergées / océans » : les océans sont de l'eau.",
+      "statut": "relu",
+      "bacs": [
+        "🌊 De l'eau",
+        "⛰️ De la terre"
+      ],
+      "cartes": [
+        {
+          "texte": "l'océan Atlantique",
+          "bac": "🌊 De l'eau"
+        },
+        {
+          "texte": "l'océan Pacifique",
+          "bac": "🌊 De l'eau"
+        },
+        {
+          "texte": "l'océan Indien",
+          "bac": "🌊 De l'eau"
+        },
+        {
+          "texte": "une forêt",
+          "bac": "⛰️ De la terre"
+        },
+        {
+          "texte": "une montagne",
+          "bac": "⛰️ De la terre"
+        },
+        {
+          "texte": "un village",
+          "bac": "⛰️ De la terre"
+        }
+      ]
+    },
+    {
+      "id": "CP-HG-P12-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Quelle couleur pour les océans ?",
+      "consigneOrale": "Sur un planisphère, de quelle couleur sont dessinés les océans, en général ? Choisis : bleu, rouge ou noir.",
+      "enonce": "Sur un planisphère, les océans sont dessinés en ...",
+      "indice": "Pense à la couleur de l'eau.",
+      "explication": "En général, les océans sont dessinés en bleu.",
+      "verification": "Convention des cartes : eau en bleu (codage usuel des planisphères).",
+      "statut": "relu",
+      "choix": [
+        "🔵 bleu",
+        "🔴 rouge",
+        "⚫ noir"
+      ],
+      "reponse": "🔵 bleu"
+    },
+    {
+      "id": "CP-HG-P12-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Qu'est-ce qu'un continent ?",
+      "consigneOrale": "Qu'est-ce qu'un continent ? Choisis : une très grande étendue de terre, une très grande étendue d'eau, ou une petite maison.",
+      "enonce": "Un continent, c'est ...",
+      "indice": "Un continent, ce n'est pas de l'eau.",
+      "explication": "Un continent est une très grande étendue de terre. Un océan est une très grande étendue d'eau.",
+      "verification": "Programme CP : différence entre continents (terres) et océans (eau).",
+      "statut": "relu",
+      "choix": [
+        "une très grande étendue de terre",
+        "une très grande étendue d'eau",
+        "une petite maison"
+      ],
+      "reponse": "une très grande étendue de terre"
+    },
+    {
+      "id": "CP-HG-P12-N-008",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Écoute et choisis.",
+      "consigneOrale": "Écoute bien, puis touche la bonne réponse.",
+      "indice": "Le texte dit que l'océan, c'est de l'eau.",
+      "explication": "Un océan est une très grande étendue d'eau.",
+      "verification": "Programme CP : continents (terres) et océans (eau).",
+      "statut": "relu",
+      "texteOral": "Sur la Terre, il y a de la terre et il y a de l'eau. Un océan est une très grande étendue d'eau. Qu'est-ce qu'un océan ?",
+      "langue": "fr",
+      "choix": [
+        "une très grande étendue d'eau",
+        "une très grande étendue de terre",
+        "une ville"
+      ],
+      "reponse": "une très grande étendue d'eau"
+    },
+    {
+      "id": "CP-HG-P12-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Où le Soleil se lève-t-il ?",
+      "consigneOrale": "Le Soleil se lève du côté de quel point cardinal ? Choisis : l'Est, l'Ouest ou le Nord.",
+      "enonce": "Le Soleil se lève du côté de ...",
+      "indice": "Le Nord est tout en haut de la carte : le Soleil ne se lève pas là.",
+      "explication": "Le Soleil se lève du côté de l'Est et se couche du côté de l'Ouest.",
+      "verification": "Le Soleil se lève à l'est (à peu près) et se couche à l'ouest ; Est/Ouest : repères du programme CP.",
+      "statut": "relu",
+      "choix": [
+        "l'Est",
+        "l'Ouest",
+        "le Nord"
+      ],
+      "reponse": "l'Est"
+    },
+    {
+      "id": "CP-HG-P12-N-010",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Où sont les points cardinaux ?",
+      "consigneOrale": "Sur la plupart des cartes, relie chaque point cardinal à sa place : le Nord, le Sud, l'Est, l'Ouest.",
+      "indice": "Le Nord est tout en haut. Le Sud est son contraire.",
+      "explication": "Sur la plupart des cartes, le Nord est en haut, le Sud en bas, l'Est à droite et l'Ouest à gauche.",
+      "verification": "Convention cartographique : nord en haut, donc est à droite, ouest à gauche ; repères Nord/Sud/Est/Ouest du programme CP.",
+      "statut": "relu",
+      "paires": [
+        [
+          "le Nord",
+          "en haut de la carte"
+        ],
+        [
+          "le Sud",
+          "en bas de la carte"
+        ],
+        [
+          "l'Est",
+          "à droite sur la carte"
+        ],
+        [
+          "l'Ouest",
+          "à gauche sur la carte"
+        ]
+      ]
+    },
+    {
+      "id": "CP-HG-P12-N-011",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-28",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Beaucoup ou peu d'habitants ?",
+      "consigneOrale": "Écoute : dans le monde, il y a des endroits où vivent beaucoup d'habitants et d'autres où vivent peu d'habitants. Vrai ou faux ?",
+      "enonce": "Dans le monde, il y a des endroits très peuplés et d'autres peu peuplés.",
+      "indice": "Une grande ville et un tout petit village n'ont pas autant d'habitants.",
+      "explication": "C'est vrai : les habitants ne sont pas répartis de la même façon partout sur la Terre.",
+      "verification": "Programme CP : « Comprendre que le monde est peuplé » ; répartition inégale des habitants.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CP-HG-P12-N-012",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Complète la phrase.",
+      "consigneOrale": "Complète : sur la plupart des cartes, le Nord est ... et le Sud est ... Choisis : en haut, en bas ou à droite.",
+      "indice": "Le Nord est du côté du haut de la carte.",
+      "explication": "Sur la plupart des cartes, le Nord est en haut et le Sud est en bas.",
+      "verification": "Convention cartographique : nord en haut, sud en bas.",
+      "statut": "relu",
+      "texte": "Le Nord est ___ et le Sud est ___.",
+      "etiquettes": [
+        "en haut",
+        "en bas",
+        "à droite"
+      ],
+      "reponses": [
+        "en haut",
+        "en bas"
+      ]
+    },
+    {
+      "id": "CP-HG-P12-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Lequel est un océan ?",
+      "consigneOrale": "Lequel est un océan ? Choisis : l'océan Pacifique, la ville de Paris ou la France.",
+      "enonce": "Un océan, c'est ...",
+      "indice": "Un océan est de l'eau, ce n'est ni une ville ni un pays.",
+      "explication": "L'océan Pacifique est un océan. Paris est une ville et la France est un pays.",
+      "verification": "Océans du programme CP : Atlantique, Pacifique, Indien.",
+      "statut": "relu",
+      "choix": [
+        "🌊 l'océan Pacifique",
+        "la ville de Paris",
+        "la France"
+      ],
+      "reponse": "🌊 l'océan Pacifique"
+    },
+    {
+      "id": "CP-HG-P12-N-014",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Écoute et choisis.",
+      "consigneOrale": "Écoute bien, puis touche la bonne réponse.",
+      "indice": "Le mot « océan » est dans chaque nom.",
+      "explication": "Ce sont des océans.",
+      "verification": "Océans du programme CP : Atlantique, Pacifique, Indien.",
+      "statut": "relu",
+      "texteOral": "L'océan Atlantique, l'océan Pacifique et l'océan Indien. Ce sont trois grandes étendues d'eau. Qu'est-ce que ce sont ?",
+      "langue": "fr",
+      "choix": [
+        "des océans",
+        "des pays",
+        "des villes"
+      ],
+      "reponse": "des océans"
+    },
+    {
+      "id": "CP-HG-P12-N-015",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Un océan ou un pays ?",
+      "consigneOrale": "Trie ces noms : l'océan Atlantique, l'océan Pacifique, l'océan Indien, la France, l'Espagne, l'Italie. Il y a deux cases : un océan, un pays.",
+      "indice": "Un océan, c'est de l'eau. Un pays, c'est de la terre où vivent des habitants.",
+      "explication": "L'Atlantique, le Pacifique et l'Indien sont des océans. La France, l'Espagne et l'Italie sont des pays.",
+      "verification": "Atlantique, Pacifique, Indien = océans ; France, Espagne, Italie = pays.",
+      "statut": "relu",
+      "bacs": [
+        "🌊 Un océan",
+        "Un pays"
+      ],
+      "cartes": [
+        {
+          "texte": "l'océan Atlantique",
+          "bac": "🌊 Un océan"
+        },
+        {
+          "texte": "l'océan Pacifique",
+          "bac": "🌊 Un océan"
+        },
+        {
+          "texte": "l'océan Indien",
+          "bac": "🌊 Un océan"
+        },
+        {
+          "texte": "la France",
+          "bac": "Un pays"
+        },
+        {
+          "texte": "l'Espagne",
+          "bac": "Un pays"
+        },
+        {
+          "texte": "l'Italie",
+          "bac": "Un pays"
+        }
+      ]
+    },
+    {
+      "id": "CP-HG-P12-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-27",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "La France, c'est quoi ?",
+      "consigneOrale": "La France, c'est quoi ? Choisis : un pays, un océan ou une ville.",
+      "enonce": "La France est ...",
+      "indice": "On y habite, il y a plusieurs villes dedans.",
+      "explication": "La France est un pays.",
+      "verification": "Programme CP : « Situer la France » ; la France est un pays (mots-clés : continent, océan, pays).",
+      "statut": "relu",
+      "choix": [
+        "un pays",
+        "un océan",
+        "une ville"
+      ],
+      "reponse": "un pays"
+    },
+    {
+      "id": "CP-HG-P12-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-27",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "La France est un continent.",
+      "consigneOrale": "Écoute : la France est un continent. Vrai ou faux ?",
+      "enonce": "La France est un continent.",
+      "indice": "Un continent est beaucoup plus grand qu'un pays.",
+      "explication": "C'est faux : la France est un pays, pas un continent.",
+      "verification": "Un pays est une partie d'un continent ; la France est un pays.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CP-HG-P12-N-018",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CP-QM-27",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Du plus petit au plus grand.",
+      "consigneOrale": "Range ces lieux du plus petit au plus grand : la France, ma classe, le monde entier, mon école, ma ville.",
+      "indice": "Ma classe est dans mon école, qui est dans ma ville.",
+      "explication": "Ma classe, mon école, ma ville, la France, puis le monde entier.",
+      "verification": "Emboîtement : une classe est dans une école, dans une ville, dans la France, dans le monde.",
+      "statut": "relu",
+      "ordre": [
+        "ma classe",
+        "mon école",
+        "ma ville",
+        "la France",
+        "le monde entier"
+      ]
+    },
+    {
+      "id": "CP-HG-P12-N-019",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-QM-27",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Complète la phrase.",
+      "consigneOrale": "Complète : la France est un ..., le Pacifique est un ... Choisis : pays, océan ou continent.",
+      "indice": "L'un est de la terre avec des habitants, l'autre est de l'eau.",
+      "explication": "La France est un pays. Le Pacifique est un océan.",
+      "verification": "Programme CP : pays, océan.",
+      "statut": "relu",
+      "texte": "La France est un ___. Le Pacifique est un ___.",
+      "etiquettes": [
+        "pays",
+        "océan",
+        "continent"
+      ],
+      "reponses": [
+        "pays",
+        "océan"
+      ]
+    },
+    {
+      "id": "CP-HG-P12-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-QM-28",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Où y a-t-il beaucoup d'habitants ?",
+      "consigneOrale": "Où y a-t-il le plus d'habitants ? Choisis : dans une grande ville, sur une très haute montagne ou en pleine mer.",
+      "enonce": "Beaucoup d'habitants vivent ...",
+      "indice": "Beaucoup de maisons et d'immeubles sont serrés les uns contre les autres.",
+      "explication": "Dans une grande ville, il y a beaucoup d'habitants.",
+      "verification": "Programme CP : le monde est peuplé ; une grande ville concentre beaucoup d'habitants.",
+      "statut": "relu",
+      "choix": [
+        "🏙️ dans une grande ville",
+        "⛰️ sur une très haute montagne",
+        "🌊 en pleine mer"
+      ],
+      "reponse": "🏙️ dans une grande ville"
+    },
+    {
+      "id": "CP-HG-P12-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Quel est le plus grand océan ?",
+      "consigneOrale": "Quel est le plus grand océan du monde ? Choisis : le Pacifique, l'Atlantique ou l'Indien.",
+      "enonce": "Le plus grand océan est ...",
+      "indice": "Regarde un globe : cet océan prend le plus de place.",
+      "explication": "Le plus grand océan est l'océan Pacifique.",
+      "verification": "Surfaces : Pacifique environ 165 à 180 millions de km² selon les sources, Atlantique environ 85 à 106, Indien environ 70 à 75 : l'ordre Pacifique > Atlantique > Indien est le même partout (Larousse, UNESCO).",
+      "statut": "relu",
+      "choix": [
+        "le Pacifique",
+        "l'Atlantique",
+        "l'Indien"
+      ],
+      "reponse": "le Pacifique"
+    },
+    {
+      "id": "CP-HG-P12-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Quel océan est à l'ouest de la France ?",
+      "consigneOrale": "Sur la côte ouest de la France, on voit un océan. Lequel ? Choisis : l'Atlantique, le Pacifique ou l'Indien.",
+      "enonce": "Sur la côte ouest de la France, il y a l'océan ...",
+      "indice": "Regarde le côté gauche de la France sur une carte : il y a de l'eau.",
+      "explication": "La France a une côte à l'ouest, au bord de l'océan Atlantique.",
+      "verification": "La côte ouest de la France (Bretagne, Vendée, Landes) borde l'océan Atlantique.",
+      "statut": "relu",
+      "choix": [
+        "Atlantique",
+        "Pacifique",
+        "Indien"
+      ],
+      "reponse": "Atlantique"
+    },
+    {
+      "id": "CP-HG-P12-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Quel est le plus petit des trois océans ?",
+      "consigneOrale": "Quel est le plus petit des trois océans ? Choisis : l'Indien, l'Atlantique ou le Pacifique.",
+      "enonce": "Le plus petit des trois océans est ...",
+      "indice": "Regarde un globe : cet océan prend le moins de place.",
+      "explication": "Le plus petit des trois océans est l'océan Indien.",
+      "verification": "Surfaces : Indien environ 70 à 75 millions de km² < Atlantique environ 85 à 106 < Pacifique environ 165 à 180 (Larousse, UNESCO).",
+      "statut": "relu",
+      "choix": [
+        "l'Indien",
+        "l'Atlantique",
+        "le Pacifique"
+      ],
+      "reponse": "l'Indien"
+    },
+    {
+      "id": "CP-HG-P12-B-004",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Du plus grand au plus petit océan.",
+      "consigneOrale": "Range ces océans du plus grand au plus petit : l'océan Indien, l'océan Pacifique, l'océan Atlantique.",
+      "indice": "Cherche d'abord l'océan qui prend le plus de place sur un globe.",
+      "explication": "Le Pacifique est le plus grand, puis l'Atlantique, puis l'Indien.",
+      "verification": "Surfaces : Pacifique environ 165 à 180 millions de km² > Atlantique environ 85 à 106 > Indien environ 70 à 75 (Larousse, UNESCO).",
+      "statut": "relu",
+      "ordre": [
+        "🌊 l'océan Pacifique",
+        "🌊 l'océan Atlantique",
+        "🌊 l'océan Indien"
+      ]
+    },
+    {
+      "id": "CP-HG-P12-B-005",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Plus d'eau que de terre ?",
+      "consigneOrale": "Écoute : sur la Terre, il y a plus d'eau que de terre. Vrai ou faux ?",
+      "enonce": "Sur la Terre, il y a plus d'eau que de terre.",
+      "indice": "Regarde un globe : il y a beaucoup de bleu.",
+      "explication": "C'est vrai : les océans couvrent la plus grande partie de la surface de la Terre.",
+      "verification": "Les océans couvrent environ 71 % de la surface de la Terre (Larousse, Canadian Encyclopedia).",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CP-HG-P12-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "À quoi sert un planisphère ?",
+      "consigneOrale": "À quoi sert un planisphère ? Choisis : voir toute la Terre en une seule fois à plat, compter les jours, ou peser les objets.",
+      "enonce": "Un planisphère sert à ...",
+      "indice": "Un globe est rond et encombrant, une feuille se range facilement.",
+      "explication": "Un planisphère permet de voir toute la Terre en une seule fois, à plat.",
+      "verification": "Programme CP : comprendre comment et pourquoi passer du globe au planisphère (voir toute la Terre à plat).",
+      "statut": "relu",
+      "choix": [
+        "voir toute la Terre en une fois, à plat",
+        "compter les jours",
+        "peser les objets"
+      ],
+      "reponse": "voir toute la Terre en une fois, à plat"
+    },
+    {
+      "id": "CP-HG-P12-B-007",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Le globe est rond.",
+      "consigneOrale": "Écoute : le globe a la forme d'une boule, comme la Terre. Vrai ou faux ?",
+      "enonce": "Le globe a la forme d'une boule, comme la Terre.",
+      "indice": "On peut le faire tourner.",
+      "explication": "C'est vrai : le globe est une boule qui représente la Terre.",
+      "verification": "La Terre est quasi sphérique ; le globe en est une maquette.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CP-HG-P12-B-008",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Relie l'indice à l'océan.",
+      "consigneOrale": "Relie chaque indice au bon océan : le plus grand océan, l'océan à l'ouest de la France, l'océan qui rappelle l'Inde.",
+      "indice": "Regarde une carte de France et un globe : chaque océan a sa place.",
+      "explication": "Le plus grand est le Pacifique, à l'ouest de la France c'est l'Atlantique, et l'océan Indien porte le nom de l'Inde.",
+      "verification": "Pacifique = le plus vaste ; Atlantique = côte ouest de la France ; Indien : nom tiré de l'Inde.",
+      "statut": "relu",
+      "paires": [
+        [
+          "le plus grand océan",
+          "l'océan Pacifique"
+        ],
+        [
+          "l'océan à l'ouest de la France",
+          "l'océan Atlantique"
+        ],
+        [
+          "l'océan au nom qui rappelle l'Inde",
+          "l'océan Indien"
+        ]
+      ]
+    },
+    {
+      "id": "CP-HG-P12-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Où est l'Ouest ?",
+      "consigneOrale": "Sur une carte, le Nord est en haut. Où est l'Ouest ? Choisis : à gauche, à droite ou en bas.",
+      "enonce": "Le Nord est en haut. L'Ouest est ...",
+      "indice": "L'Est et l'Ouest sont de chaque côté.",
+      "explication": "Quand le Nord est en haut, l'Ouest est à gauche.",
+      "verification": "Nord en haut, Est à droite, Ouest à gauche.",
+      "statut": "relu",
+      "choix": [
+        "à gauche",
+        "à droite",
+        "en bas"
+      ],
+      "reponse": "à gauche"
+    },
+    {
+      "id": "CP-HG-P12-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Le contraire de l'Est ?",
+      "consigneOrale": "Quel est le contraire de l'Est ? Choisis : l'Ouest, le Nord ou le Sud.",
+      "enonce": "Le contraire de l'Est, c'est ...",
+      "indice": "Il est de l'autre côté, à l'opposé de l'Est.",
+      "explication": "Le contraire de l'Est est l'Ouest.",
+      "verification": "Points cardinaux opposés : Nord-Sud, Est-Ouest.",
+      "statut": "relu",
+      "choix": [
+        "l'Ouest",
+        "le Nord",
+        "le Sud"
+      ],
+      "reponse": "l'Ouest"
+    },
+    {
+      "id": "CP-HG-P12-B-011",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Le Soleil se couche à l'Ouest.",
+      "consigneOrale": "Écoute : le Soleil se couche du côté de l'Ouest. Vrai ou faux ?",
+      "enonce": "Le Soleil se couche du côté de l'Ouest.",
+      "indice": "Il se lève d'un côté, il se couche du côté opposé.",
+      "explication": "C'est vrai : le Soleil se lève à l'Est et se couche à l'Ouest.",
+      "verification": "Lever à l'est, coucher à l'ouest (à peu près).",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CP-HG-P12-B-012",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Complète avec les bons mots.",
+      "consigneOrale": "Complète : le Soleil se lève à l'..., et se couche à l'... Choisis : Est, Ouest ou Sud.",
+      "indice": "Ces deux mots sont opposés l'un à l'autre.",
+      "explication": "Le Soleil se lève à l'Est et se couche à l'Ouest.",
+      "verification": "Lever à l'est, coucher à l'ouest (à peu près).",
+      "statut": "relu",
+      "texte": "Le Soleil se lève à l'___ et se couche à l'___.",
+      "etiquettes": [
+        "Est",
+        "Ouest",
+        "Sud"
+      ],
+      "reponses": [
+        "Est",
+        "Ouest"
+      ]
+    },
+    {
+      "id": "CP-HG-P12-B-013",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Un pays, un océan ou une ville ?",
+      "consigneOrale": "Trie ces noms : la France, l'Italie, l'océan Atlantique, l'océan Pacifique, Paris, Lyon. Il y a trois cases : un pays, un océan, une ville.",
+      "indice": "Une ville est dans un pays. Un océan est de l'eau.",
+      "explication": "La France et l'Italie sont des pays, l'Atlantique et le Pacifique sont des océans, Paris et Lyon sont des villes.",
+      "verification": "Paris et Lyon : villes de France ; France et Italie : pays ; Atlantique et Pacifique : océans.",
+      "statut": "relu",
+      "bacs": [
+        "Un pays",
+        "🌊 Un océan",
+        "🏙️ Une ville"
+      ],
+      "cartes": [
+        {
+          "texte": "la France",
+          "bac": "Un pays"
+        },
+        {
+          "texte": "l'Italie",
+          "bac": "Un pays"
+        },
+        {
+          "texte": "l'océan Atlantique",
+          "bac": "🌊 Un océan"
+        },
+        {
+          "texte": "l'océan Pacifique",
+          "bac": "🌊 Un océan"
+        },
+        {
+          "texte": "Paris",
+          "bac": "🏙️ Une ville"
+        },
+        {
+          "texte": "Lyon",
+          "bac": "🏙️ Une ville"
+        }
+      ]
+    },
+    {
+      "id": "CP-HG-P12-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-27",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Lequel est un pays ?",
+      "consigneOrale": "Lequel est un pays ? Choisis : l'Espagne, l'océan Atlantique ou la ville de Lyon.",
+      "enonce": "Un pays, c'est ...",
+      "indice": "Un pays a plusieurs villes et des frontières.",
+      "explication": "L'Espagne est un pays, comme la France.",
+      "verification": "Espagne = pays ; Atlantique = océan ; Lyon = ville.",
+      "statut": "relu",
+      "choix": [
+        "l'Espagne",
+        "l'océan Atlantique",
+        "la ville de Lyon"
+      ],
+      "reponse": "l'Espagne"
+    },
+    {
+      "id": "CP-HG-P12-B-015",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-27",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Paris est un pays.",
+      "consigneOrale": "Écoute : Paris est un pays. Vrai ou faux ?",
+      "enonce": "Paris est un pays.",
+      "indice": "Paris est une grande ville de France.",
+      "explication": "C'est faux : Paris est une ville de la France.",
+      "verification": "Paris est la capitale de la France, une ville.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CP-HG-P12-B-016",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-27",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "La France est petite sur le planisphère.",
+      "consigneOrale": "Écoute : sur un planisphère, la France est toute petite par rapport au monde entier. Vrai ou faux ?",
+      "enonce": "Sur un planisphère, la France est toute petite par rapport au monde entier.",
+      "indice": "Le planisphère montre le monde entier sur une feuille.",
+      "explication": "C'est vrai : la France est un petit pays sur la carte du monde.",
+      "verification": "La France hexagonale couvre environ 550 000 km², contre environ 510 millions de km² pour la surface de la Terre.",
+      "statut": "relu",
+      "reponse": true
+    },
+    {
+      "id": "CP-HG-P12-B-017",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CP-QM-27",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Écoute et choisis.",
+      "consigneOrale": "Écoute bien, puis touche la bonne réponse.",
+      "indice": "C'est le pays où nous vivons.",
+      "explication": "Paris, Lyon et Marseille sont des villes de la France.",
+      "verification": "Paris, Lyon et Marseille : villes de France.",
+      "statut": "relu",
+      "texteOral": "Paris, Lyon et Marseille sont trois villes. Elles sont dans le même pays. Quel est ce pays ?",
+      "langue": "fr",
+      "choix": [
+        "la France",
+        "l'Espagne",
+        "l'océan Atlantique"
+      ],
+      "reponse": "la France"
+    },
+    {
+      "id": "CP-HG-P12-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-28",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Où y a-t-il le plus d'habitants ?",
+      "consigneOrale": "Où y a-t-il le plus d'habitants ? Choisis : dans une grande ville ou dans un petit village.",
+      "enonce": "Il y a le plus d'habitants ...",
+      "indice": "Une grande ville est grande, un petit village est petit.",
+      "explication": "Dans une grande ville, il y a beaucoup plus d'habitants que dans un petit village.",
+      "verification": "Une grande ville compte des dizaines de milliers d'habitants ou plus ; un petit village, quelques centaines.",
+      "statut": "relu",
+      "choix": [
+        "🏙️ dans une grande ville",
+        "🏡 dans un petit village"
+      ],
+      "reponse": "🏙️ dans une grande ville"
+    },
+    {
+      "id": "CP-HG-P12-B-019",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-28",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Tous au même endroit ?",
+      "consigneOrale": "Écoute : tous les êtres humains vivent au même endroit sur la Terre. Vrai ou faux ?",
+      "enonce": "Tous les êtres humains vivent au même endroit sur la Terre.",
+      "indice": "Il y a beaucoup de pays dans le monde.",
+      "explication": "C'est faux : les êtres humains vivent dans de nombreux endroits de la Terre.",
+      "verification": "Programme CP : le monde est peuplé ; les habitants vivent dans de nombreux pays.",
+      "statut": "relu",
+      "reponse": false
+    },
+    {
+      "id": "CP-HG-P12-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-QM-28",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours préparatoire, géographie, thème 2",
+      "consigne": "Un endroit très peuplé.",
+      "consigneOrale": "Un endroit très peuplé, c'est un endroit où il y a ... Choisis : beaucoup d'habitants, peu d'habitants ou pas d'eau.",
+      "enonce": "Un endroit très peuplé, c'est un endroit où il y a ...",
+      "indice": "Peuplé veut dire qu'il y a des gens qui y vivent.",
+      "explication": "Un endroit très peuplé est un endroit où vivent beaucoup d'habitants.",
+      "verification": "Peuplement : nombre d'habitants d'un lieu ; très peuplé = beaucoup d'habitants.",
+      "statut": "relu",
+      "choix": [
+        "beaucoup d'habitants",
+        "peu d'habitants",
+        "pas d'eau"
+      ],
+      "reponse": "beaucoup d'habitants"
+    },
+    {
+      "id": "CP-HG-P12-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours élémentaire première année, géographie, thème 2",
+      "consigne": "Quelle zone est très froide ?",
+      "consigneOrale": "Quelle zone de la Terre est très froide toute l'année ? Choisis : la zone froide, la zone tropicale ou la zone tempérée.",
+      "enonce": "Il fait très froid toute l'année dans la zone ...",
+      "indice": "Pense à la glace et à la neige.",
+      "explication": "C'est la zone froide.",
+      "verification": "Programme CE1 : trois zones climatiques (tropicale, tempérée, froide).",
+      "statut": "relu",
+      "notionSuperieure": "CE1",
+      "choix": [
+        "froide",
+        "tropicale",
+        "tempérée"
+      ],
+      "reponse": "froide"
+    },
+    {
+      "id": "CP-HG-P12-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours élémentaire première année, géographie, thème 2",
+      "consigne": "Quelle zone est chaude toute l'année ?",
+      "consigneOrale": "Dans quelle zone fait-il chaud toute l'année ? Choisis : la zone tropicale, la zone froide ou la zone tempérée.",
+      "enonce": "Il fait chaud toute l'année dans la zone ...",
+      "indice": "Elle est située près du milieu de la Terre.",
+      "explication": "C'est la zone tropicale.",
+      "verification": "Programme CE1 : zone tropicale, zone tempérée, zone froide.",
+      "statut": "relu",
+      "notionSuperieure": "CE1",
+      "choix": [
+        "tropicale",
+        "froide",
+        "tempérée"
+      ],
+      "reponse": "tropicale"
+    },
+    {
+      "id": "CP-HG-P12-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-27",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours élémentaire première année, géographie, thème 2",
+      "consigne": "Paris est dans quelle zone ?",
+      "consigneOrale": "Paris, en France, est dans quelle zone ? Choisis : la zone tempérée, la zone froide ou la zone tropicale.",
+      "enonce": "Paris est dans la zone ...",
+      "indice": "Il n'y fait ni très chaud, ni très froid, avec quatre saisons.",
+      "explication": "Paris est dans la zone tempérée.",
+      "verification": "La France de l'Hexagone est dans la zone tempérée (programme CE1 : inscrire les territoires français dans les zones).",
+      "statut": "relu",
+      "notionSuperieure": "CE1",
+      "choix": [
+        "tempérée",
+        "froide",
+        "tropicale"
+      ],
+      "reponse": "tempérée"
+    },
+    {
+      "id": "CP-HG-P12-F-004",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours élémentaire première année, géographie, thème 2",
+      "consigne": "Relie la zone et son climat.",
+      "consigneOrale": "Relie chaque zone à son climat : la zone froide, la zone tempérée, la zone tropicale.",
+      "indice": "Froid, chaud, et entre les deux.",
+      "explication": "La zone froide est très froide, la zone tempérée a quatre saisons et la zone tropicale est chaude toute l'année.",
+      "verification": "Programme CE1 : zones tropicale, tempérée, froide.",
+      "statut": "relu",
+      "notionSuperieure": "CE1",
+      "paires": [
+        [
+          "la zone froide",
+          "très froid, de la glace"
+        ],
+        [
+          "la zone tempérée",
+          "quatre saisons, ni très chaud ni très froid"
+        ],
+        [
+          "la zone tropicale",
+          "chaud toute l'année"
+        ]
+      ]
+    },
+    {
+      "id": "CP-HG-P12-F-005",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours élémentaire première année, géographie, thème 2",
+      "consigne": "Du plus froid au plus chaud.",
+      "consigneOrale": "Range ces zones de la plus froide à la plus chaude : la zone tropicale, la zone froide, la zone tempérée.",
+      "indice": "La zone tempérée est entre les deux autres.",
+      "explication": "La zone froide, puis la zone tempérée, puis la zone tropicale.",
+      "verification": "Zone froide < zone tempérée < zone tropicale (températures moyennes).",
+      "statut": "relu",
+      "notionSuperieure": "CE1",
+      "ordre": [
+        "🧊 la zone froide",
+        "la zone tempérée",
+        "☀️ la zone tropicale"
+      ]
+    },
+    {
+      "id": "CP-HG-P12-F-006",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours élémentaire première année, géographie, thème 2",
+      "consigne": "Désert chaud ou désert froid ?",
+      "consigneOrale": "Trie : le Sahara, très chaud le jour, l'Antarctique, de la glace partout. Deux cases : désert chaud, désert froid.",
+      "indice": "Le Sahara est un désert d'Afrique. L'Antarctique est près du pôle Sud.",
+      "explication": "Le Sahara est un désert chaud, l'Antarctique est un désert froid.",
+      "verification": "Programme CE1 : principaux déserts (Antarctique, Sahara) ; désert chaud / désert froid.",
+      "statut": "relu",
+      "notionSuperieure": "CE1",
+      "bacs": [
+        "🏜️ Désert chaud",
+        "🧊 Désert froid"
+      ],
+      "cartes": [
+        {
+          "texte": "le Sahara",
+          "bac": "🏜️ Désert chaud"
+        },
+        {
+          "texte": "très chaud le jour",
+          "bac": "🏜️ Désert chaud"
+        },
+        {
+          "texte": "l'Antarctique",
+          "bac": "🧊 Désert froid"
+        },
+        {
+          "texte": "de la glace partout",
+          "bac": "🧊 Désert froid"
+        }
+      ]
+    },
+    {
+      "id": "CP-HG-P12-F-007",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours élémentaire première année, géographie, thème 2",
+      "consigne": "Le Sahara est un désert chaud.",
+      "consigneOrale": "Écoute : le Sahara est un désert chaud. Vrai ou faux ?",
+      "enonce": "Le Sahara est un désert chaud.",
+      "indice": "Pense au sable, au soleil et à très peu d'eau.",
+      "explication": "C'est vrai : le Sahara est un désert chaud.",
+      "verification": "Programme CE1 : principaux déserts (Antarctique, Sahara) ; Sahara = désert chaud.",
+      "statut": "relu",
+      "notionSuperieure": "CE1",
+      "reponse": true
+    },
+    {
+      "id": "CP-HG-P12-F-008",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours élémentaire première année, géographie, thème 2",
+      "consigne": "Dans un désert, il pleut peu.",
+      "consigneOrale": "Écoute : dans un désert, il tombe très peu de pluie. Vrai ou faux ?",
+      "enonce": "Dans un désert, il tombe très peu de pluie.",
+      "indice": "Il y a très peu de plantes dans un désert.",
+      "explication": "C'est vrai : un désert est un endroit où il tombe très peu de pluie.",
+      "verification": "Définition du désert : très faibles précipitations (programme CE1 : types de végétation).",
+      "statut": "relu",
+      "notionSuperieure": "CE1",
+      "reponse": true
+    },
+    {
+      "id": "CP-HG-P12-F-009",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours élémentaire première année, géographie, thème 2",
+      "consigne": "Relie le paysage et ce qu'on y voit.",
+      "consigneOrale": "Relie chaque paysage à ce qu'on y voit : la forêt, la prairie, le désert.",
+      "indice": "Arbres, herbe ou presque rien.",
+      "explication": "La forêt a beaucoup d'arbres, la prairie est couverte d'herbe et le désert a très peu de plantes.",
+      "verification": "Programme CE1 : forêt, prairie, désert (types de végétation).",
+      "statut": "relu",
+      "notionSuperieure": "CE1",
+      "paires": [
+        [
+          "🌳 la forêt",
+          "beaucoup d'arbres"
+        ],
+        [
+          "la prairie",
+          "de l'herbe et peu d'arbres"
+        ],
+        [
+          "🏜️ le désert",
+          "très peu de plantes"
+        ]
+      ]
+    },
+    {
+      "id": "CP-HG-P12-F-010",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours élémentaire première année, géographie, thème 2",
+      "consigne": "En automne, les arbres de la forêt.",
+      "consigneOrale": "Écoute : dans une forêt tempérée, beaucoup d'arbres perdent leurs feuilles en automne. Vrai ou faux ?",
+      "enonce": "Dans une forêt tempérée, beaucoup d'arbres perdent leurs feuilles en automne.",
+      "indice": "Pense aux feuilles qui tombent chez nous en octobre.",
+      "explication": "C'est vrai : beaucoup d'arbres des forêts tempérées perdent leurs feuilles en automne.",
+      "verification": "Forêt tempérée : feuillus caduques (programme CE1 : reconnaître forêt tempérée / forêt tropicale).",
+      "statut": "relu",
+      "notionSuperieure": "CE1",
+      "reponse": true
+    },
+    {
+      "id": "CP-HG-P12-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours élémentaire première année, géographie, thème 2",
+      "consigne": "La forêt amazonienne.",
+      "consigneOrale": "La forêt amazonienne est une forêt de quelle sorte ? Choisis : tropicale, tempérée ou froide.",
+      "enonce": "La forêt amazonienne est une forêt ...",
+      "indice": "Il y fait chaud toute l'année.",
+      "explication": "La forêt amazonienne est une forêt tropicale.",
+      "verification": "Programme CE1 : forêt amazonienne parmi les forêts tropicales citées.",
+      "statut": "relu",
+      "notionSuperieure": "CE1",
+      "choix": [
+        "tropicale",
+        "tempérée",
+        "froide"
+      ],
+      "reponse": "tropicale"
+    },
+    {
+      "id": "CP-HG-P12-F-012",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours élémentaire première année, géographie, thème 2",
+      "consigne": "Relie le relief et ce qu'il est.",
+      "consigneOrale": "Relie chaque relief à sa description : la montagne, la plaine, la vallée, le plateau.",
+      "indice": "Haut, plat, creux, ou haut et plat.",
+      "explication": "La montagne est très haute, la plaine est plate, la vallée est un creux entre des hauteurs, le plateau est haut et plat.",
+      "verification": "Programme CE1 : montagne, plaine, plateau, vallée.",
+      "statut": "relu",
+      "notionSuperieure": "CE1",
+      "paires": [
+        [
+          "🏔️ la montagne",
+          "très haute, avec des sommets"
+        ],
+        [
+          "la plaine",
+          "un grand terrain plat"
+        ],
+        [
+          "la vallée",
+          "un creux entre des montagnes"
+        ],
+        [
+          "le plateau",
+          "un terrain haut et plat"
+        ]
+      ]
+    },
+    {
+      "id": "CP-HG-P12-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours élémentaire première année, géographie, thème 2",
+      "consigne": "Où se jette un fleuve ?",
+      "consigneOrale": "Un fleuve se jette dans quoi ? Choisis : la mer ou l'océan, une montagne ou un désert.",
+      "enonce": "Un fleuve se jette dans ...",
+      "indice": "Le fleuve coule vers l'eau salée.",
+      "explication": "Un fleuve se jette dans la mer ou dans l'océan.",
+      "verification": "Programme CE1 : différence entre fleuve et rivière ; fleuve = se jette dans la mer ou l'océan, rivière = affluent d'un fleuve.",
+      "statut": "relu",
+      "notionSuperieure": "CE1",
+      "choix": [
+        "la mer ou l'océan",
+        "une montagne",
+        "un désert"
+      ],
+      "reponse": "la mer ou l'océan"
+    },
+    {
+      "id": "CP-HG-P12-F-014",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours élémentaire première année, géographie, thème 2",
+      "consigne": "Lequel est un fleuve ?",
+      "consigneOrale": "Lequel est un fleuve ? Choisis : l'Amazone, les Alpes ou le Sahara.",
+      "enonce": "Un fleuve, c'est ...",
+      "indice": "Un fleuve est un grand cours d'eau.",
+      "explication": "L'Amazone est un fleuve. Les Alpes sont des montagnes. Le Sahara est un désert.",
+      "verification": "Programme CE1 : Amazone, Mississippi, Nil parmi les plus longs fleuves.",
+      "statut": "relu",
+      "notionSuperieure": "CE1",
+      "choix": [
+        "l'Amazone",
+        "les Alpes",
+        "le Sahara"
+      ],
+      "reponse": "l'Amazone"
+    },
+    {
+      "id": "CP-HG-P12-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours élémentaire première année, géographie, thème 2",
+      "consigne": "Lesquelles sont des montagnes ?",
+      "consigneOrale": "Lesquelles sont des montagnes ? Choisis : les Alpes, le Nil ou le Sahara.",
+      "enonce": "Des chaînes de montagnes, ce sont ...",
+      "indice": "Il y a de la neige sur leurs sommets.",
+      "explication": "Les Alpes sont des montagnes. Le Nil est un fleuve et le Sahara est un désert.",
+      "verification": "Programme CE1 : massifs montagneux (Andes, Alpes, Atlas, Himalaya, Rocheuses).",
+      "statut": "relu",
+      "notionSuperieure": "CE1",
+      "choix": [
+        "les Alpes",
+        "le Nil",
+        "le Sahara"
+      ],
+      "reponse": "les Alpes"
+    },
+    {
+      "id": "CP-HG-P12-F-016",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours élémentaire première année, géographie, thème 2",
+      "consigne": "Les plus hauts sommets.",
+      "consigneOrale": "Quelles montagnes ont les plus hauts sommets du monde ? Choisis : l'Himalaya, les Alpes ou l'Atlas.",
+      "enonce": "Les plus hauts sommets du monde sont dans ...",
+      "indice": "Ces montagnes sont les plus hautes de la Terre.",
+      "explication": "L'Himalaya a les plus hauts sommets du monde, dont l'Everest.",
+      "verification": "Everest (Himalaya) environ 8 849 m (mesure sino-népalaise de 2020) ; Mont Blanc (Alpes) environ 4 806 m.",
+      "statut": "relu",
+      "notionSuperieure": "CE1",
+      "choix": [
+        "l'Himalaya",
+        "les Alpes",
+        "l'Atlas"
+      ],
+      "reponse": "l'Himalaya"
+    },
+    {
+      "id": "CP-HG-P12-F-017",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours élémentaire première année, géographie, thème 2",
+      "consigne": "Où vit l'ours polaire ?",
+      "consigneOrale": "Où vit l'ours polaire ? Choisis : près du pôle Nord, près du pôle Sud ou dans le Sahara.",
+      "enonce": "L'ours polaire vit ...",
+      "indice": "Son épais pelage blanc le protège du grand froid.",
+      "explication": "L'ours polaire vit près du pôle Nord, dans l'Arctique.",
+      "verification": "Ours polaire : Arctique uniquement (pas d'ours polaire en Antarctique), MNHN.",
+      "statut": "relu",
+      "notionSuperieure": "CE1",
+      "choix": [
+        "près du pôle Nord",
+        "près du pôle Sud",
+        "dans le Sahara"
+      ],
+      "reponse": "près du pôle Nord"
+    },
+    {
+      "id": "CP-HG-P12-F-018",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-QM-26",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours élémentaire première année, géographie, thème 2",
+      "consigne": "Le manchot empereur.",
+      "consigneOrale": "Écoute : le manchot empereur vit en Antarctique, près du pôle Sud. Vrai ou faux ?",
+      "enonce": "Le manchot empereur vit en Antarctique, près du pôle Sud.",
+      "indice": "Il a des plumes noires et blanches et vit sur la glace.",
+      "explication": "C'est vrai : le manchot empereur vit en Antarctique.",
+      "verification": "Manchot empereur : espèce de l'Antarctique, MNHN et National Geographic.",
+      "statut": "relu",
+      "notionSuperieure": "CE1",
+      "reponse": true
+    },
+    {
+      "id": "CP-HG-P12-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-28",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours élémentaire première année, géographie, thème 1",
+      "consigne": "Ville ou village ?",
+      "consigneOrale": "Qui a le plus d'habitants : une grande ville ou un petit village ? Choisis : la grande ville ou le petit village.",
+      "enonce": "Il y a le plus d'habitants dans ...",
+      "indice": "Une ville est plus grande qu'un village.",
+      "explication": "Une grande ville a beaucoup plus d'habitants qu'un petit village.",
+      "verification": "Programme CE1 : différence entre ville et village (nombre d'habitants).",
+      "statut": "relu",
+      "notionSuperieure": "CE1",
+      "choix": [
+        "une grande ville",
+        "un petit village"
+      ],
+      "reponse": "une grande ville"
+    },
+    {
+      "id": "CP-HG-P12-F-020",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-QM-28",
+      "source": "Programme d'histoire-géographie du cycle 2, arrêté du 22-4-2026, BO n° 22 du 28-5-2026 (NOR MENE2608631A), annexe 3, Cours élémentaire première année, géographie, thème 1",
+      "consigne": "Un foyer de peuplement.",
+      "consigneOrale": "Un grand foyer de peuplement, c'est une région où il y a ... Choisis : beaucoup d'habitants, peu d'habitants ou pas d'habitants.",
+      "enonce": "Un grand foyer de peuplement est une région où il y a ...",
+      "indice": "Peupler, c'est mettre des habitants.",
+      "explication": "Un grand foyer de peuplement est une région où vivent beaucoup d'habitants.",
+      "verification": "Programme CE1 : grands foyers de peuplement = fortes densités.",
+      "statut": "relu",
+      "notionSuperieure": "CE1",
+      "choix": [
+        "beaucoup d'habitants",
+        "peu d'habitants",
+        "pas d'habitants"
+      ],
+      "reponse": "beaucoup d'habitants"
+    }
+  ]
+}
