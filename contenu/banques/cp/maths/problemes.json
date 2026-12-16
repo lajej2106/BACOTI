@@ -1,0 +1,1199 @@
+{
+  "plateau": {
+    "id": "cp-maths-problemes",
+    "titre": "Problèmes",
+    "niveau": "cp",
+    "matiere": "maths",
+    "attendus": [
+      "CP-MA-17",
+      "CP-MA-18",
+      "CP-MA-19"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CP-MA-P07-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien en a-t-il maintenant ?",
+      "consigneOrale": "Bacoti a vingt-quatre billes. Il en gagne cinq. Combien en a-t-il maintenant ? Les choix : dix-neuf, vingt-huit ou vingt-neuf.",
+      "enonce": "Bacoti a 24 billes. Il en gagne 5.",
+      "choix": [
+        "19",
+        "28",
+        "29"
+      ],
+      "reponse": "29",
+      "indice": "Il en gagne : il en a plus qu’avant.",
+      "explication": "24 + 5 = 29. Bacoti a 29 billes.",
+      "verification": "24 + 5 = 29.",
+      "chronoSecondes": 30,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-N-002",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien en reste-t-il ?",
+      "consigneOrale": "Il y a quarante-cinq images. Douze sont collées. Combien en reste-t-il ? Écris le nombre.",
+      "enonce": "Il y a 45 images. 12 sont collées.",
+      "reponse": "33",
+      "reponsesAcceptees": [
+        "33"
+      ],
+      "clavier": "chiffres",
+      "indice": "Des images sont collées : il en reste moins.",
+      "explication": "45 − 12 = 33. Il reste 33 images.",
+      "verification": "45 − 12 = 33 ; contrôle 33 + 12 = 45.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien en avait-il au début ?",
+      "consigneOrale": "Bacoti a mangé six biscuits. Il lui en reste vingt et un. Combien en avait-il au début ? Les choix : quinze, vingt-six ou vingt-sept.",
+      "enonce": "Bacoti a mangé 6 biscuits. Il lui en reste 21.",
+      "choix": [
+        "15",
+        "26",
+        "27"
+      ],
+      "reponse": "27",
+      "indice": "Avant, il en avait plus qu’il n’en reste. Les 6 mangés étaient dans le paquet.",
+      "explication": "Au début, il y avait ceux qu’il a mangés et ceux qui restent : 21 + 6 = 27.",
+      "verification": "21 + 6 = 27 ; contrôle 27 − 6 = 21.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-N-004",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien de billes en tout ?",
+      "consigneOrale": "Dans un sac, il y a trente-deux billes rouges et quinze billes bleues. Combien de billes en tout ? Écris le nombre.",
+      "enonce": "Dans un sac, il y a 32 billes rouges et 15 billes bleues.",
+      "reponse": "47",
+      "reponsesAcceptees": [
+        "47"
+      ],
+      "clavier": "chiffres",
+      "indice": "On met les deux groupes ensemble.",
+      "explication": "32 + 15 = 47. Il y a 47 billes en tout.",
+      "verification": "32 + 15 = 47.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-N-005",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Il y avait des pommes. On en mange huit. Il en reste douze. Au début, il y en avait vingt. Vrai ou faux ?",
+      "enonce": "Il y avait des pommes. On en mange 8. Il en reste 12. Au début, il y en avait 20.",
+      "reponse": true,
+      "indice": "Reprends les pommes mangées et celles qui restent.",
+      "explication": "Vrai : 12 + 8 = 20.",
+      "verification": "12 + 8 = 20 ; contrôle 20 − 8 = 12.",
+      "chronoSecondes": 30,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-N-006",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Écoute le problème.",
+      "consigneOrale": "Écoute le problème. Dans le car, il y a trente-huit enfants. Dix enfants descendent. Combien reste-t-il d’enfants ? Les choix : vingt-huit, trente-huit ou quarante-huit.",
+      "texteOral": "Dans le car, il y a trente-huit enfants. Dix enfants descendent. Combien reste-t-il d’enfants ?",
+      "langue": "fr",
+      "choix": [
+        "28",
+        "38",
+        "48"
+      ],
+      "reponse": "28",
+      "indice": "Des enfants descendent : il en reste moins.",
+      "explication": "38 − 10 = 28. Il reste 28 enfants.",
+      "verification": "38 − 10 = 28.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-N-007",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Complète le calcul.",
+      "consigneOrale": "Bacoti a cinquante billes. Il en perd six. Complète le calcul.",
+      "enonce": "Bacoti a 50 billes. Il en perd 6.",
+      "texte": "50 − 6 = ___",
+      "etiquettes": [
+        "44",
+        "56",
+        "46"
+      ],
+      "reponses": [
+        "44"
+      ],
+      "indice": "Pour 50 − 6, pense à 50, puis à 10 de moins, puis à 4 de plus.",
+      "explication": "50 − 6 = 44. Il reste 44 billes.",
+      "verification": "50 − 6 = 44 ; contrôle 44 + 6 = 50.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-N-008",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien y en avait-il avant ?",
+      "consigneOrale": "Il reste quatorze bonbons dans la boîte. Bacoti en a pris six. Combien y en avait-il avant ? Écris le nombre.",
+      "enonce": "Il reste 14 bonbons dans la boîte. Bacoti en a pris 6.",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "indice": "Avant, la boîte contenait ceux qui restent et ceux qui ont été pris.",
+      "explication": "14 + 6 = 20. Il y avait 20 bonbons.",
+      "verification": "14 + 6 = 20 ; contrôle 20 − 6 = 14.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien de billes en tout ?",
+      "consigneOrale": "Bacoti a huit billes. Il en gagne cinq le matin, puis quatre le soir. Combien de billes en tout ? Écris le nombre.",
+      "enonce": "Bacoti a 8 billes. Il en gagne 5 le matin, puis 4 le soir.",
+      "reponse": "17",
+      "reponsesAcceptees": [
+        "17"
+      ],
+      "clavier": "chiffres",
+      "indice": "Il y a deux gains : fais-les l’un après l’autre.",
+      "explication": "8 + 5 = 13, puis 13 + 4 = 17.",
+      "verification": "8 + 5 = 13 ; 13 + 4 = 17.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien y a-t-il d’enfants maintenant ?",
+      "consigneOrale": "Dans un bus, il y a quinze enfants. Six enfants descendent, puis trois enfants montent. Combien y a-t-il d’enfants maintenant ? Les choix : six, douze ou vingt-quatre.",
+      "enonce": "Dans un bus, il y a 15 enfants. 6 enfants descendent, puis 3 enfants montent.",
+      "choix": [
+        "6",
+        "12",
+        "24"
+      ],
+      "reponse": "12",
+      "indice": "Fais d’abord ceux qui descendent, puis ceux qui montent.",
+      "explication": "15 − 6 = 9, puis 9 + 3 = 12.",
+      "verification": "15 − 6 = 9 ; 9 + 3 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-N-011",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "J’ai dix billes. J’en perds trois, puis j’en gagne cinq. J’ai douze billes. Vrai ou faux ?",
+      "enonce": "J’ai 10 billes. J’en perds 3, puis j’en gagne 5. J’ai 12 billes.",
+      "reponse": true,
+      "indice": "Fais les deux étapes dans l’ordre.",
+      "explication": "Vrai : 10 − 3 = 7, puis 7 + 5 = 12.",
+      "verification": "10 − 3 = 7 ; 7 + 5 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-N-012",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Écoute le problème.",
+      "consigneOrale": "Écoute le problème. Il y a douze oiseaux sur un arbre. Quatre oiseaux s’envolent. Puis deux autres oiseaux arrivent. Combien y a-t-il d’oiseaux maintenant ? Les choix : six, dix ou dix-huit.",
+      "texteOral": "Il y a douze oiseaux sur un arbre. Quatre oiseaux s’envolent. Puis deux autres oiseaux arrivent. Combien y a-t-il d’oiseaux maintenant ?",
+      "langue": "fr",
+      "choix": [
+        "6",
+        "10",
+        "18"
+      ],
+      "reponse": "10",
+      "indice": "Un premier calcul, puis un deuxième.",
+      "explication": "12 − 4 = 8, puis 8 + 2 = 10.",
+      "verification": "12 − 4 = 8 ; 8 + 2 = 10.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-N-013",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien de crayons en tout ?",
+      "consigneOrale": "Dans une boîte, il y a neuf crayons rouges, sept crayons bleus et cinq crayons verts. Combien de crayons en tout ? Écris le nombre.",
+      "enonce": "Dans une boîte, il y a 9 crayons rouges, 7 crayons bleus et 5 crayons verts.",
+      "reponse": "21",
+      "reponsesAcceptees": [
+        "21"
+      ],
+      "clavier": "chiffres",
+      "indice": "Ajoute deux groupes, puis le troisième.",
+      "explication": "9 + 7 = 16, puis 16 + 5 = 21.",
+      "verification": "9 + 7 = 16 ; 16 + 5 = 21.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-N-014",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Complète les deux calculs.",
+      "consigneOrale": "Bacoti a six billes. Il en gagne cinq, puis quatre. Complète les deux calculs.",
+      "enonce": "Bacoti a 6 billes. Il en gagne 5, puis 4.",
+      "texte": "6 + 5 = ___ puis 11 + 4 = ___",
+      "etiquettes": [
+        "11",
+        "15",
+        "10",
+        "9"
+      ],
+      "reponses": [
+        "11",
+        "15"
+      ],
+      "indice": "Le résultat du premier calcul sert au deuxième.",
+      "explication": "6 + 5 = 11, puis 11 + 4 = 15.",
+      "verification": "6 + 5 = 11 ; 11 + 4 = 15.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-19",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien de biscuits en tout ?",
+      "consigneOrale": "Trois paquets de cinq biscuits. Combien de biscuits en tout ? Les choix : huit, quinze ou vingt.",
+      "enonce": "3 paquets de 5 biscuits. 🍪",
+      "choix": [
+        "8",
+        "15",
+        "20"
+      ],
+      "reponse": "15",
+      "indice": "Chaque paquet a le même nombre de biscuits. Ajoute les paquets.",
+      "explication": "5 + 5 + 5 = 15. Il y a 15 biscuits.",
+      "verification": "5 + 5 + 5 = 15 (3 groupes de 5).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-N-016",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-19",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien d’œufs en tout ?",
+      "consigneOrale": "Quatre boîtes de six œufs. Combien d’œufs en tout ? Écris le nombre.",
+      "enonce": "4 boîtes de 6 œufs.",
+      "reponse": "24",
+      "reponsesAcceptees": [
+        "24"
+      ],
+      "clavier": "chiffres",
+      "indice": "Ajoute 6 plusieurs fois, autant de fois qu’il y a de boîtes.",
+      "explication": "6 + 6 + 6 + 6 = 24. Il y a 24 œufs.",
+      "verification": "6 + 6 = 12 ; 12 + 6 = 18 ; 18 + 6 = 24.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-N-017",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-19",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien de bonbons chacun ?",
+      "consigneOrale": "Douze bonbons sont partagés entre trois enfants. Chacun a autant de bonbons. Combien de bonbons chacun ? Les choix : quatre, neuf ou quinze.",
+      "enonce": "12 bonbons sont partagés entre 3 enfants. Chacun a autant de bonbons.",
+      "choix": [
+        "4",
+        "9",
+        "15"
+      ],
+      "reponse": "4",
+      "indice": "Cherche le nombre qui, ajouté 3 fois, fait 12.",
+      "explication": "4 + 4 + 4 = 12. Chaque enfant a 4 bonbons.",
+      "verification": "4 + 4 + 4 = 12.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-N-018",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-19",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien de sacs ?",
+      "consigneOrale": "Il y a vingt billes. On met cinq billes dans chaque sac. Combien de sacs ? Écris le nombre.",
+      "enonce": "Il y a 20 billes. On met 5 billes dans chaque sac.",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Combien de fois peut-on prendre 5 billes ?",
+      "explication": "5 + 5 + 5 + 5 = 20. On remplit 4 sacs.",
+      "verification": "5 + 5 + 5 + 5 = 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-N-019",
+      "intensite": "normal",
+      "type": "ecouter",
+      "attendu": "CP-MA-19",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Écoute le problème.",
+      "consigneOrale": "Écoute le problème. Il y a deux assiettes. Sur chaque assiette, il y a sept fraises. Combien y a-t-il de fraises en tout ? Les choix : cinq, neuf ou quatorze.",
+      "texteOral": "Il y a deux assiettes. Sur chaque assiette, il y a sept fraises. Combien y a-t-il de fraises en tout ?",
+      "langue": "fr",
+      "choix": [
+        "5",
+        "9",
+        "14"
+      ],
+      "reponse": "14",
+      "indice": "Les deux assiettes ont autant de fraises.",
+      "explication": "7 + 7 = 14. Il y a 14 fraises.",
+      "verification": "7 + 7 = 14.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-N-020",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-19",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Cinq enfants ont chacun trois ballons. Il y a quinze ballons en tout. Vrai ou faux ?",
+      "enonce": "5 enfants ont chacun 3 ballons. Il y a 15 ballons en tout.",
+      "reponse": true,
+      "indice": "Ajoute 3 cinq fois.",
+      "explication": "Vrai : 3 + 3 + 3 + 3 + 3 = 15.",
+      "verification": "3 × 5 = 15 ; 3 + 3 + 3 + 3 + 3 = 15.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien de billes Bacoti a-t-il maintenant ?",
+      "consigneOrale": "Bacoti a quarante-cinq billes. Sa sœur a huit ans. Bacoti gagne douze billes. Combien de billes Bacoti a-t-il maintenant ? Les choix : cinquante-trois, cinquante-sept ou soixante-cinq.",
+      "enonce": "Bacoti a 45 billes. Sa sœur a 8 ans. Bacoti gagne 12 billes.",
+      "choix": [
+        "53",
+        "57",
+        "65"
+      ],
+      "reponse": "57",
+      "indice": "Une information ne sert pas à répondre. Laquelle ?",
+      "explication": "L’âge de la sœur ne sert pas. 45 + 12 = 57.",
+      "verification": "45 + 12 = 57.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien d’élèves en tout ?",
+      "consigneOrale": "Il y a quatorze filles et onze garçons. La classe est au premier étage. Combien d’élèves en tout ? Écris le nombre.",
+      "enonce": "Il y a 14 filles et 11 garçons. La classe est au premier étage.",
+      "reponse": "25",
+      "reponsesAcceptees": [
+        "25"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le premier étage ne sert pas au calcul.",
+      "explication": "14 + 11 = 25. Il y a 25 élèves.",
+      "verification": "14 + 11 = 25.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-B-003",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Un livre a quarante-huit pages et coûte neuf euros. On lit vingt pages. Il reste vingt-huit pages à lire. Vrai ou faux ?",
+      "enonce": "Un livre a 48 pages et coûte 9 euros. On lit 20 pages. Il reste 28 pages à lire.",
+      "reponse": true,
+      "indice": "Le prix du livre aide-t-il à trouver les pages qui restent ?",
+      "explication": "Vrai : le prix ne sert pas. 48 − 20 = 28.",
+      "verification": "48 − 20 = 28 ; contrôle 28 + 20 = 48.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-B-004",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Écoute le problème.",
+      "consigneOrale": "Écoute le problème. Bacoti a soixante-dix cartes. Il a trois chats. Il donne vingt cartes. Combien lui reste-t-il de cartes ? Les choix : cinquante, cinquante-trois ou soixante-sept.",
+      "texteOral": "Bacoti a soixante-dix cartes. Il a trois chats. Il donne vingt cartes. Combien lui reste-t-il de cartes ?",
+      "langue": "fr",
+      "choix": [
+        "50",
+        "53",
+        "67"
+      ],
+      "reponse": "50",
+      "indice": "Les chats ne sont pas des cartes.",
+      "explication": "Le nombre de chats ne sert pas. 70 − 20 = 50.",
+      "verification": "70 − 20 = 50.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien de crayons reste-t-il ?",
+      "consigneOrale": "Une boîte a vingt-quatre crayons. Elle coûte six euros. On utilise neuf crayons. Combien de crayons reste-t-il ? Écris le nombre.",
+      "enonce": "Une boîte a 24 crayons. Elle coûte 6 euros. On utilise 9 crayons.",
+      "reponse": "15",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le prix ne dit rien sur les crayons qui restent.",
+      "explication": "24 − 9 = 15. Il reste 15 crayons.",
+      "verification": "24 − 9 = 15 ; contrôle 15 + 9 = 24.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien de cartes lui reste-t-il ?",
+      "consigneOrale": "Bacoti a soixante-deux cartes. Il pleut. Il perd dix-sept cartes. Combien de cartes lui reste-t-il ? Les choix : quarante-cinq, cinquante-cinq ou soixante-dix-neuf.",
+      "enonce": "Bacoti a 62 cartes. Il pleut. Il perd 17 cartes.",
+      "choix": [
+        "45",
+        "55",
+        "79"
+      ],
+      "reponse": "45",
+      "indice": "Quelle phrase ne change pas le nombre de cartes ?",
+      "explication": "La pluie ne sert pas. 62 − 17 = 45.",
+      "verification": "62 − 17 = 45 ; contrôle 45 + 17 = 62.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien y a-t-il d’enfants maintenant ?",
+      "consigneOrale": "Dans un car, il y a quarante-cinq enfants. Dix-huit enfants descendent. Vingt-six enfants montent. Combien y a-t-il d’enfants maintenant ? Écris le nombre.",
+      "enonce": "Dans un car, il y a 45 enfants. 18 enfants descendent. 26 enfants montent.",
+      "reponse": "53",
+      "reponsesAcceptees": [
+        "53"
+      ],
+      "clavier": "chiffres",
+      "indice": "Fais d’abord ceux qui descendent, puis ceux qui montent.",
+      "explication": "45 − 18 = 27, puis 27 + 26 = 53.",
+      "verification": "45 − 18 = 27 ; 27 + 26 = 53.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien de pommes maintenant ?",
+      "consigneOrale": "Un marchand a soixante pommes. Il en vend vingt-cinq, puis il en reçoit trente. Combien de pommes maintenant ? Les choix : cinq, soixante-cinq ou cent quinze.",
+      "enonce": "Un marchand a 60 pommes. Il en vend 25, puis il en reçoit 30.",
+      "choix": [
+        "5",
+        "65",
+        "115"
+      ],
+      "reponse": "65",
+      "indice": "Il vend (moins), puis il reçoit (plus).",
+      "explication": "60 − 25 = 35, puis 35 + 30 = 65.",
+      "verification": "60 − 25 = 35 ; 35 + 30 = 65.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-B-009",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien de billes en tout ?",
+      "consigneOrale": "Bacoti a trente billes. Il en gagne vingt-cinq, puis il en gagne quatorze. Combien de billes en tout ? Écris le nombre.",
+      "enonce": "Bacoti a 30 billes. Il en gagne 25, puis il en gagne 14.",
+      "reponse": "69",
+      "reponsesAcceptees": [
+        "69"
+      ],
+      "clavier": "chiffres",
+      "indice": "Deux gains à ajouter l’un après l’autre.",
+      "explication": "30 + 25 = 55, puis 55 + 14 = 69.",
+      "verification": "30 + 25 = 55 ; 55 + 14 = 69.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-B-010",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Dans un car, il y a cinquante-deux voyageurs. Vingt voyageurs descendent, puis quinze voyageurs montent. Il y a cinquante-sept voyageurs. Vrai ou faux ?",
+      "enonce": "Dans un car, il y a 52 voyageurs. 20 voyageurs descendent, puis 15 voyageurs montent. Il y a 57 voyageurs.",
+      "reponse": false,
+      "indice": "Fais les deux étapes dans l’ordre et compare.",
+      "explication": "Faux : 52 − 20 = 32, puis 32 + 15 = 47. Il y a 47 voyageurs.",
+      "verification": "52 − 20 = 32 ; 32 + 15 = 47, et 47 ≠ 57.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-B-011",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Écoute le problème.",
+      "consigneOrale": "Écoute le problème. Il y a trente-huit enfants à la cantine. Douze enfants partent, puis sept enfants arrivent. Combien y a-t-il d’enfants maintenant ? Les choix : dix-neuf, trente-trois ou cinquante-sept.",
+      "texteOral": "Il y a trente-huit enfants à la cantine. Douze enfants partent, puis sept enfants arrivent. Combien y a-t-il d’enfants maintenant ?",
+      "langue": "fr",
+      "choix": [
+        "19",
+        "33",
+        "57"
+      ],
+      "reponse": "33",
+      "indice": "Ceux qui partent : moins. Ceux qui arrivent : plus.",
+      "explication": "38 − 12 = 26, puis 26 + 7 = 33.",
+      "verification": "38 − 12 = 26 ; 26 + 7 = 33.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-B-012",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Complète les deux calculs.",
+      "consigneOrale": "Il y avait quarante timbres. On en reçoit vingt-cinq, puis on en donne dix. Complète les deux calculs.",
+      "enonce": "Il y avait 40 timbres. On en reçoit 25, puis on en donne 10.",
+      "texte": "40 + 25 = ___ puis 65 − 10 = ___",
+      "etiquettes": [
+        "65",
+        "55",
+        "15",
+        "75"
+      ],
+      "reponses": [
+        "65",
+        "55"
+      ],
+      "indice": "On reçoit : plus. On donne : moins.",
+      "explication": "40 + 25 = 65, puis 65 − 10 = 55.",
+      "verification": "40 + 25 = 65 ; 65 − 10 = 55.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-B-013",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien de pages reste-t-il à lire ?",
+      "consigneOrale": "Un livre a quatre-vingts pages. Bacoti en lit vingt-cinq le lundi et trente le mardi. Combien de pages reste-t-il à lire ? Écris le nombre.",
+      "enonce": "Un livre a 80 pages. Bacoti en lit 25 le lundi et 30 le mardi.",
+      "reponse": "25",
+      "reponsesAcceptees": [
+        "25"
+      ],
+      "clavier": "chiffres",
+      "indice": "Enlève les pages du lundi, puis celles du mardi.",
+      "explication": "80 − 25 = 55, puis 55 − 30 = 25.",
+      "verification": "80 − 25 = 55 ; 55 − 30 = 25 ; contrôle 25 + 30 + 25 = 80.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien d’images lui reste-t-il ?",
+      "consigneOrale": "Bacoti a cinquante images. Il en perd douze, puis il en perd encore huit. Combien d’images lui reste-t-il ? Les choix : trente, quarante-six ou soixante-dix.",
+      "enonce": "Bacoti a 50 images. Il en perd 12, puis il en perd encore 8.",
+      "choix": [
+        "30",
+        "46",
+        "70"
+      ],
+      "reponse": "30",
+      "indice": "Il perd deux fois : enlève deux fois.",
+      "explication": "50 − 12 = 38, puis 38 − 8 = 30.",
+      "verification": "50 − 12 = 38 ; 38 − 8 = 30.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-B-015",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "J’ai trente-cinq cartes. J’en donne dix, puis j’en gagne vingt. J’ai quarante-cinq cartes. Vrai ou faux ?",
+      "enonce": "J’ai 35 cartes. J’en donne 10, puis j’en gagne 20. J’ai 45 cartes.",
+      "reponse": true,
+      "indice": "Moins 10, puis plus 20.",
+      "explication": "Vrai : 35 − 10 = 25, puis 25 + 20 = 45.",
+      "verification": "35 − 10 = 25 ; 25 + 20 = 45.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-B-016",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien de jouets reste-t-il ?",
+      "consigneOrale": "Un magasin a soixante-quinze jouets. Il en vend trente, puis il en vend vingt-deux. Combien de jouets reste-t-il ? Écris le nombre.",
+      "enonce": "Un magasin a 75 jouets. Il en vend 30, puis il en vend 22.",
+      "reponse": "23",
+      "reponsesAcceptees": [
+        "23"
+      ],
+      "clavier": "chiffres",
+      "indice": "Il vend deux fois : enlève deux fois.",
+      "explication": "75 − 30 = 45, puis 45 − 22 = 23.",
+      "verification": "75 − 30 = 45 ; 45 − 22 = 23.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-B-017",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-19",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien de stylos en tout ?",
+      "consigneOrale": "Il y a quatre boîtes de cinq stylos. Les boîtes sont rouges. Combien de stylos en tout ? Les choix : neuf, vingt ou vingt-cinq.",
+      "enonce": "Il y a 4 boîtes de 5 stylos. Les boîtes sont rouges.",
+      "choix": [
+        "9",
+        "20",
+        "25"
+      ],
+      "reponse": "20",
+      "indice": "La couleur ne sert pas. Ajoute 5 plusieurs fois.",
+      "explication": "5 + 5 + 5 + 5 = 20. Il y a 20 stylos.",
+      "verification": "5 + 5 + 5 + 5 = 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-B-018",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-19",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien de bonbons chacun ?",
+      "consigneOrale": "Vingt-quatre bonbons sont partagés entre quatre enfants. Les enfants sont dans la cour. Chacun a autant de bonbons. Combien de bonbons chacun ? Écris le nombre.",
+      "enonce": "24 bonbons sont partagés entre 4 enfants. Les enfants sont dans la cour. Chacun a autant de bonbons.",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche le nombre qui, ajouté 4 fois, fait 24.",
+      "explication": "6 + 6 + 6 + 6 = 24. Chaque enfant a 6 bonbons.",
+      "verification": "6 + 6 + 6 + 6 = 24.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-B-019",
+      "intensite": "bouillant",
+      "type": "ecouter",
+      "attendu": "CP-MA-19",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Écoute le problème.",
+      "consigneOrale": "Écoute le problème. Il y a trois étagères avec six livres chacune. Les livres sont verts. Combien y a-t-il de livres en tout ? Les choix : neuf, dix-huit ou vingt-quatre.",
+      "texteOral": "Il y a trois étagères avec six livres chacune. Les livres sont verts. Combien y a-t-il de livres en tout ?",
+      "langue": "fr",
+      "choix": [
+        "9",
+        "18",
+        "24"
+      ],
+      "reponse": "18",
+      "indice": "La couleur ne sert pas. Ajoute 6 trois fois.",
+      "explication": "6 + 6 + 6 = 18. Il y a 18 livres.",
+      "verification": "6 + 6 + 6 = 18.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-B-020",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-19",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours préparatoire », La résolution de problèmes (problèmes additifs en une étape de type parties-tout, dont l'état initial cherché, nombres jusqu'à cent ; problèmes additifs en deux étapes, champ numérique inférieur ou égal à 30 ; problèmes multiplicatifs en une étape, champ numérique inférieur ou égal à 30)",
+      "consigne": "Combien de vases ?",
+      "consigneOrale": "On a vingt-sept fleurs. Chaque vase reçoit neuf fleurs. Les vases sont bleus. Combien de vases ? Écris le nombre.",
+      "enonce": "On a 27 fleurs. Chaque vase reçoit 9 fleurs. Les vases sont bleus.",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "Combien de fois peut-on prendre 9 fleurs ?",
+      "explication": "9 + 9 + 9 = 27. Il faut 3 vases.",
+      "verification": "9 + 9 + 9 = 27.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », La résolution de problèmes (problèmes de comparaison « de plus », « de moins » ; problèmes mixtes en deux étapes)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien de billes a sa sœur ?",
+      "consigneOrale": "Bacoti a trente-cinq billes. Sa sœur en a douze de plus que lui. Combien de billes a sa sœur ? Les choix : vingt-trois, quarante-sept ou cinquante-sept.",
+      "enonce": "Bacoti a 35 billes. Sa sœur en a 12 de plus que lui.",
+      "choix": [
+        "23",
+        "47",
+        "57"
+      ],
+      "reponse": "47",
+      "indice": "« De plus » : sa sœur en a plus que Bacoti.",
+      "explication": "35 + 12 = 47. Sa sœur a 47 billes.",
+      "verification": "35 + 12 = 47.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », La résolution de problèmes (problèmes de comparaison « de plus », « de moins » ; problèmes mixtes en deux étapes)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien de pages a l’autre livre ?",
+      "consigneOrale": "Un livre a quarante-huit pages. Un autre livre a quinze pages de moins. Combien de pages a l’autre livre ? Écris le nombre.",
+      "enonce": "Un livre a 48 pages. Un autre livre a 15 pages de moins.",
+      "reponse": "33",
+      "reponsesAcceptees": [
+        "33"
+      ],
+      "clavier": "chiffres",
+      "indice": "« De moins » : l’autre livre est plus mince.",
+      "explication": "48 − 15 = 33. L’autre livre a 33 pages.",
+      "verification": "48 − 15 = 33 ; contrôle 33 + 15 = 48.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », La résolution de problèmes (problèmes de comparaison « de plus », « de moins » ; problèmes mixtes en deux étapes)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien de billes de plus a le rouge ?",
+      "consigneOrale": "Le sac rouge a soixante-quatre billes. Le sac bleu a quarante billes. Combien de billes de plus a le rouge ? Les choix : vingt-quatre, soixante-quatre ou cent quatre.",
+      "enonce": "Le sac rouge a 64 billes. Le sac bleu a 40 billes.",
+      "choix": [
+        "24",
+        "64",
+        "104"
+      ],
+      "reponse": "24",
+      "indice": "Pour savoir de combien l’un a plus que l’autre, cherche l’écart.",
+      "explication": "64 − 40 = 24. Le sac rouge a 24 billes de plus.",
+      "verification": "64 − 40 = 24 ; contrôle 40 + 24 = 64.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-F-004",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », La résolution de problèmes (problèmes de comparaison « de plus », « de moins » ; problèmes mixtes en deux étapes)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Bacoti a cent vingt cartes. Son ami en a quatre-vingt-quinze. Bacoti a vingt-cinq cartes de plus que son ami. Vrai ou faux ?",
+      "enonce": "Bacoti a 120 cartes. Son ami en a 95. Bacoti a 25 cartes de plus que son ami.",
+      "reponse": true,
+      "indice": "Cherche l’écart entre 120 et 95.",
+      "explication": "Vrai : 120 − 95 = 25.",
+      "verification": "120 − 95 = 25 ; contrôle 95 + 25 = 120.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-F-005",
+      "intensite": "feu",
+      "type": "ecouter",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », La résolution de problèmes (problèmes de comparaison « de plus », « de moins » ; problèmes mixtes en deux étapes)",
+      "notionSuperieure": "CE1",
+      "consigne": "Écoute le problème.",
+      "consigneOrale": "Écoute le problème. Le lundi, il y a deux cent cinquante visiteurs. Le mardi, il y en a quatre-vingts de moins. Combien y a-t-il de visiteurs le mardi ? Les choix : cent soixante-dix, deux cent cinquante ou trois cent trente.",
+      "texteOral": "Le lundi, il y a deux cent cinquante visiteurs. Le mardi, il y en a quatre-vingts de moins. Combien y a-t-il de visiteurs le mardi ?",
+      "langue": "fr",
+      "choix": [
+        "170",
+        "250",
+        "330"
+      ],
+      "reponse": "170",
+      "indice": "« De moins » : le mardi, il y en a moins que le lundi.",
+      "explication": "250 − 80 = 170. Il y a 170 visiteurs le mardi.",
+      "verification": "250 − 80 = 170 ; contrôle 170 + 80 = 250.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-F-006",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », La résolution de problèmes (problèmes de comparaison « de plus », « de moins » ; problèmes mixtes en deux étapes)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien de filles de plus que de garçons ?",
+      "consigneOrale": "Dans l’école, il y a cent quarante-deux filles et cent vingt-huit garçons. Combien de filles de plus que de garçons ? Écris le nombre.",
+      "enonce": "Dans l’école, il y a 142 filles et 128 garçons.",
+      "reponse": "14",
+      "reponsesAcceptees": [
+        "14"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche l’écart entre les deux nombres.",
+      "explication": "142 − 128 = 14. Il y a 14 filles de plus.",
+      "verification": "142 − 128 = 14 ; contrôle 128 + 14 = 142.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-F-007",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », La résolution de problèmes (problèmes de comparaison « de plus », « de moins » ; problèmes mixtes en deux étapes)",
+      "notionSuperieure": "CE1",
+      "consigne": "Complète le calcul.",
+      "consigneOrale": "Bacoti a cinquante-six images. Son ami en a trente-huit. Combien de plus a Bacoti ? Complète le calcul.",
+      "enonce": "Bacoti a 56 images. Son ami en a 38. Combien de plus a Bacoti ?",
+      "texte": "56 − 38 = ___",
+      "etiquettes": [
+        "18",
+        "94",
+        "28"
+      ],
+      "reponses": [
+        "18"
+      ],
+      "indice": "Pour trouver l’écart, on enlève le petit nombre au grand.",
+      "explication": "56 − 38 = 18. Bacoti a 18 images de plus.",
+      "verification": "56 − 38 = 18 ; contrôle 38 + 18 = 56.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », La résolution de problèmes (problèmes de comparaison « de plus », « de moins » ; problèmes mixtes en deux étapes)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien coûte le casque ?",
+      "consigneOrale": "Le vélo coûte cent vingt euros. Le casque coûte trente-cinq euros de moins que le vélo. Combien coûte le casque ? Les choix : soixante-quinze, quatre-vingt-cinq ou cent cinquante-cinq.",
+      "enonce": "Le vélo coûte 120 euros. Le casque coûte 35 euros de moins que le vélo.",
+      "choix": [
+        "75",
+        "85",
+        "155"
+      ],
+      "reponse": "85",
+      "indice": "« De moins » : le casque coûte moins cher que le vélo.",
+      "explication": "120 − 35 = 85. Le casque coûte 85 euros.",
+      "verification": "120 − 35 = 85 ; contrôle 85 + 35 = 120.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-F-009",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », La résolution de problèmes (problèmes de comparaison « de plus », « de moins » ; problèmes mixtes en deux étapes)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien de briques a l’autre tour ?",
+      "consigneOrale": "Une tour a deux cent trente briques. L’autre tour en a soixante de plus. Combien de briques a l’autre tour ? Écris le nombre.",
+      "enonce": "Une tour a 230 briques. L’autre tour en a 60 de plus.",
+      "reponse": "290",
+      "reponsesAcceptees": [
+        "290"
+      ],
+      "clavier": "chiffres",
+      "indice": "« De plus » : l’autre tour en a plus.",
+      "explication": "230 + 60 = 290. L’autre tour a 290 briques.",
+      "verification": "230 + 60 = 290.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-F-010",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-17",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », La résolution de problèmes (problèmes de comparaison « de plus », « de moins » ; problèmes mixtes en deux étapes)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Bacoti a trois cent cinq points. Son ami a deux cent quatre-vingts points. Son ami a vingt-cinq points de plus que Bacoti. Vrai ou faux ?",
+      "enonce": "Bacoti a 305 points. Son ami a 280 points. Son ami a 25 points de plus que Bacoti.",
+      "reponse": false,
+      "indice": "Qui a le plus de points ?",
+      "explication": "Faux : 305 − 280 = 25, c’est Bacoti qui a 25 points de plus.",
+      "verification": "305 − 280 = 25 ; 305 > 280.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-F-011",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », La résolution de problèmes (problèmes de comparaison « de plus », « de moins » ; problèmes mixtes en deux étapes)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien de livres maintenant ?",
+      "consigneOrale": "Il y a deux cent cinquante livres. On en prête soixante-dix, puis on en reçoit cent vingt. Combien de livres maintenant ? Écris le nombre.",
+      "enonce": "Il y a 250 livres. On en prête 70, puis on en reçoit 120.",
+      "reponse": "300",
+      "reponsesAcceptees": [
+        "300"
+      ],
+      "clavier": "chiffres",
+      "indice": "On prête : moins. On reçoit : plus.",
+      "explication": "250 − 70 = 180, puis 180 + 120 = 300.",
+      "verification": "250 − 70 = 180 ; 180 + 120 = 300.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », La résolution de problèmes (problèmes de comparaison « de plus », « de moins » ; problèmes mixtes en deux étapes)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien d’élèves maintenant ?",
+      "consigneOrale": "Une école a trois cent vingt élèves. Quarante-cinq élèves partent, puis soixante élèves arrivent. Combien d’élèves maintenant ? Les choix : deux cent quinze, trois cent trente-cinq ou quatre cent vingt-cinq.",
+      "enonce": "Une école a 320 élèves. 45 élèves partent, puis 60 élèves arrivent.",
+      "choix": [
+        "215",
+        "335",
+        "425"
+      ],
+      "reponse": "335",
+      "indice": "Ceux qui partent : moins. Ceux qui arrivent : plus.",
+      "explication": "320 − 45 = 275, puis 275 + 60 = 335.",
+      "verification": "320 − 45 = 275 ; 275 + 60 = 335.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-F-013",
+      "intensite": "feu",
+      "type": "ecouter",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », La résolution de problèmes (problèmes de comparaison « de plus », « de moins » ; problèmes mixtes en deux étapes)",
+      "notionSuperieure": "CE1",
+      "consigne": "Écoute le problème.",
+      "consigneOrale": "Écoute le problème. Dans un champ, il y a quatre cents fleurs. Bacoti en cueille cent cinquante, puis il en cueille encore cent. Combien reste-t-il de fleurs ? Les choix : cent cinquante, trois cent cinquante ou six cent cinquante.",
+      "texteOral": "Dans un champ, il y a quatre cents fleurs. Bacoti en cueille cent cinquante, puis il en cueille encore cent. Combien reste-t-il de fleurs ?",
+      "langue": "fr",
+      "choix": [
+        "150",
+        "350",
+        "650"
+      ],
+      "reponse": "150",
+      "indice": "Il cueille deux fois : enlève deux fois.",
+      "explication": "400 − 150 = 250, puis 250 − 100 = 150.",
+      "verification": "400 − 150 = 250 ; 250 − 100 = 150.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-F-014",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », La résolution de problèmes (problèmes de comparaison « de plus », « de moins » ; problèmes mixtes en deux étapes)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Un livre a cinq cents pages. Bacoti lit deux cents pages, puis cent cinquante pages. Il reste cent cinquante pages à lire. Vrai ou faux ?",
+      "enonce": "Un livre a 500 pages. Bacoti lit 200 pages, puis 150 pages. Il reste 150 pages à lire.",
+      "reponse": true,
+      "indice": "Enlève les deux lectures, l’une après l’autre.",
+      "explication": "Vrai : 500 − 200 = 300, puis 300 − 150 = 150.",
+      "verification": "500 − 200 = 300 ; 300 − 150 = 150.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-F-015",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », La résolution de problèmes (problèmes de comparaison « de plus », « de moins » ; problèmes mixtes en deux étapes)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien de billes maintenant ?",
+      "consigneOrale": "Bacoti a cent vingt-cinq billes. Il en gagne soixante-quinze, puis il en perd quarante. Combien de billes maintenant ? Écris le nombre.",
+      "enonce": "Bacoti a 125 billes. Il en gagne 75, puis il en perd 40.",
+      "reponse": "160",
+      "reponsesAcceptees": [
+        "160"
+      ],
+      "clavier": "chiffres",
+      "indice": "Gagner : plus. Perdre : moins.",
+      "explication": "125 + 75 = 200, puis 200 − 40 = 160.",
+      "verification": "125 + 75 = 200 ; 200 − 40 = 160.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-F-016",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », La résolution de problèmes (problèmes de comparaison « de plus », « de moins » ; problèmes mixtes en deux étapes)",
+      "notionSuperieure": "CE1",
+      "consigne": "Complète les deux calculs.",
+      "consigneOrale": "Il y a trois cents timbres. On en vend cent vingt, puis on en reçoit cinquante. Complète les deux calculs.",
+      "enonce": "Il y a 300 timbres. On en vend 120, puis on en reçoit 50.",
+      "texte": "300 − 120 = ___ puis 180 + 50 = ___",
+      "etiquettes": [
+        "180",
+        "230",
+        "420",
+        "130"
+      ],
+      "reponses": [
+        "180",
+        "230"
+      ],
+      "indice": "Vendre : moins. Recevoir : plus.",
+      "explication": "300 − 120 = 180, puis 180 + 50 = 230.",
+      "verification": "300 − 120 = 180 ; 180 + 50 = 230.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-F-017",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », La résolution de problèmes (problèmes de comparaison « de plus », « de moins » ; problèmes mixtes en deux étapes)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien de places restent libres ?",
+      "consigneOrale": "Un cinéma a six cents places. Deux cent quarante-cinq places sont prises. Puis cent enfants s’assoient. Combien de places restent libres ? Les choix : deux cent cinquante-cinq, trois cent cinquante-cinq ou neuf cent quarante-cinq.",
+      "enonce": "Un cinéma a 600 places. 245 places sont prises. Puis 100 enfants s’assoient.",
+      "choix": [
+        "255",
+        "355",
+        "945"
+      ],
+      "reponse": "255",
+      "indice": "Chaque enfant prend une place.",
+      "explication": "600 − 245 = 355, puis 355 − 100 = 255.",
+      "verification": "600 − 245 = 355 ; 355 − 100 = 255.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-F-018",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », La résolution de problèmes (problèmes de comparaison « de plus », « de moins » ; problèmes mixtes en deux étapes)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien d’images ont-ils en tout ?",
+      "consigneOrale": "Bacoti a quatre-vingt-dix images. Son ami en a quinze de plus que lui. Combien d’images ont-ils en tout ? Écris le nombre.",
+      "enonce": "Bacoti a 90 images. Son ami en a 15 de plus que lui.",
+      "reponse": "195",
+      "reponsesAcceptees": [
+        "195"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche d’abord les images de son ami, puis ajoute.",
+      "explication": "90 + 15 = 105 images pour son ami, puis 90 + 105 = 195.",
+      "verification": "90 + 15 = 105 ; 90 + 105 = 195.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », La résolution de problèmes (problèmes de comparaison « de plus », « de moins » ; problèmes mixtes en deux étapes)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien d’élèves dans les deux classes ?",
+      "consigneOrale": "La classe A a vingt-quatre élèves. La classe B a trois élèves de moins. Combien d’élèves dans les deux classes ? Les choix : vingt-sept, quarante-cinq ou quarante-huit.",
+      "enonce": "La classe A a 24 élèves. La classe B a 3 élèves de moins.",
+      "choix": [
+        "27",
+        "45",
+        "48"
+      ],
+      "reponse": "45",
+      "indice": "Cherche d’abord les élèves de la classe B.",
+      "explication": "24 − 3 = 21 élèves dans la classe B, puis 24 + 21 = 45.",
+      "verification": "24 − 3 = 21 ; 24 + 21 = 45.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P07-F-020",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-18",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — partie « Cours élémentaire première année », La résolution de problèmes (problèmes de comparaison « de plus », « de moins » ; problèmes mixtes en deux étapes)",
+      "notionSuperieure": "CE1",
+      "consigne": "Combien de graines en tout ?",
+      "consigneOrale": "Un jardinier plante trois cent quarante graines le lundi. Le mardi, il en plante cent soixante de moins. Combien de graines en tout ? Écris le nombre.",
+      "enonce": "Un jardinier plante 340 graines le lundi. Le mardi, il en plante 160 de moins.",
+      "reponse": "520",
+      "reponsesAcceptees": [
+        "520"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche d’abord les graines du mardi.",
+      "explication": "340 − 160 = 180 graines le mardi, puis 340 + 180 = 520.",
+      "verification": "340 − 160 = 180 ; 340 + 180 = 520.",
+      "statut": "relu"
+    }
+  ]
+}
