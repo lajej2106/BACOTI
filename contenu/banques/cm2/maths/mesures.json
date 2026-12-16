@@ -1,0 +1,1419 @@
+{
+  "plateau": {
+    "id": "cm2-maths-mesures",
+    "titre": "Mesures : conversions, aires, durées",
+    "niveau": "cm2",
+    "matiere": "maths",
+    "attendus": [
+      "CM2-MA-46",
+      "CM2-MA-47",
+      "CM2-MA-48",
+      "CM2-MA-51",
+      "CM2-MA-52",
+      "CM2-MA-53"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-MA-P09-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, CM1, Grandeurs et mesures, Les longueurs, Les masses, Les contenances (p. 17), renforcé au CM2 (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Combien de centimètres y a-t-il dans 3,5 m ?",
+      "choix": [
+        "35",
+        "350",
+        "3 500",
+        "305"
+      ],
+      "reponse": "350",
+      "indice": "1 m = 100 cm.",
+      "explication": [
+        "1 m = 100 cm.",
+        "3,5 × 100 = 350."
+      ],
+      "verification": "3,5 × 100 = 350 cm.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-N-002",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, CM1, Grandeurs et mesures, Les longueurs, Les masses, Les contenances (p. 17), renforcé au CM2 (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat en grammes (sans l'unité).",
+      "enonce": "2,4 kg = … g",
+      "reponse": "2400",
+      "reponsesAcceptees": [
+        "2400"
+      ],
+      "clavier": "chiffres",
+      "indice": "1 kg = 1 000 g.",
+      "explication": [
+        "1 kg = 1 000 g.",
+        "2,4 × 1 000 = 2 400."
+      ],
+      "verification": "2,4 × 1 000 = 2 400 g.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-N-003",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, CM1, Grandeurs et mesures, Les longueurs, Les masses, Les contenances (p. 17), renforcé au CM2 (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat en mètres (sans l'unité).",
+      "enonce": "650 cm = … m",
+      "reponse": "6,5",
+      "reponsesAcceptees": [
+        "6,5"
+      ],
+      "clavier": "chiffres",
+      "indice": "1 m = 100 cm : divise par 100.",
+      "explication": [
+        "1 m = 100 cm.",
+        "650 ÷ 100 = 6,5."
+      ],
+      "verification": "6,5 × 100 = 650 cm donc 650 cm = 6,5 m.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, CM1, Grandeurs et mesures, Les longueurs, Les masses, Les contenances (p. 17), renforcé au CM2 (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Combien de millilitres y a-t-il dans 75 cL ?",
+      "choix": [
+        "75",
+        "750",
+        "7 500",
+        "7,5"
+      ],
+      "reponse": "750",
+      "indice": "1 cL = 10 mL.",
+      "explication": [
+        "1 cL = 10 mL.",
+        "75 × 10 = 750."
+      ],
+      "verification": "75 × 10 = 750 mL (1 L = 100 cL = 1 000 mL).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-N-005",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, CM1, Grandeurs et mesures, Les longueurs, Les masses, Les contenances (p. 17), renforcé au CM2 (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "4 500 g = 45 kg",
+      "reponse": false,
+      "indice": "1 kg = 1 000 g : divise par 1 000.",
+      "explication": [
+        "1 kg = 1 000 g.",
+        "4 500 ÷ 1 000 = 4,5, donc 4 500 g = 4,5 kg."
+      ],
+      "verification": "4,5 × 1 000 = 4 500 g donc 4 500 g = 4,5 kg, pas 45 kg.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-N-006",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, CM1, Grandeurs et mesures, Les longueurs, Les masses, Les contenances (p. 17), renforcé au CM2 (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Range chaque unité dans le bon bac.",
+      "bacs": [
+        "Longueur",
+        "Masse",
+        "Contenance"
+      ],
+      "cartes": [
+        {
+          "texte": "m",
+          "bac": "Longueur"
+        },
+        {
+          "texte": "g",
+          "bac": "Masse"
+        },
+        {
+          "texte": "mL",
+          "bac": "Contenance"
+        },
+        {
+          "texte": "km",
+          "bac": "Longueur"
+        },
+        {
+          "texte": "kg",
+          "bac": "Masse"
+        },
+        {
+          "texte": "cL",
+          "bac": "Contenance"
+        }
+      ],
+      "indice": "Pense à ce que tu mesures : une distance, un poids, un liquide.",
+      "explication": "Le mètre et le kilomètre mesurent des longueurs ; le gramme et le kilogramme des masses ; le millilitre et le centilitre des contenances.",
+      "verification": "m, km : longueurs ; g, kg : masses ; mL, cL : contenances (unités du système métrique).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-N-007",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, CM1, Grandeurs et mesures, Les longueurs, Les masses, Les contenances (p. 17), renforcé au CM2 (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Range ces longueurs de la plus courte à la plus longue.",
+      "ordre": [
+        "85 cm",
+        "1 m",
+        "120 cm",
+        "1,5 m"
+      ],
+      "indice": "Convertis tout en centimètres.",
+      "explication": [
+        "85 cm ; 1 m = 100 cm ; 120 cm ; 1,5 m = 150 cm.",
+        "85 < 100 < 120 < 150."
+      ],
+      "verification": "85 cm < 100 cm (1 m) < 120 cm < 150 cm (1,5 m).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-N-008",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, CM1, Grandeurs et mesures, Les longueurs, Les masses, Les contenances (p. 17), renforcé au CM2 (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Relie chaque longueur, masse ou contenance à sa conversion.",
+      "paires": [
+        [
+          "2 km",
+          "2 000 m"
+        ],
+        [
+          "3 kg",
+          "3 000 g"
+        ],
+        [
+          "4 m",
+          "400 cm"
+        ],
+        [
+          "5 L",
+          "500 cL"
+        ]
+      ],
+      "indice": "1 km = 1 000 m ; 1 kg = 1 000 g ; 1 m = 100 cm ; 1 L = 100 cL.",
+      "explication": [
+        "2 × 1 000 = 2 000 ; 3 × 1 000 = 3 000.",
+        "4 × 100 = 400 ; 5 × 100 = 500."
+      ],
+      "verification": "2 km = 2 000 m ; 3 kg = 3 000 g ; 4 m = 400 cm ; 5 L = 500 cL (1 L = 100 cL).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, CM1, Grandeurs et mesures, Les longueurs, Les masses, Les contenances (p. 17), renforcé au CM2 (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le périmètre en centimètres (sans l'unité).",
+      "enonce": "Un rectangle mesure 8 cm de long et 5 cm de large. Quel est son périmètre ?",
+      "reponse": "26",
+      "reponsesAcceptees": [
+        "26"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le périmètre est la longueur du tour de la figure : fais la somme des 4 côtés.",
+      "explication": [
+        "Le rectangle a deux côtés de 8 cm et deux côtés de 5 cm.",
+        "8 + 5 + 8 + 5 = 26."
+      ],
+      "verification": "8 + 5 + 8 + 5 = 26 cm.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-N-010",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, CM1, Grandeurs et mesures, Les longueurs, Les masses, Les contenances (p. 17), renforcé au CM2 (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le périmètre en centimètres (sans l'unité).",
+      "enonce": "Un triangle a trois côtés de 7 cm, 9 cm et 12 cm. Quel est son périmètre ?",
+      "reponse": "28",
+      "reponsesAcceptees": [
+        "28"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne les trois côtés.",
+      "explication": [
+        "On additionne les longueurs des trois côtés.",
+        "7 + 9 + 12 = 28."
+      ],
+      "verification": "7 + 9 = 16 ; 16 + 12 = 28 cm.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-N-011",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-48",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Aires (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris l'aire en cm² (sans l'unité).",
+      "enonce": "Un rectangle mesure 9 cm de long et 6 cm de large. Quelle est son aire ?",
+      "reponse": "54",
+      "reponsesAcceptees": [
+        "54"
+      ],
+      "clavier": "chiffres",
+      "indice": "Multiplie la longueur par la largeur.",
+      "explication": [
+        "Aire du rectangle = longueur × largeur.",
+        "9 × 6 = 54."
+      ],
+      "verification": "9 × 6 = 54 cm².",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-48",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Aires (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un carré a un côté de 7 cm. Quelle est son aire ?",
+      "choix": [
+        "14 cm²",
+        "28 cm²",
+        "49 cm²",
+        "56 cm²"
+      ],
+      "reponse": "49 cm²",
+      "indice": "Aire du carré = côté × côté.",
+      "explication": [
+        "Aire du carré = côté × côté.",
+        "7 × 7 = 49 cm².",
+        "28 cm est le périmètre (4 × 7), pas l'aire."
+      ],
+      "verification": "7 × 7 = 49 ; périmètre 4 × 7 = 28 cm.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-N-013",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-46",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Aires (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris l'aire en cm² (sans l'unité).",
+      "enonce": "Un rectangle de 6 cm sur 4 cm a perdu un coin : on a enlevé un carré de 2 cm de côté dans un angle. Quelle est l'aire de la figure restante ?",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule l'aire du grand rectangle, puis enlève l'aire du petit carré.",
+      "explication": [
+        "Grand rectangle : 6 × 4 = 24 cm².",
+        "Carré enlevé : 2 × 2 = 4 cm².",
+        "24 − 4 = 20 cm²."
+      ],
+      "verification": "6 × 4 = 24 ; 2 × 2 = 4 ; 24 − 4 = 20 cm².",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-46",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Aires (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le rectangle A mesure 8 cm sur 2 cm. Le carré B a 5 cm de côté. Ils ont le même périmètre (20 cm). Lequel a la plus grande aire ?",
+      "choix": [
+        "Le rectangle A",
+        "Le carré B",
+        "Ils ont la même aire",
+        "On ne peut pas savoir"
+      ],
+      "reponse": "Le carré B",
+      "indice": "Calcule l'aire de chaque figure.",
+      "explication": [
+        "Aire de A : 8 × 2 = 16 cm².",
+        "Aire de B : 5 × 5 = 25 cm².",
+        "25 > 16 : le carré B a la plus grande aire."
+      ],
+      "verification": "Périmètres : 2 × (8 + 2) = 20 et 4 × 5 = 20 ; aires : 16 et 25 cm².",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-47",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Aires (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne unité.",
+      "enonce": "Quelle unité est la mieux adaptée pour mesurer l'aire du sol d'une salle de classe ?",
+      "choix": [
+        "cm²",
+        "dm²",
+        "m²",
+        "km²"
+      ],
+      "reponse": "m²",
+      "indice": "Une salle de classe est grande, mais pas autant qu'une ville.",
+      "explication": [
+        "Le sol d'une salle de classe mesure plusieurs mètres de long.",
+        "On utilise le mètre carré (m²)."
+      ],
+      "verification": "Une salle d'environ 8 m sur 6 m a une aire de 48 m² ; en cm² le nombre serait énorme, en km² minuscule.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-N-016",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-48",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Aires (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Pour calculer l'aire d'un rectangle, on additionne ses quatre côtés.",
+      "reponse": false,
+      "indice": "Additionner les côtés donne le périmètre.",
+      "explication": [
+        "Additionner les quatre côtés donne le périmètre.",
+        "L'aire se calcule en multipliant la longueur par la largeur."
+      ],
+      "verification": "Rectangle 5 cm × 3 cm : somme des côtés 16 cm (périmètre) ; aire 5 × 3 = 15 cm².",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-N-017",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-47",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Aires (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat en cm² (sans l'unité).",
+      "enonce": "3 dm² = … cm²",
+      "reponse": "300",
+      "reponsesAcceptees": [
+        "300"
+      ],
+      "clavier": "chiffres",
+      "indice": "1 dm² = 100 cm² (un carré de 10 cm de côté).",
+      "explication": [
+        "1 dm² = 10 cm × 10 cm = 100 cm².",
+        "3 × 100 = 300."
+      ],
+      "verification": "1 dm² = 10 × 10 = 100 cm² ; 3 × 100 = 300 cm².",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-51",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Le repérage dans le temps et les durées (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Lis l'heure.",
+      "enonce": "Sur une horloge, la petite aiguille est entre le 3 et le 4, la grande aiguille est sur le 6. Quelle heure est-il ?",
+      "choix": [
+        "3 h 06",
+        "3 h 30",
+        "4 h 30",
+        "6 h 03"
+      ],
+      "reponse": "3 h 30",
+      "indice": "La petite aiguille donne l'heure, la grande donne les minutes.",
+      "explication": [
+        "La petite aiguille est après le 3 : il est 3 heures et quelque chose.",
+        "La grande aiguille sur le 6 : 6 × 5 = 30 minutes."
+      ],
+      "verification": "Grande aiguille sur le 6 : 6 × 5 = 30 min ; heure : 3 h 30.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-N-019",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-52",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Le repérage dans le temps et les durées (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris la durée en minutes (sans l'unité).",
+      "enonce": "Un match commence à 9 h 45 et se termine à 10 h 15. Combien de minutes dure-t-il ?",
+      "reponse": "30",
+      "reponsesAcceptees": [
+        "30"
+      ],
+      "clavier": "chiffres",
+      "indice": "Va d'abord jusqu'à 10 h, puis ajoute le reste.",
+      "explication": [
+        "De 9 h 45 à 10 h : 15 min.",
+        "De 10 h à 10 h 15 : 15 min.",
+        "15 + 15 = 30 min."
+      ],
+      "verification": "9 h 45 + 15 min = 10 h ; + 15 min = 10 h 15 ; total 30 min.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-N-020",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-MA-52",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Le repérage dans le temps et les durées (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Complète avec les bons nombres.",
+      "texte": "1 heure = ___ minutes et 1 jour = ___ heures.",
+      "etiquettes": [
+        "60",
+        "24",
+        "100",
+        "12"
+      ],
+      "reponses": [
+        "60",
+        "24"
+      ],
+      "indice": "Une heure se partage en 60 parties, pas en 100.",
+      "explication": "Une heure dure 60 minutes ; un jour dure 24 heures.",
+      "verification": "1 h = 60 min ; 1 jour = 24 h.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, CM1, Grandeurs et mesures, Les longueurs, Les masses, Les contenances (p. 17), renforcé au CM2 (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat en centimètres (sans l'unité).",
+      "enonce": "4,2 km = … cm",
+      "reponse": "420000",
+      "reponsesAcceptees": [
+        "420000"
+      ],
+      "clavier": "chiffres",
+      "indice": "1 km = 1 000 m, puis 1 m = 100 cm.",
+      "explication": [
+        "4,2 km = 4 200 m.",
+        "4 200 × 100 = 420 000 cm."
+      ],
+      "verification": "4,2 × 1 000 = 4 200 m ; 4 200 × 100 = 420 000 cm.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, CM1, Grandeurs et mesures, Les longueurs, Les masses, Les contenances (p. 17), renforcé au CM2 (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat en mètres (sans l'unité).",
+      "enonce": "35 000 mm = … m",
+      "reponse": "35",
+      "reponsesAcceptees": [
+        "35"
+      ],
+      "clavier": "chiffres",
+      "indice": "1 m = 1 000 mm.",
+      "explication": [
+        "1 m = 1 000 mm.",
+        "35 000 ÷ 1 000 = 35."
+      ],
+      "verification": "35 × 1 000 = 35 000 mm donc 35 000 mm = 35 m.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, CM1, Grandeurs et mesures, Les longueurs, Les masses, Les contenances (p. 17), renforcé au CM2 (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat en milligrammes (sans l'unité).",
+      "enonce": "0,75 kg = … mg",
+      "reponse": "750000",
+      "reponsesAcceptees": [
+        "750000"
+      ],
+      "clavier": "chiffres",
+      "indice": "1 kg = 1 000 g et 1 g = 1 000 mg.",
+      "explication": [
+        "0,75 kg = 750 g.",
+        "750 × 1 000 = 750 000 mg."
+      ],
+      "verification": "0,75 × 1 000 = 750 g ; 750 × 1 000 = 750 000 mg.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, CM1, Grandeurs et mesures, Les longueurs, Les masses, Les contenances (p. 17), renforcé au CM2 (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat en litres (sans l'unité).",
+      "enonce": "2,5 hL = … L",
+      "reponse": "250",
+      "reponsesAcceptees": [
+        "250"
+      ],
+      "clavier": "chiffres",
+      "indice": "1 hectolitre = 100 litres.",
+      "explication": [
+        "1 hL = 100 L.",
+        "2,5 × 100 = 250."
+      ],
+      "verification": "2,5 × 100 = 250 L.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-B-005",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, CM1, Grandeurs et mesures, Les longueurs, Les masses, Les contenances (p. 17), renforcé au CM2 (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "2,4 t = 240 kg",
+      "reponse": false,
+      "indice": "1 tonne = 1 000 kg.",
+      "explication": [
+        "1 t = 1 000 kg.",
+        "2,4 × 1 000 = 2 400 kg, donc 2,4 t = 2 400 kg."
+      ],
+      "verification": "2,4 × 1 000 = 2 400 kg, pas 240 kg.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, CM1, Grandeurs et mesures, Les longueurs, Les masses, Les contenances (p. 17), renforcé au CM2 (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Combien de millilitres y a-t-il dans 1,8 L ?",
+      "choix": [
+        "18",
+        "180",
+        "1 800",
+        "18 000"
+      ],
+      "reponse": "1 800",
+      "indice": "1 L = 1 000 mL.",
+      "explication": [
+        "1 L = 1 000 mL.",
+        "1,8 × 1 000 = 1 800."
+      ],
+      "verification": "1,8 × 1 000 = 1 800 mL.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-47",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Aires (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le résultat en cm² (sans l'unité).",
+      "enonce": "3,7 dm² = … cm²",
+      "reponse": "370",
+      "reponsesAcceptees": [
+        "370"
+      ],
+      "clavier": "chiffres",
+      "indice": "1 dm² = 100 cm² (et non 10).",
+      "explication": [
+        "1 dm² = 10 cm × 10 cm = 100 cm².",
+        "3,7 × 100 = 370."
+      ],
+      "verification": "3,7 × 100 = 370 cm².",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-B-008",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-47",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Aires (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "2 m² = 200 dm²",
+      "reponse": true,
+      "indice": "1 m² est un carré de 10 dm sur 10 dm.",
+      "explication": [
+        "1 m² = 10 dm × 10 dm = 100 dm².",
+        "2 × 100 = 200 dm²."
+      ],
+      "verification": "1 m = 10 dm donc 1 m² = 100 dm² ; 2 m² = 200 dm².",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-B-009",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-MA-47",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Aires (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Range ces aires de la plus petite à la plus grande.",
+      "ordre": [
+        "250 cm²",
+        "3 dm²",
+        "400 cm²",
+        "0,05 m²"
+      ],
+      "indice": "Convertis tout en cm² (1 dm² = 100 cm² ; 1 m² = 10 000 cm²).",
+      "explication": [
+        "3 dm² = 300 cm² ; 0,05 m² = 500 cm².",
+        "250 < 300 < 400 < 500."
+      ],
+      "verification": "3 × 100 = 300 cm² ; 0,05 × 10 000 = 500 cm² ; 250 < 300 < 400 < 500.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-47",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Aires (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Combien de cm² y a-t-il dans 0,5 m² ?",
+      "choix": [
+        "50",
+        "500",
+        "5 000",
+        "50 000"
+      ],
+      "reponse": "5 000",
+      "indice": "1 m² = 10 000 cm².",
+      "explication": [
+        "1 m² = 100 cm × 100 cm = 10 000 cm².",
+        "0,5 × 10 000 = 5 000."
+      ],
+      "verification": "0,5 × 10 000 = 5 000 cm².",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-B-011",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-48",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Aires (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris l'aire en cm² (sans l'unité).",
+      "enonce": "Un rectangle mesure 12,5 cm de long et 8 cm de large. Quelle est son aire ?",
+      "reponse": "100",
+      "reponsesAcceptees": [
+        "100"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pense à 8 fois 12 et 8 fois 0,5.",
+      "explication": [
+        "Aire = 12,5 × 8.",
+        "12 × 8 = 96 et 0,5 × 8 = 4.",
+        "96 + 4 = 100."
+      ],
+      "verification": "12,5 × 8 = 100 cm² (4 × 25 = 100).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-B-012",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-48",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Aires (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris l'aire en m² (sans l'unité).",
+      "enonce": "Une terrasse rectangulaire mesure 2,5 m de long et 6 m de large. Quelle est son aire ?",
+      "reponse": "15",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres",
+      "indice": "Multiplie 6 par 2,5 : c'est deux fois et demie 6.",
+      "explication": [
+        "Aire = 2,5 × 6.",
+        "2 × 6 = 12 et 0,5 × 6 = 3.",
+        "12 + 3 = 15."
+      ],
+      "verification": "2,5 × 6 = 15 m².",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-B-013",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-MA-47",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Aires (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Relie chaque aire à la même aire écrite dans une autre unité.",
+      "paires": [
+        [
+          "5 dm²",
+          "500 cm²"
+        ],
+        [
+          "2 m²",
+          "200 dm²"
+        ],
+        [
+          "300 cm²",
+          "3 dm²"
+        ],
+        [
+          "1,5 m²",
+          "150 dm²"
+        ]
+      ],
+      "indice": "1 dm² = 100 cm² et 1 m² = 100 dm².",
+      "explication": [
+        "5 × 100 = 500 ; 2 × 100 = 200.",
+        "300 ÷ 100 = 3 ; 1,5 × 100 = 150."
+      ],
+      "verification": "5 dm² = 500 cm² ; 2 m² = 200 dm² ; 300 cm² = 3 dm² ; 1,5 m² = 150 dm².",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-B-014",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-46",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Aires (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris l'aire en cm² (sans l'unité).",
+      "enonce": "Une figure est faite d'un rectangle de 8 cm sur 3 cm, et d'un rectangle de 4 cm sur 5 cm collé en dessous (ils ne se recouvrent pas). Quelle est l'aire totale ?",
+      "reponse": "44",
+      "reponsesAcceptees": [
+        "44"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule l'aire de chaque rectangle puis additionne.",
+      "explication": [
+        "Premier rectangle : 8 × 3 = 24 cm².",
+        "Second rectangle : 4 × 5 = 20 cm².",
+        "24 + 20 = 44 cm²."
+      ],
+      "verification": "8 × 3 = 24 ; 4 × 5 = 20 ; 24 + 20 = 44 cm².",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-48",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Aires (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un carré a un périmètre de 36 cm. Quelle est son aire ?",
+      "choix": [
+        "36 cm²",
+        "72 cm²",
+        "81 cm²",
+        "18 cm²"
+      ],
+      "reponse": "81 cm²",
+      "indice": "Trouve d'abord la longueur d'un côté.",
+      "explication": [
+        "Un carré a 4 côtés égaux : 36 ÷ 4 = 9 cm.",
+        "Aire = 9 × 9 = 81 cm²."
+      ],
+      "verification": "36 ÷ 4 = 9 ; 9 × 9 = 81 cm².",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-52",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Le repérage dans le temps et les durées (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne durée.",
+      "enonce": "Un coureur part à 8 h 52 min 27 s et arrive à 11 h 37 min 18 s. Quelle est la durée de sa course ?",
+      "choix": [
+        "2 h 44 min 51 s",
+        "3 h 15 min 9 s",
+        "2 h 45 min 9 s",
+        "2 h 44 min 49 s"
+      ],
+      "reponse": "2 h 44 min 51 s",
+      "indice": "Avance par étapes : jusqu'à 9 h, puis jusqu'à 11 h, puis jusqu'à l'arrivée.",
+      "explication": [
+        "De 8 h 52 min 27 s à 9 h : 7 min 33 s.",
+        "De 9 h à 11 h : 2 h.",
+        "De 11 h à 11 h 37 min 18 s : 37 min 18 s.",
+        "7 min 33 s + 37 min 18 s = 44 min 51 s, donc 2 h 44 min 51 s."
+      ],
+      "verification": "8 h 52 min 27 s + 2 h 44 min 51 s = 10 h 96 min 78 s = 11 h 37 min 18 s.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-B-017",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-52",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Le repérage dans le temps et les durées (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris la durée en secondes (sans l'unité).",
+      "enonce": "2 h 20 min = … s",
+      "reponse": "8400",
+      "reponsesAcceptees": [
+        "8400"
+      ],
+      "clavier": "chiffres",
+      "indice": "Convertis d'abord en minutes, puis en secondes.",
+      "explication": [
+        "2 h 20 min = 120 min + 20 min = 140 min.",
+        "140 × 60 = 8 400 s."
+      ],
+      "verification": "2 × 60 + 20 = 140 min ; 140 × 60 = 8 400 s (et non 220 min : une heure = 60 min).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-B-018",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-MA-52",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Le repérage dans le temps et les durées (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Cette durée est-elle plus longue ou plus courte qu'une heure ?",
+      "bacs": [
+        "Plus d'une heure",
+        "Moins d'une heure"
+      ],
+      "cartes": [
+        {
+          "texte": "59 min",
+          "bac": "Moins d'une heure"
+        },
+        {
+          "texte": "4 000 s",
+          "bac": "Plus d'une heure"
+        },
+        {
+          "texte": "3 000 s",
+          "bac": "Moins d'une heure"
+        },
+        {
+          "texte": "70 min",
+          "bac": "Plus d'une heure"
+        },
+        {
+          "texte": "3 599 s",
+          "bac": "Moins d'une heure"
+        },
+        {
+          "texte": "1 h 01 min",
+          "bac": "Plus d'une heure"
+        }
+      ],
+      "indice": "1 heure = 60 minutes = 3 600 secondes.",
+      "explication": [
+        "1 h = 60 min = 3 600 s.",
+        "4 000 s > 3 600 s ; 3 000 s et 3 599 s < 3 600 s ; 70 min > 60 min ; 59 min < 60 min."
+      ],
+      "verification": "4 000 s = 66 min 40 s (> 1 h) ; 3 000 s = 50 min ; 3 599 s = 59 min 59 s ; 70 min = 1 h 10 min ; 1 h 01 min > 1 h.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-52",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Le repérage dans le temps et les durées (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris la durée totale en minutes (sans l'unité).",
+      "enonce": "Une course comporte trois épreuves : natation 24 min 40 s, vélo 1 h 05 min 30 s, course à pied 45 min 50 s. Quelle est la durée totale en minutes ?",
+      "reponse": "136",
+      "reponsesAcceptees": [
+        "136"
+      ],
+      "clavier": "chiffres",
+      "indice": "Additionne les secondes, puis les minutes, sans oublier la retenue.",
+      "explication": [
+        "Secondes : 40 + 30 + 50 = 120 s = 2 min.",
+        "Minutes : 24 + 65 + 45 = 134 min.",
+        "134 + 2 = 136 min."
+      ],
+      "verification": "1 h 05 min = 65 min ; 24 + 65 + 45 = 134 ; 40 + 30 + 50 = 120 s = 2 min ; total 136 min (2 h 16 min).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-B-020",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-52",
+      "source": "Programme de mathématiques du cycle 3, CM2, Grandeurs et mesures, Le repérage dans le temps et les durées (p. 18), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris la durée en minutes (sans l'unité).",
+      "enonce": "Un train part à 22 h 40 et arrive à 1 h 15 le lendemain. Combien de minutes dure le trajet ?",
+      "reponse": "155",
+      "reponsesAcceptees": [
+        "155"
+      ],
+      "clavier": "chiffres",
+      "indice": "Va d'abord jusqu'à minuit (24 h), puis jusqu'à 1 h 15.",
+      "explication": [
+        "De 22 h 40 à 24 h : 1 h 20 min = 80 min.",
+        "De 0 h à 1 h 15 : 75 min.",
+        "80 + 75 = 155 min."
+      ],
+      "verification": "22 h 40 + 80 min = 24 h ; 80 + 75 = 155 min (2 h 35 min).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Grandeurs et mesures, Les longueurs : périmètre du disque (p. 19), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse. On prend π = 3,14.",
+      "enonce": "Un disque a un diamètre de 10 cm. Quel est le périmètre du cercle qui le borde ?",
+      "choix": [
+        "31,4 cm",
+        "62,8 cm",
+        "78,5 cm",
+        "314 cm"
+      ],
+      "reponse": "31,4 cm",
+      "indice": "Périmètre = π × diamètre.",
+      "explication": [
+        "Périmètre = π × diamètre.",
+        "3,14 × 10 = 31,4 cm."
+      ],
+      "verification": "3,14 × 10 = 31,4 cm ; 62,8 serait 3,14 × 20.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Grandeurs et mesures, Les longueurs : périmètre du disque (p. 19), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le périmètre en cm (sans l'unité). On prend π = 3,14.",
+      "enonce": "Un disque a un diamètre de 20 cm. Quel est le périmètre du cercle ?",
+      "reponse": "62,8",
+      "reponsesAcceptees": [
+        "62,8"
+      ],
+      "clavier": "chiffres",
+      "indice": "Multiplie le diamètre par 3,14.",
+      "explication": [
+        "Périmètre = π × diamètre.",
+        "3,14 × 20 = 62,8 cm."
+      ],
+      "verification": "3,14 × 20 = 62,8 cm.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-F-003",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Grandeurs et mesures, Les longueurs : périmètre du disque (p. 19), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le périmètre en cm (sans l'unité). On prend π = 3,14.",
+      "enonce": "Un cercle a un rayon de 3 cm. Quel est son périmètre ?",
+      "reponse": "18,84",
+      "reponsesAcceptees": [
+        "18,84"
+      ],
+      "clavier": "chiffres",
+      "indice": "Le diamètre est le double du rayon.",
+      "explication": [
+        "Diamètre = 2 × 3 = 6 cm.",
+        "Périmètre = 3,14 × 6 = 18,84 cm."
+      ],
+      "verification": "2 × 3 = 6 ; 3,14 × 6 = 18,84 cm.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Grandeurs et mesures, Les longueurs : périmètre du disque (p. 19), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris la distance en cm (sans l'unité). On prend π = 3,14.",
+      "enonce": "Une roue de diamètre 50 cm fait un tour complet. Quelle distance parcourt-elle ?",
+      "reponse": "157",
+      "reponsesAcceptees": [
+        "157"
+      ],
+      "clavier": "chiffres",
+      "indice": "Un tour de roue, c'est le périmètre de la roue.",
+      "explication": [
+        "Distance d'un tour = périmètre = 3,14 × 50.",
+        "3,14 × 50 = 157 cm."
+      ],
+      "verification": "3,14 × 50 = 157 cm (314 ÷ 2).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-F-005",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Grandeurs et mesures, Les longueurs : périmètre du disque (p. 19), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le périmètre en m (sans l'unité). On prend π = 3,14.",
+      "enonce": "Une piscine ronde a un diamètre de 2 m. Quel est le périmètre de son bord ?",
+      "reponse": "6,28",
+      "reponsesAcceptees": [
+        "6,28"
+      ],
+      "clavier": "chiffres",
+      "indice": "Multiplie le diamètre par 3,14.",
+      "explication": [
+        "Périmètre = 3,14 × 2.",
+        "3,14 × 2 = 6,28 m."
+      ],
+      "verification": "3,14 × 2 = 6,28 m.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-F-006",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Grandeurs et mesures, Les longueurs : périmètre du disque (p. 19), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le périmètre en m (sans l'unité). On prend π = 3,14.",
+      "enonce": "Un manège rond a un rayon de 10 m. Quel est le périmètre de sa piste ?",
+      "reponse": "62,8",
+      "reponsesAcceptees": [
+        "62,8"
+      ],
+      "clavier": "chiffres",
+      "indice": "Commence par le diamètre.",
+      "explication": [
+        "Diamètre = 2 × 10 = 20 m.",
+        "Périmètre = 3,14 × 20 = 62,8 m."
+      ],
+      "verification": "2 × 10 = 20 ; 3,14 × 20 = 62,8 m.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-F-007",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Grandeurs et mesures, Les longueurs : périmètre du disque (p. 19), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le périmètre d'un cercle s'obtient en multipliant son diamètre par π.",
+      "reponse": true,
+      "indice": "C'est la formule du périmètre d'un cercle.",
+      "explication": [
+        "Le périmètre d'un cercle vaut π × diamètre.",
+        "Avec π ≈ 3,14, un cercle de diamètre 1 cm a un périmètre d'environ 3,14 cm."
+      ],
+      "verification": "Périmètre = π × diamètre (formule du programme de 6e).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-F-008",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Grandeurs et mesures, Les longueurs : périmètre du disque (p. 19), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un cercle de diamètre 10 cm a un périmètre inférieur à 30 cm. (π = 3,14)",
+      "reponse": false,
+      "indice": "Calcule 3,14 × 10.",
+      "explication": [
+        "3,14 × 10 = 31,4 cm.",
+        "31,4 est supérieur à 30."
+      ],
+      "verification": "3,14 × 10 = 31,4 > 30 : l'affirmation est fausse.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Grandeurs et mesures, Les longueurs : périmètre du disque (p. 19), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse. On prend π = 3,14.",
+      "enonce": "Une roue de diamètre 60 cm fait 10 tours. Quelle distance parcourt-elle ?",
+      "choix": [
+        "188,4 cm",
+        "1 884 cm",
+        "1 200 cm",
+        "376,8 cm"
+      ],
+      "reponse": "1 884 cm",
+      "indice": "Calcule d'abord la distance d'un seul tour.",
+      "explication": [
+        "Un tour : 3,14 × 60 = 188,4 cm.",
+        "10 tours : 188,4 × 10 = 1 884 cm."
+      ],
+      "verification": "3,14 × 60 = 188,4 ; 188,4 × 10 = 1 884 cm.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-F-010",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Grandeurs et mesures, Les longueurs : périmètre du disque (p. 19), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le périmètre en m (sans l'unité). On prend π = 3,14.",
+      "enonce": "Un bassin rond a un diamètre de 8 m. Quel est le périmètre de son bord ?",
+      "reponse": "25,12",
+      "reponsesAcceptees": [
+        "25,12"
+      ],
+      "clavier": "chiffres",
+      "indice": "3,14 × 8 : calcule 3 × 8 puis 0,14 × 8.",
+      "explication": [
+        "3 × 8 = 24 ; 0,14 × 8 = 1,12.",
+        "24 + 1,12 = 25,12 m."
+      ],
+      "verification": "3,14 × 8 = 25,12 m.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-F-011",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Grandeurs et mesures, Les volumes : unité cm³ et dénombrement de cubes (p. 19-20), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le volume en cm³ (sans l'unité).",
+      "enonce": "Un pavé est rempli de petits cubes de 1 cm d'arête : 3 couches, chacune de 4 rangées de 2 cubes. Quel est son volume en cm³ ?",
+      "reponse": "24",
+      "reponsesAcceptees": [
+        "24"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les cubes d'une couche, puis multiplie par le nombre de couches.",
+      "explication": [
+        "Une couche : 4 × 2 = 8 cubes.",
+        "3 couches : 3 × 8 = 24 cubes.",
+        "Chaque cube a un volume de 1 cm³ : 24 cm³."
+      ],
+      "verification": "4 × 2 × 3 = 24 cubes de 1 cm³, soit 24 cm³.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-F-012",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Grandeurs et mesures, Les volumes : unité cm³ et dénombrement de cubes (p. 19-20), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le volume en cm³ (sans l'unité).",
+      "enonce": "Un cube de 3 cm d'arête est rempli de cubes de 1 cm d'arête. Quel est son volume en cm³ ?",
+      "reponse": "27",
+      "reponsesAcceptees": [
+        "27"
+      ],
+      "clavier": "chiffres",
+      "indice": "Il y a 3 couches de 3 rangées de 3 cubes.",
+      "explication": [
+        "Une couche : 3 × 3 = 9 cubes.",
+        "3 couches : 3 × 9 = 27 cubes."
+      ],
+      "verification": "3 × 3 × 3 = 27 cubes de 1 cm³, soit 27 cm³.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-F-013",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Grandeurs et mesures, Les volumes : unité cm³ et dénombrement de cubes (p. 19-20), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un cube de 1 cm d'arête a pour volume :",
+      "choix": [
+        "1 cm",
+        "1 cm²",
+        "1 cm³",
+        "1 dm³"
+      ],
+      "reponse": "1 cm³",
+      "indice": "Le volume se mesure avec des unités « au cube ».",
+      "explication": [
+        "Le centimètre cube (cm³) est le volume d'un cube de 1 cm d'arête.",
+        "Le cm est une longueur et le cm² une aire."
+      ],
+      "verification": "cm : longueur ; cm² : aire ; cm³ : volume ; 1 dm³ = 1 000 cm³.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-F-014",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Grandeurs et mesures, Les volumes : unité cm³ et dénombrement de cubes (p. 19-20), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le volume en cm³ (sans l'unité).",
+      "enonce": "Un pavé est rempli de cubes de 1 cm d'arête : 5 cubes en longueur, 2 en largeur et 3 en hauteur. Quel est son volume en cm³ ?",
+      "reponse": "30",
+      "reponsesAcceptees": [
+        "30"
+      ],
+      "clavier": "chiffres",
+      "indice": "Multiplie les trois nombres de cubes.",
+      "explication": [
+        "Une couche : 5 × 2 = 10 cubes.",
+        "3 couches : 3 × 10 = 30 cubes, soit 30 cm³."
+      ],
+      "verification": "5 × 2 × 3 = 30 cubes de 1 cm³, soit 30 cm³.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-F-015",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Grandeurs et mesures, Les volumes : unité cm³ et dénombrement de cubes (p. 19-20), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le volume d'un pavé se mesure en cm².",
+      "reponse": false,
+      "indice": "cm² mesure une aire.",
+      "explication": [
+        "Le cm² est l'unité d'aire.",
+        "Le volume se mesure en cm³."
+      ],
+      "verification": "Volume : cm³ (cubes de 1 cm d'arête) ; aire : cm².",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-F-016",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Grandeurs et mesures, Les longueurs (p. 19), Les aires, Les volumes (p. 19-20), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Que mesure-t-on ? Range chaque carte dans le bon bac.",
+      "bacs": [
+        "Une longueur (cm)",
+        "Une aire (cm²)",
+        "Un volume (cm³)"
+      ],
+      "cartes": [
+        {
+          "texte": "Le tour d'un disque",
+          "bac": "Une longueur (cm)"
+        },
+        {
+          "texte": "La surface d'une feuille",
+          "bac": "Une aire (cm²)"
+        },
+        {
+          "texte": "La place prise par une boîte de cubes",
+          "bac": "Un volume (cm³)"
+        },
+        {
+          "texte": "Le diamètre d'une pièce",
+          "bac": "Une longueur (cm)"
+        },
+        {
+          "texte": "Le nombre de carreaux d'un rectangle",
+          "bac": "Une aire (cm²)"
+        }
+      ],
+      "indice": "Une ligne : longueur. Une surface plate : aire. Un objet qu'on remplit : volume.",
+      "explication": "Le tour d'un disque et son diamètre sont des longueurs ; la surface d'une feuille et le nombre de carreaux sont des aires ; la place prise dans une boîte est un volume.",
+      "verification": "Longueur : cm ; aire : cm² ; volume : cm³ (programme de 6e, grandeurs et mesures).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-F-017",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Grandeurs et mesures, Les longueurs : périmètre du disque (p. 19), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Relie chaque diamètre au périmètre du cercle. On prend π = 3,14.",
+      "paires": [
+        [
+          "10 cm",
+          "31,4 cm"
+        ],
+        [
+          "20 cm",
+          "62,8 cm"
+        ],
+        [
+          "30 cm",
+          "94,2 cm"
+        ],
+        [
+          "100 cm",
+          "314 cm"
+        ]
+      ],
+      "indice": "Multiplie chaque diamètre par 3,14.",
+      "explication": [
+        "3,14 × 10 = 31,4 ; 3,14 × 20 = 62,8.",
+        "3,14 × 30 = 94,2 ; 3,14 × 100 = 314."
+      ],
+      "verification": "3,14 × 10 = 31,4 ; × 20 = 62,8 ; × 30 = 94,2 ; × 100 = 314.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-F-018",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Grandeurs et mesures, Les longueurs : périmètre du disque (p. 19), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Range ces cercles du plus petit périmètre au plus grand. On prend π = 3,14.",
+      "ordre": [
+        "rayon 2 cm",
+        "diamètre 5 cm",
+        "rayon 3 cm",
+        "diamètre 8 cm"
+      ],
+      "indice": "Calcule le diamètre de chacun, puis son périmètre.",
+      "explication": [
+        "Rayon 2 cm : diamètre 4 cm, périmètre 12,56 cm.",
+        "Diamètre 5 cm : 15,7 cm.",
+        "Rayon 3 cm : diamètre 6 cm, périmètre 18,84 cm.",
+        "Diamètre 8 cm : 25,12 cm."
+      ],
+      "verification": "3,14 × 4 = 12,56 ; 3,14 × 5 = 15,7 ; 3,14 × 6 = 18,84 ; 3,14 × 8 = 25,12 ; 12,56 < 15,7 < 18,84 < 25,12.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-F-019",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Grandeurs et mesures, Les longueurs : périmètre du disque (p. 19), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le diamètre en cm (sans l'unité). On prend π = 3,14.",
+      "enonce": "Le périmètre d'un cercle mesure 31,4 cm. Quel est son diamètre ?",
+      "reponse": "10",
+      "reponsesAcceptees": [
+        "10"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche le nombre qui, multiplié par 3,14, donne 31,4.",
+      "explication": [
+        "Périmètre = 3,14 × diamètre.",
+        "31,4 ÷ 3,14 = 10."
+      ],
+      "verification": "3,14 × 10 = 31,4 donc le diamètre est 10 cm.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P09-F-020",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-53",
+      "source": "Programme de mathématiques du cycle 3, Sixième, Grandeurs et mesures, Les volumes : unité cm³ et dénombrement de cubes (p. 19-20), BO n° 16 du 17 avril 2025",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le volume en cm³ (sans l'unité).",
+      "enonce": "Un pavé est rempli de cubes de 1 cm d'arête : 4 couches, chacune de 3 rangées de 5 cubes. Quel est son volume en cm³ ?",
+      "reponse": "60",
+      "reponsesAcceptees": [
+        "60"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les cubes d'une couche, puis multiplie par 4.",
+      "explication": [
+        "Une couche : 3 × 5 = 15 cubes.",
+        "4 couches : 4 × 15 = 60 cubes, soit 60 cm³."
+      ],
+      "verification": "3 × 5 × 4 = 60 cubes de 1 cm³, soit 60 cm³.",
+      "statut": "relu"
+    }
+  ]
+}
