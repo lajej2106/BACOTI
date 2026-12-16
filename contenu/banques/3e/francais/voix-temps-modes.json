@@ -1,0 +1,1299 @@
+{
+  "plateau": {
+    "id": "3e-francais-voix-temps-modes",
+    "titre": "Voix, valeurs des temps et des modes",
+    "niveau": "3e",
+    "matiere": "francais",
+    "attendus": [
+      "3E-FR-27",
+      "3E-FR-28",
+      "3E-FR-29"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-FR-P05-N-001",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-FR-27",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Écris le verbe au passif, au même temps que dans la phrase active.",
+      "enonce": "Phrase active : Les ouvriers construiront ce pont.\nCe pont ___ construit par les ouvriers.",
+      "reponse": "sera",
+      "reponsesAcceptees": [
+        "sera",
+        "Sera"
+      ],
+      "clavier": "lettres",
+      "indice": "Le passif utilise l'auxiliaire être, conjugué au temps du verbe actif.",
+      "explication": "Construiront est au futur simple ; au passif, on met être au futur simple : ce pont sera construit.",
+      "verification": "Passif = être au temps du verbe actif + participe passé ; construire au futur → être au futur (sera) + construit.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-27",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "On a réparé la voiture. Choisis la phrase au passif qui garde le même temps (passé composé).",
+      "choix": [
+        "La voiture est réparée.",
+        "La voiture a été réparée.",
+        "La voiture avait été réparée.",
+        "La voiture a réparé."
+      ],
+      "reponse": "La voiture a été réparée.",
+      "indice": "Le verbe actif « a réparé » est au passé composé : cherche l'auxiliaire être au passé composé.",
+      "explication": "Au passif, être prend le temps du verbe actif : a réparé (passé composé) devient a été réparée.",
+      "verification": "Passé composé de être : a été ; participe passé de réparer accordé avec voiture (féminin singulier) : réparée.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-27",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Quelle phrase est à la voix passive ?",
+      "choix": [
+        "Les élèves liront le texte.",
+        "Le texte est lu par les élèves.",
+        "Le texte lit les élèves.",
+        "Les élèves ont lu le texte."
+      ],
+      "reponse": "Le texte est lu par les élèves.",
+      "indice": "À la voix passive, le sujet subit l'action : repère être + participe passé.",
+      "explication": "Dans « Le texte est lu par les élèves », le sujet (le texte) subit l'action ; les autres phrases sont à la voix active.",
+      "verification": "Voix passive = être + participe passé, le sujet subit l'action ; les trois autres phrases ont un sujet qui fait l'action.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-N-004",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-FR-27",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Quand on passe de la voix active à la voix passive, le COD de la phrase active devient le sujet.",
+      "reponse": true,
+      "indice": "Compare « Le chat mange la souris » et « La souris est mangée par le chat ».",
+      "explication": "Vrai : la souris, COD à l'actif, devient le sujet du verbe passif.",
+      "verification": "Transformation active → passive : COD → sujet ; sujet → complément d'agent (par…).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-N-005",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-FR-27",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Écris les deux mots qui manquent (passé composé au passif).",
+      "enonce": "Phrase active : Les voisins ont réparé la clôture.\nLa clôture ___ réparée par les voisins.",
+      "reponse": "a été",
+      "reponsesAcceptees": [
+        "a été",
+        "A été"
+      ],
+      "clavier": "lettres",
+      "indice": "Être au passé composé a deux mots ; le sujet « la clôture » est au singulier.",
+      "explication": "Ont réparé est au passé composé ; au passif : a été réparée (être au passé composé + participe passé).",
+      "verification": "Passif au passé composé = a / ont été + participe passé accordé avec le sujet ; clôture est singulier : a été réparée.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-N-006",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-FR-27",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Range chaque phrase dans la bonne voix.",
+      "bacs": [
+        "Voix active",
+        "Voix passive"
+      ],
+      "cartes": [
+        {
+          "texte": "Le chat a mangé la souris.",
+          "bac": "Voix active"
+        },
+        {
+          "texte": "Les élèves finiront l'exercice.",
+          "bac": "Voix active"
+        },
+        {
+          "texte": "La souris a été mangée par le chat.",
+          "bac": "Voix passive"
+        },
+        {
+          "texte": "L'exercice sera fini par les élèves.",
+          "bac": "Voix passive"
+        },
+        {
+          "texte": "Ce roman est lu par beaucoup de lecteurs.",
+          "bac": "Voix passive"
+        },
+        {
+          "texte": "Le facteur distribue le courrier.",
+          "bac": "Voix active"
+        }
+      ],
+      "indice": "Demande-toi si le sujet fait l'action ou la subit.",
+      "explication": "À la voix active, le sujet fait l'action ; à la voix passive, il la subit (être + participe passé).",
+      "verification": "Passif : être + participe passé et sujet qui subit ; actif : sujet qui fait l'action.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-27",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Dans « Le voleur a été arrêté par la police », quel groupe est le complément d'agent ?",
+      "choix": [
+        "Le voleur",
+        "a été arrêté",
+        "par la police",
+        "Le voleur a été"
+      ],
+      "reponse": "par la police",
+      "indice": "Le complément d'agent dit qui fait l'action ; il est introduit par une préposition.",
+      "explication": "Par la police est le complément d'agent : il désigne celui qui fait l'action (le sujet de la phrase active : la police a arrêté le voleur).",
+      "verification": "Complément d'agent = sujet de la phrase active, introduit par par (ou de) au passif.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-N-008",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-FR-27",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Complète la phrase passive avec les bonnes étiquettes.",
+      "texte": "La lettre ___ été ___ par le facteur.",
+      "etiquettes": [
+        "a",
+        "ont",
+        "distribuée",
+        "distribué"
+      ],
+      "reponses": [
+        "a",
+        "distribuée"
+      ],
+      "indice": "Regarde le genre et le nombre du sujet « la lettre ».",
+      "explication": "Le sujet est féminin singulier : a été distribuée (le participe passé s'accorde avec le sujet).",
+      "verification": "Passif : a été + participe passé accordé avec le sujet ; lettre = féminin singulier → a, distribuée.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-FR-27",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Écris le participe passé bien accordé.",
+      "enonce": "Les fenêtres ont été (ouvrir) par le vent.",
+      "reponse": "ouvertes",
+      "reponsesAcceptees": [
+        "ouvertes",
+        "Ouvertes"
+      ],
+      "clavier": "lettres",
+      "indice": "Au passif, le participe passé s'accorde avec le sujet.",
+      "explication": "Le sujet est « les fenêtres » (féminin pluriel) : ouvertes.",
+      "verification": "Participe passé de ouvrir : ouvert ; accord avec le sujet fenêtres (féminin pluriel) : ouvertes.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-28",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Dans « Il frappa à la porte ; il pleuvait », quel verbe décrit le décor, l'arrière-plan ?",
+      "choix": [
+        "frappa",
+        "pleuvait"
+      ],
+      "reponse": "pleuvait",
+      "indice": "Un verbe qui décrit le décor dure ; l'autre fait avancer l'histoire.",
+      "explication": "Pleuvait (imparfait) décrit le cadre ; frappa (passé simple) est l'action qui fait avancer le récit.",
+      "verification": "Récit au passé : passé simple = actions du premier plan, imparfait = décor, description, arrière-plan.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-N-011",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-FR-28",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Range chaque phrase d'un récit : action principale ou décor ?",
+      "bacs": [
+        "Premier plan (action)",
+        "Arrière-plan (décor)"
+      ],
+      "cartes": [
+        {
+          "texte": "Il frappa à la porte.",
+          "bac": "Premier plan (action)"
+        },
+        {
+          "texte": "Elle s'enfuit en courant.",
+          "bac": "Premier plan (action)"
+        },
+        {
+          "texte": "Il sortit une clé.",
+          "bac": "Premier plan (action)"
+        },
+        {
+          "texte": "Le ciel était gris.",
+          "bac": "Arrière-plan (décor)"
+        },
+        {
+          "texte": "La nuit tombait.",
+          "bac": "Arrière-plan (décor)"
+        },
+        {
+          "texte": "Les rues étaient désertes.",
+          "bac": "Arrière-plan (décor)"
+        }
+      ],
+      "indice": "Les actions qui se suivent font avancer l'histoire ; le décor reste en toile de fond.",
+      "explication": "Le passé simple raconte les actions successives (premier plan) ; l'imparfait décrit le cadre (arrière-plan).",
+      "verification": "Valeur des temps du récit : passé simple = premier plan, imparfait = arrière-plan (programme du cycle 4, valeur aspectuelle des temps).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-28",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Dans laquelle de ces deux phrases la lecture est-elle présentée comme terminée ?",
+      "choix": [
+        "Elle lut une page.",
+        "Elle lisait une page."
+      ],
+      "reponse": "Elle lut une page.",
+      "indice": "L'un des deux temps montre l'action du début à la fin, l'autre la montre en train de se dérouler.",
+      "explication": "Le passé simple (lut) présente l'action comme achevée ; l'imparfait (lisait) la montre en cours de déroulement.",
+      "verification": "Programme du cycle 4 : comparaison « elle lut une page / elle lisait une page » (passé simple = action achevée, imparfait = action en cours).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-28",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Quelle phrase présente l'action comme déjà accomplie au moment où l'on parle ?",
+      "choix": [
+        "Il écrit sa lettre.",
+        "Il a écrit sa lettre.",
+        "Il écrivait sa lettre.",
+        "Il écrira sa lettre."
+      ],
+      "reponse": "Il a écrit sa lettre.",
+      "indice": "Cherche le temps composé : l'action est finie, et le résultat compte maintenant.",
+      "explication": "Le passé composé (a écrit) présente une action accomplie, dont le résultat existe au moment présent.",
+      "verification": "Temps composé : valeur d'accompli ; présent : en cours ; imparfait : passé non achevé ; futur : à venir.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-28",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Quelle est la valeur du présent dans « La Terre tourne autour du Soleil » ?",
+      "choix": [
+        "Vérité générale",
+        "Habitude",
+        "Action en train de se faire",
+        "Futur proche"
+      ],
+      "reponse": "Vérité générale",
+      "indice": "Cette phrase est vraie de tout temps, pas seulement maintenant.",
+      "explication": "Le présent de vérité générale exprime ce qui est toujours vrai.",
+      "verification": "Valeurs du présent de l'indicatif : vérité générale (« La Terre tourne… »), habitude, action en cours, futur proche.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-28",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Quelle est la valeur de l'imparfait dans « Chaque matin, il prenait le bus » ?",
+      "choix": [
+        "Une habitude dans le passé",
+        "Une action ponctuelle dans le passé",
+        "Une vérité générale",
+        "Un fait à venir"
+      ],
+      "reponse": "Une habitude dans le passé",
+      "indice": "Le mot « chaque matin » indique que l'action se répète.",
+      "explication": "L'imparfait exprime ici une action répétée : une habitude dans le passé.",
+      "verification": "Valeurs de l'imparfait : description, habitude (action répétée), action en cours dans le passé.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-29",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Complète : « Bien qu'il ___ fatigué, il continue. »",
+      "choix": [
+        "est",
+        "soit",
+        "sera",
+        "serait"
+      ],
+      "reponse": "soit",
+      "indice": "La conjonction « bien que » demande un mode particulier.",
+      "explication": "Bien que est suivi du subjonctif : bien qu'il soit fatigué.",
+      "verification": "Bien que + subjonctif (programme du cycle 4 : subjonctif après certaines conjonctions) ; subjonctif présent de être : que je sois, que tu sois, qu'il soit.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-N-017",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-FR-29",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Écris le verbe au subjonctif présent.",
+      "enonce": "Il faut que tu (venir) me voir demain.",
+      "reponse": "viennes",
+      "reponsesAcceptees": [
+        "viennes",
+        "Viennes",
+        "que tu viennes",
+        "Que tu viennes"
+      ],
+      "clavier": "lettres",
+      "indice": "Après « il faut que », le verbe change de mode ; la terminaison de « tu » est -es.",
+      "explication": "Il faut que est suivi du subjonctif : que tu viennes.",
+      "verification": "Subjonctif présent de venir : que je vienne, que tu viennes, qu'il vienne, que nous venions, que vous veniez, qu'ils viennent.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-N-018",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-FR-29",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Dans chaque groupe, le verbe est-il à l'indicatif ou au subjonctif ?",
+      "bacs": [
+        "Indicatif",
+        "Subjonctif"
+      ],
+      "cartes": [
+        {
+          "texte": "Parce qu'il est fatigué",
+          "bac": "Indicatif"
+        },
+        {
+          "texte": "Puisqu'il pleut",
+          "bac": "Indicatif"
+        },
+        {
+          "texte": "Dès qu'il arrive",
+          "bac": "Indicatif"
+        },
+        {
+          "texte": "Bien qu'il soit fatigué",
+          "bac": "Subjonctif"
+        },
+        {
+          "texte": "Pour que tu comprennes",
+          "bac": "Subjonctif"
+        },
+        {
+          "texte": "Avant qu'il parte",
+          "bac": "Subjonctif"
+        }
+      ],
+      "indice": "Pense à ce qu'exprime chaque conjonction : une cause, un fait réel, un but, une concession, un moment pas encore arrivé.",
+      "explication": "Parce que, puisque et dès que sont suivis de l'indicatif ; bien que, pour que et avant que de subjonctif.",
+      "verification": "Subjonctif après bien que, pour que, avant que ; indicatif après parce que, puisque, dès que.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-FR-29",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Quelle conjonction est suivie du subjonctif ?",
+      "choix": [
+        "parce que",
+        "puisque",
+        "bien que",
+        "alors que"
+      ],
+      "reponse": "bien que",
+      "indice": "Une seule conjonction de la liste exprime une concession et se construit avec le subjonctif.",
+      "explication": "Bien que est suivi du subjonctif ; parce que, puisque et alors que sont suivis de l'indicatif.",
+      "verification": "Programme du cycle 4 : subjonctif après certaines conjonctions (à condition que, bien que, pour que, de crainte que…).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-N-020",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-FR-29",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Après « Je souhaite que », le verbe est au subjonctif.",
+      "reponse": true,
+      "indice": "Un souhait s'exprime avec le subjonctif.",
+      "explication": "Vrai : le subjonctif sert à exprimer un souhait, un désir, un commandement : je souhaite que tu réussisses.",
+      "verification": "Emplois du subjonctif : souhait, désir, commandement, doute et après certaines conjonctions (attendus de 3e).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-27",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Quel effet produit le passif sans complément d'agent dans « Des maisons ont été détruites » ?",
+      "choix": [
+        "L'auteur de l'action n'est pas nommé",
+        "On sait précisément qui a détruit les maisons",
+        "Les maisons ont détruit quelque chose",
+        "L'action n'a pas eu lieu"
+      ],
+      "reponse": "L'auteur de l'action n'est pas nommé",
+      "indice": "Cherche s'il y a un « par… » qui dise qui a agi.",
+      "explication": "Sans complément d'agent, on ne dit pas qui a détruit les maisons : l'auteur reste caché ou inconnu.",
+      "verification": "Attendu 3E-FR-27 (analyse des effets de sens du passif) : le passif permet de ne pas nommer l'agent.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-FR-27",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Écris les deux mots qui manquent (plus-que-parfait au passif).",
+      "enonce": "Phrase active : On avait signalé le problème.\nLe problème ___ signalé.",
+      "reponse": "avait été",
+      "reponsesAcceptees": [
+        "avait été",
+        "Avait été"
+      ],
+      "clavier": "lettres",
+      "indice": "Le verbe actif « avait signalé » est au plus-que-parfait : mets être au même temps.",
+      "explication": "Avait signalé est au plus-que-parfait ; au passif : avait été signalé.",
+      "verification": "Passif au plus-que-parfait = avait / avaient été + participe passé ; problème est masculin singulier : avait été signalé.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-FR-27",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Écris les deux mots qui manquent (futur antérieur au passif).",
+      "enonce": "Phrase active : On aura terminé le travail.\nLe travail ___ terminé.",
+      "reponse": "aura été",
+      "reponsesAcceptees": [
+        "aura été",
+        "Aura été"
+      ],
+      "clavier": "lettres",
+      "indice": "Le verbe actif est au futur antérieur : conjugue être au futur antérieur.",
+      "explication": "Aura terminé est au futur antérieur ; au passif : aura été terminé.",
+      "verification": "Futur antérieur de être : aura été ; passif = aura été + participe passé ; travail est masculin singulier : terminé.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-FR-27",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Écris le verbe au passif, au même temps que dans la phrase active.",
+      "enonce": "Phrase active : On réparera la route.\nLa route ___ réparée.",
+      "reponse": "sera",
+      "reponsesAcceptees": [
+        "sera",
+        "Sera"
+      ],
+      "clavier": "lettres",
+      "indice": "Réparera est au futur simple.",
+      "explication": "Réparera est au futur simple ; au passif : la route sera réparée.",
+      "verification": "Passif = être au temps du verbe actif + participe passé ; futur simple de être : sera ; route féminin singulier : réparée.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-27",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Passe à la voix passive : « Les élèves doivent respecter le règlement. »",
+      "choix": [
+        "Le règlement doit être respecté par les élèves.",
+        "Le règlement doit respecter les élèves.",
+        "Le règlement a été respecté par les élèves.",
+        "Le règlement doit être respectée par les élèves."
+      ],
+      "reponse": "Le règlement doit être respecté par les élèves.",
+      "indice": "Le verbe conjugué garde son temps ; ce qui change, c'est l'infinitif qui le suit.",
+      "explication": "Le verbe conjugué (doivent) garde son temps et s'accorde avec le nouveau sujet : le règlement doit être respecté (infinitif passif).",
+      "verification": "Passif d'un verbe + infinitif : devoir (temps conservé) + être + participe passé ; règlement masculin singulier : respecté.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-27",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Passe à la voix passive : « Le vent a brisé les branches. »",
+      "choix": [
+        "Les branches ont été brisées par le vent.",
+        "Les branches ont été brisé par le vent.",
+        "Les branches sont brisées par le vent.",
+        "Les branches ont brisées le vent."
+      ],
+      "reponse": "Les branches ont été brisées par le vent.",
+      "indice": "Garde le temps (passé composé) et accorde le participe avec le nouveau sujet.",
+      "explication": "A brisé (passé composé) devient ont été brisées ; le participe s'accorde avec « les branches » (féminin pluriel).",
+      "verification": "Passif au passé composé : ont été + participe passé accordé avec le sujet (branches : féminin pluriel) → brisées.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-27",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Dans la phrase impersonnelle « Il est arrivé un accident », quel groupe nomme ce qui arrive (le sujet réel) ?",
+      "choix": [
+        "Il",
+        "est arrivé",
+        "un accident",
+        "Il est"
+      ],
+      "reponse": "un accident",
+      "indice": "Le « il » est seulement apparent ; cherche ce dont on parle vraiment.",
+      "explication": "Un accident est le sujet réel : la phrase impersonnelle le place après le verbe pour mettre l'événement en avant.",
+      "verification": "Phrase impersonnelle : sujet apparent il, sujet réel placé après le verbe (attendu 3E-FR-27, valeur sémantique de la phrase impersonnelle).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-28",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Dans « Pendant que je lisais, le téléphone a sonné », quelle action était déjà en cours quand l'autre est arrivée ?",
+      "choix": [
+        "je lisais",
+        "le téléphone a sonné"
+      ],
+      "reponse": "je lisais",
+      "indice": "Cherche le verbe qui montre une action qui dure et que l'autre interrompt.",
+      "explication": "L'imparfait (lisais) installe une action en cours ; le passé composé (a sonné) marque l'événement ponctuel qui survient.",
+      "verification": "Imparfait = action en cours, arrière-plan ; passé composé = événement accompli, premier plan.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-28",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Dans « Quand nous sommes arrivés, le film avait commencé », quel événement s'est passé en premier ?",
+      "choix": [
+        "Le film a commencé.",
+        "Nous sommes arrivés."
+      ],
+      "reponse": "Le film a commencé.",
+      "indice": "Le plus-que-parfait exprime une action déjà accomplie avant une autre action passée.",
+      "explication": "Avait commencé (plus-que-parfait) est antérieur à sommes arrivés (passé composé) : le film a commencé avant l'arrivée.",
+      "verification": "Plus-que-parfait = accompli dans le passé, antérieur à l'action principale.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-28",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Quelle phrase exprime une habitude dans le passé ?",
+      "choix": [
+        "Le dimanche, nous allions à la pêche.",
+        "Dimanche dernier, nous sommes allés à la pêche.",
+        "Dimanche, nous irons à la pêche.",
+        "Nous irions à la pêche."
+      ],
+      "reponse": "Le dimanche, nous allions à la pêche.",
+      "indice": "Cherche l'imparfait associé à un moment qui se répète.",
+      "explication": "L'imparfait avec « le dimanche » (chaque dimanche) exprime une action répétée dans le passé.",
+      "verification": "Valeurs de l'imparfait : habitude (action répétée) ; passé composé : fait ponctuel.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-29",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019) ; règle de l'Académie française, « Dire, ne pas dire », « Après que » (lu le 2026-12-14)",
+      "consigne": "Selon la règle de l'Académie française, complète : « Après qu'il ___ parti, nous avons mangé. »",
+      "choix": [
+        "est",
+        "soit",
+        "serait",
+        "sera"
+      ],
+      "reponse": "est",
+      "indice": "Après « après que », le fait est réellement accompli : quel mode exprime le fait réel ?",
+      "explication": "Après que est suivi de l'indicatif, car le fait est réalisé : après qu'il est parti.",
+      "verification": "Académie française, « Après que » : après que + indicatif (le fait étant accompli), à la différence de avant que + subjonctif.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-012",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-FR-29",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019) ; règle de l'Académie française, « Dire, ne pas dire », « Après que » (lu le 2026-12-14)",
+      "consigne": "Écris le verbe au passé composé de l'indicatif.",
+      "enonce": "Après qu'elle (arriver), nous avons commencé.",
+      "reponse": "est arrivée",
+      "reponsesAcceptees": [
+        "est arrivée",
+        "Est arrivée",
+        "qu'elle est arrivée",
+        "Qu'elle est arrivée"
+      ],
+      "clavier": "lettres",
+      "indice": "Après « après que », ce n'est pas le subjonctif ; l'auxiliaire d'arriver est être.",
+      "explication": "Après que est suivi de l'indicatif : après qu'elle est arrivée (passé composé, accord avec elle).",
+      "verification": "Académie française : après que + indicatif ; passé composé de arriver : est arrivé(e), accordé avec le sujet.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-FR-29",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019) ; règle de l'Académie française, « Dire, ne pas dire », « Après que » (lu le 2026-12-14)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Après « avant que », le verbe se met au subjonctif.",
+      "reponse": true,
+      "indice": "Avant que présente un fait qui n'est pas encore réalisé.",
+      "explication": "Vrai : avant qu'il parte (subjonctif), car l'action n'est pas encore accomplie.",
+      "verification": "Académie française, « Après que » : avant que + subjonctif ; après que + indicatif.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-014",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-FR-29",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Écris le verbe au subjonctif présent.",
+      "enonce": "Prends ton manteau avant qu'il (partir).",
+      "reponse": "parte",
+      "reponsesAcceptees": [
+        "parte",
+        "Parte",
+        "qu'il parte",
+        "Qu'il parte"
+      ],
+      "clavier": "lettres",
+      "indice": "Après « avant que », le subjonctif présent de partir prend un -e final.",
+      "explication": "Avant que est suivi du subjonctif : avant qu'il parte.",
+      "verification": "Subjonctif présent de partir : que je parte, que tu partes, qu'il parte, que nous partions, que vous partiez, qu'ils partent.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-015",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-FR-29",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Écris le verbe au subjonctif présent.",
+      "enonce": "Tu sortiras à condition que tu (finir) tes devoirs.",
+      "reponse": "finisses",
+      "reponsesAcceptees": [
+        "finisses",
+        "Finisses",
+        "que tu finisses",
+        "Que tu finisses"
+      ],
+      "clavier": "lettres",
+      "indice": "Le subjonctif de finir garde le radical en -iss-.",
+      "explication": "À condition que est suivi du subjonctif : que tu finisses.",
+      "verification": "Subjonctif présent de finir : que je finisse, que tu finisses, qu'il finisse, que nous finissions, que vous finissiez, qu'ils finissent.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-016",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-FR-29",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Écris le verbe au subjonctif présent.",
+      "enonce": "Je t'explique pour que nous (savoir) la vérité.",
+      "reponse": "sachions",
+      "reponsesAcceptees": [
+        "sachions",
+        "Sachions",
+        "que nous sachions",
+        "Que nous sachions"
+      ],
+      "clavier": "lettres",
+      "indice": "Le subjonctif de savoir a un radical différent du présent de l'indicatif.",
+      "explication": "Pour que est suivi du subjonctif : que nous sachions.",
+      "verification": "Subjonctif présent de savoir : que je sache, que tu saches, qu'il sache, que nous sachions, que vous sachiez, qu'ils sachent.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-017",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-FR-29",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Écris le verbe au subjonctif présent.",
+      "enonce": "Bien que vous (avoir) peur, vous avancez.",
+      "reponse": "ayez",
+      "reponsesAcceptees": [
+        "ayez",
+        "Ayez",
+        "que vous ayez",
+        "Que vous ayez"
+      ],
+      "clavier": "lettres",
+      "indice": "Le subjonctif d'avoir est irrégulier : il ne se termine pas comme le présent « vous avez ».",
+      "explication": "Bien que est suivi du subjonctif : que vous ayez.",
+      "verification": "Subjonctif présent d'avoir : que j'aie, que tu aies, qu'il ait, que nous ayons, que vous ayez, qu'ils aient.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-018",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "3E-FR-29",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Dans chaque groupe, le verbe est-il à l'indicatif ou au subjonctif ?",
+      "bacs": [
+        "Indicatif",
+        "Subjonctif"
+      ],
+      "cartes": [
+        {
+          "texte": "Afin que tu réussisses",
+          "bac": "Subjonctif"
+        },
+        {
+          "texte": "Pourvu qu'il vienne",
+          "bac": "Subjonctif"
+        },
+        {
+          "texte": "Jusqu'à ce qu'il revienne",
+          "bac": "Subjonctif"
+        },
+        {
+          "texte": "Tandis qu'il parle",
+          "bac": "Indicatif"
+        },
+        {
+          "texte": "Alors qu'il dormait",
+          "bac": "Indicatif"
+        },
+        {
+          "texte": "Parce qu'elle sait",
+          "bac": "Indicatif"
+        }
+      ],
+      "indice": "Pense à ce qu'exprime chaque conjonction : un but, un souhait, une limite pas encore atteinte, ou un fait réel.",
+      "explication": "Afin que, pourvu que, jusqu'à ce que entraînent le subjonctif ; tandis que, alors que, parce que, l'indicatif.",
+      "verification": "Subjonctif après les conjonctions de but, de souhait et jusqu'à ce que ; indicatif après tandis que, alors que, parce que.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-29",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Complète : « Il est possible qu'il ___ demain. »",
+      "choix": [
+        "vienne",
+        "viendra",
+        "vient",
+        "viendrait"
+      ],
+      "reponse": "vienne",
+      "indice": "Une simple possibilité, c'est un doute : quel mode l'exprime ?",
+      "explication": "Il est possible que est suivi du subjonctif : qu'il vienne.",
+      "verification": "Subjonctif pour exprimer le doute, la possibilité (attendu 3E-FR-29) : il est possible que + subjonctif.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-29",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Complète : « Bien qu'il ___ fini son travail, il reste. »",
+      "choix": [
+        "ait",
+        "a",
+        "avait",
+        "aurait"
+      ],
+      "reponse": "ait",
+      "indice": "Bien que demande le subjonctif ; cherche l'auxiliaire avoir au subjonctif présent.",
+      "explication": "Bien que est suivi du subjonctif passé : qu'il ait fini.",
+      "verification": "Subjonctif passé = auxiliaire au subjonctif présent + participe passé : qu'il ait fini.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-021",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-28",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Dans « Selon la presse, le ministre aurait démissionné », que marque le conditionnel passé ?",
+      "choix": [
+        "Une information non confirmée",
+        "Un souhait",
+        "Une politesse",
+        "Un fait certain"
+      ],
+      "reponse": "Une information non confirmée",
+      "indice": "Le journaliste prend ses distances avec ce qu'il rapporte.",
+      "explication": "Le conditionnel présente le fait comme non vérifié : le journaliste ne s'engage pas sur sa véracité.",
+      "verification": "Programme du cycle 4 (BO n° 31 du 30 juillet 2020), étude de la langue : « usage modal du conditionnel » (indices du doute ou de la certitude de l'énonciateur) ; conditionnel d'information non vérifiée.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-022",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-FR-28",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans « Le suspect se serait enfui », le journaliste affirme avec certitude que le suspect s'est enfui.",
+      "reponse": false,
+      "indice": "Compare avec « Le suspect s'est enfui ».",
+      "explication": "Faux : le conditionnel signale une information non confirmée.",
+      "verification": "Programme du cycle 4 (BO n° 31 du 30 juillet 2020), étude de la langue : « usage modal du conditionnel » (indices du doute ou de la certitude de l'énonciateur) ; conditionnel d'information non vérifiée.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-B-023",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-FR-28",
+      "source": "Attendus de fin d'année de 3e, français (eduscol, 2019) ; programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; repères annuels de progression du cycle 4 (BO n° 22 du 29 mai 2019)",
+      "consigne": "Laquelle de ces phrases présente un fait comme non confirmé ?",
+      "choix": [
+        "Un accident aurait fait trois blessés.",
+        "Un accident a fait trois blessés.",
+        "Un accident avait fait trois blessés.",
+        "Un accident fera trois blessés."
+      ],
+      "reponse": "Un accident aurait fait trois blessés.",
+      "indice": "Cherche le mode ou le temps qui marque la distance prise par celui qui écrit.",
+      "explication": "Le conditionnel passé (aurait fait) signale une information non vérifiée.",
+      "verification": "Programme du cycle 4 (BO n° 31 du 30 juillet 2020), étude de la langue : « usage modal du conditionnel » (indices du doute ou de la certitude de l'énonciateur) ; conditionnel d'information non vérifiée.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-29",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) ; attendus de fin d'année de 3e, français (eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Dans un registre soutenu, avec concordance stricte des temps, complète : « Je voulais qu'il ___ me voir. »",
+      "choix": [
+        "vînt",
+        "vienne",
+        "vint",
+        "viendra"
+      ],
+      "reponse": "vînt",
+      "indice": "Le verbe principal est à l'imparfait ; en registre soutenu, le subjonctif s'y accorde.",
+      "explication": "Avec un verbe principal au passé, la concordance stricte met le subjonctif à l'imparfait : qu'il vînt (avec accent circonflexe). Dans la langue courante, « qu'il vienne » est admis.",
+      "verification": "Programme de 2de : concordance des temps ; subjonctif imparfait de venir : que je vinsse, que tu vinsses, qu'il vînt, que nous vinssions, que vous vinssiez, qu'ils vinssent.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-FR-29",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) ; attendus de fin d'année de 3e, français (eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le verbe au subjonctif imparfait (concordance stricte, registre soutenu).",
+      "enonce": "Elle exigea que tu (être) prêt à midi.",
+      "reponse": "fusses",
+      "reponsesAcceptees": [
+        "fusses",
+        "Fusses",
+        "que tu fusses",
+        "Que tu fusses"
+      ],
+      "clavier": "lettres",
+      "indice": "Le verbe principal est au passé simple : le subjonctif prend le même repère temporel.",
+      "explication": "Après exigea (passé simple), la concordance stricte demande le subjonctif imparfait : que tu fusses.",
+      "verification": "Subjonctif imparfait de être : que je fusse, que tu fusses, qu'il fût, que nous fussions, que vous fussiez, qu'ils fussent.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-29",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) ; attendus de fin d'année de 3e, français (eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Avec concordance stricte, complète : « Il craint que tu ___ demain. »",
+      "choix": [
+        "viennes",
+        "vinsses",
+        "viens",
+        "viendras"
+      ],
+      "reponse": "viennes",
+      "indice": "Le verbe principal est au présent : quel repère temporel donne-t-il à la subordonnée ?",
+      "explication": "Un verbe principal au présent appelle le subjonctif présent : que tu viennes (l'imparfait est réservé à un verbe principal au passé).",
+      "verification": "Concordance : verbe principal au présent ou au futur → subjonctif présent ; au passé → subjonctif imparfait. Craindre que + subjonctif ; subjonctif présent de venir : que tu viennes.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-FR-29",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) ; attendus de fin d'année de 3e, français (eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le verbe au subjonctif imparfait (concordance stricte, registre soutenu).",
+      "enonce": "Il fallait que je (faire) un effort.",
+      "reponse": "fisse",
+      "reponsesAcceptees": [
+        "fisse",
+        "Fisse",
+        "que je fisse",
+        "Que je fisse"
+      ],
+      "clavier": "lettres",
+      "indice": "Le verbe principal est à l'imparfait ; faire a un radical en fi- au passé simple.",
+      "explication": "Après il fallait (imparfait), la concordance stricte met le subjonctif imparfait : que je fisse.",
+      "verification": "Subjonctif imparfait de faire : que je fisse, que tu fisses, qu'il fît, que nous fissions, que vous fissiez, qu'ils fissent.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-F-005",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-FR-29",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) ; attendus de fin d'année de 3e, français (eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Avec « Il ordonna que », la concordance stricte des temps demande un subjonctif imparfait.",
+      "reponse": true,
+      "indice": "Ordonna est au passé simple, donc un temps du passé.",
+      "explication": "Vrai : verbe principal au passé → subjonctif imparfait en concordance stricte (il ordonna que nous partissions).",
+      "verification": "Programme de 2de : concordance des temps ; verbe principal au passé → subjonctif imparfait.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-F-006",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-FR-29",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) ; attendus de fin d'année de 3e, français (eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Quel temps du subjonctif demande chaque début de phrase en concordance stricte ?",
+      "bacs": [
+        "Subjonctif présent",
+        "Subjonctif imparfait"
+      ],
+      "cartes": [
+        {
+          "texte": "Je souhaite que…",
+          "bac": "Subjonctif présent"
+        },
+        {
+          "texte": "Elle craindra que…",
+          "bac": "Subjonctif présent"
+        },
+        {
+          "texte": "Il faut que…",
+          "bac": "Subjonctif présent"
+        },
+        {
+          "texte": "Il souhaitait que…",
+          "bac": "Subjonctif imparfait"
+        },
+        {
+          "texte": "Il exigea que…",
+          "bac": "Subjonctif imparfait"
+        },
+        {
+          "texte": "Il fallait que…",
+          "bac": "Subjonctif imparfait"
+        }
+      ],
+      "indice": "Regarde si le verbe principal est présent, futur ou passé.",
+      "explication": "Verbe principal au présent ou au futur : subjonctif présent ; au passé (imparfait, passé simple) : subjonctif imparfait.",
+      "verification": "Concordance des temps (programme de 2de) : le temps du subjonctif suit le temps du verbe principal.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-28",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) ; attendus de fin d'année de 3e, français (eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Que dit la seconde proposition dans « Il a plu toute la nuit : la rivière a débordé » ?",
+      "choix": [
+        "La conséquence",
+        "La cause",
+        "L'opposition",
+        "Le but"
+      ],
+      "reponse": "La conséquence",
+      "indice": "Aucun mot de liaison : le rapport logique se devine par le sens et la ponctuation.",
+      "explication": "Les deux propositions sont juxtaposées : la seconde est le résultat de la première, donc une conséquence.",
+      "verification": "Programme de 2de : relations au sein de la phrase complexe ; une juxtaposition peut exprimer cause, conséquence ou opposition.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-28",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) ; attendus de fin d'année de 3e, français (eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Que dit la seconde proposition dans « Il est riche, il n'est pas heureux » ?",
+      "choix": [
+        "L'opposition",
+        "La cause",
+        "La conséquence",
+        "La condition"
+      ],
+      "reponse": "L'opposition",
+      "indice": "Les deux idées vont dans des sens contraires.",
+      "explication": "Les propositions juxtaposées s'opposent : être riche devrait rendre heureux, mais il ne l'est pas.",
+      "verification": "Rapport d'opposition entre propositions juxtaposées (programme de 2de, relations dans la phrase complexe).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-F-009",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-28",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) ; attendus de fin d'année de 3e, français (eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Que dit la seconde proposition dans « Il est arrivé en retard : il a raté son bus » ?",
+      "choix": [
+        "La cause",
+        "La conséquence",
+        "L'opposition",
+        "Le but"
+      ],
+      "reponse": "La cause",
+      "indice": "La seconde proposition explique la première.",
+      "explication": "Il a raté son bus explique pourquoi il est arrivé en retard : c'est la cause.",
+      "verification": "Juxtaposition exprimant la cause : la seconde proposition justifie la première.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-28",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) ; attendus de fin d'année de 3e, français (eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Que dit la seconde proposition dans « Sa voiture est en panne, il prend le train » ?",
+      "choix": [
+        "La conséquence",
+        "La cause",
+        "L'opposition",
+        "La condition"
+      ],
+      "reponse": "La conséquence",
+      "indice": "La panne amène un choix : que produit-elle ?",
+      "explication": "Prendre le train est le résultat de la panne : la seconde proposition exprime la conséquence.",
+      "verification": "Juxtaposition exprimant la conséquence : la seconde proposition découle de la première.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-F-011",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-FR-28",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) ; attendus de fin d'année de 3e, français (eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Deux propositions juxtaposées, sans mot de liaison, ne peuvent exprimer aucun rapport logique.",
+      "reponse": false,
+      "indice": "Pense à « Il est riche, il n'est pas heureux ».",
+      "explication": "Faux : la ponctuation et le sens suffisent à exprimer la cause, la conséquence ou l'opposition.",
+      "verification": "Programme de 2de, « Les relations au sein de la phrase complexe » : étude sémantique des rapports entre propositions (juxtaposition, coordination, subordination) ; au cycle 4 on connaît seulement la notion de juxtaposition.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-F-012",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-FR-28",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) ; attendus de fin d'année de 3e, français (eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Quel rapport la seconde proposition exprime-t-elle ?",
+      "bacs": [
+        "Cause",
+        "Conséquence",
+        "Opposition"
+      ],
+      "cartes": [
+        {
+          "texte": "Elle pleure : elle a perdu son chat.",
+          "bac": "Cause"
+        },
+        {
+          "texte": "Il est enrhumé : il est sorti sans écharpe.",
+          "bac": "Cause"
+        },
+        {
+          "texte": "Il est sorti sans écharpe : il est enrhumé.",
+          "bac": "Conséquence"
+        },
+        {
+          "texte": "Le réveil n'a pas sonné, il est arrivé en retard.",
+          "bac": "Conséquence"
+        },
+        {
+          "texte": "Il est jeune, pourtant il est très sage.",
+          "bac": "Opposition"
+        },
+        {
+          "texte": "Elle est petite, mais elle court vite.",
+          "bac": "Opposition"
+        }
+      ],
+      "indice": "Demande-toi : la seconde explique-t-elle la première, en découle-t-elle ou la contredit-elle ?",
+      "explication": "La seconde explique (cause), découle (conséquence) ou contredit (opposition) la première.",
+      "verification": "Relations sémantiques entre propositions (programme de 2de) : cause, conséquence, opposition.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-28",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) ; attendus de fin d'année de 3e, français (eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Dans « Je voulais vous demander un service », quel effet produit l'imparfait à la place du présent ?",
+      "choix": [
+        "Il adoucit la demande, par politesse",
+        "Il montre que l'action est terminée",
+        "Il exprime une habitude",
+        "Il indique un ordre"
+      ],
+      "reponse": "Il adoucit la demande, par politesse",
+      "indice": "La demande est faite maintenant, pourtant le verbe est au passé.",
+      "explication": "L'imparfait atténue la demande : c'est une valeur modale (politesse), non une valeur temporelle.",
+      "verification": "Valeurs modales des temps (programme de 2de) : imparfait d'atténuation ou de politesse.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-F-017",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-FR-29",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) ; attendus de fin d'année de 3e, français (eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le verbe au subjonctif imparfait (concordance stricte, registre soutenu).",
+      "enonce": "Il regretta qu'elle (partir) si tôt.",
+      "reponse": "partît",
+      "reponsesAcceptees": [
+        "partît",
+        "Partît",
+        "qu'elle partît",
+        "Qu'elle partît"
+      ],
+      "clavier": "lettres",
+      "indice": "Le verbe principal est au passé simple ; à la 3e personne, le subjonctif imparfait porte un accent circonflexe.",
+      "explication": "Après regretta (passé simple), concordance stricte : qu'elle partît.",
+      "verification": "Subjonctif imparfait de partir : que je partisse, que tu partisses, qu'il partît, que nous partissions, que vous partissiez, qu'ils partissent.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-F-018",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-FR-29",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) ; attendus de fin d'année de 3e, français (eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le verbe au subjonctif imparfait (concordance stricte, registre soutenu).",
+      "enonce": "Il fallut que nous (prendre) un autre chemin.",
+      "reponse": "prissions",
+      "reponsesAcceptees": [
+        "prissions",
+        "Prissions",
+        "que nous prissions",
+        "Que nous prissions"
+      ],
+      "clavier": "lettres",
+      "indice": "Le verbe principal est au passé simple ; le radical de prendre au passé simple est pri-.",
+      "explication": "Après il fallut (passé simple), concordance stricte : que nous prissions.",
+      "verification": "Subjonctif imparfait de prendre : que je prisse, que tu prisses, qu'il prît, que nous prissions, que vous prissiez, qu'ils prissent.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-FR-29",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) ; attendus de fin d'année de 3e, français (eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Avec concordance stricte, complète : « Il voulait que je ___ la vérité. »",
+      "choix": [
+        "susse",
+        "sache",
+        "sais",
+        "saurais"
+      ],
+      "reponse": "susse",
+      "indice": "Le verbe principal est à l'imparfait ; le subjonctif imparfait de savoir a un radical en su-.",
+      "explication": "Après voulait (imparfait), la concordance stricte demande le subjonctif imparfait : que je susse.",
+      "verification": "Subjonctif imparfait de savoir : que je susse, que tu susses, qu'il sût, que nous sussions, que vous sussiez, qu'ils sussent.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-FR-P05-F-020",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-FR-29",
+      "source": "Programme de français de seconde, enseignement commun (BO spécial n° 1 du 22 janvier 2019) ; attendus de fin d'année de 3e, français (eduscol, 2019)",
+      "notionSuperieure": "2de",
+      "consigne": "Écris le verbe au subjonctif imparfait (concordance stricte, registre soutenu).",
+      "enonce": "Il souhaitait que vous (avoir) du courage.",
+      "reponse": "eussiez",
+      "reponsesAcceptees": [
+        "eussiez",
+        "Eussiez",
+        "que vous eussiez",
+        "Que vous eussiez"
+      ],
+      "clavier": "lettres",
+      "indice": "Le verbe principal est à l'imparfait ; avoir à l'imparfait du subjonctif commence par « eu- ».",
+      "explication": "Après souhaitait (imparfait), concordance stricte : que vous eussiez.",
+      "verification": "Subjonctif imparfait d'avoir : que j'eusse, que tu eusses, qu'il eût, que nous eussions, que vous eussiez, qu'ils eussent.",
+      "statut": "relu"
+    }
+  ]
+}
