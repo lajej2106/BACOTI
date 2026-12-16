@@ -1,0 +1,1246 @@
+{
+  "plateau": {
+    "id": "cp-maths-calcul-mental-malin",
+    "titre": "Calcul mental malin",
+    "niveau": "cp",
+    "matiere": "maths",
+    "attendus": [
+      "CP-MA-15",
+      "CP-MA-16"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CP-MA-P05-N-001",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-15",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Utiliser ses connaissances en numération »",
+      "consigne": "Calcule.",
+      "consigneOrale": "Quarante-six plus dix, ça fait combien ?",
+      "enonce": "46 + 10 = …",
+      "reponse": "56",
+      "reponsesAcceptees": [
+        "56"
+      ],
+      "clavier": "chiffres",
+      "indice": "Quand on ajoute 10, quel chiffre change : celui des dizaines ou celui des unités ?",
+      "explication": "46 + 10 = 56 : on ajoute une dizaine, 4 dizaines deviennent 5 dizaines.",
+      "verification": "46 + 10 = 56",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-N-002",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-15",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Utiliser ses connaissances en numération »",
+      "consigne": "Calcule.",
+      "consigneOrale": "Soixante-seize moins trente, ça fait combien ?",
+      "enonce": "76 − 30 = …",
+      "reponse": "46",
+      "reponsesAcceptees": [
+        "46"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pense en dizaines : il y a 7 dizaines, et on en enlève 3.",
+      "explication": "76 − 30 = 46 : 7 dizaines moins 3 dizaines, il reste 4 dizaines ; les 6 unités ne bougent pas.",
+      "verification": "76 − 30 = 46",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-15",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Utiliser ses connaissances en numération »",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Trente-sept plus dix, ça fait combien ? Est-ce trente-huit, quarante-sept ou vingt-sept ?",
+      "enonce": "37 + 10 = …",
+      "choix": [
+        "38",
+        "47",
+        "27"
+      ],
+      "reponse": "47",
+      "indice": "Ajouter 10, c'est ajouter une dizaine, pas une seule unité.",
+      "explication": "37 + 10 = 47 : une dizaine de plus, le chiffre des dizaines passe de 3 à 4.",
+      "verification": "37 + 10 = 47 ; 38 = 37 + 1 ; 27 = 37 − 10",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-N-004",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-15",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Utiliser ses connaissances en numération »",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Cinquante-huit moins deux, ça fait combien ? Est-ce cinquante-sept, cinquante-six ou soixante ?",
+      "enonce": "58 − 2 = …",
+      "choix": [
+        "57",
+        "56",
+        "60"
+      ],
+      "reponse": "56",
+      "indice": "Enlever 2, c'est reculer de deux nombres.",
+      "explication": "58 − 2 = 56 : 58, puis 57, puis 56.",
+      "verification": "58 − 2 = 56 ; 57 = 58 − 1 ; 60 = 58 + 2",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-N-005",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-15",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Utiliser ses connaissances en numération »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vingt-quatre plus vingt, ça fait quarante-quatre. Vrai ou faux ?",
+      "enonce": "24 + 20 = 44",
+      "reponse": true,
+      "indice": "Ajouter 20, c'est ajouter 2 dizaines.",
+      "explication": "C'est vrai : 2 dizaines plus 2 dizaines font 4 dizaines, et les 4 unités ne bougent pas.",
+      "verification": "24 + 20 = 44",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-15",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Utiliser ses connaissances en numération »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Soixante-trois moins dix, ça fait soixante-deux. Vrai ou faux ?",
+      "enonce": "63 − 10 = 62",
+      "reponse": false,
+      "indice": "Enlever 10, c'est enlever une dizaine entière.",
+      "explication": "C'est faux : 63 − 10 = 53. On enlève une dizaine, pas une seule unité.",
+      "verification": "63 − 10 = 53, et non 62",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-N-007",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-15",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Utiliser ses connaissances en numération »",
+      "consigne": "Calcule.",
+      "consigneOrale": "Quarante-cinq plus trente, ça fait combien ?",
+      "enonce": "45 + 30 = …",
+      "reponse": "75",
+      "reponsesAcceptees": [
+        "75"
+      ],
+      "clavier": "chiffres",
+      "indice": "Ajoute 3 dizaines à 4 dizaines.",
+      "explication": "45 + 30 = 75 : 4 dizaines plus 3 dizaines font 7 dizaines, avec 5 unités.",
+      "verification": "45 + 30 = 75",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-N-008",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-MA-15",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Utiliser ses connaissances en numération »",
+      "consigne": "Complète avec les étiquettes.",
+      "consigneOrale": "Complète avec les étiquettes. Trente-sept plus dix, et trente-sept plus un. Les étiquettes sont : quarante-sept, trente-huit, vingt-sept, trente-six.",
+      "texte": "37 + 10 = ___ et 37 + 1 = ___",
+      "etiquettes": [
+        "47",
+        "38",
+        "27",
+        "36"
+      ],
+      "reponses": [
+        "47",
+        "38"
+      ],
+      "indice": "Ajouter 10 change le chiffre des dizaines, ajouter 1 change celui des unités.",
+      "explication": "37 + 10 = 47 (une dizaine de plus) et 37 + 1 = 38 (une unité de plus).",
+      "verification": "37 + 10 = 47 ; 37 + 1 = 38",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-15",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Utiliser ses connaissances en numération »",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Quatre-vingt-deux moins dix, ça fait combien ? Est-ce quatre-vingt-un, soixante-douze ou quatre-vingt-douze ?",
+      "enonce": "82 − 10 = …",
+      "choix": [
+        "81",
+        "72",
+        "92"
+      ],
+      "reponse": "72",
+      "indice": "Enlever 10, c'est enlever une dizaine.",
+      "explication": "82 − 10 = 72 : 8 dizaines moins une dizaine, il reste 7 dizaines.",
+      "verification": "82 − 10 = 72 ; 81 = 82 − 1 ; 92 = 82 + 10",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-N-010",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CP-MA-15",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Utiliser ses connaissances en numération »",
+      "consigne": "Relie chaque calcul à son résultat.",
+      "consigneOrale": "Relie chaque calcul à son résultat. Ajouter dix, c'est ajouter une dizaine : le chiffre des dizaines grandit de un.",
+      "paires": [
+        [
+          "23 + 10",
+          "33"
+        ],
+        [
+          "45 + 10",
+          "55"
+        ],
+        [
+          "68 + 10",
+          "78"
+        ],
+        [
+          "71 + 10",
+          "81"
+        ]
+      ],
+      "indice": "Ajouter 10, c'est une dizaine de plus : le chiffre des dizaines grandit de 1.",
+      "explication": "On ajoute 1 au chiffre des dizaines : 23 → 33, 45 → 55, 68 → 78, 71 → 81.",
+      "verification": "23 + 10 = 33 ; 45 + 10 = 55 ; 68 + 10 = 78 ; 71 + 10 = 81",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-N-011",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental »",
+      "consigne": "Écris le nombre qui manque.",
+      "consigneOrale": "Soixante-quatorze plus combien, ça fait quatre-vingts ?",
+      "enonce": "74 + … = 80",
+      "reponse": "6",
+      "reponsesAcceptees": [
+        "6"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche combien il manque pour arriver à la dizaine suivante.",
+      "explication": "74 + 6 = 80 : de 74 à 80, il y a six bonds.",
+      "verification": "74 + 6 = 80",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-N-012",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental »",
+      "consigne": "Calcule.",
+      "consigneOrale": "Quarante-sept plus huit, ça fait combien ?",
+      "enonce": "47 + 8 = …",
+      "reponse": "55",
+      "reponsesAcceptees": [
+        "55"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pour aller de 47 jusqu'à 50, il manque 3 ; il reste ensuite le reste de 8.",
+      "explication": "47 + 8 = 55 : 47 + 3 = 50, puis 50 + 5 = 55.",
+      "verification": "47 + 8 = 55",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-N-013",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental »",
+      "consigne": "Calcule.",
+      "consigneOrale": "Cinquante moins six, ça fait combien ?",
+      "enonce": "50 − 6 = …",
+      "reponse": "44",
+      "reponsesAcceptees": [
+        "44"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pense à 10 − 6, et à ce qu'il reste des 4 autres dizaines.",
+      "explication": "50 − 6 = 44 : 50 = 40 + 10, et 10 − 6 = 4, donc 40 + 4 = 44.",
+      "verification": "50 − 6 = 44",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental »",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Trente-sept plus neuf, ça fait combien ? Est-ce quarante-sept, quarante-six ou quarante-cinq ?",
+      "enonce": "37 + 9 = …",
+      "choix": [
+        "47",
+        "46",
+        "45"
+      ],
+      "reponse": "46",
+      "indice": "Ajouter 9, c'est presque ajouter 10.",
+      "explication": "37 + 9 = 46 : on ajoute 10 (47), puis on retire 1 (46).",
+      "verification": "37 + 10 = 47, 47 − 1 = 46 ; 47 = on a oublié de retirer 1",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-N-015",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental »",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Quarante-sept plus vingt-huit, ça fait combien ? Est-ce soixante-cinq, soixante-quinze ou quatre-vingt-cinq ?",
+      "enonce": "47 + 28 = …",
+      "choix": [
+        "65",
+        "75",
+        "85"
+      ],
+      "reponse": "75",
+      "indice": "Ajoute d'abord les 2 dizaines de 28, puis ses 8 unités.",
+      "explication": "47 + 28 = 75 : 47 + 20 = 67, puis 67 + 8 = 75.",
+      "verification": "47 + 20 = 67 ; 67 + 8 = 75 ; 65 = retenue oubliée",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-N-016",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental »",
+      "consigne": "Écris la moitié.",
+      "consigneOrale": "Quelle est la moitié de quarante-six ?",
+      "enonce": "Moitié de 46 = …",
+      "reponse": "23",
+      "reponsesAcceptees": [
+        "23"
+      ],
+      "clavier": "chiffres",
+      "indice": "Coupe 46 en 40 et 6, et prends la moitié de chaque morceau.",
+      "explication": "La moitié de 46 est 23 : la moitié de 40 est 20, la moitié de 6 est 3, et 20 + 3 = 23.",
+      "verification": "23 + 23 = 46",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental »",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Cinquante moins six, ça fait cinquante-six. Vrai ou faux ?",
+      "enonce": "50 − 6 = 56",
+      "reponse": false,
+      "indice": "Quand on enlève, le résultat est plus petit que 50.",
+      "explication": "C'est faux : 50 − 6 = 44. En enlevant, on obtient un nombre plus petit que 50.",
+      "verification": "50 − 6 = 44, et non 56",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-N-018",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental »",
+      "consigne": "Complète avec les étiquettes.",
+      "consigneOrale": "Vingt-huit plus neuf : j'ajoute dix, puis je retire un. Complète avec les étiquettes. Les étiquettes sont : trente-huit, un, trente-sept, vingt-neuf.",
+      "texte": "28 + 9 : j'ajoute 10, ça fait ___ ; puis je retire ___ . Résultat : ___",
+      "etiquettes": [
+        "38",
+        "1",
+        "37",
+        "29"
+      ],
+      "reponses": [
+        "38",
+        "1",
+        "37"
+      ],
+      "indice": "Ajouter 9, c'est ajouter 10 puis reculer d'un petit pas.",
+      "explication": "28 + 9 = 37 : 28 + 10 = 38, puis 38 − 1 = 37.",
+      "verification": "28 + 10 = 38 ; 38 − 1 = 37 ; 28 + 9 = 37",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental »",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Soixante moins sept, ça fait combien ? Est-ce soixante-sept, soixante-trois ou cinquante-trois ?",
+      "enonce": "60 − 7 = …",
+      "choix": [
+        "67",
+        "63",
+        "53"
+      ],
+      "reponse": "53",
+      "indice": "Pense à 10 − 7, et à ce qu'il reste des 5 autres dizaines.",
+      "explication": "60 − 7 = 53 : 60 = 50 + 10, et 10 − 7 = 3, donc 50 + 3 = 53.",
+      "verification": "60 − 7 = 53 ; 53 + 7 = 60 ; 67 = on a « soustrait le petit du grand »",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental »",
+      "consigne": "Écris le nombre qui manque.",
+      "consigneOrale": "Trente-six plus combien, ça fait quarante ?",
+      "enonce": "36 + … = 40",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Cherche combien il manque pour arriver à la dizaine suivante.",
+      "explication": "36 + 4 = 40 : de 36 à 40, il y a quatre bonds.",
+      "verification": "36 + 4 = 40",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental » ; niveau Bouillant : proposition du PO",
+      "consigne": "Écris la moitié.",
+      "consigneOrale": "Quelle est la moitié de trente-six ?",
+      "enonce": "Moitié de 36 = …",
+      "reponse": "18",
+      "reponsesAcceptees": [
+        "18"
+      ],
+      "clavier": "chiffres",
+      "indice": "Coupe 36 en 30 et 6, et prends la moitié de chaque morceau.",
+      "explication": "La moitié de 36 est 18 : la moitié de 30 est 15, la moitié de 6 est 3, et 15 + 3 = 18.",
+      "verification": "18 + 18 = 36",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental » ; niveau Bouillant : proposition du PO",
+      "consigne": "Écris la moitié.",
+      "consigneOrale": "Quelle est la moitié de soixante-quatorze ?",
+      "enonce": "Moitié de 74 = …",
+      "reponse": "37",
+      "reponsesAcceptees": [
+        "37"
+      ],
+      "clavier": "chiffres",
+      "indice": "Coupe 74 en 60 et 14, et prends la moitié de chaque morceau.",
+      "explication": "La moitié de 74 est 37 : la moitié de 60 est 30, la moitié de 14 est 7, et 30 + 7 = 37.",
+      "verification": "37 + 37 = 74",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental » ; niveau Bouillant : proposition du PO",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Quelle est la moitié de cinquante-deux ? Est-ce vingt-deux, vingt-six ou vingt-cinq ?",
+      "enonce": "Moitié de 52 = …",
+      "choix": [
+        "22",
+        "26",
+        "25"
+      ],
+      "reponse": "26",
+      "indice": "Coupe 52 en 40 et 12, et prends la moitié de chaque morceau.",
+      "explication": "La moitié de 52 est 26 : la moitié de 40 est 20, la moitié de 12 est 6, et 20 + 6 = 26.",
+      "verification": "26 + 26 = 52 ; 25 + 25 = 50 ; 22 + 22 = 44",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-B-004",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental » ; niveau Bouillant : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "La moitié de cinquante-huit, c'est vingt-neuf. Vrai ou faux ?",
+      "enonce": "La moitié de 58 est 29",
+      "reponse": true,
+      "indice": "Refais le calcul : 29 + 29.",
+      "explication": "C'est vrai : 29 + 29 = 58, donc 29 est la moitié de 58.",
+      "verification": "29 + 29 = 58",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental » ; niveau Bouillant : proposition du PO",
+      "consigne": "Calcule.",
+      "consigneOrale": "Quarante-sept plus huit moins dix, ça fait combien ?",
+      "enonce": "47 + 8 − 10 = …",
+      "reponse": "45",
+      "reponsesAcceptees": [
+        "45"
+      ],
+      "clavier": "chiffres",
+      "indice": "Fais le premier calcul, puis le second avec le résultat trouvé.",
+      "explication": "47 + 8 = 55, puis 55 − 10 = 45.",
+      "verification": "47 + 8 − 10 = 45",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-B-006",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental » ; niveau Bouillant : proposition du PO",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Trente-six plus neuf moins dix, ça fait combien ? Est-ce vingt-cinq, quarante-cinq ou trente-cinq ?",
+      "enonce": "36 + 9 − 10 = …",
+      "choix": [
+        "25",
+        "45",
+        "35"
+      ],
+      "reponse": "35",
+      "indice": "Fais le premier calcul, puis enlève 10 au résultat.",
+      "explication": "36 + 9 = 45, puis 45 − 10 = 35.",
+      "verification": "36 + 9 = 45 ; 45 − 10 = 35 ; 45 = on a oublié de retirer 10",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental » ; niveau Bouillant : proposition du PO",
+      "consigne": "Écris la moitié.",
+      "consigneOrale": "Quelle est la moitié de quatre-vingt-seize ?",
+      "enonce": "Moitié de 96 = …",
+      "reponse": "48",
+      "reponsesAcceptees": [
+        "48"
+      ],
+      "clavier": "chiffres",
+      "indice": "Coupe 96 en 80 et 16, et prends la moitié de chaque morceau.",
+      "explication": "La moitié de 96 est 48 : la moitié de 80 est 40, la moitié de 16 est 8, et 40 + 8 = 48.",
+      "verification": "48 + 48 = 96",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-B-008",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental » ; niveau Bouillant : proposition du PO",
+      "consigne": "Relie chaque calcul à son résultat.",
+      "consigneOrale": "Relie chaque moitié à son résultat. Pour trouver la moitié, coupe le nombre en deux morceaux faciles.",
+      "paires": [
+        [
+          "moitié de 34",
+          "17"
+        ],
+        [
+          "moitié de 56",
+          "28"
+        ],
+        [
+          "moitié de 72",
+          "36"
+        ],
+        [
+          "moitié de 98",
+          "49"
+        ]
+      ],
+      "indice": "Coupe le nombre en dizaines entières et en unités, puis prends la moitié de chaque morceau.",
+      "explication": "Moitié de 34 : 15 + 2 = 17 ; de 56 : 25 + 3 = 28 ; de 72 : 30 + 6 = 36 ; de 98 : 45 + 4 = 49.",
+      "verification": "17 + 17 = 34 ; 28 + 28 = 56 ; 36 + 36 = 72 ; 49 + 49 = 98",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-B-009",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental » ; niveau Bouillant : proposition du PO",
+      "consigne": "Complète avec les étiquettes.",
+      "consigneOrale": "Pour trouver la moitié de trente-huit, on coupe en trente et huit. Complète avec les étiquettes : quinze, quatre, dix-neuf, seize, sept.",
+      "texte": "La moitié de 30, c'est ___, la moitié de 8, c'est ___, donc la moitié de 38, c'est ___.",
+      "etiquettes": [
+        "15",
+        "4",
+        "19",
+        "16",
+        "7"
+      ],
+      "reponses": [
+        "15",
+        "4",
+        "19"
+      ],
+      "indice": "Pour le dernier trou, réunis les deux moitiés trouvées.",
+      "explication": "La moitié de 38 est 19 : 15 + 4 = 19.",
+      "verification": "15 + 15 = 30 ; 4 + 4 = 8 ; 19 + 19 = 38",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-B-010",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental » ; niveau Bouillant : proposition du PO",
+      "consigne": "Calcule.",
+      "consigneOrale": "Vingt-huit plus dix moins trois, ça fait combien ?",
+      "enonce": "28 + 10 − 3 = …",
+      "reponse": "35",
+      "reponsesAcceptees": [
+        "35"
+      ],
+      "clavier": "chiffres",
+      "indice": "Fais le premier calcul, puis le second avec le résultat trouvé.",
+      "explication": "28 + 10 = 38, puis 38 − 3 = 35.",
+      "verification": "28 + 10 − 3 = 35",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental » ; niveau Bouillant : proposition du PO",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Quatre-vingt-dix moins sept plus deux, ça fait combien ? Est-ce quatre-vingt-un, quatre-vingt-trois ou quatre-vingt-cinq ?",
+      "enonce": "90 − 7 + 2 = …",
+      "choix": [
+        "81",
+        "83",
+        "85"
+      ],
+      "reponse": "85",
+      "indice": "Fais le premier calcul, puis ajoute 2 au résultat.",
+      "explication": "90 − 7 = 83, puis 83 + 2 = 85.",
+      "verification": "90 − 7 = 83 ; 83 + 2 = 85 ; 83 = on a oublié d'ajouter 2",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental » ; niveau Bouillant : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vingt-cinq plus neuf moins dix, ça fait trente-quatre. Vrai ou faux ?",
+      "enonce": "25 + 9 − 10 = 34",
+      "reponse": false,
+      "indice": "Fais les deux calculs l'un après l'autre.",
+      "explication": "C'est faux : 25 + 9 = 34, puis 34 − 10 = 24. On ne doit pas oublier de retirer 10.",
+      "verification": "25 + 9 − 10 = 24, et non 34",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-B-013",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental » ; niveau Bouillant : proposition du PO",
+      "consigne": "Écris la moitié.",
+      "consigneOrale": "Quelle est la moitié de dix-huit ?",
+      "enonce": "Moitié de 18 = …",
+      "reponse": "9",
+      "reponsesAcceptees": [
+        "9"
+      ],
+      "clavier": "chiffres",
+      "indice": "Coupe 18 en 10 et 8, et prends la moitié de chaque morceau.",
+      "explication": "La moitié de 18 est 9 : la moitié de 10 est 5, la moitié de 8 est 4, et 5 + 4 = 9.",
+      "verification": "9 + 9 = 18",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-B-014",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental » ; niveau Bouillant : proposition du PO",
+      "consigne": "Écris la moitié.",
+      "consigneOrale": "Quelle est la moitié de soixante-dix-huit ?",
+      "enonce": "Moitié de 78 = …",
+      "reponse": "39",
+      "reponsesAcceptees": [
+        "39"
+      ],
+      "clavier": "chiffres",
+      "indice": "Coupe 78 en 60 et 18, et prends la moitié de chaque morceau.",
+      "explication": "La moitié de 78 est 39 : la moitié de 60 est 30, la moitié de 18 est 9, et 30 + 9 = 39.",
+      "verification": "39 + 39 = 78",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental » ; niveau Bouillant : proposition du PO",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Quelle est la moitié de quatre-vingt-quatorze ? Est-ce quarante-quatre, trente-sept ou quarante-sept ?",
+      "enonce": "Moitié de 94 = …",
+      "choix": [
+        "44",
+        "37",
+        "47"
+      ],
+      "reponse": "47",
+      "indice": "Coupe 94 en 80 et 14, et prends la moitié de chaque morceau.",
+      "explication": "La moitié de 94 est 47 : la moitié de 80 est 40, la moitié de 14 est 7, et 40 + 7 = 47.",
+      "verification": "47 + 47 = 94 ; 44 + 44 = 88 ; 37 + 37 = 74",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-B-016",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental » ; niveau Bouillant : proposition du PO",
+      "consigne": "Calcule.",
+      "consigneOrale": "Cinquante-cinq moins dix plus trois, ça fait combien ?",
+      "enonce": "55 − 10 + 3 = …",
+      "reponse": "48",
+      "reponsesAcceptees": [
+        "48"
+      ],
+      "clavier": "chiffres",
+      "indice": "Fais le premier calcul, puis ajoute 3 au résultat.",
+      "explication": "55 − 10 = 45, puis 45 + 3 = 48.",
+      "verification": "55 − 10 + 3 = 48",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental » ; niveau Bouillant : proposition du PO",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "La moitié de soixante-seize, c'est trente-huit. Vrai ou faux ?",
+      "enonce": "La moitié de 76 est 38",
+      "reponse": true,
+      "indice": "Refais le calcul : 38 + 38.",
+      "explication": "C'est vrai : 38 + 38 = 76, donc 38 est la moitié de 76.",
+      "verification": "38 + 38 = 76",
+      "chronoSecondes": 12,
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-B-018",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental » ; niveau Bouillant : proposition du PO",
+      "consigne": "Range du plus petit résultat au plus grand.",
+      "consigneOrale": "Fais chaque calcul dans ta tête, puis range les calculs du plus petit résultat au plus grand.",
+      "ordre": [
+        "50 − 6",
+        "37 + 9",
+        "47 + 8",
+        "47 + 9"
+      ],
+      "indice": "Calcule chaque résultat avant de ranger.",
+      "explication": "50 − 6 = 44, 37 + 9 = 46, 47 + 8 = 55, 47 + 9 = 56.",
+      "verification": "44 < 46 < 55 < 56",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental » ; niveau Bouillant : proposition du PO",
+      "consigne": "Calcule.",
+      "consigneOrale": "Soixante-six moins dix plus neuf, ça fait combien ?",
+      "enonce": "66 − 10 + 9 = …",
+      "reponse": "65",
+      "reponsesAcceptees": [
+        "65"
+      ],
+      "clavier": "chiffres",
+      "indice": "Fais le premier calcul, puis ajoute 9 au résultat.",
+      "explication": "66 − 10 = 56, puis 56 + 9 = 65.",
+      "verification": "66 − 10 + 9 = 65",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-B-020",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours préparatoire, « Apprendre des procédures de calcul mental » ; niveau Bouillant : proposition du PO",
+      "consigne": "Complète avec les étiquettes.",
+      "consigneOrale": "Trente-six plus dix, moins deux. Complète avec les étiquettes : quarante-six, quarante-quatre, quarante-huit, trente-huit.",
+      "texte": "36 + 10 − 2 : d'abord 36 + 10 = ___, puis je retire 2 : le résultat est ___.",
+      "etiquettes": [
+        "46",
+        "44",
+        "48",
+        "38"
+      ],
+      "reponses": [
+        "46",
+        "44"
+      ],
+      "indice": "Le deuxième nombre est celui qu'on obtient en retirant 2 au premier.",
+      "explication": "36 + 10 = 46, puis 46 − 2 = 44.",
+      "verification": "36 + 10 = 46 ; 46 − 2 = 44",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-F-001",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Apprendre des procédures de calcul mental »",
+      "notionSuperieure": "CE1",
+      "consigne": "Calcule.",
+      "consigneOrale": "Quarante-cinq plus dix-neuf, ça fait combien ?",
+      "enonce": "45 + 19 = …",
+      "reponse": "64",
+      "reponsesAcceptees": [
+        "64"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pense à 20, puis recule d'un petit pas.",
+      "explication": "45 + 19 = 64 : 45 + 20 = 65, puis 65 − 1 = 64.",
+      "verification": "45 + 19 = 64",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Apprendre des procédures de calcul mental »",
+      "notionSuperieure": "CE1",
+      "consigne": "Calcule.",
+      "consigneOrale": "Trente-trois plus vingt-neuf, ça fait combien ?",
+      "enonce": "33 + 29 = …",
+      "reponse": "62",
+      "reponsesAcceptees": [
+        "62"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pense à 30, puis recule d'un petit pas.",
+      "explication": "33 + 29 = 62 : 33 + 30 = 63, puis 63 − 1 = 62.",
+      "verification": "33 + 29 = 62",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Apprendre des procédures de calcul mental »",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Cinquante-deux plus dix-neuf, ça fait combien ? Est-ce soixante-douze, soixante-et-onze ou soixante-et-un ?",
+      "enonce": "52 + 19 = …",
+      "choix": [
+        "72",
+        "71",
+        "61"
+      ],
+      "reponse": "71",
+      "indice": "Ajouter 19, c'est presque ajouter 20.",
+      "explication": "52 + 19 = 71 : 52 + 20 = 72, puis 72 − 1 = 71.",
+      "verification": "52 + 20 = 72 ; 72 − 1 = 71 ; 72 = on a oublié de retirer 1",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Apprendre des procédures de calcul mental »",
+      "notionSuperieure": "CE1",
+      "consigne": "Calcule.",
+      "consigneOrale": "Quarante-trois moins sept, ça fait combien ?",
+      "enonce": "43 − 7 = …",
+      "reponse": "36",
+      "reponsesAcceptees": [
+        "36"
+      ],
+      "clavier": "chiffres",
+      "indice": "Va d'abord à la dizaine juste en dessous, puis retire ce qui reste.",
+      "explication": "43 − 7 = 36 : 43 − 3 = 40, puis 40 − 4 = 36.",
+      "verification": "43 − 7 = 36",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Apprendre des procédures de calcul mental »",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Quatre-vingt-deux moins neuf, ça fait combien ? Est-ce soixante-douze, soixante-dix-neuf ou soixante-treize ?",
+      "enonce": "82 − 9 = …",
+      "choix": [
+        "72",
+        "79",
+        "73"
+      ],
+      "reponse": "73",
+      "indice": "Enlever 9, c'est presque enlever 10.",
+      "explication": "82 − 9 = 73 : 82 − 10 = 72, puis 72 + 1 = 73.",
+      "verification": "82 − 10 = 72 ; 72 + 1 = 73 ; 72 = on a oublié d'ajouter 1",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-F-006",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Apprendre des procédures de calcul mental »",
+      "notionSuperieure": "CE1",
+      "consigne": "Calcule.",
+      "consigneOrale": "Soixante-et-un moins huit, ça fait combien ?",
+      "enonce": "61 − 8 = …",
+      "reponse": "53",
+      "reponsesAcceptees": [
+        "53"
+      ],
+      "clavier": "chiffres",
+      "indice": "Va d'abord à la dizaine juste en dessous, puis retire ce qui reste.",
+      "explication": "61 − 8 = 53 : 61 − 1 = 60, puis 60 − 7 = 53.",
+      "verification": "61 − 8 = 53",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-F-007",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Utiliser ses connaissances en numération pour calculer mentalement » (multiplier par 10 un nombre inférieur à 100) et « Les quatre opérations » (symbole ×)",
+      "notionSuperieure": "CE1",
+      "consigne": "Calcule.",
+      "consigneOrale": "Sept fois dix, ça fait combien ?",
+      "enonce": "7 × 10 = …",
+      "reponse": "70",
+      "reponsesAcceptees": [
+        "70"
+      ],
+      "clavier": "chiffres",
+      "indice": "« Fois dix », c'est dix groupes de 7, ou 7 dizaines.",
+      "explication": "7 × 10 = 70 : 7 dizaines, c'est 70.",
+      "verification": "7 × 10 = 70",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Utiliser ses connaissances en numération pour calculer mentalement » (multiplier par 10 un nombre inférieur à 100) et « Les quatre opérations » (symbole ×)",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Trente-six fois dix, ça fait combien ? Est-ce trois cent six, quarante-six ou trois cent soixante ?",
+      "enonce": "36 × 10 = …",
+      "choix": [
+        "306",
+        "46",
+        "360"
+      ],
+      "reponse": "360",
+      "indice": "36 dizaines, ça s'écrit comment ?",
+      "explication": "36 × 10 = 360 : 36 dizaines, c'est 360.",
+      "verification": "36 × 10 = 360 ; 306 = chiffre 0 mal placé ; 46 = 36 + 10",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Apprendre des procédures de calcul mental »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Vingt-huit plus dix-neuf, ça fait quarante-sept. Vrai ou faux ?",
+      "enonce": "28 + 19 = 47",
+      "reponse": true,
+      "indice": "Pense à 20, puis recule d'un petit pas.",
+      "explication": "C'est vrai : 28 + 20 = 48, puis 48 − 1 = 47.",
+      "verification": "28 + 19 = 47",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-F-010",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Apprendre des procédures de calcul mental »",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Cinquante-quatre moins neuf, ça fait quarante-quatre. Vrai ou faux ?",
+      "enonce": "54 − 9 = 44",
+      "reponse": false,
+      "indice": "Enlever 9, c'est presque enlever 10.",
+      "explication": "C'est faux : 54 − 10 = 44, puis on ajoute 1 : 54 − 9 = 45.",
+      "verification": "54 − 9 = 45, et non 44",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-F-011",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Apprendre des procédures de calcul mental »",
+      "notionSuperieure": "CE1",
+      "consigne": "Calcule.",
+      "consigneOrale": "Cinquante-sept plus vingt-neuf, ça fait combien ?",
+      "enonce": "57 + 29 = …",
+      "reponse": "86",
+      "reponsesAcceptees": [
+        "86"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pense à 30, puis recule d'un petit pas.",
+      "explication": "57 + 29 = 86 : 57 + 30 = 87, puis 87 − 1 = 86.",
+      "verification": "57 + 29 = 86",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-F-012",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Utiliser ses connaissances en numération pour calculer mentalement » (multiplier par 10 un nombre inférieur à 100) et « Les quatre opérations » (symbole ×)",
+      "notionSuperieure": "CE1",
+      "consigne": "Relie chaque calcul à son résultat.",
+      "consigneOrale": "Relie chaque calcul à son résultat. Fois dix, c'est dix groupes : le nombre devient dix fois plus grand.",
+      "paires": [
+        [
+          "12 × 10",
+          "120"
+        ],
+        [
+          "35 × 10",
+          "350"
+        ],
+        [
+          "60 × 10",
+          "600"
+        ],
+        [
+          "99 × 10",
+          "990"
+        ]
+      ],
+      "indice": "Multiplier par 10, c'est compter en dizaines : chaque unité devient une dizaine.",
+      "explication": "12 × 10 = 120 ; 35 × 10 = 350 ; 60 × 10 = 600 ; 99 × 10 = 990.",
+      "verification": "12 × 10 = 120 ; 35 × 10 = 350 ; 60 × 10 = 600 ; 99 × 10 = 990",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-F-013",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Apprendre des procédures de calcul mental »",
+      "notionSuperieure": "CE1",
+      "consigne": "Complète avec les étiquettes.",
+      "consigneOrale": "Soixante-quatorze moins neuf : je retire dix, puis j'ajoute un. Complète avec les étiquettes. Les étiquettes sont : soixante-quatre, un, soixante-cinq, soixante-treize.",
+      "texte": "74 − 9 : je retire 10, ça fait ___ ; puis j'ajoute ___ . Résultat : ___.",
+      "etiquettes": [
+        "64",
+        "1",
+        "65",
+        "73"
+      ],
+      "reponses": [
+        "64",
+        "1",
+        "65"
+      ],
+      "indice": "Enlever 9, c'est enlever 10, puis rattraper un petit pas.",
+      "explication": "74 − 9 = 65 : 74 − 10 = 64, puis 64 + 1 = 65.",
+      "verification": "74 − 10 = 64 ; 64 + 1 = 65 ; 74 − 9 = 65",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-F-014",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Apprendre des procédures de calcul mental »",
+      "notionSuperieure": "CE1",
+      "consigne": "Calcule.",
+      "consigneOrale": "Quarante-et-un moins six, ça fait combien ?",
+      "enonce": "41 − 6 = …",
+      "reponse": "35",
+      "reponsesAcceptees": [
+        "35"
+      ],
+      "clavier": "chiffres",
+      "indice": "Va d'abord à la dizaine juste en dessous, puis retire ce qui reste.",
+      "explication": "41 − 6 = 35 : 41 − 1 = 40, puis 40 − 5 = 35.",
+      "verification": "41 − 6 = 35",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Apprendre des procédures de calcul mental »",
+      "notionSuperieure": "CE1",
+      "consigne": "Choisis le bon résultat.",
+      "consigneOrale": "Soixante-seize plus vingt-neuf, ça fait combien ? Est-ce quatre-vingt-quinze, cent six ou cent cinq ?",
+      "enonce": "76 + 29 = …",
+      "choix": [
+        "95",
+        "106",
+        "105"
+      ],
+      "reponse": "105",
+      "indice": "Ajouter 29, c'est presque ajouter 30.",
+      "explication": "76 + 29 = 105 : 76 + 30 = 106, puis 106 − 1 = 105.",
+      "verification": "76 + 30 = 106 ; 106 − 1 = 105 ; 106 = on a oublié de retirer 1 ; 95 = 76 + 19",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-F-016",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Utiliser ses connaissances en numération pour calculer mentalement » (multiplier par 10 un nombre inférieur à 100) et « Les quatre opérations » (symbole ×)",
+      "notionSuperieure": "CE1",
+      "consigne": "Calcule.",
+      "consigneOrale": "Quatre-vingt-dix fois dix, ça fait combien ?",
+      "enonce": "90 × 10 = …",
+      "reponse": "900",
+      "reponsesAcceptees": [
+        "900"
+      ],
+      "clavier": "chiffres",
+      "indice": "Chaque chiffre prend une place de plus vers la gauche : les dizaines deviennent des centaines.",
+      "explication": "90 × 10 = 900 : 90 dizaines, c'est 9 centaines, donc 900.",
+      "verification": "90 × 10 = 900",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-F-017",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Apprendre des procédures de calcul mental »",
+      "notionSuperieure": "CE1",
+      "consigne": "Calcule.",
+      "consigneOrale": "Soixante-douze moins huit, ça fait combien ?",
+      "enonce": "72 − 8 = …",
+      "reponse": "64",
+      "reponsesAcceptees": [
+        "64"
+      ],
+      "clavier": "chiffres",
+      "indice": "Va d'abord à la dizaine juste en dessous, puis retire ce qui reste.",
+      "explication": "72 − 8 = 64 : 72 − 2 = 70, puis 70 − 6 = 64.",
+      "verification": "72 − 8 = 64",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-F-018",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Utiliser ses connaissances en numération pour calculer mentalement » (multiplier par 10 un nombre inférieur à 100) et « Les quatre opérations » (symbole ×)",
+      "notionSuperieure": "CE1",
+      "consigne": "Vrai ou faux ?",
+      "consigneOrale": "Huit fois dix, ça fait dix-huit. Vrai ou faux ?",
+      "enonce": "8 × 10 = 18",
+      "reponse": false,
+      "indice": "8 × 10, c'est dix groupes de 8, pas 8 + 10.",
+      "explication": "C'est faux : 8 × 10 = 80. Il y a 8 dizaines, et 18 = 8 + 10.",
+      "verification": "8 × 10 = 80, et non 18",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-F-019",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Apprendre des procédures de calcul mental »",
+      "notionSuperieure": "CE1",
+      "consigne": "Range du plus petit résultat au plus grand.",
+      "consigneOrale": "Fais chaque calcul dans ta tête, puis range les calculs du plus petit résultat au plus grand.",
+      "ordre": [
+        "43 − 7",
+        "23 + 19",
+        "23 + 29",
+        "63 − 9"
+      ],
+      "indice": "Calcule chaque résultat avant de ranger.",
+      "explication": "43 − 7 = 36, 23 + 19 = 42, 23 + 29 = 52, 63 − 9 = 54.",
+      "verification": "36 < 42 < 52 < 54",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-MA-P05-F-020",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-MA-16",
+      "source": "Programme de mathématiques du cycle 2, annexe 4 de l'arrêté du 22 octobre 2024, BO n° 41 du 31 octobre 2024 — Cours élémentaire première année, « Utiliser ses connaissances en numération pour calculer mentalement » (multiplier par 10 un nombre inférieur à 100) et « Les quatre opérations » (symbole ×) ; « Apprendre des procédures de calcul mental » (ajouter 29)",
+      "notionSuperieure": "CE1",
+      "consigne": "Complète avec les étiquettes.",
+      "consigneOrale": "Complète avec les étiquettes. Trente-sept fois dix, et trente-sept plus vingt-neuf. Les étiquettes sont : trois cent soixante-dix, soixante-six, trois cent sept, soixante-sept.",
+      "texte": "37 × 10 = ___ et 37 + 29 = ___.",
+      "etiquettes": [
+        "370",
+        "66",
+        "307",
+        "67"
+      ],
+      "reponses": [
+        "370",
+        "66"
+      ],
+      "indice": "Pour 37 + 29, pense à 37 + 30.",
+      "explication": "37 × 10 = 370 : 37 dizaines. 37 + 29 = 66 : 37 + 30 = 67, puis 67 − 1 = 66.",
+      "verification": "37 × 10 = 370 ; 37 + 29 = 66",
+      "statut": "relu"
+    }
+  ]
+}
