@@ -1,0 +1,1160 @@
+{
+  "plateau": {
+    "id": "3e-physique-chimie-mouvement-vitesse",
+    "titre": "Mouvement et vitesse",
+    "niveau": "3e",
+    "matiere": "physique-chimie",
+    "attendus": [
+      "3E-PC-16",
+      "3E-PC-17"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "3E-PC-P07-N-001",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris la vitesse, en km/h.",
+      "enonce": "Une voiture parcourt 180 km en 2 h à vitesse constante. Quelle est sa vitesse, en km/h ?",
+      "reponse": "90",
+      "reponsesAcceptees": [
+        "90"
+      ],
+      "clavier": "chiffres",
+      "indice": "v = d ÷ t.",
+      "explication": [
+        "v = d ÷ t",
+        "v = 180 km ÷ 2 h",
+        "v = 90 km/h"
+      ],
+      "verification": "180 ÷ 2 = 90.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Choisis la vitesse.",
+      "enonce": "Un train parcourt 150 km en 3 h à vitesse constante. Quelle est sa vitesse ?",
+      "choix": [
+        "50 km/h",
+        "450 km/h",
+        "153 km/h",
+        "0,02 km/h"
+      ],
+      "reponse": "50 km/h",
+      "indice": "v = d ÷ t.",
+      "explication": [
+        "v = d ÷ t",
+        "v = 150 km ÷ 3 h = 50 km/h"
+      ],
+      "verification": "150 ÷ 3 = 50. Pièges : 150 × 3 = 450 ; 150 + 3 = 153 ; 3 ÷ 150 = 0,02.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-N-003",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris la distance, en km.",
+      "enonce": "Un cycliste roule à 20 km/h pendant 3 h, à vitesse constante. Quelle distance parcourt-il, en km ?",
+      "reponse": "60",
+      "reponsesAcceptees": [
+        "60"
+      ],
+      "clavier": "chiffres",
+      "indice": "d = v × t.",
+      "explication": [
+        "d = v × t",
+        "d = 20 km/h × 3 h",
+        "d = 60 km"
+      ],
+      "verification": "20 × 3 = 60 ; km/h × h = km.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-N-004",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris la durée, en heures.",
+      "enonce": "Un bus roule à 80 km/h, à vitesse constante, sur une distance de 240 km. Combien d'heures dure le trajet ?",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "indice": "t = d ÷ v.",
+      "explication": [
+        "t = d ÷ v",
+        "t = 240 km ÷ 80 km/h",
+        "t = 3 h"
+      ],
+      "verification": "240 ÷ 80 = 3 ; 80 × 3 = 240.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-N-005",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Choisis la bonne relation.",
+      "enonce": "Quelle relation lie la vitesse v, la distance d et la durée t dans un mouvement uniforme ?",
+      "choix": [
+        "v = d ÷ t",
+        "v = d × t",
+        "v = t ÷ d",
+        "v = d + t"
+      ],
+      "reponse": "v = d ÷ t",
+      "indice": "Une vitesse en km/h, c'est des km divisés par des heures.",
+      "explication": "La vitesse est la distance parcourue divisée par la durée du parcours : v = d ÷ t.",
+      "verification": "Unité : km ÷ h = km/h ; la relation du programme est v = d / t.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un mouvement rectiligne uniforme a une trajectoire en ligne droite et une vitesse constante.",
+      "reponse": true,
+      "indice": "« Rectiligne » parle de la trajectoire, « uniforme » de la vitesse.",
+      "explication": "Vrai : rectiligne = trajectoire droite ; uniforme = valeur de la vitesse constante.",
+      "verification": "Définitions du programme : mouvements rectilignes et circulaires, uniformes ou dont la vitesse varie.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-N-007",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Classe chaque mouvement selon sa trajectoire.",
+      "bacs": [
+        "Rectiligne",
+        "Circulaire"
+      ],
+      "cartes": [
+        {
+          "texte": "Un train sur une voie droite",
+          "bac": "Rectiligne"
+        },
+        {
+          "texte": "L'aiguille des secondes d'une horloge",
+          "bac": "Circulaire"
+        },
+        {
+          "texte": "Un ascenseur qui monte",
+          "bac": "Rectiligne"
+        },
+        {
+          "texte": "Un cheval de bois d'un manège",
+          "bac": "Circulaire"
+        },
+        {
+          "texte": "Une luge sur une piste droite",
+          "bac": "Rectiligne"
+        }
+      ],
+      "indice": "Regarde la forme de la trajectoire : une droite ou un cercle ?",
+      "explication": "La trajectoire d'un train sur voie droite, d'un ascenseur ou d'une luge sur piste droite est une droite. L'extrémité de l'aiguille et un cheval de bois de manège décrivent un cercle.",
+      "verification": "Rectiligne = trajectoire droite ; circulaire = trajectoire en cercle (étudié dans le référentiel du sol).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-N-008",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Classe chaque mouvement selon sa vitesse.",
+      "bacs": [
+        "Vitesse constante",
+        "Vitesse qui varie"
+      ],
+      "cartes": [
+        {
+          "texte": "Un tapis roulant d'aéroport",
+          "bac": "Vitesse constante"
+        },
+        {
+          "texte": "Une voiture qui freine",
+          "bac": "Vitesse qui varie"
+        },
+        {
+          "texte": "Une bille qui tombe en allant de plus en plus vite",
+          "bac": "Vitesse qui varie"
+        },
+        {
+          "texte": "Un escalator à vitesse régulière",
+          "bac": "Vitesse constante"
+        },
+        {
+          "texte": "Un vélo qui démarre",
+          "bac": "Vitesse qui varie"
+        }
+      ],
+      "indice": "Demande-toi : va-t-il toujours aussi vite ?",
+      "explication": "Un tapis roulant et un escalator ont une vitesse constante. Une voiture qui freine, une bille qui tombe et un vélo qui démarre changent de vitesse.",
+      "verification": "Mouvement uniforme = valeur de la vitesse constante ; sinon la vitesse varie.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-N-009",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Une élève est assise dans un train qui roule. Par rapport au train, comment est-elle ?",
+      "choix": [
+        "Immobile",
+        "En mouvement",
+        "Elle recule",
+        "Elle tourne"
+      ],
+      "reponse": "Immobile",
+      "indice": "Le référentiel est le train.",
+      "explication": "Par rapport au train, l'élève ne change pas de position : elle est immobile.",
+      "verification": "Relativité du mouvement : un objet est immobile ou non selon le référentiel choisi (ici le train).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un passager est assis dans un train qui roule. Un voyageur sur le quai le regarde passer. Par rapport au quai, le passager est :",
+      "choix": [
+        "En mouvement",
+        "Immobile",
+        "Au repos",
+        "Impossible à dire"
+      ],
+      "reponse": "En mouvement",
+      "indice": "Le référentiel est le quai.",
+      "explication": "Par rapport au quai, le passager change de position : il est en mouvement.",
+      "verification": "Le mouvement dépend du référentiel : immobile par rapport au train, en mouvement par rapport au quai.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-N-011",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un objet peut être immobile dans un référentiel et en mouvement dans un autre.",
+      "reponse": true,
+      "indice": "Pense à un passager dans un train.",
+      "explication": "Vrai : le mouvement dépend du référentiel choisi.",
+      "verification": "Relativité du mouvement (programme, cas simples).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-N-012",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Relie chaque grandeur à une unité usuelle.",
+      "paires": [
+        [
+          "Distance",
+          "kilomètre (km)"
+        ],
+        [
+          "Durée",
+          "heure (h)"
+        ],
+        [
+          "Vitesse",
+          "kilomètre par heure (km/h)"
+        ]
+      ],
+      "indice": "La vitesse mélange une distance et une durée.",
+      "explication": "La distance se mesure en km (ou m), la durée en h (ou s), la vitesse en km/h (ou m/s).",
+      "verification": "Unités usuelles : km, h, km/h.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-N-013",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris la vitesse, en m/s.",
+      "enonce": "Une coureuse parcourt 100 m en 20 s à vitesse constante. Quelle est sa vitesse, en m/s ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "v = d ÷ t, avec d en mètres et t en secondes.",
+      "explication": [
+        "v = d ÷ t",
+        "v = 100 m ÷ 20 s = 5 m/s"
+      ],
+      "verification": "100 ÷ 20 = 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Choisis la vitesse.",
+      "enonce": "Un scooter parcourt 400 m en 50 s à vitesse constante. Quelle est sa vitesse ?",
+      "choix": [
+        "8 m/s",
+        "20 000 m/s",
+        "350 m/s",
+        "0,125 m/s"
+      ],
+      "reponse": "8 m/s",
+      "indice": "Divise la distance par la durée.",
+      "explication": [
+        "v = d ÷ t",
+        "v = 400 m ÷ 50 s = 8 m/s"
+      ],
+      "verification": "400 ÷ 50 = 8. Pièges : 400 × 50 = 20 000 ; 400 − 50 = 350 ; 50 ÷ 400 = 0,125.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-N-015",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Range du plus lent au plus rapide.",
+      "ordre": [
+        "Piéton : 5 km/h",
+        "Vélo : 20 km/h",
+        "Voiture en ville : 50 km/h",
+        "Voiture sur autoroute : 130 km/h",
+        "TGV : 300 km/h"
+      ],
+      "indice": "Compare les nombres : tous sont en km/h.",
+      "explication": "5 < 20 < 50 < 130 < 300.",
+      "verification": "Toutes les vitesses sont en km/h : l'ordre est celui des nombres.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-N-016",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une voiture qui roule en ligne droite à vitesse constante a un mouvement rectiligne uniforme.",
+      "reponse": true,
+      "indice": "Trajectoire droite et vitesse constante.",
+      "explication": "Vrai : trajectoire en ligne droite (rectiligne) et valeur de la vitesse constante (uniforme).",
+      "verification": "Définition d'un mouvement rectiligne uniforme.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-N-017",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une voiture qui roule dans un virage a un mouvement rectiligne.",
+      "reponse": false,
+      "indice": "Regarde la forme de la trajectoire.",
+      "explication": "Faux : dans un virage la trajectoire est courbe, pas droite.",
+      "verification": "Rectiligne = trajectoire droite.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-N-018",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris la vitesse moyenne, en km/h.",
+      "enonce": "Un camion parcourt 120 km en 1 h 30 min, c'est-à-dire en 1,5 h, à vitesse constante. Quelle est sa vitesse, en km/h ?",
+      "reponse": "80",
+      "reponsesAcceptees": [
+        "80"
+      ],
+      "clavier": "chiffres",
+      "indice": "Divise 120 par 1,5.",
+      "explication": [
+        "v = d ÷ t",
+        "v = 120 km ÷ 1,5 h = 80 km/h"
+      ],
+      "verification": "80 × 1,5 = 120, donc 120 ÷ 1,5 = 80.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un cycliste roule à vitesse constante. S'il roule deux fois plus longtemps, la distance parcourue est :",
+      "choix": [
+        "Deux fois plus grande",
+        "Deux fois plus petite",
+        "La même",
+        "Quatre fois plus grande"
+      ],
+      "reponse": "Deux fois plus grande",
+      "indice": "d = v × t : si t double, que devient d ?",
+      "explication": "Avec v constante, d = v × t est proportionnelle à t : t double, d double.",
+      "verification": "Exemple : 20 km/h pendant 1 h → 20 km ; pendant 2 h → 40 km.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-N-020",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Complète la phrase.",
+      "texte": "La vitesse est égale à la ___ parcourue divisée par la ___.",
+      "etiquettes": [
+        "distance",
+        "durée",
+        "masse",
+        "force"
+      ],
+      "reponses": [
+        "distance",
+        "durée"
+      ],
+      "indice": "Pense à l'unité km/h.",
+      "explication": "v = d ÷ t : la vitesse est la distance parcourue divisée par la durée.",
+      "verification": "Relation du programme : v = d / t.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Convertis en m/s.",
+      "enonce": "Une voiture roule à 72 km/h. Quelle est sa vitesse en m/s ? (1 m/s = 3,6 km/h)",
+      "reponse": "20",
+      "reponsesAcceptees": [
+        "20"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pour passer de km/h à m/s, on divise par 3,6.",
+      "explication": [
+        "km/h → m/s : on divise par 3,6",
+        "72 ÷ 3,6 = 20 m/s"
+      ],
+      "verification": "20 × 3,6 = 72, donc 72 ÷ 3,6 = 20. Piège : 72 × 3,6 = 259,2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Convertis en km/h.",
+      "enonce": "Un cycliste roule à 15 m/s. Quelle est sa vitesse en km/h ? (1 m/s = 3,6 km/h)",
+      "reponse": "54",
+      "reponsesAcceptees": [
+        "54"
+      ],
+      "clavier": "chiffres",
+      "indice": "Pour passer de m/s à km/h, on multiplie par 3,6.",
+      "explication": [
+        "m/s → km/h : on multiplie par 3,6",
+        "15 × 3,6 = 54 km/h"
+      ],
+      "verification": "15 × 3,6 = 54 (15 × 3 = 45 ; 15 × 0,6 = 9 ; 45 + 9 = 54).",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-B-003",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Convertis en m/s.",
+      "enonce": "Un TER roule à 90 km/h. Quelle est sa vitesse en m/s ?",
+      "choix": [
+        "25 m/s",
+        "324 m/s",
+        "9 m/s",
+        "30 m/s"
+      ],
+      "reponse": "25 m/s",
+      "indice": "Divise par 3,6.",
+      "explication": [
+        "km/h → m/s : on divise par 3,6",
+        "90 ÷ 3,6 = 25 m/s"
+      ],
+      "verification": "25 × 3,6 = 90. Pièges : 90 × 3,6 = 324 ; 90 ÷ 10 = 9.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-B-004",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Relie chaque vitesse en km/h à la même vitesse en m/s.",
+      "paires": [
+        [
+          "18 km/h",
+          "5 m/s"
+        ],
+        [
+          "36 km/h",
+          "10 m/s"
+        ],
+        [
+          "72 km/h",
+          "20 m/s"
+        ],
+        [
+          "108 km/h",
+          "30 m/s"
+        ]
+      ],
+      "indice": "Divise par 3,6.",
+      "explication": "18 ÷ 3,6 = 5 ; 36 ÷ 3,6 = 10 ; 72 ÷ 3,6 = 20 ; 108 ÷ 3,6 = 30.",
+      "verification": "5 × 3,6 = 18 ; 10 × 3,6 = 36 ; 20 × 3,6 = 72 ; 30 × 3,6 = 108.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris la distance, en km.",
+      "enonce": "Une voiture roule à 72 km/h à vitesse constante pendant 30 min. Quelle distance parcourt-elle, en km ?",
+      "reponse": "36",
+      "reponsesAcceptees": [
+        "36"
+      ],
+      "clavier": "chiffres",
+      "indice": "30 min, c'est une demi-heure.",
+      "explication": [
+        "30 min = 0,5 h",
+        "d = v × t = 72 × 0,5 = 36 km"
+      ],
+      "verification": "72 × 0,5 = 36 ; 72 ÷ 2 = 36.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris la vitesse, en km/h.",
+      "enonce": "Un sprinteur court 100 m en 10 s, à vitesse constante. Quelle est sa vitesse en km/h ?",
+      "reponse": "36",
+      "reponsesAcceptees": [
+        "36"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule d'abord la vitesse en m/s, puis convertis.",
+      "explication": [
+        "v = 100 m ÷ 10 s = 10 m/s",
+        "10 m/s × 3,6 = 36 km/h"
+      ],
+      "verification": "100 ÷ 10 = 10 ; 10 × 3,6 = 36.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris la distance, en m.",
+      "enonce": "Une voiture roule à 90 km/h, à vitesse constante, pendant 20 s. Quelle distance parcourt-elle, en mètres ?",
+      "reponse": "500",
+      "reponsesAcceptees": [
+        "500"
+      ],
+      "clavier": "chiffres",
+      "indice": "Convertis la vitesse en m/s avant de multiplier par la durée en secondes.",
+      "explication": [
+        "90 km/h = 90 ÷ 3,6 = 25 m/s",
+        "d = v × t = 25 × 20 = 500 m"
+      ],
+      "verification": "90 ÷ 3,6 = 25 ; 25 × 20 = 500. Autre voie : 90 × 20 ÷ 3 600 = 0,5 km = 500 m.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-B-008",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris la durée, en minutes.",
+      "enonce": "Un train roule à 100 km/h, à vitesse constante, sur une distance de 150 km. Combien de minutes dure le trajet ?",
+      "reponse": "90",
+      "reponsesAcceptees": [
+        "90"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule d'abord la durée en heures.",
+      "explication": [
+        "t = d ÷ v = 150 ÷ 100 = 1,5 h",
+        "1,5 h = 90 min"
+      ],
+      "verification": "1,5 × 60 = 90.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Convertis en km/h.",
+      "enonce": "Un coureur avance à 6 m/s. Quelle est sa vitesse en km/h ?",
+      "choix": [
+        "21,6 km/h",
+        "1,67 km/h",
+        "6 km/h",
+        "216 km/h"
+      ],
+      "reponse": "21,6 km/h",
+      "indice": "Multiplie par 3,6.",
+      "explication": [
+        "m/s → km/h : on multiplie par 3,6",
+        "6 × 3,6 = 21,6 km/h"
+      ],
+      "verification": "6 × 3,6 = 21,6. Pièges : 6 ÷ 3,6 ≈ 1,67 ; oubli de conversion ; 6 × 36 = 216.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-B-010",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "10 m/s est une vitesse plus grande que 30 km/h.",
+      "reponse": true,
+      "indice": "Convertis les deux vitesses dans la même unité.",
+      "explication": "Vrai : 10 m/s = 36 km/h, et 36 > 30.",
+      "verification": "10 × 3,6 = 36 km/h.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Trouve la vitesse la plus grande.",
+      "enonce": "Parmi ces vitesses, laquelle est la plus grande ?",
+      "choix": [
+        "20 m/s",
+        "60 km/h",
+        "54 km/h",
+        "15 m/s"
+      ],
+      "reponse": "20 m/s",
+      "indice": "Convertis tout en km/h.",
+      "explication": [
+        "20 m/s = 72 km/h",
+        "15 m/s = 54 km/h",
+        "La plus grande est 72 km/h = 20 m/s"
+      ],
+      "verification": "20 × 3,6 = 72 ; 15 × 3,6 = 54 ; 72 > 60 > 54.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-B-012",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Range du plus lent au plus rapide.",
+      "ordre": [
+        "5 m/s",
+        "40 km/h",
+        "15 m/s",
+        "90 km/h",
+        "40 m/s"
+      ],
+      "indice": "Convertis en m/s (÷ 3,6) ou en km/h (× 3,6).",
+      "explication": "5 m/s ; 40 km/h ≈ 11,1 m/s ; 15 m/s ; 90 km/h = 25 m/s ; 40 m/s.",
+      "verification": "En m/s : 5 < 11,1 < 15 < 25 < 40.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-B-013",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris la vitesse, en m/s.",
+      "enonce": "Une chronophotographie montre un mobile photographié toutes les 0,5 s. Ses positions successives sont à 0 m, 2 m, 4 m, 6 m et 8 m du départ. Quelle est sa vitesse, en m/s ?",
+      "reponse": "4",
+      "reponsesAcceptees": [
+        "4"
+      ],
+      "clavier": "chiffres",
+      "indice": "Entre la première et la dernière photo, compte les intervalles de 0,5 s.",
+      "explication": [
+        "4 intervalles de 0,5 s : durée 2 s",
+        "distance 8 m",
+        "v = 8 ÷ 2 = 4 m/s"
+      ],
+      "verification": "8 ÷ 2 = 4 ; autre voie : 2 m en 0,5 s donne 4 m/s.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Décris le mouvement.",
+      "enonce": "Chronophotographie avec un intervalle de temps égal entre deux images. Positions : 0 cm, 1 cm, 3 cm, 6 cm, 10 cm. Le mouvement est :",
+      "choix": [
+        "Rectiligne, la vitesse augmente",
+        "Rectiligne uniforme",
+        "Rectiligne, la vitesse diminue",
+        "Circulaire uniforme"
+      ],
+      "reponse": "Rectiligne, la vitesse augmente",
+      "indice": "Compare les écarts entre deux positions successives.",
+      "explication": "Les écarts sont 1, 2, 3, 4 cm : ils grandissent pour la même durée, la vitesse augmente. Les points sont alignés.",
+      "verification": "Distances entre positions : 1 ; 3 − 1 = 2 ; 6 − 3 = 3 ; 10 − 6 = 4.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-B-015",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Chronophotographie à intervalles de temps égaux, positions : 0 cm, 4 cm, 8 cm, 12 cm, 16 cm (alignées). Le mouvement est rectiligne uniforme.",
+      "reponse": true,
+      "indice": "Les écarts entre positions successives sont-ils égaux ?",
+      "explication": "Vrai : les écarts valent toujours 4 cm pour la même durée, donc la vitesse est constante.",
+      "verification": "4, 4, 4, 4 : écarts égaux, trajectoire alignée.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-B-016",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Décris le mouvement.",
+      "enonce": "Chronophotographie à intervalles de temps égaux. Positions alignées : 0 cm, 8 cm, 14 cm, 18 cm, 20 cm. Le mouvement est :",
+      "choix": [
+        "Rectiligne, la vitesse diminue",
+        "Rectiligne, la vitesse augmente",
+        "Rectiligne uniforme",
+        "Circulaire"
+      ],
+      "reponse": "Rectiligne, la vitesse diminue",
+      "indice": "Compare les écarts entre positions successives.",
+      "explication": "Les écarts sont 8, 6, 4, 2 cm : ils diminuent pour la même durée, donc la vitesse diminue.",
+      "verification": "8 ; 14 − 8 = 6 ; 18 − 14 = 4 ; 20 − 18 = 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans un mouvement circulaire uniforme, la valeur de la vitesse est constante.",
+      "reponse": true,
+      "indice": "« Uniforme » parle de la valeur de la vitesse.",
+      "explication": "Vrai : uniforme veut dire que la valeur de la vitesse ne change pas (la direction du mouvement, elle, change).",
+      "verification": "Programme : mouvements circulaires, uniformes ou dont la vitesse varie.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-B-018",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris la vitesse moyenne, en km/h.",
+      "enonce": "Un cycliste parcourt 280 km en 3 h 30 min, soit 3,5 h. Quelle est sa vitesse moyenne, en km/h ?",
+      "reponse": "80",
+      "reponsesAcceptees": [
+        "80"
+      ],
+      "clavier": "chiffres",
+      "indice": "Écris la durée en heures avant de diviser.",
+      "explication": [
+        "3 h 30 min = 3,5 h",
+        "v = 280 ÷ 3,5 = 80 km/h"
+      ],
+      "verification": "80 × 3,5 = 280.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Écris la vitesse moyenne, en km/h.",
+      "enonce": "Un randonneur-cycliste fait 60 km à 30 km/h, puis 60 km à 60 km/h. Quelle est sa vitesse moyenne sur les 120 km, en km/h ?",
+      "reponse": "40",
+      "reponsesAcceptees": [
+        "40"
+      ],
+      "clavier": "chiffres",
+      "indice": "Calcule la durée de chaque étape, puis divise la distance totale par la durée totale. (Ce n'est pas la moyenne des deux vitesses.)",
+      "explication": [
+        "Étape 1 : 60 ÷ 30 = 2 h",
+        "Étape 2 : 60 ÷ 60 = 1 h",
+        "Total : 120 km en 3 h, soit 120 ÷ 3 = 40 km/h"
+      ],
+      "verification": "2 h + 1 h = 3 h ; 120 ÷ 3 = 40. Piège : (30 + 60) ÷ 2 = 45.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie du cycle 4, BO n° 31 du 30 juillet 2020, thème 2 « Mouvement et interactions », connaissances et compétences associées",
+      "consigne": "Choisis la bonne conversion.",
+      "enonce": "Pour passer d'une vitesse en m/s à une vitesse en km/h, on :",
+      "choix": [
+        "Multiplie par 3,6",
+        "Divise par 3,6",
+        "Multiplie par 36",
+        "Divise par 36"
+      ],
+      "reponse": "Multiplie par 3,6",
+      "indice": "1 m/s = 3 600 m en 1 h = 3,6 km en 1 h.",
+      "explication": "En 1 s on parcourt 1 m ; en 3 600 s on parcourt 3 600 m = 3,6 km : 1 m/s = 3,6 km/h.",
+      "verification": "1 h = 3 600 s ; 3 600 m = 3,6 km.",
+      "statut": "relu"
+    },
+    {
+      "id": "3E-PC-P07-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans le référentiel terrestre, les forces qui s'exercent sur un objet se compensent. Que peut-on dire de son mouvement ?",
+      "choix": [
+        "Il est immobile ou en mouvement rectiligne uniforme",
+        "Il accélère",
+        "Il ralentit",
+        "Il tourne en cercle"
+      ],
+      "reponse": "Il est immobile ou en mouvement rectiligne uniforme",
+      "indice": "C'est le principe d'inertie.",
+      "explication": "Principe d'inertie : si les forces se compensent, le vecteur vitesse ne change pas : l'objet est immobile ou en mouvement rectiligne uniforme.",
+      "verification": "Principe d'inertie (programme de 2de).",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P07-F-002",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans le référentiel terrestre, un objet en mouvement rectiligne uniforme est soumis à des forces qui se compensent.",
+      "reponse": true,
+      "indice": "Sa vitesse ne varie pas.",
+      "explication": "Vrai : par le principe d'inertie, un mouvement rectiligne uniforme (ou l'immobilité) correspond à des forces qui se compensent.",
+      "verification": "Principe d'inertie (programme de 2de).",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P07-F-003",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un palet glisse sans frottements sur une table horizontale, en ligne droite et à vitesse constante. Il faut une force qui le pousse dans le sens du mouvement pour qu'il garde cette vitesse.",
+      "reponse": false,
+      "indice": "Qu'est-ce qui change la vitesse d'un objet ?",
+      "explication": "Faux : le poids et la réaction de la table se compensent ; sans force qui le pousse, le palet garde sa vitesse en ligne droite.",
+      "verification": "Principe d'inertie (référentiel terrestre) : forces qui se compensent, mouvement rectiligne uniforme sans force motrice.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P07-F-004",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelles sont les caractéristiques du vecteur vitesse d'un point en mouvement ?",
+      "choix": [
+        "Une direction, un sens et une valeur",
+        "Une valeur seulement",
+        "Une masse et une valeur",
+        "Une durée et une distance"
+      ],
+      "reponse": "Une direction, un sens et une valeur",
+      "indice": "C'est une flèche : que faut-il pour la dessiner ?",
+      "explication": "Le vecteur vitesse est représenté par une flèche : direction et sens du mouvement, longueur proportionnelle à la valeur de la vitesse.",
+      "verification": "Vecteur vitesse d'un point (programme de 2de).",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P07-F-005",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans un mouvement circulaire uniforme, le vecteur vitesse est constant.",
+      "reponse": false,
+      "indice": "La valeur est constante, mais pense à la direction.",
+      "explication": "Faux : la valeur est constante, mais la direction change à chaque instant, donc le vecteur vitesse varie.",
+      "verification": "Un vecteur est constant seulement si sa direction, son sens et sa valeur le sont.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P07-F-006",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans un mouvement rectiligne uniforme, le vecteur vitesse est constant.",
+      "reponse": true,
+      "indice": "Direction, sens et valeur ne changent pas.",
+      "explication": "Vrai : la trajectoire est droite (direction et sens fixes) et la valeur est constante.",
+      "verification": "Définition du mouvement rectiligne uniforme.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P07-F-007",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-17",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la valeur de la vitesse, en m/s.",
+      "enonce": "Sur une chronophotographie, un point passe de M2 à M4, soit deux intervalles de 0,1 s. La distance M2M4 est de 0,40 m. Quelle est la valeur de sa vitesse moyenne, en m/s ?",
+      "reponse": "2",
+      "reponsesAcceptees": [
+        "2"
+      ],
+      "clavier": "chiffres",
+      "indice": "La durée entre M2 et M4 est 0,2 s.",
+      "explication": [
+        "Durée : 2 × 0,1 s = 0,2 s",
+        "v = M2M4 ÷ durée = 0,40 ÷ 0,2 = 2 m/s"
+      ],
+      "verification": "2 × 0,2 = 0,4.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P07-F-008",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la longueur de la flèche, en cm.",
+      "enonce": "Un vecteur vitesse est dessiné avec l'échelle 1 cm pour 2 m/s. Le point se déplace à 10 m/s. Quelle est la longueur de la flèche, en cm ?",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "indice": "Combien de fois 2 m/s dans 10 m/s ?",
+      "explication": [
+        "10 ÷ 2 = 5",
+        "La flèche mesure 5 cm"
+      ],
+      "verification": "5 × 2 = 10.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P07-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans le référentiel terrestre, si les forces qui s'exercent sur un objet ne se compensent pas, son vecteur vitesse varie.",
+      "reponse": true,
+      "indice": "Raisonne par l'inverse du principe d'inertie.",
+      "explication": "Vrai : sans compensation des forces, le mouvement n'est ni l'immobilité ni un mouvement rectiligne uniforme.",
+      "verification": "Contraposée du principe d'inertie.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P07-F-010",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "notionSuperieure": "2de",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans le référentiel terrestre, un parachutiste qui descend en ligne droite à vitesse constante est soumis à des forces (son poids et les frottements de l'air) qui se compensent.",
+      "reponse": true,
+      "indice": "La vitesse ne varie pas.",
+      "explication": "Vrai : vitesse constante et trajectoire droite, donc les forces se compensent.",
+      "verification": "Principe d'inertie.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P07-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Sur une chronophotographie à intervalles de temps égaux, les points sont alignés et de plus en plus écartés. Que peut-on dire du vecteur vitesse ?",
+      "choix": [
+        "Sa valeur augmente",
+        "Il est constant",
+        "Sa valeur diminue",
+        "Sa direction change"
+      ],
+      "reponse": "Sa valeur augmente",
+      "indice": "Même durée, distance de plus en plus grande.",
+      "explication": "La direction reste la même (points alignés) mais la valeur de la vitesse augmente.",
+      "verification": "Écart croissant pour une même durée : v = d ÷ t augmente.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P07-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel est le sens du vecteur vitesse d'un point en mouvement ?",
+      "choix": [
+        "Celui du mouvement",
+        "L'inverse du mouvement",
+        "Vers le haut",
+        "Vers le sol"
+      ],
+      "reponse": "Celui du mouvement",
+      "indice": "La flèche indique où va le point.",
+      "explication": "Le vecteur vitesse est dirigé dans le sens du mouvement, tangent à la trajectoire.",
+      "verification": "Définition du vecteur vitesse.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P07-F-013",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "notionSuperieure": "2de",
+      "consigne": "Classe chaque situation.",
+      "bacs": [
+        "Forces qui se compensent",
+        "Forces qui ne se compensent pas"
+      ],
+      "cartes": [
+        {
+          "texte": "Un livre immobile sur une table",
+          "bac": "Forces qui se compensent"
+        },
+        {
+          "texte": "Un cycliste à vitesse constante sur route droite",
+          "bac": "Forces qui se compensent"
+        },
+        {
+          "texte": "Une pierre qui tombe en accélérant",
+          "bac": "Forces qui ne se compensent pas"
+        },
+        {
+          "texte": "Une voiture qui freine",
+          "bac": "Forces qui ne se compensent pas"
+        },
+        {
+          "texte": "Un parachutiste à vitesse constante en ligne droite",
+          "bac": "Forces qui se compensent"
+        }
+      ],
+      "indice": "Regarde si la vitesse varie.",
+      "explication": "Si la vitesse varie, les forces ne se compensent pas ; immobile ou mouvement rectiligne uniforme : elles se compensent.",
+      "verification": "Principe d'inertie et sa contraposée.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P07-F-014",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "notionSuperieure": "2de",
+      "consigne": "Écris la valeur de la vitesse, en m/s.",
+      "enonce": "Une flèche de vecteur vitesse mesure 3 cm avec l'échelle 1 cm pour 4 m/s. Quelle est la valeur de la vitesse, en m/s ?",
+      "reponse": "12",
+      "reponsesAcceptees": [
+        "12"
+      ],
+      "clavier": "chiffres",
+      "indice": "Multiplie la longueur par la valeur d'un centimètre.",
+      "explication": [
+        "3 × 4 = 12",
+        "v = 12 m/s"
+      ],
+      "verification": "3 × 4 = 12.",
+      "statut": "brouillon"
+    },
+    {
+      "id": "3E-PC-P07-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "3E-PC-16",
+      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "notionSuperieure": "2de",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans le référentiel terrestre, une voiture roule en ligne droite à vitesse constante. Que peut-on dire des forces qui s'exercent sur elle ?",
+      "choix": [
+        "Elles se compensent",
+        "Elles ne se compensent pas",
+        "Il n'y en a aucune",
+        "Une seule force s'exerce"
+      ],
+      "reponse": "Elles se compensent",
+      "indice": "La vitesse est constante en ligne droite.",
+      "explication": "Mouvement rectiligne uniforme : les forces se compensent (la voiture est soumise au poids, à la réaction de la route, aux frottements et à la force du moteur).",
+      "verification": "Principe d'inertie.",
+      "statut": "brouillon"
+    }
+  ]
+}
