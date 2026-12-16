@@ -1,0 +1,1283 @@
+{
+  "plateau": {
+    "id": "cp-francais-ecrire-des-mots",
+    "titre": "Écrire des mots",
+    "niveau": "cp",
+    "matiere": "francais",
+    "attendus": [
+      "CP-FR-13",
+      "CP-FR-22"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CP-FR-P03-N-001",
+      "intensite": "normal",
+      "type": "dictee",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "lune",
+      "reponse": "lune",
+      "reponsesAcceptees": [
+        "lune"
+      ],
+      "indice": "Redis le mot doucement, morceau par morceau, et écris ce que tu entends.",
+      "explication": "Le mot « lune » s'écrit lu-ne.",
+      "verification": "Encodage : lune = lu-ne.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-N-002",
+      "intensite": "normal",
+      "type": "dictee",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "moto",
+      "reponse": "moto",
+      "reponsesAcceptees": [
+        "moto"
+      ],
+      "indice": "Redis le mot doucement, morceau par morceau, et écris ce que tu entends.",
+      "explication": "Le mot « moto » s'écrit mo-to.",
+      "verification": "Encodage : moto = mo-to.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-N-003",
+      "intensite": "normal",
+      "type": "dictee",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "robe",
+      "reponse": "robe",
+      "reponsesAcceptees": [
+        "robe"
+      ],
+      "indice": "Redis le mot doucement, morceau par morceau, et écris ce que tu entends.",
+      "explication": "Le mot « robe » s'écrit ro-be.",
+      "verification": "Encodage : robe = ro-be.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-N-004",
+      "intensite": "normal",
+      "type": "dictee",
+      "attendu": "CP-FR-22",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "vache",
+      "reponse": "vache",
+      "reponsesAcceptees": [
+        "vache"
+      ],
+      "indice": "Redis le mot doucement, morceau par morceau, et écris ce que tu entends.",
+      "explication": "Le mot « vache » s'écrit va-che (on écrit « ch » comme dans « chat »).",
+      "verification": "Encodage : vache = va-che (on écrit « ch » comme dans « chat »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-N-005",
+      "intensite": "normal",
+      "type": "dictee",
+      "attendu": "CP-FR-22",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "salade",
+      "reponse": "salade",
+      "reponsesAcceptees": [
+        "salade"
+      ],
+      "indice": "Redis le mot doucement, morceau par morceau, et écris ce que tu entends.",
+      "explication": "Le mot « salade » s'écrit sa-la-de.",
+      "verification": "Encodage : salade = sa-la-de.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-N-006",
+      "intensite": "normal",
+      "type": "dictee",
+      "attendu": "CP-FR-22",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "tomate",
+      "reponse": "tomate",
+      "reponsesAcceptees": [
+        "tomate"
+      ],
+      "indice": "Redis le mot doucement, morceau par morceau, et écris ce que tu entends.",
+      "explication": "Le mot « tomate » s'écrit to-ma-te.",
+      "verification": "Encodage : tomate = to-ma-te.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-N-007",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Colle les morceaux. Écris le mot.",
+      "consigneOrale": "Colle les morceaux pour faire un mot, puis écris le mot.",
+      "enonce": "bé + bé",
+      "reponse": "bébé",
+      "reponsesAcceptees": [
+        "bébé"
+      ],
+      "clavier": "lettres",
+      "indice": "Dis les morceaux l'un après l'autre, vite, pour entendre le mot.",
+      "explication": "Les morceaux bé + bé font le mot « bébé ».",
+      "verification": "Encodage : bébé = bébé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-N-008",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Colle les morceaux. Écris le mot.",
+      "consigneOrale": "Colle les morceaux pour faire un mot, puis écris le mot.",
+      "enonce": "ti + gre",
+      "reponse": "tigre",
+      "reponsesAcceptees": [
+        "tigre"
+      ],
+      "clavier": "lettres",
+      "indice": "Dis les morceaux l'un après l'autre, vite, pour entendre le mot.",
+      "explication": "Les morceaux ti + gre font le mot « tigre ».",
+      "verification": "Encodage : tigre = tigre.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Colle les morceaux. Écris le mot.",
+      "consigneOrale": "Colle les morceaux pour faire un mot, puis écris le mot.",
+      "enonce": "ba + na + ne",
+      "reponse": "banane",
+      "reponsesAcceptees": [
+        "banane"
+      ],
+      "clavier": "lettres",
+      "indice": "Dis les morceaux l'un après l'autre, vite, pour entendre le mot.",
+      "explication": "Les morceaux ba + na + ne font le mot « banane ».",
+      "verification": "Encodage : banane = banane.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-N-010",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Colle les morceaux. Écris le mot.",
+      "consigneOrale": "Colle les morceaux pour faire un mot, puis écris le mot.",
+      "enonce": "vé + lo",
+      "reponse": "vélo",
+      "reponsesAcceptees": [
+        "vélo"
+      ],
+      "clavier": "lettres",
+      "indice": "Dis les morceaux l'un après l'autre, vite, pour entendre le mot.",
+      "explication": "Les morceaux vé + lo font le mot « vélo ».",
+      "verification": "Encodage : vélo = vélo.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-N-011",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Quelle lettre manque ?",
+      "consigneOrale": "Regarde l'image. Quelle lettre manque dans le mot ?",
+      "enonce": "🌙",
+      "texte": "lu___e",
+      "etiquettes": [
+        "n",
+        "m",
+        "t"
+      ],
+      "reponses": [
+        "n"
+      ],
+      "indice": "Dis le mot de l'image, puis cherche la lettre qu'on entend au milieu.",
+      "explication": "C'est la lune 🌙 : lu-ne, il manque la lettre « n ».",
+      "verification": "lune = l-u-n-e ; image 🌙 = la lune.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-N-012",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Quelle lettre manque ?",
+      "consigneOrale": "Regarde l'image. Quelle lettre manque dans le mot ?",
+      "enonce": "🏍️",
+      "texte": "mo___o",
+      "etiquettes": [
+        "t",
+        "d",
+        "p"
+      ],
+      "reponses": [
+        "t"
+      ],
+      "indice": "Dis le mot de l'image : mo... quoi ?",
+      "explication": "C'est une moto 🏍️ : mo-to, il manque la lettre « t ».",
+      "verification": "moto = m-o-t-o ; image 🏍️ = une moto.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-N-013",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-FR-22",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Quelles lettres manquent ?",
+      "consigneOrale": "Regarde l'image. Quelles lettres manquent dans le mot ?",
+      "enonce": "🐄",
+      "texte": "va___e",
+      "etiquettes": [
+        "ch",
+        "d",
+        "k"
+      ],
+      "reponses": [
+        "ch"
+      ],
+      "indice": "Dis le mot de l'image. Quel son entends-tu au milieu ?",
+      "explication": "C'est une vache 🐄 : on écrit « ch » comme dans « chat ».",
+      "verification": "vache = v-a-ch-e ; image 🐄 = une vache ; « vade » et « vake » ne sont pas des mots.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-N-014",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-FR-22",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Quelle lettre manque ?",
+      "consigneOrale": "Regarde l'image. Quelle lettre manque dans le mot ?",
+      "enonce": "👗",
+      "texte": "ro___e",
+      "etiquettes": [
+        "b",
+        "d",
+        "p"
+      ],
+      "reponses": [
+        "b"
+      ],
+      "indice": "Dis le mot de l'image. Fais attention : b, d et p se ressemblent.",
+      "explication": "C'est une robe 👗 : ro-be, il manque la lettre « b ».",
+      "verification": "robe = r-o-b-e ; image 👗 = une robe.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-N-015",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CP-FR-22",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Quelle lettre manque ?",
+      "consigneOrale": "Regarde l'image. Quelle lettre manque dans le mot ?",
+      "enonce": "🍅",
+      "texte": "to___ate",
+      "etiquettes": [
+        "m",
+        "n",
+        "l"
+      ],
+      "reponses": [
+        "m"
+      ],
+      "indice": "Dis le mot de l'image : to-ma-te. Quelle lettre écris-tu comme au début de « maman » ?",
+      "explication": "C'est une tomate 🍅 : to-ma-te, il manque la lettre « m ».",
+      "verification": "tomate = t-o-m-a-t-e ; image 🍅 = une tomate.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-N-016",
+      "intensite": "normal",
+      "type": "corriger",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Touche le mot mal écrit. Choisis la bonne écriture.",
+      "consigneOrale": "Écoute la phrase. Touche le mot qui est mal écrit. Puis choisis comment il s'écrit.",
+      "texte": "La fache est dans le pré.",
+      "fautes": [
+        {
+          "faux": "fache",
+          "correct": "vache",
+          "choix": [
+            "vache",
+            "bache",
+            "vage"
+          ]
+        }
+      ],
+      "indice": "Relis chaque mot : un seul est mal écrit. Dis-le doucement pour entendre ce qui cloche.",
+      "explication": "« fache » s'écrit « vache » : on écrit « v », pas « f ».",
+      "verification": "Erreur classique f/v (CP-FR-01, 13). Texte corrigé : La vache est dans le pré.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-N-017",
+      "intensite": "normal",
+      "type": "corriger",
+      "attendu": "CP-FR-22",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Touche le mot mal écrit. Choisis la bonne écriture.",
+      "consigneOrale": "Écoute la phrase. Touche le mot qui est mal écrit. Puis choisis comment il s'écrit.",
+      "texte": "Le monton dort.",
+      "fautes": [
+        {
+          "faux": "monton",
+          "correct": "mouton",
+          "choix": [
+            "mouton",
+            "moutom",
+            "montou"
+          ]
+        }
+      ],
+      "indice": "Relis chaque mot : un seul est mal écrit. Dis-le doucement pour entendre ce qui cloche.",
+      "explication": "« monton » s'écrit « mouton » : on écrit « ou » comme dans « loup ».",
+      "verification": "Erreur classique on/ou : mouton. Texte corrigé : Le mouton dort.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-N-018",
+      "intensite": "normal",
+      "type": "corriger",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Touche le mot mal écrit. Choisis la bonne écriture.",
+      "consigneOrale": "Écoute la phrase. Touche le mot qui est mal écrit. Puis choisis comment il s'écrit.",
+      "texte": "Le pirade est sur la mer.",
+      "fautes": [
+        {
+          "faux": "pirade",
+          "correct": "pirate",
+          "choix": [
+            "pirate",
+            "pirape",
+            "birate"
+          ]
+        }
+      ],
+      "indice": "Relis chaque mot : un seul est mal écrit. Dis-le doucement pour entendre ce qui cloche.",
+      "explication": "« pirade » s'écrit « pirate » : on écrit « t », pas « d ».",
+      "verification": "Erreur classique t/d : pirate. Texte corrigé : Le pirate est sur la mer.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-22",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Quel mot est bien écrit ?",
+      "consigneOrale": "Quel mot est bien écrit ? Touche-le.",
+      "choix": [
+        "salade",
+        "salate",
+        "salabe"
+      ],
+      "reponse": "salade",
+      "indice": "Dis chaque mot doucement et regarde les lettres une par une.",
+      "explication": "Le mot s'écrit « salade » : sa-la-de.",
+      "verification": "salade = s-a-l-a-d-e ; « salate » (t) et « salabe » (b) sont faux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CP-FR-22",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Quel mot est bien écrit ?",
+      "consigneOrale": "Quel mot est bien écrit ? Touche-le.",
+      "enonce": "🐰",
+      "choix": [
+        "lapin",
+        "lapim",
+        "labin"
+      ],
+      "reponse": "lapin",
+      "indice": "Dis chaque mot doucement et regarde les lettres une par une.",
+      "explication": "Le mot s'écrit « lapin » : la-pin.",
+      "verification": "lapin = l-a-p-i-n ; image 🐰 = un lapin ; « lapim » (m) et « labin » (b) sont faux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-B-001",
+      "intensite": "bouillant",
+      "type": "dictee",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "domino",
+      "reponse": "domino",
+      "reponsesAcceptees": [
+        "domino"
+      ],
+      "indice": "Redis le mot doucement, morceau par morceau, et écris ce que tu entends.",
+      "explication": "Le mot « domino » s'écrit do-mi-no (mot de trois syllabes).",
+      "verification": "Encodage : domino = do-mi-no (mot de trois syllabes).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-B-002",
+      "intensite": "bouillant",
+      "type": "dictee",
+      "attendu": "CP-FR-22",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "lampe",
+      "reponse": "lampe",
+      "reponsesAcceptees": [
+        "lampe"
+      ],
+      "indice": "Redis le mot doucement, morceau par morceau, et écris ce que tu entends.",
+      "explication": "Le mot « lampe » s'écrit lam-pe.",
+      "verification": "Encodage : lampe = lam-pe. Devant « p », on écrit « am » avec un « m ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-B-003",
+      "intensite": "bouillant",
+      "type": "dictee",
+      "attendu": "CP-FR-22",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "jambe",
+      "reponse": "jambe",
+      "reponsesAcceptees": [
+        "jambe"
+      ],
+      "indice": "Redis le mot doucement, morceau par morceau, et écris ce que tu entends.",
+      "explication": "Le mot « jambe » s'écrit jam-be.",
+      "verification": "Encodage : jambe = jam-be. Devant « b », on écrit « m » : « am ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-B-004",
+      "intensite": "bouillant",
+      "type": "dictee",
+      "attendu": "CP-FR-22",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "pompier",
+      "reponse": "pompier",
+      "reponsesAcceptees": [
+        "pompier"
+      ],
+      "indice": "Redis le mot doucement, morceau par morceau, et écris ce que tu entends.",
+      "explication": "Le mot « pompier » s'écrit pom-pier.",
+      "verification": "Encodage : pompier = pom-pier. Devant « p », on écrit « m » : « om ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-B-005",
+      "intensite": "bouillant",
+      "type": "dictee",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "petit",
+      "reponse": "petit",
+      "reponsesAcceptees": [
+        "petit"
+      ],
+      "indice": "Pense au mot « petite » pour la fin du mot.",
+      "explication": "Le mot « petit » s'écrit pe-tit, avec un « t » muet à la fin.",
+      "verification": "Encodage : petit = pe-tit, avec un « t » muet à la fin. La lettre finale « t » est muette ; on l'entend dans « petite ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-B-006",
+      "intensite": "bouillant",
+      "type": "dictee",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "chat",
+      "reponse": "chat",
+      "reponsesAcceptees": [
+        "chat"
+      ],
+      "indice": "Pense à « chaton » pour savoir ce qu'il y a à la fin.",
+      "explication": "Le mot « chat » s'écrit chat, avec un « t » muet à la fin.",
+      "verification": "Encodage : chat = chat, avec un « t » muet à la fin. La lettre finale « t » est muette ; on l'entend dans « chaton ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-B-007",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Quelle lettre muette manque à la fin ?",
+      "consigneOrale": "Quelle lettre muette manque à la fin du mot ?",
+      "texte": "peti___",
+      "etiquettes": [
+        "t",
+        "d",
+        "s"
+      ],
+      "reponses": [
+        "t"
+      ],
+      "indice": "Pense au mot « petite » : quelle lettre entends-tu ?",
+      "explication": "On écrit « petit » : la lettre « t » est muette, on l'entend dans « petite ».",
+      "verification": "petit/petite : le t du féminin fait entendre le t muet du masculin.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-B-008",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-FR-22",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Quelle lettre manque ?",
+      "consigneOrale": "Quelle lettre manque dans le mot ?",
+      "texte": "la___pe",
+      "etiquettes": [
+        "m",
+        "n",
+        "b"
+      ],
+      "reponses": [
+        "m"
+      ],
+      "indice": "Regarde la lettre qui vient juste après le trou : c'est un p.",
+      "explication": "On écrit « lampe » : devant « p », on écrit « m ».",
+      "verification": "Règle : m devant m, b, p. lampe = l-a-m-p-e ; « lanpe » est faux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-B-009",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-FR-22",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Quelle lettre manque ?",
+      "consigneOrale": "Quelle lettre manque dans le mot ?",
+      "texte": "ja___be",
+      "etiquettes": [
+        "m",
+        "n",
+        "p"
+      ],
+      "reponses": [
+        "m"
+      ],
+      "indice": "Regarde la lettre qui vient juste après le trou : c'est un b.",
+      "explication": "On écrit « jambe » : devant « b », on écrit « m ».",
+      "verification": "Règle : m devant m, b, p. jambe = j-a-m-b-e ; « janbe » est faux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-B-010",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Quelle lettre muette manque à la fin ?",
+      "consigneOrale": "Quelle lettre muette manque à la fin du mot ?",
+      "texte": "lon___",
+      "etiquettes": [
+        "g",
+        "c",
+        "t"
+      ],
+      "reponses": [
+        "g"
+      ],
+      "indice": "Pense au mot « longue » : quelle lettre entends-tu à la fin ?",
+      "explication": "On écrit « long » : la lettre « g » est muette, on l'entend dans « longue ».",
+      "verification": "long/longue ; « lonc » et « lont » ne sont pas des mots.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-B-011",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Quelle lettre muette manque à la fin ?",
+      "consigneOrale": "Quelle lettre muette manque à la fin du mot ?",
+      "texte": "gro___",
+      "etiquettes": [
+        "s",
+        "t",
+        "d"
+      ],
+      "reponses": [
+        "s"
+      ],
+      "indice": "Pense au mot « grossir » : quelle lettre entends-tu ?",
+      "explication": "On écrit « gros » : la lettre « s » est muette, on l'entend dans « grossir ».",
+      "verification": "gros/grossir (exemple du programme, CP-FR-25) ; « grot » et « grod » ne sont pas des mots.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-B-012",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Écris le même mot, au masculin.",
+      "consigneOrale": "Une fille est grande. Un garçon est... Écris le même mot, au masculin.",
+      "enonce": "Une fille est grande. Un garçon est ___.",
+      "reponse": "grand",
+      "reponsesAcceptees": [
+        "grand"
+      ],
+      "clavier": "lettres",
+      "indice": "Enlève le « e » de « grande » : à la fin, il reste une lettre qu'on n'entend pas.",
+      "explication": "Le mot est « grand » : le « d » est muet, on l'entend dans « grande ».",
+      "verification": "grand/grande : le d du féminin fait entendre le d muet du masculin.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-B-013",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Écris le même mot, au masculin.",
+      "consigneOrale": "Une balle est ronde. Un ballon est... Écris le même mot, au masculin.",
+      "enonce": "Une balle est ronde. Un ballon est ___.",
+      "reponse": "rond",
+      "reponsesAcceptees": [
+        "rond"
+      ],
+      "clavier": "lettres",
+      "indice": "Enlève le « e » de « ronde » : à la fin, il reste une lettre qu'on n'entend pas.",
+      "explication": "Le mot est « rond » : le « d » est muet, on l'entend dans « ronde ».",
+      "verification": "rond/ronde : même règle que grand/grande.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-B-014",
+      "intensite": "bouillant",
+      "type": "corriger",
+      "attendu": "CP-FR-22",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Touche le mot mal écrit. Choisis la bonne écriture.",
+      "consigneOrale": "Écoute la phrase. Touche le mot qui est mal écrit. Puis choisis comment il s'écrit.",
+      "texte": "Papa allume la lanpe.",
+      "fautes": [
+        {
+          "faux": "lanpe",
+          "correct": "lampe",
+          "choix": [
+            "lampe",
+            "lampbe",
+            "labpe"
+          ]
+        }
+      ],
+      "indice": "Relis chaque mot : un seul est mal écrit. Dis-le doucement pour entendre ce qui cloche.",
+      "explication": "« lanpe » s'écrit « lampe » : devant « p », on écrit « m ».",
+      "verification": "Règle m devant m, b, p. Texte corrigé : Papa allume la lampe.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-B-015",
+      "intensite": "bouillant",
+      "type": "corriger",
+      "attendu": "CP-FR-22",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Touche le mot mal écrit. Choisis la bonne écriture.",
+      "consigneOrale": "Écoute la phrase. Touche le mot qui est mal écrit. Puis choisis comment il s'écrit.",
+      "texte": "Je lave ma janbe.",
+      "fautes": [
+        {
+          "faux": "janbe",
+          "correct": "jambe",
+          "choix": [
+            "jambe",
+            "jamme",
+            "jabe"
+          ]
+        }
+      ],
+      "indice": "Relis chaque mot : un seul est mal écrit. Dis-le doucement pour entendre ce qui cloche.",
+      "explication": "« janbe » s'écrit « jambe » : devant « b », on écrit « m ».",
+      "verification": "Règle m devant m, b, p. Texte corrigé : Je lave ma jambe.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-B-016",
+      "intensite": "bouillant",
+      "type": "corriger",
+      "attendu": "CP-FR-22",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Touche le mot mal écrit. Choisis la bonne écriture.",
+      "consigneOrale": "Écoute la phrase. Touche le mot qui est mal écrit. Puis choisis comment il s'écrit.",
+      "texte": "Le pompié passe vite.",
+      "fautes": [
+        {
+          "faux": "pompié",
+          "correct": "pompier",
+          "choix": [
+            "pompier",
+            "pomprier",
+            "pomier"
+          ]
+        }
+      ],
+      "indice": "Relis chaque mot : un seul est mal écrit. Dis-le doucement pour entendre ce qui cloche.",
+      "explication": "« pompié » s'écrit « pompier » : il y a un « r » à la fin.",
+      "verification": "pompier = p-o-m-p-i-e-r. Texte corrigé : Le pompier passe vite.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-B-017",
+      "intensite": "bouillant",
+      "type": "corriger",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Touche le mot mal écrit. Choisis la bonne écriture.",
+      "consigneOrale": "Écoute la phrase. Touche le mot qui est mal écrit. Puis choisis comment il s'écrit.",
+      "texte": "Mon frère est gro.",
+      "fautes": [
+        {
+          "faux": "gro",
+          "correct": "gros",
+          "choix": [
+            "gros",
+            "grot",
+            "grod"
+          ]
+        }
+      ],
+      "indice": "Pense au mot « grossir » pour la fin du mot.",
+      "explication": "« gro » s'écrit « gros » : le « s » final est muet, on l'entend dans « grossir ».",
+      "verification": "gros/grossir (programme, CP-FR-25). Texte corrigé : Mon frère est gros.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-B-018",
+      "intensite": "bouillant",
+      "type": "corriger",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder »",
+      "consigne": "Touche le mot mal écrit. Choisis la bonne écriture.",
+      "consigneOrale": "Écoute la phrase. Touche le mot qui est mal écrit. Puis choisis comment il s'écrit.",
+      "texte": "Le domimo est sur la table.",
+      "fautes": [
+        {
+          "faux": "domimo",
+          "correct": "domino",
+          "choix": [
+            "domino",
+            "domido",
+            "dominoo"
+          ]
+        }
+      ],
+      "indice": "Relis chaque mot : un seul est mal écrit. Dis-le doucement pour entendre ce qui cloche.",
+      "explication": "« domimo » s'écrit « domino » : do-mi-no, avec un « n » à la fin.",
+      "verification": "domino = d-o-m-i-n-o. Texte corrigé : Le domino est sur la table.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-B-019",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-FR-22",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Quel mot est bien écrit ?",
+      "consigneOrale": "Quel mot est bien écrit ? Touche-le.",
+      "choix": [
+        "tombe",
+        "tonbe",
+        "tobme"
+      ],
+      "reponse": "tombe",
+      "indice": "Dis chaque mot doucement et regarde les lettres une par une.",
+      "explication": "Le mot s'écrit « tombe » : devant « b », on écrit « m ».",
+      "verification": "Règle m devant m, b, p. tombe = t-o-m-b-e.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CP-FR-22",
+      "source": "Programme de français du cycle 2 (CP), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Orthographe lexicale »",
+      "consigne": "Quel mot est bien écrit ?",
+      "consigneOrale": "Quel mot est bien écrit ? Touche-le.",
+      "choix": [
+        "chambre",
+        "chanbre",
+        "chabre"
+      ],
+      "reponse": "chambre",
+      "indice": "Dis chaque mot doucement et regarde les lettres une par une.",
+      "explication": "Le mot s'écrit « chambre » : devant « b », on écrit « m ».",
+      "verification": "Règle m devant m, b, p. chambre = ch-a-m-b-r-e.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-F-001",
+      "intensite": "feu",
+      "type": "dictee",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder » : notion de CE1 qui prolonge CP-FR-13",
+      "notionSuperieure": "CE1",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "montagne",
+      "reponse": "montagne",
+      "reponsesAcceptees": [
+        "montagne"
+      ],
+      "indice": "Redis le mot doucement, morceau par morceau, et écris ce que tu entends.",
+      "explication": "Le mot « montagne » s'écrit mon-ta-gne (on écrit « gn » comme dans « montagne »).",
+      "verification": "Encodage : montagne = mon-ta-gne (on écrit « gn » comme dans « montagne »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-F-002",
+      "intensite": "feu",
+      "type": "dictee",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder » : notion de CE1 qui prolonge CP-FR-13",
+      "notionSuperieure": "CE1",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "ligne",
+      "reponse": "ligne",
+      "reponsesAcceptees": [
+        "ligne"
+      ],
+      "indice": "Redis le mot doucement, morceau par morceau, et écris ce que tu entends.",
+      "explication": "Le mot « ligne » s'écrit li-gne (on écrit « gn » comme dans « montagne »).",
+      "verification": "Encodage : ligne = li-gne (on écrit « gn » comme dans « montagne »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-F-003",
+      "intensite": "feu",
+      "type": "dictee",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder » : notion de CE1 qui prolonge CP-FR-13",
+      "notionSuperieure": "CE1",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "fille",
+      "reponse": "fille",
+      "reponsesAcceptees": [
+        "fille"
+      ],
+      "indice": "Redis le mot doucement, morceau par morceau, et écris ce que tu entends.",
+      "explication": "Le mot « fille » s'écrit fi-lle (on écrit « ill » comme dans « fille »).",
+      "verification": "Encodage : fille = fi-lle (on écrit « ill » comme dans « fille »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-F-004",
+      "intensite": "feu",
+      "type": "dictee",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder » : notion de CE1 qui prolonge CP-FR-13",
+      "notionSuperieure": "CE1",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "loin",
+      "reponse": "loin",
+      "reponsesAcceptees": [
+        "loin"
+      ],
+      "indice": "Redis le mot doucement, morceau par morceau, et écris ce que tu entends.",
+      "explication": "Le mot « loin » s'écrit loin (on écrit « oin » comme dans « loin »).",
+      "verification": "Encodage : loin = loin (on écrit « oin » comme dans « loin »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-F-005",
+      "intensite": "feu",
+      "type": "dictee",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder » : notion de CE1 qui prolonge CP-FR-13",
+      "notionSuperieure": "CE1",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "plein",
+      "reponse": "plein",
+      "reponsesAcceptees": [
+        "plein"
+      ],
+      "indice": "Redis le mot doucement, morceau par morceau, et écris ce que tu entends.",
+      "explication": "Le mot « plein » s'écrit plein (on écrit « ein » comme dans « plein »).",
+      "verification": "Encodage : plein = plein (on écrit « ein » comme dans « plein »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-F-006",
+      "intensite": "feu",
+      "type": "dictee",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder » : notion de CE1 qui prolonge CP-FR-13",
+      "notionSuperieure": "CE1",
+      "consigne": "Écoute le mot. Écris-le.",
+      "consigneOrale": "Écoute bien le mot, puis écris-le avec les lettres.",
+      "motDicte": "champignon",
+      "reponse": "champignon",
+      "reponsesAcceptees": [
+        "champignon"
+      ],
+      "indice": "Redis le mot doucement, morceau par morceau, et écris ce que tu entends.",
+      "explication": "Le mot « champignon » s'écrit cham-pi-gnon (« m » devant « p », « gn » et « on »).",
+      "verification": "Encodage : champignon = cham-pi-gnon (« m » devant « p », « gn » et « on »).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-F-007",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder » : notion de CE1 qui prolonge CP-FR-13",
+      "notionSuperieure": "CE1",
+      "consigne": "Quelles lettres manquent ?",
+      "consigneOrale": "Quelles lettres manquent dans le mot ?",
+      "texte": "monta___e",
+      "etiquettes": [
+        "gn",
+        "ng",
+        "nn"
+      ],
+      "reponses": [
+        "gn"
+      ],
+      "indice": "Dis le mot et écoute le son avant le « e » final.",
+      "explication": "On écrit « montagne » : on écrit « gn » comme dans « montagne ».",
+      "verification": "montagne = m-o-n-t-a-gn-e ; « montanne » et « montagge » ne sont pas des mots.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-F-008",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder » : notion de CE1 qui prolonge CP-FR-13",
+      "notionSuperieure": "CE1",
+      "consigne": "Quelles lettres manquent ?",
+      "consigneOrale": "Le contraire de garçon. Quelles lettres manquent dans le mot ?",
+      "texte": "f___e",
+      "etiquettes": [
+        "ill",
+        "ail",
+        "eil"
+      ],
+      "reponses": [
+        "ill"
+      ],
+      "indice": "Pense au contraire de « garçon » : quel son entends-tu au milieu ?",
+      "explication": "On écrit « fille » : on écrit « ill » comme dans « fille ».",
+      "verification": "fille = f-ill-e ; « faile » et « feile » ne sont pas des mots.",
+      "statut": "relu",
+      "enonce": "Le contraire de « garçon »."
+    },
+    {
+      "id": "CP-FR-P03-F-009",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder » : notion de CE1 qui prolonge CP-FR-13",
+      "notionSuperieure": "CE1",
+      "consigne": "Quelles lettres manquent ?",
+      "consigneOrale": "Le contraire de près. Quelles lettres manquent dans le mot ?",
+      "enonce": "Le contraire de « près ».",
+      "texte": "l___",
+      "etiquettes": [
+        "oin",
+        "ein",
+        "ain"
+      ],
+      "reponses": [
+        "oin"
+      ],
+      "indice": "Cherche le mot qui veut dire « pas près » : écoute le son à la fin.",
+      "explication": "Le contraire de « près » est « loin » : on écrit « oin » comme dans « loin ».",
+      "verification": "loin = l-oin ; « lein » et « lain » ne sont pas des mots.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-F-010",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder » : notion de CE1 qui prolonge CP-FR-13",
+      "notionSuperieure": "CE1",
+      "consigne": "Quelles lettres manquent ?",
+      "consigneOrale": "Le contraire de vide. Quelles lettres manquent dans le mot ?",
+      "enonce": "Le contraire de « vide ».",
+      "texte": "pl___",
+      "etiquettes": [
+        "ein",
+        "oin",
+        "en"
+      ],
+      "reponses": [
+        "ein"
+      ],
+      "indice": "Cherche le mot qui veut dire « pas vide » : écoute le son à la fin.",
+      "explication": "Le contraire de « vide » est « plein » : on écrit « ein » comme dans « plein ».",
+      "verification": "plein = pl-ein ; « plen » et « ploin » ne sont pas des mots.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-F-011",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder » : notion de CE1 qui prolonge CP-FR-13",
+      "notionSuperieure": "CE1",
+      "consigne": "Quelles lettres manquent ?",
+      "consigneOrale": "On la trace avec une règle. Quelles lettres manquent dans le mot ?",
+      "enonce": "On la trace avec une règle.",
+      "texte": "li___e",
+      "etiquettes": [
+        "gn",
+        "nn",
+        "gg"
+      ],
+      "reponses": [
+        "gn"
+      ],
+      "indice": "Dis le mot et écoute le son avant le « e » final.",
+      "explication": "On écrit « ligne » : on écrit « gn » comme dans « montagne ».",
+      "verification": "ligne = l-i-gn-e ; « linne » et « ligge » ne sont pas des mots.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-F-012",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder » : notion de CE1 qui prolonge CP-FR-13",
+      "notionSuperieure": "CE1",
+      "consigne": "Écris le même mot, au masculin.",
+      "consigneOrale": "Une robe blanche. Un mur... Écris le même mot, au masculin.",
+      "enonce": "Une robe blanche. Un mur ___.",
+      "reponse": "blanc",
+      "reponsesAcceptees": [
+        "blanc"
+      ],
+      "clavier": "lettres",
+      "indice": "Enlève « che » de « blanche » : à la fin du mot qui reste, il y a une lettre qu'on n'entend pas.",
+      "explication": "Le mot est « blanc » : le « c » est muet, on l'entend dans « blanche ».",
+      "verification": "blanc/blanche (exemple du programme de CE1).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-F-013",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder » : notion de CE1 qui prolonge CP-FR-13",
+      "notionSuperieure": "CE1",
+      "consigne": "Écris le mot de la famille de « sanguin ».",
+      "consigneOrale": "Le médecin prend ton... Écris le mot de la même famille que sanguin.",
+      "enonce": "Le médecin prend ton ___. Le mot « sanguin » est de la même famille.",
+      "reponse": "sang",
+      "reponsesAcceptees": [
+        "sang"
+      ],
+      "clavier": "lettres",
+      "indice": "C'est le liquide rouge qui coule dans ton corps.",
+      "explication": "Le mot est « sang » : le « g » est muet, on l'entend dans « sanguin ».",
+      "verification": "sang/sanguin (exemple du programme de CE1).",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-F-014",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder » : notion de CE1 qui prolonge CP-FR-13",
+      "notionSuperieure": "CE1",
+      "consigne": "Écris le même mot, au masculin.",
+      "consigneOrale": "Une glace est froide. Un glaçon est... Écris le même mot, au masculin.",
+      "enonce": "Une glace est froide. Un glaçon est ___.",
+      "reponse": "froid",
+      "reponsesAcceptees": [
+        "froid"
+      ],
+      "clavier": "lettres",
+      "indice": "Enlève le « e » de « froide » : à la fin, il reste une lettre qu'on n'entend pas.",
+      "explication": "Le mot est « froid » : le « d » est muet, on l'entend dans « froide ».",
+      "verification": "froid/froide : même règle que blanc/blanche.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-F-015",
+      "intensite": "feu",
+      "type": "corriger",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder » : notion de CE1 qui prolonge CP-FR-13",
+      "notionSuperieure": "CE1",
+      "consigne": "Touche le mot mal écrit. Choisis la bonne écriture.",
+      "consigneOrale": "Écoute la phrase. Touche le mot qui est mal écrit. Puis choisis comment il s'écrit.",
+      "texte": "La montane est très haute.",
+      "fautes": [
+        {
+          "faux": "montane",
+          "correct": "montagne",
+          "choix": [
+            "montagne",
+            "montange",
+            "montaigne"
+          ]
+        }
+      ],
+      "indice": "Relis chaque mot : un seul est mal écrit. Dis-le doucement pour entendre ce qui cloche.",
+      "explication": "« montane » s'écrit « montagne » : on écrit « gn » comme dans « montagne ».",
+      "verification": "montagne = mon-ta-gne. Texte corrigé : La montagne est très haute.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-F-016",
+      "intensite": "feu",
+      "type": "corriger",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder » : notion de CE1 qui prolonge CP-FR-13",
+      "notionSuperieure": "CE1",
+      "consigne": "Touche le mot mal écrit. Choisis la bonne écriture.",
+      "consigneOrale": "Écoute la phrase. Touche le mot qui est mal écrit. Puis choisis comment il s'écrit.",
+      "texte": "Je trace une linne avec une règle.",
+      "fautes": [
+        {
+          "faux": "linne",
+          "correct": "ligne",
+          "choix": [
+            "ligne",
+            "lingne",
+            "lignne"
+          ]
+        }
+      ],
+      "indice": "Relis chaque mot : un seul est mal écrit. Dis-le doucement pour entendre ce qui cloche.",
+      "explication": "« linne » s'écrit « ligne » : on écrit « gn » comme dans « montagne ».",
+      "verification": "ligne = li-gne. Texte corrigé : Je trace une ligne avec une règle.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-F-017",
+      "intensite": "feu",
+      "type": "corriger",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder » : notion de CE1 qui prolonge CP-FR-13",
+      "notionSuperieure": "CE1",
+      "consigne": "Touche le mot mal écrit. Choisis la bonne écriture.",
+      "consigneOrale": "Écoute la phrase. Touche le mot qui est mal écrit. Puis choisis comment il s'écrit.",
+      "texte": "Cette fiye joue dehors.",
+      "fautes": [
+        {
+          "faux": "fiye",
+          "correct": "fille",
+          "choix": [
+            "fille",
+            "filie",
+            "fiile"
+          ]
+        }
+      ],
+      "indice": "Relis chaque mot : un seul est mal écrit. Dis-le doucement pour entendre ce qui cloche.",
+      "explication": "« fiye » s'écrit « fille » : on écrit « ill » comme dans « fille ».",
+      "verification": "fille = f-ill-e. Texte corrigé : Cette fille joue dehors.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-F-018",
+      "intensite": "feu",
+      "type": "corriger",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder » : notion de CE1 qui prolonge CP-FR-13",
+      "notionSuperieure": "CE1",
+      "consigne": "Touche le mot mal écrit. Choisis la bonne écriture.",
+      "consigneOrale": "Écoute la phrase. Touche le mot qui est mal écrit. Puis choisis comment il s'écrit.",
+      "texte": "Le verre est plin.",
+      "fautes": [
+        {
+          "faux": "plin",
+          "correct": "plein",
+          "choix": [
+            "plein",
+            "pleun",
+            "plien"
+          ]
+        }
+      ],
+      "indice": "Relis chaque mot : un seul est mal écrit. Dis-le doucement pour entendre ce qui cloche.",
+      "explication": "« plin » s'écrit « plein » : on écrit « ein » comme dans « plein ».",
+      "verification": "plein = pl-ein. Texte corrigé : Le verre est plein.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder » : notion de CE1 qui prolonge CP-FR-13",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel mot est bien écrit ?",
+      "consigneOrale": "Quel mot est bien écrit ? Touche-le.",
+      "choix": [
+        "champignon",
+        "champinion",
+        "chanpignon"
+      ],
+      "reponse": "champignon",
+      "indice": "Dis chaque mot doucement et regarde les lettres une par une.",
+      "explication": "Le mot s'écrit « champignon » : « m » devant « p » et « gn » avant « on ».",
+      "verification": "champignon = ch-am-p-i-gn-on.",
+      "statut": "relu"
+    },
+    {
+      "id": "CP-FR-P03-F-020",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CP-FR-13",
+      "source": "Programme de français du cycle 2 (CE1), arrêté du 22 oct. 2024, BO n° 41 du 31 oct. 2024 (NOR MENE2415135A), annexe « Écriture — encoder » : notion de CE1 qui prolonge CP-FR-13",
+      "notionSuperieure": "CE1",
+      "consigne": "Quel mot est bien écrit ?",
+      "consigneOrale": "Quel mot est bien écrit ? Touche-le.",
+      "choix": [
+        "araignée",
+        "aregnée",
+        "araniée"
+      ],
+      "reponse": "araignée",
+      "indice": "Dis chaque mot doucement et regarde les lettres une par une.",
+      "explication": "Le mot s'écrit « araignée » : on écrit « ai », puis « gn ».",
+      "verification": "araignée = a-r-ai-gn-é-e.",
+      "statut": "relu"
+    }
+  ]
+}

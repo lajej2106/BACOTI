@@ -1,0 +1,1266 @@
+{
+  "plateau": {
+    "id": "cm2-maths-grands-nombres",
+    "titre": "Grands nombres",
+    "niveau": "cm2",
+    "matiere": "maths",
+    "attendus": [
+      "CM2-MA-01",
+      "CM2-MA-02",
+      "CM2-MA-03",
+      "CM2-MA-04",
+      "CM2-MA-05",
+      "CM2-MA-06"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-MA-P01-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-02",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne écriture en chiffres.",
+      "enonce": "trois cent quarante-deux mille cinq cent seize",
+      "choix": [
+        "342 516",
+        "342 000 516",
+        "324 516",
+        "300 042 516"
+      ],
+      "reponse": "342 516",
+      "indice": "Écris d'abord la classe des mille (trois cent quarante-deux), puis celle des unités (cinq cent seize).",
+      "explication": [
+        "« Trois cent quarante-deux mille » : 342 dans la classe des mille.",
+        "« Cinq cent seize » : 516 dans la classe des unités.",
+        "Ensemble : 342 516."
+      ],
+      "verification": "342 × 1 000 + 516 = 342 516 ; 6 chiffres. 342 000 516 a 9 chiffres (des zéros en trop).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-02",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne écriture en chiffres.",
+      "enonce": "deux millions quarante mille",
+      "choix": [
+        "2 040 000",
+        "240 000",
+        "2 000 040 000",
+        "2 400 000"
+      ],
+      "reponse": "2 040 000",
+      "indice": "Les millions d'abord, puis les mille. Il n'y a ni centaines ni dizaines ni unités.",
+      "explication": [
+        "2 millions : 2 000 000.",
+        "40 mille : 40 000.",
+        "2 000 000 + 40 000 = 2 040 000."
+      ],
+      "verification": "2 000 000 + 40 000 = 2 040 000 (7 chiffres, groupés 2 | 040 | 000).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-N-003",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-02",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris ce nombre en chiffres.",
+      "enonce": "sept cent huit mille trois cents",
+      "indice": "Dans « sept cent huit mille », il y a 7 centaines, 0 dizaine et 8 unités de mille.",
+      "explication": [
+        "« Sept cent huit mille » : 708 000.",
+        "« Trois cents » : 300.",
+        "708 000 + 300 = 708 300."
+      ],
+      "verification": "708 000 + 300 = 708 300.",
+      "reponse": "708300",
+      "reponsesAcceptees": [
+        "708300"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-N-004",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-02",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris ce nombre en chiffres.",
+      "enonce": "cinq millions trois cent mille",
+      "indice": "Cinq millions, puis trois cent mille : place chaque morceau dans sa classe.",
+      "explication": [
+        "5 millions : 5 000 000.",
+        "300 mille : 300 000.",
+        "5 000 000 + 300 000 = 5 300 000."
+      ],
+      "verification": "5 000 000 + 300 000 = 5 300 000.",
+      "reponse": "5300000",
+      "reponsesAcceptees": [
+        "5300000"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-N-005",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-02",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "4 060 000 se lit « quatre millions soixante mille ».",
+      "reponse": true,
+      "indice": "Sépare le nombre en classes : 4 | 060 | 000.",
+      "explication": "Vrai : 4 millions et 060 mille, c'est-à-dire soixante mille.",
+      "verification": "4 000 000 + 60 000 = 4 060 000.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-N-006",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-02",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« trois cent mille quarante » s'écrit 300 400.",
+      "reponse": false,
+      "indice": "Combien de chiffres faut-il pour « quarante » dans la classe des unités ? Quelles places restent vides ?",
+      "explication": "Faux : trois cent mille = 300 000, quarante = 40. Ensemble : 300 040 (et non 300 400, qui se lit « trois cent mille quatre cents »).",
+      "verification": "300 000 + 40 = 300 040.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-04",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis le bon chiffre.",
+      "enonce": "Dans 5 273 614, quel est le chiffre des centaines de mille ?",
+      "choix": [
+        "2",
+        "5",
+        "7",
+        "3"
+      ],
+      "reponse": "2",
+      "indice": "Les centaines de mille sont le premier chiffre de la classe des mille.",
+      "explication": "Dans 5 273 614 : 5 millions, 2 centaines de mille, 7 dizaines de mille, 3 milliers, 6 centaines, 1 dizaine, 4 unités.",
+      "verification": "Chiffres de gauche à droite : 5 (millions), 2 (centaines de mille), 7, 3, 6, 1, 4.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-N-008",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-04",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Que vaut ce chiffre ?",
+      "enonce": "Dans 48 306 129, que vaut le chiffre 8 ?",
+      "choix": [
+        "8 000 000",
+        "800 000",
+        "80 000 000",
+        "8 000"
+      ],
+      "reponse": "8 000 000",
+      "indice": "Repère la place du 8 : 48 306 129 a 8 chiffres, le premier est à gauche.",
+      "explication": "Dans 48 306 129, le 4 est le chiffre des dizaines de millions et le 8 celui des millions : il vaut 8 000 000.",
+      "verification": "48 306 129 = 40 000 000 + 8 000 000 + 300 000 + 6 000 + 100 + 20 + 9.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-04",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le chiffre demandé.",
+      "enonce": "Dans 6 150 427, quel est le chiffre des dizaines de mille ?",
+      "indice": "Les dizaines de mille sont le deuxième chiffre de la classe des mille (150).",
+      "explication": "Dans 6 150 427 : 6 millions, 1 centaine de mille, 5 dizaines de mille, 0 millier, 4 centaines, 2 dizaines, 7 unités.",
+      "verification": "Classe des mille : 150 = 1 centaine, 5 dizaines, 0 unité de mille ; le chiffre cherché est 5.",
+      "reponse": "5",
+      "reponsesAcceptees": [
+        "5"
+      ],
+      "clavier": "chiffres",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-N-010",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-01",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le nombre.",
+      "enonce": "Combien y a-t-il de dizaines de mille dans 380 000 ?",
+      "indice": "Une dizaine de mille, c'est 10 000. Combien de fois 10 000 dans 380 000 ?",
+      "explication": "380 000 = 38 × 10 000 : il y a 38 dizaines de mille.",
+      "verification": "38 × 10 000 = 380 000.",
+      "reponse": "38",
+      "reponsesAcceptees": [
+        "38"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-N-011",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-MA-01",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Complète avec les bonnes étiquettes.",
+      "texte": "1 dizaine de mille = ___ milliers et 1 centaine de mille = ___ milliers.",
+      "etiquettes": [
+        "10",
+        "100",
+        "1 000",
+        "1"
+      ],
+      "reponses": [
+        "10",
+        "100"
+      ],
+      "indice": "Un millier, c'est 1 000. Combien de fois 1 000 dans 10 000, puis dans 100 000 ?",
+      "explication": [
+        "10 000 = 10 × 1 000, donc 1 dizaine de mille = 10 milliers.",
+        "100 000 = 100 × 1 000, donc 1 centaine de mille = 100 milliers."
+      ],
+      "verification": "10 × 1 000 = 10 000 ; 100 × 1 000 = 100 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-N-012",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-02",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le nombre.",
+      "enonce": "Quel nombre vient juste avant 600 000 ?",
+      "indice": "Pour reculer d'un cran depuis 600 000, enlève 1 : les zéros changent.",
+      "explication": "600 000 − 1 = 599 999.",
+      "verification": "599 999 + 1 = 600 000.",
+      "reponse": "599999",
+      "reponsesAcceptees": [
+        "599999"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-N-013",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-MA-03",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Relie chaque décomposition au nombre.",
+      "paires": [
+        [
+          "5 000 000 + 60 000 + 800",
+          "5 060 800"
+        ],
+        [
+          "3 centaines de mille + 4 milliers",
+          "304 000"
+        ],
+        [
+          "70 000 + 9 000 + 20",
+          "79 020"
+        ],
+        [
+          "2 millions + 5 centaines",
+          "2 000 500"
+        ]
+      ],
+      "indice": "Pour chaque décomposition, écris le nombre classe par classe.",
+      "explication": "On additionne les morceaux : chaque morceau garde sa place et les places vides se remplissent de zéros.",
+      "verification": "5 000 000 + 60 000 + 800 = 5 060 800 ; 300 000 + 4 000 = 304 000 ; 70 000 + 9 000 + 20 = 79 020 ; 2 000 000 + 500 = 2 000 500.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-N-014",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-03",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne décomposition.",
+      "enonce": "Quelle décomposition est égale à 82 640 ?",
+      "choix": [
+        "8 × 10 000 + 2 × 1 000 + 6 × 100 + 4 × 10",
+        "8 × 10 000 + 2 × 100 + 6 × 10 + 4",
+        "8 × 1 000 + 2 × 100 + 6 × 10 + 4",
+        "8 × 100 000 + 2 × 10 000 + 6 × 1 000 + 4 × 100"
+      ],
+      "reponse": "8 × 10 000 + 2 × 1 000 + 6 × 100 + 4 × 10",
+      "indice": "82 640 a 5 chiffres : le 8 est le chiffre des dizaines de mille.",
+      "explication": [
+        "8 dizaines de mille : 80 000.",
+        "2 milliers : 2 000 ; 6 centaines : 600 ; 4 dizaines : 40.",
+        "80 000 + 2 000 + 600 + 40 = 82 640."
+      ],
+      "verification": "80 000 + 2 000 + 600 + 40 = 82 640 ; les autres donnent 80 264, 8 264 et 826 400.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-N-015",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-MA-03",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le nombre.",
+      "enonce": "4 centaines de mille + 7 milliers + 3 dizaines = ?",
+      "indice": "Place chaque morceau : centaines de mille, milliers, dizaines. Les places vides sont des zéros.",
+      "explication": [
+        "400 000 + 7 000 + 30.",
+        "Les dizaines de mille, les centaines et les unités sont vides : 407 030."
+      ],
+      "verification": "400 000 + 7 000 + 30 = 407 030.",
+      "reponse": "407030",
+      "reponsesAcceptees": [
+        "407030"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-N-016",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-03",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "3 450 000 = 345 dizaines de mille.",
+      "reponse": true,
+      "indice": "Une dizaine de mille vaut 10 000. Divise 3 450 000 par 10 000.",
+      "explication": "Vrai : 3 450 000 ÷ 10 000 = 345.",
+      "verification": "345 × 10 000 = 3 450 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-N-017",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-MA-05",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Range du plus petit au plus grand.",
+      "ordre": [
+        "45 038",
+        "45 308",
+        "450 308",
+        "453 080"
+      ],
+      "indice": "Compte d'abord les chiffres : le plus court est le plus petit. Puis compare de gauche à droite.",
+      "explication": "45 038 et 45 308 ont 5 chiffres : 45 038 < 45 308 car 0 centaine < 3 centaines. 450 308 et 453 080 ont 6 chiffres : 450 mille < 453 mille.",
+      "verification": "45 038 < 45 308 < 450 308 < 453 080.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-N-018",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-MA-05",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Range du plus grand au plus petit.",
+      "ordre": [
+        "8 040 000",
+        "8 004 000",
+        "840 000",
+        "804 000"
+      ],
+      "indice": "Les nombres à 7 chiffres sont plus grands que ceux à 6 chiffres. Compare ensuite de gauche à droite.",
+      "explication": "8 040 000 et 8 004 000 ont 7 chiffres : 8 040 000 > 8 004 000 (40 mille > 4 mille). 840 000 et 804 000 ont 6 chiffres : 840 000 > 804 000.",
+      "verification": "8 040 000 > 8 004 000 > 840 000 > 804 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-06",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Lis la demi-droite graduée.",
+      "enonce": "Sur une demi-droite graduée de 1 000 en 1 000, un point est placé 6 graduations après 20 000. Quel nombre repère-t-il ?",
+      "choix": [
+        "26 000",
+        "20 006",
+        "206 000",
+        "21 000"
+      ],
+      "reponse": "26 000",
+      "indice": "Chaque graduation ajoute 1 000. Fais le saut 6 fois.",
+      "explication": "6 graduations × 1 000 = 6 000 ; 20 000 + 6 000 = 26 000.",
+      "verification": "20 000 + 6 × 1 000 = 26 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-MA-06",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025",
+      "consigne": "Lis la demi-droite graduée.",
+      "enonce": "Sur une demi-droite graduée de 100 000 en 100 000, le point A est exactement au milieu entre 400 000 et 500 000. Quel nombre repère A ?",
+      "choix": [
+        "450 000",
+        "405 000",
+        "4 500 000",
+        "460 000"
+      ],
+      "reponse": "450 000",
+      "indice": "Le milieu est à moitié chemin : quel est l'écart entre 400 000 et 500 000 ? Prends-en la moitié.",
+      "explication": "500 000 − 400 000 = 100 000 ; la moitié est 50 000 ; 400 000 + 50 000 = 450 000.",
+      "verification": "(400 000 + 500 000) ÷ 2 = 450 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-03",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 1)",
+      "consigne": "Écris le nombre en chiffres.",
+      "enonce": "32 centaines de mille + 21 dizaines de mille + 15 milliers = ?",
+      "indice": "Calcule chaque morceau en chiffres, puis additionne.",
+      "explication": [
+        "32 centaines de mille = 3 200 000.",
+        "21 dizaines de mille = 210 000.",
+        "15 milliers = 15 000.",
+        "3 200 000 + 210 000 + 15 000 = 3 425 000."
+      ],
+      "verification": "3 200 000 + 210 000 = 3 410 000 ; 3 410 000 + 15 000 = 3 425 000.",
+      "reponse": "3425000",
+      "reponsesAcceptees": [
+        "3425000"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-03",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 1)",
+      "consigne": "Choisis le bon nombre.",
+      "enonce": "45 dizaines de mille + 8 milliers + 60 centaines = ?",
+      "choix": [
+        "464 000",
+        "458 600",
+        "458 060",
+        "4 586 000"
+      ],
+      "reponse": "464 000",
+      "indice": "Transforme chaque morceau en nombre : une dizaine de mille vaut 10 000, une centaine vaut 100.",
+      "explication": [
+        "45 dizaines de mille = 450 000.",
+        "8 milliers = 8 000.",
+        "60 centaines = 6 000.",
+        "450 000 + 8 000 + 6 000 = 464 000."
+      ],
+      "verification": "45 × 10 000 = 450 000 ; 60 × 100 = 6 000 ; 450 000 + 8 000 + 6 000 = 464 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-04",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 1)",
+      "consigne": "Écris le nombre.",
+      "enonce": "Combien y a-t-il de milliers dans 3 425 000 ?",
+      "indice": "Un millier vaut 1 000. Combien de fois 1 000 dans 3 425 000 ?",
+      "explication": "3 425 000 = 3 425 × 1 000 : il y a 3 425 milliers (le chiffre des milliers, lui, est 5).",
+      "verification": "3 425 × 1 000 = 3 425 000.",
+      "reponse": "3425",
+      "reponsesAcceptees": [
+        "3425"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-B-004",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-04",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 1)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans 3 425 000, le chiffre des milliers est 5 et le nombre de milliers est 3 425.",
+      "reponse": true,
+      "indice": "Distingue « le chiffre » (un seul chiffre à une place) et « le nombre » (combien en tout).",
+      "explication": "Vrai : le chiffre à la place des milliers est 5 ; en tout, 3 425 000 contient 3 425 milliers.",
+      "verification": "3 425 000 = 3 425 × 1 000 ; dans 3 | 425 | 000, le dernier chiffre de la classe des mille est 5.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-B-005",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-04",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 1)",
+      "consigne": "Que vaut ce chiffre ?",
+      "enonce": "Dans 90 806 070, que vaut le chiffre 6 ?",
+      "choix": [
+        "6 000",
+        "600",
+        "60 000",
+        "600 000"
+      ],
+      "reponse": "6 000",
+      "indice": "Découpe en classes : 90 | 806 | 070. Dans quelle classe est le 6 ?",
+      "explication": "Le 6 est le dernier chiffre de la classe des mille (806) : c'est le chiffre des milliers, il vaut 6 000.",
+      "verification": "90 806 070 = 90 000 000 + 800 000 + 6 000 + 70.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-02",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 1)",
+      "consigne": "Écris ce nombre en chiffres.",
+      "enonce": "quarante millions six cent mille trois",
+      "indice": "Trois classes à remplir : millions, mille, unités. Quelles places restent vides ?",
+      "explication": [
+        "Quarante millions : 40 000 000.",
+        "Six cent mille : 600 000.",
+        "Trois : 3.",
+        "40 000 000 + 600 000 + 3 = 40 600 003."
+      ],
+      "verification": "40 000 000 + 600 000 + 3 = 40 600 003 (8 chiffres).",
+      "reponse": "40600003",
+      "reponsesAcceptees": [
+        "40600003"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-02",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 1)",
+      "consigne": "Écris ce nombre en chiffres.",
+      "enonce": "cent huit millions cent huit",
+      "indice": "Le mot « mille » n'est pas dit : la classe des mille est vide.",
+      "explication": [
+        "Cent huit millions : 108 000 000.",
+        "Cent huit : 108.",
+        "Aucun « mille » : 108 000 108."
+      ],
+      "verification": "108 000 000 + 108 = 108 000 108 (9 chiffres).",
+      "reponse": "108000108",
+      "reponsesAcceptees": [
+        "108000108"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-02",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 1)",
+      "consigne": "Choisis la bonne écriture en chiffres.",
+      "enonce": "soixante-dix millions deux mille quatre-vingts",
+      "choix": [
+        "70 002 080",
+        "70 000 280",
+        "7 002 080",
+        "72 080 000"
+      ],
+      "reponse": "70 002 080",
+      "indice": "Cherche les mots « millions », « mille » et le reste : trois classes.",
+      "explication": [
+        "Soixante-dix millions : 70 000 000.",
+        "Deux mille : 2 000.",
+        "Quatre-vingts : 80.",
+        "70 000 000 + 2 000 + 80 = 70 002 080."
+      ],
+      "verification": "70 000 000 + 2 000 + 80 = 70 002 080.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-B-009",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-MA-05",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 1)",
+      "consigne": "Range du plus petit au plus grand.",
+      "ordre": [
+        "6 305 240",
+        "6 305 420",
+        "6 350 240",
+        "6 503 240",
+        "6 530 024"
+      ],
+      "indice": "Les nombres commencent presque pareil : compare chiffre par chiffre, de gauche à droite.",
+      "explication": "Tous ont 7 chiffres et commencent par 6. On compare les centaines de mille, puis les dizaines de mille, puis les milliers…",
+      "verification": "6 305 240 < 6 305 420 (2 centaines < 4 centaines) < 6 350 240 (350 mille > 305 mille) < 6 503 240 < 6 530 024 (6 503 mille < 6 530 mille).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-B-010",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-MA-05",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 1)",
+      "consigne": "Range du plus grand au plus petit.",
+      "ordre": [
+        "120 000 000",
+        "102 000 000",
+        "12 000 100",
+        "12 000 000",
+        "1 200 000"
+      ],
+      "indice": "Le nombre de chiffres compte d'abord. Pour deux nombres de même longueur, compare de gauche à droite.",
+      "explication": "120 000 000 et 102 000 000 ont 9 chiffres (120 > 102 millions). 12 000 100 et 12 000 000 ont 8 chiffres (100 unités de plus). 1 200 000 a 7 chiffres.",
+      "verification": "120 000 000 > 102 000 000 > 12 000 100 > 12 000 000 > 1 200 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-05",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 1)",
+      "consigne": "Choisis le plus grand nombre.",
+      "enonce": "Lequel de ces nombres est le plus grand ?",
+      "choix": [
+        "9 090 999",
+        "9 099 099",
+        "9 009 999",
+        "9 099 009"
+      ],
+      "reponse": "9 099 099",
+      "indice": "Tous ont 7 chiffres. Compare les classes : 9 millions, puis les mille, puis les unités.",
+      "explication": "Après 9 millions, la classe des mille est 099 pour deux nombres, 090 et 009 pour les autres. Entre 9 099 099 et 9 099 009, les unités départagent : 099 > 009.",
+      "verification": "9 009 999 < 9 090 999 < 9 099 009 < 9 099 099.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-05",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 1)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "7 000 999 < 7 001 000.",
+      "reponse": true,
+      "indice": "Quel nombre vient juste après 7 000 999 ?",
+      "explication": "Vrai : 7 001 000 est le nombre qui suit 7 000 999 (7 000 999 + 1).",
+      "verification": "7 000 999 + 1 = 7 001 000.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-B-013",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-05",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 1)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "48 000 100 > 48 100 000.",
+      "reponse": false,
+      "indice": "Compare les classes : mêmes millions (48), puis la classe des mille.",
+      "explication": "Faux : 48 000 100 a 000 mille ; 48 100 000 a 100 mille, il est plus grand. Donc 48 000 100 < 48 100 000.",
+      "verification": "48 000 100 < 48 100 000 car 0 mille < 100 mille.",
+      "chronoSecondes": 7,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-B-014",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-05",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 1)",
+      "consigne": "Encadre le nombre.",
+      "enonce": "Entre quels deux nombres entiers de millions se trouve 4 726 308 ?",
+      "choix": [
+        "4 000 000 et 5 000 000",
+        "3 000 000 et 4 000 000",
+        "4 000 000 et 4 700 000",
+        "5 000 000 et 6 000 000"
+      ],
+      "reponse": "4 000 000 et 5 000 000",
+      "indice": "Regarde le chiffre des millions de 4 726 308.",
+      "explication": "4 726 308 a 4 millions entiers et un reste : 4 000 000 < 4 726 308 < 5 000 000.",
+      "verification": "4 000 000 ≤ 4 726 308 < 5 000 000 ; 4 726 308 > 4 700 000, donc le troisième choix est faux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-B-015",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-05",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 1)",
+      "consigne": "Écris le nombre.",
+      "enonce": "Avec les chiffres 3, 0, 8, 5, 1, 9 et 2, chacun utilisé une fois, écris le plus petit nombre possible (il ne commence pas par 0).",
+      "indice": "Le premier chiffre doit être le plus petit possible, mais pas 0. Ensuite, range les autres du plus petit au plus grand.",
+      "explication": [
+        "Premier chiffre : 1 (le plus petit sauf 0).",
+        "Il reste 0, 2, 3, 5, 8, 9 à ranger du plus petit au plus grand.",
+        "Le nombre est 1 023 589."
+      ],
+      "verification": "Chiffres : 1, 0, 2, 3, 5, 8, 9 : 7 chiffres, tous utilisés une fois ; 1 023 589.",
+      "reponse": "1023589",
+      "reponsesAcceptees": [
+        "1023589"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-B-016",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-MA-03",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 1)",
+      "consigne": "Complète avec les bonnes étiquettes.",
+      "texte": "245 000 = ___ milliers = ___ centaines.",
+      "etiquettes": [
+        "245",
+        "2 450",
+        "24 500",
+        "24"
+      ],
+      "reponses": [
+        "245",
+        "2 450"
+      ],
+      "indice": "Un millier vaut 1 000 ; une centaine vaut 100. Divise 245 000.",
+      "explication": [
+        "245 000 ÷ 1 000 = 245 milliers.",
+        "245 000 ÷ 100 = 2 450 centaines."
+      ],
+      "verification": "245 × 1 000 = 245 000 ; 2 450 × 100 = 245 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-B-017",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-MA-03",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 1)",
+      "consigne": "Relie chaque décomposition au nombre.",
+      "paires": [
+        [
+          "30 centaines de mille + 5 milliers",
+          "3 005 000"
+        ],
+        [
+          "12 dizaines de mille",
+          "120 000"
+        ],
+        [
+          "50 centaines",
+          "5 000"
+        ],
+        [
+          "2 millions + 14 milliers",
+          "2 014 000"
+        ]
+      ],
+      "indice": "Transforme chaque morceau en nombre (une dizaine de mille = 10 000, une centaine de mille = 100 000).",
+      "explication": "On calcule chaque morceau puis on additionne.",
+      "verification": "3 000 000 + 5 000 = 3 005 000 ; 12 × 10 000 = 120 000 ; 50 × 100 = 5 000 ; 2 000 000 + 14 000 = 2 014 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-04",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 1)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "En tout, combien de dizaines de mille contient 8 706 241 ?",
+      "choix": [
+        "870",
+        "0",
+        "87",
+        "8 706"
+      ],
+      "reponse": "870",
+      "indice": "Ne cherche pas un chiffre : cherche combien de fois 10 000 tient dans 8 706 241.",
+      "explication": "8 706 241 = 870 × 10 000 + 6 241 : il y a 870 dizaines de mille (le chiffre des dizaines de mille, lui, est 0).",
+      "verification": "870 × 10 000 = 8 700 000 ; 8 706 241 − 8 700 000 = 6 241, plus petit que 10 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-B-019",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-MA-02",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 1)",
+      "consigne": "Écris le nombre.",
+      "enonce": "Quel nombre vient juste avant 30 000 000 ?",
+      "indice": "Enlève 1 : chaque zéro de la fin change.",
+      "explication": "30 000 000 − 1 = 29 999 999.",
+      "verification": "29 999 999 + 1 = 30 000 000.",
+      "reponse": "29999999",
+      "reponsesAcceptees": [
+        "29999999"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-MA-06",
+      "source": "Programme de mathématiques du cycle 3, CM2, Nombres entiers (p. 9), BO n° 16 du 17 avril 2025 ; Exemples de réussite CM2, eduscol 2025 (p. 1)",
+      "consigne": "Lis la demi-droite graduée.",
+      "enonce": "Une demi-droite est graduée à partir de 0, de 250 000 en 250 000. Quel nombre repère la 5e graduation après 0 ?",
+      "choix": [
+        "1 250 000",
+        "1 000 000",
+        "1 500 000",
+        "125 000"
+      ],
+      "reponse": "1 250 000",
+      "indice": "Chaque graduation ajoute 250 000. Compte 5 sauts.",
+      "explication": [
+        "4 sauts : 1 000 000.",
+        "Le 5e saut ajoute encore 250 000 : 1 250 000."
+      ],
+      "verification": "5 × 250 000 = 1 250 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-01",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres entiers (p. 13-14), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "1 milliard, c'est combien de millions ?",
+      "choix": [
+        "1 000",
+        "100",
+        "10 000",
+        "1 000 000"
+      ],
+      "reponse": "1 000",
+      "indice": "Un milliard s'écrit 1 000 000 000 : compare avec 1 000 000.",
+      "explication": "1 000 000 000 ÷ 1 000 000 = 1 000 : un milliard, c'est mille millions.",
+      "verification": "1 000 × 1 000 000 = 1 000 000 000.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-F-002",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-02",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres entiers (p. 13-14), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris ce nombre en chiffres.",
+      "enonce": "trois milliards",
+      "indice": "Un milliard s'écrit avec un 1 suivi de 9 zéros.",
+      "explication": "3 milliards = 3 × 1 000 000 000 = 3 000 000 000.",
+      "verification": "3 × 1 000 000 000 = 3 000 000 000 (10 chiffres).",
+      "reponse": "3000000000",
+      "reponsesAcceptees": [
+        "3000000000"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-02",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres entiers (p. 13-14), BO n° 16 du 17 avril 2025",
+      "consigne": "Comment lit-on ce nombre ?",
+      "enonce": "2 500 000 000",
+      "choix": [
+        "deux milliards cinq cents millions",
+        "deux millions cinq cent mille",
+        "vingt-cinq milliards",
+        "deux cent cinquante millions"
+      ],
+      "reponse": "deux milliards cinq cents millions",
+      "indice": "Découpe en classes : 2 | 500 | 000 | 000. La première classe est celle des milliards.",
+      "explication": "Classes : 2 milliards, 500 millions, 000 mille, 000 unités.",
+      "verification": "2 000 000 000 + 500 000 000 = 2 500 000 000.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-F-004",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-02",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres entiers (p. 13-14), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris ce nombre en chiffres.",
+      "enonce": "sept milliards quatre cents millions",
+      "indice": "Classe des milliards : 7. Classe des millions : 400.",
+      "explication": "7 000 000 000 + 400 000 000 = 7 400 000 000.",
+      "verification": "7 000 000 000 + 400 000 000 = 7 400 000 000 (10 chiffres).",
+      "reponse": "7400000000",
+      "reponsesAcceptees": [
+        "7400000000"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-F-005",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-02",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres entiers (p. 13-14), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "1 000 000 000 s'écrit avec 9 zéros.",
+      "reponse": true,
+      "indice": "Compte les zéros dans chaque classe : 1 | 000 | 000 | 000.",
+      "explication": "Vrai : 1 milliard = 1 suivi de 3 groupes de trois zéros, soit 9 zéros.",
+      "verification": "3 classes × 3 zéros = 9 zéros.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-F-006",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-01",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres entiers (p. 13-14), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un milliard, c'est 100 millions.",
+      "reponse": false,
+      "indice": "Un milliard est 1 000 000 000 ; 100 millions est 100 000 000.",
+      "explication": "Faux : un milliard, c'est 1 000 millions.",
+      "verification": "1 000 × 1 000 000 = 1 000 000 000.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-04",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres entiers (p. 13-14), BO n° 16 du 17 avril 2025",
+      "consigne": "Compte les chiffres.",
+      "enonce": "Combien de chiffres a le nombre 12 000 000 000 ?",
+      "choix": [
+        "11",
+        "9",
+        "10",
+        "12"
+      ],
+      "reponse": "11",
+      "indice": "Compte le premier groupe (12), puis les groupes de trois chiffres.",
+      "explication": "12 | 000 | 000 | 000 : 2 chiffres + 3 × 3 chiffres = 11 chiffres.",
+      "verification": "2 + 9 = 11.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-04",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres entiers (p. 13-14), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis le bon chiffre.",
+      "enonce": "Dans 4 275 000 000, quel est le chiffre des milliards ?",
+      "choix": [
+        "4",
+        "2",
+        "7",
+        "5"
+      ],
+      "reponse": "4",
+      "indice": "La classe des milliards est la première à gauche.",
+      "explication": "4 275 000 000 = 4 milliards + 275 millions.",
+      "verification": "4 × 1 000 000 000 + 275 × 1 000 000 = 4 275 000 000.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-F-009",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-01",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres entiers (p. 13-14), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le nombre.",
+      "enonce": "Combien y a-t-il de millions dans 6 000 000 000 ?",
+      "indice": "Un milliard, c'est 1 000 millions.",
+      "explication": "6 milliards = 6 × 1 000 millions = 6 000 millions.",
+      "verification": "6 000 × 1 000 000 = 6 000 000 000.",
+      "reponse": "6000",
+      "reponsesAcceptees": [
+        "6000"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-F-010",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CM2-MA-05",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres entiers (p. 13-14), BO n° 16 du 17 avril 2025",
+      "consigne": "Range du plus petit au plus grand.",
+      "ordre": [
+        "980 000 000",
+        "1 000 000 000",
+        "1 200 000 000",
+        "12 000 000 000"
+      ],
+      "indice": "Les nombres de 9 chiffres sont plus petits que ceux de 10 chiffres ou plus. Compte les chiffres.",
+      "explication": "980 000 000 a 9 chiffres (moins d'un milliard). Puis 1 000 000 000 et 1 200 000 000 (10 chiffres), puis 12 000 000 000 (11 chiffres).",
+      "verification": "980 millions < 1 000 millions < 1 200 millions < 12 000 millions.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-F-011",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-05",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres entiers (p. 13-14), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis le plus grand nombre.",
+      "enonce": "Lequel est le plus grand ?",
+      "choix": [
+        "2 999 999 999",
+        "3 000 000 000",
+        "2 099 999 999",
+        "2 990 000 000"
+      ],
+      "reponse": "3 000 000 000",
+      "indice": "Tous ont 10 chiffres. Compare d'abord le chiffre des milliards.",
+      "explication": "Trois nombres commencent par 2 milliards ; 3 000 000 000 commence par 3 milliards : il est le plus grand.",
+      "verification": "2 999 999 999 + 1 = 3 000 000 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-F-012",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-MA-03",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres entiers (p. 13-14), BO n° 16 du 17 avril 2025",
+      "consigne": "Relie chaque écriture au nombre.",
+      "paires": [
+        [
+          "2 milliards 5 millions",
+          "2 005 000 000"
+        ],
+        [
+          "15 milliards",
+          "15 000 000 000"
+        ],
+        [
+          "300 millions",
+          "300 000 000"
+        ],
+        [
+          "1 milliard 70 000",
+          "1 000 070 000"
+        ]
+      ],
+      "indice": "Place chaque morceau dans sa classe : milliards, millions, mille, unités.",
+      "explication": "On additionne chaque morceau en le plaçant dans sa classe.",
+      "verification": "2 000 000 000 + 5 000 000 = 2 005 000 000 ; 15 × 1 000 000 000 = 15 000 000 000 ; 300 × 1 000 000 = 300 000 000 ; 1 000 000 000 + 70 000 = 1 000 070 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-F-013",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-MA-01",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres entiers (p. 13-14), BO n° 16 du 17 avril 2025",
+      "consigne": "Complète avec les bonnes étiquettes.",
+      "texte": "1 milliard = ___ millions et 1 milliard = ___ milliers.",
+      "etiquettes": [
+        "1 000",
+        "1 000 000",
+        "100",
+        "100 000"
+      ],
+      "reponses": [
+        "1 000",
+        "1 000 000"
+      ],
+      "indice": "Un million vaut 1 000 000 et un millier vaut 1 000 ; divise 1 000 000 000 par chacun.",
+      "explication": [
+        "1 000 000 000 ÷ 1 000 000 = 1 000 millions.",
+        "1 000 000 000 ÷ 1 000 = 1 000 000 milliers."
+      ],
+      "verification": "1 000 × 1 000 000 = 1 000 000 × 1 000 = 1 000 000 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-F-014",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-02",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres entiers (p. 13-14), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris ce nombre en chiffres.",
+      "enonce": "quarante-cinq milliards deux cent mille",
+      "indice": "Remplis les classes : milliards, millions, mille, unités. Celles qui ne sont pas dites sont vides.",
+      "explication": [
+        "45 milliards : 45 000 000 000.",
+        "200 mille : 200 000.",
+        "45 000 000 000 + 200 000 = 45 000 200 000."
+      ],
+      "verification": "45 000 000 000 + 200 000 = 45 000 200 000 (11 chiffres).",
+      "reponse": "45000200000",
+      "reponsesAcceptees": [
+        "45000200000"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-01",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres entiers (p. 13-14), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel nombre est égal à « mille millions » ?",
+      "choix": [
+        "1 000 000 000",
+        "1 000 000",
+        "100 000 000",
+        "1 000 000 000 000"
+      ],
+      "reponse": "1 000 000 000",
+      "indice": "Mille fois un million.",
+      "explication": "1 000 × 1 000 000 = 1 000 000 000 : c'est un milliard.",
+      "verification": "1 000 × 1 000 000 = 1 000 000 000.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-F-016",
+      "intensite": "feu",
+      "type": "ranger",
+      "attendu": "CM2-MA-05",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres entiers (p. 13-14), BO n° 16 du 17 avril 2025",
+      "consigne": "Range du plus petit au plus grand.",
+      "ordre": [
+        "999 999 999",
+        "1 000 000 000",
+        "1 000 000 001",
+        "1 001 000 000",
+        "10 000 000 000"
+      ],
+      "indice": "Compte les chiffres, puis compare de gauche à droite quand ils sont aussi nombreux.",
+      "explication": "999 999 999 a 9 chiffres (il est juste avant le milliard). 1 000 000 000 est le milliard, 1 000 000 001 le suit. Puis 1 001 000 000, puis 10 000 000 000 (11 chiffres).",
+      "verification": "999 999 999 < 1 000 000 000 < 1 000 000 001 < 1 001 000 000 < 10 000 000 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-F-017",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-MA-03",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres entiers (p. 13-14), BO n° 16 du 17 avril 2025",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "1 milliard + 1 million = 1 001 000 000.",
+      "reponse": true,
+      "indice": "Place 1 milliard et 1 million chacun dans sa classe.",
+      "explication": "Vrai : 1 000 000 000 + 1 000 000 = 1 001 000 000.",
+      "verification": "1 000 000 000 + 1 000 000 = 1 001 000 000.",
+      "chronoSecondes": 4,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-F-018",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-02",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres entiers (p. 13-14), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le nombre.",
+      "enonce": "Quel nombre vient juste avant 2 000 000 000 ?",
+      "indice": "Enlève 1 : tous les zéros changent.",
+      "explication": "2 000 000 000 − 1 = 1 999 999 999.",
+      "verification": "1 999 999 999 + 1 = 2 000 000 000.",
+      "reponse": "1999999999",
+      "reponsesAcceptees": [
+        "1999999999"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-MA-03",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres entiers (p. 13-14), BO n° 16 du 17 avril 2025",
+      "consigne": "Choisis la bonne écriture.",
+      "enonce": "3 milliards + 40 millions + 5 000 = ?",
+      "choix": [
+        "3 040 005 000",
+        "3 400 005 000",
+        "3 040 050 000",
+        "30 040 005 000"
+      ],
+      "reponse": "3 040 005 000",
+      "indice": "Place chaque morceau dans sa classe : milliards, millions, mille.",
+      "explication": [
+        "3 milliards : 3 000 000 000.",
+        "40 millions : 40 000 000.",
+        "5 000 : 5 000.",
+        "Somme : 3 040 005 000."
+      ],
+      "verification": "3 000 000 000 + 40 000 000 = 3 040 000 000 ; + 5 000 = 3 040 005 000.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-MA-P01-F-020",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-MA-04",
+      "notionSuperieure": "6e",
+      "source": "Programme de mathématiques du cycle 3, partie Sixième, Nombres entiers (p. 13-14), BO n° 16 du 17 avril 2025",
+      "consigne": "Écris le chiffre demandé.",
+      "enonce": "Dans 7 305 480 126, quel est le chiffre des centaines de millions ?",
+      "indice": "Découpe : 7 | 305 | 480 | 126. Les centaines de millions sont le premier chiffre de la classe des millions.",
+      "explication": "7 milliards, 3 centaines de millions, 0 dizaine de millions, 5 millions, puis 480 mille et 126 unités.",
+      "verification": "Classe des millions : 305 = 3 centaines, 0 dizaine, 5 unités de millions.",
+      "reponse": "3",
+      "reponsesAcceptees": [
+        "3"
+      ],
+      "clavier": "chiffres",
+      "statut": "relu"
+    }
+  ]
+}

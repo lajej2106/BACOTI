@@ -1,0 +1,1166 @@
+{
+  "plateau": {
+    "id": "cm2-francais-plus-que-parfait",
+    "titre": "Le plus-que-parfait et le participe passé",
+    "niveau": "cm2",
+    "matiere": "francais",
+    "attendus": [
+      "CM2-FR-23",
+      "CM2-FR-25",
+      "CM2-FR-26"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-FR-P02-N-001",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Quel est le temps du verbe ?",
+      "enonce": "Elle avait pris son sac.",
+      "choix": [
+        "plus-que-parfait",
+        "passé composé",
+        "imparfait",
+        "passé simple"
+      ],
+      "reponse": "plus-que-parfait",
+      "chronoSecondes": 15,
+      "indice": "Regarde l'auxiliaire : à quel temps est-il conjugué ?",
+      "explication": "« Avait » est l'auxiliaire avoir à l'imparfait, suivi du participe passé « pris » : c'est le plus-que-parfait.",
+      "verification": "Plus-que-parfait = auxiliaire à l'imparfait + participe passé. avait (imparfait de avoir) + pris → plus-que-parfait.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-N-002",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Choisis la phrase au plus-que-parfait.",
+      "choix": [
+        "Il a fini ses devoirs.",
+        "Il avait fini ses devoirs.",
+        "Il finit ses devoirs.",
+        "Il finira ses devoirs."
+      ],
+      "reponse": "Il avait fini ses devoirs.",
+      "chronoSecondes": 15,
+      "indice": "Cherche l'auxiliaire à l'imparfait.",
+      "explication": "« Avait » (imparfait) + « fini » : plus-que-parfait. « A fini » est du passé composé, « finit » du présent, « finira » du futur.",
+      "verification": "il a fini = passé composé (a : présent de avoir) ; il avait fini = plus-que-parfait (avait : imparfait de avoir) ; il finit = présent ; il finira = futur.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-N-003",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« Nous avions fini » est au plus-que-parfait.",
+      "reponse": true,
+      "chronoSecondes": 15,
+      "indice": "Quel est le temps de « avions » ?",
+      "explication": "« Avions » est l'imparfait de avoir, suivi du participe passé « fini » : plus-que-parfait.",
+      "verification": "avions = imparfait de avoir (nous avions) + fini (participe passé) → plus-que-parfait.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-N-004",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« Ils ont chanté » est au plus-que-parfait.",
+      "reponse": false,
+      "chronoSecondes": 15,
+      "indice": "Quel est le temps de « ont » ?",
+      "explication": "« Ont » est du présent : « ils ont chanté » est du passé composé. Au plus-que-parfait, on dirait « ils avaient chanté ».",
+      "verification": "ont = présent de avoir → passé composé ; plus-que-parfait = ils avaient chanté.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-N-005",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Écris le verbe au plus-que-parfait. Exemple : il chanter → il avait chanté.",
+      "enonce": "Avant mon arrivée, le chat (manger) tout le poisson.",
+      "reponse": "avait mangé",
+      "reponsesAcceptees": [
+        "avait mangé"
+      ],
+      "clavier": "lettres",
+      "indice": "Le sujet « le chat » remplace « il ». Quel auxiliaire prend manger ?",
+      "explication": "Avec « il », on écrit l'auxiliaire avoir à l'imparfait « avait », puis le participe passé « mangé ».",
+      "verification": "manger : auxiliaire avoir ; il → avait (imparfait) ; participe passé mangé → avait mangé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-N-006",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Écris le verbe au plus-que-parfait. Exemple : il chanter → il avait chanté.",
+      "enonce": "Quand nous sommes rentrés, vous (finir) déjà la vaisselle.",
+      "reponse": "aviez fini",
+      "reponsesAcceptees": [
+        "aviez fini"
+      ],
+      "clavier": "lettres",
+      "indice": "Pense à l'imparfait de « avoir » avec « vous ».",
+      "explication": "Avec « vous », l'imparfait de avoir est « aviez » ; le participe passé de finir est « fini ».",
+      "verification": "finir : auxiliaire avoir ; vous aviez (imparfait de avoir) + fini → aviez fini.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-N-007",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Écris le verbe au plus-que-parfait. Exemple : il chanter → il avait chanté.",
+      "enonce": "Avant le goûter, nous (faire) nos devoirs.",
+      "reponse": "avions fait",
+      "reponsesAcceptees": [
+        "avions fait"
+      ],
+      "clavier": "lettres",
+      "indice": "Pense à l'imparfait de « avoir » avec « nous ».",
+      "explication": "Avec « nous », l'imparfait de avoir est « avions » ; le participe passé de faire est « fait ».",
+      "verification": "faire : auxiliaire avoir ; nous avions (imparfait de avoir) + fait → avions fait.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-N-008",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Écris le verbe au plus-que-parfait. Exemple : il chanter → il avait chanté.",
+      "enonce": "Avant de choisir, les deux frères (voir) tous les modèles.",
+      "reponse": "avaient vu",
+      "reponsesAcceptees": [
+        "avaient vu"
+      ],
+      "clavier": "lettres",
+      "indice": "Le sujet « les deux frères » remplace « ils ».",
+      "explication": "Avec « ils », l'imparfait de avoir est « avaient » ; le participe passé de voir est « vu ».",
+      "verification": "voir : auxiliaire avoir ; ils avaient (imparfait de avoir) + vu → avaient vu.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-N-009",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Écris le verbe au plus-que-parfait. Exemple : il chanter → il avait chanté.",
+      "enonce": "Avant de partir, tu (dire) au revoir à tout le monde.",
+      "reponse": "avais dit",
+      "reponsesAcceptees": [
+        "avais dit"
+      ],
+      "clavier": "lettres",
+      "indice": "Pense à l'imparfait de « avoir » avec « tu ».",
+      "explication": "Avec « tu », l'imparfait de avoir est « avais » ; le participe passé de dire est « dit ».",
+      "verification": "dire : auxiliaire avoir ; tu avais (imparfait de avoir) + dit → avais dit.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Choisis la phrase au plus-que-parfait à la forme négative.",
+      "choix": [
+        "Il n'avait pas vu le panneau.",
+        "Il n'avait vu pas le panneau.",
+        "Il n'a pas vu le panneau.",
+        "Il avait pas n'vu le panneau."
+      ],
+      "reponse": "Il n'avait pas vu le panneau.",
+      "indice": "La négation entoure l'auxiliaire, pas le participe passé.",
+      "explication": "Aux temps composés, « ne » se place avant l'auxiliaire et « pas » juste après : « n'avait pas vu ». « N'a pas vu » est du passé composé.",
+      "verification": "Plus-que-parfait négatif : ne + avait + pas + vu → n'avait pas vu. n'a pas vu = passé composé ; « n'avait vu pas » place mal « pas ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-N-011",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-26",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Choisis le participe passé bien accordé.",
+      "enonce": "Les invitées sont ___ à midi.",
+      "choix": [
+        "arrivé",
+        "arrivée",
+        "arrivés",
+        "arrivées"
+      ],
+      "reponse": "arrivées",
+      "chronoSecondes": 15,
+      "indice": "Le verbe est conjugué avec « être ». Qui est arrivé ?",
+      "explication": "Avec « être », le participe passé s'accorde avec le sujet « les invitées » : féminin pluriel, donc -ées.",
+      "verification": "Auxiliaire être → accord avec le sujet. les invitées (féminin pluriel) → arrivées.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-N-012",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-26",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Choisis le participe passé bien accordé.",
+      "enonce": "Mes frères sont ___ de l'école.",
+      "choix": [
+        "rentré",
+        "rentrée",
+        "rentrés",
+        "rentrées"
+      ],
+      "reponse": "rentrés",
+      "chronoSecondes": 15,
+      "indice": "Le verbe est conjugué avec « être ». Qui est rentré ?",
+      "explication": "Avec « être », le participe passé s'accorde avec le sujet « mes frères » : masculin pluriel, donc -és.",
+      "verification": "Auxiliaire être → accord avec le sujet. mes frères (masculin pluriel) → rentrés.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-26",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Choisis le participe passé bien accordé.",
+      "enonce": "Elles ont ___ des pommes.",
+      "choix": [
+        "mangé",
+        "mangée",
+        "mangés",
+        "mangées"
+      ],
+      "reponse": "mangé",
+      "chronoSecondes": 15,
+      "indice": "Le verbe est conjugué avec « avoir ». Où est le complément « des pommes » ?",
+      "explication": "Avec « avoir », on n'accorde pas avec le sujet. Le complément « des pommes » est placé après le verbe : « mangé » ne change pas.",
+      "verification": "Auxiliaire avoir → pas d'accord avec le sujet « elles » ; COD « des pommes » placé après le verbe → participe passé invariable : mangé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-N-014",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-26",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« Elles ont mangées des pommes » est bien écrit.",
+      "reponse": false,
+      "chronoSecondes": 15,
+      "indice": "Quel est l'auxiliaire ? S'accorde-t-on avec le sujet avec cet auxiliaire ?",
+      "explication": "Avec « avoir », le participe passé ne s'accorde pas avec le sujet. Il faut écrire « elles ont mangé des pommes ».",
+      "verification": "Auxiliaire avoir ; COD « des pommes » après le verbe → mangé, sans -es.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-N-015",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-26",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« Mes cousines sont parties » est bien écrit.",
+      "reponse": true,
+      "chronoSecondes": 15,
+      "indice": "Quel est l'auxiliaire ? Avec qui s'accorde-t-on ?",
+      "explication": "Avec « être », le participe passé s'accorde avec le sujet : « mes cousines » est féminin pluriel, donc « parties ».",
+      "verification": "Auxiliaire être → accord avec le sujet. mes cousines (féminin pluriel) → parties.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-N-016",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-FR-26",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Place les bons mots dans les trous.",
+      "texte": "Les fillettes ___ ___ vers la plage.",
+      "etiquettes": [
+        "sont",
+        "ont",
+        "parties",
+        "partis"
+      ],
+      "reponses": [
+        "sont",
+        "parties"
+      ],
+      "indice": "Le verbe partir se conjugue avec « être » aux temps composés. Qui part ?",
+      "explication": "« Partir » prend l'auxiliaire « être » : « sont ». « Les fillettes » est féminin pluriel : « parties ».",
+      "verification": "partir : auxiliaire être → sont ; accord avec le sujet les fillettes (féminin pluriel) → parties.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-N-017",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Complète au plus-que-parfait.",
+      "texte": "Quand maman est rentrée, nous ___ déjà ___ nos devoirs.",
+      "etiquettes": [
+        "avions",
+        "avons",
+        "fini",
+        "finis"
+      ],
+      "reponses": [
+        "avions",
+        "fini"
+      ],
+      "indice": "Le plus-que-parfait demande l'auxiliaire à l'imparfait. Le complément « nos devoirs » est placé après le verbe.",
+      "explication": "« Nous avions » est l'imparfait de avoir. Le complément « nos devoirs » est après : le participe passé reste « fini ».",
+      "verification": "plus-que-parfait = avions (imparfait) + fini ; COD « nos devoirs » placé après → pas d'accord. « Avons » serait du passé composé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-N-018",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-FR-26",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Choisis le participe passé bien accordé.",
+      "enonce": "Les clés, je les ai ___.",
+      "choix": [
+        "perdu",
+        "perdue",
+        "perdus",
+        "perdues"
+      ],
+      "reponse": "perdues",
+      "indice": "Qu'est-ce qui a été perdu ? Le mot « les » est placé avant le verbe.",
+      "explication": "Avec « avoir », on accorde avec le COD s'il est placé avant. Ici « les » remplace « les clés » : féminin pluriel, donc « perdues ».",
+      "verification": "Auxiliaire avoir ; COD « les » (= les clés, féminin pluriel) placé avant le verbe → perdues.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-N-019",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-FR-26",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Écris le participe passé de « prendre » bien accordé.",
+      "enonce": "Ces photos, je les ai ___ en vacances.",
+      "reponse": "prises",
+      "reponsesAcceptees": [
+        "prises"
+      ],
+      "clavier": "lettres",
+      "indice": "Qu'est-ce qui a été pris ? Le mot « les » est placé avant le verbe.",
+      "explication": "« Les » remplace « ces photos » (féminin pluriel) et il est placé avant le verbe : on écrit « prises ».",
+      "verification": "Auxiliaire avoir ; COD « les » (= ces photos, féminin pluriel) placé avant → prendre → pris + e + s = prises.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-N-020",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-FR-26",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Écris le participe passé de « partir » bien accordé.",
+      "enonce": "Les trains sont ___ à l'heure.",
+      "reponse": "partis",
+      "reponsesAcceptees": [
+        "partis"
+      ],
+      "clavier": "lettres",
+      "indice": "Le verbe est conjugué avec « être ». Le sujet est masculin pluriel.",
+      "explication": "Avec « être », on accorde avec le sujet « les trains » : masculin pluriel, donc « partis ».",
+      "verification": "Auxiliaire être → accord avec le sujet. les trains (masculin pluriel) → parti + s = partis.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-B-001",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Écris le verbe au plus-que-parfait, avec l'accord. Exemple : il tomber → il était tombé.",
+      "enonce": "Quand nous sommes arrivés, elle (arriver) déjà.",
+      "reponse": "était arrivée",
+      "reponsesAcceptees": [
+        "était arrivée"
+      ],
+      "clavier": "lettres",
+      "indice": "Arriver se conjugue avec « être ». Le sujet est féminin.",
+      "explication": "Avec « être » à l'imparfait (« était »), le participe passé s'accorde avec le sujet « elle » : « arrivée ».",
+      "verification": "arriver : auxiliaire être ; elle était (imparfait de être) + arrivé + e → était arrivée.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-B-002",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Écris le verbe au plus-que-parfait, avec l'accord. Exemple : il tomber → il était tombé.",
+      "enonce": "Les garçons (partir) avant la fin du film.",
+      "reponse": "étaient partis",
+      "reponsesAcceptees": [
+        "étaient partis"
+      ],
+      "clavier": "lettres",
+      "indice": "Partir se conjugue avec « être ». Le sujet est masculin pluriel.",
+      "explication": "Avec « ils », l'imparfait de être est « étaient » ; « partis » s'accorde avec « les garçons » (masculin pluriel).",
+      "verification": "partir : auxiliaire être ; ils étaient (imparfait de être) + parti + s → étaient partis.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-B-003",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Écris le verbe au plus-que-parfait, avec l'accord. Exemple : il tomber → il était tombé.",
+      "enonce": "Avant l'orage, les voisines (rester) à la maison.",
+      "reponse": "étaient restées",
+      "reponsesAcceptees": [
+        "étaient restées"
+      ],
+      "clavier": "lettres",
+      "indice": "Rester se conjugue avec « être ». Les voisines sont des femmes.",
+      "explication": "Avec « elles », l'imparfait de être est « étaient » ; « restées » s'accorde avec « les voisines » (féminin pluriel).",
+      "verification": "rester : auxiliaire être ; elles étaient (imparfait de être) + resté + e + s → étaient restées.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-B-004",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Écris le verbe au plus-que-parfait, avec l'accord. Exemple : il tomber → il était tombé.",
+      "enonce": "Quand je me suis levé, mon frère (aller) déjà au marché.",
+      "reponse": "était allé",
+      "reponsesAcceptees": [
+        "était allé"
+      ],
+      "clavier": "lettres",
+      "indice": "Aller se conjugue avec « être ». Le sujet est masculin singulier.",
+      "explication": "Avec « il », l'imparfait de être est « était » ; « allé » reste au masculin singulier.",
+      "verification": "aller : auxiliaire être ; il était (imparfait de être) + allé (masculin singulier) → était allé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-B-005",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Écris le verbe au plus-que-parfait, avec l'accord. Exemple : il tomber → il était tombé.",
+      "enonce": "Au matin, les feuilles (tomber) sur le chemin.",
+      "reponse": "étaient tombées",
+      "reponsesAcceptees": [
+        "étaient tombées"
+      ],
+      "clavier": "lettres",
+      "indice": "Tomber se conjugue avec « être ». Le mot « feuilles » est féminin.",
+      "explication": "Avec « elles », l'imparfait de être est « étaient » ; « tombées » s'accorde avec « les feuilles » (féminin pluriel).",
+      "verification": "tomber : auxiliaire être ; elles étaient (imparfait de être) + tombé + e + s → étaient tombées.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-B-006",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Écris le verbe au plus-que-parfait, avec l'accord. Exemple : il tomber → il était tombé.",
+      "enonce": "Avant l'été, mes cousines (venir) nous voir.",
+      "reponse": "étaient venues",
+      "reponsesAcceptees": [
+        "étaient venues"
+      ],
+      "clavier": "lettres",
+      "indice": "Venir se conjugue avec « être ». Tes cousines sont des filles.",
+      "explication": "Avec « elles », l'imparfait de être est « étaient » ; le participe passé de venir est « venu » : « venues » au féminin pluriel.",
+      "verification": "venir : auxiliaire être ; elles étaient (imparfait de être) + venu + e + s → étaient venues.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-B-007",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-FR-26",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Écris le participe passé de « faire » bien accordé.",
+      "enonce": "La tarte, mon père l'a ___ hier.",
+      "reponse": "faite",
+      "reponsesAcceptees": [
+        "faite"
+      ],
+      "clavier": "lettres",
+      "indice": "Qu'est-ce qui a été fait ? Le mot « l' » est placé avant le verbe.",
+      "explication": "« L' » remplace « la tarte » (féminin singulier) et il est placé avant le verbe : on écrit « faite ».",
+      "verification": "Auxiliaire avoir ; COD « l' » (= la tarte, féminin singulier) placé avant → fait + e = faite.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-B-008",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Choisis la phrase au plus-que-parfait.",
+      "choix": [
+        "Elle est partie.",
+        "Elle était partie.",
+        "Elle partait.",
+        "Elle partit."
+      ],
+      "reponse": "Elle était partie.",
+      "chronoSecondes": 7,
+      "indice": "Cherche l'auxiliaire à l'imparfait.",
+      "explication": "« Était » (imparfait de être) + « partie » : plus-que-parfait. « Est partie » est du passé composé, « partait » de l'imparfait, « partit » du passé simple.",
+      "verification": "elle était partie = plus-que-parfait (était : imparfait de être + participe passé). elle est partie = passé composé ; elle partait = imparfait ; elle partit = passé simple.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-B-009",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Choisis l'auxiliaire pour écrire au plus-que-parfait.",
+      "enonce": "Le facteur ___ arrivé avant midi.",
+      "choix": [
+        "était",
+        "avait",
+        "est",
+        "a"
+      ],
+      "reponse": "était",
+      "chronoSecondes": 7,
+      "indice": "Arriver se conjugue avec « être ». Et le plus-que-parfait demande l'imparfait.",
+      "explication": "Arriver prend « être » ; à l'imparfait : « était ». « Est » donnerait le passé composé.",
+      "verification": "arriver : auxiliaire être ; plus-que-parfait → être à l'imparfait = était. est arrivé = passé composé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-26",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Choisis le participe passé bien accordé.",
+      "enonce": "La lettre, je l'ai ___ hier.",
+      "choix": [
+        "écrit",
+        "écrite",
+        "écrits",
+        "écrites"
+      ],
+      "reponse": "écrite",
+      "indice": "Le mot « l' » remplace « la lettre » et il est placé avant le verbe.",
+      "explication": "Avec « avoir », on accorde avec le COD placé avant. « L' » = « la lettre » (féminin singulier) : « écrite ». On l'entend : écrit / écrite.",
+      "verification": "Auxiliaire avoir ; COD « l' » (= la lettre, féminin singulier) placé avant → écrit + e = écrite.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-26",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Choisis le participe passé bien accordé.",
+      "enonce": "Les clés, il les a ___ sur la table.",
+      "choix": [
+        "mis",
+        "mise",
+        "mises"
+      ],
+      "reponse": "mises",
+      "indice": "Qu'est-ce qui a été mis ? Le mot « les » est placé avant le verbe.",
+      "explication": "« Les » remplace « les clés » (féminin pluriel) et il est placé avant le verbe : « mises ».",
+      "verification": "Auxiliaire avoir ; COD « les » (= les clés, féminin pluriel) placé avant → mis + e + s = mises.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-B-012",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-26",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Choisis le participe passé bien accordé.",
+      "enonce": "Ces histoires, je les ai ___ à ma sœur.",
+      "choix": [
+        "dit",
+        "dite",
+        "dits",
+        "dites"
+      ],
+      "reponse": "dites",
+      "indice": "Qu'est-ce qui a été dit ? Le mot « les » est placé avant le verbe.",
+      "explication": "« Les » remplace « ces histoires » (féminin pluriel) et il est placé avant le verbe : « dites ».",
+      "verification": "Auxiliaire avoir ; COD « les » (= ces histoires, féminin pluriel) placé avant → dit + e + s = dites.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Quel est le temps de « était partie » ?",
+      "enonce": "Quand il est arrivé, elle était déjà partie.",
+      "choix": [
+        "plus-que-parfait",
+        "passé composé",
+        "imparfait",
+        "passé simple"
+      ],
+      "reponse": "plus-que-parfait",
+      "chronoSecondes": 7,
+      "indice": "« Était » est suivi d'un participe passé : de quel temps composé s'agit-il ?",
+      "explication": "« Était partie » = « était » (imparfait de être) + participe passé « partie » : plus-que-parfait.",
+      "verification": "était (imparfait de être) + partie (participe passé) → plus-que-parfait ; « est arrivé » (présent + participe) est le passé composé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-B-014",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-26",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans « Ces photos, je les ai prises », on écrit « prises » parce que « les » est placé avant le verbe.",
+      "reponse": true,
+      "chronoSecondes": 7,
+      "indice": "Où est placé le COD « les » par rapport au verbe ?",
+      "explication": "Avec « avoir », le participe passé s'accorde avec le COD placé avant : « les » (= ces photos, féminin pluriel) donne « prises ».",
+      "verification": "Auxiliaire avoir ; COD « les » avant le verbe, féminin pluriel → pris + e + s = prises.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-B-015",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-26",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans « Elles ont pris des photos », on écrit « prises ».",
+      "reponse": false,
+      "chronoSecondes": 7,
+      "indice": "Où est placé le complément « des photos » ?",
+      "explication": "Le COD « des photos » est placé après le verbe : le participe passé ne s'accorde pas. On écrit « elles ont pris des photos ».",
+      "verification": "Auxiliaire avoir ; COD « des photos » placé après le verbe → pris (invariable).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-B-016",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« Il n'était pas venu » est au plus-que-parfait.",
+      "reponse": true,
+      "chronoSecondes": 7,
+      "indice": "Regarde l'auxiliaire « était » et le participe passé « venu ».",
+      "explication": "« Était » (imparfait de être) + « venu » : plus-que-parfait. Les mots « n' » et « pas » entourent l'auxiliaire.",
+      "verification": "n'était pas venu = ne + était (imparfait de être) + pas + venu → plus-que-parfait négatif.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-B-017",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Complète au plus-que-parfait.",
+      "texte": "Quand nous sommes arrivés, les invitées ___ déjà ___.",
+      "etiquettes": [
+        "étaient",
+        "avaient",
+        "parties",
+        "partis"
+      ],
+      "reponses": [
+        "étaient",
+        "parties"
+      ],
+      "indice": "Partir se conjugue avec « être ». Qui est parti ? Des invitées.",
+      "explication": "Partir prend « être » : « étaient » (imparfait). « Les invitées » est féminin pluriel : « parties ».",
+      "verification": "partir : auxiliaire être ; étaient (imparfait) + parti accordé avec les invitées (féminin pluriel) → parties.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-B-018",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-FR-26",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Place les bons mots dans les trous.",
+      "texte": "La tarte, mon père l'a ___ hier. Les crêpes, il les a ___ aussi.",
+      "etiquettes": [
+        "faite",
+        "faites",
+        "fait",
+        "faits"
+      ],
+      "reponses": [
+        "faite",
+        "faites"
+      ],
+      "indice": "Dans chaque phrase, le mot « l' » ou « les » remplace un mot : lequel ? Est-il singulier ou pluriel ?",
+      "explication": "« L' » = « la tarte » (féminin singulier) : « faite ». « Les » = « les crêpes » (féminin pluriel) : « faites ».",
+      "verification": "Auxiliaire avoir ; COD placé avant : l' = la tarte → fait + e = faite ; les = les crêpes → fait + e + s = faites.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-B-019",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Complète au plus-que-parfait.",
+      "texte": "Elle n'___ pas ___ son sac.",
+      "etiquettes": [
+        "avait",
+        "a",
+        "pris",
+        "prise"
+      ],
+      "reponses": [
+        "avait",
+        "pris"
+      ],
+      "indice": "Le plus-que-parfait demande l'auxiliaire à l'imparfait. Le complément « son sac » est placé après.",
+      "explication": "« Avait » est l'imparfait de avoir. Le complément « son sac » est après le verbe : « pris » ne change pas.",
+      "verification": "n'avait pas pris = plus-que-parfait négatif ; COD « son sac » placé après → pris (invariable). « N'a pas » est du passé composé.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-B-020",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, CM2 (conjugaison : temps composés ; orthographe grammaticale : accord du participe passé)",
+      "consigne": "Complète au plus-que-parfait.",
+      "texte": "Les invités ___ ___ dans le salon avant nous.",
+      "etiquettes": [
+        "étaient",
+        "avaient",
+        "entrés",
+        "entré"
+      ],
+      "reponses": [
+        "étaient",
+        "entrés"
+      ],
+      "indice": "Entrer se conjugue avec « être ». Les invités, ce sont plusieurs personnes.",
+      "explication": "Entrer prend « être » : « étaient » (imparfait). « Les invités » est masculin pluriel : « entrés ».",
+      "verification": "entrer : auxiliaire être ; étaient (imparfait) + entré + s (accord avec les invités, masculin pluriel) → entrés.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (valeurs des temps ; impératif présent et conditionnel présent)",
+      "notionSuperieure": "6e",
+      "consigne": "Quelle action s'est passée en premier ?",
+      "enonce": "Quand le roi arriva, la reine avait déjà mangé.",
+      "choix": [
+        "Le roi est arrivé.",
+        "La reine a mangé."
+      ],
+      "reponse": "La reine a mangé.",
+      "indice": "Cherche le verbe au plus-que-parfait. Il parle d'une action passée avant une autre.",
+      "explication": "Le plus-que-parfait (« avait mangé ») dit une action terminée avant l'autre. La reine a mangé avant l'arrivée du roi.",
+      "verification": "avait mangé = plus-que-parfait = action antérieure à « arriva » (passé simple) → la reine a mangé d'abord.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-F-002",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (valeurs des temps ; impératif présent et conditionnel présent)",
+      "notionSuperieure": "6e",
+      "consigne": "Pourquoi emploie-t-on « avait perdu » ?",
+      "enonce": "Il pleurait parce qu'il avait perdu son ballon.",
+      "choix": [
+        "Perdre le ballon s'est passé avant de pleurer.",
+        "Perdre le ballon se passera demain.",
+        "Perdre le ballon se passe en même temps qu'on parle."
+      ],
+      "reponse": "Perdre le ballon s'est passé avant de pleurer.",
+      "indice": "Qu'est-ce qui a eu lieu d'abord : perdre le ballon ou pleurer ?",
+      "explication": "Le plus-que-parfait donne la cause passée : le ballon a été perdu avant que l'enfant pleure.",
+      "verification": "avait perdu = plus-que-parfait = action antérieure à « pleurait » (imparfait). Ce n'est ni un futur ni un présent.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-F-003",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (valeurs des temps ; impératif présent et conditionnel présent)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Dans « Elle avait fini quand je suis arrivé », « avait fini » est une action passée avant « je suis arrivé ».",
+      "reponse": true,
+      "indice": "Qui a terminé en premier ?",
+      "explication": "Le plus-que-parfait marque une action déjà terminée avant une autre action passée.",
+      "verification": "avait fini = plus-que-parfait → antérieur à « je suis arrivé » (passé composé).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-F-004",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (valeurs des temps ; impératif présent et conditionnel présent)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Le plus-que-parfait sert à parler d'une action qui se passera demain.",
+      "reponse": false,
+      "indice": "Le plus-que-parfait est un temps du passé.",
+      "explication": "Pour demain, on emploie le futur. Le plus-que-parfait parle d'une action passée avant une autre action passée.",
+      "verification": "plus-que-parfait = passé, antérieur à une autre action du passé ; futur = « il finira ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (valeurs des temps ; impératif présent et conditionnel présent)",
+      "notionSuperieure": "6e",
+      "consigne": "Quel verbe dit ce qui s'est passé en premier ?",
+      "enonce": "Il ouvrit la porte. Quelqu'un avait laissé la lumière allumée.",
+      "choix": [
+        "ouvrit",
+        "avait laissé"
+      ],
+      "reponse": "avait laissé",
+      "indice": "Un des deux verbes est au plus-que-parfait.",
+      "explication": "« Avait laissé » (plus-que-parfait) raconte ce qui s'est passé avant « ouvrit » (passé simple).",
+      "verification": "avait laissé = plus-que-parfait → action antérieure à ouvrit (passé simple).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (valeurs des temps ; impératif présent et conditionnel présent)",
+      "notionSuperieure": "6e",
+      "consigne": "Quel verbe exprime la cause, passée avant l'autre ?",
+      "enonce": "Il était fatigué car il avait mal dormi.",
+      "choix": [
+        "était",
+        "avait dormi"
+      ],
+      "reponse": "avait dormi",
+      "indice": "Un verbe est au plus-que-parfait.",
+      "explication": "Il a mal dormi avant d'être fatigué : « avait dormi » (plus-que-parfait) dit ce qui s'est passé d'abord.",
+      "verification": "avait dormi = plus-que-parfait = action antérieure à « était » (imparfait) → cause passée.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-F-007",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (valeurs des temps ; impératif présent et conditionnel présent)",
+      "notionSuperieure": "6e",
+      "consigne": "Quelle phrase est au conditionnel présent ?",
+      "choix": [
+        "Je voudrais un jus de fruit.",
+        "Je voulais un jus de fruit.",
+        "Je voulus un jus de fruit.",
+        "Je veux un jus de fruit."
+      ],
+      "reponse": "Je voudrais un jus de fruit.",
+      "indice": "Au conditionnel présent, on part du futur (« je voudrai ») et on met la terminaison de l'imparfait.",
+      "explication": "« Voudrais » : radical du futur « voudr- » + terminaison « -ais » : conditionnel présent. « Voulais » est de l'imparfait, « voulus » du passé simple, « veux » du présent.",
+      "verification": "vouloir : conditionnel présent = je voudrais ; imparfait = je voulais ; passé simple = je voulus ; présent = je veux.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (valeurs des temps ; impératif présent et conditionnel présent)",
+      "notionSuperieure": "6e",
+      "consigne": "Quelle est la forme du verbe « être » à l'impératif présent, à la 2e personne du singulier ?",
+      "choix": [
+        "Sois",
+        "Es",
+        "Seras",
+        "Étais"
+      ],
+      "reponse": "Sois",
+      "indice": "On l'emploie pour donner un ordre : « ___ gentil ! »",
+      "explication": "À l'impératif présent, « être » donne « sois » (tu) : « Sois gentil ! ». « Es » est du présent, « seras » du futur, « étais » de l'imparfait.",
+      "verification": "être : impératif présent, 2e personne du singulier = sois.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (valeurs des temps ; impératif présent et conditionnel présent)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "À l'impératif, « chanter » donne « chantes » à la 2e personne du singulier.",
+      "reponse": false,
+      "chronoSecondes": 4,
+      "indice": "Quelle est la règle pour les verbes en -er à l'impératif ?",
+      "explication": "À l'impératif, les verbes en -er n'ont pas de -s à la 2e personne du singulier : « chante ».",
+      "verification": "chanter : impératif présent, 2e personne du singulier = chante (pas de s) ; présent = tu chantes.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-F-010",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (valeurs des temps ; impératif présent et conditionnel présent)",
+      "notionSuperieure": "6e",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "« Il aurait » est au conditionnel présent.",
+      "reponse": true,
+      "chronoSecondes": 4,
+      "indice": "Pars du futur « il aura » et pense à la terminaison de l'imparfait.",
+      "explication": "« Aurait » : radical du futur « aur- » + terminaison « -ait » : conditionnel présent du verbe avoir.",
+      "verification": "avoir : conditionnel présent, 3e personne du singulier = il aurait.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-F-011",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (valeurs des temps ; impératif présent et conditionnel présent)",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le verbe au conditionnel présent. Exemple : il chanter → il chanterait.",
+      "enonce": "Si j'avais le temps, je (venir) te voir.",
+      "reponse": "viendrais",
+      "reponsesAcceptees": [
+        "viendrais"
+      ],
+      "clavier": "lettres",
+      "indice": "Pense au futur du verbe : je viendrai. Puis change la terminaison.",
+      "explication": "Conditionnel présent : radical du futur « viendr- » + terminaison « -ais » : « viendrais ».",
+      "verification": "venir : futur = je viendrai ; conditionnel présent = viendr- + ais = viendrais.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-F-012",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (valeurs des temps ; impératif présent et conditionnel présent)",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le verbe au conditionnel présent. Exemple : il chanter → il chanterait.",
+      "enonce": "Si nous avions plus de place, nous (avoir) un chien.",
+      "reponse": "aurions",
+      "reponsesAcceptees": [
+        "aurions"
+      ],
+      "clavier": "lettres",
+      "indice": "Pense au futur de « avoir » : nous aurons. Puis change la terminaison.",
+      "explication": "Conditionnel présent : radical du futur « aur- » + terminaison « -ions » : « aurions ».",
+      "verification": "avoir : futur = nous aurons ; conditionnel présent = nous aurions.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-F-013",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (valeurs des temps ; impératif présent et conditionnel présent)",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le verbe au conditionnel présent. Exemple : il chanter → il chanterait.",
+      "enonce": "S'il faisait beau, ils (aller) à la plage.",
+      "reponse": "iraient",
+      "reponsesAcceptees": [
+        "iraient"
+      ],
+      "clavier": "lettres",
+      "indice": "Pense au futur de « aller » : ils iront. Puis change la terminaison.",
+      "explication": "Conditionnel présent : radical du futur « ir- » + terminaison « -aient » : « iraient ».",
+      "verification": "aller : futur = ils iront ; conditionnel présent = ils iraient.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-F-014",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (valeurs des temps ; impératif présent et conditionnel présent)",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le verbe à l'impératif présent, à la 2e personne du singulier. Exemple : (finir) ton assiette ! → Finis.",
+      "enonce": "(Prendre) ton manteau, il fait froid !",
+      "reponse": "Prends",
+      "reponsesAcceptees": [
+        "Prends",
+        "prends"
+      ],
+      "clavier": "lettres",
+      "indice": "Quel est le verbe au présent avec « tu » ? Enlève « tu ».",
+      "explication": "À l'impératif présent, « prendre » donne « prends » à la 2e personne du singulier.",
+      "verification": "prendre : impératif présent, 2e personne du singulier = prends (comme tu prends, sans le pronom).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-F-015",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (valeurs des temps ; impératif présent et conditionnel présent)",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le verbe à l'impératif présent, à la 2e personne du singulier. Exemple : (finir) ton assiette ! → Finis.",
+      "enonce": "(Aller) vite à l'école !",
+      "reponse": "Va",
+      "reponsesAcceptees": [
+        "Va",
+        "va"
+      ],
+      "clavier": "lettres",
+      "indice": "Ce verbe est très irrégulier : ne le conjugue pas comme au présent.",
+      "explication": "À l'impératif présent, « aller » donne « va », sans -s, à la 2e personne du singulier.",
+      "verification": "aller : impératif présent, 2e personne du singulier = va (sans s).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-F-016",
+      "intensite": "feu",
+      "type": "saisie",
+      "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (valeurs des temps ; impératif présent et conditionnel présent)",
+      "notionSuperieure": "6e",
+      "consigne": "Écris le verbe à l'impératif présent, à la 2e personne du singulier. Exemple : (finir) ton assiette ! → Finis.",
+      "enonce": "(Chanter) plus fort !",
+      "reponse": "Chante",
+      "reponsesAcceptees": [
+        "Chante",
+        "chante"
+      ],
+      "clavier": "lettres",
+      "indice": "Les verbes en -er n'ont pas de -s à l'impératif.",
+      "explication": "À l'impératif présent, les verbes en -er n'ont pas de -s à la 2e personne du singulier : « chante ».",
+      "verification": "chanter : impératif présent, 2e personne du singulier = chante (pas de s).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-F-017",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (valeurs des temps ; impératif présent et conditionnel présent)",
+      "notionSuperieure": "6e",
+      "consigne": "Complète à l'impératif présent, à la 2e personne du singulier.",
+      "texte": "___ ta veste, il fait froid ! ___ attention à la route.",
+      "etiquettes": [
+        "Prends",
+        "Fais",
+        "Prend",
+        "Fait"
+      ],
+      "reponses": [
+        "Prends",
+        "Fais"
+      ],
+      "indice": "Quel verbe va avec « veste » ? Quel verbe va avec « attention » ?",
+      "explication": "« Prends » est l'impératif de prendre, « fais » celui de faire (« fais attention »).",
+      "verification": "prendre : impératif présent (tu) = prends ; faire : impératif présent (tu) = fais.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-F-018",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (valeurs des temps ; impératif présent et conditionnel présent)",
+      "notionSuperieure": "6e",
+      "consigne": "Complète au conditionnel présent.",
+      "texte": "Si j'étais riche, j'___ une grande maison et je ___ le tour du monde.",
+      "etiquettes": [
+        "aurais",
+        "ferais",
+        "avais",
+        "faisais"
+      ],
+      "reponses": [
+        "aurais",
+        "ferais"
+      ],
+      "indice": "Pense au futur : j'aurai, je ferai. Puis change la terminaison.",
+      "explication": "Conditionnel présent : « j'aurais » (avoir) et « je ferais » (faire), avec les marques « -r- » et « -ais ».",
+      "verification": "avoir : futur j'aurai → conditionnel j'aurais ; faire : futur je ferai → conditionnel je ferais.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-F-019",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-FR-25",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (valeurs des temps ; impératif présent et conditionnel présent)",
+      "notionSuperieure": "6e",
+      "consigne": "Complète au plus-que-parfait.",
+      "texte": "Quand la cloche sonna, les élèves ___ déjà ___ leurs affaires.",
+      "etiquettes": [
+        "avaient",
+        "ont",
+        "rangé",
+        "rangés"
+      ],
+      "reponses": [
+        "avaient",
+        "rangé"
+      ],
+      "indice": "La cloche a sonné d'abord ou après ? Et où est le complément « leurs affaires » ?",
+      "explication": "« Avaient » est l'imparfait de avoir : action finie avant « sonna ». Le complément est après le verbe : « rangé » ne change pas.",
+      "verification": "avaient (imparfait de avoir) + rangé = plus-que-parfait ; COD « leurs affaires » placé après → rangé (invariable).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-FR-P02-F-020",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-FR-23",
+      "source": "Arrêté du 10 avril 2025, BO n° 16 du 17 avril 2025, programme de français du cycle 3, 6e (valeurs des temps ; impératif présent et conditionnel présent)",
+      "notionSuperieure": "6e",
+      "consigne": "Complète à l'impératif présent, à la 2e personne du singulier.",
+      "texte": "___ chercher ta veste et ___ bonjour à ta mamie !",
+      "etiquettes": [
+        "Va",
+        "Vas",
+        "Dis",
+        "Dit"
+      ],
+      "reponses": [
+        "Va",
+        "Dis"
+      ],
+      "indice": "Compare avec « tu vas » et « tu dis » : lequel perd son -s à l'impératif ?",
+      "explication": "À l'impératif présent : « va » (aller, sans -s) et « dis » (dire), à la 2e personne du singulier.",
+      "verification": "aller : va ; dire : dis (impératif présent, tu).",
+      "statut": "relu"
+    }
+  ]
+}
