@@ -1,0 +1,1296 @@
+{
+  "plateau": {
+    "id": "cm2-emc-ecole-laique",
+    "titre": "L'école laïque",
+    "niveau": "cm2",
+    "matiere": "emc",
+    "attendus": [
+      "CM2-EMC-15",
+      "CM2-EMC-16"
+    ]
+  },
+  "exercices": [
+    {
+      "id": "CM2-EMC-P09-N-001",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, annexe de la circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013), texte lu le 2026-12-16 sur une copie académique",
+      "consigne": "Complète la phrase avec le bon mot.",
+      "texte": "La France est une République indivisible, ___, démocratique et sociale.",
+      "etiquettes": [
+        "laïque",
+        "royale",
+        "religieuse"
+      ],
+      "reponses": [
+        "laïque"
+      ],
+      "indice": "C'est le mot qui donne son nom à l'école dont on parle.",
+      "explication": "Article 1 de la Charte : la France est une République indivisible, laïque, démocratique et sociale.",
+      "verification": "Charte de la laïcité à l'École, art. 1 : « La France est une République indivisible, laïque, démocratique et sociale. »",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-N-002",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, annexe de la circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013), texte lu le 2026-12-16 sur une copie académique",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "D'après la Charte de la laïcité, chacun est libre de croire ou de ne pas croire.",
+      "reponse": true,
+      "indice": "Pense à la liberté de conscience.",
+      "explication": "Vrai : la laïcité garantit la liberté de conscience à tous. Chacun est libre de croire ou de ne pas croire.",
+      "verification": "Charte, art. 3 : « Chacun est libre de croire ou de ne pas croire. »",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-N-003",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, annexe de la circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013), texte lu le 2026-12-16 sur une copie académique",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Complète l'article 2 de la Charte : « Il n'y a pas de religion … »",
+      "choix": [
+        "d'État",
+        "obligatoire",
+        "unique"
+      ],
+      "reponse": "d'État",
+      "indice": "Pense à ce que l'État ne choisit pas pour tous.",
+      "explication": "Dans une République laïque, l'État est neutre : il n'y a pas de religion d'État.",
+      "verification": "Charte, art. 2 : « L'État est neutre à l'égard des convictions religieuses ou spirituelles. Il n'y a pas de religion d'État. »",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-N-004",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-EMC-16",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) (distinguer croyance, opinion et savoir) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 33-34 (séance « croyance ou savoir ? » ; définitions reformulées pour l'âge)",
+      "consigne": "Range chaque carte dans le bon bac.",
+      "enonce": "Savoir, opinion ou croyance ? Range chaque phrase. Savoir : ce qu'on peut vérifier et prouver, vrai pour tout le monde. Opinion : un avis personnel dont on peut discuter. Croyance : ce à quoi on croit sans pouvoir le prouver.",
+      "bacs": [
+        "Savoir",
+        "Opinion",
+        "Croyance"
+      ],
+      "cartes": [
+        {
+          "texte": "Paris est la capitale de la France",
+          "bac": "Savoir"
+        },
+        {
+          "texte": "Un triangle a trois côtés",
+          "bac": "Savoir"
+        },
+        {
+          "texte": "Le chocolat est meilleur que la vanille",
+          "bac": "Opinion"
+        },
+        {
+          "texte": "Les chiens sont plus sympas que les chats",
+          "bac": "Opinion"
+        },
+        {
+          "texte": "Un trèfle à quatre feuilles porte chance",
+          "bac": "Croyance"
+        },
+        {
+          "texte": "Croire que les fantômes existent",
+          "bac": "Croyance"
+        }
+      ],
+      "indice": "Demande-toi : peut-on le vérifier, est-ce un avis, ou est-ce quelque chose auquel on croit ?",
+      "explication": "Un savoir se vérifie. Une opinion est un avis personnel : chacun peut penser autre chose. Une croyance ne se prouve pas : on y croit.",
+      "verification": "Programme CM2 : distinguer croyance, opinion et savoir. Capitale et triangle : vérifiables ; goûts : avis ; chance et fantômes : croyances qui ne se prouvent pas.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-N-005",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-16",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) (distinguer croyance, opinion et savoir) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 33-34 (séance « croyance ou savoir ? » ; définitions reformulées pour l'âge)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un savoir peut se vérifier, par exemple avec une expérience ou un calcul.",
+      "reponse": true,
+      "indice": "Pense à ce qu'on peut prouver.",
+      "explication": "Vrai : un savoir se vérifie et se prouve, il est le même pour tout le monde.",
+      "verification": "Distinction croyance / opinion / savoir (programme CM2 ; livret eduscol p. 33-34) : le savoir est vérifiable.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-N-006",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-16",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) (distinguer croyance, opinion et savoir) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 33-34 (séance « croyance ou savoir ? » ; définitions reformulées pour l'âge)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle phrase est une opinion ?",
+      "choix": [
+        "L'eau gèle à 0 °C",
+        "Ce dessin animé est le plus drôle de tous",
+        "Il y a 24 heures dans un jour"
+      ],
+      "reponse": "Ce dessin animé est le plus drôle de tous",
+      "indice": "Une opinion, c'est un avis : un autre élève peut penser le contraire.",
+      "explication": "« Le plus drôle » est un avis personnel. Les deux autres phrases sont des savoirs qui se vérifient.",
+      "verification": "Opinion = avis personnel discutable ; 24 h par jour et gel de l'eau à 0 °C (pression normale) = faits vérifiables.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-N-007",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) (lois scolaires de 1881-1882, loi de 1905, loi du 15 mars 2004) ; dates : vie-publique.fr, education.gouv.fr et Légifrance, lus le 2026-12-16 (1881 : gratuité, non utilisée ici)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "La loi du 9 décembre 1905 sépare…",
+      "choix": [
+        "les Églises et l'État",
+        "les écoles et les mairies",
+        "les élèves et les enseignants"
+      ],
+      "reponse": "les Églises et l'État",
+      "indice": "C'est la loi de la séparation.",
+      "explication": "La loi de 1905 organise la séparation des Églises et de l'État.",
+      "verification": "Loi du 9 décembre 1905 concernant la séparation des Églises et de l'État ; Charte, art. 2 : la République laïque organise la séparation des religions et de l'État.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-N-008",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, annexe de la circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013), texte lu le 2026-12-16 sur une copie académique",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "L'État est neutre à l'égard des convictions religieuses ou spirituelles.",
+      "reponse": true,
+      "indice": "Relis l'article 2 de la Charte.",
+      "explication": "Vrai : l'État est neutre, il ne favorise aucune croyance.",
+      "verification": "Charte, art. 2 : « L'État est neutre à l'égard des convictions religieuses ou spirituelles. »",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-N-009",
+      "intensite": "normal",
+      "type": "paires",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) (lois scolaires de 1881-1882, loi de 1905, loi du 15 mars 2004) ; dates : vie-publique.fr, education.gouv.fr et Légifrance, lus le 2026-12-16 (1881 : gratuité, non utilisée ici)",
+      "consigne": "Relie ce qui va ensemble.",
+      "enonce": "Relie chaque date à ce qui s'est passé.",
+      "paires": [
+        [
+          "1882 (Jules Ferry)",
+          "École obligatoire et laïque"
+        ],
+        [
+          "1905",
+          "Séparation des Églises et de l'État"
+        ],
+        [
+          "2004",
+          "Pas de signes religieux ostensibles à l'école publique"
+        ]
+      ],
+      "indice": "Les trois dates sont 1882, 1905 et 2004.",
+      "explication": "1882 : l'école devient obligatoire et laïque. 1905 : séparation des Églises et de l'État. 2004 : loi sur les signes religieux à l'école publique.",
+      "verification": "Loi du 28 mars 1882 (enseignement primaire obligatoire, laïcisation) ; loi du 9 décembre 1905 ; loi du 15 mars 2004 (signes ou tenues manifestant ostensiblement une appartenance religieuse).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-N-010",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, annexe de la circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013), texte lu le 2026-12-16 sur une copie académique",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Que garantit la laïcité à tous ?",
+      "choix": [
+        "La liberté de conscience",
+        "Le droit d'imposer sa religion",
+        "L'obligation de croire"
+      ],
+      "reponse": "La liberté de conscience",
+      "indice": "Chacun décide pour lui-même.",
+      "explication": "La laïcité garantit la liberté de conscience : chacun choisit de croire ou de ne pas croire.",
+      "verification": "Charte, art. 3 : « La laïcité garantit la liberté de conscience à tous. »",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-N-011",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, art. 3",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "À l'école laïque, on n'a pas le droit d'avoir une religion.",
+      "reponse": false,
+      "indice": "Relis l'article 3 : qui est libre de croire ?",
+      "explication": "Faux : chacun est libre de croire ou de ne pas croire. L'école ne fait la promotion d'aucune croyance.",
+      "verification": "Charte, art. 3 : « Chacun est libre de croire ou de ne pas croire. »",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-N-012",
+      "intensite": "normal",
+      "type": "ranger",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) (lois scolaires de 1881-1882, loi de 1905, loi du 15 mars 2004) ; dates : vie-publique.fr, education.gouv.fr et Légifrance, lus le 2026-12-16 (1881 : gratuité, non utilisée ici)",
+      "consigne": "Remets dans le bon ordre, du plus ancien au plus récent.",
+      "enonce": "Range ces événements du plus ancien au plus récent.",
+      "ordre": [
+        "1882 : école obligatoire et laïque",
+        "1905 : séparation des Églises et de l'État",
+        "2004 : loi sur les signes religieux à l'école",
+        "2013 : Charte de la laïcité à l'École"
+      ],
+      "indice": "Pense à des dates : 1882, 1905, 2004, 2013.",
+      "explication": "L'ordre est 1882, 1905, 2004, 2013.",
+      "verification": "Dates : 28 mars 1882 ; 9 décembre 1905 ; 15 mars 2004 ; circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-N-013",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, annexe de la circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013), texte lu le 2026-12-16 sur une copie académique",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Complète l'article 7 de la Charte : « La laïcité assure aux élèves l'accès à une culture … et partagée. »",
+      "choix": [
+        "commune",
+        "secrète",
+        "religieuse"
+      ],
+      "reponse": "commune",
+      "indice": "Une culture que tous les élèves ont en partage.",
+      "explication": "L'école laïque offre à tous les élèves une culture commune et partagée.",
+      "verification": "Charte, art. 7 : « La laïcité assure aux élèves l'accès à une culture commune et partagée. »",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-N-014",
+      "intensite": "normal",
+      "type": "trier",
+      "attendu": "CM2-EMC-16",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) (distinguer croyance, opinion et savoir) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 33-34 (séance « croyance ou savoir ? » ; définitions reformulées pour l'âge)",
+      "consigne": "Range chaque carte dans le bon bac.",
+      "enonce": "Savoir, opinion ou croyance ? Range chaque phrase. Savoir : ce qu'on peut vérifier et prouver, vrai pour tout le monde. Opinion : un avis personnel dont on peut discuter. Croyance : ce à quoi on croit sans pouvoir le prouver.",
+      "bacs": [
+        "Savoir",
+        "Opinion",
+        "Croyance"
+      ],
+      "cartes": [
+        {
+          "texte": "Une semaine compte sept jours",
+          "bac": "Savoir"
+        },
+        {
+          "texte": "La Terre tourne autour du Soleil",
+          "bac": "Savoir"
+        },
+        {
+          "texte": "Les vacances d'été sont trop courtes",
+          "bac": "Opinion"
+        },
+        {
+          "texte": "La musique rock est plus belle que le jazz",
+          "bac": "Opinion"
+        },
+        {
+          "texte": "Une étoile filante exauce un vœu",
+          "bac": "Croyance"
+        },
+        {
+          "texte": "Croire qu'un chat noir porte malheur",
+          "bac": "Croyance"
+        }
+      ],
+      "indice": "Pour chaque phrase, peut-on la vérifier ? Est-ce un goût ? Ou une conviction qu'on ne peut pas prouver ?",
+      "explication": "Semaine et Terre : savoirs vérifiables. Vacances et musique : avis personnels. Vœu et chat noir : croyances qu'on ne peut pas prouver.",
+      "verification": "Programme CM2 : distinguer croyance, opinion et savoir. 7 jours par semaine et la Terre autour du Soleil : vérifiables ; goûts : avis ; vœu et chat noir : non prouvables.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-N-015",
+      "intensite": "normal",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-16",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Comme j'ai le droit de croire, j'ai le droit d'imposer ma croyance à mes camarades.",
+      "reponse": false,
+      "indice": "Les autres ont les mêmes droits que toi.",
+      "explication": "Faux : nul ne peut imposer ses croyances ou ses convictions aux autres. La liberté de chacun respecte celle d'autrui.",
+      "verification": "Programme CM2 : nul n'a le droit d'imposer ses croyances aux autres ; Charte, art. 3 : libre expression « dans le respect de celles d'autrui ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-N-016",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, annexe de la circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013), texte lu le 2026-12-16 sur une copie académique",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Prosélytisme : chercher à convaincre les autres, avec insistance, de partager sa croyance. L'article 6 de la Charte dit que l'école protège les élèves de toute pression qui les empêcherait de…",
+      "choix": [
+        "faire leurs propres choix",
+        "se reposer",
+        "jouer à la récréation"
+      ],
+      "reponse": "faire leurs propres choix",
+      "indice": "Pense à la liberté de conscience.",
+      "explication": "L'école protège les élèves de tout prosélytisme et de toute pression qui les empêcheraient de faire leurs propres choix.",
+      "verification": "Charte, art. 6 : « Elle les protège de tout prosélytisme et de toute pression qui les empêcheraient de faire leurs propres choix. »",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-N-017",
+      "intensite": "normal",
+      "type": "saisie",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) (lois scolaires de 1881-1882, loi de 1905, loi du 15 mars 2004) ; dates : vie-publique.fr, education.gouv.fr et Légifrance, lus le 2026-12-16 (1881 : gratuité, non utilisée ici)",
+      "consigne": "Écris ta réponse.",
+      "enonce": "En quelle année a été votée la loi de séparation des Églises et de l'État ?",
+      "reponse": "1905",
+      "reponsesAcceptees": [
+        "1905"
+      ],
+      "clavier": "chiffres",
+      "indice": "C'est au début du XXe siècle.",
+      "explication": "La loi de séparation des Églises et de l'État date du 9 décembre 1905.",
+      "verification": "Loi du 9 décembre 1905 concernant la séparation des Églises et de l'État.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-N-018",
+      "intensite": "normal",
+      "type": "trous",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, annexe de la circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013), texte lu le 2026-12-16 sur une copie académique",
+      "consigne": "Complète la phrase avec le bon mot.",
+      "texte": "Chacun est libre de ___ ou de ne pas croire.",
+      "etiquettes": [
+        "croire",
+        "voter",
+        "conduire"
+      ],
+      "reponses": [
+        "croire"
+      ],
+      "indice": "Le verbe se répète dans la phrase.",
+      "explication": "Article 3 : « Chacun est libre de croire ou de ne pas croire. »",
+      "verification": "Charte, art. 3 : « Chacun est libre de croire ou de ne pas croire. »",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-N-019",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-16",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) (distinguer croyance, opinion et savoir) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 33-34 (séance « croyance ou savoir ? » ; définitions reformulées pour l'âge)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un élève dit : « Pour moi, le football est le plus beau sport. » C'est…",
+      "choix": [
+        "une opinion",
+        "un savoir",
+        "une loi"
+      ],
+      "reponse": "une opinion",
+      "indice": "Un autre élève peut dire le contraire.",
+      "explication": "Dire que quelque chose est « le plus beau » est un avis personnel : c'est une opinion.",
+      "verification": "Opinion = avis personnel, discutable ; non vérifiable.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-N-020",
+      "intensite": "normal",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quel jour célèbre-t-on la Journée de la laïcité à l'École ?",
+      "choix": [
+        "Le 9 décembre",
+        "Le 14 juillet",
+        "Le 11 novembre"
+      ],
+      "reponse": "Le 9 décembre",
+      "indice": "C'est le jour anniversaire de la loi de 1905.",
+      "explication": "La Journée de la laïcité a lieu le 9 décembre, date de la loi de 1905.",
+      "verification": "Programme CM2 (Journée de la laïcité du 9 décembre) ; loi du 9 décembre 1905.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-B-001",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, annexe de la circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013), texte lu le 2026-12-16 sur une copie académique",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Article 3 de la Charte : la laïcité « permet la libre expression de ses convictions, dans le respect de celles d'autrui et dans les limites de l'ordre … »",
+      "choix": [
+        "public",
+        "familial",
+        "scolaire"
+      ],
+      "reponse": "public",
+      "indice": "C'est un mot qu'on retrouve dans « école publique ».",
+      "explication": "On peut exprimer ses convictions en respectant celles des autres et dans les limites de l'ordre public.",
+      "verification": "Charte, art. 3 : « dans le respect de celles d'autrui et dans les limites de l'ordre public ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-B-002",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, annexe de la circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013), texte lu le 2026-12-16 sur une copie académique",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un élève dit : « Ma conviction m'autorise à ne pas suivre les règles de l'école. » Que dit la Charte ?",
+      "choix": [
+        "Nul ne peut se prévaloir de son appartenance religieuse pour refuser de se conformer aux règles de l'école",
+        "Il a raison, ses convictions passent avant les règles",
+        "Il peut choisir les règles qui lui plaisent"
+      ],
+      "reponse": "Nul ne peut se prévaloir de son appartenance religieuse pour refuser de se conformer aux règles de l'école",
+      "indice": "Regarde l'article 13.",
+      "explication": "Les règles de l'école s'appliquent à tous les élèves, quelles que soient leurs convictions.",
+      "verification": "Charte, art. 13 : « Nul ne peut se prévaloir de son appartenance religieuse pour refuser de se conformer aux règles applicables dans l'école de la République. »",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-B-003",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, annexe de la circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013), texte lu le 2026-12-16 sur une copie académique",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Un élève peut refuser une leçon du programme en disant qu'elle contredit sa conviction religieuse ou politique.",
+      "reponse": false,
+      "indice": "Relis l'article 12 de la Charte.",
+      "explication": "Faux : aucun élève ne peut invoquer une conviction religieuse ou politique pour contester à un enseignant le droit de traiter une question au programme.",
+      "verification": "Charte, art. 12 : « Aucun élève ne peut invoquer une conviction religieuse ou politique pour contester à un enseignant le droit de traiter une question au programme. »",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-B-004",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, annexe de la circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013), texte lu le 2026-12-16 sur une copie académique",
+      "consigne": "Range chaque carte dans le bon bac.",
+      "enonce": "À l'école laïque, qu'est-ce qui est permis et qu'est-ce qui ne l'est pas ?",
+      "bacs": [
+        "Permis",
+        "Pas permis"
+      ],
+      "cartes": [
+        {
+          "texte": "Croire ou ne pas croire",
+          "bac": "Permis"
+        },
+        {
+          "texte": "Exprimer ses convictions en respectant celles des autres",
+          "bac": "Permis"
+        },
+        {
+          "texte": "Poser des questions sur un sujet du programme",
+          "bac": "Permis"
+        },
+        {
+          "texte": "Forcer un camarade à partager sa croyance",
+          "bac": "Pas permis"
+        },
+        {
+          "texte": "Refuser un cours du programme à cause de sa conviction",
+          "bac": "Pas permis"
+        },
+        {
+          "texte": "Se moquer des convictions d'un camarade",
+          "bac": "Pas permis"
+        }
+      ],
+      "indice": "Une conviction se vit dans le respect des autres et des règles de l'école.",
+      "explication": "Chacun est libre de croire ou non et de s'exprimer avec respect. On ne peut ni imposer sa croyance, ni refuser le programme, ni se moquer.",
+      "verification": "Charte, art. 3 (respect des convictions d'autrui), art. 6 (pas de pression), art. 9 (culture du respect), art. 12 (programme).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-B-005",
+      "intensite": "bouillant",
+      "type": "trier",
+      "attendu": "CM2-EMC-16",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) (distinguer croyance, opinion et savoir) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 33-34 (séance « croyance ou savoir ? » ; définitions reformulées pour l'âge)",
+      "consigne": "Range chaque carte dans le bon bac.",
+      "enonce": "Savoir, opinion ou croyance ? Range chaque phrase. Savoir : ce qu'on peut vérifier et prouver, vrai pour tout le monde. Opinion : un avis personnel dont on peut discuter. Croyance : ce à quoi on croit sans pouvoir le prouver.",
+      "bacs": [
+        "Savoir",
+        "Opinion",
+        "Croyance"
+      ],
+      "cartes": [
+        {
+          "texte": "Le Soleil est une étoile",
+          "bac": "Savoir"
+        },
+        {
+          "texte": "L'eau est faite d'hydrogène et d'oxygène",
+          "bac": "Savoir"
+        },
+        {
+          "texte": "Cette chanson est trop triste",
+          "bac": "Opinion"
+        },
+        {
+          "texte": "Le français est plus facile que les maths",
+          "bac": "Opinion"
+        },
+        {
+          "texte": "Le chiffre 13 porte malheur",
+          "bac": "Croyance"
+        },
+        {
+          "texte": "Les rêves prédisent l'avenir",
+          "bac": "Croyance"
+        }
+      ],
+      "indice": "Pour chaque phrase, demande-toi si une expérience ou un calcul peut la prouver.",
+      "explication": "Les deux premières se vérifient (savoirs). Les deux suivantes sont des avis (opinions). Les deux dernières ne se prouvent pas : ce sont des croyances.",
+      "verification": "Soleil = étoile ; eau = H2O (vérifiables) ; tristesse d'une chanson et difficulté relative = avis ; porte-malheur et rêves prédictifs = non prouvables.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-B-006",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, annexe de la circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013), texte lu le 2026-12-16 sur une copie académique",
+      "consigne": "Relie ce qui va ensemble.",
+      "enonce": "Relie chaque article de la Charte à son idée.",
+      "paires": [
+        [
+          "Article 2",
+          "Pas de religion d'État"
+        ],
+        [
+          "Article 3",
+          "Liberté de croire ou de ne pas croire"
+        ],
+        [
+          "Article 9",
+          "Rejet des violences et des discriminations"
+        ],
+        [
+          "Article 12",
+          "Les enseignements sont laïques"
+        ]
+      ],
+      "indice": "Relis les premières phrases de chaque article.",
+      "explication": "Art. 2 : pas de religion d'État. Art. 3 : liberté de croire ou de ne pas croire. Art. 9 : rejet des violences et des discriminations. Art. 12 : les enseignements sont laïques.",
+      "verification": "Charte, art. 2, 3, 9 et 12 (texte officiel).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-B-007",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, annexe de la circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013), texte lu le 2026-12-16 sur une copie académique",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Dans les établissements scolaires publics, que dit la Charte (article 14) du port de signes ou de tenues ?",
+      "choix": [
+        "Ceux par lesquels les élèves manifestent ostensiblement une appartenance religieuse sont interdits",
+        "Tous les vêtements sont interdits",
+        "Seuls les vêtements de couleur sont interdits"
+      ],
+      "reponse": "Ceux par lesquels les élèves manifestent ostensiblement une appartenance religieuse sont interdits",
+      "indice": "Le mot clé est « ostensiblement » : de façon visible et marquée.",
+      "explication": "L'article 14 reprend la loi de 2004 : les signes ou tenues qui manifestent ostensiblement une appartenance religieuse sont interdits dans les écoles publiques.",
+      "verification": "Charte, art. 14 : « Le port de signes ou tenues par lesquels les élèves manifestent ostensiblement une appartenance religieuse est interdit. »",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-B-008",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) (lois scolaires de 1881-1882, loi de 1905, loi du 15 mars 2004) ; dates : vie-publique.fr, education.gouv.fr et Légifrance, lus le 2026-12-16 (1881 : gratuité, non utilisée ici)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "La loi du 15 mars 2004 interdit aux élèves des écoles publiques de manifester ostensiblement une appartenance religieuse par leurs signes ou leurs tenues.",
+      "reponse": true,
+      "indice": "Relis l'article 14 de la Charte.",
+      "explication": "Vrai : la loi de 2004 s'applique à toutes les religions et aux écoles, collèges et lycées publics.",
+      "verification": "Loi n° 2004-228 du 15 mars 2004 ; Charte, art. 14.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-B-009",
+      "intensite": "bouillant",
+      "type": "ranger",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) (lois scolaires de 1881-1882, loi de 1905, loi du 15 mars 2004) ; dates : vie-publique.fr, education.gouv.fr et Légifrance, lus le 2026-12-16 (1881 : gratuité, non utilisée ici)",
+      "consigne": "Remets dans le bon ordre, du plus ancien au plus récent.",
+      "enonce": "Range ces dates du plus ancien au plus récent.",
+      "ordre": [
+        "1789 : Déclaration des droits de l'homme et du citoyen",
+        "1882 : école obligatoire et laïque",
+        "1905 : séparation des Églises et de l'État",
+        "2004 : loi sur les signes religieux à l'école",
+        "2013 : Charte de la laïcité à l'École"
+      ],
+      "indice": "Cinq dates : une du XVIIIe siècle, une du XIXe, une du XXe, deux du XXIe.",
+      "explication": "L'ordre est 1789, 1882, 1905, 2004, 2013.",
+      "verification": "DDHC : 26 août 1789 ; 28 mars 1882 ; 9 décembre 1905 ; 15 mars 2004 ; circulaire du 6 septembre 2013.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-B-010",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, Libertés et droits fondamentaux) ; DDHC de 1789, conseil-constitutionnel.fr, art. 10, lue le 2026-12-16",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Article 10 de la Déclaration de 1789 : « Nul ne doit être inquiété pour ses opinions, même … »",
+      "choix": [
+        "religieuses",
+        "secrètes",
+        "anciennes"
+      ],
+      "reponse": "religieuses",
+      "indice": "Le mot parle de ce que certaines personnes croient.",
+      "explication": "Dès 1789, on ne doit pas être inquiété pour ses opinions, même religieuses, tant qu'on ne trouble pas l'ordre public établi par la loi.",
+      "verification": "DDHC art. 10 : « Nul ne doit être inquiété pour ses opinions, même religieuses, pourvu que leur manifestation ne trouble pas l'ordre public établi par la Loi. »",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-B-011",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-16",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) (distinguer croyance, opinion et savoir) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 33-34 (séance « croyance ou savoir ? » ; définitions reformulées pour l'âge)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Quelle phrase est un savoir ?",
+      "choix": [
+        "Le printemps est la plus belle saison",
+        "La Terre met environ un an pour faire le tour du Soleil",
+        "Un miroir brisé porte malheur"
+      ],
+      "reponse": "La Terre met environ un an pour faire le tour du Soleil",
+      "indice": "Une seule phrase peut se vérifier par des mesures.",
+      "explication": "La durée du tour de la Terre se mesure : c'est un savoir. « La plus belle » est une opinion ; le malheur du miroir est une croyance.",
+      "verification": "Révolution de la Terre ≈ 365 jours ; « plus belle » = avis ; superstition non prouvable.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-B-012",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-16",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) (distinguer croyance, opinion et savoir) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 33-34 (séance « croyance ou savoir ? » ; définitions reformulées pour l'âge)",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Une opinion dépend de chacun, alors qu'un savoir est le même pour tout le monde.",
+      "reponse": true,
+      "indice": "Pense à un goût et à un calcul.",
+      "explication": "Vrai : chacun a ses avis, mais un savoir vérifié est valable pour tous.",
+      "verification": "Savoir = vérifiable, commun à tous ; opinion = avis personnel (livret eduscol p. 33-34, séance « croyance ou savoir ? »).",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-B-013",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, annexe de la circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013), texte lu le 2026-12-16 sur une copie académique",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Article 8 de la Charte : la liberté d'expression des élèves s'exerce dans la limite du bon fonctionnement de l'école et…",
+      "choix": [
+        "du respect des valeurs républicaines et du pluralisme des convictions",
+        "de l'avis du plus fort",
+        "de ce qui plaît à la majorité"
+      ],
+      "reponse": "du respect des valeurs républicaines et du pluralisme des convictions",
+      "indice": "La liberté d'expression a des limites qui protègent tout le monde.",
+      "explication": "Les élèves peuvent s'exprimer, dans le respect des valeurs de la République et des convictions différentes.",
+      "verification": "Charte, art. 8 : « …dans la limite du bon fonctionnement de l'école comme du respect des valeurs républicaines et du pluralisme des convictions. »",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-B-014",
+      "intensite": "bouillant",
+      "type": "trous",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, annexe de la circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013), texte lu le 2026-12-16 sur une copie académique",
+      "consigne": "Complète la phrase avec le bon mot.",
+      "texte": "La laïcité de l'école offre aux élèves les conditions pour forger leur personnalité, exercer leur libre ___ et faire l'apprentissage de la citoyenneté.",
+      "etiquettes": [
+        "arbitre",
+        "marché",
+        "rythme"
+      ],
+      "reponses": [
+        "arbitre"
+      ],
+      "indice": "Cette expression veut dire « choisir par soi-même ».",
+      "explication": "Article 6 : le libre arbitre est la capacité de décider par soi-même.",
+      "verification": "Charte, art. 6 : « …exercer leur libre arbitre et faire l'apprentissage de la citoyenneté. »",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-B-015",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, annexe de la circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013), texte lu le 2026-12-16 sur une copie académique",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Article 9 de la Charte : la laïcité garantit l'égalité entre…",
+      "choix": [
+        "les filles et les garçons",
+        "les enseignants et les parents",
+        "les élèves de CM2 seulement"
+      ],
+      "reponse": "les filles et les garçons",
+      "indice": "Pense à tous les élèves.",
+      "explication": "La laïcité repose sur le respect de l'autre et garantit l'égalité entre les filles et les garçons.",
+      "verification": "Charte, art. 9 : « …garantit l'égalité entre les filles et les garçons… »",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-B-016",
+      "intensite": "bouillant",
+      "type": "saisie",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, annexe de la circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013), texte lu le 2026-12-16 sur une copie académique",
+      "consigne": "Écris ta réponse.",
+      "enonce": "Combien d'articles compte la Charte de la laïcité à l'École ?",
+      "reponse": "15",
+      "reponsesAcceptees": [
+        "15"
+      ],
+      "clavier": "chiffres",
+      "indice": "Compte les numéros de 1 jusqu'au dernier.",
+      "explication": "La Charte compte 15 articles, de 1 à 15.",
+      "verification": "Charte de la laïcité à l'École : articles numérotés de 1 à 15.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-B-017",
+      "intensite": "bouillant",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, annexe de la circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013), texte lu le 2026-12-16 sur une copie académique",
+      "consigne": "Vrai ou faux ?",
+      "enonce": "Les personnels de l'école ont un devoir de stricte neutralité : ils ne doivent pas manifester leurs convictions politiques ou religieuses dans l'exercice de leurs fonctions.",
+      "reponse": true,
+      "indice": "Relis l'article 11 de la Charte.",
+      "explication": "Vrai : dans leurs fonctions, les adultes de l'école restent neutres, pour que chaque élève soit libre de ses choix.",
+      "verification": "Charte, art. 11.",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-B-018",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-16",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque)",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un élève dit à un camarade : « Tu dois croire la même chose que moi, sinon je ne joue plus avec toi. » Que dit la règle ?",
+      "choix": [
+        "Nul ne peut imposer ses croyances aux autres : chacun est libre de croire ou de ne pas croire",
+        "Il a raison de l'exiger",
+        "C'est permis si le camarade accepte"
+      ],
+      "reponse": "Nul ne peut imposer ses croyances aux autres : chacun est libre de croire ou de ne pas croire",
+      "indice": "Relis l'article 3.",
+      "explication": "Imposer sa croyance est interdit : cela va contre la liberté de conscience du camarade.",
+      "verification": "Programme CM2 : nul n'a le droit d'imposer ses croyances ; Charte, art. 3 et 6.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-B-019",
+      "intensite": "bouillant",
+      "type": "paires",
+      "attendu": "CM2-EMC-16",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) (distinguer croyance, opinion et savoir) ; livret d'accompagnement EMC CM2, eduscol, 2026, p. 33-34 (séance « croyance ou savoir ? » ; définitions reformulées pour l'âge)",
+      "consigne": "Relie ce qui va ensemble.",
+      "enonce": "Relie chaque mot à sa définition.",
+      "paires": [
+        [
+          "Savoir",
+          "Ce qu'on peut vérifier et prouver"
+        ],
+        [
+          "Opinion",
+          "Un avis personnel dont on peut discuter"
+        ],
+        [
+          "Croyance",
+          "Ce à quoi on croit sans pouvoir le prouver"
+        ]
+      ],
+      "indice": "Demande-toi si on peut prouver, discuter, ou seulement croire.",
+      "explication": "Savoir : ce qu'on peut vérifier et prouver, vrai pour tout le monde. Opinion : un avis personnel dont on peut discuter. Croyance : ce à quoi on croit sans pouvoir le prouver.",
+      "verification": "Définitions : livret d'accompagnement EMC CM2, eduscol, 2026, p. 33-34 (séance « croyance ou savoir ? » : croyance = idée tenue pour vraie sans pouvoir la prouver ; savoir = faits et preuves ; opinion = avis personnel, reformulations pour l'âge).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-B-020",
+      "intensite": "bouillant",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (CM2, À l'école laïque) ; Charte de la laïcité à l'École, annexe de la circulaire du 6 septembre 2013 (BO n° 33 du 12 septembre 2013), texte lu le 2026-12-16 sur une copie académique",
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Article 4 de la Charte : la laïcité permet l'exercice de la citoyenneté en conciliant la liberté de chacun avec…",
+      "choix": [
+        "l'égalité et la fraternité de tous",
+        "l'autorité et la tradition",
+        "la richesse et la réussite"
+      ],
+      "reponse": "l'égalité et la fraternité de tous",
+      "indice": "Cherche les mots de la devise de la République.",
+      "explication": "L'article 4 relie la laïcité à la liberté, l'égalité et la fraternité, dans le souci de l'intérêt général.",
+      "verification": "Charte, art. 4 : « …en conciliant la liberté de chacun avec l'égalité et la fraternité de tous dans le souci de l'intérêt général. »",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-F-001",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Respecter des règles et en comprendre la finalité), tel que cité dans la fiche cm2-emc § 3 ; loi du 9 décembre 1905, art. 1 et 2 (Légifrance, lu le 2026-12-16)",
+      "consigne": "Choisis la bonne réponse.",
+      "notionSuperieure": "6e",
+      "enonce": "La liberté de conscience, c'est la liberté de…",
+      "choix": [
+        "croire, de ne pas croire, et même de changer de croyance ou de religion",
+        "croire seulement",
+        "faire tout ce qu'on veut"
+      ],
+      "reponse": "croire, de ne pas croire, et même de changer de croyance ou de religion",
+      "indice": "Il y a trois libertés dans la réponse.",
+      "explication": "La liberté de conscience protège celle de croire, celle de ne pas croire, et celle de changer de croyance ou de religion.",
+      "verification": "Programme d'EMC 6e : « celle de croire, celle de ne pas croire, celle aussi de changer de croyance ou de religion » (cité par la fiche cm2-emc § 3).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-F-002",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Respecter des règles et en comprendre la finalité), tel que cité dans la fiche cm2-emc § 3 ; loi du 9 décembre 1905, art. 1 et 2 (Légifrance, lu le 2026-12-16)",
+      "consigne": "Vrai ou faux ?",
+      "notionSuperieure": "6e",
+      "enonce": "La laïcité est une opinion parmi d'autres.",
+      "reponse": false,
+      "indice": "Une opinion est un avis ; la laïcité est autre chose.",
+      "explication": "Faux : la laïcité est un principe juridique, une règle qui s'applique à tous, et non une opinion.",
+      "verification": "Programme d'EMC 6e : la laïcité est un « principe juridique et non une opinion ».",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-F-003",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Respecter des règles et en comprendre la finalité), tel que cité dans la fiche cm2-emc § 3 ; loi du 9 décembre 1905, art. 1 et 2 (Légifrance, lu le 2026-12-16)",
+      "consigne": "Choisis la bonne réponse.",
+      "notionSuperieure": "6e",
+      "enonce": "La laïcité est…",
+      "choix": [
+        "un principe juridique",
+        "une opinion",
+        "une religion"
+      ],
+      "reponse": "un principe juridique",
+      "indice": "C'est une règle de droit.",
+      "explication": "La laïcité est un principe juridique, pas une opinion ni une religion.",
+      "verification": "Programme d'EMC 6e : « principe juridique et non une opinion ».",
+      "chronoSecondes": 20,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-F-004",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Respecter des règles et en comprendre la finalité), tel que cité dans la fiche cm2-emc § 3 ; loi du 9 décembre 1905, art. 1 et 2 (Légifrance, lu le 2026-12-16)",
+      "consigne": "Vrai ou faux ?",
+      "notionSuperieure": "6e",
+      "enonce": "En France, une personne a le droit de changer de religion.",
+      "reponse": true,
+      "indice": "Pense à la liberté de conscience.",
+      "explication": "Vrai : la liberté de conscience comprend celle de changer de croyance ou de religion.",
+      "verification": "Programme d'EMC 6e : liberté de conscience.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-F-005",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Respecter des règles et en comprendre la finalité), tel que cité dans la fiche cm2-emc § 3 ; loi du 9 décembre 1905, art. 1 et 2 (Légifrance, lu le 2026-12-16)",
+      "consigne": "Choisis la bonne réponse.",
+      "notionSuperieure": "6e",
+      "enonce": "D'après la loi de 1905, la République ne reconnaît, ne salarie ni ne subventionne aucun…",
+      "choix": [
+        "culte",
+        "parti",
+        "journal"
+      ],
+      "reponse": "culte",
+      "indice": "Ce mot désigne les cérémonies d'une religion.",
+      "explication": "L'article 2 de la loi de 1905 dit que la République ne reconnaît, ne salarie ni ne subventionne aucun culte.",
+      "verification": "Loi du 9 décembre 1905, art. 2 : « La République ne reconnaît, ne salarie ni ne subventionne aucun culte. »",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-F-006",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Respecter des règles et en comprendre la finalité), tel que cité dans la fiche cm2-emc § 3 ; loi du 9 décembre 1905, art. 1 et 2 (Légifrance, lu le 2026-12-16)",
+      "consigne": "Choisis la bonne réponse.",
+      "notionSuperieure": "6e",
+      "enonce": "L'article 1er de la loi de 1905 commence par : « La République assure la liberté de… »",
+      "choix": [
+        "conscience",
+        "commerce",
+        "voyage"
+      ],
+      "reponse": "conscience",
+      "indice": "C'est la liberté de croire ou de ne pas croire.",
+      "explication": "La loi de 1905 assure la liberté de conscience et garantit le libre exercice des cultes.",
+      "verification": "Loi du 9 décembre 1905, art. 1 : « La République assure la liberté de conscience. Elle garantit le libre exercice des cultes… »",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-F-007",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Respecter des règles et en comprendre la finalité), tel que cité dans la fiche cm2-emc § 3 ; loi du 9 décembre 1905, art. 1 et 2 (Légifrance, lu le 2026-12-16)",
+      "consigne": "Range chaque carte dans le bon bac.",
+      "notionSuperieure": "6e",
+      "enonce": "Range chaque phrase : liberté de conscience ou neutralité de l'État ?",
+      "bacs": [
+        "Liberté de conscience",
+        "Neutralité de l'État"
+      ],
+      "cartes": [
+        {
+          "texte": "Choisir de croire ou de ne pas croire",
+          "bac": "Liberté de conscience"
+        },
+        {
+          "texte": "Pouvoir changer de religion ou de conviction",
+          "bac": "Liberté de conscience"
+        },
+        {
+          "texte": "Pouvoir ne croire en rien",
+          "bac": "Liberté de conscience"
+        },
+        {
+          "texte": "Il n'y a pas de religion d'État",
+          "bac": "Neutralité de l'État"
+        },
+        {
+          "texte": "L'État ne prend parti pour aucune croyance",
+          "bac": "Neutralité de l'État"
+        },
+        {
+          "texte": "L'État traite de la même façon les convictions de tous",
+          "bac": "Neutralité de l'État"
+        }
+      ],
+      "indice": "Une liberté concerne la personne, la neutralité concerne l'État.",
+      "explication": "La liberté de conscience concerne ce que chaque personne choisit. La neutralité concerne l'attitude de l'État.",
+      "verification": "Programme d'EMC 6e (liberté de conscience, neutralité de l'État, loi de 1905) ; Charte, art. 2 et 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-F-008",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Respecter des règles et en comprendre la finalité), tel que cité dans la fiche cm2-emc § 3 ; loi du 9 décembre 1905, art. 1 et 2 (Légifrance, lu le 2026-12-16)",
+      "consigne": "Choisis la bonne réponse.",
+      "notionSuperieure": "6e",
+      "enonce": "Quelqu'un dit : « La laïcité, c'est ton avis, moi je ne suis pas d'accord. » Que peut-on lui répondre ?",
+      "choix": [
+        "La laïcité n'est pas un avis : c'est un principe juridique",
+        "Tu as raison, c'est un avis comme un autre",
+        "La laïcité est une croyance"
+      ],
+      "reponse": "La laïcité n'est pas un avis : c'est un principe juridique",
+      "indice": "Pense à la différence entre un avis et une règle de droit.",
+      "explication": "La laïcité est une règle qui s'applique à tous. On peut en discuter, mais ce n'est pas une opinion.",
+      "verification": "Programme d'EMC 6e : « principe juridique et non une opinion ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-F-009",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Respecter des règles et en comprendre la finalité), tel que cité dans la fiche cm2-emc § 3 ; loi du 9 décembre 1905, art. 1 et 2 (Légifrance, lu le 2026-12-16)",
+      "consigne": "Vrai ou faux ?",
+      "notionSuperieure": "6e",
+      "enonce": "La liberté de conscience protège seulement les personnes qui ont une religion.",
+      "reponse": false,
+      "indice": "Pense à « ne pas croire ».",
+      "explication": "Faux : elle protège aussi la liberté de ne pas croire.",
+      "verification": "Programme d'EMC 6e : liberté de conscience = croire, ne pas croire, changer.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-F-010",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Respecter des règles et en comprendre la finalité), tel que cité dans la fiche cm2-emc § 3 ; loi du 9 décembre 1905, art. 1 et 2 (Légifrance, lu le 2026-12-16)",
+      "consigne": "Choisis la bonne réponse.",
+      "notionSuperieure": "6e",
+      "enonce": "La laïcité garantit la liberté de conscience et…",
+      "choix": [
+        "l'égalité de toutes les citoyennes et tous les citoyens",
+        "la victoire du plus fort",
+        "la même opinion pour tous"
+      ],
+      "reponse": "l'égalité de toutes les citoyennes et tous les citoyens",
+      "indice": "Pense à la devise de la République.",
+      "explication": "La laïcité garantit la liberté de conscience et l'égalité de toutes et tous.",
+      "verification": "Programme d'EMC 6e : « la liberté de conscience et l'égalité de toutes les citoyennes et tous les citoyens ».",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-F-011",
+      "intensite": "feu",
+      "type": "paires",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Respecter des règles et en comprendre la finalité), tel que cité dans la fiche cm2-emc § 3 ; loi du 9 décembre 1905, art. 1 et 2 (Légifrance, lu le 2026-12-16)",
+      "consigne": "Relie ce qui va ensemble.",
+      "notionSuperieure": "6e",
+      "enonce": "Relie chaque notion à son sens.",
+      "paires": [
+        [
+          "Liberté de conscience",
+          "Croire, ne pas croire ou changer"
+        ],
+        [
+          "Neutralité de l'État",
+          "L'État ne favorise aucune croyance"
+        ],
+        [
+          "Principe juridique",
+          "Une règle de droit, pas un simple avis"
+        ]
+      ],
+      "indice": "Une notion est une liberté, une autre concerne l'État, la dernière est une règle.",
+      "explication": "La liberté de conscience protège les choix de chacun ; la neutralité engage l'État ; un principe juridique est une règle de droit.",
+      "verification": "Programme d'EMC 6e ; loi de 1905 ; Charte, art. 2 et 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-F-012",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Respecter des règles et en comprendre la finalité), tel que cité dans la fiche cm2-emc § 3 ; loi du 9 décembre 1905, art. 1 et 2 (Légifrance, lu le 2026-12-16)",
+      "consigne": "Choisis la bonne réponse.",
+      "notionSuperieure": "6e",
+      "enonce": "Pourquoi dit-on que la laïcité garantit l'égalité entre les citoyens ?",
+      "choix": [
+        "Parce que la loi traite tous les citoyens de la même façon, quelles que soient leurs croyances",
+        "Parce que tout le monde doit avoir la même religion",
+        "Parce que seuls certains citoyens ont des droits"
+      ],
+      "reponse": "Parce que la loi traite tous les citoyens de la même façon, quelles que soient leurs croyances",
+      "indice": "Les croyances ne changent pas les droits.",
+      "explication": "La République respecte toutes les croyances et traite tous les citoyens de la même façon devant la loi.",
+      "verification": "Charte, art. 1 : « Elle assure l'égalité devant la loi […] de tous les citoyens. Elle respecte toutes les croyances. » ; programme 6e.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-F-013",
+      "intensite": "feu",
+      "type": "trous",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Respecter des règles et en comprendre la finalité), tel que cité dans la fiche cm2-emc § 3 ; loi du 9 décembre 1905, art. 1 et 2 (Légifrance, lu le 2026-12-16)",
+      "consigne": "Complète la phrase avec le bon mot.",
+      "notionSuperieure": "6e",
+      "texte": "La laïcité garantit la liberté de ___ et l'égalité de toutes les citoyennes et tous les citoyens.",
+      "etiquettes": [
+        "conscience",
+        "commerce",
+        "vitesse"
+      ],
+      "reponses": [
+        "conscience"
+      ],
+      "indice": "C'est la liberté de croire ou de ne pas croire.",
+      "explication": "La laïcité garantit la liberté de conscience et l'égalité.",
+      "verification": "Programme d'EMC 6e (cité par la fiche cm2-emc § 3).",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-F-014",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Respecter des règles et en comprendre la finalité), tel que cité dans la fiche cm2-emc § 3 ; loi du 9 décembre 1905, art. 1 et 2 (Légifrance, lu le 2026-12-16)",
+      "consigne": "Vrai ou faux ?",
+      "notionSuperieure": "6e",
+      "enonce": "La loi de 1905 oblige chaque citoyen à choisir une religion.",
+      "reponse": false,
+      "indice": "Pense à la liberté de ne pas croire.",
+      "explication": "Faux : la loi de 1905 assure la liberté de conscience, personne n'est obligé de croire.",
+      "verification": "Loi du 9 décembre 1905, art. 1 : « La République assure la liberté de conscience. »",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-F-015",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Respecter des règles et en comprendre la finalité), tel que cité dans la fiche cm2-emc § 3 ; loi du 9 décembre 1905, art. 1 et 2 (Légifrance, lu le 2026-12-16)",
+      "consigne": "Choisis la bonne réponse.",
+      "notionSuperieure": "6e",
+      "enonce": "Dire « je ne crois en rien » est…",
+      "choix": [
+        "une liberté protégée par la liberté de conscience",
+        "interdit à l'école",
+        "une faute contre la laïcité"
+      ],
+      "reponse": "une liberté protégée par la liberté de conscience",
+      "indice": "Pense à « celle de ne pas croire ».",
+      "explication": "Ne pas croire fait partie de la liberté de conscience, comme croire.",
+      "verification": "Programme d'EMC 6e : liberté de conscience = « celle de croire, celle de ne pas croire… » ; Charte, art. 3.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-F-016",
+      "intensite": "feu",
+      "type": "trier",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Respecter des règles et en comprendre la finalité), tel que cité dans la fiche cm2-emc § 3 ; loi du 9 décembre 1905, art. 1 et 2 (Légifrance, lu le 2026-12-16)",
+      "consigne": "Range chaque carte dans le bon bac.",
+      "notionSuperieure": "6e",
+      "enonce": "Principe juridique (une règle) ou opinion (un avis) ?",
+      "bacs": [
+        "Principe juridique",
+        "Opinion"
+      ],
+      "cartes": [
+        {
+          "texte": "La laïcité",
+          "bac": "Principe juridique"
+        },
+        {
+          "texte": "La liberté de conscience",
+          "bac": "Principe juridique"
+        },
+        {
+          "texte": "Il n'y a pas de religion d'État",
+          "bac": "Principe juridique"
+        },
+        {
+          "texte": "Aimer la musique classique",
+          "bac": "Opinion"
+        },
+        {
+          "texte": "Préférer l'été à l'hiver",
+          "bac": "Opinion"
+        },
+        {
+          "texte": "Trouver un film ennuyeux",
+          "bac": "Opinion"
+        }
+      ],
+      "indice": "Une règle de droit s'applique à tous ; un avis se discute.",
+      "explication": "La laïcité, la liberté de conscience et l'absence de religion d'État sont des règles de droit. Les goûts sont des opinions.",
+      "verification": "Programme d'EMC 6e : « principe juridique et non une opinion » ; Charte, art. 2.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-F-017",
+      "intensite": "feu",
+      "type": "vrai-faux",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Respecter des règles et en comprendre la finalité), tel que cité dans la fiche cm2-emc § 3 ; loi du 9 décembre 1905, art. 1 et 2 (Légifrance, lu le 2026-12-16)",
+      "consigne": "Vrai ou faux ?",
+      "notionSuperieure": "6e",
+      "enonce": "La neutralité de l'État veut dire que l'État interdit toutes les religions.",
+      "reponse": false,
+      "indice": "Neutre veut dire qu'on ne prend pas parti.",
+      "explication": "Faux : l'État est neutre, il ne favorise ni n'interdit une croyance ; la liberté de conscience est garantie.",
+      "verification": "Charte, art. 2 et 3 ; loi de 1905, art. 1.",
+      "chronoSecondes": 15,
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-F-018",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Respecter des règles et en comprendre la finalité), tel que cité dans la fiche cm2-emc § 3 ; loi du 9 décembre 1905, art. 1 et 2 (Légifrance, lu le 2026-12-16)",
+      "consigne": "Choisis la bonne réponse.",
+      "notionSuperieure": "6e",
+      "enonce": "Quel est le point commun entre « croire », « ne pas croire » et « changer de croyance » ?",
+      "choix": [
+        "Ce sont trois libertés protégées par la liberté de conscience",
+        "Ce sont trois obligations",
+        "Ce sont trois savoirs"
+      ],
+      "reponse": "Ce sont trois libertés protégées par la liberté de conscience",
+      "indice": "Chacune est un choix de la personne.",
+      "explication": "Croire, ne pas croire et changer de croyance relèvent toutes de la liberté de conscience.",
+      "verification": "Programme d'EMC 6e : liberté de conscience.",
+      "statut": "relu"
+    },
+    {
+      "id": "CM2-EMC-P09-F-019",
+      "intensite": "feu",
+      "type": "qcm",
+      "attendu": "CM2-EMC-15",
+      "source": "Programme d'EMC, arrêté du 29 mai 2024, BO n° 24 du 13 juin 2024 (6e, Respecter des règles et en comprendre la finalité), tel que cité dans la fiche cm2-emc § 3 ; loi du 9 décembre 1905, art. 1 et 2 (Légifrance, lu le 2026-12-16)",
+      "consigne": "Choisis la bonne réponse.",
+      "notionSuperieure": "6e",
+      "enonce": "La loi de 1905 garantit le libre exercice des cultes. Cela veut dire que…",
+      "choix": [
+        "chacun peut pratiquer sa religion, dans les limites de l'ordre public",
+        "tout le monde doit pratiquer une religion",
+        "les cultes sont interdits en France"
+      ],
+      "reponse": "chacun peut pratiquer sa religion, dans les limites de l'ordre public",
+      "indice": "Libre veut dire que chacun choisit.",
+      "explication": "La loi garantit le libre exercice des cultes, sous les seules restrictions édictées dans l'intérêt de l'ordre public.",
+      "verification": "Loi du 9 décembre 1905, art. 1 : « Elle garantit le libre exercice des cultes sous les seules restrictions édictées ci-après dans l'intérêt de l'ordre public. »",
+      "statut": "relu"
+    }
+  ]
+}
