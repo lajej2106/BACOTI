@@ -843,7 +843,7 @@
       "intensite": "feu",
       "type": "saisie",
       "attendu": "3E-PC-12",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 2. B) Transformation chimique : « établir l'équation de réaction associée et l'ajuster »",
       "notionSuperieure": "2de",
       "consigne": "Ajuste l'équation.",
       "enonce": "Combustion du propane : C₃H₈ + x O₂ → 3 CO₂ + 4 H₂O. Quelle est la valeur de x ?",
@@ -855,14 +855,14 @@
       "indice": "Compte les atomes d'oxygène à droite.",
       "explication": "À droite : 3 × 2 + 4 × 1 = 10 atomes d'oxygène, donc x = 10 ÷ 2 = 5.",
       "verification": "C 3/3, H 8/8, O 10 = 2 × 5.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P05-F-002",
       "intensite": "feu",
       "type": "saisie",
       "attendu": "3E-PC-12",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 2. B) Transformation chimique : « établir l'équation de réaction associée et l'ajuster »",
       "notionSuperieure": "2de",
       "consigne": "Ajuste l'équation.",
       "enonce": "Combustion de l'éthane : 2 C₂H₆ + x O₂ → 4 CO₂ + 6 H₂O. Quelle est la valeur de x ?",
@@ -874,14 +874,14 @@
       "indice": "Compte les atomes d'oxygène à droite.",
       "explication": "À droite : 4 × 2 + 6 = 14 atomes d'oxygène, donc x = 7.",
       "verification": "C 4/4, H 12/12, O 14 = 2 × 7.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P05-F-003",
       "intensite": "feu",
       "type": "saisie",
       "attendu": "3E-PC-12",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 2. B) Transformation chimique : « établir l'équation de réaction associée et l'ajuster »",
       "notionSuperieure": "2de",
       "consigne": "Ajuste l'équation.",
       "enonce": "Combustion du butane : 2 C₄H₁₀ + x O₂ → 8 CO₂ + 10 H₂O. Quelle est la valeur de x ?",
@@ -893,14 +893,14 @@
       "indice": "Compte les atomes d'oxygène à droite.",
       "explication": "À droite : 8 × 2 + 10 = 26 atomes d'oxygène, donc x = 13.",
       "verification": "C 8/8, H 20/20, O 26 = 2 × 13.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P05-F-004",
       "intensite": "feu",
       "type": "saisie",
       "attendu": "3E-PC-12",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 2. B) Transformation chimique : « établir l'équation de réaction associée et l'ajuster »",
       "notionSuperieure": "2de",
       "consigne": "Ajuste l'équation.",
       "enonce": "Combustion de l'hydrogène : 2 H₂ + O₂ → x H₂O. Quelle est la valeur de x ?",
@@ -912,77 +912,14 @@
       "indice": "Compte les atomes d'hydrogène.",
       "explication": "4 atomes d'hydrogène à gauche : il faut 2 molécules d'eau.",
       "verification": "H 4 = 2 × 2 ; O 2 = 2 × 1.",
-      "statut": "brouillon"
-    },
-    {
-      "id": "3E-PC-P05-F-005",
-      "intensite": "feu",
-      "type": "qcm",
-      "attendu": "3E-PC-12",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
-      "notionSuperieure": "2de",
-      "consigne": "Repère l'équation ajustée.",
-      "enonce": "Quelle équation de corrosion du fer est ajustée ?",
-      "choix": [
-        "4 Fe + 3 O₂ → 2 Fe₂O₃",
-        "2 Fe + O₂ → Fe₂O₃",
-        "Fe + O₂ → Fe₂O₃",
-        "4 Fe + 2 O₂ → 2 Fe₂O₃"
-      ],
-      "reponse": "4 Fe + 3 O₂ → 2 Fe₂O₃",
-      "indice": "Compte les atomes de fer, puis d'oxygène.",
-      "explication": "Fe : 4 = 2 × 2 ; O : 3 × 2 = 6 = 2 × 3.",
-      "verification": "Première : Fe 4/4, O 6/6. Deuxième : Fe 2/2, O 2/3. Troisième : Fe 1/2, O 2/3. Quatrième : O 4/6.",
-      "statut": "brouillon"
-    },
-    {
-      "id": "3E-PC-P05-F-006",
-      "intensite": "feu",
-      "type": "qcm",
-      "attendu": "3E-PC-12",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
-      "notionSuperieure": "2de",
-      "consigne": "Repère l'équation ajustée.",
-      "enonce": "Quelle équation de combustion du magnésium est ajustée ?",
-      "choix": [
-        "2 Mg + O₂ → 2 MgO",
-        "Mg + O₂ → MgO",
-        "Mg + O₂ → 2 MgO",
-        "2 Mg + 2 O₂ → 2 MgO"
-      ],
-      "reponse": "2 Mg + O₂ → 2 MgO",
-      "indice": "Compte les atomes d'oxygène.",
-      "explication": "Mg : 2 = 2 ; O : 2 = 2.",
-      "verification": "Première : Mg 2/2, O 2/2. Deuxième : O 2/1. Troisième : Mg 1/2. Quatrième : O 4/2.",
-      "statut": "brouillon"
-    },
-    {
-      "id": "3E-PC-P05-F-007",
-      "intensite": "feu",
-      "type": "qcm",
-      "attendu": "3E-PC-12",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
-      "notionSuperieure": "2de",
-      "consigne": "Repère l'équation ajustée (atomes et charges).",
-      "enonce": "Quelle équation de la réaction du zinc avec un acide est ajustée ?",
-      "choix": [
-        "Zn + 2 H⁺ → Zn²⁺ + H₂",
-        "Zn + H⁺ → Zn²⁺ + H₂",
-        "Zn + 2 H⁺ → Zn⁺ + H₂",
-        "Zn + 2 H⁺ → Zn²⁺ + 2 H₂"
-      ],
-      "reponse": "Zn + 2 H⁺ → Zn²⁺ + H₂",
-      "indice": "Vérifie aussi que la charge totale est la même des deux côtés.",
-      "explication": "H : 2 = 2 ; charge : 2+ = 2+.",
-      "verification": "Première : H 2/2, charge +2/+2. Deuxième : H 1/2, charge +1/+2. Troisième : charge +2/+1. Quatrième : H 2/4.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P05-F-008",
       "intensite": "feu",
       "type": "qcm",
       "attendu": "3E-PC-12",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 2. B) Transformation chimique : « Notion d'espèce spectatrice »",
       "notionSuperieure": "2de",
       "consigne": "Identifie l'espèce.",
       "enonce": "Équation complète : Zn + 2 H⁺ + 2 Cl⁻ → Zn²⁺ + 2 Cl⁻ + H₂. Quelle est l'espèce spectatrice ?",
@@ -996,14 +933,14 @@
       "indice": "C'est l'espèce présente avant et après, sans changer.",
       "explication": "Les ions Cl⁻ sont présents avant et après la réaction sans être transformés : ils sont spectateurs.",
       "verification": "Cl⁻ : 2 à gauche, 2 à droite, inchangés.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P05-F-009",
       "intensite": "feu",
       "type": "vrai-faux",
       "attendu": "3E-PC-12",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 2. B) Transformation chimique : « Notion d'espèce spectatrice »",
       "notionSuperieure": "2de",
       "consigne": "Vrai ou faux ?",
       "enonce": "Une espèce spectatrice participe à la transformation et sa quantité varie.",
@@ -1011,14 +948,14 @@
       "indice": "Spectatrice, comme au théâtre.",
       "explication": "Faux : une espèce spectatrice ne participe pas à la transformation et sa quantité ne varie pas.",
       "verification": "Définition d'une espèce spectatrice.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P05-F-013",
       "intensite": "feu",
       "type": "saisie",
       "attendu": "3E-PC-12",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 2. B) Transformation chimique : « Stœchiométrie » ; capacité mathématique « utiliser la proportionnalité »",
       "notionSuperieure": "2de",
       "consigne": "Utilise l'équation.",
       "enonce": "CH₄ + 2 O₂ → CO₂ + 2 H₂O. Le dioxygène est en excès. On brûle 3 mol de méthane. Combien de moles de CO₂ se forment ?",
@@ -1030,14 +967,14 @@
       "indice": "Le rapport est 1 pour 1 dans l'équation.",
       "explication": "1 mol de CH₄ donne 1 mol de CO₂ : 3 mol donnent 3 mol.",
       "verification": "Coefficients 1 et 1 : n(CO₂) = n(CH₄) = 3 mol.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P05-F-014",
       "intensite": "feu",
       "type": "saisie",
       "attendu": "3E-PC-12",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 2. B) Transformation chimique : « Stœchiométrie » ; capacité mathématique « utiliser la proportionnalité »",
       "notionSuperieure": "2de",
       "consigne": "Utilise l'équation.",
       "enonce": "CH₄ + 2 O₂ → CO₂ + 2 H₂O. Le dioxygène est en excès. On brûle 3 mol de méthane. Combien de moles d'eau se forment ?",
@@ -1049,14 +986,14 @@
       "indice": "Il y a un coefficient 2 devant H₂O.",
       "explication": "1 mol de CH₄ donne 2 mol d'eau : 3 mol donnent 6 mol.",
       "verification": "3 × 2 = 6.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P05-F-015",
       "intensite": "feu",
       "type": "qcm",
       "attendu": "3E-PC-12",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 2. B) Transformation chimique : « Identifier le réactif limitant à partir des quantités de matière des réactifs et de l'équation de réaction »",
       "notionSuperieure": "2de",
       "consigne": "Trouve le réactif limitant.",
       "enonce": "CH₄ + 2 O₂ → CO₂ + 2 H₂O. On mélange 1 mol de CH₄ et 1 mol de O₂. Quel est le réactif limitant ?",
@@ -1070,14 +1007,14 @@
       "indice": "Il faut 2 mol de O₂ pour 1 mol de CH₄.",
       "explication": "Il faudrait 2 mol de O₂ pour brûler 1 mol de CH₄ : le dioxygène manque, c'est le réactif limitant.",
       "verification": "1 mol O₂ < 2 mol nécessaires.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P05-F-016",
       "intensite": "feu",
       "type": "saisie",
       "attendu": "3E-PC-12",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 2. B) Transformation chimique : « Identifier le réactif limitant à partir des quantités de matière des réactifs et de l'équation de réaction »",
       "notionSuperieure": "2de",
       "consigne": "Utilise l'équation.",
       "enonce": "C + O₂ → CO₂. On a 2 mol de carbone et 1 mol de dioxygène. Combien de moles de CO₂ se forment au maximum ?",
@@ -1089,33 +1026,14 @@
       "indice": "Le dioxygène est le réactif limitant.",
       "explication": "1 mol de O₂ donne au plus 1 mol de CO₂ ; il reste 1 mol de carbone.",
       "verification": "n(CO₂) = n(O₂) = 1 mol (C en excès).",
-      "statut": "brouillon"
-    },
-    {
-      "id": "3E-PC-P05-F-017",
-      "intensite": "feu",
-      "type": "saisie",
-      "attendu": "3E-PC-12",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
-      "notionSuperieure": "2de",
-      "consigne": "Calcule la masse, en grammes.",
-      "enonce": "C + O₂ → CO₂. On brûle 12 g de carbone (M = 12 g/mol) avec du dioxygène en excès. M(CO₂) = 44 g/mol. Quelle masse de CO₂ se forme, en g ?",
-      "reponse": "44",
-      "reponsesAcceptees": [
-        "44"
-      ],
-      "clavier": "chiffres",
-      "indice": "Calcule d'abord n(C).",
-      "explication": "n(C) = 12 ÷ 12 = 1 mol, donc n(CO₂) = 1 mol et m = 1 × 44 = 44 g.",
-      "verification": "12 ÷ 12 = 1 ; 1 × 44 = 44.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P05-F-019",
       "intensite": "feu",
       "type": "vrai-faux",
       "attendu": "3E-PC-12",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 2. B) Transformation chimique : « Stœchiométrie » ; capacité mathématique « utiliser la proportionnalité »",
       "notionSuperieure": "2de",
       "consigne": "Vrai ou faux ?",
       "enonce": "Dans 2 H₂ + O₂ → 2 H₂O, on consomme 2 mol de H₂ pour 1 mol de O₂.",
@@ -1123,14 +1041,14 @@
       "indice": "Lis les coefficients.",
       "explication": "Vrai : les coefficients 2 et 1 donnent le rapport des quantités consommées.",
       "verification": "Coefficients : 2 H₂ pour 1 O₂.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P05-F-020",
       "intensite": "feu",
       "type": "saisie",
       "attendu": "3E-PC-12",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 2. B) Transformation chimique : « Identifier le réactif limitant à partir des quantités de matière des réactifs et de l'équation de réaction »",
       "notionSuperieure": "2de",
       "consigne": "Calcule la quantité restante, en mol.",
       "enonce": "CH₄ + 2 O₂ → CO₂ + 2 H₂O. On mélange 1 mol de CH₄ et 5 mol de O₂ : tout le méthane brûle. Combien de moles de O₂ restent ?",
@@ -1142,7 +1060,7 @@
       "indice": "Il en faut 2 par mole de CH₄.",
       "explication": "1 mol de CH₄ consomme 2 mol de O₂ : 5 − 2 = 3 mol restent.",
       "verification": "5 − 2 × 1 = 3.",
-      "statut": "brouillon"
+      "statut": "relu"
     }
   ]
 }

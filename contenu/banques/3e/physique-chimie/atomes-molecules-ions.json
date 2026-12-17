@@ -857,102 +857,106 @@
       "intensite": "feu",
       "type": "saisie",
       "attendu": "3E-PC-13",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 1. Constitution de la matière : « Numéro atomique, nombre de masse » ; « Établir l'écriture conventionnelle d'un noyau à partir de sa composition et inversement »",
       "notionSuperieure": "2de",
       "consigne": "Écris le nombre demandé.",
-      "enonce": "Un noyau de carbone compte 12 nucléons (A = 12) et 6 protons (Z = 6). Combien a-t-il de neutrons ?",
+      "enonce": "Un noyau de carbone s'écrit ¹²₆C (A = 12 en haut, Z = 6 en bas). Combien a-t-il de neutrons ?",
       "reponse": "6",
       "reponsesAcceptees": [
         "6"
       ],
       "clavier": "chiffres",
-      "indice": "Nucléons = protons + neutrons.",
+      "indice": "A compte tous les nucléons, Z compte les protons.",
       "explication": "Neutrons = A − Z = 12 − 6 = 6.",
       "verification": "12 − 6 = 6.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P03-F-002",
       "intensite": "feu",
-      "type": "saisie",
+      "type": "qcm",
       "attendu": "3E-PC-13",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 1. Constitution de la matière : « Numéro atomique, nombre de masse » ; « Établir l'écriture conventionnelle d'un noyau à partir de sa composition et inversement »",
       "notionSuperieure": "2de",
-      "consigne": "Écris le nombre demandé.",
-      "enonce": "Un noyau de sodium compte 23 nucléons (A = 23) et 11 protons (Z = 11). Combien a-t-il de neutrons ?",
-      "reponse": "12",
-      "reponsesAcceptees": [
-        "12"
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Un noyau de sodium (Na) compte 11 protons et 12 neutrons. Quelle est son écriture conventionnelle ?",
+      "choix": [
+        "²³₁₁Na",
+        "¹¹₂₃Na",
+        "¹²₁₁Na",
+        "²³₁₂Na"
       ],
-      "clavier": "chiffres",
-      "indice": "Nucléons = protons + neutrons.",
-      "explication": "Neutrons = A − Z = 23 − 11 = 12.",
-      "verification": "23 − 11 = 12.",
-      "statut": "brouillon"
+      "reponse": "²³₁₁Na",
+      "indice": "Dans l'écriture conventionnelle d'un noyau, le nombre du haut est A (nombre de masse : le nombre de nucléons) et le nombre du bas est Z (numéro atomique : le nombre de protons).",
+      "explication": "A = 11 + 12 = 23 nucléons, en haut ; Z = 11 protons, en bas : ²³₁₁Na.",
+      "verification": "A = 11 + 12 = 23 ; Z = 11.",
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P03-F-003",
       "intensite": "feu",
       "type": "saisie",
       "attendu": "3E-PC-13",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 1. Constitution de la matière : « Numéro atomique, nombre de masse » ; « Établir l'écriture conventionnelle d'un noyau à partir de sa composition et inversement »",
       "notionSuperieure": "2de",
       "consigne": "Écris le nombre demandé.",
-      "enonce": "Un noyau de chlore compte 35 nucléons (A = 35) et 17 protons (Z = 17). Combien a-t-il de neutrons ?",
+      "enonce": "Un noyau de chlore s'écrit ³⁵₁₇Cl (A = 35 en haut, Z = 17 en bas). Combien a-t-il de neutrons ?",
       "reponse": "18",
       "reponsesAcceptees": [
         "18"
       ],
       "clavier": "chiffres",
-      "indice": "Nucléons = protons + neutrons.",
+      "indice": "A compte tous les nucléons, Z compte les protons.",
       "explication": "Neutrons = A − Z = 35 − 17 = 18.",
       "verification": "35 − 17 = 18.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P03-F-004",
       "intensite": "feu",
       "type": "saisie",
       "attendu": "3E-PC-13",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 1. Constitution de la matière : « Numéro atomique, nombre de masse » ; « Établir l'écriture conventionnelle d'un noyau à partir de sa composition et inversement »",
       "notionSuperieure": "2de",
       "consigne": "Écris le nombre demandé.",
-      "enonce": "Un noyau de fer compte 56 nucléons (A = 56) et 26 protons (Z = 26). Combien a-t-il de neutrons ?",
+      "enonce": "Un noyau de fer s'écrit ⁵⁶₂₆Fe (A = 56 en haut, Z = 26 en bas). Combien a-t-il de neutrons ?",
       "reponse": "30",
       "reponsesAcceptees": [
         "30"
       ],
       "clavier": "chiffres",
-      "indice": "Nucléons = protons + neutrons.",
+      "indice": "A compte tous les nucléons, Z compte les protons.",
       "explication": "Neutrons = A − Z = 56 − 26 = 30.",
       "verification": "56 − 26 = 30.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P03-F-005",
       "intensite": "feu",
-      "type": "saisie",
+      "type": "qcm",
       "attendu": "3E-PC-13",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 1. Constitution de la matière : « Numéro atomique, nombre de masse » ; « Établir l'écriture conventionnelle d'un noyau à partir de sa composition et inversement »",
       "notionSuperieure": "2de",
-      "consigne": "Écris le nombre demandé.",
-      "enonce": "Le carbone 14 est un noyau de carbone (Z = 6) qui compte 14 nucléons. Combien a-t-il de neutrons ?",
-      "reponse": "8",
-      "reponsesAcceptees": [
-        "8"
+      "consigne": "Choisis la bonne réponse.",
+      "enonce": "Le noyau de carbone 14 compte 6 protons et 8 neutrons. Quelle est son écriture conventionnelle ?",
+      "choix": [
+        "¹⁴₆C",
+        "⁸₆C",
+        "⁶₁₄C",
+        "¹⁴₈C"
       ],
-      "clavier": "chiffres",
-      "indice": "Le nombre de protons est fixé par l'élément : 6.",
-      "explication": "Neutrons = A − Z = 14 − 6 = 8.",
-      "verification": "14 − 6 = 8.",
-      "statut": "brouillon"
+      "reponse": "¹⁴₆C",
+      "indice": "Dans l'écriture conventionnelle d'un noyau, le nombre du haut est A (nombre de masse : le nombre de nucléons) et le nombre du bas est Z (numéro atomique : le nombre de protons).",
+      "explication": "A = 6 + 8 = 14 nucléons, en haut ; Z = 6 protons, en bas : ¹⁴₆C.",
+      "verification": "A = 6 + 8 = 14 ; Z = 6.",
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P03-F-006",
       "intensite": "feu",
       "type": "qcm",
       "attendu": "3E-PC-13",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 2. C) Transformation nucléaire : « Isotopes. Identifier des isotopes »",
       "notionSuperieure": "2de",
       "consigne": "Choisis la bonne réponse.",
       "enonce": "Que sont des isotopes ?",
@@ -966,14 +970,14 @@
       "indice": "Le numéro atomique Z définit l'élément chimique.",
       "explication": "Les isotopes d'un même élément ont le même Z, donc le même nombre de protons, mais des nombres de neutrons (et de nucléons) différents.",
       "verification": "Isotopes : même Z, A différent.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P03-F-007",
       "intensite": "feu",
       "type": "vrai-faux",
       "attendu": "3E-PC-13",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 2. C) Transformation nucléaire : « Isotopes. Identifier des isotopes »",
       "notionSuperieure": "2de",
       "consigne": "Vrai ou faux ?",
       "enonce": "Le carbone 12 (A = 12) et le carbone 14 (A = 14) sont deux isotopes, car tous deux ont Z = 6.",
@@ -981,14 +985,14 @@
       "indice": "Compare Z, puis A.",
       "explication": "Même Z = 6 (même élément), A différent (12 et 14, donc 6 et 8 neutrons) : ce sont des isotopes.",
       "verification": "Même Z, A différent.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P03-F-008",
       "intensite": "feu",
       "type": "qcm",
       "attendu": "3E-PC-13",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 1. Constitution de la matière : « Configuration électronique (1s, 2s, 2p, 3s, 3p) d'un atome à l'état fondamental »",
       "notionSuperieure": "2de",
       "consigne": "Choisis la bonne réponse.",
       "enonce": "Quelle est la configuration électronique de l'atome de sodium (Z = 11) ?",
@@ -1002,14 +1006,14 @@
       "indice": "Additionne les électrons écrits : il en faut 11, et on remplit 1s, 2s, 2p, 3s dans cet ordre.",
       "explication": "On remplit 1s (2), 2s (2), 2p (6) : 10 électrons ; le 11e va en 3s : 1s² 2s² 2p⁶ 3s¹.",
       "verification": "2 + 2 + 6 + 1 = 11.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P03-F-009",
       "intensite": "feu",
       "type": "saisie",
       "attendu": "3E-PC-10",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 1. Constitution de la matière : « Déterminer les électrons de valence d'un atome (Z ⩽ 18) à partir de sa configuration électronique à l'état fondamental »",
       "notionSuperieure": "2de",
       "consigne": "Écris le nombre demandé.",
       "enonce": "Combien d'électrons de valence a l'atome de sodium (1s² 2s² 2p⁶ 3s¹) ?",
@@ -1021,14 +1025,14 @@
       "indice": "Les électrons de valence sont ceux de la dernière couche, la plus éloignée du noyau.",
       "explication": "La couche externe est n = 3 : 3s¹, soit 1 électron de valence.",
       "verification": "Couche n = 3 : 1 électron.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P03-F-010",
       "intensite": "feu",
       "type": "saisie",
       "attendu": "3E-PC-10",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 1. Constitution de la matière : « Déterminer les électrons de valence d'un atome (Z ⩽ 18) à partir de sa configuration électronique à l'état fondamental »",
       "notionSuperieure": "2de",
       "consigne": "Écris le nombre demandé.",
       "enonce": "Combien d'électrons de valence a l'atome de chlore (1s² 2s² 2p⁶ 3s² 3p⁵) ?",
@@ -1040,14 +1044,14 @@
       "indice": "Compte les électrons de la couche n = 3.",
       "explication": "Couche externe n = 3 : 3s² 3p⁵, soit 2 + 5 = 7 électrons de valence.",
       "verification": "2 + 5 = 7.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P03-F-011",
       "intensite": "feu",
       "type": "saisie",
       "attendu": "3E-PC-10",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 1. Constitution de la matière : « Déterminer les électrons de valence d'un atome (Z ⩽ 18) à partir de sa configuration électronique à l'état fondamental »",
       "notionSuperieure": "2de",
       "consigne": "Écris le nombre demandé.",
       "enonce": "Combien d'électrons de valence a l'atome d'oxygène (1s² 2s² 2p⁴) ?",
@@ -1059,14 +1063,14 @@
       "indice": "Compte les électrons de la couche n = 2.",
       "explication": "Couche externe n = 2 : 2s² 2p⁴, soit 2 + 4 = 6 électrons de valence.",
       "verification": "2 + 4 = 6.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P03-F-012",
       "intensite": "feu",
       "type": "qcm",
       "attendu": "3E-PC-13",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 1. Constitution de la matière : « Établir le lien entre stabilité chimique et configuration électronique de valence d'un gaz noble » ; « Déterminer la charge électrique d'ions monoatomiques courants à partir du tableau périodique »",
       "notionSuperieure": "2de",
       "consigne": "Choisis la bonne réponse.",
       "enonce": "Quel ion monoatomique stable forme l'atome de magnésium (Z = 12 ; 1s² 2s² 2p⁶ 3s²) ?",
@@ -1080,14 +1084,14 @@
       "indice": "Perdre quelques électrons peut donner une couche externe complète, comme celle du néon.",
       "explication": "En perdant ses 2 électrons de valence, Mg obtient la configuration 1s² 2s² 2p⁶ du néon (gaz noble) : il devient Mg²⁺.",
       "verification": "12 − 2 = 10 électrons, comme le néon (Z = 10).",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P03-F-013",
       "intensite": "feu",
       "type": "paires",
       "attendu": "3E-PC-13",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 1. Constitution de la matière : « Établir le lien entre stabilité chimique et configuration électronique de valence d'un gaz noble » ; « Déterminer la charge électrique d'ions monoatomiques courants à partir du tableau périodique »",
       "notionSuperieure": "2de",
       "consigne": "Relie chaque atome à l'ion stable qu'il forme.",
       "paires": [
@@ -1111,14 +1115,14 @@
       "indice": "L'ion obtenu a la même configuration que le gaz noble le plus proche (néon : 10 électrons, argon : 18).",
       "explication": "Na perd 1 électron (10 comme le néon). Cl gagne 1 électron (18 comme l'argon). Al perd 3 électrons (10). O gagne 2 électrons (10).",
       "verification": "11 − 1 = 10 ; 17 + 1 = 18 ; 13 − 3 = 10 ; 8 + 2 = 10.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P03-F-014",
       "intensite": "feu",
       "type": "qcm",
       "attendu": "3E-PC-13",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 1. Constitution de la matière : « Stabilité chimique des gaz nobles et configurations électroniques associées »",
       "notionSuperieure": "2de",
       "consigne": "Choisis la bonne réponse.",
       "enonce": "Pourquoi les gaz nobles (hélium, néon, argon) sont-ils chimiquement très stables ?",
@@ -1132,14 +1136,14 @@
       "indice": "Regarde la couche externe du néon : 2s² 2p⁶.",
       "explication": "La couche externe d'un gaz noble est complète (2 électrons pour l'hélium, 8 pour le néon et l'argon) : cette configuration est stable.",
       "verification": "Hélium : 1s² ; néon : 2s² 2p⁶ ; argon : 3s² 3p⁶.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P03-F-015",
       "intensite": "feu",
       "type": "qcm",
       "attendu": "3E-PC-10",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 1. Constitution de la matière : « Électrons de valence. Familles chimiques » ; « Associer la notion de famille chimique à l'existence de propriétés communes »",
       "notionSuperieure": "2de",
       "consigne": "Choisis la bonne réponse.",
       "enonce": "Quel atome appartient à la même famille que le sodium (Z = 11, 1 électron de valence) ?",
@@ -1153,14 +1157,14 @@
       "indice": "Une famille regroupe des atomes qui ont le même nombre d'électrons de valence.",
       "explication": "Le lithium a 1 électron de valence (2s¹), comme le sodium : même famille. Béryllium : 2, carbone : 4, fluor : 7.",
       "verification": "Électrons de valence : Li 1 ; Be 2 ; C 4 ; F 7.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P03-F-016",
       "intensite": "feu",
       "type": "saisie",
       "attendu": "3E-PC-10",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 1. Constitution de la matière : « Déterminer les électrons de valence d'un atome (Z ⩽ 18) à partir de sa configuration électronique à l'état fondamental »",
       "notionSuperieure": "2de",
       "consigne": "Écris le nombre demandé.",
       "enonce": "Combien d'électrons de valence a le néon (Z = 10 ; 1s² 2s² 2p⁶) ?",
@@ -1172,14 +1176,14 @@
       "indice": "Compte les électrons de la couche n = 2.",
       "explication": "Couche externe n = 2 : 2s² 2p⁶, soit 2 + 6 = 8 électrons de valence.",
       "verification": "2 + 6 = 8.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P03-F-017",
       "intensite": "feu",
       "type": "qcm",
       "attendu": "3E-PC-09",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 1. Constitution de la matière : « Modèle de Lewis de la liaison de valence, schéma de Lewis, doublets liants et non-liants »",
       "notionSuperieure": "2de",
       "consigne": "Choisis la bonne réponse.",
       "enonce": "Dans la molécule d'eau H₂O, l'atome d'oxygène (6 électrons de valence) entoure son noyau de 4 doublets d'électrons. Combien sont liants et combien sont non liants ?",
@@ -1193,14 +1197,14 @@
       "indice": "Chaque atome d'hydrogène est relié à l'oxygène par une liaison.",
       "explication": "O forme 2 liaisons avec les 2 H : 2 doublets liants. Il reste 6 − 2 = 4 électrons de valence à O, soit 2 doublets non liants.",
       "verification": "Total : 2 liants + 2 non liants = 4 doublets = 8 électrons autour de O.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P03-F-018",
       "intensite": "feu",
       "type": "qcm",
       "attendu": "3E-PC-13",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 1. Constitution de la matière : « Exploiter l'électroneutralité de la matière pour associer des espèces ioniques et citer des formules de composés ioniques »",
       "notionSuperieure": "2de",
       "consigne": "Choisis la bonne réponse.",
       "enonce": "Quelle est la formule du chlorure de calcium, composé de Ca²⁺ et de Cl⁻ (le composé est électriquement neutre) ?",
@@ -1214,14 +1218,14 @@
       "indice": "Il faut autant de charges positives que de charges négatives.",
       "explication": "Un ion Ca²⁺ (+2) est équilibré par 2 ions Cl⁻ (−1 chacun) : CaCl₂.",
       "verification": "+2 + 2 × (−1) = 0.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P03-F-019",
       "intensite": "feu",
       "type": "vrai-faux",
       "attendu": "3E-PC-13",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 1. Constitution de la matière : « Exploiter l'électroneutralité de la matière pour associer des espèces ioniques et citer des formules de composés ioniques »",
       "notionSuperieure": "2de",
       "consigne": "Vrai ou faux ?",
       "enonce": "Le chlorure de sodium NaCl est électriquement neutre parce qu'il contient autant d'ions Na⁺ que d'ions Cl⁻.",
@@ -1229,14 +1233,14 @@
       "indice": "Additionne les charges d'un ion Na⁺ et d'un ion Cl⁻.",
       "explication": "Chaque ion Na⁺ (+1) est compensé par un ion Cl⁻ (−1) : la charge totale est nulle.",
       "verification": "+1 + (−1) = 0.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P03-F-020",
       "intensite": "feu",
       "type": "vrai-faux",
       "attendu": "3E-PC-13",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière » (maintien en 2026-2027 à confirmer)",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Constitution et transformations de la matière », 1. Constitution de la matière : « Établir le lien entre stabilité chimique et configuration électronique de valence d'un gaz noble » ; « Déterminer la charge électrique d'ions monoatomiques courants à partir du tableau périodique »",
       "notionSuperieure": "2de",
       "consigne": "Vrai ou faux ?",
       "enonce": "L'ion sodium Na⁺ a la même configuration électronique que le néon (1s² 2s² 2p⁶).",
@@ -1244,7 +1248,7 @@
       "indice": "Compte les électrons de Na⁺, puis ceux du néon (Z = 10).",
       "explication": "Na⁺ a 11 − 1 = 10 électrons, répartis comme ceux du néon : 1s² 2s² 2p⁶. C'est ce qui le rend stable.",
       "verification": "Na : 1s² 2s² 2p⁶ 3s¹ ; en perdant 3s¹ : 1s² 2s² 2p⁶ = configuration du néon.",
-      "statut": "brouillon"
+      "statut": "relu"
     }
   ]
 }

@@ -861,7 +861,7 @@
       "intensite": "feu",
       "type": "qcm",
       "attendu": "3E-PC-16",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Mouvement et interactions », 3. Principe d'inertie : « Exploiter le principe d'inertie ou sa contraposée pour en déduire des informations soit sur la nature du mouvement d'un système modélisé par un point matériel, soit sur les forces »",
       "notionSuperieure": "2de",
       "consigne": "Choisis la bonne réponse.",
       "enonce": "Dans le référentiel terrestre, les forces qui s'exercent sur un objet se compensent. Que peut-on dire de son mouvement ?",
@@ -875,14 +875,14 @@
       "indice": "C'est le principe d'inertie.",
       "explication": "Principe d'inertie : si les forces se compensent, le vecteur vitesse ne change pas : l'objet est immobile ou en mouvement rectiligne uniforme.",
       "verification": "Principe d'inertie (programme de 2de).",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P07-F-002",
       "intensite": "feu",
       "type": "vrai-faux",
       "attendu": "3E-PC-16",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Mouvement et interactions », 3. Principe d'inertie : « Exploiter le principe d'inertie ou sa contraposée pour en déduire des informations soit sur la nature du mouvement d'un système modélisé par un point matériel, soit sur les forces »",
       "notionSuperieure": "2de",
       "consigne": "Vrai ou faux ?",
       "enonce": "Dans le référentiel terrestre, un objet en mouvement rectiligne uniforme est soumis à des forces qui se compensent.",
@@ -890,14 +890,14 @@
       "indice": "Sa vitesse ne varie pas.",
       "explication": "Vrai : par le principe d'inertie, un mouvement rectiligne uniforme (ou l'immobilité) correspond à des forces qui se compensent.",
       "verification": "Principe d'inertie (programme de 2de).",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P07-F-003",
       "intensite": "feu",
       "type": "vrai-faux",
       "attendu": "3E-PC-16",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Mouvement et interactions », 3. Principe d'inertie : « Exploiter le principe d'inertie ou sa contraposée pour en déduire des informations soit sur la nature du mouvement d'un système modélisé par un point matériel, soit sur les forces »",
       "notionSuperieure": "2de",
       "consigne": "Vrai ou faux ?",
       "enonce": "Un palet glisse sans frottements sur une table horizontale, en ligne droite et à vitesse constante. Il faut une force qui le pousse dans le sens du mouvement pour qu'il garde cette vitesse.",
@@ -905,87 +905,14 @@
       "indice": "Qu'est-ce qui change la vitesse d'un objet ?",
       "explication": "Faux : le poids et la réaction de la table se compensent ; sans force qui le pousse, le palet garde sa vitesse en ligne droite.",
       "verification": "Principe d'inertie (référentiel terrestre) : forces qui se compensent, mouvement rectiligne uniforme sans force motrice.",
-      "statut": "brouillon"
-    },
-    {
-      "id": "3E-PC-P07-F-004",
-      "intensite": "feu",
-      "type": "qcm",
-      "attendu": "3E-PC-16",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
-      "notionSuperieure": "2de",
-      "consigne": "Choisis la bonne réponse.",
-      "enonce": "Quelles sont les caractéristiques du vecteur vitesse d'un point en mouvement ?",
-      "choix": [
-        "Une direction, un sens et une valeur",
-        "Une valeur seulement",
-        "Une masse et une valeur",
-        "Une durée et une distance"
-      ],
-      "reponse": "Une direction, un sens et une valeur",
-      "indice": "C'est une flèche : que faut-il pour la dessiner ?",
-      "explication": "Le vecteur vitesse est représenté par une flèche : direction et sens du mouvement, longueur proportionnelle à la valeur de la vitesse.",
-      "verification": "Vecteur vitesse d'un point (programme de 2de).",
-      "statut": "brouillon"
-    },
-    {
-      "id": "3E-PC-P07-F-005",
-      "intensite": "feu",
-      "type": "vrai-faux",
-      "attendu": "3E-PC-16",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
-      "notionSuperieure": "2de",
-      "consigne": "Vrai ou faux ?",
-      "enonce": "Dans un mouvement circulaire uniforme, le vecteur vitesse est constant.",
-      "reponse": false,
-      "indice": "La valeur est constante, mais pense à la direction.",
-      "explication": "Faux : la valeur est constante, mais la direction change à chaque instant, donc le vecteur vitesse varie.",
-      "verification": "Un vecteur est constant seulement si sa direction, son sens et sa valeur le sont.",
-      "statut": "brouillon"
-    },
-    {
-      "id": "3E-PC-P07-F-006",
-      "intensite": "feu",
-      "type": "vrai-faux",
-      "attendu": "3E-PC-16",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
-      "notionSuperieure": "2de",
-      "consigne": "Vrai ou faux ?",
-      "enonce": "Dans un mouvement rectiligne uniforme, le vecteur vitesse est constant.",
-      "reponse": true,
-      "indice": "Direction, sens et valeur ne changent pas.",
-      "explication": "Vrai : la trajectoire est droite (direction et sens fixes) et la valeur est constante.",
-      "verification": "Définition du mouvement rectiligne uniforme.",
-      "statut": "brouillon"
-    },
-    {
-      "id": "3E-PC-P07-F-007",
-      "intensite": "feu",
-      "type": "saisie",
-      "attendu": "3E-PC-17",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
-      "notionSuperieure": "2de",
-      "consigne": "Écris la valeur de la vitesse, en m/s.",
-      "enonce": "Sur une chronophotographie, un point passe de M2 à M4, soit deux intervalles de 0,1 s. La distance M2M4 est de 0,40 m. Quelle est la valeur de sa vitesse moyenne, en m/s ?",
-      "reponse": "2",
-      "reponsesAcceptees": [
-        "2"
-      ],
-      "clavier": "chiffres",
-      "indice": "La durée entre M2 et M4 est 0,2 s.",
-      "explication": [
-        "Durée : 2 × 0,1 s = 0,2 s",
-        "v = M2M4 ÷ durée = 0,40 ÷ 0,2 = 2 m/s"
-      ],
-      "verification": "2 × 0,2 = 0,4.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P07-F-008",
       "intensite": "feu",
       "type": "saisie",
       "attendu": "3E-PC-16",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Mouvement et interactions », 1. Décrire un mouvement : « Vecteur vitesse d'un point » ; « représenter des vecteurs vitesse » ; capacité mathématique « représenter des vecteurs »",
       "notionSuperieure": "2de",
       "consigne": "Écris la longueur de la flèche, en cm.",
       "enonce": "Un vecteur vitesse est dessiné avec l'échelle 1 cm pour 2 m/s. Le point se déplace à 10 m/s. Quelle est la longueur de la flèche, en cm ?",
@@ -1000,14 +927,14 @@
         "La flèche mesure 5 cm"
       ],
       "verification": "5 × 2 = 10.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P07-F-009",
       "intensite": "feu",
       "type": "vrai-faux",
       "attendu": "3E-PC-16",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Mouvement et interactions », 3. Principe d'inertie : « Exploiter le principe d'inertie ou sa contraposée pour en déduire des informations soit sur la nature du mouvement d'un système modélisé par un point matériel, soit sur les forces »",
       "notionSuperieure": "2de",
       "consigne": "Vrai ou faux ?",
       "enonce": "Dans le référentiel terrestre, si les forces qui s'exercent sur un objet ne se compensent pas, son vecteur vitesse varie.",
@@ -1015,14 +942,14 @@
       "indice": "Raisonne par l'inverse du principe d'inertie.",
       "explication": "Vrai : sans compensation des forces, le mouvement n'est ni l'immobilité ni un mouvement rectiligne uniforme.",
       "verification": "Contraposée du principe d'inertie.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P07-F-010",
       "intensite": "feu",
       "type": "vrai-faux",
       "attendu": "3E-PC-16",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Mouvement et interactions », 3. Principe d'inertie : « Exploiter le principe d'inertie ou sa contraposée pour en déduire des informations soit sur la nature du mouvement d'un système modélisé par un point matériel, soit sur les forces »",
       "notionSuperieure": "2de",
       "consigne": "Vrai ou faux ?",
       "enonce": "Dans le référentiel terrestre, un parachutiste qui descend en ligne droite à vitesse constante est soumis à des forces (son poids et les frottements de l'air) qui se compensent.",
@@ -1030,56 +957,14 @@
       "indice": "La vitesse ne varie pas.",
       "explication": "Vrai : vitesse constante et trajectoire droite, donc les forces se compensent.",
       "verification": "Principe d'inertie.",
-      "statut": "brouillon"
-    },
-    {
-      "id": "3E-PC-P07-F-011",
-      "intensite": "feu",
-      "type": "qcm",
-      "attendu": "3E-PC-16",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
-      "notionSuperieure": "2de",
-      "consigne": "Choisis la bonne réponse.",
-      "enonce": "Sur une chronophotographie à intervalles de temps égaux, les points sont alignés et de plus en plus écartés. Que peut-on dire du vecteur vitesse ?",
-      "choix": [
-        "Sa valeur augmente",
-        "Il est constant",
-        "Sa valeur diminue",
-        "Sa direction change"
-      ],
-      "reponse": "Sa valeur augmente",
-      "indice": "Même durée, distance de plus en plus grande.",
-      "explication": "La direction reste la même (points alignés) mais la valeur de la vitesse augmente.",
-      "verification": "Écart croissant pour une même durée : v = d ÷ t augmente.",
-      "statut": "brouillon"
-    },
-    {
-      "id": "3E-PC-P07-F-012",
-      "intensite": "feu",
-      "type": "qcm",
-      "attendu": "3E-PC-16",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
-      "notionSuperieure": "2de",
-      "consigne": "Choisis la bonne réponse.",
-      "enonce": "Quel est le sens du vecteur vitesse d'un point en mouvement ?",
-      "choix": [
-        "Celui du mouvement",
-        "L'inverse du mouvement",
-        "Vers le haut",
-        "Vers le sol"
-      ],
-      "reponse": "Celui du mouvement",
-      "indice": "La flèche indique où va le point.",
-      "explication": "Le vecteur vitesse est dirigé dans le sens du mouvement, tangent à la trajectoire.",
-      "verification": "Définition du vecteur vitesse.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P07-F-013",
       "intensite": "feu",
       "type": "trier",
       "attendu": "3E-PC-16",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Mouvement et interactions », 3. Principe d'inertie : « Exploiter le principe d'inertie ou sa contraposée pour en déduire des informations soit sur la nature du mouvement d'un système modélisé par un point matériel, soit sur les forces »",
       "notionSuperieure": "2de",
       "consigne": "Classe chaque situation.",
       "bacs": [
@@ -1111,14 +996,14 @@
       "indice": "Regarde si la vitesse varie.",
       "explication": "Si la vitesse varie, les forces ne se compensent pas ; immobile ou mouvement rectiligne uniforme : elles se compensent.",
       "verification": "Principe d'inertie et sa contraposée.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P07-F-014",
       "intensite": "feu",
       "type": "saisie",
       "attendu": "3E-PC-16",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Mouvement et interactions », 1. Décrire un mouvement : « Vecteur vitesse d'un point » ; « représenter des vecteurs vitesse » ; capacité mathématique « représenter des vecteurs »",
       "notionSuperieure": "2de",
       "consigne": "Écris la valeur de la vitesse, en m/s.",
       "enonce": "Une flèche de vecteur vitesse mesure 3 cm avec l'échelle 1 cm pour 4 m/s. Quelle est la valeur de la vitesse, en m/s ?",
@@ -1133,14 +1018,14 @@
         "v = 12 m/s"
       ],
       "verification": "3 × 4 = 12.",
-      "statut": "brouillon"
+      "statut": "relu"
     },
     {
       "id": "3E-PC-P07-F-015",
       "intensite": "feu",
       "type": "qcm",
       "attendu": "3E-PC-16",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Mouvement et interactions » (vecteur vitesse, principe d'inertie) ; maintien en 2026-2027 à confirmer",
+      "source": "Programme de physique-chimie de seconde générale et technologique (arrêté du 17 janvier 2019, BO spécial n° 1 du 22 janvier 2019, en vigueur en 2026-2027), « Mouvement et interactions », 3. Principe d'inertie : « Exploiter le principe d'inertie ou sa contraposée pour en déduire des informations soit sur la nature du mouvement d'un système modélisé par un point matériel, soit sur les forces »",
       "notionSuperieure": "2de",
       "consigne": "Choisis la bonne réponse.",
       "enonce": "Dans le référentiel terrestre, une voiture roule en ligne droite à vitesse constante. Que peut-on dire des forces qui s'exercent sur elle ?",
@@ -1154,7 +1039,7 @@
       "indice": "La vitesse est constante en ligne droite.",
       "explication": "Mouvement rectiligne uniforme : les forces se compensent (la voiture est soumise au poids, à la réaction de la route, aux frottements et à la force du moteur).",
       "verification": "Principe d'inertie.",
-      "statut": "brouillon"
+      "statut": "relu"
     }
   ]
 }

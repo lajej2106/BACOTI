@@ -1195,51 +1195,6 @@
       "explication": "Une mole contient environ 6,02 × 10²³ entités (nombre d'Avogadro).",
       "verification": "N = 6,022 140 76 × 10²³ mol⁻¹ (valeur exacte, arrondie à 6,02 × 10²³).",
       "statut": "relu"
-    },
-    {
-      "id": "3E-PC-P04-F-019",
-      "intensite": "feu",
-      "type": "saisie",
-      "attendu": "3E-PC-07",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
-      "notionSuperieure": "2de",
-      "consigne": "Écris la masse, en grammes (g).",
-      "enonce": "Masses molaires : M(H) = 1 g/mol et M(O) = 16 g/mol. Quelle est la masse de 2 mol d'eau H2O, en g ?",
-      "reponse": "36",
-      "reponsesAcceptees": [
-        "36"
-      ],
-      "clavier": "chiffres",
-      "indice": "Calcule d'abord la masse molaire de H2O.",
-      "explication": [
-        "M(H2O) = 2 × 1 + 16 = 18 g/mol",
-        "m = 2 × 18 = 36 g"
-      ],
-      "verification": "2 × 1 + 16 = 18 ; 2 × 18 = 36.",
-      "statut": "relu"
-    },
-    {
-      "id": "3E-PC-P04-F-020",
-      "intensite": "feu",
-      "type": "saisie",
-      "attendu": "3E-PC-07",
-      "source": "Programme de physique-chimie de seconde générale et technologique, BO spécial n° 1 du 22 janvier 2019, « Constitution et transformations de la matière »",
-      "notionSuperieure": "2de",
-      "consigne": "Écris la masse, en grammes (g).",
-      "enonce": "CH4 + 2 O2 → CO2 + 2 H2O. 2 mol de méthane brûlent complètement. Masses molaires : M(C) = 12 g/mol, M(O) = 16 g/mol. Quelle masse de dioxyde de carbone se forme, en g ?",
-      "reponse": "88",
-      "reponsesAcceptees": [
-        "88"
-      ],
-      "clavier": "chiffres",
-      "indice": "1 mol de CH4 donne 1 mol de CO2.",
-      "explication": [
-        "2 mol de CH4 donnent 2 mol de CO2.",
-        "M(CO2) = 12 + 2 × 16 = 44 g/mol",
-        "m = 2 × 44 = 88 g"
-      ],
-      "verification": "12 + 32 = 44 ; 2 × 44 = 88.",
-      "statut": "relu"
     }
   ]
 }
