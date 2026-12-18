@@ -49,6 +49,8 @@ export default defineConfig({
       workbox: {
         // Tout le build est mis en cache : le jeu s'ouvre hors réseau.
         globPatterns: ['**/*.{js,css,html,json,png,svg,webmanifest}'],
+        // Les banques tiennent en un fichier d'environ 10 Mo : tout doit rester jouable hors réseau.
+        maximumFileSizeToCacheInBytes: 16 * 1024 * 1024,
       },
     }),
   ],

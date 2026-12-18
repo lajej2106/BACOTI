@@ -38,10 +38,9 @@ describe('gains d\'un parcours', () => {
 });
 
 describe('prix des aides (double à chaque usage dans le parcours)', () => {
-  it('puce 10, tri 15, temps 10 au premier usage', () => {
+  it('puce 10, tri 15 au premier usage', () => {
     expect(prixAide('puce', 0)).toBe(10);
     expect(prixAide('tri', 0)).toBe(15);
-    expect(prixAide('temps', 0)).toBe(10);
   });
 
   it('Souffleur : 40, 80, 160', () => {
@@ -51,7 +50,7 @@ describe('prix des aides (double à chaque usage dans le parcours)', () => {
   it('les autres aides doublent aussi', () => {
     expect(prixAide('puce', 1)).toBe(20);
     expect(prixAide('tri', 2)).toBe(60);
-    expect(prixAide('temps', 3)).toBe(80);
+    expect(prixAide('puce', 3)).toBe(80);
   });
 });
 

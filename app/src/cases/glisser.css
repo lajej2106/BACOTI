@@ -13,6 +13,12 @@
   cursor: grabbing;
 }
 
+/* Cible (bac, trou, place) où la carte tomberait si on la lâchait maintenant. */
+.visee {
+  outline: 4px dashed var(--focus, #2de2e6);
+  outline-offset: 4px;
+}
+
 /* Carte choisie au toucher ou au clavier, en attente de sa cible. */
 .glissable[aria-pressed="true"] {
   box-shadow: var(--lueur, 0 0 0 3px currentcolor);

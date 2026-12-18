@@ -12,7 +12,6 @@ export const GAINS_PARCOURS: Record<Intensite, { premiereValidation: number; val
 export const PRIX_AIDES = {
   puce: 10,
   tri: 15,
-  temps: 10,
   souffleur: 40,
 };
 

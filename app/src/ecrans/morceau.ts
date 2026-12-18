@@ -1,5 +1,5 @@
 // E6 Morceau. `jouerMorceau` joue une suite de cases (consigne lue, chrono, aides, réessai, explication pas à pas) :
-// il sert au concert (l'écran ci-dessous), à l'échauffement et à la Battle. L'écran tire les 10 cases,
+// il sert au concert (l'écran ci-dessous, sans chrono), à l'échauffement et à la Battle (avec chrono). L'écran tire les 10 cases,
 // enregistre le résultat puis ouvre le bilan (E7).
 import './morceau.css';
 import { phrases, type Contexte, type Ecran } from '../app';
@@ -14,7 +14,6 @@ import { apresReponse, appliquerFinParcours, resultatParcours, texteBonneReponse
 import { arreter, parler } from '../voix';
 import { bouton, el, enTete, ic, pastilleCotis, styleDe, trouverBanque } from './festival';
 
-const TEMPS_BONUS_SECONDES = 15;
 /** Temps ajouté à `enchainer` après une réponse fausse, pour lire la bonne réponse. */
 const LECTURE_BONNE_REPONSE_MS = 2500;
 const FIN_EXPLICATION = 'Cette question reviendra plus tard';
@@ -22,7 +21,6 @@ const ATTENTE: Record<Intensite, ExpressionId> = { normal: 'X02', bouillant: 'X1
 const AIDES: { aide: Aide; nom: string; icone: string }[] = [
   { aide: 'puce', nom: 'La puce à l’oreille', icone: 'i-oreille' },
   { aide: 'tri', nom: 'Le Tri du DJ', icone: 'i-dj' },
-  { aide: 'temps', nom: 'Temps bonus', icone: 'i-chrono' },
   { aide: 'souffleur', nom: 'Le Souffleur', icone: 'i-souffleur' },
 ];
 
@@ -44,6 +42,8 @@ export interface OptionsMorceau {
   enregistrer?: boolean;
   /** Temps par question en secondes, à la place du `chronoSecondes` de l'exercice. */
   chronoParQuestion?: number;
+  /** Pas de chrono, quel que soit le `chronoSecondes` de l'exercice (leçon d'un plateau) ; défaut : non. */
+  sansChrono?: boolean;
   /** Passe seul à la case suivante au bout de ce délai (ms) après une bonne réponse, sans « Continuer » ;
    *  avec `unEssai`, aussi après une fausse, 2,5 s plus tard pour laisser lire la bonne réponse. */
   enchainer?: number;
@@ -96,7 +96,7 @@ export function jouerMorceau(zone: HTMLElement, options: OptionsMorceau): () => 
     });
   };
 
-  const usages: Record<Aide, number> = { puce: 0, tri: 0, temps: 0, souffleur: 0 };
+  const usages: Record<Aide, number> = { puce: 0, tri: 0, souffleur: 0 };
   const aRevoir = new Set<string>();
   const reussies = new Set<string>();
   let bonnes = 0;
@@ -356,7 +356,7 @@ export function jouerMorceau(zone: HTMLElement, options: OptionsMorceau): () => 
   // ---------- Chrono ----------
   function demarrerChrono() {
     arreterChrono();
-    const secondes = options.chronoParQuestion ?? ex.chronoSecondes;
+    const secondes = secondesDeLaCase();
     temps.hidden = !secondes;
     if (!secondes) return;
     finChrono = performance.now() + secondes * 1000;
@@ -371,6 +371,11 @@ export function jouerMorceau(zone: HTMLElement, options: OptionsMorceau): () => 
     minuteur = setInterval(tic, 100);
   }
 
+  /** Temps de la case en secondes ; `undefined` : pas de chrono (leçon, ou case sans `chronoSecondes`). */
+  function secondesDeLaCase(): number | undefined {
+    return options.sansChrono ? undefined : options.chronoParQuestion ?? ex.chronoSecondes;
+  }
+
   function arreterChrono() {
     clearInterval(minuteur);
     minuteur = undefined;
@@ -379,7 +384,6 @@ export function jouerMorceau(zone: HTMLElement, options: OptionsMorceau): () => 
   // ---------- Aides ----------
   function aideDisponible(aide: Aide): boolean {
     if (aide === 'tri') return (ex.type === 'qcm' || ex.type === 'ecouter') && ex.choix.length > 2;
-    if (aide === 'temps') return Boolean(options.chronoParQuestion ?? ex.chronoSecondes);
     if (aide === 'souffleur') return texteBonneReponse(original) !== '';
     return true;
   }
@@ -411,7 +415,6 @@ export function jouerMorceau(zone: HTMLElement, options: OptionsMorceau): () => 
     majCotis();
 
     if (aide === 'puce') dire(ex.indice, 'X11');
-    if (aide === 'temps') finChrono += TEMPS_BONUS_SECONDES * 1000;
     if (aide === 'tri' && (ex.type === 'qcm' || ex.type === 'ecouter') && (original.type === 'qcm' || original.type === 'ecouter')) {
       monterCase({ ...ex, choix: trierChoix(ex.choix, ex.choix[original.choix.indexOf(original.reponse)]) });
     }
@@ -458,7 +461,7 @@ export const ecran: Ecran = (zone, contexte, params) => {
 
   const file = [...cases];
   return jouerMorceau(zone, {
-    stockage, niveau, intensite, quitter,
+    stockage, niveau, intensite, quitter, sansChrono: true,
     total: cases.length,
     prochaine: () => file.shift() ?? null,
     surFin: (fin) => {

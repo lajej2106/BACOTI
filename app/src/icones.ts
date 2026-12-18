@@ -60,9 +60,6 @@ const SPRITE = `
 <symbol id="i-jouer" viewBox="0 0 48 48"><path class="ic-plein" d="M14 7 L41 24 L14 41 Z" /></symbol>
 <symbol id="i-check" viewBox="0 0 48 48"><path class="ic-trait epais" d="M9 25 L19 35 L39 13" /></symbol>
 <symbol id="i-vague" viewBox="0 0 48 48"><path class="ic-trait epais" d="M6 26 Q12 16 18 26 T30 26 T42 26" /></symbol>
-<symbol id="i-chrono" viewBox="0 0 48 48">
-  <circle class="ic-trait" cx="24" cy="27" r="16" /><path class="ic-trait" d="M24 27 V17 M19 5 H29 M24 5 V11" />
-</symbol>
 <symbol id="i-cible" viewBox="0 0 48 48">
   <circle class="ic-trait" cx="24" cy="24" r="18" /><circle class="ic-trait" cx="24" cy="24" r="10" /><circle class="ic-plein" cx="24" cy="24" r="4" />
 </symbol>

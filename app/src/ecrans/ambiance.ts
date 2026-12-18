@@ -1,4 +1,4 @@
-// E5 Choix de l'ambiance : Normal, Bouillant, Je suis en Feu, avec seuil, temps par question et gain.
+// E5 Choix de l'ambiance : Normal, Bouillant, Je suis en Feu, avec seuil et gain.
 import './ambiance.css';
 import { phrases, type Ecran } from '../app';
 import { dessinerBacoti, type ExpressionId } from '../bacoti/bacoti';
@@ -46,12 +46,9 @@ export const ecran: Ecran = (zone, contexte, params) => {
     carte.append(perso);
     nettoyages.push(dessinerBacoti(perso, { expression: BACOTI_AMBIANCE[intensite], style, moinsAnimations }).nettoyer);
 
-    const chronos = relus.flatMap((ex) => (ex.chronoSecondes ? [ex.chronoSecondes] : []));
-    const temps = chronos.length > 0 ? `${Math.min(...chronos)} s` : 'Libre';
     const stats = el('span', 'amb-stats');
     stats.append(
       stat('i-cible', 'Note pour valider', `${SEUILS_VALIDATION[intensite]}/20`),
-      stat('i-chrono', 'Temps par question', temps),
       stat('i-coti', 'Première validation', `+${GAINS_PARCOURS[intensite].premiereValidation}`),
     );
     carte.append(stats);
